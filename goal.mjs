@@ -61,6 +61,7 @@ const GATES = {
     const d = load(root), bad = [], excused = []; const all = entries(d).filter(e => e.kind !== 'page' || (e.x.sources ?? []).length);
     for (const [k, s] of Object.entries(d.SOURCES)) if (!/^[ABCD]$/.test(s[2] ?? '')) bad.push(`source ${k} has no grade`);
     for (const { x, ref } of all) if (!(x.sources ?? []).some(k => 'AB'.includes(d.SOURCES[k]?.[2] ?? '-'))) x.excuse ? excused.push(ref) : bad.push(`${ref} has no grade A or B source`);
+    for (const x of d.DRUGS) for (const r of (ledger(root, 'drug', x.id) ?? []).filter(r => r.part === 'dose')) if (!cites(r).some(c => d.SOURCES[c.source]?.[2] === 'A')) bad.push(`drug-${x.id}: a dose with no grade A source: ${r.text.slice(0, 50)}`);
     if (excused.length > all.length * .05) bad.push(`${excused.length} entries are excused, which is more than 5%`);
     return { bad, note: `${all.length} entries, ${excused.length} excused` };
   }],
@@ -155,7 +156,7 @@ const GATES = {
   12: ['Style', root => {
     const d = load(root), bad = []; let n = 0;
     for (const { kind, x, ref } of entries(d)) {
-      for (const [part, t] of partsOf(kind, x)) for (const s of style(t)) bad.push(`${ref}.${part}: ${s}`);
+      for (const [part, t] of partsOf(kind, x)) for (const s of style(t, { part })) bad.push(`${ref}.${part}: ${s}`);
       const K = KINDS[kind], w = words(textOf(kind, x)); n += w;
       if (w < K.words[0] || w > K.words[1]) bad.push(`${ref}: ${w} words, should be ${K.words.join(' to ')}`);
     }

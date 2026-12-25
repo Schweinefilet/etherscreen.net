@@ -9,7 +9,7 @@
 //   sources  keys from data/sources.js, best first
 //   disagree optional, for when the sources contradict each other
 //
-// House rules: history and reference only. No doses. Every claim needs a source.
+// House rules: history and reference only. Amounts only in dose. Every claim needs a source.
 const CLASSES = {
   vol: ['Inhaled agent', '#cfe3ea'],
   ind: ['Induction agent', '#ffe600'],
@@ -118,10 +118,13 @@ const DRUGS = [
   sources: ["asa", "casGriffith", "gillLetters", "mcgJohnson", "mossTubocurarine", "miller", "deCaux", "bowmanBlock", "oldRelaxants"]
 },
 {
-  id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1931, yearIs: "first made", who: "John Aeschlimann, Marc Reinert", status: "use",
-  one: "Neostigmine undoes muscle relaxants by blocking the enzyme that clears acetylcholine.",
-  body: "It is a synthetic cousin of physostigmine, the poison in the ordeal bean of Old Calabar. Mary Walker showed what it could do for myasthenia gravis in 1935. It brought [[person-smith|Scott Smith]] back in 1946, and it stayed the standard way to undo a relaxant until [[drug-sugammadex|sugammadex]] arrived.",
-  sources: ["aesch", "proud", "lWalker", "cur", "suzuki"]
+  id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1931, yearIs: "first described", who: "John Aeschlimann, Marc Reinert", status: "use",
+  one: "Neostigmine undoes muscle relaxants at the end of an operation.",
+  body: "John Aeschlimann and Marc Reinert described it in a 1931 paper on relatives of physostigmine. Physostigmine comes from a seed once known as the ordeal bean of Old Calabar. In 1934 Mary Walker reported that injections of physostigmine helped a patient with myasthenia gravis for a short time. Her mentor Philip Hamill said that Prostigmin, a brand of neostigmine, did the same.\n\nIn the 1940s it was sometimes given to reverse [[drug-curare|tubocurarine]]. A 2024 review found that [[drug-sugammadex|sugammadex]] works better.",
+  works: "Neostigmine blocks the enzymes that break down acetylcholine, the messenger between nerve and muscle. The extra acetylcholine also slows the heart, so a second drug such as atropine or glycopyrrolate is given with it.",
+  dose: "To reverse a muscle relaxant, 0.03 to 0.07 mg/kg by vein. The most in total is 0.07 mg/kg or 5 mg, whichever is less.",
+  spec: { family: "Cholinesterase inhibitor", route: "Intravenous", aka: "Prostigmin, Bloxiverz" },
+  sources: ["labNeo", "aesch", "proud", "viets", "neoRev", "neoSug"]
 },
 {
   id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "clinical trials began", who: "Nils Löfgren, Bengt Lundqvist, Torsten Gordh", status: "use",
@@ -178,10 +181,12 @@ const DRUGS = [
   sources: ["ket", "whoKet"]
 },
 {
-  id: "enflurane", name: "Enflurane", cls: "vol", year: 1966, yearIs: "trials began", who: "Ross Terrell, Robert Virtue", status: "gone",
-  one: "Enflurane reached American practice in 1972 and is no longer used there.",
-  body: "Ross Terrell made it at Ohio Medical in 1963 and it reached American practice in 1972. At high concentrations the brain’s electrical trace began to look like a seizure. True seizures were rare. [[drug-isoflurane|Isoflurane]], its own isomer, and the drugs after it took over, and it is no longer used in the United States.",
-  sources: ["wlmEnfl", "wlm", "enfl", "livEnfl"]
+  id: "enflurane", name: "Enflurane", cls: "vol", year: 1966, yearIs: "first patients", who: "Ross Terrell", status: "unknown",
+  one: "Enflurane was the most widely used inhaled anesthetic for much of the 1970s and 1980s.",
+  body: "Ross Terrell made it in 1963, and patients first received it in 1966. It has the same atoms as [[drug-isoflurane|isoflurane]] in a different arrangement. It belongs to the same chemical group as [[drug-halothane|halothane]].\n\nAt high concentrations it changes the electrical activity of the brain in a way that resembles epilepsy. A 1984 paper reported grand mal seizures during ear surgery. The Canadian product monograph said not to use it in people with convulsive disorders. Doctors now rarely use it because of that reputation.",
+  dose: "To start anesthesia, 2.0% to 4.5% in the inhaled gas. To maintain it, 0.5% to 3.0%.",
+  spec: { family: "Halogenated ether", made: "Ross Terrell, 1963", firstPatient: "1966", route: "Inhaled", left: "Seizure activity on the brain trace" },
+  sources: ["spEnfl", "cdekEnfl", "chirality", "enfl", "dewolf", "labEnf"]
 },
 {
   id: "pancuronium", name: "Pancuronium", cls: "rel", year: 1967, yearIs: "first clinical report", who: "W. L. Baird and A. M. Reid", status: "unknown",
@@ -193,8 +198,11 @@ const DRUGS = [
 {
   id: "naloxone", name: "Naloxone", cls: "oan", year: 1971, yearIs: "approved", who: "Jack Fishman, Mozes Lewenstein", status: "use",
   one: "Naloxone reverses opioids and was approved for overdose in 1971.",
-  body: "Fishman made it in the early 1960s, moonlighting for Lewenstein’s lab, which wanted relief for the bowels of people on opioids. Nobody saw much money in it. The FDA approved it for overdose in 1971 with little fanfare, and for years it lived in operating rooms and ambulances.",
-  sources: ["camp"]
+  body: "Jack Fishman developed it in the early 1960s, when he worked for Mozes Lewenstein at Endo Laboratories. They were looking for a way to relieve the constipation that long use of opioids causes. The company did not ask the FDA for approval until 1971. For years it was used mostly in hospitals and by emergency crews.\n\nThe label for [[drug-fentanyl|fentanyl]] names it as an antidote to an overdose. The label for [[drug-morphine|morphine]] says to keep it within reach. Italy made it easier for the public to get in 1991, during a heroin epidemic. Canada dropped the need for a prescription in March 2016.",
+  works: "Naloxone competes with opioids for their receptors in the brain and spinal cord.",
+  dose: "For an opioid overdose in an adult, 0.4 to 2 mg by vein to start, repeated every 2 to 3 minutes if needed. For slowed breathing after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.",
+  spec: { family: "Opioid antagonist", approvals: "United States, 1971", maker: "Endo Laboratories" },
+  sources: ["camp", "labFen", "labMor", "labNal"]
 },
 {
   id: "althesin", name: "Althesin", cls: "ind", year: 1972, yearIs: "introduced", who: "Glaxo", status: "gone",
@@ -224,8 +232,11 @@ const DRUGS = [
 {
   id: "vecuronium", name: "Vecuronium", cls: "rel", year: 1980, yearIs: "first patients reported", who: "David Savage, Organon", status: "use",
   one: "Vecuronium is pancuronium with one methyl group removed.",
-  body: "Savage’s group took a single methyl group off [[drug-pancuronium|pancuronium]]. The new drug left the pulse alone and wore off sooner. The first report covered 18 patients, under the name Org NC 45. The same Scottish lab later produced [[drug-rocuronium|rocuronium]], and then the drug that undoes both.",
-  sources: ["crul", "nmb", "miller", "apsfSug"]
+  body: "[[drug-pancuronium|Pancuronium]] blocked receptors in the heart and raised the pulse. David Savage made vecuronium by changing one of its rings, and the new drug spared the heart. J. F. Crul and L. D. J. Booij reported its first use in patients in 1980. Eighteen people received it under the name Org NC 45. Their pulse and blood pressure did not change at the doses tested. Repeated doses did not build up.\n\n[[drug-sugammadex|Sugammadex]] can reverse it.",
+  works: "Vecuronium takes the place of acetylcholine at the receptors where nerve meets muscle, and the muscle does not contract.",
+  dose: "To start, 0.08 to 0.1 mg/kg by vein, which allows a breathing tube after 2.5 to 3 minutes. That lasts about 25 to 30 minutes.",
+  spec: { family: "Aminosteroid", firstPatient: "Reported in 1980 by Crul and Booij", aka: "Org NC 45" },
+  sources: ["miller", "nmb", "crul", "labSug", "labVec"]
 },
 {
   id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1981, yearIs: "released in North America", who: "Ross Terrell, Louise Speers", status: "use",
@@ -236,9 +247,12 @@ const DRUGS = [
 },
 {
   id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported", who: "John Stenlake", status: "use",
-  one: "Atracurium is a muscle relaxant that breaks down by itself at body temperature.",
-  body: "Most drugs wait for the liver or the kidneys to get rid of them. Stenlake, at the University of Strathclyde with Wellcome, built one that breaks down by itself at body temperature. Age and failing organs hardly matter to it.",
-  sources: ["nmb", "payne", "miller"]
+  one: "Atracurium is a muscle relaxant that breaks down by itself in the body.",
+  body: "John Stenlake’s group at the University of Strathclyde worked on it with Wellcome Laboratories. In 1956 the group had identified petaline, a salt that falls apart by itself in a process called Hofmann elimination. Atracurium does the same at the body’s normal acidity.\n\nR. Hughes and D. J. Chapple tested it in cats, dogs and monkeys. A report on anesthetized people followed in 1981. The block wore off quickly by itself, and [[drug-neostigmine|neostigmine]] could reverse it. [[drug-sugammadex|Sugammadex]] does not work on it, because that drug binds only steroid relaxants.",
+  works: "Atracurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
+  dose: "To start, 0.4 to 0.5 mg/kg by vein for most patients, which allows a breathing tube after 2 to 2.5 minutes. That lasts 20 to 35 minutes.",
+  spec: { family: "Benzylisoquinoline", made: "University of Strathclyde with Wellcome Laboratories" },
+  sources: ["nmb", "labAtr", "hughesAtr", "payne", "neoSug"]
 },
 {
   id: "propofol", name: "Propofol", cls: "ind", year: 1986, yearIs: "approved", who: "John (Iain) Glen", status: "use",
@@ -263,14 +277,20 @@ const DRUGS = [
 {
   id: "rocuronium", name: "Rocuronium", cls: "rel", year: 1994, yearIs: "approved", who: "Organon", status: "use",
   one: "Rocuronium is a muscle relaxant that the FDA approved on March 17, 1994.",
-  body: "The FDA approved it on March 17, 1994. A Cochrane review still gives [[drug-sux|succinylcholine]] a slight edge for getting a tube in fast, and finds no difference once enough rocuronium is used. It lasts much longer than succinylcholine. [[drug-sugammadex|Sugammadex]] can now reverse it.",
-  sources: ["dfZem", "coch", "sux"]
+  body: "Organon brought it to market as Zemuron. In 1988 William Bowman had shown that weaker steroid relaxants start to work faster. Rocuronium starts almost as quickly as [[drug-sux|succinylcholine]].\n\nA Cochrane review pooled 50 trials with 4,151 people. Succinylcholine gave better conditions for placing a breathing tube. The difference disappeared at a higher dose of rocuronium. Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.",
+  works: "Rocuronium blocks the receptors that acetylcholine would use to make a muscle contract.",
+  dose: "To place a breathing tube, 0.6 mg/kg by vein. That gives about 31 minutes of relaxation, with a range from 15 to 85. For a rapid sequence induction, 0.6 to 1.2 mg/kg.",
+  spec: { family: "Aminosteroid", approvals: "United States, March 17, 1994", maker: "Organon", route: "Intravenous", aka: "Zemuron" },
+  sources: ["dfZem", "labRoc", "nmb", "coch", "neoSug", "labSug"]
 },
 {
-  id: "remifentanil", name: "Remifentanil", cls: "opi", year: 1996, yearIs: "approved", who: "Glaxo", status: "use",
-  one: "Remifentanil is an opioid that wears off within minutes of stopping it.",
-  body: "Enzymes in the blood and tissues break it down. After ten minutes or ten hours, its level still halves in about three minutes once the pump stops. Other opioids build up in the body over time. The pain relief ends with the drug, so patients need another painkiller afterward.",
-  sources: ["remif", "dcUlt"]
+  id: "remifentanil", name: "Remifentanil", cls: "opi", year: 1996, yearIs: "approved", who: "Glaxo Wellcome", status: "use",
+  one: "Remifentanil is an opioid whose effect fades within 5 to 10 minutes of stopping it.",
+  body: "A team at Glaxo Wellcome discovered it, and the FDA approved it in 1996. Enzymes in the blood and tissues break it down. Other opioids depend on an organ to remove them. After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.\n\nThe pain relief ends as fast as the drug does, so the label calls for another painkiller before it is stopped. Trials disagree on whether it causes more nausea than [[drug-fentanyl|fentanyl]] or less. The same laboratory went on to start work on [[drug-remimazolam|remimazolam]].",
+  works: "Remifentanil switches on opioid receptors, which dulls pain and slows breathing.",
+  dose: "To start anesthesia in adults, 0.5 to 1 mcg/kg each minute by infusion, with another anesthetic. The rate is lowered once the breathing tube is in.",
+  spec: { family: "Opioid, a 4-anilidopiperidine", approvals: "United States, 1996", aka: "Ultiva" },
+  sources: ["dcUlt", "remi", "remif"]
 },
 {
   id: "ropivacaine", name: "Ropivacaine", cls: "loc", year: 1996, yearIs: "approved", who: "Bo af Ekenstam", status: "use",
@@ -287,21 +307,30 @@ const DRUGS = [
 },
 {
   id: "dexmedetomidine", name: "Dexmedetomidine", cls: "oth", year: 1999, yearIs: "approved", who: "Abbott", status: "use",
-  one: "Dexmedetomidine is a sedative from which patients can be woken to follow instructions.",
-  body: "Vets had calmed animals with its relatives for years. This is the active half of one of them, and people got it at the end of 1999. Patients look asleep, wake when spoken to, follow instructions and drift off again. It has little effect on breathing.",
-  sources: ["dex", "fdaDex"]
+  one: "Dexmedetomidine is a sedative from which patients wake easily when spoken to or touched.",
+  body: "The first drug of its type was made in the early 1960s to clear blocked noses. Vets used two others, xylazine and detomidine, to calm animals and ease their pain. Dexmedetomidine is the active half of a third, medetomidine. The FDA approved it for people at the end of 1999.\n\nIt has little effect on breathing, but it lowers the pulse and blood pressure. Patients on it need less of other drugs, among them [[drug-midazolam|midazolam]] and [[drug-isoflurane|isoflurane]].",
+  works: "Dexmedetomidine causes sedation by acting on alpha-2 receptors in the brain. Many of those receptors sit in a part of the brain stem called the locus coeruleus.",
+  dose: "For adults on a ventilator, 1 mcg/kg by vein over 10 minutes, then 0.2 to 0.7 mcg/kg an hour. For adults having a procedure, the same start, then usually 0.6 mcg/kg an hour.",
+  spec: { family: "Alpha-2 agonist, an imidazole compound", approvals: "United States, 1999", aka: "Precedex" },
+  sources: ["dex", "labDex", "fdaDex"]
 },
 {
   id: "sugammadex", name: "Sugammadex", cls: "rev", year: 2008, yearIs: "approved in Europe", who: "Anton Bom", status: "use",
   one: "Sugammadex reverses rocuronium by wrapping around the molecule.",
-  body: "A ring of sugars wraps around a [[drug-rocuronium|rocuronium]] molecule, one to one, and takes it out of play. The first batch was made in March 1999. Europe approved it in 2008. The FDA worried about allergic reactions and then about how the trials were run, turned it down three times and approved it on December 16, 2015.",
-  sources: ["apsfSug", "suzuki"]
+  body: "After [[drug-rocuronium|rocuronium]] went on sale, doctors asked whether it affected other kinds of muscle. Anton Bom, at Organon in Scotland, thought that ring-shaped sugar molecules called cyclodextrins would bind to it. The first batch of sugammadex was made in March 1999. The European Union approved it in 2008.\n\nThe FDA turned it down that year over allergic reactions, and again in 2013 and 2015 over how the follow-up studies were run. Approval came on December 16, 2015.",
+  works: "A sugammadex molecule surrounds a molecule of rocuronium or [[drug-vecuronium|vecuronium]], and the relaxant can no longer reach the muscle. It does not work on [[drug-atracurium|atracurium]] and its relatives.",
+  dose: "When the muscles have begun to recover, 2 mg/kg by vein. For a deeper block, 4 mg/kg. To reverse a large dose of rocuronium just after it was given, 16 mg/kg.",
+  spec: { family: "Modified cyclodextrin", made: "March 1999, first batch", firstPatient: "Volunteers, published in 2005", approvals: "European Union, 2008 and United States, December 16, 2015", maker: "Organon, later Merck", aka: "Bridion, Org 25969" },
+  sources: ["neoSug", "labSug", "apsfSug"]
 },
 {
-  id: "remimazolam", name: "Remimazolam", cls: "ben", year: 2020, yearIs: "approved", who: "Glaxo Wellcome, Paion", status: "use",
-  one: "Remimazolam is a short-acting sedative that the FDA approved in 2020.",
-  body: "Glaxo Wellcome started it in the late 1990s and shelved it for strategic reasons. Smaller companies carried it the rest of the way. Tissue enzymes break it down quickly, as they do [[drug-remifentanil|remifentanil]], and the antidote, flumazenil, already existed. The FDA approved it for short procedures on July 2, 2020.",
-  sources: ["remi", "dcBya"]
+  id: "remimazolam", name: "Remimazolam", cls: "ben", year: 2020, yearIs: "approved in the US", who: "Glaxo Wellcome, Paion", status: "use",
+  one: "Remimazolam is a sedative for short procedures that the FDA approved in July 2020.",
+  body: "The team at Glaxo Wellcome that discovered [[drug-remifentanil|remifentanil]] began the work in the late 1990s. They wanted a sedative with a short and predictable effect. The company shelved the project for strategic reasons. Smaller firms took it up, and the German company Paion bought one of them, CeNeS, in 2008.\n\nIt behaves like [[drug-midazolam|midazolam]], but patients recover sooner. Japan and South Korea approved it for general anesthesia.",
+  works: "Remimazolam binds to the benzodiazepine site on GABA-A receptors in the brain. Enzymes in the tissues break it down, and flumazenil can reverse it.",
+  dose: "To start sedation in most adults, 5 mg by vein over one minute. To keep it going, 2.5 mg over 15 seconds when needed. For patients with serious illness, 2.5 to 5 mg to start.",
+  spec: { family: "Ester benzodiazepine", approvals: "United States, July 2020", aka: "Byfavo, CNS 7056" },
+  sources: ["dcBya", "remi", "labBya"]
 },
 {
   id: "suzetrigine", name: "Suzetrigine", cls: "oth", year: 2025, yearIs: "approved", who: "Vertex", status: "use",

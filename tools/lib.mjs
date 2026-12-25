@@ -11,7 +11,7 @@ export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // kind: file, constant, address, words allowed (one-liner and body together), target from GOAL.md section 4, parts of the text
 export const KINDS = {
-  drug:    { file: 'drugs', list: 'DRUGS', path: 'drugs', title: 'Drugs', words: [70, 180], target: 75, parts: ['body'] },
+  drug:    { file: 'drugs', list: 'DRUGS', path: 'drugs', title: 'Drugs', words: [70, 180], target: 75, parts: ['body'], more: ['works', 'dose'] },
   person:  { file: 'people', list: 'PEOPLE', path: 'people', title: 'People', words: [70, 180], target: 60, parts: ['body'] },
   kit:     { file: 'kit', list: 'KIT', path: 'kit', title: 'Kit', words: [70, 180], target: 16, parts: ['body'] },
   case:    { file: 'cases', list: 'CASES', path: 'cases', title: 'Case files', words: [180, 350], target: 30, parts: ['happened', 'why', 'changed'] },
@@ -53,7 +53,7 @@ export const words = t => bare(t).replace(/^## .*$/gm, '').split(/\s+/).filter(w
 export const textOf = (kind, x) => [x.one, ...KINDS[kind].parts.map(p => x[p])].filter(Boolean).join('\n\n');
 
 // Every piece of an entry that needs rows in the ledger: [part, text]
-export const partsOf = (kind, x) => [['one', x.one], ...KINDS[kind].parts.map(p => [p, x[p]]), ['disagree', x.disagree], ...Object.entries(x.spec ?? {}).map(([k, v]) => ['spec.' + k, v])].filter(p => p[1]);
+export const partsOf = (kind, x) => [['one', x.one], ...KINDS[kind].parts.map(p => [p, x[p]]), ...(KINDS[kind].more ?? []).map(p => [p, x[p]]), ['disagree', x.disagree], ...Object.entries(x.spec ?? {}).map(([k, v]) => ['spec.' + k, v])].filter(p => p[1]);
 // Sentences are joined by a space, paragraphs by a blank line. Headings start with "## " and need no row.
 export const joinRows = rows => rows.map((r, i) => (i === 0 ? '' : r.para ? '\n\n' : ' ') + (r.head ? `## ${r.head}\n\n` : '') + r.text).join('');
 
@@ -80,12 +80,13 @@ export const cites = r => r.source ? [{ source: r.source, quote: r.quote, checke
 // House style. Returns what is wrong with a piece of text.
 const BANNED = ['it is worth noting', 'worth noting', 'revolutioni', 'paved the way', 'game changer', 'game-changer', 'stands as a testament', 'testament to', 'little did', 'needless to say', 'the rest is history', 'changed forever', 'changed everything', 'groundbreaking', 'pivotal', 'delve', 'tapestry', 'landscape of', 'played a crucial role', 'plays a crucial role', 'a crucial role', 'in the annals', 'unsung hero', 'ever-evolving', 'not only', 'at the end of the day', 'cutting edge', 'cutting-edge', 'citation needed', 'lesson:'];
 const DOSE = /\d[\d.,]*\s*(?:to \d[\d.,]*\s*)?(?:mg|mcg|µg|μg|ug|ml|mL|milligrams?|micrograms?|millilit(?:er|re)s?|cc|grams?|drops|units)\b|\/\s?kg\b|\bper kilogram\b/;
-export function style(t, { entry = true } = {}) {
+// Amounts are allowed in one place, the dose part of a drug, by the owner's decision of December 25, 2026.
+export function style(t, { entry = true, part = '' } = {}) {
   const s = bare(t), bad = [];
   if (/[\u2013\u2014]|--| - /.test(s)) bad.push('dash used as punctuation');
   if (entry && s.includes(';')) bad.push('semicolon');
   if (entry && /\?(?=[”’"]?(\s|$))/.test(s.replace(/[“‘"][^”’"]*[”’"]/g, ''))) bad.push('question');
-  if (DOSE.test(s)) bad.push(`looks like a dose: ${s.match(DOSE)[0]}`);
+  if (part !== 'dose' && DOSE.test(s)) bad.push(`looks like a dose: ${s.match(DOSE)[0]}`);
   for (const b of BANNED) if (s.toLowerCase().includes(b)) bad.push(`banned phrase: ${b}`);
   if (/ {2}/.test(s)) bad.push('double space');
   return bad;

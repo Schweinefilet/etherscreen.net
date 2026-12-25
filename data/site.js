@@ -16,7 +16,7 @@ const SITE_PAGES = [
 <h2>Disagreements</h2>
 <p>When good sources contradict each other the entry says so in a box of its own. When a fact could not be found, the spec sheet says “Not found”.</p>
 <h2>What is left out</h2>
-<p>There are no doses. Pages that touch on misuse, suicide or executions give history, policy and outcomes and no methods. Living people, and people who died in the last 25 years, appear only for what is on the public record.</p>
+<p>Doses are the standard ones in drug labels and published papers, and each has its source. Pages that touch on misuse, suicide or executions give history, policy and outcomes, and no methods or amounts. Living people, and people who died in the last 25 years, appear only for what is on the public record.</p>
 <h2>Checks</h2>
 <p>The review plan calls for a second reader to check a random sample against the original sources. A mismatch calls for a check of similar claims elsewhere.</p>` },
 { id: 'corrections', title: 'Corrections', desc: 'What to do about a mistake, and what has been corrected.',
@@ -27,7 +27,7 @@ const SITE_PAGES = [
 { id: 'changes', title: 'What changed', desc: 'What was added to the site and when.', html: `<p>The larger additions, newest first. They are also in <a href="/feed.xml">the feed</a>.</p>` },
 { id: 'disclaimer', title: 'Disclaimer', desc: 'This site is history and reference. It is not medical advice.',
   html: `<p>This site is history and reference. It is not medical advice, and nothing on it should be used to decide how a patient is treated, including you.</p>
-<p>It gives no doses. The pages describe what was done and why, and they leave out how to do it.</p>
+<p>The doses on the drug pages are standard published ones, for reference. Labels change and patients differ. Anyone who gives these drugs should use the current label and local guidelines.</p>
 <p>If you are about to have an operation and have a question about your anesthetic, ask the anesthesia team at your hospital. They will want to hear it before the day.</p>
 <p>If you or someone you know is thinking about suicide or struggling with drugs, help exists. In the United States, call or text 988. In other countries, <a href="https://findahelpline.com/">Find A Helpline</a> lists numbers by country.</p>` },
 { id: 'data', title: 'Open data', desc: 'The databases behind the site as JSON and CSV files.',

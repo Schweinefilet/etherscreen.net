@@ -124,7 +124,7 @@ A section may finish below its number if the backlog says why, item by item. It 
 
 ## 5. Rules that never bend
 
-1. **No doses and no medical advice.** No amounts, concentrations to give, infusion rates or instructions. A label strength may appear only where a regulator's action was about it.
+1. **No medical advice, and doses in one place only.** Changed by the owner on December 25, 2026: a drug page may give the standard dose from a label or a published paper, in its `dose` part, on a grade A source. Everywhere else: no amounts, concentrations to give, infusion rates or instructions. A label strength may appear only where a regulator's action was about it.
 2. **No claim without a source you opened.** Not a search snippet, not memory, not another page's footnote. If a tool gives you a summary of a page, ask it again for the exact sentence before you rely on it.
 3. **If sources disagree, say so.** Use the `disagree` field. Do not split the difference.
 4. **If you cannot find it, say so or leave it out.** "Not found" is an honest entry. An invented one ruins the other hundred.
@@ -229,7 +229,7 @@ Settle everything else yourself. Take the sensible default, write one line in `P
 9. **Browser.** Every page opens at 320, 768 and 1280 pixels, light and dark, with no script error, no sideways scroll and no text cut off.
 10. **Access.** An automated accessibility check finds nothing serious on any page type, and the keyboard walk through menu, search, map and footnotes passes.
 11. **Weight.** Every entry page is under 150 KB before photographs. Nothing loads from another server.
-12. **Style.** No punctuation dashes, no doses, no banned phrases, word counts in range, no two neighbors with the same opening three words.
+12. **Style.** No punctuation dashes, no doses outside the dose part of a drug, no banned phrases, word counts in range, no two neighbors with the same opening three words.
 13. **Pictures.** Every picture has a creator, date, license, source page and alt text. None is AI-generated.
 14. **People.** Every living or recently dead person named in a case has a grade A record behind the claim, or the page is held back.
 15. **Review.** The latest review in section 11 covered the whole site, sampled at least 80 claims, found no more than one wrong, and left nothing unfixed.
@@ -289,7 +289,7 @@ WORK IN ORDER, M0 to M10 as in section 8. Repair what exists before adding anyth
 
 THESE NEVER BEND:
 - No claim without a source you opened, logged with an exact quote in the evidence ledger. The leads in the backlog are unverified. If you can't find something, say so or leave it out. Never invent.
-- No doses and no medical advice. No methods, mixtures or amounts on misuse, suicide, executions or weapons.
+- No medical advice. Standard published doses only in the dose part of a drug (owner, December 25, 2026). No methods, mixtures or amounts on misuse, suicide, executions or weapons.
 - Living and recently dead people: public record only. Sensitive cases go to NEEDS-OWNER.md, not on the site.
 - Selective, not exhaustive. Never pad to reach a number. Dropping a weak lead with a reason counts as done.
 - Keep the look: dense, plain, f-16.net in spirit, with the ether screen header exactly as it is. No AI-generated images. It is not about gas machines.

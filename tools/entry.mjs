@@ -9,13 +9,13 @@
 // The form is described in tools/ENTRY-FORM.md.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { KINDS, ROWS, ROOT, load, slug, bare, words, style, sentences, joinRows, ledger, ledgerFile, linksIn, entries, partsOf } from './lib.mjs';
+import { KINDS, ROWS, ROOT, load, slug, bare, words, style, sentences, joinRows, ledger, ledgerFile, cites, linksIn, entries, partsOf } from './lib.mjs';
 import { cached, read, holds } from './read.mjs';
 
 const today = new Date().toISOString().slice(0, 10);
 const NUMBER = new Set(['year', 'born', 'died', 'left']);
 const LISTY = new Set(['teachers', 'students', 'aka', 'related', 'months']);
-const TEXTY = new Set(['one', 'body', 'happened', 'why', 'changed', 'disagree', 'text']);
+const TEXTY = new Set(['one', 'body', 'happened', 'why', 'changed', 'disagree', 'text', 'works', 'dose']);
 const isText = k => TEXTY.has(k) || k.startsWith('spec.');
 
 export function parse(src) {
@@ -77,7 +77,7 @@ export async function check(p, d, { offline = false } = {}) {
       if (!rows.length) bad.push(`${w}.${part}: empty`);
       for (const r of rows) {
         const at = `${w}.${part}: "${bare(r.text).slice(0, 60)}"`;
-        for (const s of style(r.text)) bad.push(`${at} ${s}`);
+        for (const s of style(r.text, { part })) bad.push(`${at} ${s}`);
         if (!part.startsWith('spec.') && sentences(r.text).length > 1) bad.push(`${at} holds more than one sentence. One to a line`);
         if (!part.startsWith('spec.') && !/[.!?][”’")]*$/.test(bare(r.text))) bad.push(`${at} does not end like a sentence`);
         if (/['"]/.test(bare(r.text))) bad.push(`${at} straight quotes. Use ’ “ ”`);
@@ -93,12 +93,13 @@ export async function check(p, d, { offline = false } = {}) {
           grades.add(s[2]);
           const n = c.quote.split(/\s+/).length; if (n > 25) bad.push(`${at} quote is ${n} words. 25 is the limit`);
           let page = cached(s[1]);
-          if (!page) try { if (offline) throw new Error('no answer from here'); page = await read(s[1]); } catch (e) { if (offline && /^no answer from/.test(e.message)) { c.unmatched = true; c.checked = today; continue; } bad.push(`${at} ${c.source} could not be opened: ${e.message}`); continue; }
+          if (!page) try { if (offline) throw new Error('no answer from here'); page = await read(s[1]); } catch (e) { if (offline && /^no answer from/.test(e.message)) { const was = (ledger(ROOT, it.kind, it.id) ?? []).flatMap(cites).find(o => o.source === c.source && o.quote === c.quote && !o.unmatched); if (was) c.checked = was.checked; else { c.unmatched = true; c.checked = today; } continue; } bad.push(`${at} ${c.source} could not be opened: ${e.message}`); continue; }
           if (!holds(page.text, c.quote)) bad.push(`${at} quote is not on the page (${c.source}): "${c.quote.slice(0, 90)}"`);
           c.checked = today;
         }
       }
     }
+    for (const r of it.parts.dose ?? []) if (!cites(r).some(c => keys[c.source]?.[2] === 'A')) bad.push(`${w}.dose: "${bare(r.text).slice(0, 60)}" needs a grade A source, such as a label or a primary paper`);
     if (voice > (claims + voice) / 3) bad.push(`${w}: ${voice} of ${claims + voice} sentences are marked voice`);
     if (K) {
       if (K.words[0] && !grades.has('A') && !grades.has('B') && !it.meta.excuse) bad.push(`${w}: needs a grade A or B source`);

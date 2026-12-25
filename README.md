@@ -31,7 +31,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 
 ## House rules
 
-- History and reference only. No doses, no medical advice.
+- History and reference only. No medical advice. Standard published doses are allowed in the dose part of a drug, each on a grade A source.
 - No claim without a source that was opened and quoted in the ledger. If two sources disagree, say so in `disagree`.
 - Selective, not exhaustive. It is not a catalog of gas machines.
 - Dry voice, short sentences, no dashes as punctuation, no catchphrases.

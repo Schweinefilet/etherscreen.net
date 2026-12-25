@@ -76,13 +76,13 @@ export function setup(d, { links, ledger, SITE }) {
   function entryPage(kind, x) {
     const K = KINDS[kind], ref = `${kind}-${x.id}`, L = ledger(kind, x.id) ?? [], f = notes(), rows = p => L.filter(r => r.part === p), list = d[K.list], i = list.indexOf(x), prev = list[i - 1], next = list[i + 1];
     const text = K.parts.map(p => (K.parts.length > 1 ? `<h2>${{ happened: 'What happened', why: 'Why', changed: 'What changed' }[p]}</h2>` : '') + f.prose(rows(p), x[p])).join('');
-    const one = `<div class="one">${f.prose(rows('one'), x.one)}</div>`, dis = x.disagree ? box('Where the sources disagree', f.prose(rows('disagree'), x.disagree)) : '';
+    const one = `<div class="one">${f.prose(rows('one'), x.one)}</div>`, how = ['works', 'dose'].map((p, i) => x[p] ? box(['How it works', x.status === 'gone' ? 'Dose when it was in use' : 'Standard dose'][i], f.prose(rows(p), x[p])) : '').join(''), dis = x.disagree ? box('Where the sources disagree', f.prose(rows('disagree'), x.disagree)) : '';
     const spec = kind === 'drug' ? box('Spec sheet', dl(Object.entries(SPEC).map(([k, label]) => { const r = rows('spec.' + k); return [label, x.spec?.[k] ? link(x.spec[k]) + (r.length ? f.mark([...new Set(r.flatMap(cites).map(c => c.source))]) : '') : ['mac', 'bloodGas', 'gwp'].includes(k) && x.cls !== 'vol' ? undefined : k === 'left' && x.status === 'use' || k === 'replacedBy' && x.status !== 'gone' ? undefined : k === 'origin' ? undefined : '<span class="mute">Not found</span>']; }))) : '';
     const others = kind === 'drug' ? d.DRUGS.filter(o => o.cls === x.cls && o !== x) : [], dates = eventsOf(ref), back = (into[ref] ?? []), F = facts[kind]?.(x) ?? [];
     const side = [kind === 'drug' ? syringe(x.cls, x.name, 'Date', 'Initials') : '', x.picture ? picture(x.picture) : '', F.some(r => r[1]) ? box('Data', dl(F)) : '', spec, X.side?.(kind, x) ?? '', dates.length ? box('On the timeline', dates.slice(0, 8).map(e => `<p><b>${when(e.on)}</b><br>${bare(e.text)}</p>`).join('')) : '',
       back.length ? box('What links here', `<ul class="d">${back.slice(0, 14).map(b => `<li>${a(b)}<span>${KINDS[byRef[b].kind].title}</span></li>`).join('')}</ul>${back.length > 14 ? `<p class="mute">And ${back.length - 14} more.</p>` : ''}`) : '',
       others.length ? box('Same class', `<ul class="d">${others.slice(0, 14).map(o => `<li>${a('drug-' + o.id)}<span>${o.year}</span></li>`).join('')}</ul>`) : '', kind === 'drug' || kind === 'person' ? `<p class="more"><a href="/compare/?a=${ref}">Compare with another</a></p>` : ''].join('');
-    const body = `<div class="cols"><div>${page(x.name, `<div class="body">${one}${text}</div>${X.after?.(kind, x) ?? ''}<div class="pn"><span>${prev ? `Previous: ${a(`${kind}-${prev.id}`)}` : ''}</span><span>${next ? `Next: ${a(`${kind}-${next.id}`)}` : ''}</span></div>`)}${dis}@@NOTES@@</div><div>${side}</div></div>`;
+    const body = `<div class="cols"><div>${page(x.name, `<div class="body">${one}${text}</div>${X.after?.(kind, x) ?? ''}<div class="pn"><span>${prev ? `Previous: ${a(`${kind}-${prev.id}`)}` : ''}</span><span>${next ? `Next: ${a(`${kind}-${next.id}`)}` : ''}</span></div>`)}${how}${dis}@@NOTES@@</div><div>${side}</div></div>`;
     const kindName = K.title;
     return { path: `${K.path}/${x.id}`, title: x.name, section: kindName, desc: short(x.one.length > 60 ? x.one : x.one + ' ' + x[K.parts[0]]), body: body.replace('@@NOTES@@', () => f.list() ? box('Sources', f.list(), 'srcs') : x.sources?.length ? box('Sources', `<ul class="links">${x.sources.map(k => `<li>${sourceLink(k)}</li>`).join('')}</ul>`) : ''), ld: [{ '@context': 'https://schema.org', ...(TYPES[kind]?.(x) ?? { '@type': 'Article', headline: x.name }), description: short(x.one), url: `${SITE}/${K.path}/${x.id}/` }], crumb: [K.path, kindName], active: K.path };
   }
@@ -171,7 +171,7 @@ ${NAV.map(([name, items]) => `<div class="m${items.some(i => i[1] === first) ? '
 <main id="main">
 ${p.body}
 </main>
-<footer>${NAV.map(([name, items]) => `<p><b>${name}</b> ${items.map(([t, u]) => `<a href="/${u}/">${t}</a>`).join(' | ')}</p>`).join('')}<p>History and reference only. It gives no doses and no medical advice. <a href="/disclaimer/">Read more</a></p></footer>
+<footer>${NAV.map(([name, items]) => `<p><b>${name}</b> ${items.map(([t, u]) => `<a href="/${u}/">${t}</a>`).join(' | ')}</p>`).join('')}<p>History and reference only. It is not medical advice. Check any dose against the current label. <a href="/disclaimer/">Read more</a></p></footer>
 </div>
 <script src="/js/site.js" defer></script>${(p.scripts ?? []).map(s => `<script src="/js/${s}" defer></script>`).join('')}
 </body>

@@ -50,6 +50,8 @@ Fields by section, besides `name` and `one`:
 
 Drug `spec.*` parts, each a short phrase with evidence: family, made, firstPatient, approvals, maker, who, route, replacedBy, left, aka, mac, bloodGas, gwp, origin. Leave out what no source gives. The page then says “Not found”.
 
+`works` says how a drug acts, in one to three sentences. `dose` gives the standard published dose, one sentence for each use, and is the only place where amounts may stand. Each of its sentences needs a grade A source, such as the current label or a primary paper.
+
 Use `status: unknown` when present use could not be confirmed. A single withdrawal does not establish worldwide withdrawal.
 
 For cases, write `people` as a JSON array of objects with `name` and `status` (living, recent or historic). Use `people: []` only if nobody is named. Use `notPeople` for place or institution names that the check mistakes for people.
