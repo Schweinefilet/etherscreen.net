@@ -18,5 +18,5 @@
   {"part":"spec.left","text":"Slow onset and recovery","type":"claim","source":"rscWilkinson","quote":"Anaesthetic Popular between Discontinued because","checked":"2026-12-25","also":[{"source":"rscWilkinson","quote":"Trichloroethylene 1940s – early Relatively weak; slow induction and recovery","checked":"2026-12-25"}]},
   {"part":"spec.aka","text":"Trilene","type":"claim","source":"smgTri","quote":"Trichloroethylene is known as Trilene.","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: more than 300 uses reported by Striker in 1935","type":"claim","source":"strikerTri","quote":"Clinical Experiences with the Use of Trichlorethylene in the Production of Over 300 Analgesias and Anesthesias","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"}
 ]

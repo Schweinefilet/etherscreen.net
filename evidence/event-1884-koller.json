@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"[[person-koller|Carl Koller’s]] paper on [[drug-cocaine|cocaine]] and the eye is read out in Heidelberg.","type":"claim","source":"lKoller","quote":"Experimental findings of cocaine ocular anesthesia presented at the Heidelberg Ophthalmological Society meeting.","checked":"2026-12-25","unmatched":true,"also":[{"source":"lKoller","quote":"arranged for Josef Brettauer to present his work as a preliminary communication","unmatched":true,"checked":"2026-12-25"}]}
+  {"part":"text","text":"[[person-koller|Carl Koller’s]] paper on [[drug-cocaine|cocaine]] and the eye is read out in Heidelberg.","type":"claim","source":"lKoller","quote":"Experimental findings of cocaine ocular anesthesia presented at the Heidelberg Ophthalmological Society meeting.","checked":"2026-12-25","also":[{"source":"lKoller","quote":"arranged for Josef Brettauer to present his work as a preliminary communication","checked":"2026-12-25"}]}
 ]

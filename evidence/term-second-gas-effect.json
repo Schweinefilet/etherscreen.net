@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"When [[drug-nitrous|nitrous oxide]] is given with another gas, the other gas builds up in the lungs faster.","type":"claim","source":"taheri","quote":"a gas given concurrently with a gas taken up in large volumes will have an accelerated rise in FA/FI","checked":"2026-12-25","unmatched":true},
-  {"part":"text","text":"The blood takes up so much nitrous oxide that what stays behind is more concentrated.","type":"claim","source":"secgas","quote":"the concentration of gases remaining in the alveoli is increased","checked":"2026-12-25","unmatched":true}
+  {"part":"text","text":"When [[drug-nitrous|nitrous oxide]] is given with another gas, the other gas builds up in the lungs faster.","type":"claim","source":"taheri","quote":"a gas given concurrently with a gas taken up in large volumes will have an accelerated rise in FA/FI","checked":"2026-12-25"},
+  {"part":"text","text":"The blood takes up so much nitrous oxide that what stays behind is more concentrated.","type":"claim","source":"secgas","quote":"the concentration of gases remaining in the alveoli is increased","checked":"2026-12-25"}
 ]

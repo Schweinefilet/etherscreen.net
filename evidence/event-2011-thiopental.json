@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"Hospira, the only maker in the United States, says it will stop producing [[drug-thiopental|thiopental]].","type":"claim","source":"dpi","quote":"Update on Lethal Injection as Sole U.S. Manufacturer of Key Drug Ceases Production","checked":"2026-12-25","unmatched":true,"also":[{"source":"dpi","quote":"will no longer produce an anesthetic commonly used in lethal injections around the United States.","unmatched":true,"checked":"2026-12-25"}]}
+  {"part":"text","text":"Hospira, the only maker in the United States, says it will stop producing [[drug-thiopental|thiopental]].","type":"claim","source":"dpi","quote":"Update on Lethal Injection as Sole U.S. Manufacturer of Key Drug Ceases Production","checked":"2026-12-25","also":[{"source":"dpi","quote":"will no longer produce an anesthetic commonly used in lethal injections around the United States.","checked":"2026-12-25"}]}
 ]

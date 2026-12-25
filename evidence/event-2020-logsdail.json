@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"[[case-logsdail|Glenda Logsdail]] is admitted with appendicitis.","type":"claim","source":"pfdLogsdail","quote":"admitted to Milton Keynes University Hospital on the 18th August 2020","checked":"2026-12-25","unmatched":true,"also":[{"source":"pfdLogsdail","quote":"A diagnosis of acute appendicitis was made promptly","unmatched":true,"checked":"2026-12-25"}]}
+  {"part":"text","text":"[[case-logsdail|Glenda Logsdail]] is admitted with appendicitis.","type":"claim","source":"pfdLogsdail","quote":"admitted to Milton Keynes University Hospital on the 18th August 2020","checked":"2026-12-25","also":[{"source":"pfdLogsdail","quote":"A diagnosis of acute appendicitis was made promptly","checked":"2026-12-25"}]}
 ]

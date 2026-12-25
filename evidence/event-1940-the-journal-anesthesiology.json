@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"The journal Anesthesiology begins publication.","type":"claim","source":"theroux","quote":"ANESTHESIOLOGY began publication in 1940.","checked":"2026-12-25","unmatched":true},
-  {"part":"text","text":"In 1942 it prints the report by [[person-griffith|Griffith and Johnson]] on [[drug-curare|curare]].","type":"claim","source":"theroux","quote":"The use of curare in general anesthesia","checked":"2026-12-25","unmatched":true}
+  {"part":"text","text":"The journal Anesthesiology begins publication.","type":"claim","source":"theroux","quote":"ANESTHESIOLOGY began publication in 1940.","checked":"2026-12-25"},
+  {"part":"text","text":"In 1942 it prints the report by [[person-griffith|Griffith and Johnson]] on [[drug-curare|curare]].","type":"claim","source":"theroux","quote":"The use of curare in general anesthesia","checked":"2026-12-25"}
 ]
