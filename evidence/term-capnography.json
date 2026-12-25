@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"Measuring the carbon dioxide in every breath.","type":"claim","source":"tHyde26","quote":"continuously measures exhaled CO 2","checked":"2026-12-25"},
+  {"part":"text","text":"It is the accepted proof that a breathing tube is in the windpipe, and the [[kit-capnograph|capnograph]] draws it as a curve.","type":"claim","source":"tKarthika26","quote":"Capnography is widely accepted as gold standard to confirm intubation","checked":"2026-12-25","also":[{"source":"tBentz26","quote":"Waveform capnography is set as the gold standard for confirmation of placement.","checked":"2026-12-25"}]}
+]

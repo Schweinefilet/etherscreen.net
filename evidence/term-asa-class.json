@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"A grade from the American Society of Anesthesiologists for how sick a patient is before surgery.","type":"claim","source":"tSoerensen26","quote":"is a globally used scale intended to describe preoperative health status and systemic disease burden of the patient prior to anesthesia.","checked":"2026-12-25"},
+  {"part":"text","text":"Two doctors do not always give the same patient the same grade.","type":"claim","source":"tSoerensen26","quote":"with known variation in agreement amongst assessors","checked":"2026-12-25"}
+]

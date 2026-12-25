@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"A number that says how readily an anesthetic gas dissolves in blood.","type":"claim","source":"tKumar25","quote":"is defined as the ratio of the concentration in the blood to the concentration in gas (in alveoli) that is in contact with the blood","checked":"2026-12-25"},
+  {"part":"text","text":"Gases with a low number work fast and wear off fast.","type":"claim","source":"tKumar25","quote":"Inhaled anesthetics having smaller blood–gas partition coefficient have faster onset of anesthesia and faster emergence from anesthesia","checked":"2026-12-25"},
+  {"part":"text","text":"[[drug-desflurane|Desflurane]] is at 0.42 and [[drug-nitrous|nitrous oxide]] at 0.47.","type":"claim","source":"tKumar25","quote":"The blood: gas partition coefficient of desflurane is 0.42,[ 1 ] of nitrogen is 0.013,[ 14 ] and of nitrous oxide is 0.47.","checked":"2026-12-25"}
+]

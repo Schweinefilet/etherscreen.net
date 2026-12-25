@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"Running so little fresh gas that at least half of what the patient breathes has been through the [[term-circle-system|loop]] before.","type":"claim","source":"tUpadya18","quote":"the rebreathing fraction at least amounts to 50%","checked":"2026-12-25"},
+  {"part":"text","text":"Francis Foldes described it in 1952, and it is now used to waste less gas.","type":"claim","source":"tCarter19","quote":"The concept of low-flow anaesthesia is not new, having been first described in 1952 by Foldes et al","checked":"2026-12-25","also":[{"source":"tCarter19","quote":"in attempts to become more environmentally friendly and to reduce departmental costs","checked":"2026-12-25"}]}
+]

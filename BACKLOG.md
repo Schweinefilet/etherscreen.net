@@ -267,82 +267,82 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | hard | Unequal pain treatment by race | open | |
 | hard | Prisoners and patients as subjects | open | |
 | hard | Anesthesiologists under Nazi rule | open | |
-| term | Induction | open | |
-| term | Maintenance | open | |
-| term | Preoxygenation | open | |
-| term | Intubation | open | |
-| term | Extubation | open | |
-| term | Laryngospasm | open | |
-| term | Bronchospasm | open | |
-| term | Aspiration | open | |
-| term | Airway | open | |
-| term | Difficult airway | open | |
-| term | Capnography | open | |
-| term | End-tidal carbon dioxide | open | |
-| term | Pulse oximetry | open | |
-| term | Minute ventilation | open | |
-| term | Dead space | open | |
-| term | Shunt | open | |
-| term | PEEP | open | |
-| term | Tidal volume | open | |
-| term | Blood gas partition coefficient | open | |
-| term | Vaporizer | open | |
-| term | Soda lime | open | |
-| term | Circle system | open | |
-| term | Low flow | open | |
-| term | Scavenging | open | |
-| term | Fasting | open | |
-| term | Premedication | open | |
-| term | Sedation | open | |
-| term | Monitored anesthesia care | open | |
-| term | Conscious sedation | open | |
-| term | Paralysis | open | |
-| term | Train of four | open | |
-| term | Residual block | open | |
-| term | Reversal | open | |
-| term | Adjunct | open | |
-| term | Opioid sparing | open | |
-| term | Enhanced recovery | open | |
-| term | Postoperative nausea and vomiting | open | |
-| term | Shivering | open | |
-| term | Delirium | open | |
-| term | PACU | open | |
-| term | ASA class | open | |
-| term | NPO | open | |
-| term | CRNA | open | |
-| term | Anaesthetist and anesthesiologist | open | |
-| term | Attending | open | |
-| term | Locum | open | |
-| term | Code | open | |
-| term | Crash cart | open | |
-| term | Dura | open | |
-| term | Epidural space | open | |
-| term | Blood patch | open | |
-| term | High spinal | open | |
-| term | Dermatome | open | |
-| term | Local anesthetic toxicity | open | |
-| term | Lipid rescue | open | |
-| term | Baricity | open | |
-| term | Test dose | open | |
-| term | Pressor | open | |
-| term | Titrate | open | |
-| term | Half-life | open | |
-| term | Tachyphylaxis | open | |
-| term | Boarding pass | open | |
-| term | Time-out | open | |
-| term | Sharp end | open | |
-| term | White stuff | open | |
-| term | Sux | open | |
-| term | Roc | open | |
-| term | Tube | open | |
-| term | Lines | open | |
-| term | Swan | open | |
-| term | A-line | open | |
-| term | Cardiac arrest | open | |
-| term | Awareness | open | |
-| term | Dissociation | open | |
-| term | Amnesia | open | |
-| term | Analgesia | open | |
-| term | Balanced | open | |
-| term | Twilight | open | |
-| term | Going under | open | |
+| term | Induction | written term-induction |  |
+| term | Maintenance | written term-maintenance |  |
+| term | Preoxygenation | written term-preoxygenation |  |
+| term | Intubation | written term-intubation |  |
+| term | Extubation | written term-extubation |  |
+| term | Laryngospasm | written term-laryngospasm |  |
+| term | Bronchospasm | written term-bronchospasm |  |
+| term | Aspiration | written term-aspiration |  |
+| term | Airway | dropped | The everyday word. Difficult airway and intubation carry what there is to explain. |
+| term | Difficult airway | written term-difficult-airway |  |
+| term | Capnography | written term-capnography |  |
+| term | End-tidal carbon dioxide | written term-end-tidal-carbon-dioxide |  |
+| term | Pulse oximetry | written kit-oximeter | |
+| term | Minute ventilation | written term-minute-ventilation |  |
+| term | Dead space | written term-dead-space |  |
+| term | Shunt | written term-shunt |  |
+| term | PEEP | written term-peep |  |
+| term | Tidal volume | written term-minute-ventilation |  |
+| term | Blood gas partition coefficient | written term-blood-gas-partition-coefficient |  |
+| term | Vaporizer | written term-vaporizer |  |
+| term | Soda lime | written term-soda-lime |  |
+| term | Circle system | written term-circle-system |  |
+| term | Low flow | written term-low-flow |  |
+| term | Scavenging | written term-scavenging |  |
+| term | Fasting | written term-fasting |  |
+| term | Premedication | written term-premedication |  |
+| term | Sedation | written term-sedation |  |
+| term | Monitored anesthesia care | written term-monitored-anesthesia-care |  |
+| term | Conscious sedation | written term-sedation |  |
+| term | Paralysis | dropped | Covered by train of four, residual block and the muscle relaxant pages. |
+| term | Train of four | written term-train-of-four |  |
+| term | Residual block | written term-residual-block |  |
+| term | Reversal | written term-reversal |  |
+| term | Adjunct | dropped | A plain dictionary word. No source gives it a special meaning here. |
+| term | Opioid sparing | written term-opioid-free-anesthesia |  |
+| term | Enhanced recovery | written term-enhanced-recovery |  |
+| term | Postoperative nausea and vomiting | written term-postoperative-nausea-and-vomiting |  |
+| term | Shivering | written term-shivering |  |
+| term | Delirium | written term-delirium |  |
+| term | PACU | written term-pacu |  |
+| term | ASA class | written term-asa-class |  |
+| term | NPO | written term-npo |  |
+| term | CRNA | written term-crna |  |
+| term | Anaesthetist and anesthesiologist | dropped | Belongs in the job section, which explains who is called what in which country. |
+| term | Attending | dropped | A general hospital word, not one of anesthesiology. |
+| term | Locum | written term-locum |  |
+| term | Code | written term-code |  |
+| term | Crash cart | dropped | A general hospital word, not one of anesthesiology. |
+| term | Dura | written term-dura |  |
+| term | Epidural space | written term-epidural-space |  |
+| term | Blood patch | written term-blood-patch |  |
+| term | High spinal | written term-high-spinal |  |
+| term | Dermatome | dropped | A general word of anatomy. No source with a tie to anesthesia history was found. |
+| term | Local anesthetic toxicity | written term-local-anesthetic-toxicity |  |
+| term | Lipid rescue | written term-lipid-rescue |  |
+| term | Baricity | written term-baricity |  |
+| term | Test dose | written term-test-dose |  |
+| term | Pressor | written term-pressor |  |
+| term | Titrate | dropped | A plain dictionary word, used the same way in all of medicine. |
+| term | Half-life | written term-context-sensitive-half-time |  |
+| term | Tachyphylaxis | written term-tachyphylaxis |  |
+| term | Boarding pass | dropped | No source that opens uses it for anesthesia. |
+| term | Time-out | written term-time-out |  |
+| term | Sharp end | dropped | Only found as a phrase of safety research, with no source on its use in operating rooms. |
+| term | White stuff | dropped | Slang for propofol without a source. Milk of amnesia is there and has one. |
+| term | Sux | written drug-sux | |
+| term | Roc | written drug-rocuronium | |
+| term | Tube | dropped | Covered by intubation. No source treats the word as slang. |
+| term | Lines | dropped | Covered by A-line and Swan. No source treats the word as slang. |
+| term | Swan | written term-swan |  |
+| term | A-line | written term-a-line |  |
+| term | Cardiac arrest | written term-cardiac-arrest |  |
+| term | Awareness | written term-awareness |  |
+| term | Dissociation | written term-dissociation |  |
+| term | Amnesia | dropped | Covered by awareness, twilight and milk of amnesia. |
+| term | Analgesia | dropped | A plain dictionary word for pain relief, explained where it is used. |
+| term | Balanced | dropped | Belongs to the page on balanced anesthesia among the techniques. |
+| term | Twilight | written term-twilight |  |
+| term | Going under | dropped | No source on the origin or use of the phrase was found. |

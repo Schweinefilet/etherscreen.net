@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"Placing a tube in the windpipe through the mouth or the nose.","type":"claim","source":"medTube","quote":"Endotracheal intubation is a medical procedure in which a tube is placed into the windpipe (trachea) through the mouth or nose.","checked":"2026-12-25"},
+  {"part":"text","text":"The tube can be connected to a ventilator, a machine that breathes for the patient.","type":"claim","source":"medTube","quote":"The tube can then be connected to a mechanical ventilator to assist breathing.","checked":"2026-12-25"},
+  {"part":"text","text":"[[person-magill|Ivan Magill]] and [[person-macintosh|Robert Macintosh]] each designed a [[kit-blade|laryngoscope]] for it.","type":"claim","source":"mclachlan","quote":"The improved laryngoscope for anaesthetists published by Magill in 1926","checked":"2026-12-25","also":[{"source":"lMacBlade","quote":"The new laryngoscope is designed so that when its short curved blade is in position the tip will fit into the angle","checked":"2026-12-25"}]}
+]

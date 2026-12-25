@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"Drugs that make a patient calm and drowsy without full unconsciousness.","type":"claim","source":"medAnes","quote":"Unlike full anesthesia, sedation doesn't make you completely unconscious, and recovery is faster.","checked":"2026-12-25"},
+  {"part":"text","text":"The line between moderate and deep sedation is thin, and with [[drug-propofol|propofol]] a patient can slip across it.","type":"claim","source":"tBarnawi26","quote":"the margin between moderate and deep sedation is narrow and varies considerably between patients","checked":"2026-12-25","also":[{"source":"tBarnawi26","quote":"Even if moderate sedation is intended, patients receiving propofol should receive care consistent with that required for deep sedation.","checked":"2026-12-25"}]}
+]

@@ -2742,5 +2742,500 @@
   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/977",
   "checked": "2026-12-25",
   "ok": true
+ },
+ "pcNames9034": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9034/synonyms/TXT",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "medTube": {
+  "url": "https://medlineplus.gov/ency/article/003449.htm",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "medAnes": {
+  "url": "https://medlineplus.gov/anesthesia.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "medGa": {
+  "url": "https://medlineplus.gov/ency/article/007410.htm",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "medArrest": {
+  "url": "https://medlineplus.gov/suddencardiacarrest.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "machHist": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9373687",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "chinnPages": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840793",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tMittal23": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10081039",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tMotamed23": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10223480",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tBektas22": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10390120",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tPeyton23": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10447219",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tBlum24": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10856567",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tFerreira24": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11020646",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tFaulk24": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11024486",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tLiu24": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11086910",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tCross24": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115997",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tLucas25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11795022",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tEstis25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11864063",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKumar25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12002682",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tChen25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12215358",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tWiczenbach25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12223232",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tMartinovic25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12347163",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tZhou25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410378",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tMartinOrr25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476286",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tRamkumar25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643153",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tMyatra25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tHadri25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12664715",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tOnuki26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12753190",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tGhosh26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857518",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tCipulli26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12882433",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tBabul26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12906283",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tPortela26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12937345",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tWagner26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956671",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tZhang26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13067250",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tGier26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13092491",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tPehlivan26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101250",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tShivnani26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13158825",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tTracy26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13186267",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tSoerensen26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13206816",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tRaphael26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13232847",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tMontisci26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13234966",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tGhaly26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13261321",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tSato26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13269947",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tTsui26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282146",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tXin26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13341036",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tDebas26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425916",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tMandaknalli26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436912",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tGuinot26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13460324",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tShiraishi26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531117",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKapetanakis26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537426",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKanchan26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13545503",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tGarioud26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13551259",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tYu26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552719",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tBergerEstilita26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13562248",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tSserunkuuma26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13563814",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tDeMeyer26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13568165",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tZhang26b": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570504",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tAwawdeh26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13589448",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKaraoglu26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13602573",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tUnver26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13639704",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tYurttas26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650545",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKinney26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668871",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tPaterno26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13706562",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tBarnawi26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719081",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKrupic26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719105",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tTaffache26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13726375",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tGuo26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747959",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tRuenhunsa26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749280",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tAlreyes26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13752151",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tVlasica26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761820",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tRoslin26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764179",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tLoBianco26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770769",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKarthika26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13772491",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tLee26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13777257",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tHyde26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781463",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tOstvar26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13802722",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tBentz26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815989",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tJiao26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13836738",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKerdnet26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13848045",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tNguyen26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852415",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tGohar26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853496",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tLee26b": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853738",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tMohammed26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862341",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tGuler26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869268",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tCorovic26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876453",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tRajangam26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885862",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKarami26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13890011",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tAbuamer26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896588",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tTilahun26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13897967",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKim14": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4021143",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tRadke14": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4199218",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tUpadya18": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881317",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tCarter19": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6768376",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tSibert20": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7237060",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tJoseph20": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7641068",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tBootsma22": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8894225",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tAjayan22": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9357483",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tTessarolo22": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9545388",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tLi22": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821553",
+  "checked": "2026-12-25",
+  "ok": true
  }
 }

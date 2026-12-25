@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"A drug works less well each time it is given.","type":"claim","source":"tRoslin26","quote":"Tachyphylaxis is a reduction in responsiveness after repeated or continuous drug exposure.","checked":"2026-12-25"},
+  {"part":"text","text":"[[drug-ephedrine|Ephedrine]] is known for it.","type":"claim","source":"labEphed","quote":"Data indicate that repeated administration of ephedrine can result in tachyphylaxis.","checked":"2026-12-25"}
+]

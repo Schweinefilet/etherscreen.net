@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"Feeling sick or being sick after an anesthetic, which happens to about 30 percent of patients.","type":"claim","source":"tYu26","quote":"with an incidence rate of about 30% in the general population, rising to as high as 80% in high-risk groups","checked":"2026-12-25"},
+  {"part":"text","text":"[[drug-ondansetron|Ondansetron]] and [[drug-droperidol|droperidol]] are given against it.","type":"claim","source":"labOnd","quote":"postoperatively","checked":"2026-12-25","also":[{"source":"labDrop","quote":"is indicated to reduce the incidence of nausea and vomiting associated with surgical and diagnostic procedures.","checked":"2026-12-25"}]},
+  {"part":"text","text":"Staff shorten it to PONV.","type":"claim","source":"tYu26","quote":"Postoperative nausea and vomiting (PONV)","checked":"2026-12-25"}
+]

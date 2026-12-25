@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"Poisoning by a local anesthetic such as [[drug-bupivacaine|bupivacaine]], when too much is given or it goes into a blood vessel.","type":"claim","source":"tKaraoglu26","quote":"arising from inadvertent intravascular injection, excessive dosing, or impaired drug metabolism","checked":"2026-12-25"},
+  {"part":"text","text":"It begins in the nerves and can end with a stopped heart.","type":"claim","source":"tZhang26b","quote":"with manifestations ranging from mild, non-specific neurological symptoms to severe cardiac arrest.","checked":"2026-12-25"},
+  {"part":"text","text":"The treatment is [[drug-lipid-emulsion|lipid emulsion]].","type":"claim","source":"lipid","quote":"reported the first clinical application of lipid emulsion therapy in treating LAST.","checked":"2026-12-25"}
+]

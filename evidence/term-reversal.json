@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"Giving one drug to undo another. [[drug-sugammadex|Sugammadex]] undoes [[drug-rocuronium|rocuronium]].","type":"claim","source":"labSug","quote":"reversal of neuromuscular blockade","checked":"2026-12-25"},
+  {"part":"text","text":"[[drug-naloxone|Naloxone]] does it for [[drug-morphine|opioids]], and [[drug-flumazenil|flumazenil]] for drugs like [[drug-midazolam|midazolam]].","type":"claim","source":"labNal","quote":"reversal of opioid depression","checked":"2026-12-25","also":[{"source":"labFlum","quote":"reversal of the sedative effects of benzodiazepines","checked":"2026-12-25"}]}
+]

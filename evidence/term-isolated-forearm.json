@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"A test for [[term-awareness|awareness]] that asks whether a patient who should be asleep can still follow a command.","type":"claim","source":"tBergerEstilita26","quote":"used the isolated forearm technique (IFT) to assess responsiveness to command during intended anesthesia","checked":"2026-12-25"},
+  {"part":"text","text":"Patients who do may remember nothing of it later.","type":"claim","source":"tBergerEstilita26","quote":"patients may follow commands during anesthesia, yet later report no recall of intraoperative events","checked":"2026-12-25"},
+  {"part":"text","text":"It is not in routine use anywhere.","type":"claim","source":"tBergerEstilita26","quote":"the IFT is not in routine use anywhere in the world","checked":"2026-12-25"}
+]

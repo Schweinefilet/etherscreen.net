@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"A drug given before the anesthetic, often to calm a child.","type":"claim","source":"tMandaknalli26","quote":"Premedication is a cornerstone strategy to reduce anxiety in children scheduled for surgery.","checked":"2026-12-25"},
+  {"part":"text","text":"[[drug-midazolam|Midazolam]] is one that is used, and a spray in the nose spares a child the needle.","type":"claim","source":"tGarioud26","quote":"(clonidine or midazolam)","checked":"2026-12-25","also":[{"source":"tGhaly26","quote":"offering rapid drug absorption without the need for intravenous access or oral cooperation","checked":"2026-12-25"}]}
+]

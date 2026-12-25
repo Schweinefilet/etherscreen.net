@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"The time a drug’s level in the blood takes to halve once a drip is stopped, which depends on how long the drip has run.","type":"claim","source":"tRadke14","quote":"the half-time of drugs that are redistributed depend on the duration of administration","checked":"2026-12-25"},
+  {"part":"text","text":"Hughes and colleagues coined the term in 1992.","type":"claim","source":"tRadke14","quote":"In their 1992 landmark study, Hughes et al. coined the term “context sensitive half-time”","checked":"2026-12-25"},
+  {"part":"text","text":"For [[drug-remifentanil|remifentanil]] it is about three minutes.","type":"claim","source":"tKim14","quote":"the context-sensitive half-time of bolus remifentanil is only 3.2 min","checked":"2026-12-25"}
+]

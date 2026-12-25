@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"A device that turns a liquid anesthetic such as [[drug-isoflurane|isoflurane]] into vapor and adds it to the gas a patient breathes.","type":"claim","source":"machHist","quote":"diverted part of the gas flow onto the liquid to be vaporised, in order to regulate the final concentration","checked":"2026-12-25"},
+  {"part":"text","text":"In 1952 Lucien Morris made one of copper in place of glass, because copper held its heat better.","type":"claim","source":"machHist","quote":"Morris replaced the glass container bottle, which tended to cool the anesthetic agent, with a copper container that retained the heat much better.","checked":"2026-12-25","also":[{"source":"machHist","quote":"Another major advance was achieved in 1952, when Lucien Morris introduced a new vaporizer","checked":"2026-12-25"}]}
+]
