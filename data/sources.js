@@ -168,8 +168,9 @@ const SOURCES = {
   bain: ['Western University, Bainbridge and colleagues in The Lancet, 2012', 'https://www.schulich.uwo.ca/anesthesia/articles/2012/10/04/dramatic-decline-in-anaesthetic-mortality-rates-over-past-50-years.html'],
   ja: ['Pierce, letter to JAMA, 1989', 'https://jamanetwork.com/journals/jama/fullarticle/vol/262/pg/773'],
   law: ['WFSA, Global Anesthesia Workforce Survey, 2024', 'https://resources.wfsahq.org/anesthesia-and-analgesia/the-global-anesthesia-workforce-survey-updates-and-trends-in-the-anesthesia-workforce/'],
-  bmc: ['Endara-Mina and colleagues, Global anesthesia care, 2026', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13832164'],
-  npr: ['NPR, country figures from the 2017 survey', 'https://www.npr.org/sections/goatsandsoda/2017/08/10/530885138/imagine-facing-surgery-without-an-anesthesiologist-on-hand'],
+  gaws: ['Global Anesthesia Workforce Map, table by country', 'https://www.globalanesthesiamaps.com/gaws'],
+  wfsa5: ['Davies and colleagues, What is the minimum number of specialist anaesthetists needed?, BMJ Global Health, 2018', 'https://gh.bmj.com/content/3/6/e001005.full'],
+  natearth: ['Natural Earth, country outlines', 'https://www.naturalearthdata.com/'],
   alkire: ['Alkire and colleagues, Global access to surgical care, 2015', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4820251'],
   hms: ['Harvard Medical School, Lancet Commission on Global Surgery, 2015', 'https://hms.harvard.edu/news/access-denied']
 };

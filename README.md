@@ -10,8 +10,11 @@ It is a plain static site. There is no build step and nothing to install. Open `
 - `data/` holds everything a reader reads. This is the part you edit.
   - `drugs.js`, `people.js`, `kit.js`, `events.js`, `terms.js`, `news.js`
   - `figures.js` holds the numbers in the charts
+  - `workforce.js` holds the numbers behind the world map, one line per country
+  - `world.js` holds the country outlines. It is made by `tools/make-map.mjs` and nobody edits it by hand
   - `sources.js` holds every link, each under a short key
 - `js/site.js` draws the pages, except for the text of the Access and Death rates pages, which is written there.
+- `js/map.js` runs the map on the Access page. `#access-ken` opens it on Kenya, and any other country works the same way.
 - `css/site.css` is the look. Colors are at the top.
 - `check.mjs` checks the data. Run `node check.mjs` before you commit.
 

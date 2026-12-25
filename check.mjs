@@ -3,9 +3,9 @@
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
-const files = ['sources', 'drugs', 'people', 'kit', 'events', 'terms', 'news', 'figures'];
+const files = ['sources', 'drugs', 'people', 'kit', 'events', 'terms', 'news', 'figures', 'world', 'workforce'];
 const code = files.map(f => readFileSync(new URL(`data/${f}.js`, import.meta.url), 'utf8')).join('\n');
-const d = vm.runInNewContext(code + '\n;({ SOURCES, CLASSES, STATUS, DRUGS, PEOPLE, KIT, EVENTS, TERMS, NEWS, WANTED, FIGURES })');
+const d = vm.runInNewContext(code + '\n;({ SOURCES, CLASSES, STATUS, DRUGS, PEOPLE, KIT, EVENTS, TERMS, NEWS, WANTED, FIGURES, WORLD, WORKFORCE })');
 const site = readFileSync(new URL('js/site.js', import.meta.url), 'utf8');
 const shell = readFileSync(new URL('index.html', import.meta.url), 'utf8');
 
@@ -47,8 +47,12 @@ for (const e of d.EVENTS) { const w = 'event ' + e.on; text(w, e.text); cite(w, 
 for (const t of d.TERMS) { text('term ' + t.name, t.text); cite('term ' + t.name, t.sources); }
 for (const n of d.NEWS) { text('news ' + n.title, n.text); text('news title', n.title); if (!/^https:\/\//.test(n.url)) bad('news ' + n.title, 'bad address'); if (Number.isNaN(Date.parse(n.date))) bad('news ' + n.title, 'bad date'); }
 for (let i = 1; i < d.NEWS.length; i++) if (Date.parse(d.NEWS[i].date) > Date.parse(d.NEWS[i - 1].date)) bad('news', `${d.NEWS[i].title} is out of order`);
-cite('access', d.FIGURES.accessSources); cite('deaths', d.FIGURES.deaths.sources); cite('labels', d.FIGURES.labelSources); cite('physicians', d.FIGURES.physicians.sources);
-for (const n of d.FIGURES.physicians.home) if (!d.FIGURES.physicians.rows.some(r => r[0] === n)) bad('figures', `no row for ${n}`);
+cite('access', d.FIGURES.accessSources); cite('deaths', d.FIGURES.deaths.sources); cite('labels', d.FIGURES.labelSources);
+for (const [c, w] of Object.entries(d.WORKFORCE)) {
+  if (!d.WORLD.places[c]) bad('workforce ' + c, 'not on the map');
+  for (const [k, v] of Object.entries(w)) if (!['doctors', 'rate', 'others', 'rate2016'].includes(k) || typeof v !== 'number') bad('workforce ' + c, `bad ${k}`);
+}
+for (const c of [...d.FIGURES.compare, ...d.FIGURES.compareHome]) if (d.WORKFORCE[c]?.rate === undefined) bad('figures', `no rate for ${c}`);
 for (const [k, s] of Object.entries(d.SOURCES)) { if (!used.has(k)) bad('source ' + k, 'nothing cites it'); if (!/^https?:\/\//.test(s[1])) bad('source ' + k, 'bad address'); if (/[\u2013\u2014]/.test(s[0])) bad('source ' + k, 'dash in the label'); }
 for (const m of (site + shell).matchAll(/href="#([a-z][a-z0-9-]*)"/g)) if (!ids.has(m[1])) bad('page code', `broken link #${m[1]}`);
 for (const p of pages) if (!new RegExp(`^  ${p}: \\[`, 'm').test(site)) bad('page code', `no page called ${p}`);
