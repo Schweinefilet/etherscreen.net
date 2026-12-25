@@ -31,6 +31,7 @@ try {
   for (const [f, x] of Object.entries(site.files())) out(f, typeof x === 'string' ? x : JSON.stringify(x));
   out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${map.map(p => `<url><loc>${SITE}/${p ? p + '/' : ''}</loc></url>`).join('\n')}\n</urlset>\n`);
   out('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+  out('_headers', '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n'); // read by Cloudflare, not served
   for (const file of pages) {
     if (!existsSync(join(stage, file))) throw new Error(`Missing page: ${file}`);
   }

@@ -40,7 +40,9 @@ export function setup(d, { links, ledger, SITE }) {
       return html + (open ? '</p>' : '');
     };
     const list = () => order.length ? `<ol class="notes">${order.map((k, i) => `<li id="s${i + 1}">${uses[k].map((id, j) => `<a class="back" href="#${id}" aria-label="Back to the text, place ${j + 1}">${uses[k].length > 1 ? String.fromCharCode(97 + j % 26) : '↑'}</a>`).join(' ')} ${sourceLink(k)}</li>`).join('')}</ol>` : '';
-    return { prose, mark, list };
+    // Sources of an entry whose older text has no numbered notes yet
+    const rest = keys => { const l = (keys ?? []).filter(k => !order.includes(k)); return l.length ? `<ul class="links">${l.map(k => `<li>${sourceLink(k)}</li>`).join('')}</ul>` : ''; };
+    return { prose, mark, list, rest };
   };
 
   const SPEC = { family: 'Family', made: 'First made', firstPatient: 'First patient', approvals: 'Approvals', maker: 'Maker', origin: 'Origin', who: 'WHO list', route: 'Route', replacedBy: 'Replaced by', left: 'Why it left', aka: 'Other names', mac: 'MAC', bloodGas: 'Blood gas partition', gwp: 'Warming potential' };
@@ -58,7 +60,7 @@ export function setup(d, { links, ledger, SITE }) {
   const into = {}; for (const e of all) for (const l of new Set(partsOf(e.kind, e.x).flatMap(p => linksIn(p[1])))) if (l !== e.ref) (into[l] ??= []).push(e.ref);
   const eventsOf = ref => d.EVENTS.filter(e => linksIn(e.text).includes(ref));
 
-  const ctx = { d, all, byRef, terms, href, link, a, dl, box, page, table, bars, when, esc, notes, ledger, picture, sourceLink, statusTag, classTag, syringe, SPEC, short, eventsOf, into, SITE, daily, MONTHS };
+  const ctx = { ledger, d, all, byRef, terms, href, link, a, dl, box, page, table, bars, when, esc, notes, ledger, picture, sourceLink, statusTag, classTag, syringe, SPEC, short, eventsOf, into, SITE, daily, MONTHS };
   const X = extra.setup(ctx);
 
   const facts = {
@@ -84,7 +86,7 @@ export function setup(d, { links, ledger, SITE }) {
       others.length ? box('Same class', `<ul class="d">${others.slice(0, 14).map(o => `<li>${a('drug-' + o.id)}<span>${o.year}</span></li>`).join('')}</ul>`) : '', kind === 'drug' || kind === 'person' ? `<p class="more"><a href="/compare/?a=${ref}">Compare with another</a></p>` : ''].join('');
     const body = `<div class="cols"><div>${page(x.name, `<div class="body">${one}${text}</div>${X.after?.(kind, x) ?? ''}<div class="pn"><span>${prev ? `Previous: ${a(`${kind}-${prev.id}`)}` : ''}</span><span>${next ? `Next: ${a(`${kind}-${next.id}`)}` : ''}</span></div>`)}${how}${dis}@@NOTES@@</div><div>${side}</div></div>`;
     const kindName = K.title;
-    return { path: `${K.path}/${x.id}`, title: x.name, section: kindName, desc: short(x.one.length > 60 ? x.one : x.one + ' ' + x[K.parts[0]]), body: body.replace('@@NOTES@@', () => f.list() ? box('Sources', f.list(), 'srcs') : x.sources?.length ? box('Sources', `<ul class="links">${x.sources.map(k => `<li>${sourceLink(k)}</li>`).join('')}</ul>`) : ''), ld: [{ '@context': 'https://schema.org', ...(TYPES[kind]?.(x) ?? { '@type': 'Article', headline: x.name }), description: short(x.one), url: `${SITE}/${K.path}/${x.id}/` }], crumb: [K.path, kindName], active: K.path };
+    return { path: `${K.path}/${x.id}`, title: x.name, section: kindName, desc: short(x.one.length > 60 ? x.one : x.one + ' ' + x[K.parts[0]]), body: body.replace('@@NOTES@@', () => f.list() ? box('Sources', f.list() + f.rest(x.sources), 'srcs') : x.sources?.length ? box('Sources', `<ul class="links">${x.sources.map(k => `<li>${sourceLink(k)}</li>`).join('')}</ul>`) : ''), ld: [{ '@context': 'https://schema.org', ...(TYPES[kind]?.(x) ?? { '@type': 'Article', headline: x.name }), description: short(x.one), url: `${SITE}/${K.path}/${x.id}/` }], crumb: [K.path, kindName], active: K.path };
   }
 
   const opt = l => l.map(([v, t]) => `<option value="${esc(v)}">${t}</option>`).join('');

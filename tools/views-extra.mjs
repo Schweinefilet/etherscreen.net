@@ -41,20 +41,21 @@ export function setup(c) {
 
   /* Formulary reports */
   const reports = () => {
-    const D = d.DRUGS, dec = {}, tally = f => Object.entries(D.reduce((o, x) => { for (const k of [f(x)].flat()) if (k) o[k] = (o[k] ?? 0) + 1; return o; }, {})).sort((x, y) => y[1] - x[1]);
+    const D = d.DRUGS, most = f => D.filter(f).length * 2 >= D.length, dec = {}, tally = f => Object.entries(D.reduce((o, x) => { for (const k of [f(x)].flat()) if (k) o[k] = (o[k] ?? 0) + 1; return o; }, {})).sort((x, y) => y[1] - x[1]);
     for (let y = Math.floor(Math.max(1800, Math.min(...D.map(x => x.year))) / 10) * 10; y <= 2020; y += 10) dec[y] = D.filter(x => Math.floor(x.year / 10) * 10 === y);
     const gone = D.filter(x => x.leftYear).map(x => [x, x.leftYear - x.year]).sort((x, y) => x[1] - y[1]);
     const chart = (t, note, rows, heads, body) => box(t, `<p>${note}</p>${bars(rows)}${table(heads, body)}`);
     return page('Formulary reports', `<p>Worked out from the ${D.length} drugs in <a href="/drugs/">the database</a> each time the site is built. They describe what is on this site and not every drug ever sold.</p>`)
       + chart('Drugs by decade', 'By the year each entry uses, which is the first patient where a source gives one.', Object.entries(dec).filter(([, l]) => l.length).map(([y, l]) => [y + 's', l.length]), ['Decade', 'Number', 'Drugs'], Object.entries(dec).filter(([, l]) => l.length).map(([y, l]) => [y + 's', l.length, l.map(x => a('drug-' + x.id)).join(', ')]))
       + (gone.length ? chart('How long the withdrawn ones lasted', 'Years from the start to the withdrawal, where both dates have a source.', gone.map(([x, n]) => [x.name, n]), ['Drug', 'From', 'To', 'Years', 'Why'], gone.map(([x, n]) => [a('drug-' + x.id), x.year, x.leftYear, n, bare(x.spec?.left ?? '')])) : '')
-      + (tally(x => x.origin).length ? chart('Where they came from', 'The country where each was first made or first given.', tally(x => x.origin), ['Country', 'Number', 'Drugs'], tally(x => x.origin).map(([k, n]) => [k, n, D.filter(x => [x.origin].flat().includes(k)).map(x => a('drug-' + x.id)).join(', ')])) : '')
-      + (tally(x => x.firm).length ? chart('Who made them', 'The firm or university behind the first version, where a source names it.', tally(x => x.firm).slice(0, 12), ['Maker', 'Number', 'Drugs'], tally(x => x.firm).map(([k, n]) => [k, n, D.filter(x => x.firm === k).map(x => a('drug-' + x.id)).join(', ')])) : '')
-      + box('On the WHO list', table(['Drug', 'What the list says'], D.filter(x => x.spec?.who).map(x => [a('drug-' + x.id), link(x.spec.who)])))
+      + (most(x => x.origin) ? chart('Where they came from', 'The country where each was first made or first given.', tally(x => x.origin), ['Country', 'Number', 'Drugs'], tally(x => x.origin).map(([k, n]) => [k, n, D.filter(x => [x.origin].flat().includes(k)).map(x => a('drug-' + x.id)).join(', ')])) : '')
+      + (most(x => x.firm) ? chart('Who made them', 'The firm or university behind the first version, where a source names it.', tally(x => x.firm).slice(0, 12), ['Maker', 'Number', 'Drugs'], tally(x => x.firm).map(([k, n]) => [k, n, D.filter(x => x.firm === k).map(x => a('drug-' + x.id)).join(', ')])) : '')
+      + (D.filter(x => x.spec?.who).length >= 10 ? box('On the WHO list', table(['Drug', 'What the list says'], D.filter(x => x.spec?.who).map(x => [a('drug-' + x.id), link(x.spec.who)]))) : '')
       + (D.some(x => x.shortage) ? box('In shortage', table(['Drug', 'Status', 'As of'], D.filter(x => x.shortage).map(x => [a('drug-' + x.id), x.shortage.split('|')[0], x.shortage.split('|')[1]]))) : '');
   };
 
-  /* Family trees, from the "from" field */
+  /* Family trees, from the "from" field. No page until one drug has a sourced parent. */
+  const hasTrees = d.DRUGS.some(x => x.from);
   const trees = () => {
     const D = d.DRUGS, kids = id => D.filter(x => x.from === id), node = x => `<li>${a('drug-' + x.id)} <span class="mute">${x.year}${x.status === 'gone' ? ', gone' : ''}</span>${kids(x.id).length ? `<ul>${kids(x.id).map(node).join('')}</ul>` : ''}</li>`;
     const groups = [['Inhaled agents', ['vol']], ['Muscle relaxants', ['rel', 'rev']], ['Opioids', ['opi', 'oan']], ['Local anesthetics', ['loc']], ['Induction agents and sedatives', ['ind', 'ben']]];
@@ -73,7 +74,7 @@ export function setup(c) {
   const siteText = (id, title, html, desc) => ({ path: id, title, section: 'This site', desc, active: id, body: page(title, `<div class="body">${html}</div>`) });
 
   const nav = () => [
-    ['Drugs', [['Drug database', 'drugs'], ['Family trees', 'trees'], ['Formulary reports', 'reports'], ['The graveyard', 'graveyard'], ['Label color code', 'labels']]],
+    ['Drugs', [['Drug database', 'drugs'], ...(hasTrees ? [['Family trees', 'trees']] : []), ['Formulary reports', 'reports'], ['The graveyard', 'graveyard'], ['Label color code', 'labels']]],
     ['Practice', [['Fields', 'fields', 'FIELDS'], ['Techniques', 'techniques', 'TECHNIQUES'], ['Ideas', 'ideas', 'IDEAS'], ['The job', 'job', 'JOB'], ['Kit', 'kit'], ['Waveforms', 'waveforms', 'WAVEFORMS'], ['Terms and slang', 'terms']]],
     ['History', [['People', 'people'], ['Case files', 'cases'], ['Timeline', 'timeline'], ['Documents', 'documents', 'DOCUMENTS'], ['Places', 'places', 'PLACES'], ['Hard history', 'hard-history', 'HARD'], ['Culture', 'culture', 'CULTURE'], ['Myths', 'myths', 'MYTHS']]],
     ['World', [['Access map', 'access'], ['Countries', 'countries'], ['Death rates', 'mortality'], ['News', 'news']]],
@@ -102,11 +103,11 @@ export function setup(c) {
       else out.push({ path: `countries/${p.id}`, title: p.name, section: 'Countries', desc: `Anesthesia in ${p.name}: ${p.value} doctors for every 100,000 people, and how that compares.`, active: 'countries', crumb: ['countries', 'Countries'], body: `<div class="cols"><div>${page(p.name, dl(countryFacts(p)))}${simpleSources([...new Set(['gaws', p.from && p.fromSource, p.rate2016 !== undefined && d.SOURCES.gaws16 ? 'gaws16' : null, p.second?.source].filter(k => d.SOURCES[k]))])}</div><div>${b.side}</div></div>` });
     }
     out.push({ path: 'news', title: 'News', section: 'World', desc: 'Dated news about anesthesia. Items older than a year move to the archive.', active: 'news', body: page('News', newsList(fresh) || '<p>Nothing in the last year.</p>') + (news.length > fresh.length ? box('Archive, older than a year', newsList(news.filter(n => !fresh.includes(n)))) : '') });
-    out.push({ path: 'reports', title: 'Formulary reports', section: 'Drugs', desc: 'Drugs by decade, how long the withdrawn ones lasted, where they came from and what the WHO lists.', active: 'reports', body: reports() });
-    out.push({ path: 'trees', title: 'Family trees', section: 'Drugs', desc: 'Which anesthetic drug came from which.', active: 'trees', body: trees() });
+    out.push({ path: 'reports', title: 'Formulary reports', section: 'Drugs', desc: 'Drugs by decade and other counts, worked out from the database.', active: 'reports', body: reports() });
+    if (hasTrees) out.push({ path: 'trees', title: 'Family trees', section: 'Drugs', desc: 'Which anesthetic drug came from which.', active: 'trees', body: trees() });
     out.push({ path: 'compare', title: 'Compare', section: 'This site', desc: 'Two drugs, two people or two countries side by side.', active: 'compare', scripts: ['compare.js'], body: page('Compare', '<div class="f"><select id="ca" aria-label="First"></select><select id="cb" aria-label="Second"></select></div><div id="co"><noscript><p>This page needs JavaScript. The same facts are on each entry.</p></noscript></div>') });
     if (d.WAVEFORMS.length) out.push({ path: 'waveforms', title: 'Waveforms', section: 'Practice', desc: 'What the traces on the monitor look like and what they mean.', active: 'waveforms', body: waves() });
-    for (const s of d.SITE_PAGES ?? []) out.push(siteText(s.id, s.title, s.html.replace(/\{(\w+)\}/g, (_, k) => ({ entries: all.filter(e => e.kind !== 'page').length, sources: Object.keys(d.SOURCES).length })[k] ?? '') + (s.id === 'changes' ? (d.CHANGES ?? []).map(x => `<p><b>${when(x.on)}</b><br>${link(x.text)}</p>`).join('') : ''), s.desc));
+    for (const s of d.SITE_PAGES ?? []) out.push(siteText(s.id, s.title, s.html.replace(/\{(\w+)\}/g, (_, k) => ({ entries: all.filter(e => e.kind !== 'page').length, sources: Object.keys(d.SOURCES).length, noted: all.filter(e => e.kind !== 'page' && c.ledger(e.kind, e.x.id)).length, drugs: d.DRUGS.length, dosed: d.DRUGS.filter(x => x.dose).length })[k] ?? '') + (s.id === 'changes' ? (d.CHANGES ?? []).map(x => `<p><b>${when(x.on)}</b><br>${link(x.text)}</p>`).join('') : ''), s.desc));
     return out;
   };
 
@@ -119,7 +120,7 @@ export function setup(c) {
       ...all.filter(e => e.kind !== 'page').map(({ kind, x, ref }) => [c.href(ref), x.name, KINDS[kind].title, bare(x.one), keys([x.spec?.aka, x.who, x.year, x.country, x.where, x.life].filter(Boolean).join(' ')), keys(partsOf(kind, x).map(p => p[1]).join(' '))]),
       ...d.TERMS.map(t => [`/terms/#${t.id}`, t.name, 'Terms', short(t.text, 120), '', keys(t.text)]),
       ...known.filter(p => !written[p.id]).map(p => [`/countries/${p.id}/`, p.name, 'Countries', `${p.value} doctors per 100,000 people`, '', '']),
-      ...d.PAGES_TEXT.map(x => [`/${x.id}/`, x.name, 'Pages', bare(x.one), '', keys(x.body)]), ...[['trees', 'Family trees'], ['reports', 'Formulary reports'], ['graveyard', 'The graveyard'], ['timeline', 'Timeline'], ['waveforms', 'Waveforms'], ['about', 'About'], ['corrections', 'Corrections'], ['data', 'Open data'], ['compare', 'Compare']].map(([p, n]) => [`/${p}/`, n, 'Pages', '', '', '']),
+      ...d.PAGES_TEXT.map(x => [`/${x.id}/`, x.name, 'Pages', bare(x.one), '', keys(x.body)]), ...[...(hasTrees ? [['trees', 'Family trees']] : []), ['reports', 'Formulary reports'], ['graveyard', 'The graveyard'], ['timeline', 'Timeline'], ['waveforms', 'Waveforms'], ['about', 'About'], ['corrections', 'Corrections'], ['data', 'Open data'], ['compare', 'Compare']].map(([p, n]) => [`/${p}/`, n, 'Pages', '', '', '']),
       ...d.EVENTS.map(e => ['/timeline/', when(e.on), 'Timeline', bare(e.text), '', keys(e.text)])
     ];
     f['js/previews.json'] = Object.fromEntries([...all.filter(e => e.kind !== 'page').map(({ x, ref }) => [ref, bare(x.one)]), ...d.TERMS.map(t => ['term-' + t.id, short(t.text, 180)])]);

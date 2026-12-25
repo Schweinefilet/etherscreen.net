@@ -11,10 +11,10 @@ for (const { ref, x } of all) { if (ids.has(ref)) bad(ref, 'used twice'); ids.ad
 for (const k of Object.keys(ROWS)) { const seen = new Set(); for (const x of d[ROWS[k].list]) { if (!x.id) bad(`${k} ${x.name ?? x.on ?? x.title}`, 'no id'); if (seen.has(x.id)) bad(`${k}-${x.id}`, 'used twice'); seen.add(x.id); } }
 for (const t of d.TERMS) ids.add('term-' + t.id);
 
-const text = (where, t, entry = true) => {
+const text = (where, t, entry = true, part = '') => {
   if (typeof t !== 'string' || !t.trim()) return bad(where, 'empty text');
   for (const m of t.matchAll(/\[\[([^|\]]*)\|?([^\]]*)\]\]/g)) if (!ids.has(m[1]) || !m[2]) bad(where, `broken link ${m[0]}`);
-  for (const s of style(t, { entry })) bad(where, s);
+  for (const s of style(t, { entry, part })) bad(where, s);
 };
 const cite = (where, keys) => {
   if (!Array.isArray(keys) || !keys.length) return bad(where, 'no sources');
@@ -25,7 +25,7 @@ const cite = (where, keys) => {
 const NEEDS = { drug: ['cls', 'who', 'status', 'yearIs'], person: ['life', 'country'], kit: ['yearIs', 'who'], case: ['where'], tech: ['who'], idea: ['who'], place: ['where'], doc: ['who'], culture: ['type'] };
 const YEARS = { drug: 'year', kit: 'year', case: 'year', person: 'born', doc: 'year' };
 for (const { kind, x, ref } of all) {
-  text(ref + '.name', x.name); for (const [part, t] of partsOf(kind, x)) text(`${ref}.${part}`, t);
+  text(ref + '.name', x.name); for (const [part, t] of partsOf(kind, x)) text(`${ref}.${part}`, t, true, part);
   for (const p of ['one', ...KINDS[kind].parts]) if (!x[p]) bad(ref, `no ${p}`);
   for (const k of NEEDS[kind] ?? []) if (!x[k]) bad(ref, `no ${k}`);
   if (YEARS[kind] && !Number.isInteger(x[YEARS[kind]])) bad(ref, `${YEARS[kind]} is not a number`);

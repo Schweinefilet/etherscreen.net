@@ -15,8 +15,8 @@ const KIT = [
 {
   id: "blade", name: "The Macintosh blade", year: 1943, yearIs: "introduced", who: "Robert Macintosh",
   one: "The Macintosh blade is a curved laryngoscope blade introduced in 1943.",
-  body: "[[person-macintosh|Macintosh]] was setting up a tonsillectomy with a gag that was a size too big when the vocal cords came into plain view. He had not been trying for that. He and his technician, Richard Salt, copied the shape into a curved blade that sits in front of the epiglottis and lifts it from above.",
-  sources: ["wlmMac", "rcoaMac", "rcsMac"]
+  body: "[[person-macintosh|Robert Macintosh]] found the idea during a morning of tonsil operations. He opened a patient’s mouth with a gag and saw the vocal cords in full view. Before the morning was over, his technician Richard Salt had soldered a blade from the gag to a laryngoscope handle.\n\nA straight blade passes beyond the epiglottis and lifts it. The tip of the Macintosh blade stops short, in the angle between the tongue and the epiglottis. Macintosh said that the curve was not the important part. He took no royalties. [[person-magill|Ivan Magill]] had designed a laryngoscope of his own in 1926.",
+  sources: ["lMacBlade", "rcsMac", "mclachlan"]
 },
 {
   id: "capnograph", name: "The capnograph", year: 1943, yearIs: "principle patented", who: "Karl Luft, James Elam and others",
@@ -27,13 +27,14 @@ const KIT = [
 {
   id: "oximeter", name: "The pulse oximeter", year: 1974, yearIs: "principle published", who: "Takuo Aoyagi",
   one: "The pulse oximeter reads the oxygen in arterial blood by shining light through tissue.",
-  body: "[[person-aoyagi|Takuo Aoyagi]] found the principle in Japan. In 1983 Nellcor put it in a box that beeped, and made the pitch follow the oxygen, so nobody had to look. One estimate had about 77,700 operating rooms worldwide doing without.",
-  sources: ["aoyagi", "wlmOxi", "lifebox"]
+  body: "[[person-aoyagi|Takuo Aoyagi]] was trying to measure how much blood the heart pumps, with a dye and a light on the ear. The pulse spoiled his readings, and that led him to the principle in 1974. The American company Nellcor began to sell its N-100 in 1983. Its tone changed as the oxygen fell.\n\nIn 1989 the American Society of Anesthesiologists made it a requirement for every anesthetic. One estimate cited in 2014 had about 77,700 operating rooms worldwide without one. The [[access|access map]] shows how unevenly anesthesia staff are spread.",
+  sources: ["aoyagi", "lifebox"]
 },
 {
-  id: "lma", name: "The laryngeal mask", year: 1981, yearIs: "first patient", who: "Archie Brain",
+  id: "lma", name: "The laryngeal mask", year: 1981, yearIs: "first prototype", who: "Archie Brain",
   one: "The laryngeal mask is an inflatable mask that sits over the voice box.",
-  body: "[[person-brain|Archie Brain]] made a small inflatable mask that sits over the voice box. The first paper came in 1983, and hundreds of prototypes went into it. It went on sale in Britain in 1988 and reached the United States in 1992.",
-  sources: ["wlmLma", "lBrain"]
+  body: "[[person-brain|Archie Brain]] made the first one at home in London in 1981. He had noticed that the space around the voice box was about the size and shape of a dentist’s nose mask. He made the early versions himself. A first study, of women having laparoscopy, came out in 1983.\n\nFactories began to make it in a range of sizes in 1987, and it went on sale in Britain in 1988. The Association of Anaesthetists says it has been used more than 350 million times. It could not be placed in [[case-bromiley|Elaine Bromiley]] in 2005.",
+  disagree: "Brain says he first tried it in Folkestone. Life in the Fast Lane places the first use at the William Harvey Hospital in Ashford.",
+  sources: ["brainOral", "lBrain", "brainNews", "harmerFull"]
 }
 ];

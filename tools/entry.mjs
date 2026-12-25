@@ -68,7 +68,7 @@ export async function check(p, d, { offline = false } = {}) {
     if (byUrl[s.url]) rename[s.key] = byUrl[s.url];
     else { let k = s.key, i = 2; while (keys[k]) k = s.key + i++; rename[s.key] = k; keys[k] = [s.label, s.url, s.grade]; byUrl[s.url] = k; }
   }
-  const known = new Set([...entries(d).map(e => e.ref), ...d.TERMS.map(t => 'term-' + (t.id ?? slug(t.name))), ...p.items.map(i => `${i.kind}-${i.id}`)]);
+  const known = new Set([...entries(d).map(e => e.ref), ...d.TERMS.map(t => 'term-' + (t.id ?? slug(t.name))), ...p.items.map(i => `${i.kind}-${i.id}`), 'slang', 'mortality', 'access', 'drugs']); // the last four are pages
   for (const it of p.items) {
     const w = `${it.kind}-${it.id}`, K = KINDS[it.kind];
     if (it.id !== slug(it.id)) bad.push(`${w}: use plain small letters and hyphens in the id`);

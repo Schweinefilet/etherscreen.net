@@ -3,14 +3,15 @@ const SITE_PAGES = [
 { id: 'about', title: 'About', desc: 'What this site is and how it is put together.',
   html: `<p>etherscreen.net is a reference site about anesthesiology: the drugs, the people, the techniques, the cases that changed the work, and who still goes without it. It is named after <a href="/kit/screen/">the drape at the head of the operating table</a>.</p>
 <p>It has {entries} entries and {sources} sources. It is selective. A subject gets an entry when it changed how patients are cared for, or explains something that did.</p>
-<p>Claude and Codex have helped research and write the entries. Source checks are in progress. Entries with numbered notes have a private record of the passages behind them. No anesthesiologist has reviewed the site yet.</p>
+<p>Claude and Codex have helped research and write the entries. {noted} of the {entries} entries have numbered notes, and a record is kept of the passage behind each note. The rest carry older text with a plain list of sources, and are being checked one by one. No anesthesiologist has reviewed the site yet.</p>
+<p>{dosed} of the {drugs} drug pages give a standard dose so far.</p>
 <p>Code draws the maps and charts.</p>
 <p>The site sets no cookies, runs no analytics and loads nothing from other servers.</p>
 <p>See <a href="/method/">how entries are made</a>, <a href="/corrections/">corrections</a> and the <a href="/disclaimer/">disclaimer</a>.</p>` },
 { id: 'method', title: 'How entries are made', desc: 'How a sentence gets on the site, how sources are graded and what is left out.',
   html: `<h2>Sentences and sources</h2>
 <p>The small numbers in the text lead to the source of the sentences before them. The arrow or letter in the source list leads back.</p>
-<p>Behind each number is a ledger with one row for each sentence. A row holds the sentence, the source, the exact words in the source that back it, and the date it was read. Older entries with an unnumbered source list still await this check.</p>
+<p>Behind each number is a ledger with one row for each sentence. A row holds the sentence, the source, the exact words in the source that back it, and the date it was read. Older entries with an unnumbered source list have not been through this check yet.</p>
 <h2>Grades</h2>
 <p>A is a primary paper, a court, a coroner, a regulator or an archive. B is a scholarly history, a review, a museum or a professional society. C is journalism. D is an encyclopedia, a blog or a forum. An entry needs at least one A or B. The <a href="/sources/">list of sources</a> is sorted this way.</p>
 <h2>Disagreements</h2>
@@ -20,7 +21,7 @@ const SITE_PAGES = [
 <h2>Checks</h2>
 <p>The review plan calls for a second reader to check a random sample against the original sources. A mismatch calls for a check of similar claims elsewhere.</p>` },
 { id: 'corrections', title: 'Corrections', desc: 'What to do about a mistake, and what has been corrected.',
-  html: `<p>If something here is wrong, the most useful correction names the page, the sentence and a source that says otherwise. A contact address will be added here when the site opens to the public.</p>
+  html: `<p>If something here is wrong, the most useful correction names the page, the sentence and a source that says otherwise. There is no contact address yet.</p>
 <p>A correction that holds up changes the entry and its ledger, and is listed on this page with the date. If two good sources differ, the entry will show both.</p>
 <h2>Corrected so far</h2>
 <p><b>December 2026.</b> The map figures for Japan and Tanzania now come from national records, because the survey figures did not match them. The dates for the <a href="/kit/screen/">ether screen</a> were moved back by ten years when older descriptions turned up.</p>` },
@@ -37,5 +38,5 @@ const SITE_PAGES = [
 <p>The license for the words and the data has not been set yet.</p>` }
 ];
 const CHANGES = [
-  { on: '2026-12-25', text: 'Drugs, people, kit and case files got individual pages. The first numbered notes appeared on the ether screen page.' }
+  { on: '2026-12-25', text: 'Drugs, people, kit and case files got individual pages. The first numbered notes appeared on the ether screen page. Many entries were rewritten from their sources, and the first standard doses were added.' }
 ];

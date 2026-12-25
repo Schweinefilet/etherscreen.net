@@ -10,10 +10,10 @@ const PEOPLE = [
   sources: ["izuo", "hektHanaoka", "wlm"]
 },
 {
-  id: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, country: "United States",
-  one: "Crawford Long gave ether for surgery in 1842 and published it in 1849.",
-  body: "He had seen guests at [[drug-ether|ether]] parties bruise themselves and feel nothing. On March 30, 1842, in Jefferson, Georgia, he gave it to James Venable and cut a growth off his neck. He published in 1849, three years after [[person-morton|Morton]] had become famous, and explained that he had wanted more cases first.",
-  sources: ["wlm", "asa", "siLong"]
+  id: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
+  one: "Crawford Long gave ether for surgery in 1842 and published his account in 1849.",
+  body: "He was born in Danielsville, Georgia, and studied medicine in Lexington, Kentucky. In 1841 he took over a country practice in Jefferson, Georgia. He and his friend James Venable had both sniffed [[drug-ether|ether]] for fun at parties. On March 30, 1842, he removed a tumor from Venable’s neck while Venable was under ether.\n\n[[person-morton|William Morton]] gave his public demonstration in Boston four years later. Long waited seven years to publish. He died on June 16, 1878, shortly after he had helped to deliver a baby.",
+  sources: ["siLong", "georgiaLong", "changEther"]
 },
 {
   id: "wells", name: "Horace Wells", life: "1815 to 1848", born: 1815, country: "United States",
@@ -23,11 +23,11 @@ const PEOPLE = [
   disagree: "The Smithsonian ends the partnership with Morton in the fall of 1843. The Linda Hall Library says 1844."
 },
 {
-  id: "morton", name: "William T. G. Morton", life: "1819 to 1868", born: 1819, country: "United States",
+  id: "morton", name: "William T. G. Morton", life: "1819 to 1868 or 1869", born: 1819, died: 1869, country: "United States", base: "US",
   one: "William Morton gave ether in public at Massachusetts General Hospital on October 16, 1846.",
-  body: "He was a dentist, and his patient was Edward Gilbert Abbott. October 16 is still World Anaesthesia Day. He then patented it with the chemist Charles Jackson under the name [[slang|Letheon]] and tried to hide what was in it. Friends in Congress brought two bills to pay him $200,000, and neither passed.",
-  sources: ["wlm", "asa", "siMorton"],
-  disagree: "The Wood Library-Museum puts his death in 1868. The Smithsonian’s guide to his papers says July 1869."
+  body: "He was born in Charlton, Massachusetts, on August 9, 1819. His partnership with the dentist [[person-wells|Horace Wells]] lost money and ended. In March 1844 he began to study medicine with the chemist Charles Jackson. The surgeon John Collins Warren invited him to show his discovery at the hospital.\n\nA patent followed on November 12, 1846, with the drug called [[slang|Letheon]]. He and Jackson did not say that the drug was [[drug-ether|ether]], but that soon came out. Two bills in Congress would have paid $200,000 for the discovery, and neither passed.",
+  disagree: "The Smithsonian’s guide to his papers dates his death to July 15, 1869. The Science Museum in London gives 1868.",
+  sources: ["changEther", "siMorton", "smgMorton"]
 },
 {
   id: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, country: "Scotland",
@@ -36,16 +36,16 @@ const PEOPLE = [
   sources: ["asa", "embSimpson", "dalrymple"]
 },
 {
-  id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, country: "England",
-  one: "John Snow gave anesthetics for a living and traced a cholera outbreak to a London water pump.",
-  body: "He built an ether inhaler in 1847 with a water bath to control the vapor, and gave [[drug-chloroform|chloroform]] to Queen Victoria for two births, on April 7, 1853, and April 14, 1857.",
-  sources: ["wlm", "asa", "lSnow"]
+  id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
+  one: "John Snow gave anesthetics for a living and traced how cholera spreads.",
+  body: "Snow came from York and was apprenticed to a surgeon and apothecary in Newcastle. After he saw [[drug-ether|ether]] demonstrated in London, he designed an inhaler that controlled how much the patient breathed. His book on ether came out in 1847. On April 7, 1853, he gave [[drug-chloroform|chloroform]] to Queen Victoria during the birth of Prince Leopold.\n\nDuring a cholera outbreak, a London parish took the handle off the Broad Street water pump after he presented his findings. He recorded more than 5,000 anesthetics in 12 years. He died of a stroke in June 1858, at 45.",
+  sources: ["ramsaySnow", "asa", "hektSnow"]
 },
 {
-  id: "magaw", name: "Alice Magaw", life: "1860 to 1928", born: 1860, country: "United States",
+  id: "magaw", name: "Alice Magaw", life: "1860 to 1928", born: 1860, died: 1928, country: "United States", base: "US",
   one: "Alice Magaw was a nurse who gave the anesthetics for the Mayo brothers.",
-  body: "She was a nurse, and she gave the anesthetics for the Mayo brothers. She published her cases between 1899 and 1906, and the last count was 14,000 without a death from the anesthetic. Her method was [[drug-ether|ether]], one drop at a time, on an open mask. Charles Mayo called her the Mother of Anesthesia.",
-  sources: ["mayoMagaw"]
+  body: "She trained as a nurse at the Chicago Women’s Hospital and graduated in 1889. From 1893 to 1900 she was the only anesthetist for Charles and William Mayo in Rochester, Minnesota. Her method was [[drug-ether|ether]], dripped onto an open mask. She described it in five papers between 1899 and 1906.\n\nThe Mayo Clinic credits her with 14,000 anesthetics and no death from any of them. Charles Mayo called her the Mother of Anesthesia. In 1899 [[person-herb|Isabella Herb]] became the first physician to give anesthetics at the clinic. In 1908 Magaw married George Kessel, a surgeon in Cresco, Iowa.",
+  sources: ["mayoMagaw", "strickland"]
 },
 {
   id: "koller", name: "Carl Koller", life: "1857 to 1944", born: 1857, country: "Austria, then United States",
@@ -66,10 +66,10 @@ const PEOPLE = [
   sources: ["strickland", "wlmHerb", "wlm"]
 },
 {
-  id: "waters", name: "Ralph Waters", life: "1883 to 1979", born: 1883, country: "United States",
-  one: "Ralph Waters built the first academic department of anesthesiology, at Wisconsin.",
-  body: "He arrived at Wisconsin in 1927 and built the first academic anesthesiology department. He brought in [[drug-cyclopropane|cyclopropane]] and was there at the start of [[drug-thiopental|thiopental]]. His trainees called themselves the [[slang|Aqualumni]]. [[person-apgar|Virginia Apgar]], Torsten Gordh and Emery Rovenstine were all among them, and many of them went on to start departments elsewhere.",
-  sources: ["wlmTree", "asa", "wlm"]
+  id: "waters", name: "Ralph Waters", life: "1883 to 1979", born: 1883, died: 1979, country: "United States", base: "US",
+  one: "Ralph Waters set up a separate department of anesthesiology at the University of Wisconsin in 1927.",
+  body: "His training program in Madison took three years. [[person-apgar|Virginia Apgar]] was one of his trainees. Torsten Gordh was another, and went on to run the first trials of [[drug-lidocaine|lidocaine]] in Stockholm. At least 27 of the department’s former trainees became heads of departments themselves.\n\nWaters gave [[drug-cyclopropane|cyclopropane]] to his first patient in August 1930. On March 8, 1934, he used [[drug-thiopental|thiopental]] to start an anesthetic. In 1947 he tried to bring back [[drug-chloroform|chloroform]] and failed.",
+  sources: ["mcgoldrick", "lakar", "gavrusCyclo", "asa", "wawersik"]
 },
 {
   id: "guedel", name: "Arthur Guedel", life: "1883 to 1956", born: 1883, country: "United States",
@@ -78,10 +78,10 @@ const PEOPLE = [
   sources: ["ucsfGuedel", "wlmGuedel", "lGuedel", "wlm"]
 },
 {
-  id: "magill", name: "Ivan Magill", life: "1888 to 1986", born: 1888, country: "Northern Ireland, then England",
-  one: "Ivan Magill developed tracheal tubes for facial surgery after the First World War.",
-  body: "After the First World War he and Stanley Rowbotham worked at Sidcup, where Harold Gillies was rebuilding soldiers’ faces. A mask would have covered the area being operated on, so they worked out how to put a tube in the windpipe instead. He designed much of the equipment. He gave his last anesthetic at 84.",
-  sources: ["rcoaMagill"]
+  id: "magill", name: "Ivan Magill", life: "1888 to 1986", born: 1888, died: 1986, country: "Northern Ireland, then England", base: "GB",
+  one: "Ivan Magill developed breathing tubes for facial surgery after the First World War.",
+  body: "He was born in Larne, in County Antrim, and graduated in Belfast in 1913. In 1919 he joined a hospital for facial and jaw injuries at Sidcup, in Kent. The drugs they had were [[drug-chloroform|chloroform]], [[drug-ether|ether]], ethyl chloride and nitrous oxide. The surgeon Harold Gillies asked him to find a way to get the anesthetic gas out of the patient’s airway. Magill chose rubber tubes, because rubber did not injure the throat.\n\nHe designed forceps for guiding the tubes in 1920 and a laryngoscope in 1926. His breathing circuit was on every British anesthetic machine for more than 50 years. For chest surgery he came to prefer [[drug-cyclopropane|cyclopropane]], and called it a godsend. He was knighted in 1960. He gave his last anesthetic at 84.",
+  sources: ["mclachlan"]
 },
 {
   id: "griffith", name: "Harold Griffith and Enid Johnson", life: "Griffith 1894 to 1985, Johnson 1909 to 2001", born: 1894, country: "Canada",
@@ -97,10 +97,11 @@ const PEOPLE = [
   disagree: "He died in August 1989. The surgeons’ college says the 23rd and the anaesthetists’ college says the 28th."
 },
 {
-  id: "apgar", name: "Virginia Apgar", life: "1909 to 1974", born: 1909, country: "United States",
+  id: "apgar", name: "Virginia Apgar", life: "1909 to 1974", born: 1909, died: 1974, country: "United States", base: "US",
+  teachers: ["waters"],
   one: "Virginia Apgar was the anesthesiologist who devised the newborn score that carries her name.",
-  body: "In 1949 she became the first woman named full professor at Columbia’s medical school. She presented her newborn score in 1952 and published it in 1953: heart rate, breathing, tone, reflexes and color, zero to two each.",
-  sources: ["apg", "apc", "asa"]
+  body: "She wanted to be a surgeon, but the chair of surgery at Columbia, Alan Whipple, discouraged her. She trained in anesthesia at the University of Wisconsin, under [[person-waters|Ralph Waters]], and at Bellevue Hospital. Waters was then introducing [[drug-cyclopropane|cyclopropane]]. In 1938 she returned to Columbia to run its new division of anesthesia. In 1949 she became the first woman to be a full professor at its medical school.\n\nShe presented her score for newborns in 1952. It gives zero, one or two points each for heart rate, breathing, muscle tone, reflexes and color. From 1959 she directed research on birth defects at the March of Dimes. She died in August 1974.",
+  sources: ["apc", "apg", "mcgoldrick", "gavrusCyclo"]
 },
 {
   id: "smith", name: "Scott Smith", life: "Dates wanted", born: 1911, country: "United States",
@@ -115,28 +116,28 @@ const PEOPLE = [
   sources: ["ibs", "cph", "asa"]
 },
 {
-  id: "janssen", name: "Paul Janssen", life: "1926 to 2003", born: 1926, country: "Belgium",
+  id: "janssen", name: "Paul Janssen", life: "1926 to 2003", born: 1926, died: 2003, country: "Belgium", base: "BE",
   one: "Paul Janssen founded the company that made fentanyl and etomidate.",
-  body: "His father imported medicines. He wanted to discover them, so he set up a research company, and in 1960 it made [[drug-fentanyl|fentanyl]]. It is still used in operating rooms. His company also gave the specialty [[drug-etomidate|etomidate]].",
-  sources: ["hektJanssen", "comer", "etom"]
+  body: "He qualified as a doctor at Ghent in 1951. His father, also a doctor, imported and sold medicines. In 1960 Paul Janssen made [[drug-fentanyl|fentanyl]]. He expected a stronger and more selective drug to be safer than [[drug-morphine|morphine]]. His company’s other drugs for anesthesia include droperidol and [[drug-etomidate|etomidate]].\n\nThe American anesthesiologist Robert Dripps opposed approval of fentanyl, because it was strong and could be abused. In 1968 the FDA approved it as half of a mixture with droperidol, called Innovar. Janssen’s company developed more than 80 drugs.",
+  sources: ["hektJanssen", "etom", "comer"]
 },
 {
-  id: "harrison", name: "Gaisford Harrison", life: "1926 to 2003", born: 1926, country: "South Africa",
-  one: "Gaisford Harrison found in pigs that dantrolene treats malignant hyperthermia.",
-  body: "At the University of Cape Town he kept pigs that got [[slang|malignant hyperthermia]] under anesthesia, much as unlucky humans do. In 1975 he reported that [[drug-dantrolene|dantrolene]] treated them. It has been the treatment ever since.",
-  sources: ["uctHarrison", "mhausDan"]
+  id: "harrison", name: "Gaisford Harrison", life: "1926 to 2003", born: 1926, died: 2003, country: "South Africa", base: "ZA",
+  one: "Gaisford Harrison found that dantrolene treats malignant hyperthermia in pigs.",
+  body: "He finished his training in Britain in 1955 and spent his career at the University of Cape Town. Some of his Landrace pigs developed [[slang|malignant hyperthermia]] under anesthesia. They gave researchers the first animal in which to study the condition. He then tried [[drug-dantrolene|dantrolene]]. His university says it cut deaths from 70% or 80% of attacks to almost none.\n\nHe also studied [[mortality|deaths under anesthesia]] over 30 years and recorded how much safer it became. He led the department from 1981 until he retired in 1987. See also [[case-melbourne|the student in Melbourne]], whose case was the first to be described.",
+  sources: ["uctHarrison", "mhausDen"]
 },
 {
-  id: "pierce", name: "Ellison “Jeep” Pierce", life: "Died 2011, aged 82", born: 1928, country: "United States",
-  one: "Ellison Pierce founded the Anesthesia Patient Safety Foundation in 1985.",
-  body: "In April 1982 a television program called “The Deep Sleep” reported on deaths under anesthesia. Pierce, then first vice president of the American society, started a safety committee, and in 1985 the Anesthesia Patient Safety Foundation. He was its first president. See what happened to the [[mortality|death rates]].",
-  sources: ["apsfPierce", "wlmPierce", "wlm"]
+  id: "pierce", name: "Ellison “Jeep” Pierce", life: "Died 2011, aged 82", born: 1928, died: 2011, country: "United States", base: "US",
+  one: "Ellison Pierce founded the Anesthesia Patient Safety Foundation and was its first president.",
+  body: "He said that he became interested in patient safety in 1962. Later the 18-year-old daughter of a friend was the patient in an anesthetic accident. At the time he led anesthesia at the New England Deaconess Hospital.\n\nOn April 22, 1982, the ABC program 20/20 reported on [[mortality|deaths under anesthesia]]. The American Society of Anesthesiologists then set up a committee on patient safety. The idea for a foundation came to him after a symposium in Boston on preventable deaths. Malpractice insurers later opened their files to a study of closed claims. He died on April 3, 2011. The foundation later published the history of [[drug-sugammadex|sugammadex]] that this site cites.",
+  sources: ["apsfPierce", "apsfSug"]
 },
 {
-  id: "eger", name: "Edmond Eger II", life: "1930 to 2017", born: 1930, country: "United States",
-  one: "Edmond Eger described minimum alveolar concentration in 1963.",
-  body: "In 1963 he described [[slang|MAC]], the minimum alveolar concentration: how much gas keeps half of patients from moving when cut. It is used to compare one [[drugs|inhaled agent]] with another.",
-  sources: ["wlm", "lEger"]
+  id: "eger", name: "Edmond Eger II", life: "1930 to 2017", born: 1930, died: 2017, country: "United States", base: "US",
+  one: "Edmond Eger gave anesthesia a standard way to compare the strength of inhaled drugs.",
+  body: "He was born in Chicago on September 3, 1930, and joined the University of California, San Francisco, in 1960. In 1963 he and Giles Merkel published the first paper on [[slang|MAC]], the minimal anesthetic concentration. They measured how much gas had to be in the lungs to stop a dog from moving. The drug they studied was halopropane, which was later dropped.\n\nHe helped to develop [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]]. In his last two decades of research he tried to find out how inhaled anesthetics work. A former colleague wrote that the question is still open. He died on August 26, 2017.",
+  sources: ["csaEger", "ucsfEger", "snaccEger"]
 },
 {
   id: "aoyagi", name: "Takuo Aoyagi", life: "1936 to 2020", born: 1936, country: "Japan",
@@ -145,15 +146,15 @@ const PEOPLE = [
   sources: ["aoyagi", "jst", "ieee"]
 },
 {
-  id: "glen", name: "John (Iain) Glen", life: "Dates wanted", born: 1940, country: "Scotland",
-  one: "Iain Glen was the veterinary anesthetist at ICI who developed propofol.",
-  body: "He qualified in Glasgow in 1963, taught veterinary anesthesia, and joined ICI in 1972. [[drug-propofol|Propofol]] turned up early, in 1973, and then the solvent failed and the company nearly dropped it. He argued for it, reformulated it and argued again. He won a Lasker in 2018.",
-  sources: ["las", "jci", "glenBio"]
+  id: "glen", name: "John (Iain) Glen", life: "Dates not found", born: 1940, country: "Scotland", base: "GB",
+  one: "Iain Glen was the vet who developed propofol at ICI.",
+  body: "He grew up on the island of Arran and qualified as a vet in Glasgow in 1963. He taught veterinary anesthesia from 1965 and joined ICI in 1972. In 1973 he showed that [[drug-propofol|propofol]] worked in animals.\n\nThe first version was dissolved in a castor oil product, as [[drug-althesin|Althesin]] was. When that version failed, a company meeting voted by five to four to carry on. His team turned the drug into an emulsion of soybean oil. Britain approved it in 1986 and the United States in 1989. Glen received a Lasker Award in 2018.",
+  sources: ["las", "glenBio", "jci"]
 },
 {
-  id: "brain", name: "Archie Brain", life: "Born 1942", born: 1942, country: "Britain, born in Japan",
+  id: "brain", name: "Archie Brain", life: "Born 1942", born: 1942, country: "Britain, born in Japan", base: "GB",
   one: "Archie Brain invented the laryngeal mask.",
-  body: "He got the idea from handling the throats of the dead. The [[kit-lma|laryngeal mask]] took hundreds of prototypes, which he made himself. The first patient had one in 1981, in Ashford, Kent.",
-  sources: ["lBrain", "wlmLma"]
+  body: "He was born in Kobe, Japan, to parents who were diplomats. He worked in the Netherlands and the Seychelles before he returned to Britain in 1980. To learn the shape of the throat, he poured plaster over specimens from post mortems. He finished the first [[kit-lma|laryngeal mask]] at his home in London in 1981. He kept the first masks in his car for six weeks before he dared to use one.\n\nThe manufacturer Portex was not interested. A businessman, whom Brain remembers meeting in about 1983, backed him, and the mask went on sale in Britain in 1988. It is now used beside the [[kit-cuff|cuffed tube]].",
+  sources: ["brainOral"]
 }
 ];

@@ -45,13 +45,15 @@ const CASES = [
   disagree: "Smithsonian Magazine has the death rate falling to 11% by March 1953. Two medical histories stop at about 25%. A third says about 40%."
 },
 {
-  id: "melbourne", name: "The student in Melbourne", year: 1960, where: "Melbourne, Australia",
+  id: "melbourne", name: "The student in Melbourne", year: 1960, where: "Melbourne, Australia", cause: "inherited",
+  people: [{ name: "James Villiers", status: "historic" }, { name: "Michael Denborough", status: "recent" }, { name: "Richard Lovell", status: "recent" }, { name: "Gaisford Harrison", status: "historic" }],
+  notPeople: "Royal Melbourne, The Lancet, Cape Town",
   one: "A student whose relatives had died under anesthesia led doctors to malignant hyperthermia.",
-  happened: "He was 21, an engineering student with a badly broken shin. What scared him was the anesthetic, because ten of his relatives had died under one. Theirs had been [[drug-ether|ether]]. So James Villiers at the Royal Melbourne gave him [[drug-halothane|halothane]], which was new. About ten minutes in, his pulse raced, his blood pressure fell and he grew hot. Villiers stopped the gas and packed him in ice. He lived.",
-  why: "It ran in the family. Some people inherit muscle that runs hot under an anesthetic gas and does not stop. It is now called [[slang|malignant hyperthermia]].",
-  changed: "Michael Denborough and Richard Lovell wrote it up in The Lancet in 1960, and the ten deaths had an explanation. [[person-harrison|Gaisford Harrison’s]] pigs led to a treatment, [[drug-dantrolene|dantrolene]].",
-  sources: ["lDen", "mhausDen", "mhausDan", "uctHarrison"],
-  disagree: "The American patient group’s tribute to Denborough dates the case to 1961. The Lancet report came out in 1960."
+  happened: "He was 21, an engineering student in Melbourne. He had broken his right shin and needed surgery. He was terrified of the anesthetic, because ten of his relatives had died during or after one. Theirs had been [[drug-ether|ether]]. James Villiers, his anesthetist, chose [[drug-halothane|halothane]], which was new. Ten minutes after the start his pulse rose. His blood pressure fell, he ran short of oxygen and he grew hot. Villiers packed him in ice, and he recovered.",
+  why: "The reaction is now called [[slang|malignant hyperthermia]]. It is inherited, and a child of someone who carries it has an even chance of getting it. In most cases the fault lies in a channel that releases calcium inside muscle cells. Certain anesthetics make the calcium rise out of control, and the muscle burns energy and heats the body. Every inhaled anesthetic except [[drug-nitrous|nitrous oxide]] can set it off.",
+  changed: "Michael Denborough and Richard Lovell studied the family and reported the case in The Lancet in 1960. Denborough later found raised levels of a muscle enzyme in many of the relatives.\n\n[[person-harrison|Gaisford Harrison]] found the same reaction in pigs in Cape Town and showed that [[drug-dantrolene|dantrolene]] treats it. A 2015 review put the death rate at below 5% in 2006, down from 80% three decades before.",
+  disagree: "The American patient group dates the case to 1961. Life in the Fast Lane dates the report to The Lancet of 1960.",
+  sources: ["lDen", "mhausDen", "mhReview", "uctHarrison"]
 },
 {
   id: "sudbury", name: "The outlet marked oxygen", year: 1973, where: "Sudbury, Canada",
@@ -62,12 +64,15 @@ const CASES = [
   sources: ["cbcSudbury", "starSudbury", "timeNorristown", "apsfJapan"]
 },
 {
-  id: "albright", name: "The bupivacaine editorial", year: 1979, where: "United States",
-  one: "An editorial on six patients warned that bupivacaine could stop the heart.",
-  happened: "[[drug-bupivacaine|Bupivacaine]] had been in use since 1963. In October 1979 George Albright wrote an editorial in Anesthesiology about six patients who had collapsed after it or its cousin etidocaine, most likely because it went into a vein by accident. The seizure and the cardiac arrest came almost together. Bringing the patients back was slow, and it usually went badly.",
-  why: "Other local anesthetics did not do that. Animal work in the 1980s showed that bupivacaine grips the heart’s wiring at levels not far above the ones that cause a seizure.",
-  changed: "In 1983 the FDA published a count from the manufacturers, 12 cardiac arrests and ten deaths, and warned against using the strongest solution in childbirth. [[drug-ropivacaine|Ropivacaine]], which is easier on the heart, arrived in 1996. The antidote took until 1998, and came from a man trying to make the poisoning worse. That is in the [[drug-bupivacaine|bupivacaine]] entry.",
-  sources: ["shannon", "finucane", "obSafety", "dmNar", "killoran"]
+  id: "albright", name: "The bupivacaine editorial", year: 1979, where: "Stanford, United States", cause: "toxicity",
+  people: [{ name: "George Albright", status: "recent" }, { name: "Philip Larson", status: "living" }, { name: "Sol Shnider", status: "historic" }],
+  notPeople: "San Francisco",
+  one: "A 1979 editorial warned that bupivacaine could stop the heart.",
+  happened: "[[drug-bupivacaine|Bupivacaine]] went on sale in 1965 and soon became a favorite for regional anesthesia. In the 1970s reports appeared of patients whose hearts stopped soon after an injection. In 1979 George Albright, an assistant professor at Stanford, sent the journal Anesthesiology a paper on five such cases. Reviewers called them anecdotes and advised against publication. The editor, Philip Larson, ran the paper that October as an editorial.",
+  why: "Albright thought that bupivacaine and a related drug, etidocaine, harmed the heart at doses close to those in normal use. He suspected that the drug had been injected into a vein by accident. Seizure and collapse came almost together, and resuscitation was difficult and long. Many anesthesiologists blamed lack of oxygen or poor resuscitation. In January 1984 Sol Shnider’s group in San Francisco reported dangerous heart rhythms in sheep after bupivacaine and none after [[drug-lidocaine|lidocaine]].",
+  changed: "In August 1983 the FDA wrote to American doctors to advise against the strongest solution, 0.75%, for epidurals in childbirth. At a meeting that October Albright presented 49 cardiac arrests, with 21 deaths. Britain and Canada also stopped using that strength in childbirth.\n\nThe search for a safer drug led to [[drug-ropivacaine|ropivacaine]]. A treatment came later, when a fat emulsion proved to protect the heart.",
+  disagree: "The California society counts five cases in Albright’s paper. Shannon and Douglas count six.",
+  sources: ["shannon", "csaBupi", "killoran"]
 },
 {
   id: "moscow", name: "The Moscow theater", year: 2002, where: "Moscow, Russia", cause: "coordination", field: "intensive-care",
@@ -107,13 +112,14 @@ const CASES = [
   sources: ["murrayCourt", "levyMJ", "calmes", "murrayFacts", "milk"]
 },
 {
-  id: "murphey", name: "Charlene Murphey", year: 2017, where: "Nashville, United States",
+  id: "murphey", name: "Charlene Murphey", year: 2017, where: "Nashville, United States", cause: "mixup",
+  people: [{ name: "Charlene Murphey", status: "recent" }],
+  notPeople: "Tennessee, Vanderbilt",
   one: "Charlene Murphey died in 2017 after she was given vecuronium instead of midazolam.",
-  happened: "She was 75, a patient at Vanderbilt, and was prescribed Versed to calm her before a scan. On December 26, 2017, a nurse looked for it in the drug cabinet and did not find it. The cabinet listed drugs by generic name, so Versed was under [[drug-midazolam|midazolam]]. The nurse used the override and typed VE. It offered [[drug-vecuronium|vecuronium]], which paralyzes and does not sedate. The nurse gave that and did not stay, and said later that a colleague had told her nobody needed to. Charlene Murphey died the next day.",
-  why: "The nurse told the hospital what she had done, and admitted that she had not read the vial. Prosecutors pointed at the warnings she had missed: one drug is a liquid and the other a powder, and the cap said that it was a paralyzing agent. She testified that overrides were routine there that year, because the cabinets kept lagging. Another Vanderbilt nurse, called by the prosecution, said the same about the delays. The hospital has never confirmed or denied it.",
-  changed: "Vanderbilt did not report the error to regulators, as the law required, and the death was recorded as natural. An anonymous tip brought it out, and in 2019 the medical examiner changed the finding to accidental. The nurse was charged with reckless homicide. In March 2022 a jury found her guilty of a lesser charge, criminally negligent homicide, and of gross neglect of an impaired adult. She got three years of probation under a Tennessee arrangement that lets a conviction be wiped from the record once the probation is done. It ended in May 2025. The nursing board had revoked her license in 2021, and an appeal court upheld that in March 2025. Nursing groups warned that prosecuting mistakes teaches people to hide them.",
-  sources: ["cmsVandy", "wplnVandy", "nprVandy"],
-  disagree: "The nursing board found that the nurse typed at least the letters VE. She told the board that she would have typed the whole name."
+  happened: "She was 75, a patient at Vanderbilt University Medical Center in Nashville. On December 26, 2017, she was due for a scan and asked for something for her nerves, because she was claustrophobic. Her doctor ordered Versed, a brand of [[drug-midazolam|midazolam]]. A nurse typed the letters VE into a drug cabinet that was set to look for generic names. The nurse used the override and took out [[drug-vecuronium|vecuronium]], which paralyzes. Murphey died in the early hours of December 27.",
+  why: "The nurse told investigators that the name on the vial had not been checked again. The cap of the vial carried a warning that it held a paralyzing agent. Other nurses testified that they could use overrides to get around delays while the hospital was changing its systems. Federal inspectors found no hospital rule on how to watch a patient after such a drug.",
+  changed: "The hospital did not report the error to regulators at first, though it had to. In March 2022 a jury found the nurse guilty of criminally negligent homicide and gross neglect of an impaired adult. The sentence was three years of probation, after which the conviction could be erased. The nurse also lost the license to practice.\n\nThe Anesthesia Patient Safety Foundation called prosecution for medical error unjust and counterproductive. The hospital took vecuronium off the list of drugs that could be had by override. Staff now have to type PARA to find a paralyzing drug. See also [[case-sudbury|the outlet marked oxygen]], where a gas was mixed up.",
+  sources: ["nprVandy", "cmsVandy", "wplnVandy", "apsfCrime"]
 },
 {
   id: "tham-luang", name: "The cave at Tham Luang", year: 2018, where: "Chiang Rai, Thailand",

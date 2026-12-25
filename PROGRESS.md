@@ -6,26 +6,26 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
 
-`node goal.mjs`, run for the commit that closed gate 3 (2fd90b8) after `node build.mjs`:
+`node goal.mjs`, run in parts on December 25 for the commit that closed gate 12, after `node build.mjs`:
 
 ```
-PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 259 sources.
-FAIL   2 Ledger        163 to fix. 285 claims and 1 voice sentences. 0 quotes matched word for word against the page, 408 not on this machine
+PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 282 sources.
+FAIL   2 Ledger        134 to fix. 637 claims and 1 voice sentences. 0 quotes matched word for word against the page, 848 not on this machine
 PASS   3 Sources       88 entries, 0 excused
-FAIL   4 Backlog       360 to fix. 342 leads. drug 42/75, person 25/60, kit 6/16, case 15/30, tech 0/16, idea 0/14, field 0/11, job 0/9, place 0/20, doc 0/25, myth 0/14, culture 0/18, hard 0
-FAIL   5 Old faults    18 to fix. 0 of 25 people worked mainly in the United States or Britain
-PASS   6 Addresses     88 pages, 254 old links (62 s)
-FAIL   7 Links         259 to fix. 17151 internal links. Sources:
-FAIL   8 Web of links  89 to fix. 231 links between 88 entries
-PASS   9 Browser       265 pages opened at 3 widths, light and dark, 1590 times in all
-PASS  10 Access        34 pages of every type, then the keyboard walk
+FAIL   4 Backlog       360 to fix. 342 leads
+FAIL   5 Old faults    19 to fix. 11 of 25 people worked mainly in the United States or Britain
+PASS   6 Addresses     88 pages, 254 old links
+FAIL   7 Links         282 to fix. No link checker yet
+FAIL   8 Web of links  64 to fix. 267 links between 88 entries
+PASS   9 Browser       264 pages opened at 3 widths, light and dark, 1584 times in all
+PASS  10 Access        33 pages of every type, then the keyboard walk
 PASS  11 Weight        heaviest entry page 97 KB (drugs/ether/index.html)
-FAIL  12 Style         28 to fix. 8,958 words
+PASS  12 Style         10,271 words
 PASS  13 Pictures      0 pictures, shown 0 times
-FAIL  14 People        45 to fix. 0 living or recently dead people in 15 cases
-FAIL  15 Review        1 to fix.
+FAIL  14 People        45 to fix. 5 living or recently dead people in 15 cases
+FAIL  15 Review        1 to fix
 PASS  16 Site pages
-GATES 8/16 PASS
+GATES 9/16 PASS
 ```
 
 Gate 13 passes only because there are no pictures yet.
@@ -46,7 +46,11 @@ Gate 13 passes only because there are no pictures yet.
 - One-liners and closing jokes on drugs, people, kit, cases, terms and events are now plain facts taken from the entries’ own text. They have the entry’s sources but no claim-level quotes until each entry is repaired.
 - Rapacuronium and cipepofol rewritten with ledgers, on grade A papers and the US regulation. That closed gate 3. Their quotes are marked `unmatched` because this machine cannot open websites. Run `node tools/entry.mjs verify` on one that can.
 - The owner follows on a private preview. After each batch: `node tools/preview.mjs folder`, `node tools/preview-check.mjs folder`, then publish the folder to the same private page.
-- Work stops at each newly passing gate until the owner says go. Score: 8/16 (1, 3, 6, 9, 10, 11, 13, 16).
+- Work stops at each newly passing gate until the owner says go. Score after gate 12: 9/16 (1, 3, 6, 9, 10, 11, 12, 13, 16).
+- Gate 12: 28 short entries rewritten from sources that were opened, sentence by sentence (12 drugs, 13 people, 3 kit) plus the Melbourne, bupivacaine and Murphey cases. Their quotes are `unmatched` until `verify` runs on a machine with web access.
+- Owner’s decision, December 25, 9:44 AM: drugs may carry a standard dose from a label or a primary paper, and how the drug works. The parts are `works` and `dose` on a drug. A dose sentence needs a grade A source, in the entry tool and in gate 3. Doses anywhere else still fail gate 12. Doses on 10 of 42 drugs, mechanisms on 9.
+- Going live: the owner asked for the site at etherscreen.net on December 25. Branch `live` holds what is public. Cloudflare builds it with `node build.mjs` and serves only `dist/` (`wrangler.jsonc`). Move `live` forward only to a commit of `goal` whose build, gates 1, 3, 6, 9, 10, 11, 12, 16 and preview check pass.
+- Family trees has no page until one drug has a sourced parent. The report tables for country, maker and WHO list appear once enough drugs hold the field.
 
 ## Done
 
@@ -58,8 +62,8 @@ Gate 13 passes only because there are no pictures yet.
 
 ## Half done, and in which files
 
-- `data/cases.js`, `data/events.js`, `data/sources.js`: the 15 case files were corrected on December 25 in a separate check that read the sources through a tool that summarizes. The corrected text is in. All except Moscow still need a ledger, a cause, a field and a list of people, so gates 2, 5 and 14 fail on it.
-- `case-murphey`: some sentences rest on the five dropped sources, so its three listed sources do not back every sentence. Not backed yet: the powder and liquid warning, the second nurse’s testimony, the hospital’s silence, the anonymous tip, the 2019 change to the death record, the first charge, the license, the 2025 appeal and the end of probation. Find sources without the name in the address, or cut. The federal inspection report `cmsVandy` is grade A and covers the scan, the override, the drug, the monitoring and the medical examiner.
+- `data/cases.js`, `data/events.js`, `data/sources.js`: the 15 case files were corrected on December 25 in a separate check that read the sources through a tool that summarizes. The corrected text is in. All except Moscow, Melbourne, the bupivacaine editorial and Murphey still need a ledger, a cause, a field and a list of people, so gates 2, 5 and 14 fail on it.
+- `case-murphey` was rewritten on the inspection report, NPR, WPLN and the APSF statement. What those do not back was cut.
 - `tools/views-extra.mjs`: the Access and Death rates pages have lost their old prose, which was full of remarks about method. New text belongs in data/pages.js as entries `access`, `mortality` and `labels`, with ledgers. That file does not exist yet.
 - `js/map.js` can show doctors, everyone, or the change since 2016, but `data/workforce.js` holds a 2016 figure only where the new survey has none.
 
