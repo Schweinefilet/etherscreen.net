@@ -10,7 +10,7 @@ a{color:var(--link)}a:hover{text-decoration-thickness:2px}
 .w{max-width:1116px;margin:auto;padding:0 8px}
 .scroll{overflow-x:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-/* The ether screen: a steel bar at the very top of the page, clips every 180px, and the cloth.
+/* The ether screen: a steel bar at the very top of the page and the cloth that hangs from it.
    Both are one path traced picture, made by tools/make-drape.sh: the cloth, and under it the bar. js/drape.js lays a live cloth over it.
    The header takes 214px of the page. The cloth is longer and hangs on behind the site. */
 .screen{position:relative;z-index:0;height:214px;color:#fff;touch-action:pan-y}

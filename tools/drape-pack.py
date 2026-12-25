@@ -3,7 +3,7 @@
     python3 -m pip install numpy pillow
     python3 tools/drape-pack.py work-folder
 
-It writes img/drape.webp (the cloth, and under it the bar with its clips) and js/drape.json (the same pose as numbers, for js/drape.js).
+It writes img/drape.webp (the cloth, and under it the bar) and js/drape.json (the same pose as numbers, for js/drape.js).
 """
 import base64, json, os, sys
 import numpy as np
@@ -51,6 +51,5 @@ def pack(a, step, scale):       # whole numbers, each as its difference from wha
     return dict(w=n.shape[1], h=n.shape[0], step=step, scale=scale, d=base64.b64encode(bytes(out)).decode())
 
 
-top = [int(np.flatnonzero(seen[:, c])[0]) for c in range(0, W, 6)]   # where the sheet begins, for the free edge between the clips
-json.dump(dict(tile=W, top=top, grow=FU / W, z=pack(z, 6, 12), u=pack(off, 12, 6), v=pack(v, 12, 6)), open('js/drape.json', 'w'), separators=(',', ':'))
+json.dump(dict(tile=W, grow=FU / W, z=pack(z, 6, 12), u=pack(off, 12, 6), v=pack(v, 12, 6)), open('js/drape.json', 'w'), separators=(',', ':'))
 print(f"img/drape.webp {os.path.getsize('img/drape.webp') / 1024:.0f} KB, js/drape.json {os.path.getsize('js/drape.json') / 1024:.0f} KB.")

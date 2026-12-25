@@ -20,23 +20,14 @@ const unpack = p => {
 
 /* The cloth: points held by threads. It moves away from its pose and gravity brings it back. */
 const sheet = (pose, wide) => {
-  const nx = Math.ceil(wide / STEP) + 2 * EDGE + 1, ny = Math.ceil(HANG / STEP) + 2, N = nx * ny, home = new Float64Array(N * 3), p = new Float64Array(N * 3), v = new Float64Array(N * 3), old = new Float64Array(N * 3), free = new Float64Array(N), above = new Uint8Array(N), rim = new Int32Array(nx).fill(1e6), put = new Float32Array(N * 4);
+  const nx = Math.ceil(wide / STEP) + 2 * EDGE + 1, ny = Math.ceil(HANG / STEP) + 2, N = nx * ny, home = new Float64Array(N * 3), p = new Float64Array(N * 3), v = new Float64Array(N * 3), old = new Float64Array(N * 3), free = new Float64Array(N), put = new Float32Array(N * 4);
   for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
     const n = i + j * nx, x = (i - EDGE) * STEP, y = j * STEP; home.set([x, y, pose.depth(x, y)], n * 3); put[n * 4 + 3] = home[n * 3 + 2];
-    const clip = Math.abs(((x - 90) % 180 + 270) % 180 - 90), edge = pose.top[(x / STEP % 240 + 240) % 240]; // the clips, every 180 pixels, are all that holds the sheet
-    if (y < edge - STEP * .6 && !(clip < 10)) above[n] = 1; // no cloth here
-    free[n] = i < 2 || i > nx - 3 || above[n] || clip < 10 && y < 28 ? 0 : 1; if (!above[n] && !(rim[i] <= j)) rim[i] = j;
-  }
-  // How hard each point is pulled back in line by the cloth below it, by the cloth above it, and sideways by the edge strung between two clips.
-  const G = 2600, DT = 1 / 240, up = new Float64Array(N), dn = new Float64Array(N), across = new Float64Array(N);
-  for (let j = 0; j < ny; j++) for (let i = 2; i < nx - 2; i++) {
-    const n = i + j * nx, c = G / (STEP * STEP) * DT; if (!free[n]) continue;
-    if (j && !above[n - nx]) up[n] = c * Math.max(8, HANG - (j - .5) * STEP); if (j < ny - 1) dn[n] = c * Math.max(8, HANG - (j + .5) * STEP);
-    if (!above[n - 1] && !above[n + 1]) across[n] = c * (20 + 230 * Math.exp(-(j - rim[i]) * STEP / 45));
+    free[n] = i < 2 || i > nx - 3 ? 0 : j < 2 ? 0 : j < 4 ? .5 : 1; // the bar holds the top edge
   }
   p.set(home);
   // Threads, column by column, so that only the columns in motion need work.
-  const A = [], B = [], L = [], K = [], first = [], tie = (a, b, k) => { if (free[a] + free[b] && !above[a] && !above[b]) { A.push(a * 3); B.push(b * 3); L.push(Math.hypot(home[a * 3] - home[b * 3], home[a * 3 + 1] - home[b * 3 + 1], home[a * 3 + 2] - home[b * 3 + 2])); K.push(k); } };
+  const A = [], B = [], L = [], K = [], first = [], tie = (a, b, k) => { if (free[a] + free[b]) { A.push(a * 3); B.push(b * 3); L.push(Math.hypot(home[a * 3] - home[b * 3], home[a * 3 + 1] - home[b * 3 + 1], home[a * 3 + 2] - home[b * 3 + 2])); K.push(k); } };
   for (let i = 0; i < nx; i++) {
     first.push(A.length);
     for (let j = 0; j < ny; j++) {
@@ -46,41 +37,41 @@ const sheet = (pose, wide) => {
     }
   }
   first.push(A.length);
-  const a = Int32Array.from(A), b = Int32Array.from(B), len = Float64Array.from(L), stiff = Float64Array.from(K), R = nx * 3;
+  const a = Int32Array.from(A), b = Int32Array.from(B), len = Float64Array.from(L), stiff = Float64Array.from(K), DT = 1 / 240, G = 2600, R = nx * 3;
   let held = null, lo = nx, hi = -1, odd = 0;
   const stir = (from, to) => { lo = Math.min(lo, Math.max(2, from)); hi = Math.max(hi, Math.min(nx - 3, to)); };
   const step = () => {
     if (hi < lo) return;
-    const slow = Math.exp(-DT * 1.9), air = Math.exp(-DT * 3.4), l3 = lo * 3, h3 = hi * 3 + 3;
-    for (let j = 0; j < ny; j++) {
+    const c = G / (STEP * STEP) * DT, slow = Math.exp(-DT * 1.9), air = Math.exp(-DT * 3.4), l3 = lo * 3, h3 = hi * 3 + 3;
+    for (let j = 1; j < ny; j++) { // weight below each point pulls the sheet straight again
+      const up = c * Math.max(8, HANG - (j - .5) * STEP), dn = j < ny - 1 ? c * Math.max(8, HANG - (j + .5) * STEP) : 0;
       for (let q = j * R + l3, k = 0; q < j * R + h3; q++, k = k === 2 ? 0 : k + 1) {
-        const n = (q - k) / 3; if (!free[n]) { old[q] = p[q]; continue; }
-        const d = p[q] - home[q]; v[q] = (v[q] + (up[n] ? up[n] * (p[q - R] - home[q - R] - d) : 0) + (dn[n] ? dn[n] * (p[q + R] - home[q + R] - d) : 0) + across[n] * (p[q - 3] - home[q - 3] + p[q + 3] - home[q + 3] - 2 * d) - 22 * DT * d) * (k === 2 ? air : slow);
+        const f = free[(q - k) / 3]; if (!f) { old[q] = p[q]; continue; }
+        const d = p[q] - home[q]; v[q] = (v[q] + (up * (p[q - R] - home[q - R] - d) + (dn ? dn * (p[q + R] - home[q + R] - d) : 0) - 22 * DT * d) * f) * (k === 2 ? air : slow);
       }
     }
-    for (let j = 0; j < ny; j++) for (let q = j * R + l3; q < j * R + h3; q++) { old[q] = p[q]; p[q] += above[(q - q % 3) / 3] ? 0 : v[q] * DT; }
+    for (let j = 1; j < ny; j++) for (let q = j * R + l3; q < j * R + h3; q++) { old[q] = p[q]; p[q] += v[q] * DT; }
     if (held) for (const [n, w] of held.points) for (let k = 0; k < 3; k++) { const q = n * 3 + k; p[q] += (held.from[q] + held.pull[k] - p[q]) * w; }
     odd ^= 1; const from = first[lo], to = first[hi + 1]; // left to right, then right to left, so that neither side wins
     for (let i = from; i < to; i++) {
       const k = odd ? i : from + to - 1 - i, s = a[k], t = b[k], x = p[s] - p[t], y = p[s + 1] - p[t + 1], z = p[s + 2] - p[t + 2], l = Math.sqrt(x * x + y * y + z * z) || 1e-6, ws = free[s / 3], wt = free[t / 3], g = (l - len[k]) / l * stiff[k] / (ws + wt);
       p[s] -= x * g * ws; p[s + 1] -= y * g * ws; p[s + 2] -= z * g * ws; p[t] += x * g * wt; p[t + 1] += y * g * wt; p[t + 2] += z * g * wt;
     }
-    for (let j = 0; j < ny; j++) for (let q = j * R + l3; q < j * R + h3; q++) v[q] = (p[q] - old[q]) / DT;
-    for (let i = lo; i <= hi; i++) for (let j = 0; j < rim[i]; j++) for (let k = 0; k < 3; k++) v[(i + j * nx) * 3 + k] = v[(i + rim[i] * nx) * 3 + k]; // the air above the edge does not hold it back
+    for (let j = 1; j < ny; j++) for (let q = j * R + l3; q < j * R + h3; q++) v[q] = (p[q] - old[q]) / DT;
     // Cloth rubs on itself, so neighbors come to move alike.
-    for (let j = 1; j < ny - 1; j++) for (let q = j * R + l3; q < j * R + h3; q++) if (!above[(q - q % 3) / 3]) v[q] += .035 * (v[q - 3] + v[q + 3] + v[q - R] + v[q + R] - 4 * v[q]);
+    for (let j = 1; j < ny - 1; j++) for (let q = j * R + l3; q < j * R + h3; q++) v[q] += .035 * (v[q - 3] + v[q + 3] + v[q - R] + v[q + R] - 4 * v[q]);
   };
   // Which columns still move. Called once a frame.
   const settle = () => {
     let l = nx, h = -1; const a = Math.max(2, lo - 3), b = Math.min(nx - 3, hi + 3);
-    for (let i = a; i <= b; i++) for (let j = rim[i]; j < ny; j++) { const q = (i + j * nx) * 3; if (Math.abs(p[q] - home[q]) + Math.abs(p[q + 1] - home[q + 1]) + Math.abs(p[q + 2] - home[q + 2]) + .05 * (Math.abs(v[q]) + Math.abs(v[q + 1]) + Math.abs(v[q + 2])) > .09) { l = Math.min(l, i); h = i; break; } }
-    for (let i = a; i <= b; i++) if (i < l || i > h) for (let j = 0; j < ny; j++) for (let k = 0; k < 3; k++) { const q = (i + j * nx) * 3 + k; p[q] = home[q]; v[q] = 0; }
+    for (let i = a; i <= b; i++) for (let j = 1; j < ny; j++) { const q = (i + j * nx) * 3; if (Math.abs(p[q] - home[q]) + Math.abs(p[q + 1] - home[q + 1]) + Math.abs(p[q + 2] - home[q + 2]) + .05 * (Math.abs(v[q]) + Math.abs(v[q + 1]) + Math.abs(v[q + 2])) > .09) { l = Math.min(l, i); h = i; break; } }
+    for (let i = a; i <= b; i++) if (i < l || i > h) for (let j = 1; j < ny; j++) for (let k = 0; k < 3; k++) { const q = (i + j * nx) * 3 + k; p[q] = home[q]; v[q] = 0; }
     lo = nx; hi = -1; if (h >= 0) stir(l - 4, h + 4); return h < 0;
   };
   const near = (x, y, r, fn) => { const m = Math.round(x / STEP) + EDGE, s = Math.ceil((3 * r + 60) / STEP), i0 = Math.max(0, m - s), i1 = Math.min(nx - 1, m + s); stir(m - Math.ceil(3 * r / STEP) - 4, m + Math.ceil(3 * r / STEP) + 4); for (let j = 0; j < ny; j++) for (let i = i0; i <= i1; i++) { const n = i + j * nx, X = p[n * 3] - x, Y = p[n * 3 + 1] - y, d = X * X + Y * Y; if (d < 9 * r * r && free[n]) { stir(i - 2, i + 2); fn(n, Math.exp(-d / (r * r))); } } };
   return {
     nx, ny, put, step, settle,
-    delta() { for (let n = 0; n < N; n++) for (let k = 0; k < 3; k++) put[n * 4 + k] = p[n * 3 + k] - home[n * 3 + k]; for (let i = 0; i < nx; i++) for (let j = 0; j < rim[i]; j++) for (let k = 0; k < 3; k++) put[(i + j * nx) * 4 + k] = put[(i + rim[i] * nx) * 4 + k]; return put; },
+    delta() { for (let n = 0; n < N; n++) for (let k = 0; k < 3; k++) put[n * 4 + k] = p[n * 3 + k] - home[n * 3 + k]; return put; },
     // A finger passing over: it presses in and drags the cloth along a little.
     brush(x, y, dx, dy) { const s = Math.min(Math.hypot(dx, dy), 60); near(x, y, 24, (n, w) => { const f = w * free[n]; v[n * 3] += dx * 5 * f; v[n * 3 + 1] += dy * 3 * f; v[n * 3 + 2] -= s * 11 * f; }); },
     // Two fingers take hold of a pinch of cloth.

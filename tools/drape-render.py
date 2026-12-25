@@ -1,4 +1,4 @@
-"""Step 2 of the cloth in the header: light the settled sheet, the steel bar and the clips with a path tracer.
+"""Step 2 of the cloth in the header: light the settled sheet and the steel bar with a path tracer.
 
     blender -b --factory-startup -P tools/drape-render.py -- work-folder [samples]
 
@@ -73,7 +73,7 @@ def steel(name, rough, brush):
     return m
 
 
-bar_steel, clip_steel = steel('bar', .16, (1.5, 160, 160)), steel('clip', .27, (90, 30, 30))
+bar_steel = steel('bar', .16, (1.5, 160, 160))
 
 # The sheet, with a neighbor on each side to bounce light and cast shade across the seam.
 raw = open(os.path.join(work, 'cloth.bin'), 'rb').read()
@@ -86,9 +86,9 @@ sheet[:, 1:, 0] = sheet[:, :1, 0] + np.cumsum(step, 1); sheet[:, :, 0] -= np.rou
 wide = np.concatenate([sheet - shift, sheet, sheet + shift, (sheet + 2 * shift)[:, :1]], 1)
 cloth = [grid('sheet', wide, wide.shape[1], FV, cotton)]
 
-# The stitches along both hems, each one a short bead lying in its groove.
-turn, beads = np.linspace(0, 2 * np.pi, 7), []
-for line, k in [(wide[r], k) for r in (HEM + 1, 7) for k in range(0, wide.shape[1] - 5, 5)]:
+# The stitches along the hem, each one a short bead lying in its groove.
+line, turn, beads = wide[HEM + 1], np.linspace(0, 2 * np.pi, 7), []
+for k in range(0, len(line) - 5, 5):
     run = line[k:k + 4]
     if run[-1][0] < -20 or run[0][0] > W + 20: continue
     along = run[-1] - run[0]; along /= np.linalg.norm(along)
@@ -96,28 +96,9 @@ for line, k in [(wide[r], k) for r in (HEM + 1, 7) for k in range(0, wide.shape[
     beads.append(np.stack([p + up * .25 + r * (np.cos(a) * side + np.sin(a) * up) for p, r in zip(run, (.12, .62, .62, .12)) for a in turn]))
 for n, b in enumerate(beads): cloth.append(grid(f'stitch{n}', b, len(turn), 4, thread))
 
-# The bar, and a sprung steel clip over it every 180 pixels.
+# The bar.
 a = np.linspace(0, 2 * np.pi, 97); BZ, BY, R = 15, 5.5, 6
 bar = [grid('bar', np.stack([[(x, BY + R * math.cos(q), BZ + R * math.sin(q)) for q in a] for x in (-W, 2 * W)]), len(a), 2, bar_steel)]
-side = np.array([(9, 4), (4, 7.6), (0, 10), (-2, 15), (0, 20.2), (4.5, 22.4), (9, 21.6), (13, 18.6), (17, 14.6), (20.5, 11), (23.5, 9), (25.4, 8.7), (26.4, 9.3), (26.9, 10.2)], 'f8')
-d = np.r_[0, np.cumsum(np.hypot(*np.diff(side, axis=0).T))]; q = np.linspace(0, d[-1], 120)
-k = np.ones(9) / 9; prof = np.stack([np.convolve(np.pad(np.interp(q, d, side[:, c]), 4, mode='edge'), k, 'valid') for c in (0, 1)], 1)
-u = np.linspace(-1, 1, 49)
-for i in range(-1, 9):
-    lean = [0, .5, -.7, .3, -.4, .8, -.2, .6, -.5, 0][i + 1]
-    rows = []
-    for y, z in prof:
-        half = 9.6 - 2.5 * np.clip((y - 4) / 22, 0, 1)
-        rib = sum(.8 * math.exp(-((y - c) / .7) ** 2) for c in (14.2, 17.4)) * (z > 9)
-        ease = np.clip((1 - np.abs(u)) / .10, 0, 1)
-        dish = 2.3 * (1 - u ** 2) + rib * np.clip((1 - np.abs(u)) / .3, 0, 1) - .8 * (1 - ease) ** 2
-        rows.append(np.stack([180 * (i + .5) + u * half + lean * y / 20, np.full_like(u, y), z + dish], 1))
-    o = grid(f'clip{i}', np.stack(rows), len(u), len(prof), clip_steel)
-    thick = o.modifiers.new('thick', 'SOLIDIFY'); thick.thickness = .9 * S; thick.offset = 0
-    edge = o.modifiers.new('edge', 'BEVEL'); edge.width = .35 * S; edge.segments = 3
-    bar.append(o)
-    dome = np.linspace(0, np.pi / 2, 9)            # the rivet
-    bar.append(grid(f'rivet{i}', np.stack([[(180 * (i + .5) + lean * .4 + 2.1 * math.sin(q) * math.cos(w), 8.6 + 2.1 * math.sin(q) * math.sin(w), 23.4 + 1.5 * math.cos(q)) for w in np.linspace(0, -2 * np.pi, 33)] for q in dome]), 33, 9, clip_steel))
 
 # Light: one broad lamp high on the left, a weak one behind the sheet, and a pale room.
 def lamp(name, toward, power, spread, color):
