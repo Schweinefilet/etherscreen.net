@@ -1,7 +1,7 @@
 // The pages about the site itself. {entries} and {sources} are filled in by the build.
 const SITE_PAGES = [
 { id: 'about', title: 'About', desc: 'What this site is and how it is put together.',
-  html: `<p>etherscreen.net is a reference site about anesthesiology: the drugs, the people, the techniques, the cases that changed the work, and who still goes without it. It is named after <a href="/kit/screen/">the drape at the head of the operating table</a>.</p>
+  html: `<p>etherscreen.net is a reference site about anesthesiology: the drugs, the people, the techniques and the cases that changed the work. It is named after <a href="/kit/screen/">the drape at the head of the operating table</a>.</p>
 <p>It has {entries} entries and {sources} sources. It is selective. A subject gets an entry when it changed how patients are cared for, or explains something that did.</p>
 <p>Claude and Codex have helped research and write the entries. {noted} of the {entries} entries have numbered notes, and a record is kept of the passage behind each note. The rest carry older text with a plain list of sources, and are being checked one by one. No anesthesiologist has reviewed the site yet.</p>
 <p>{dosed} of the {drugs} drug pages give a standard dose so far.</p>
