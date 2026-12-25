@@ -3,5 +3,11 @@ const CAUSES = {
   coordination: 'Coordination of care',
   inherited: 'Inherited reaction',
   toxicity: 'Toxic effect of a drug',
-  mixup: 'Wrong drug or wrong gas'
+  mixup: 'Wrong drug or wrong gas',
+  airway: 'Breathing tube or airway',
+  contamination: 'Contaminated drug',
+  fire: 'Fire or explosion',
+  breathing: 'Failure to breathe',
+  monitoring: 'Lack of monitoring',
+  field: 'Anesthesia outside a hospital'
 };
