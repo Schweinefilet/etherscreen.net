@@ -49,3 +49,7 @@ Fields by section, besides `name` and `one`:
 | term, event | term: name. event: on, kind | text |
 
 Drug `spec.*` parts, each a short phrase with evidence: family, made, firstPatient, approvals, maker, who, route, replacedBy, left, aka, mac, bloodGas, gwp, origin. Leave out what no source gives. The page then says “Not found”.
+
+Use `status: unknown` when present use could not be confirmed. A single withdrawal does not establish worldwide withdrawal.
+
+For cases, write `people` as a JSON array of objects with `name` and `status` (living, recent or historic). Use `people: []` only if nobody is named. Use `notPeople` for place or institution names that the check mistakes for people.

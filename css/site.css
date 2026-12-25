@@ -56,6 +56,7 @@ ul.d{list-style:none;margin:0;padding:0}ul.d li{display:flex;gap:8px;justify-con
 .key i{height:14px}
 .s-use{background:#2f8f6b}
 .s-lim{background:#e2a400}
+.s-unknown{background:#808080}
 .s-gone{background:#b3261e}
 .lab{display:inline-block;padding:1px 6px;font-size:13px;border:1px solid #0006;color:#111;white-space:nowrap}
 .tag{font-size:13px;white-space:nowrap}

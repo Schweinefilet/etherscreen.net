@@ -130,7 +130,6 @@ const SOURCES = {
   ibs: ["Smithsonian Magazine, the Copenhagen polio outbreak", "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/", "C"],
   cur: ["Curious Clinicians, episode 46", "https://curiousclinicians.com/2022/03/30/episode-46-the-man-who-purposefully-paralyzed-himself/", "D"],
   dpi: ["Death Penalty Information Center, Hospira ends production, 2011", "https://deathpenaltyinfo.org/update-on-lethal-injection-as-sole-u-s-manufacturer-of-key-drug-ceases-production.md", "C"],
-  sciam: ["Scientific American, Death-Row Drug Dilemma, 2011", "https://www.scientificamerican.com/article/death-row-drug-dilemma/", "C"],
   kjzz: ["KJZZ, the man who created midazolam, 2017", "https://kjzz.org/content/510975/man-who-created-midazolam-not-happy-its-used-death-row", "C"],
   rap: ["Pharmaceutical Online, Raplon withdrawal", "https://www.pharmaceuticalonline.com/doc/injectable-anesthesia-drug-being-withdrawn-fr-0001", "C"],
   xtalks: ["Xtalks, FDA approves Cypsedo, 2026", "https://xtalks.com/fda-approves-cypsedo-cipepofol-a-new-iv-anesthetic-for-surgery-4890/", "C"],
@@ -168,7 +167,6 @@ const SOURCES = {
   shannon: ["Shannon and Douglas, Thirty years after the bupivacaine controversy, 2010", "https://www.springermedicine.com/thirty-years-after-the-bupivacaine-controversy-what-have-we-lear/22141424", "B"],
   finucane: ["Finucane, editorial on ropivacaine, Canadian Journal of Anaesthesia, 1990", "https://link.springer.com/content/pdf/10.1007/BF03006528.pdf", "B"],
   obSafety: ["Safety in obstetric anesthesia requires more research and support, 2023", "https://www.frontiersin.org/journals/anesthesiology/articles/10.3389/fanes.2023.1249720/full", "B"],
-  riches: ["Riches and colleagues, clothing and urine from the Moscow siege, 2012", "https://zenodo.org/record/1038609", "A"],
   harmer: ["Harmer, independent review on the care given to Elaine Bromiley, 2005", "https://explore.psychsafety.com/n/harmer-bromiley-2005/", "A"],
   mmwrVegas: ["CDC, acute hepatitis C at an endoscopy clinic, Nevada, 2008", "https://www.cdc.gov/MMWR/Preview/MMWRhtml/mm5719a2.htm", "A"],
   calmes: ["Center for Health Journalism, the Jackson homicide finding", "https://centerforhealthjournalism.org/our-work/insights/conrad-murrays-mistakes-part-6-bad-choices-michael-jacksons-death-led-rare", "C"],
@@ -223,5 +221,7 @@ const SOURCES = {
   paLogsdail: ["Yahoo News, the Logsdail inquest conclusion, July 2021", "https://ca.news.yahoo.com/neglect-basic-care-contributed-death-145150626.html", "C"],
   monLogsdail: ["Yahoo News, evidence on the monitor at the Logsdail inquest, 2021", "https://ca.news.yahoo.com/junior-doctor-looked-wrong-monitor-121546687.html", "C"],
   pumaGuide: ["Chrimes and colleagues, Preventing unrecognised oesophageal intubation, Anaesthesia, 2022", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892", "B"],
-  cmsVandy: ["Centers for Medicare and Medicaid Services, inspection of Vanderbilt University Medical Center, November 2018 (PDF)", "https://s3.documentcloud.org/documents/6535181/Vanderbilt-Corrective-Plan.pdf", "A"]
+  cmsVandy: ["Centers for Medicare and Medicaid Services, inspection of Vanderbilt University Medical Center, November 2018 (PDF)", "https://s3.documentcloud.org/documents/6535181/Vanderbilt-Corrective-Plan.pdf", "A"],
+  bairdPilot: ["Baird and Reid, pilot study of pancuronium bromide, British Journal of Anaesthesia, 1967", "https://pubmed.ncbi.nlm.nih.gov/6073464/", "A"],
+  pavulonIE: ["Health Products Regulatory Authority, Ireland, Pavulon license PA0964/003/001", "https://www.hpra.ie/find-a-medicine/for-human-use/withdrawn-medicines/details/-8658", "A"]
 };

@@ -58,7 +58,7 @@ const EVENTS = [
   { id: "1994-rocuronium", on: "1994-03-17", kind: "Drug", text: "The FDA approves [[drug-rocuronium|rocuronium]].", sources: ["dfZem"] },
   { id: "1995-sevoflurane", on: "1995-06-06", kind: "Drug", text: "The FDA approves [[drug-sevoflurane|sevoflurane]].", sources: ["whoSevo"] },
   { id: "2001-rapacuronium", on: "2001-03-27", kind: "Withdrawn", text: "[[drug-rapacuronium|Rapacuronium]] is pulled after five deaths.", sources: ["rap"] },
-  { id: "2002-moscow", on: "2002-10-26", kind: "Case", text: "Russian forces pump a gas, probably a mix of opioids, into [[case-moscow|a Moscow theater]].", sources: ["echrNote", "riches"] },
+  { id: "2002-moscow", on: "2002-10-26", kind: "Case", text: "The rescue at the [[case-moscow|Dubrovka Theater in Moscow]] frees more than 730 hostages.", sources: ["echrFull"] },
   { id: "2005-bromiley", on: "2005-03-29", kind: "Case", text: "[[case-bromiley|Elaine Bromiley]] goes in for a routine operation.", sources: ["harmerFull"] },
   { id: "2008-las-vegas", on: "2008-01-02", kind: "Case", text: "Nevada calls the CDC about [[case-las-vegas|a hepatitis C cluster]].", sources: ["mmwrVegas"] },
   { id: "2009-jackson", on: "2009-06-25", kind: "Case", text: "[[case-jackson|Michael Jackson]] dies of propofol.", sources: ["levyMJ", "murrayCourt"] },

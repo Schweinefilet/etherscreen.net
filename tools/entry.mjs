@@ -38,6 +38,15 @@ export function parse(src) {
     if (/^\s+~\s*$/.test(line)) { const row = part && item.parts[part].at(-1); if (row) row.type = 'voice'; continue; }
     if (m = line.match(/^([a-zA-Z][\w.]*):(?:\s+(.*))?$/)) {
       const [, k, v] = m; 
+      if (k === 'people' && item.kind === 'case') {
+        let people;
+        try { people = JSON.parse(v); } catch {}
+        if (!Array.isArray(people) || people.some(p => typeof p?.name !== 'string' || !p.name.trim() || !['living', 'recent', 'historic'].includes(p.status))) {
+          oops('people must be a JSON list of names and statuses');
+        } else item.meta.people = people;
+        part = null;
+        continue;
+      }
       if (isText(k)) { part = k; item.parts[k] = []; para = false; head = null; if (v) item.parts[k].push({ text: v.trim() }); continue; }
       item.meta[k] = NUMBER.has(k) && /^-?\d+$/.test(v ?? '') ? +v : LISTY.has(k) ? (v ?? '').split(/\s*,\s*/).filter(Boolean) : (v ?? '').trim(); part = null; continue;
     }
@@ -147,7 +156,7 @@ export function show(d, ref) {
   const m = ref.match(/^([a-z]+)-(.+)$/), K = KINDS[m[1]] ?? ROWS[m[1]], x = d[K.list].find(x => (x.id ?? slug(x.name ?? '')) === m[2]);
   if (!x) return `# no ${ref}`;
   const L = ledger(ROOT, m[1], m[2]) ?? [], out = [`@${m[1]} ${m[2]}`], parts = KINDS[m[1]] ? partsOf(m[1], x) : [['text', x.text]];
-  for (const [k, v] of Object.entries(x)) if (!isText(k) && !['id', 'sources', 'spec'].includes(k)) out.push(`${k}: ${Array.isArray(v) ? v.join(', ') : typeof v === 'object' ? JSON.stringify(v) : v}`);
+  for (const [k, v] of Object.entries(x)) if (!isText(k) && !['id', 'sources', 'spec'].includes(k)) out.push(`${k}: ${Array.isArray(v) && k !== 'people' ? v.join(', ') : typeof v === 'object' ? JSON.stringify(v) : v}`);
   for (const [part, text] of parts) {
     const rows = L.filter(r => r.part === part);
     out.push(`${part}:`);

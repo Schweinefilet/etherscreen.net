@@ -6,7 +6,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
 
-`node goal.mjs`, run on this commit after `node build.mjs`:
+`node goal.mjs`, run on the starting commit 37e31f6 after `node build.mjs`:
 
 ```
 PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 222 sources.
@@ -32,30 +32,37 @@ Gate 13 passes only because there are no pictures yet.
 
 `node goal.mjs --selftest` ended with `SELFTEST 16/16 CAUGHT`.
 
+## M1 repair log
+
+- December 25, turn 1. Started on the fetched tip 37e31f6. PubMed 20693870 returned its abstract with access to the private tools cache. All 18 existing screen quotes matched here.
+- Safety pass before integrating the first six drugs. Removed weapon details from the Moscow case and timeline. Both now rest on the judgment. Pancuronium now covers the early trial and drug history. Retired the unused citations to the composition study and execution article. No entry was removed. An Irish license withdrawal alone cannot establish global status. Use the new Not confirmed status where current use is unclear.
+- Case lists now round trip as JSON through the entry tool. Coordination of care is the first cause. Finish the categories as records are read. Site pages now say checks are in progress. The first browser run saw only 189 files after a 265 page build. Rebuilding restored all 265. Check the file count before reading a result.
+- `b22590e` added the build and site pages. Verify the address gate on the new batch before recording fault 5. No milestone review yet.
+
 ## Done
 
 - The 16 gates and their self-test, the entry tool, the source reader and the research brief.
-- The ether screen entry (`kit-screen`), rebuilt on seven sources with a full ledger. It is the only entry with a ledger. The session that wrote it reported its 18 quotes matched by program. They could not be rechecked on the machine that made this commit.
+- The ether screen entry (`kit-screen`), rebuilt on seven sources with a full ledger. All 18 quotes match locally.
 - The build: a page for every entry, footnotes, search, preview cards, preview images, compare, family trees, reports, country pages, feed, sitemap, open data, print, redirects from the old # addresses. 265 pages.
 - The pages about, method, corrections, changes, disclaimer and data.
 - Two names were taken out by the owner’s decision: the nurse in `case-murphey` and the girl in `case-sudbury`. Do not put either back, in text, titles, sources or addresses. Five sources whose addresses hold the nurse’s name were dropped for that reason.
 
 ## Half done, and in which files
 
-- `data/cases.js`, `data/events.js`, `data/sources.js`: the 15 case files were corrected on December 25 in a separate check that read the sources through a tool that summarizes. The corrected text is in. None of it has a ledger, a cause, a field or a list of people yet, so gates 2, 5 and 14 fail on it.
+- `data/cases.js`, `data/events.js`, `data/sources.js`: the 15 case files were corrected on December 25 in a separate check that read the sources through a tool that summarizes. The corrected text is in. All except Moscow still need a ledger, a cause, a field and a list of people, so gates 2, 5 and 14 fail on it.
 - `case-murphey`: some sentences rest on the five dropped sources, so its three listed sources do not back every sentence. Not backed yet: the powder and liquid warning, the second nurse’s testimony, the hospital’s silence, the anonymous tip, the 2019 change to the death record, the first charge, the license, the 2025 appeal and the end of probation. Find sources without the name in the address, or cut. The federal inspection report `cmsVandy` is grade A and covers the scan, the override, the drug, the monitoring and the medical examiner.
 - `tools/views-extra.mjs`: the Access and Death rates pages have lost their old prose, which was full of remarks about method. New text belongs in data/pages.js as entries `access`, `mortality` and `labels`, with ledgers. That file does not exist yet.
 - `js/map.js` can show doctors, everyone, or the change since 2016, but `data/workforce.js` holds a 2016 figure only where the new survey has none.
 
 ## Not reviewed, treat as unproven
 
-- All 42 drug entries. Three helpers were checking them on another machine. The one with drugs 15 to 28 stopped partway, and nobody reviewed its output. None of that work is in the repo. `data/drugs.js` still holds the old text, so all 42 need the full repair.
+- All drugs except those in the M1 repair log. Three helpers were checking them on another machine. The one with drugs 15 to 28 stopped partway, and nobody reviewed its output. None of that earlier work is in the repo.
 - The 25 people, the five kit entries other than the screen, the 72 events, 15 terms and 5 news items. Many still have quips as one-liners and closing jokes, which the owner wants gone.
 
 ## The next three steps
 
 1. Repair the 42 drugs in `data/drugs.js`, about six at a time, through `tools/entry.mjs`: open the sources, write plain text, add spec sheets where a source gives them. Start with ether, chloroform, nitrous oxide, cocaine, morphine and tsusensan.
-2. Do the same for people, kit, cases, terms, events and news. Give each case a cause (create data/causes.js), a field and a list of the people it names.
+2. Do the same for people, kit, cases, terms, events and news. Give each case a cause (data/causes.js), a field and a list of the people it names.
 3. Write the check that fills evidence/_links.json (gate 7: each source answered, archived or gone, with a date), run the M1 review of 40 claims, fix the misses, tag `m1` and go on to M2.
 
 ## Setting up a machine
@@ -107,5 +114,5 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 | 6 | No violet or green drugs | |
 | 7 | One survey behind the map | |
 | 8 | Missing fields, narrow history | |
-| 9 | No About, corrections or method | |
+| 9 | No About, corrections or method | b22590e |
 | 10 | No pictures | |

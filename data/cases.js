@@ -70,13 +70,15 @@ const CASES = [
   sources: ["shannon", "finucane", "obSafety", "dmNar", "killoran"]
 },
 {
-  id: "moscow", name: "The Moscow theater", year: 2002, where: "Moscow, Russia",
-  one: "An anesthetic with nobody watching the airway.",
-  happened: "On the evening of October 23, 2002, Chechen gunmen took more than 900 people hostage in a theater. Early on October 26, Russian security forces pumped a gas into the hall and then stormed it. Within ten minutes most of the people inside were unconscious. Investigators put 125 of the hostages’ deaths down to the storming. Forty of the hostage takers were killed too, some of them shot while unconscious.",
-  why: "Opioids stop people breathing. The security service said that the gas was based on derivatives of [[drug-fentanyl|fentanyl]]. Ten years later British scientists tested the clothes of two survivors and the urine of a third, and concluded that it was probably a mix of carfentanil and [[drug-remifentanil|remifentanil]]. Many of the doctors and paramedics said that nobody had told them what they were dealing with. The antidote, [[drug-naloxone|naloxone]], was given at the scene, but it was in short supply, some people got it more than once, and it did little for those who had already gone too long without air. Unconscious people were laid on their backs, which lets the airway close.",
-  changed: "In December 2011 the European Court of Human Rights ruled that Russia had not broken the law by storming the theater or by using the gas. It ruled that Russia had failed the hostages in how it planned and ran the rescue, and in how it investigated the deaths. Many had lain in the gas for more than an hour before anyone helped them. When the court ruled, the formula was still secret, even from Russia’s own investigators.",
-  sources: ["echrNote", "echrFull", "riches"],
-  disagree: "Russian investigators said that the gas was only an indirect cause, and pointed to exhaustion and old illnesses. The European Court did not find that believable. The investigators also counted 129 dead hostages in all, of whom 125 were put down to the storming."
+  id: "moscow", name: "The Moscow theater", year: 2002, where: "Moscow, Russia", cause: "coordination", field: "intensive-care",
+  people: [],
+  notPeople: "Dubrovka Theater, City Hospital, European Court, Human Rights, Pearl Harbor, Tham Luang",
+  one: "One Moscow hospital received 213 hostages in half an hour.",
+  happened: "On October 23, 2002, Chechen separatists took more than 900 people hostage at the Dubrovka Theater in Moscow. Russian forces stormed the building on October 26. More than 730 hostages went free. Investigators attributed 125 deaths to the assault.",
+  why: "The evacuation plan called for city buses but made no provision for medical care aboard them. Witnesses described one paramedic alone with 22 critically ill passengers. Some buses carried no medical staff at all. Several doctors told investigators they had no way to tell what care a patient had already received.\n\nNeither the bus drivers nor the ambulance crews knew which hospital to head for. Four or five buses followed the ambulances to City Hospital No. 13. The hospital 20 meters from the theater took far fewer patients than planned.",
+  changed: "On December 20, 2011, the European Court of Human Rights found two violations of the right to life. One concerned the planning and conduct of the rescue. The other concerned the investigation, which the judges found neither thorough nor independent. The judges found no violation in the decision to use force and gas.\n\nSee also the emergency response at [[case-pearl-harbor|Pearl Harbor]] and the rescue at [[case-tham-luang|Tham Luang]].",
+  disagree: "The official experts found no direct link between the gas and the 125 deaths. The court found that the gas was a primary cause of many deaths.",
+  sources: ["echrFull", "echrNote"]
 },
 {
   id: "bromiley", name: "Elaine Bromiley", year: 2005, where: "England",
