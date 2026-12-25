@@ -14,6 +14,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 - `tools/` holds the workshop:
   - `tools/lib.mjs` says what the sections are and holds the style rules
   - `tools/read.mjs` opens a source and keeps its text, `tools/fulltext.mjs` searches old books, and `tools/entry.mjs` checks, writes and verifies entries
+  - `tools/links.mjs` asks every source whether it still answers, and `tools/online.mjs` runs that and the quote check in one go on a machine that can open websites
   - `tools/ENTRY-FORM.md` describes the form for writing entries and `tools/RESEARCH-BRIEF.md` is the brief for a research helper
   - `tools/views.mjs`, `tools/views-extra.mjs` and `tools/card.mjs` draw the pages and the preview cards, with letters from `tools/glyphs.json`, made by `tools/make-glyphs.mjs`
   - `tools/browser.mjs` runs the browser checks
