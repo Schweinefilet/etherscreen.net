@@ -9,14 +9,14 @@ M0 is done and tagged `m0`. M1 is under way and far from done. The page build th
 `node goal.mjs`, run in parts on December 25 for the commit that gave the timeline, terms and news their ledgers, after `node build.mjs`:
 
 ```
-PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 330 sources.
-FAIL   2 Ledger        1 to fix. 1514 claims and 1 voice sentences. 0 quotes matched word for word against the page, 1930 not on this machine
+PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 327 sources.
+FAIL   2 Ledger        1 to fix. 1507 claims and 1 voice sentences. 0 quotes matched word for word against the page, 1922 not on this machine
 PASS   3 Sources       88 entries, 0 excused
 FAIL   4 Backlog       359 to fix. 342 leads
 FAIL   5 Old faults    15 to fix. 17 of 25 people worked mainly in the United States or Britain
 PASS   6 Addresses     88 pages, 254 old links
-FAIL   7 Links         330 to fix. No source has been asked yet
-PASS   8 Web of links  367 links between 88 entries
+FAIL   7 Links         sources changed since the last run are not asked yet
+PASS   8 Web of links  365 links between 88 entries
 PASS   9 Browser       264 pages opened at 3 widths, light and dark, 1584 times in all
 PASS  10 Access        33 pages of every type, then the keyboard walk
 PASS  11 Weight        heaviest entry page 99 KB (drugs/ether/index.html)
@@ -53,6 +53,8 @@ Gate 13 passes only because there are no pictures yet.
 - `tools/online.mjs` does everything that needs open websites in one command: it runs `entry.mjs verify`, runs the new `tools/links.mjs` for gate 7, and pushes `evidence/` to `goal`. The owner runs it on his Mac: `cd ~/etherscreen.net && git switch goal && git pull && node tools/online.mjs`. What did not match is then listed in `evidence/_unmatched.txt`.
 - Spec sheets, December 25, at the owner’s request: 169 empty fields were filled, each with a source. 345 of 396 fields now hold a value. 17 were searched for and not found, and `evidence/_searches.json` says where. The other 34 have not been looked up or do not apply, such as a WHO listing for mafutsusan, and their rows are left out of the page. “Earliest found” in First patient means the earliest report we came across, not a claim that it was the first. The Orange Book dates for etomidate, midazolam and vecuronium come from a copy of the FDA data (grade C). Replace them with the FDA page when it can be opened. The MAC values for old inhaled drugs come from a veterinary school table of human values (grade C).
 - The line under the site name and the site description are both “The ultimate anesthesiology site.” by the owner’s word. Do not add to it.
+- First run of `tools/online.mjs` on the owner’s Mac, December 25: 1,155 quotes matched, 408 did not, and 10 sources gave no answer. Most misses had three causes. Papers that PubMed Central shows but does not hand out as a file, two-column PDFs read across the columns, and quotes copied through a tool that tidies text. `read.mjs` now reads PDFs in reading order too, opens a page in Chrome when its text only appears there, and uses the Internet Archive for a page that is gone. `verify` gives the closest words on the page for each miss, and takes them over when they are nearly the same, with the same numbers. Read every one of those against its sentence before trusting it.
+- Sources that refuse programs were replaced: the Greener paper on Academia, Plarr’s Lives, FindLaw, CourtListener, Justia, Becker’s, CSIRO, SAGE, Core, DrugBank, Paperity, Otago. Cut with them: Louise Speers and the second mouse study on isoflurane, 156 operations by Hanaoka, Simpson’s view of Greener’s death, Goodman Levy’s cats, the first midazolam report. Not one of these is known to be wrong. We could not check them.
 - Gate 12: 28 short entries rewritten from sources that were opened, sentence by sentence (12 drugs, 13 people, 3 kit) plus the Melbourne, bupivacaine and Murphey cases. Their quotes are `unmatched` until `verify` runs on a machine with web access.
 - Owner’s decision, December 25, 9:44 AM: drugs may carry a standard dose from a label or a primary paper, and how the drug works. The parts are `works` and `dose` on a drug. A dose sentence needs a grade A source, in the entry tool and in gate 3. Doses anywhere else still fail gate 12. Doses on 39 of 42 drugs: no grade A dose was found for mafutsusan, cyclopropane or trichloroethylene. Mechanisms on 39: none found for trichloroethylene, enflurane or desflurane. The 17 drugs that still carried old text were rewritten from sources in the same batch, so every drug has a ledger.
 - Going live: the owner asked for the site at etherscreen.net on December 25. Branch `live` holds what is public. Cloudflare builds it with `node build.mjs` and serves only `dist/` (`wrangler.jsonc`). Cloudflare watches `live`, so every push to it is a public release. Push there only when the owner asks for one. Move `live` forward only to a commit of `goal` whose build, gates 1, 3, 6, 9, 10, 11, 12, 16 and preview check pass.

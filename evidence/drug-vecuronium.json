@@ -13,7 +13,7 @@
   {"part":"spec.family","text":"Aminosteroid","type":"claim","source":"miller","quote":"Vecuronium is an N-demethylated derivative of pancuronium","checked":"2026-12-25","also":[{"source":"labSug","quote":"It forms a complex with the neuromuscular blocking agents rocuronium and vecuronium","checked":"2026-12-25"}]},
   {"part":"spec.firstPatient","text":"Reported in 1980 by Crul and Booij","type":"claim","source":"crul","quote":"First Clinical Experiences with ORG NC 45","checked":"2026-12-25","unmatched":true},
   {"part":"spec.aka","text":"Org NC 45","type":"claim","source":"crul","quote":"Org NC 45 was tested clinically in 18 patients","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.made","text":"David Savage, 1973","type":"claim","source":"mirakhur","quote":"Vecuronium was synthesised in 1973","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"David Savage","type":"claim","source":"nmb","quote":"By demethylation of the A ring nitrogen Savage came up with vecuronium","checked":"2026-12-25","unmatched":true},
   {"part":"spec.approvals","text":"United States, April 30, 1984","type":"claim","source":"obNorcuron","quote":"Apr 30, 1984","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Organon (Norcuron)","type":"claim","source":"obNorcuron","quote":"Organon USA Inc","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative","type":"claim","source":"whoEml","quote":"Powder for injection: 10 mg (bromide) in vial.","checked":"2026-12-25"},

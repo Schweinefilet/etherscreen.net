@@ -14,5 +14,5 @@ const TERMS = [
   { id: "ether-frolic", name: "Ether frolic", text: "A party where people inhaled [[drug-ether|ether]] for fun. [[person-long|Crawford Long]] noticed that he fell and hit himself at them without feeling pain.", sources: ["siLong"] },
   { id: "letheon", name: "Letheon", text: "The name [[person-morton|William Morton]] gave to [[drug-ether|ether]] in his patent application, which did not say what the substance was.", sources: ["siMorton"] },
   { id: "aqualumni", name: "Aqualumni", text: "The name that [[person-waters|Ralph Waters’]] residents in Wisconsin gave themselves in 1937.", sources: ["nlmAqua"] },
-  { id: "green-whistle", name: "Green whistle", text: "The [[drug-methoxyflurane|methoxyflurane]] inhaler that Australian ambulance crews give for pain.", sources: ["csiro"] }
+  { id: "green-whistle", name: "Green whistle", text: "The [[drug-methoxyflurane|methoxyflurane]] inhaler that Australian ambulance crews give for pain.", sources: ["csiro", "porter"] }
 ];

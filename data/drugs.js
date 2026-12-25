@@ -138,11 +138,11 @@ const DRUGS = [
 {
   id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1931, yearIs: "first described", who: "John Aeschlimann, Marc Reinert", status: "use",
   one: "Neostigmine undoes muscle relaxants at the end of an operation.",
-  body: "John Aeschlimann and Marc Reinert described it in a 1931 paper on relatives of physostigmine. Physostigmine comes from a seed once known as the ordeal bean of Old Calabar. In 1934 Mary Walker reported that injections of physostigmine helped a patient with myasthenia gravis for a short time. Her mentor Philip Hamill said that Prostigmin, a brand of neostigmine, did the same.\n\nIn the 1940s it was sometimes given to reverse [[drug-curare|tubocurarine]]. A 2024 review found that [[drug-sugammadex|sugammadex]] works better.",
+  body: "John Aeschlimann and Marc Reinert made 45 relatives of physostigmine, and number 32 became neostigmine. Physostigmine comes from a seed once known as the ordeal bean of Old Calabar. In 1934 Mary Walker reported that injections of physostigmine helped a patient with myasthenia gravis for a short time. Her mentor Philip Hamill said that Prostigmin, a brand of neostigmine, did the same.\n\nIn the 1940s it was sometimes given to reverse [[drug-curare|tubocurarine]]. A 2024 review found that [[drug-sugammadex|sugammadex]] works better.",
   works: "Neostigmine blocks the enzymes that break down acetylcholine, the messenger between nerve and muscle. The extra acetylcholine also slows the heart, so a second drug such as atropine or glycopyrrolate is given with it.",
   dose: "To reverse a muscle relaxant, 0.03 to 0.07 mg/kg by vein. The most in total is 0.07 mg/kg or 5 mg, whichever is less.",
-  spec: { family: "Cholinesterase inhibitor", route: "Intravenous", aka: "Prostigmin, Bloxiverz", made: "Described by John Aeschlimann and Marc Reinert in 1931", firstPatient: "Earliest found: Mary Walker’s two patients with myasthenia, 1935", approvals: "United States, 1939", maker: "Roche (Prostigmin)", who: "Listed in 2025" },
-  sources: ["labNeo", "aesch", "proud", "viets", "neoRev", "neoSug", "litflWalker", "whoEml"]
+  spec: { family: "Cholinesterase inhibitor", route: "Intravenous", aka: "Prostigmin, Bloxiverz", made: "John Aeschlimann and Marc Reinert, 1931", firstPatient: "Earliest found: Mary Walker’s two patients with myasthenia, 1935", approvals: "United States, 1939", maker: "Roche (Prostigmin)", who: "Listed in 2025" },
+  sources: ["labNeo", "viets", "proud", "neoRev", "neoSug", "litflWalker", "whoEml"]
 },
 {
   id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "clinical trials began", who: "Nils Löfgren, Bengt Lundqvist, Torsten Gordh", status: "use",
@@ -190,7 +190,7 @@ const DRUGS = [
   works: "Bupivacaine stops nerves from starting and passing on their signals.",
   dose: "For an epidural in the lower back with the 0.5% solution, 50 to 100 mg. The most in a day is 400 mg. The 0.75% solution is not recommended in childbirth.",
   spec: { approvals: "United States, 1972", aka: "Marcaine", family: "Amide local anesthetic", made: "Bo af Ekenstam, 1957", firstPatient: "Ekenstam himself, under the skin and then at the dentist", maker: "Bofors, then Astra", who: "Listed in 2025", route: "Infiltration, nerve block, caudal, epidural and behind the eye" },
-  sources: ["flaten", "shannon", "lipid", "ropi", "labBup", "bupHist", "whoEml"]
+  sources: ["flaten", "csaBupi", "lipid", "ropi", "labBup", "bupHist", "whoEml"]
 },
 {
   id: "methoxyflurane", name: "Methoxyflurane", cls: "vol", year: 1962, yearIs: "approved in the United States", who: "Abbott Laboratories", status: "lim",
@@ -271,8 +271,8 @@ const DRUGS = [
   works: "Midazolam strengthens GABA, the main signal that quiets nerve cells. For patients on a ventilator there is also [[drug-dexmedetomidine|dexmedetomidine]], which sedates in another way.",
   dose: "Before surgery, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
   disagree: "The Anesthesia Patient Safety Foundation gives 1985 for the approval. KJZZ gives 1984.",
-  spec: { family: "Benzodiazepine", aka: "Versed", made: "Armin Walser’s team, Hoffmann-La Roche, 1973", firstPatient: "Earliest found: Reves and colleagues, 1978", approvals: "United States, December 20, 1985", maker: "Hoffmann-La Roche", who: "Listed in 2025", route: "Intravenous, intramuscular, rectal, nasal and oral" },
-  sources: ["labMid", "kjzz", "apsfMid", "remi", "nprVandy", "labDex", "walserMid", "revesMid", "obVersed", "whoEml"]
+  spec: { family: "Benzodiazepine", aka: "Versed", made: "Armin Walser’s team, Hoffmann-La Roche, 1973", approvals: "United States, December 20, 1985", maker: "Hoffmann-La Roche", who: "Listed in 2025", route: "Intravenous, intramuscular, rectal, nasal and oral" },
+  sources: ["labMid", "kjzz", "apsfMid", "remi", "nprVandy", "labDex", "walserMid", "obVersed", "whoEml"]
 },
 {
   id: "dantrolene", name: "Dantrolene", cls: "oth", year: 1979, yearIs: "approved", who: "Keith Ellis, Gaisford Harrison", status: "use",
@@ -289,18 +289,18 @@ const DRUGS = [
   body: "[[drug-pancuronium|Pancuronium]] blocked receptors in the heart and raised the pulse. David Savage made vecuronium by changing one of its rings, and the new drug spared the heart. J. F. Crul and L. D. J. Booij reported its first use in patients in 1980. Eighteen people received it under the name Org NC 45. Their pulse and blood pressure did not change at the doses tested. Repeated doses did not build up.\n\n[[drug-sugammadex|Sugammadex]] can reverse it.",
   works: "Vecuronium takes the place of acetylcholine at the receptors where nerve meets muscle, and the muscle does not contract.",
   dose: "To start, 0.08 to 0.1 mg/kg by vein, which allows a breathing tube after 2.5 to 3 minutes. That lasts about 25 to 30 minutes.",
-  spec: { family: "Aminosteroid", firstPatient: "Reported in 1980 by Crul and Booij", aka: "Org NC 45", made: "David Savage, 1973", approvals: "United States, April 30, 1984", maker: "Organon (Norcuron)", who: "Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative", route: "Intravenous" },
-  sources: ["miller", "nmb", "crul", "labSug", "labVec", "mirakhur", "obNorcuron", "whoEml"]
+  spec: { family: "Aminosteroid", firstPatient: "Reported in 1980 by Crul and Booij", aka: "Org NC 45", made: "David Savage", approvals: "United States, April 30, 1984", maker: "Organon (Norcuron)", who: "Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative", route: "Intravenous" },
+  sources: ["miller", "nmb", "crul", "labSug", "labVec", "obNorcuron", "whoEml"]
 },
 {
-  id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1981, yearIs: "released in North America", who: "Ross Terrell, Louise Speers", status: "use",
+  id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1981, yearIs: "released", who: "Ross Terrell", status: "use",
   one: "Isoflurane was held back for years by a cancer report that turned out to be wrong.",
-  body: "Ross Terrell made it in 1965. Louise Speers, in the same laboratory, found a way to purify it. In 1975, when a launch was being planned, Thomas Corbett reported liver cancer in mice that had breathed it. The FDA withheld approval until more tests were done.\n\n[[person-eger|Edmond Eger]] and Corbett set up a new study together. The feed of the first mice turned out to hold a fire retardant that causes cancer. It was released in North America in 1981. Its smell limits how fast a patient can be put to sleep with it, unlike [[drug-sevoflurane|sevoflurane]].",
+  body: "It was first made in 1965, two years after [[drug-enflurane|enflurane]]. It did no harm to organs in tests, and its makers planned to release it in 1975. Shortly before that, Thomas Corbett reported liver tumors in mice that had been given it. More studies showed that the cause was a contaminant in the food of the mice, polybrominated biphenyls. The drug was released in 1981.\n\n[[person-eger|Edmond Eger]] helped to develop it. Its smell limits how fast a patient can be put to sleep with it, unlike [[drug-sevoflurane|sevoflurane]].",
   works: "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-halothane|halothane]]. [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.",
   dose: "To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes. To keep the patient asleep, 1% to 2.5% with nitrous oxide.",
-  disagree: "Ball and Westhorpe date the release to 1981. The current label gives 1979 for the first American approval.",
-  spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "Ross Terrell, 1965", firstPatient: "Earliest found: a report published in 1972", approvals: "United States, 1979", maker: "Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539" },
-  sources: ["isoBall", "labIso", "chau", "cdekEnfl", "frostIso", "whoEml", "satuito", "gwpUba"]
+  disagree: "A thesis from the University of Cape Town dates the release to 1981. The current label gives 1979 for the first American approval.",
+  spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "1965", firstPatient: "Earliest found: a report published in 1972", approvals: "United States, 1979", maker: "Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539" },
+  sources: ["isoBall", "snaccEger", "labIso", "chau", "cdekEnfl", "frostIso", "whoEml", "satuito", "gwpUba"]
 },
 {
   id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported", who: "John Stenlake", status: "use",

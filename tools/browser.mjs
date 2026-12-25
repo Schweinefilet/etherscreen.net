@@ -19,6 +19,7 @@ export async function chrome() {
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain', '.csv': 'text/csv' };
 const LIMIT = 150 * 1024;
 
+export const launch = async () => need('puppeteer-core').launch(await chrome());
 export const serve = (dir, port = 0) => new Promise(done => {
   const s = createServer((q, a) => {
     let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';

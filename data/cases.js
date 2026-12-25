@@ -3,12 +3,12 @@
 const CASES = [
 {
   id: "greener", name: "Hannah Greener", year: 1848, where: "Winlaton, England", cause: "toxicity",
-  people: [{ name: "Hannah Greener", status: "historic" }, { name: "Thomas Meggison", status: "historic" }, { name: "John Snow", status: "historic" }, { name: "James Young Simpson", status: "historic" }, { name: "Goodman Levy", status: "historic" }],
+  people: [{ name: "Hannah Greener", status: "historic" }, { name: "Thomas Meggison", status: "historic" }, { name: "John Snow", status: "historic" }, { name: "John Fife", status: "historic" }, { name: "James Young Simpson", status: "historic" }],
   one: "Hannah Greener, 15, died under chloroform on January 28, 1848.",
-  happened: "She was healthy and needed a toenail removed. A few months before, another toenail had come off under [[drug-ether|ether]] without trouble. This time Thomas Meggison gave her [[drug-chloroform|chloroform]] on a cloth. When she looked ill he gave her brandy, and she had difficulty swallowing it. She died within about three minutes of her first breath of chloroform.",
-  why: "The cause is not known. The inquest jury blamed congestion of the lungs, brought on by the chloroform. [[person-snow|John Snow]] disagreed and said that the drug had acted on the nervous system. He thought that a cloth let the drug act too fast, and that another method would avoid it. [[person-simpson|James Young Simpson]], who had introduced chloroform the November before, said that fluid had got into her lungs. A modern review leans toward a sudden failure of the heart’s rhythm.",
-  changed: "The argument over what chloroform does to the body went on for decades. In 1911 Goodman Levy showed in cats that light chloroform anesthesia, together with epinephrine, could stop the heart.\n\nIn 1858 Snow advised that the vapor should make up 4% or 5% of the air.",
-  sources: ["knight", "snowLetter", "wawersik", "snowBristol"]
+  happened: "She lived near Newcastle and needed a toenail removed. Thomas Meggison poured about a teaspoon of [[drug-chloroform|chloroform]] on a tablecloth and held it to her nose. After half a minute her arms went stiff. He gave her brandy, and she had difficulty swallowing it. By his account she was dead within two minutes of the first breath. Hers is the first known death under chloroform, and it came less than three months after [[person-simpson|James Young Simpson]] had introduced the drug.",
+  why: "The inquest blamed congestion of the lungs. The surgeon Sir John Fife thought that something unusual in her constitution was to blame. [[person-snow|John Snow]] disagreed and said that the drug had acted on the nervous system. He thought that a cloth let the drug act too fast, and that another method would avoid it. A local history says that her heart most likely lost its rhythm.",
+  changed: "Snow collected the deaths that followed and wrote about them. In 1858 he advised that the vapor should make up 4% or 5% of the air.",
+  sources: ["wawersik", "snowList", "snowPaper", "winlaton", "snowLetter", "snowBristol"]
 },
 {
   id: "explosion", name: "The exploding anesthetic", year: 1938, where: "Boston, United States", cause: "fire",
@@ -70,7 +70,7 @@ const CASES = [
   one: "Mixed-up pipes at a new emergency wing in Sudbury killed at least nine patients in 1973.",
   happened: "Sudbury General Hospital opened new emergency rooms in May 1973. The gas lines behind the wall had been swapped, so the oxygen outlet gave [[drug-nitrous|nitrous oxide]]. Patients who were short of oxygen were given a gas with none in it. Later, 23 deaths there looked suspicious. An inquest tied at least nine of them to the gas.",
   why: "The plans for the gas system were wrong. Nobody tested the gas before patients came in. The blame was shared out, and some of it went to the hospital.",
-  changed: "In 1977 the same fault was found at Suburban General Hospital in Norristown, Pennsylvania. About 300 patients there had been given nitrous oxide by mistake, and as many as five may have died of it. We found no final count.\n\nIn December 1987 two patients died in the same way at a national hospital in Kyushu, Japan. A third patient objected to the mask, and the doctor sniffed the gas and found the mistake. Japan adopted a national standard for hospital gas pipes in 1990. [[case-murphey|Charlene Murphey]] died after a mix-up of drugs.",
+  changed: "In 1977 the same fault was found at Suburban General Hospital in Norristown, Pennsylvania. About 300 patients there had been given nitrous oxide by mistake, and as many as five may have died of it.\n\nIn December 1987 two patients died in the same way at a national hospital in Kyushu, Japan. A third patient objected to the mask, and the doctor sniffed the gas and found the mistake. Japan adopted a national standard for hospital gas pipes in 1990. [[case-murphey|Charlene Murphey]] died after a mix-up of drugs.",
   sources: ["cbcSudbury", "timeNorristown", "apsfJapan", "nprVandy"]
 },
 {
@@ -78,11 +78,10 @@ const CASES = [
   people: [{ name: "George Albright", status: "recent" }, { name: "Sol Shnider", status: "historic" }],
   notPeople: "San Francisco",
   one: "A 1979 editorial warned that bupivacaine could stop the heart.",
-  happened: "[[drug-bupivacaine|Bupivacaine]] went on sale in 1965 and soon became a favorite for regional anesthesia. In the 1970s reports appeared of patients whose hearts stopped soon after an injection. In 1979 George Albright, an assistant professor at Stanford, sent the journal Anesthesiology a paper on five such cases. Reviewers called them anecdotes and advised against publication. The editor ran the paper that October as an editorial. Albright called it “Cardiac arrest following regional anesthesia with etidocaine or bupivacaine”.",
-  why: "Albright thought that bupivacaine and a related drug, etidocaine, harmed the heart at doses close to those in normal use. He suspected that the drug had been injected into a vein by accident. Seizure and collapse came almost together, and resuscitation was difficult and long. Many anesthesiologists blamed lack of oxygen or poor resuscitation. In January 1984 Sol Shnider’s group in San Francisco reported dangerous heart rhythms in sheep after bupivacaine and none after [[drug-lidocaine|lidocaine]].",
+  happened: "[[drug-bupivacaine|Bupivacaine]] went on sale in 1965 and soon became a favorite for regional anesthesia. In the 1970s reports appeared of patients whose hearts stopped soon after an injection. In 1979 George Albright, an assistant professor at Stanford, sent the journal Anesthesiology a paper on five such cases. Reviewers called them anecdotes and advised against publication. The editor ran the paper as an editorial. Albright called it “Cardiac arrest following regional anesthesia with etidocaine or bupivacaine”.",
+  why: "Albright thought that bupivacaine and a related drug, etidocaine, harmed the heart at doses close to those in normal use. Many anesthesiologists blamed lack of oxygen or poor resuscitation. In January 1984 Sol Shnider’s group in San Francisco reported dangerous heart rhythms in sheep after bupivacaine and none after [[drug-lidocaine|lidocaine]].",
   changed: "In August 1983 the FDA wrote to American doctors to advise against the strongest solution, 0.75%, for epidurals in childbirth. At a meeting that October Albright presented 49 cardiac arrests, with 21 deaths. Britain and Canada also stopped using that strength in childbirth.\n\nThe search for a safer drug led to [[drug-ropivacaine|ropivacaine]]. A treatment came later, when a fat emulsion proved to protect the heart.",
-  disagree: "The California society counts five cases in Albright’s paper. Shannon and Douglas count six.",
-  sources: ["shannon", "csaBupi", "albright79", "killoran"]
+  sources: ["csaBupi", "albright79", "killoran"]
 },
 {
   id: "moscow", name: "The Moscow theater", year: 2002, where: "Moscow, Russia", cause: "coordination", field: "intensive-care",
@@ -112,9 +111,9 @@ const CASES = [
   one: "Reused syringes and shared vials spread hepatitis C at endoscopy clinics in Las Vegas.",
   happened: "On January 2, 2008, Nevada’s health division told the CDC about a cluster of hepatitis C. Six people had fallen ill in the second half of 2007. All six had been to one endoscopy clinic, and five of them on the same day in September.",
   why: "Patients there were sedated with [[drug-propofol|propofol]] from vials meant for one person each. Staff used the same syringe again on a patient, which could carry blood into the vial. What was left in the vial went to the next patient.",
-  changed: "More than 60,000 former patients were told to get tested. The CDC counts nine infections as part of the outbreak, and another 106 that may have been. Dipak Desai was the founding member and managing partner of the clinic. The Nevada Supreme Court found that Desai had encouraged the nurses to reuse vials. A jury convicted him, and he was sentenced to life in prison.\n\nHe died in prison in April 2017. That July the court threw out the conviction for second-degree murder, for lack of evidence, and upheld the others. See also [[case-woolley-roe|Woolley and Roe]].",
+  changed: "More than 60,000 former patients were told to get tested. The CDC counts nine infections as part of the outbreak, and another 106 that may have been. Dipak Desai was the founding member and managing partner of the clinic. The court record says that the nurses put used syringes back into vials and used the vials again. A jury convicted him, and in 2013 he was sentenced to 18 years to life in prison.\n\nHe died in prison in April 2017. That July the court threw out the conviction for second-degree murder, for lack of evidence, and upheld the others. See also [[case-woolley-roe|Woolley and Roe]].",
   disagree: "The CDC’s first report in 2008 gives about 40,000 patients who were told. Its later table gives more than 60,000.",
-  sources: ["cdcTable", "mmwrVegas", "desaiLaw", "beckDesai", "roeCourt"]
+  sources: ["cdcTable", "mmwrVegas", "desaiCourt", "beckDesai", "roeCourt"]
 },
 {
   id: "jackson", name: "Michael Jackson", year: 2009, where: "Los Angeles, United States", cause: "monitoring",

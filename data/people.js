@@ -6,8 +6,8 @@ const PEOPLE = [
 {
   id: "hanaoka", name: "Hanaoka Seishu", life: "1760 to 1835", born: 1760, died: 1835, country: "Japan", base: "JP",
   one: "Hanaoka Seishu removed a breast tumor under general anesthesia on October 13, 1804.",
-  body: "He was born in a village in Wakayama, the son and grandson of doctors. He spent decades working on an anesthetic that patients could drink. He called it [[drug-tsusensan|Mafutsusan]], and it held six herbs. His wife, Kae, was the first person to try it. In all he did 156 operations for breast cancer.\n\nThe operation of 1804 came 38 years before [[person-long|Crawford Long]] used [[drug-ether|ether]] in Georgia.",
-  sources: ["jsaHistory", "kotler", "izuo1804"]
+  body: "He was born on October 23, 1760, the son of a doctor. From 1782 he studied medicine in Kyoto for three years, and then he went back to his village, Hirayama. There he worked on an anesthetic that patients could drink. He called it [[drug-tsusensan|Mafutsusan]], and it held six herbs. His mother, Otsugi, and his wife, Kae, both offered to try it first.\n\nThe operation of 1804 came 38 years before [[person-long|Crawford Long]] used [[drug-ether|ether]] in Georgia.",
+  sources: ["jsaHistory", "kotler", "rscWilkinson", "izuo1804"]
 },
 {
   id: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
@@ -32,9 +32,9 @@ const PEOPLE = [
 {
   id: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, died: 1870, country: "Scotland", base: "GB",
   one: "James Young Simpson was the Edinburgh obstetrician who introduced chloroform in 1847.",
-  body: "Born in Bathgate in 1811, he won the chair of midwifery at Edinburgh in 1840 by one vote. In January 1847 he began to use [[drug-ether|ether]] in childbirth. On November 4 he tried [[drug-chloroform|chloroform]] on himself, and that month he gave it to patients. When [[case-greener|Hannah Greener]] died under it three months later, he blamed fluid in her lungs.\n\nSimpson answered religious objections to painless birth in print. He was made a baronet in 1866.",
+  body: "Born in Bathgate in 1811, he won the chair of midwifery at Edinburgh in 1840 by one vote. In January 1847 he began to use [[drug-ether|ether]] in childbirth. On November 4 he tried [[drug-chloroform|chloroform]] on himself, and that month he gave it to patients. The first death under it, that of [[case-greener|Hannah Greener]], came within three months.\n\nSimpson answered religious objections to painless birth in print. He was made a baronet in 1866.",
   disagree: "The Embryo Project reports that people objected on religious grounds. Theodore Dalrymple, writing in the BMJ, holds that Simpson made the objections up himself.",
-  sources: ["asa", "embSimpson", "wawersik", "knight", "dalrymple"]
+  sources: ["asa", "embSimpson", "wawersik", "dalrymple"]
 },
 {
   id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
@@ -96,8 +96,8 @@ const PEOPLE = [
 {
   id: "macintosh", name: "Robert Macintosh", life: "1897 to 1989", born: 1897, died: 1989, country: "New Zealand, then England", base: "GB",
   one: "Robert Macintosh became professor of anesthetics at Oxford in 1937.",
-  body: "He was born in Timaru, New Zealand, and came to Britain in the First World War. Late in the war he was shot down over France and taken prisoner. He played golf with Lord Nuffield, who gave his name to the chair. In the Second World War his department worked on artificial ventilation, and on a vaporizer that gave a known amount of [[drug-ether|ether]].\n\n[[person-magill|Ivan Magill]] had published a laryngoscope for anesthetists in 1926. Macintosh gave his a [[kit-blade|curved blade]]. His book on spinal anesthesia warned of the danger behind [[case-woolley-roe|the Woolley and Roe case]]. He was knighted in 1955.",
-  sources: ["rcsMac", "aaMac", "mclachlan", "roeCourt"]
+  body: "He was born in Timaru, New Zealand, and came to Britain in the First World War. He was a pilot, and he was shot down on May 26, 1917. He tried several times to escape from prison camps. In a talk at a golf club he told Lord Nuffield that a gift to Oxford for new professors had left out anesthetics, and Nuffield added a chair. In the Second World War he advised the air force and the navy, and he helped to test life jackets.\n\n[[person-magill|Ivan Magill]] had published a laryngoscope for anesthetists in 1926. Macintosh gave his a [[kit-blade|curved blade]]. His book on spinal anesthesia warned of the danger behind [[case-woolley-roe|the Woolley and Roe case]]. He was knighted in 1955.",
+  sources: ["rcsMac", "aaMac", "timaruMac", "mclachlan", "roeCourt"]
 },
 {
   id: "apgar", name: "Virginia Apgar", life: "1909 to 1974", born: 1909, died: 1974, country: "United States", base: "US",
@@ -141,7 +141,7 @@ const PEOPLE = [
   id: "eger", name: "Edmond Eger II", life: "1930 to 2017", born: 1930, died: 2017, country: "United States", base: "US",
   one: "Edmond Eger gave anesthesia a standard way to compare the strength of inhaled drugs.",
   body: "He was born in Chicago on September 3, 1930, and joined the University of California, San Francisco, in 1960. In 1963 he and Giles Merkel published the first paper on [[slang|MAC]], the minimal anesthetic concentration. They measured how much gas had to be in the lungs to stop a dog from moving. The drug they studied was halopropane, which was later dropped.\n\nHe helped to develop [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]]. In his last two decades of research he tried to find out how inhaled anesthetics work. A former colleague wrote that the question is still open. He died on August 26, 2017.",
-  sources: ["csaEger", "ucsfEger", "snaccEger"]
+  sources: ["csaEger", "ucsfEger", "lEger", "snaccEger"]
 },
 {
   id: "aoyagi", name: "Takuo Aoyagi", life: "1936 to 2020", born: 1936, died: 2020, country: "Japan", base: "JP",

@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"George Albright warns that [[case-albright|bupivacaine can stop the heart]].","type":"claim","source":"shannon","quote":"In October 1979, Albright wrote an editorial warning of the risks of cardiac toxicity due to bupivacaine and etidocaine.","checked":"2026-12-25","unmatched":true}
+  {"part":"text","text":"George Albright warns that [[case-albright|bupivacaine can stop the heart]].","type":"claim","source":"csaBupi","quote":"In 1979, Stanford Assistant Professor George A. Albright, MD (1931-2020), submitted a manuscript to Anesthesiology","checked":"2026-12-25","unmatched":true,"also":[{"source":"csaBupi","quote":"administration of highly lipid soluble local anesthetics resulted in almost immediate cardiovascular collapse","unmatched":true,"checked":"2026-12-25"}]}
 ]

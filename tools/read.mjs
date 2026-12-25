@@ -8,7 +8,7 @@ import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import vm from 'node:vm';
-import { TOOLS } from './lib.mjs';
+import { TOOLS, ROOT } from './lib.mjs';
 
 export const CACHE = join(TOOLS, 'cache');
 const AGENT = 'Mozilla/5.0 (compatible; source-checker/1.0)';
@@ -16,7 +16,7 @@ const REFUSAL = /just a moment\.\.\.|enable javascript and cookies|captcha|acces
 const file = url => join(CACHE, createHash('sha1').update(url).digest('hex') + '.json');
 export const cached = url => existsSync(file(url)) ? JSON.parse(readFileSync(file(url), 'utf8')) : null;
 
-const NAMED = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', eacute: 'é', oslash: 'ø', ouml: 'ö', uuml: 'ü', auml: 'ä', deg: '°', middot: '·', pound: '£', times: '×' };
+const NAMED = { nbsp: ' ', shy: '\u00ad', thinsp: ' ', minus: '−', plusmn: '±', reg: '®', trade: '™', alpha: 'α', beta: 'β', gamma: 'γ', kappa: 'κ', le: '≤', ge: '≥', aacute: 'á', oacute: 'ó', iacute: 'í', egrave: 'è', ccedil: 'ç', ntilde: 'ñ', aring: 'å', aelig: 'æ', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', eacute: 'é', oslash: 'ø', ouml: 'ö', uuml: 'ü', auml: 'ä', deg: '°', middot: '·', pound: '£', times: '×' };
 const decode = s => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&([a-z]+);/gi, (m, n) => NAMED[n] ?? m);
 const strip = html => decode(html.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(script|style|noscript|svg|nav|template)\b[\s\S]*?<\/\1>/gi, ' ')
   .replace(/<\/(p|div|li|h\d|tr|section|article|title|abstract|sec|caption|ref|blockquote|dd|dt)>|<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '))
@@ -32,9 +32,29 @@ async function turn() {
   }
 }
 
-export async function read(url, fresh = false) {
+// A page whose text only appears once its scripts have run, or a paper the library shows in a browser but does not hand out as a file,
+// is opened in Chrome, one at a time. A page that asks whether we are human counts as a refusal and is left alone.
+let queue = Promise.resolve(), chrome;
+const show = url => queue = queue.catch(() => {}).then(async () => {
+  chrome ??= await (await import('./browser.mjs')).launch();
+  const tab = await chrome.newPage();
+  try {
+    const r = await tab.goto(url, { waitUntil: 'networkidle2', timeout: 45000 }).catch(() => null);
+    await new Promise(done => setTimeout(done, 1500));
+    const text = await tab.evaluate(() => document.body?.innerText ?? '');
+    if (r && r.status() >= 400) throw new Error(`${r.status()} from ${new URL(url).host} in a browser too. Use another source.`);
+    if (text.length < 3000 && REFUSAL.test(text)) throw new Error(`${new URL(url).host} refuses programs. Use another source.`);
+    return text.replace(/[ \t\u00a0]+/g, ' ').trim();
+  } finally { await tab.close(); }
+});
+export const done = async () => { await queue.catch(() => {}); await chrome?.close(); chrome = null; };
+
+// The copy that the Internet Archive holds, for a page that is gone. Never used for a site that refuses.
+const archived = url => { try { const a = Object.values(JSON.parse(readFileSync(join(ROOT, 'evidence', '_links.json'), 'utf8'))).find(l => l.url === url)?.archive; return a?.replace(/(\/web\/\d+)\//, '$1id_/'); } catch { return null; } };
+
+export async function read(url, fresh = false, look = false) {
   const kept = !fresh && cached(url);
-  if (kept) return kept;
+  if (kept?.v === 2 && (!look || kept.shown || kept.pdf)) return kept;
   let from = url, m;
   // The National Library of Medicine offers its open papers and abstracts to programs at these addresses.
   if (m = url.match(/PMC(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=${m[1]}`;
@@ -46,20 +66,24 @@ export async function read(url, fresh = false) {
     if (r && !(r.status === 429 && from.includes('eutils'))) break;
     await new Promise(done => setTimeout(done, 1500 * 2 ** i * (.7 + Math.random())));
   }
+  if ([404, 410].includes(r?.status) && archived(url)) { from = archived(url); try { r = await fetch(from, { headers: { 'user-agent': AGENT }, signal: AbortSignal.timeout(60000) }); } catch { /* keep the first answer */ } }
   if (!r) throw new Error(`no answer from ${new URL(from).host} (${why?.cause?.code ?? why?.name}). Try again later.`);
   const type = r.headers.get('content-type') || '', bytes = Buffer.from(await r.arrayBuffer());
-  let text;
+  let text, shown = false, pdf = false;
   if (type.includes('pdf') || bytes.subarray(0, 5).toString() === '%PDF-') {
+    pdf = true;
     const p = join(tmpdir(), 'read-' + process.pid + '-' + Math.random().toString(36).slice(2) + '.pdf');
     writeFileSync(p, bytes);
-    text = execFileSync('pdftotext', ['-layout', p, '-'], { maxBuffer: 1e9 }).toString().replace(/[ \t]+/g, ' ');
+    // Once as it looks on the page, and once in reading order, for pages with two columns.
+    text = [['-layout'], []].map(o => execFileSync('pdftotext', [...o, p, '-'], { maxBuffer: 1e9 }).toString()).join('\n\n').replace(/[ \t]+/g, ' ');
   } else {
     const raw = new TextDecoder(/charset=([\w-]+)/i.exec(type)?.[1] || 'utf-8').decode(bytes);
     text = type.includes('text/plain') ? raw : strip(raw);
+    if (r.ok && r.status !== 202 && (look || text.length < 400 || (from.includes('db=pmc') && !/<body[\s>]/.test(raw)))) { text = await show(url); shown = true; }
   }
   if (!r.ok || (text.length < 3000 && REFUSAL.test(text))) throw new Error(`${r.status} from ${new URL(from).host}. ${REFUSAL.test(text) ? 'It refuses programs. Use another source.' : ''}`);
   if (text.length < 80) throw new Error('The page came back with no text in it.');
-  const page = { url, date: new Date().toISOString().slice(0, 10), text };
+  const page = { v: 2, shown, pdf, url, date: new Date().toISOString().slice(0, 10), text };
   mkdirSync(CACHE, { recursive: true });
   writeFileSync(file(url), JSON.stringify(page));
   return page;
@@ -71,10 +95,30 @@ export const holds = (text, quote) => {
   const t = plain(text), t2 = plain(text.replace(/-\s*\n\s*/g, '-')), bits = plain(quote).split(/\s*(?:\.\.\.|…)\s*/).filter(Boolean);
   const inOrder = t => { let at = 0; for (const b of bits) { const i = t.indexOf(b, at); if (i < 0) return false; at = i + b.length; } return bits.length > 0; };
   if (inOrder(t) || inOrder(t2)) return true;
-  // Scans break words over lines. Compare once more with every hyphen and the space after it taken out.
-  const flat = s => s.replace(/-\s*/g, ''), f = flat(plain(text)); let at = 0;
+  // Scans break words over lines. A small raised letter or number can stand apart from its word. Compare once more with every hyphen and space taken out.
+  const flat = s => s.replace(/-|\s/g, ''), f = flat(plain(text)); let at = 0;
   return bits.length > 0 && bits.every(b => { const i = f.indexOf(flat(b), at); at = i + 1; return i >= 0; });
 };
+
+// The words on the page that come closest to a quote, for a quote that was copied with small mistakes. A number that differs rules a passage out.
+export function nearest(text, quote) {
+  const word = w => plain(w).replace(/[^\p{L}\p{N}%]/gu, ''), toks = text.replace(/\u00ad|-\s*\n\s*/g, '').split(/\s+/).filter(Boolean), t = toks.map(word), q = quote.split(/\s+/).map(word).filter(Boolean), n = q.length;
+  const bag = {}; for (const w of q) bag[w] = (bag[w] ?? 0) + 1;
+  let have = {}, hits = 0; const len = Math.min(n + 3, t.length), spots = [];
+  const put = (w, by) => { if (!bag[w]) return; const was = Math.min(have[w] ?? 0, bag[w]); have[w] = (have[w] ?? 0) + by; hits += Math.min(have[w], bag[w]) - was; };
+  for (let i = 0; i < t.length; i++) { put(t[i], 1); if (i >= len) put(t[i - len], -1); if (i >= len - 1 && hits >= n * .5) spots.push([hits, i - len + 1]); }
+  let best = null;
+  for (const [, at] of spots.sort((a, b) => b[0] - a[0]).slice(0, 40)) {
+    const w = t.slice(at, at + len), L = Array.from({ length: n + 1 }, () => new Array(w.length + 1).fill(0));
+    for (let i = n - 1; i >= 0; i--) for (let j = w.length - 1; j >= 0; j--) L[i][j] = q[i] === w[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    let i = 0, j = 0, first = -1, last = -1; while (i < n && j < w.length) if (q[i] === w[j]) { if (first < 0) first = j; last = j; i++; j++; } else L[i + 1][j] >= L[i][j + 1] ? i++ : j++;
+    const score = L[0][0] / Math.max(n, last - first + 1);
+    if (!best || score > best.score) best = { score, quote: toks.slice(at + first, at + last + 1).join(' ') };
+  }
+  if (!best) return null;
+  const nums = s => plain(s).match(/\d[\d.,]*/g)?.map(x => x.replace(/[.,]+$/, '')).sort().join(' ') ?? '';
+  return { ...best, same: nums(best.quote) === nums(quote) };
+}
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop())) {
   const [what, ...find] = process.argv.slice(2);

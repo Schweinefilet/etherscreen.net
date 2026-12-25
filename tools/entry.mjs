@@ -10,7 +10,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { KINDS, ROWS, ROOT, load, slug, bare, words, style, sentences, joinRows, ledger, ledgerFile, cites, linksIn, entries, partsOf } from './lib.mjs';
-import { cached, read, holds } from './read.mjs';
+import { cached, read, holds, nearest, done } from './read.mjs';
 
 const today = new Date().toISOString().slice(0, 10);
 const NUMBER = new Set(['year', 'born', 'died', 'left']);
@@ -190,24 +190,32 @@ if (process.argv[1]?.endsWith('entry.mjs')) {
     }
     console.log(`${cmd === 'add' ? 'Wrote' : 'Good:'} ${p.items.length} entries, ${p.items.reduce((n, i) => n + Object.values(i.parts).flat().length, 0)} rows.`);
   } else if (cmd === 'verify') {
-    let good = 0; const left = [], S = d.SOURCES, tried = {}, files = readdirSync(join(ROOT, 'evidence')).filter(f => !f.startsWith('_'));
+    let good = 0; const left = [], mended = [], S = d.SOURCES, tried = {}, files = readdirSync(join(ROOT, 'evidence')).filter(f => !f.startsWith('_'));
     // Open the pages first, eight at a time. Nothing is asked of one address twice.
     const urls = [...new Set(files.flatMap(f => JSON.parse(readFileSync(join(ROOT, 'evidence', f), 'utf8')).flatMap(r => [r, ...(r.also ?? [])]).filter(c => c.unmatched && S[c.source]).map(c => S[c.source][1])))];
     let n = 0; const next = urls.values(), worker = async () => { for (const url of next) { tried[url] = await read(url).catch(e => ({ error: e.message })); if (++n % 25 === 0 || n === urls.length) console.log(`${n} of ${urls.length} pages opened`); } };
     await Promise.all(Array.from({ length: 8 }, worker));
+    // A page on which nothing at all was found may only show its text in a browser. Look at it once more that way.
+    const quotes = {}; for (const f of files) for (const r of JSON.parse(readFileSync(join(ROOT, 'evidence', f), 'utf8'))) for (const c of [r, ...(r.also ?? [])]) if (c.unmatched && S[c.source]) (quotes[S[c.source][1]] ??= []).push(c.quote);
+    for (const url of urls) { const p = tried[url]; if (!p.error && !p.pdf && !p.shown && !quotes[url].some(q => holds(p.text, q) || nearest(p.text, q)?.score >= .8)) tried[url] = await read(url, false, true).catch(() => p); }
     for (const f of files) {
       const at = join(ROOT, 'evidence', f), rows = JSON.parse(readFileSync(at, 'utf8')); let changed = false;
       for (const r of rows) for (const c of [r, ...(r.also ?? [])]) if (c.unmatched) {
         const url = S[c.source]?.[1]; if (!url) { left.push(`${f}: unknown source ${c.source}`); continue; }
         const page = await (tried[url] ??= read(url).catch(e => ({ error: e.message })));
         if (page.error) left.push(`${f}: ${c.source} could not be opened: ${page.error}`);
-        else if (!holds(page.text, c.quote)) left.push(`${f}: quote is not on the page (${c.source}): "${c.quote}"\n    for: ${r.text.slice(0, 110)}`);
+        else if (!holds(page.text, c.quote)) {
+          const n = nearest(page.text, c.quote), near = n && `\n    page: "${n.quote.split(' ').slice(0, 45).join(' ')}"`;
+          if (n?.same && n.score >= .8 && n.quote.split(' ').length <= 25 && holds(page.text, n.quote)) { mended.push(`${f} (${c.source}): "${c.quote}"${near}\n    for: ${r.text}`); c.quote = n.quote; delete c.unmatched; c.checked = today; changed = true; }
+          else left.push(`${f}: quote is not on the page (${c.source}): "${c.quote}"${near ?? ''}\n    for: ${r.text.slice(0, 160)}`);
+        }
         else { delete c.unmatched; c.checked = today; good++; changed = true; }
       }
       if (changed) writeFileSync(at, '[\n' + rows.map(r => '  ' + JSON.stringify(r)).join(',\n') + '\n]\n');
     }
-    const sum = `${good} quotes matched, ${left.length} left.`;
-    writeFileSync(join(ROOT, 'evidence', '_unmatched.txt'), `${today}. ${sum}\n\n${left.join('\n')}\n`);
+    await done();
+    const sum = `${good} quotes matched, ${mended.length} took the page’s own words, ${left.length} left.`;
+    writeFileSync(join(ROOT, 'evidence', '_unmatched.txt'), `${today}. ${sum}\n\n${left.join('\n')}\n\nTook the page’s own words, to be read against the sentence:\n\n${mended.join('\n')}\n`);
     console.log(`${sum} The list is in evidence/_unmatched.txt.`);
     process.exit(left.length ? 1 : 0);
   } else console.log('check, add, show or verify. See the top of this file.');

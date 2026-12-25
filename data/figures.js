@@ -8,7 +8,7 @@ const FIGURES = {
   // Deaths per million anesthetics
   deaths: {
     rows: [['Ten US hospitals, 1948 to 1952', 641], ['World, before the 1970s', 357], ['World, 1990s and 2000s', 34]],
-    sources: ['bt', 'bain', 'sr', 'li', 'ja']
+    sources: ['bt', 'bain', 'sr', 'li']
   },
   labelSources: ['astm', 'asaLabels', 'labels']
 };
