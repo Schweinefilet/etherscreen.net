@@ -30,7 +30,23 @@ GATES 11/16 PASS
 
 Gate 13 passes only because there are no pictures yet.
 
-`node goal.mjs --selftest` ended with `SELFTEST 16/16 CAUGHT`.
+`node goal.mjs --selftest` ended with `SELFTEST 16/16 CAUGHT` on the commit that went live.
+
+## Handed over on December 25, 2026
+
+The owner gave the work to the next agent. `live` was moved to 51e9248 at 12:43 PM Eastern on his word, and the public site was opened afterward: the cloth and the corrected pages show. Anything after that commit is on `goal` only.
+
+The owner’s decisions so far, which win over GOAL.md:
+
+1. Standard doses are allowed in the `dose` part of a drug, each on a grade A source. How a drug works goes in `works`.
+2. The nurse in `case-murphey` and the girl in `case-sudbury` stay unnamed everywhere.
+3. The line under the site name and the site description are “The ultimate anesthesiology site.” and nothing more.
+4. No quips, no catchphrases, no paragraphs on how careful the site is.
+5. `live` is the public site. Push there only when he asks for a release.
+6. The cloth in the header belongs to another session of his, which also commits to `goal`. Fetch before each push and leave `js/drape.js` and the drape tools alone.
+7. New, 12:43 PM, not started: every drug entry gets its molecular formula and its skeletal structure. It can be small, inside the existing entry, and needs no box of its own.
+
+How to do number 7 (our suggestion, his only words are the ones above). The formula as text and the structure as inline SVG in `currentColor`, so that it reads in light and dark. Draw it from the record in PubChem or another sourced structure file, never by hand or from memory, and put the record in the ledger. Show stereochemistry for a single isomer, such as ropivacaine. Say which form is shown for a salt, such as succinylcholine chloride, and for a mixture, such as ketamine, atracurium and althesin, which is two steroids. Mafutsusan is a herbal mixture and has no structure of its own. Xenon is one atom. Let `check.mjs` count the atoms in each structure and compare them with the formula. Give every drawing alt text. The heaviest drug page is at 117 KB of the 150 KB that gate 11 allows.
 
 ## M1 repair log
 
@@ -46,7 +62,7 @@ Gate 13 passes only because there are no pictures yet.
 - One-liners and closing jokes on drugs, people, kit, cases, terms and events are now plain facts taken from the entries’ own text. They have the entry’s sources but no claim-level quotes until each entry is repaired.
 - Rapacuronium and cipepofol rewritten with ledgers, on grade A papers and the US regulation. That closed gate 3. Their quotes are marked `unmatched` because this machine cannot open websites. Run `node tools/entry.mjs verify` on one that can.
 - The owner follows on a private preview. After each batch: `node tools/preview.mjs folder`, `node tools/preview-check.mjs folder`, then publish the folder to the same private page.
-- Work stops at each newly passing gate until the owner says go. Score after gate 8: 11/16 (1, 3, 6, 8, 9, 10, 11, 12, 13, 14, 16).
+- Until the handover, work stopped at each newly passing gate for the owner’s word. The next agent does not have to. Score after gate 8: 11/16 (1, 3, 6, 8, 9, 10, 11, 12, 13, 14, 16).
 - Gate 14, December 25: the last eleven case files were rewritten from sources, each with its list of people and a cause. Every case file now has a ledger. The two Thai rescuers in the cave case, the staff in the Logsdail case and the nurses in the Las Vegas case stay unnamed. The Las Vegas case names the clinic’s owner, whose convictions were upheld except for one. The Hutter theory in Woolley and Roe was left out, because its page can’t be read by programs.
 - Gate 8, December 25: every entry has two links in and two out, and every event links to an entry. The last twelve people and the cuff and capnograph pages that still carried old text were rewritten from sources, so all 88 entries have a ledger. Cut because no source that programs can open backs it: the dog’s name and the public tank in the cuff story, Luft, Elam and Smalhout on the capnograph page, Macintosh’s birth name and escapes, Smith’s age and presidency, the part Severinghaus played for Aoyagi. The capnograph is dated by 1978, when the Netherlands made it a standard. Smith’s birth year was searched for and not found, so his entry has an `order` that only places him in lists. 
 - Gate 2, December 25: all 72 events, 15 terms and 5 news items were rewritten with ledgers, so every claim on the site has a source and a quote. Dates corrected on the way: the FDA approved sevoflurane on June 7, 1995, not June 6, and Macintosh’s blade came out on February 13, 1943. Xenon in 1951 and the WHO’s removal of halothane in 2025 now give only the year, because the sources do. No source from the Wood Library-Museum is cited any more. What is left of gate 2 is the word for word check of 1,563 waiting quotes, which this machine cannot do.
@@ -87,9 +103,9 @@ Gate 13 passes only because there are no pictures yet.
 
 ## The next three steps
 
-1. When the owner has run `tools/online.mjs`, mend each quote and source it lists (gates 2 and 7).
-2. Work through the backlog (gate 4) in batches.
-3. Run the M1 review of 40 claims, fix the misses, tag `m1` and go on to M2.
+1. Run `node tools/online.mjs` on a machine whose shell can open websites, such as the owner’s Mac. 109 quotes and 16 sources wait for it. Mend what it lists in `evidence/_unmatched.txt` (gates 2 and 7).
+2. Add the formula and the structure to the 42 drugs (owner’s request, above).
+3. Run the M1 review of 40 claims with a fresh reader, fix the misses and tag `m1`. Then go on in the order of GOAL.md. Gate 5 is large: eleven Fields pages, pictures, a second source for 30 countries, violet and green drugs, and people from outside the United States and Britain. Gate 4 is the backlog of 342 leads.
 
 ## Setting up a machine
 
