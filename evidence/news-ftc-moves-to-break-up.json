@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"A proposed order would end the company’s exclusive contracts at 10 hospitals in the Dallas and Houston areas.","type":"claim","source":"beckerFtc","quote":"Under a proposed stipulated final order filed Dec. 21, USAP would relinquish exclusive contracts with 10 Texas hospitals","checked":"2026-12-25","unmatched":true,"also":[{"source":"beckerFtc","quote":"USAP agreed to relinquish exclusive anesthesia contracts with five hospitals in the Dallas-Fort Worth area","unmatched":true,"checked":"2026-12-25"}]},
+  {"part":"text","text":"The company neither admits nor denies the allegations.","type":"claim","source":"beckerFtc","quote":"USAP neither admits nor denies the allegations under the proposed settlement.","checked":"2026-12-25","unmatched":true}
+]

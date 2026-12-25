@@ -3,7 +3,7 @@
 //   node tools/entry.mjs check <file>        says what is wrong, changes nothing
 //   node tools/entry.mjs add <file>          checks, then writes. An entry with the same id is replaced
 //   node tools/entry.mjs show <kind-id ...>  prints entries in the same form, ready to edit and add again
-//   node tools/entry.mjs verify              opens the source of every quote marked "unmatched" and takes the mark off when the words are there
+//   node tools/entry.mjs verify              opens the source of every quote marked "unmatched" and takes the mark off when the words are there. What is left is listed in evidence/_unmatched.txt
 // --offline, with check or add, is for a machine that cannot reach the source. The quote is then kept with the mark "unmatched",
 // gate 2 fails on it, and verify settles it later on a machine that can.
 // The form is described in tools/ENTRY-FORM.md.
@@ -190,8 +190,12 @@ if (process.argv[1]?.endsWith('entry.mjs')) {
     }
     console.log(`${cmd === 'add' ? 'Wrote' : 'Good:'} ${p.items.length} entries, ${p.items.reduce((n, i) => n + Object.values(i.parts).flat().length, 0)} rows.`);
   } else if (cmd === 'verify') {
-    let good = 0; const left = [], S = d.SOURCES, tried = {};
-    for (const f of readdirSync(join(ROOT, 'evidence')).filter(f => !f.startsWith('_'))) {
+    let good = 0; const left = [], S = d.SOURCES, tried = {}, files = readdirSync(join(ROOT, 'evidence')).filter(f => !f.startsWith('_'));
+    // Open the pages first, eight at a time. Nothing is asked of one address twice.
+    const urls = [...new Set(files.flatMap(f => JSON.parse(readFileSync(join(ROOT, 'evidence', f), 'utf8')).flatMap(r => [r, ...(r.also ?? [])]).filter(c => c.unmatched && S[c.source]).map(c => S[c.source][1])))];
+    let n = 0; const next = urls.values(), worker = async () => { for (const url of next) { tried[url] = await read(url).catch(e => ({ error: e.message })); if (++n % 25 === 0 || n === urls.length) console.log(`${n} of ${urls.length} pages opened`); } };
+    await Promise.all(Array.from({ length: 8 }, worker));
+    for (const f of files) {
       const at = join(ROOT, 'evidence', f), rows = JSON.parse(readFileSync(at, 'utf8')); let changed = false;
       for (const r of rows) for (const c of [r, ...(r.also ?? [])]) if (c.unmatched) {
         const url = S[c.source]?.[1]; if (!url) { left.push(`${f}: unknown source ${c.source}`); continue; }
@@ -202,7 +206,9 @@ if (process.argv[1]?.endsWith('entry.mjs')) {
       }
       if (changed) writeFileSync(at, '[\n' + rows.map(r => '  ' + JSON.stringify(r)).join(',\n') + '\n]\n');
     }
-    console.log(left.join('\n') + `${left.length ? '\n\n' : ''}${good} quotes matched, ${left.length} left.`);
+    const sum = `${good} quotes matched, ${left.length} left.`;
+    writeFileSync(join(ROOT, 'evidence', '_unmatched.txt'), `${today}. ${sum}\n\n${left.join('\n')}\n`);
+    console.log(`${sum} The list is in evidence/_unmatched.txt.`);
     process.exit(left.length ? 1 : 0);
   } else console.log('check, add, show or verify. See the top of this file.');
 }

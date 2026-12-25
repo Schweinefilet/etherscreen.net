@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"Robert Liston amputates a leg under [[drug-ether|ether]] in London.","type":"claim","source":"asa","quote":"medical student William Squire administered ether at University College Hospital on December 21 enabling Professor Robert Liston to amputate a leg","checked":"2026-12-25","unmatched":true},
+  {"part":"text","text":"William Scott had operated with ether in Dumfries two days earlier, as he reported in 1872.","type":"claim","source":"hekRobinson","quote":"William Scott and James McLauchlan performed an unspecified operation","checked":"2026-12-25","unmatched":true,"also":[{"source":"hekRobinson","quote":"but Scott only briefly published this in 1872","unmatched":true,"checked":"2026-12-25"}]}
+]

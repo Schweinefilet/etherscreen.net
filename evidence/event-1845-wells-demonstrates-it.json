@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"[[person-wells|Horace Wells]] demonstrates [[drug-nitrous|nitrous oxide]] in Boston.","type":"claim","source":"lhWells","quote":"To that end, he returned to Boston in January 1845","checked":"2026-12-25","unmatched":true},
+  {"part":"text","text":"The patient groans and the audience calls Wells a humbug.","type":"claim","source":"lhWells","quote":"after a few minutes the student began to groan","checked":"2026-12-25","unmatched":true,"also":[{"source":"lhWells","quote":"They denounced him as a fraud and a “humbug,”","unmatched":true,"checked":"2026-12-25"}]}
+]

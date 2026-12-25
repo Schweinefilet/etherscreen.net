@@ -1,0 +1,3 @@
+[
+  {"part":"text","text":"The FDA approves [[drug-sugammadex|sugammadex]] after it had sent the application back three times.","type":"claim","source":"apsfSug","quote":"received FDA approval on December 16, 2015","checked":"2026-12-25","unmatched":true,"also":[{"source":"apsfSug","quote":"However, the FDA issued a Not-Approvable Letter at this time.","unmatched":true,"checked":"2026-12-25"},{"source":"apsfSug","quote":"In 2013, a Complete Response Letter was provided to the sponsor.","unmatched":true,"checked":"2026-12-25"},{"source":"apsfSug","quote":"In 2015, a second Complete Response Letter was sent to the sponsor.","unmatched":true,"checked":"2026-12-25"}]}
+]

@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"Minimum alveolar concentration, the amount of gas that keeps half of patients still when the surgeon cuts.","type":"claim","source":"lEger","quote":"minimal alveolar concentration of anesthetic at 1 atmosphere that produces immobility in 50 per cent of those patients","checked":"2026-12-25","unmatched":true},
+  {"part":"text","text":"A low MAC means a strong drug.","type":"claim","source":"csaEger","quote":"MAC became our standard measure of clinical potency","checked":"2026-12-25","unmatched":true},
+  {"part":"text","text":"[[person-eger|Edmond Eger]] and Giles Merkel described it in 1963.","type":"claim","source":"csaEger","quote":"In 1963 Ted and Giles Merkel published the first paper describing depth of anesthesia in dogs as the","checked":"2026-12-25","unmatched":true}
+]

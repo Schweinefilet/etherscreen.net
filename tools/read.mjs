@@ -40,7 +40,7 @@ export async function read(url, fresh = false) {
   if (m = url.match(/PMC(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=${m[1]}`;
   else if (m = url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${m[1]}&rettype=abstract&retmode=text`;
   let r, why;
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < (from.includes('eutils') ? 5 : 2); i++) {
     if (from.includes('eutils')) await turn();
     try { r = await fetch(from, { headers: { 'user-agent': AGENT }, signal: AbortSignal.timeout(40000) }); } catch (e) { why = e; r = null; }
     if (r && !(r.status === 429 && from.includes('eutils'))) break;

@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"The belief that redheads need more anesthetic.","type":"claim","source":"liem","quote":"There is an anecdotal impression that anesthetic requirement is increased in redheads.","checked":"2026-12-25","unmatched":true},
+  {"part":"text","text":"A study of 20 women in 2004 found that they do.","type":"claim","source":"liem","quote":"The authors studied healthy women with bright red (n = 10) or dark (n = 10) hair.","checked":"2026-12-25","unmatched":true,"also":[{"source":"liem","quote":"Red hair seems to be a distinct phenotype linked to anesthetic requirement","unmatched":true,"checked":"2026-12-25"}]},
+  {"part":"text","text":"A study in 2015 with 319 redheads found no difference.","type":"claim","source":"gradwohl","quote":"319 patients reported having natural red hair","checked":"2026-12-25","unmatched":true,"also":[{"source":"gradwohl","quote":"does not appear to alter risk of AWR, anesthetic requirements, or recovery characteristics","unmatched":true,"checked":"2026-12-25"}]}
+]
