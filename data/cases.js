@@ -3,15 +3,15 @@
 const CASES = [
 {
   id: "greener", name: "Hannah Greener", year: 1848, where: "Winlaton, England",
-  one: "Fifteen years old, and in for a toenail.",
+  one: "Hannah Greener, 15, was the first person reported to have died under chloroform.",
   happened: "She was healthy, and she had already had one toenail out under [[drug-ether|ether]] in Newcastle. The other one was done at home in Winlaton on January 28, 1848. Thomas Meggison put [[drug-chloroform|chloroform]] on a cloth and held it to her nose. She flinched at the cut, and changed color. They gave her water and brandy, and she had trouble swallowing. She was dead within about three minutes of her first breath of it.",
-  why: "Nobody knows, and everybody was sure. The inquest jury said congestion of the lungs, caused by the chloroform. [[person-simpson|Simpson]], who had introduced the drug, blamed the water and brandy. [[person-snow|Snow]] said the drug had stopped her breathing, and blamed the cloth, because on a cloth it works too fast to control. A modern review rates a fatal heart rhythm and choking as equally good explanations, and leans toward the heart. It adds that the attempts to revive her may have been what killed her.",
+  why: "The cause is not known. The inquest jury said congestion of the lungs, caused by the chloroform. [[person-simpson|Simpson]], who had introduced the drug, blamed the water and brandy. [[person-snow|Snow]] said the drug had stopped her breathing, and blamed the cloth, because on a cloth it works too fast to control. A modern review rates a fatal heart rhythm and choking as equally good explanations, and leans toward the heart. It adds that the attempts to revive her may have been what killed her.",
   changed: "She was the first person reported to have died under chloroform, less than three months after its debut. The argument over what it did to her ran for decades. In 1911 animal experiments pointed at the heart.",
   sources: ["knight", "snowLetter", "winlaton", "wlmLevy"]
 },
 {
   id: "explosion", name: "The exploding anesthetic", year: 1938, where: "Boston, United States",
-  one: "The gas burned, and one spark was enough.",
+  one: "Anesthetic gases exploded in operating rooms and killed patients in 1931 and 1938.",
   happened: "[[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]] burn, and in oxygen they explode. In January 1931 a mixture of ether, oxygen and nitrous oxide went off in the lungs of Maude Branton, 43, in a Los Angeles hospital, and killed her. A coroner’s jury found nobody to blame. In 1938 cyclopropane and oxygen blew up at the Lahey Clinic, and that was fatal too. The staff had followed the accepted precautions. The accounts we found do not name the patient.",
   why: "Static electricity. The precautions of the day let it build up. Hartford Hospital had an explosion of its own soon after.",
   changed: "Philip Woodbridge at the Lahey and Ralph Tovell at Hartford took the problem to J. Warren Horton, an engineer at MIT. His answer in 1939 was a box of wires that tied the patient, the table, the machine and the anesthesiologist together, so that no spark had anywhere to jump. The work fed into the national fire safety rules for operating rooms. The lasting fix was to stop using gases that burn. In the 1970s American standards banned them from hospitals.",
@@ -19,7 +19,7 @@ const CASES = [
 },
 {
   id: "pearl-harbor", name: "Thiopental at Pearl Harbor", year: 1941, where: "Hawaii",
-  one: "The best known story in anesthesia, and probably not true as told.",
+  one: "A story that thiopental killed hundreds at Pearl Harbor is not supported by the surviving records.",
   happened: "After the attack on December 7, 1941, about 1,000 people are said to have needed emergency surgery within two days. [[drug-thiopental|Thiopental]] was seven years old. There were few physician anesthetists on the scene, possibly none, and nurses gave most of the anesthetics. The story went round afterward that the drug had killed hundreds. In 1943 F. J. Halford, a civilian surgeon who had been assigned to Tripler Army Hospital, called anesthesia by vein “an ideal method of euthanasia” in war surgery.",
   why: "The danger was real. A patient in shock is easy to overdose, and few people yet knew how the drug behaved. The number is the problem. Few records were kept. Those that survive for Tripler show 344 wounded who arrived alive, and 13 of them died, of every cause.",
   changed: "In 1995 Frank Bennetts, an English anesthetist, went through wartime papers that had since been released. He accepted that overdoses had probably killed several people, and put the extra deaths at four or five, not hundreds. The staff in Hawaii went back to dripping [[drug-ether|ether]]. Bennetts credits an editorial printed in the same issue as Halford’s paper, on how to use the drug safely in shock, with bringing it back. The story is still told.",
@@ -28,7 +28,7 @@ const CASES = [
 },
 {
   id: "woolley-roe", name: "Woolley and Roe", year: 1947, where: "Chesterfield, England",
-  one: "Two men, two spinals, one day.",
+  one: "Two men were left paralyzed by spinal anesthetics given at one hospital on the same day.",
   happened: "On October 13, 1947, at the Chesterfield and North Derbyshire Royal Hospital, Malcolm Graham gave spinal anesthetics to Albert Woolley and Cecil Roe for minor operations. The drug was cinchocaine, from glass ampoules. Both men were left permanently paralyzed from the waist down.",
   why: "The ampoules had been soaked in phenol to sterilize the outsides. [[person-macintosh|Robert Macintosh]] told the court that it had seeped in through cracks too fine to see. The trial judge accepted that. In April 1954 the Court of Appeal agreed with him that Graham was not negligent, because competent anesthetists in 1947 did not know of the risk. The two men got nothing. Graham never believed the phenol story. In 1990 Chris Hutter offered another, which the Royal College of Anaesthetists calls more plausible: acid descaler, left in the pan that boiled the needles and syringes.",
   changed: "Spinal instruments went into the autoclave instead of the pan. The publicity did the rest. Spinals went into a steep decline in Britain that lasted about 25 years.",
@@ -37,7 +37,7 @@ const CASES = [
 },
 {
   id: "ebert", name: "Vivi Ebert", year: 1952, where: "Copenhagen, Denmark",
-  one: "The girl intensive care began with.",
+  one: "Vivi Ebert, 12, was kept alive in 1952 by people who squeezed air into her lungs by hand.",
   happened: "She was 12, and polio had paralyzed her. She was drowning in her own secretions. On August 27, 1952, [[person-ibsen|Bjørn Ibsen]] had a tube put in through a cut in her neck and squeezed air into her lungs by hand. It worked. She needed somebody or something to breathe for her without a break until January.",
   why: "She was in the worst group, the patients whose polio had reached the throat as well as the chest. Of the first 31 like that, 27 died, a death rate of 87%. Ibsen was an anesthesiologist, and used to keeping an airway clear and squeezing a bag. He had read a report from 1950 on pushing air in instead of pulling the chest out, and argued for trying it here.",
   changed: "About 1,500 people, medical and dental students among them, took turns squeezing bags for the others. The death rate fell to about one in four by the end of 1952. Vivi never walked again. She went home in 1959, slept on a ventilator, painted with a stick held in her mouth and married her former driver. She died in 1971, at 31.",
@@ -46,7 +46,7 @@ const CASES = [
 },
 {
   id: "melbourne", name: "The student in Melbourne", year: 1960, where: "Melbourne, Australia",
-  one: "He was not worried about the leg.",
+  one: "A student whose relatives had died under anesthesia led doctors to malignant hyperthermia.",
   happened: "He was 21, an engineering student with a badly broken shin. What scared him was the anesthetic, because ten of his relatives had died under one. Theirs had been [[drug-ether|ether]]. So James Villiers at the Royal Melbourne gave him [[drug-halothane|halothane]], which was new. About ten minutes in, his pulse raced, his blood pressure fell and he grew hot. Villiers stopped the gas and packed him in ice. He lived.",
   why: "It ran in the family. Some people inherit muscle that runs hot under an anesthetic gas and does not stop. It is now called [[slang|malignant hyperthermia]].",
   changed: "Michael Denborough and Richard Lovell wrote it up in The Lancet in 1960, and the ten deaths had an explanation. [[person-harrison|Gaisford Harrison’s]] pigs led to a treatment, [[drug-dantrolene|dantrolene]].",
@@ -55,15 +55,15 @@ const CASES = [
 },
 {
   id: "sudbury", name: "The outlet marked oxygen", year: 1973, where: "Sudbury, Canada",
-  one: "It was nitrous oxide.",
+  one: "A hospital outlet marked oxygen delivered nitrous oxide for five months.",
   happened: "Sudbury General opened a new emergency wing in May 1973. Over the next five months 23 people died there in ways that later looked suspicious. The wall outlets had been mixed up, and the one for oxygen gave [[drug-nitrous|nitrous oxide]]. The inquest was called after a six-year-old girl came in with a broken arm in September and died. The jury tied at least nine of the deaths to the gas. The hospital’s lawyers had argued that most of the 23 had nothing to do with it.",
   why: "The drawings for the pipes were wrong, and the builders followed them. Nobody tested what came out of the wall before the doors opened. The blame was spread across the hospital, the staff, the contractor and the architect, and nobody was singled out.",
-  changed: "Not enough. In 1977 the same thing turned up at Suburban General Hospital in Norristown, Pennsylvania. The hospital said that about 300 patients had apparently been given the wrong gas, and that as many as five may have died of it. We found no final count. In December 1987 it killed two patients in one operating room in Kyushu, Japan. The third refused the mask. The doctor sniffed it, and knew. Japan wrote a national standard for hospital gas pipes, adopted in 1990.",
+  changed: "In 1977 the same thing turned up at Suburban General Hospital in Norristown, Pennsylvania. The hospital said that about 300 patients had apparently been given the wrong gas, and that as many as five may have died of it. We found no final count. In December 1987 it killed two patients in one operating room in Kyushu, Japan. The third refused the mask. The doctor sniffed it, and knew. Japan wrote a national standard for hospital gas pipes, adopted in 1990.",
   sources: ["cbcSudbury", "starSudbury", "timeNorristown", "apsfJapan"]
 },
 {
   id: "albright", name: "The bupivacaine editorial", year: 1979, where: "United States",
-  one: "Six cases were enough.",
+  one: "An editorial on six patients warned that bupivacaine could stop the heart.",
   happened: "[[drug-bupivacaine|Bupivacaine]] had been in use since 1963. In October 1979 George Albright wrote an editorial in Anesthesiology about six patients who had collapsed after it or its cousin etidocaine, most likely because it went into a vein by accident. The seizure and the cardiac arrest came almost together. Bringing the patients back was slow, and it usually went badly.",
   why: "Other local anesthetics did not do that. Animal work in the 1980s showed that bupivacaine grips the heart’s wiring at levels not far above the ones that cause a seizure.",
   changed: "In 1983 the FDA published a count from the manufacturers, 12 cardiac arrests and ten deaths, and warned against using the strongest solution in childbirth. [[drug-ropivacaine|Ropivacaine]], which is easier on the heart, arrived in 1996. The antidote took until 1998, and came from a man trying to make the poisoning worse. That is in the [[drug-bupivacaine|bupivacaine]] entry.",
@@ -82,7 +82,7 @@ const CASES = [
 },
 {
   id: "bromiley", name: "Elaine Bromiley", year: 2005, where: "England",
-  one: "Everything they needed was in the room.",
+  one: "Elaine Bromiley died in 2005 after her airway could not be secured for a routine operation.",
   happened: "She was 37, and in for a routine sinus operation on March 29, 2005. Once she was asleep, the [[kit-lma|laryngeal mask]] would not go in, and it was almost impossible to get air into her. Two consultant anesthetists and a consultant surgeon tried again and again to pass a breathing tube. Her oxygen level sat at 40% or lower for about 20 minutes. By the timeline her husband later put together, a nurse told them that the tracheostomy set was ready, and was ignored. A nurse also arranged an intensive care bed, and canceled it after seeing how the consultants took the news. Elaine Bromiley died on April 11.",
   why: "Michael Harmer’s review found that they had fixed on the tube and lost track of time. The guidelines called for another way in, and with the people in that room, he wrote, a surgical airway would have been very easy. The coroner agreed that one should have been done. Harmer also said that it was not certain she would have lived. His review was not allowed to assign blame.",
   changed: "Her husband Martin, an airline pilot, asked for an independent review, and the family released it with the names taken out. Harmer’s advice was that anyone in the room should feel able to speak up, and that one person should call out the time. Martin Bromiley founded the Clinical Human Factors Group in 2007, and the case is now a standard lesson.",
@@ -91,7 +91,7 @@ const CASES = [
 },
 {
   id: "las-vegas", name: "The Las Vegas vials", year: 2007, where: "Las Vegas, United States",
-  one: "Single use means single use.",
+  one: "Reused syringes and shared vials spread hepatitis C at endoscopy clinics in Las Vegas.",
   happened: "In January 2008 health officials noticed a cluster of new hepatitis C cases. All six they confirmed that spring had been through the same endoscopy clinic. Five of the six had been there on the same day in September 2007.",
   why: "Staff used one syringe more than once on the same patient, going back into the vial for more [[drug-propofol|propofol]]. Then they used what was left in the vial for the next patient. The vials were meant for one person each.",
   changed: "More than 60,000 former patients were told to get tested. Nine infections were traced to two clinics, and 106 more were possible. In 2013 a jury convicted the owner, Dipak Desai, on 27 counts, one of them second-degree murder, and he was sentenced to life. He died in April 2017. That July the Nevada Supreme Court threw out the murder conviction, because the evidence did not tie him closely enough to the patient’s death, and let the other 26 stand. One nurse anesthetist was acquitted of murder and convicted on 16 lesser counts, which held up on appeal. Another pleaded guilty and testified.",
@@ -100,15 +100,15 @@ const CASES = [
 },
 {
   id: "jackson", name: "Michael Jackson", year: 2009, where: "Los Angeles, United States",
-  one: "An operating room drug in a bedroom.",
+  one: "Michael Jackson died in 2009 after his doctor gave him propofol at home.",
   happened: "He died on June 25, 2009. His doctor, Conrad Murray, had been giving him [[drug-propofol|propofol]] at home, night after night. The coroner ruled the death a homicide by acute propofol intoxication, with sedatives of the benzodiazepine kind contributing.",
-  why: "Murray was a cardiologist. Selma Calmes, the anesthesiologist who advised the coroner, wrote: “The standard of care for administering propofol was not met.” At the trial Steven Shafer listed 17 serious departures from it. There was no [[kit-capnograph|capnograph]] and no suction, and the [[kit-oximeter|pulse oximeter]] was a kind with no alarm, not meant for continuous use. Murray told the police that he had left the room for about two minutes. Propofol is safe with somebody watching who can take over the breathing. That is most of the job.",
+  why: "Murray was a cardiologist. Selma Calmes, the anesthesiologist who advised the coroner, wrote: “The standard of care for administering propofol was not met.” At the trial Steven Shafer listed 17 serious departures from it. There was no [[kit-capnograph|capnograph]] and no suction, and the [[kit-oximeter|pulse oximeter]] was a kind with no alarm, not meant for continuous use. Murray told the police that he had left the room for about two minutes.",
   changed: "A jury convicted Murray of involuntary manslaughter on November 7, 2011. He got four years, the maximum, and was out in October 2013. A California appeal court upheld the conviction and the sentence in January 2014. Texas revoked his license. Patients began asking whether they were getting “the Michael Jackson drug”. One anesthesiologist said that more than half of his patients now asked about propofol.",
   sources: ["murrayCourt", "levyMJ", "calmes", "murrayFacts", "milk"]
 },
 {
   id: "murphey", name: "Charlene Murphey", year: 2017, where: "Nashville, United States",
-  one: "Two drugs that start with the same two letters.",
+  one: "Charlene Murphey died in 2017 after she was given vecuronium instead of midazolam.",
   happened: "She was 75, a patient at Vanderbilt, and was prescribed Versed to calm her before a scan. On December 26, 2017, a nurse looked for it in the drug cabinet and did not find it. The cabinet listed drugs by generic name, so Versed was under [[drug-midazolam|midazolam]]. The nurse used the override and typed VE. It offered [[drug-vecuronium|vecuronium]], which paralyzes and does not sedate. The nurse gave that and did not stay, and said later that a colleague had told her nobody needed to. Charlene Murphey died the next day.",
   why: "The nurse told the hospital what she had done, and admitted that she had not read the vial. Prosecutors pointed at the warnings she had missed: one drug is a liquid and the other a powder, and the cap said that it was a paralyzing agent. She testified that overrides were routine there that year, because the cabinets kept lagging. Another Vanderbilt nurse, called by the prosecution, said the same about the delays. The hospital has never confirmed or denied it.",
   changed: "Vanderbilt did not report the error to regulators, as the law required, and the death was recorded as natural. An anonymous tip brought it out, and in 2019 the medical examiner changed the finding to accidental. The nurse was charged with reckless homicide. In March 2022 a jury found her guilty of a lesser charge, criminally negligent homicide, and of gross neglect of an impaired adult. She got three years of probation under a Tennessee arrangement that lets a conviction be wiped from the record once the probation is done. It ended in May 2025. The nursing board had revoked her license in 2021, and an appeal court upheld that in March 2025. Nursing groups warned that prosecuting mistakes teaches people to hide them.",
@@ -117,7 +117,7 @@ const CASES = [
 },
 {
   id: "tham-luang", name: "The cave at Tham Luang", year: 2018, where: "Chiang Rai, Thailand",
-  one: "Thirteen anesthetics, under water.",
+  one: "Twelve boys and their coach were carried out of a flooded cave under anesthesia in 2018.",
   happened: "Twelve boys from a soccer team and their coach were found alive on July 2, 2018, about 2.5 kilometers inside a flooded cave. Richard Harris is an anesthetist from Adelaide who dives in caves. Asked to sedate the boys and have them carried out under water, he first said no. He thought it would kill them, and put the chances near zero. He came to think that leaving them would kill them too, because the monsoon was closing the cave. He did it, over three days.",
   why: "The danger was panic, which could drown the boy and the diver with him. Harris used [[drug-ketamine|ketamine]], with a tablet for nerves beforehand and a drug to dry up the saliva. Each boy wore a full face mask fed with a gas that was mostly oxygen, and had his hands and ankles tied so that he could not pull it off. The trip took about three hours on the first day and half that by the last. The drug did not last that long. So Harris taught the divers to give the next injections themselves, and each boy needed several.",
   changed: "All thirteen lived. One came out with a body temperature below 30 °C and was rewarmed. Two rescuers did not live. Saman Gunan, a former Thai navy diver, died on July 6 while resupplying air tanks. Bayroot Pakbara, a navy SEAL, died in December 2019 of an infection he had caught there. The medical team wrote the rescue up in The New England Journal of Medicine, and noted that ketamine also helps to keep a cold patient from getting colder. The Association of Anaesthetists in London gave Harris its Pask Award, for bravery.",
@@ -125,7 +125,7 @@ const CASES = [
 },
 {
   id: "logsdail", name: "Glenda Logsdail", year: 2020, where: "Milton Keynes, England",
-  one: "No trace, wrong place.",
+  one: "Glenda Logsdail died in 2020 after a breathing tube was placed in her gullet.",
   happened: "She was 61, a retired radiographer, and she had appendicitis. On August 18, 2020, she was put to sleep for the operation. The anesthetist invited a theater practitioner to try the breathing tube, in what the coroner called an impromptu training session, and that failed. The anesthetist then put it into her gullet instead of her windpipe. A colleague asked whether it was in the right place, and did not press the point. Her heart stopped at three o’clock. Eleven minutes later a second consultant put a tube in the right place. Her brain had gone too long without oxygen, and she died on August 23.",
   why: "The anesthetist thought it was an allergic reaction, and treated that. The [[kit-capnograph|capnograph]] trace was on the screen. The inquest heard that the reading fell to almost nothing within minutes, and that a junior doctor had mistaken another trace for it. The coroner found no evidence that anyone had checked it as she got worse. The coroner also found that nobody was clearly in charge, and that the hierarchy kept people from speaking up.",
   changed: "In July 2021 the coroner called the death wholly avoidable, and found that neglect had played a major part. The hospital apologized and took full responsibility. The British college and the Difficult Airway Society had already made a video about exactly this, and the anesthetist had not heard of it. They asked everyone who handles airways to watch it. In 2022 an international panel published new guidance on the mistake, and her family welcomed it.",

@@ -17,6 +17,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
   - `tools/ENTRY-FORM.md` describes the form for writing entries and `tools/RESEARCH-BRIEF.md` is the brief for a research helper
   - `tools/views.mjs`, `tools/views-extra.mjs` and `tools/card.mjs` draw the pages and the preview cards, with letters from `tools/glyphs.json`, made by `tools/make-glyphs.mjs`
   - `tools/browser.mjs` runs the browser checks
+  - `tools/preview.mjs` packs every page into a phone preview for a viewer with no real addresses, and `tools/preview-check.mjs` tries it at 320, 390 and 400 pixels
 
 ## Add or change an entry
 

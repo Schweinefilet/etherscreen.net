@@ -254,5 +254,11 @@ const SOURCES = {
   gillLetters: ["Elsherbini and Backman, Correspondence between Harold Griffith and Richard Gill, Canadian Journal of Anesthesia, 2024", "https://pubmed.ncbi.nlm.nih.gov/38653929/", "A"],
   oldRelaxants: ["D’Souza and colleagues, Nondepolarizing Paralytics, StatPearls, 2024 (archived)", "https://pubmed.ncbi.nlm.nih.gov/30137795/", "B"],
   mossTubocurarine: ["Moss and colleagues, Role of histamine in the hypotensive action of d-tubocurarine in humans, Anesthesiology, 1981", "https://pubmed.ncbi.nlm.nih.gov/6166217/", "A"],
-  bowmanBlock: ["Bowman, Neuromuscular block, British Journal of Pharmacology, 2006", "https://pmc.ncbi.nlm.nih.gov/articles/PMC1760749", "B"]
+  bowmanBlock: ["Bowman, Neuromuscular block, British Journal of Pharmacology, 2006", "https://pmc.ncbi.nlm.nih.gov/articles/PMC1760749", "B"],
+  rapaMech: ["Jooste and colleagues, A mechanism for rapacuronium-induced bronchospasm, Anesthesiology, 2003", "https://pubmed.ncbi.nlm.nih.gov/12657852/", "A"],
+  rapaTrachea: ["Jooste and colleagues, Rapacuronium and muscarinic receptors in the guinea pig airway, Anesthesiology, 2005", "https://pubmed.ncbi.nlm.nih.gov/15618795/", "A"],
+  rapaPK: ["Wight and Wright, Pharmacokinetics and pharmacodynamics of rapacuronium bromide, 2002", "https://pubmed.ncbi.nlm.nih.gov/12403643/", "B"],
+  cfrWithdrawn: ["US Code of Federal Regulations, 21 CFR 216.24, drug products withdrawn or removed from the market", "https://www.law.cornell.edu/cfr/text/21/216.24", "A"],
+  ganCip: ["Gan and colleagues, HSK3486 and propofol for induction of general anesthesia in adults, Anesthesiology, 2024", "https://pubmed.ncbi.nlm.nih.gov/38150544/", "A"],
+  liangCip: ["Liang and colleagues, Ciprofol and propofol for general anesthesia, European Journal of Anaesthesiology, 2023", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10155686", "A"]
 };

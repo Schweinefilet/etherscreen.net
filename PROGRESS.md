@@ -9,23 +9,23 @@ M0 is done and tagged `m0`. M1 is under way and far from done. The page build th
 `node goal.mjs`, run on the starting commit 37e31f6 after `node build.mjs`:
 
 ```
-PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 222 sources.
-FAIL   2 Ledger        179 to fix. 11 claims and 0 voice sentences. 0 quotes matched word for word against the page, 18 not on this machine
-FAIL   3 Sources       2 to fix. 88 entries, 0 excused
-FAIL   4 Backlog       360 to fix. 342 leads. drug 42/75, person 25/60, kit 6/16, case 15/30, tech 0/16, idea 0/14, field 0/11, job 0/9, place 0/20, doc 0/25, myth 0/14, culture 0/18, hard 0/8, country 0/30, term 15/80, event 72/250
-FAIL   5 Old faults    20 to fix. 0 of 25 people worked mainly in the United States or Britain
-PASS   6 Addresses     88 pages, 254 old links (65 s)
-FAIL   7 Links         222 to fix. 16558 internal links. Sources: 
-FAIL   8 Web of links  101 to fix. 210 links between 88 entries
+PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 259 sources.
+FAIL   2 Ledger        163 to fix. 285 claims and 1 voice sentences. 0 quotes matched word for word against the page, 408 not on this machine
+PASS   3 Sources       88 entries, 0 excused
+FAIL   4 Backlog       360 to fix. 342 leads. drug 42/75, person 25/60, kit 6/16, case 15/30, tech 0/16, idea 0/14, field 0/11, job 0/9, place 0/20, doc 0/25, myth 0/14, culture 0/18, hard 0
+FAIL   5 Old faults    18 to fix. 0 of 25 people worked mainly in the United States or Britain
+PASS   6 Addresses     88 pages, 254 old links (62 s)
+FAIL   7 Links         259 to fix. 17151 internal links. Sources:
+FAIL   8 Web of links  89 to fix. 231 links between 88 entries
 PASS   9 Browser       265 pages opened at 3 widths, light and dark, 1590 times in all
-FAIL  10 Access        1 to fix. 34 pages of every type, then the keyboard walk
-PASS  11 Weight        heaviest entry page 93 KB (drugs/ether/index.html)
-FAIL  12 Style         35 to fix. 8,411 words
+PASS  10 Access        34 pages of every type, then the keyboard walk
+PASS  11 Weight        heaviest entry page 97 KB (drugs/ether/index.html)
+FAIL  12 Style         28 to fix. 8,958 words
 PASS  13 Pictures      0 pictures, shown 0 times
-FAIL  14 People        48 to fix. 0 living or recently dead people in 15 cases
-FAIL  15 Review        1 to fix. 
-PASS  16 Site pages    
-GATES 6/16 PASS
+FAIL  14 People        45 to fix. 0 living or recently dead people in 15 cases
+FAIL  15 Review        1 to fix.
+PASS  16 Site pages
+GATES 8/16 PASS
 ```
 
 Gate 13 passes only because there are no pictures yet.
@@ -41,6 +41,12 @@ Gate 13 passes only because there are no pictures yet.
 
 - First drug batch. Repaired tsusensan, morphine, ether, nitrous, chloroform and cocaine. Read the helper quotes in their original context and verified with the entry tool. The name in Hanaoka’s case report was Mafutsusan. Keep the id tsusensan. Use that name and the JSA source when repairing his profile and event. The Hektoen student essay now has grade D. Ether still has limited use. Long’s date is his own case. The Australian timeline describes an earlier dental case. The FDA record for Goprelto dates to 2017. No universal claim about approval of all nasal products.
 - Score after this batch was 7/16. Gate 10 now walks the ether footnotes. The complete run opened 265 pages 1,590 times. Gate 2 has 170 missing ledgers and 209 quotes matched. A second short build produced 207 files. The next run restored 265. Investigate concurrent builds and verify actual pages before reporting success.
+
+- Second drug batch (`2eeb102`: procaine, cyclopropane, thiopental, trichloroethylene, tubocurarine, lidocaine), reviewed on December 25 in the cloud. Every sentence was read against its stored quote. Five sources were opened again and agreed (McGill, the Canadian society, the Science Museum, the Norwegian history, the Association of Anaesthetists). Others could not be opened from there (PubMed, the Royal Society of Chemistry, Érudit, the end of the Mayo page and of the Australian timeline). Changed: the two accounts of who gave the curare in Montreal are now both told, a German license date for procaine was cut because it is not the date the drug arrived, “origin” no longer mixes places with plants, and the German survey has its year.
+- One-liners and closing jokes on drugs, people, kit, cases, terms and events are now plain facts taken from the entries’ own text. They have the entry’s sources but no claim-level quotes until each entry is repaired.
+- Rapacuronium and cipepofol rewritten with ledgers, on grade A papers and the US regulation. That closed gate 3. Their quotes are marked `unmatched` because this machine cannot open websites. Run `node tools/entry.mjs verify` on one that can.
+- The owner follows on a private preview. After each batch: `node tools/preview.mjs folder`, `node tools/preview-check.mjs folder`, then publish the folder to the same private page.
+- Work stops at each newly passing gate until the owner says go. Score: 8/16 (1, 3, 6, 9, 10, 11, 13, 16).
 
 ## Done
 
@@ -59,12 +65,12 @@ Gate 13 passes only because there are no pictures yet.
 
 ## Not reviewed, treat as unproven
 
-- All drugs except those in the M1 repair log. Three helpers were checking them on another machine. The one with drugs 15 to 28 stopped partway, and nobody reviewed its output. None of that earlier work is in the repo.
-- The 25 people, the five kit entries other than the screen, the 72 events, 15 terms and 5 news items. Many still have quips as one-liners and closing jokes, which the owner wants gone.
+- All drugs except those in the M1 repair log (15 of 42 have ledgers). Three helpers were checking them on another machine. The one with drugs 15 to 28 stopped partway, and nobody reviewed its output. None of that earlier work is in the repo.
+- The 25 people, the five kit entries other than the screen, the 72 events, 15 terms and 5 news items. Some closing jokes may be left in the texts. The owner wants them gone.
 
 ## The next three steps
 
-1. Repair the 42 drugs in `data/drugs.js`, about six at a time, through `tools/entry.mjs`: open the sources, write plain text, add spec sheets where a source gives them. Next are procaine, cyclopropane, thiopental, trichloroethylene, curare and lidocaine.
+1. Repair the 42 drugs in `data/drugs.js`, about six at a time, through `tools/entry.mjs`: open the sources, write plain text, add spec sheets where a source gives them. Next are neostigmine, xenon, succinylcholine, halothane, bupivacaine and methoxyflurane.
 2. Do the same for people, kit, cases, terms, events and news. Give each case a cause (data/causes.js), a field and a list of the people it names.
 3. Write the check that fills evidence/_links.json (gate 7: each source answered, archived or gone, with a date), run the M1 review of 40 claims, fix the misses, tag `m1` and go on to M2.
 
