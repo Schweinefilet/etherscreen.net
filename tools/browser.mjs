@@ -9,7 +9,7 @@ import { createRequire } from 'node:module';
 import { TOOLS } from './lib.mjs';
 
 const need = createRequire(TOOLS + '/'), PLAIN = ['--no-first-run', '--disable-extensions', '--disable-background-networking', '--hide-scrollbars'];
-async function chrome() {
+export async function chrome() {
   const here = [process.env.CHROME, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(f => f && existsSync(f));
   if (here) return { executablePath: here, args: process.getuid?.() === 0 ? [...PLAIN, '--no-sandbox'] : PLAIN };
   let pack; try { pack = need('@sparticuz/chromium'); } catch { throw new Error('No Chrome found. Set CHROME to its path.'); }
@@ -31,7 +31,7 @@ const list = root => { const out = []; const walk = p => { for (const f of readd
 const address = f => '/' + f.replace(/index\.html$/, '');
 
 // Runs in the page. Finds text that runs past the edge or is cut off.
-const lookAtLayout = () => {
+export const lookAtLayout = () => {
   const W = document.documentElement.clientWidth, bad = [];
   if (document.documentElement.scrollWidth > W + 1) bad.push(`scrolls sideways (${document.documentElement.scrollWidth} in ${W})`);
   for (const e of document.querySelectorAll('body *')) {
