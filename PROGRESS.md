@@ -37,7 +37,10 @@ Gate 13 passes only because there are no pictures yet.
 - December 25, turn 1. Started on the fetched tip 37e31f6. PubMed 20693870 returned its abstract with access to the private tools cache. All 18 existing screen quotes matched here.
 - Safety pass before integrating the first six drugs. Removed weapon details from the Moscow case and timeline. Both now rest on the judgment. Pancuronium now covers the early trial and drug history. Retired the unused citations to the composition study and execution article. No entry was removed. An Irish license withdrawal alone cannot establish global status. Use the new Not confirmed status where current use is unclear.
 - Case lists now round trip as JSON through the entry tool. Coordination of care is the first cause. Finish the categories as records are read. Site pages now say checks are in progress. The first browser run saw only 189 files after a 265 page build. Rebuilding restored all 265. Check the file count before reading a result.
-- `b22590e` added the build and site pages. Verify the address gate on the new batch before recording fault 5. No milestone review yet.
+- `b22590e` added the build and site pages. Gate 6 passed on all 254 old links. No milestone review yet.
+
+- First drug batch. Repaired tsusensan, morphine, ether, nitrous, chloroform and cocaine. Read the helper quotes in their original context and verified with the entry tool. The name in Hanaoka’s case report was Mafutsusan. Keep the id tsusensan. Use that name and the JSA source when repairing his profile and event. The Hektoen student essay now has grade D. Ether still has limited use. Long’s date is his own case. The Australian timeline describes an earlier dental case. The FDA record for Goprelto dates to 2017. No universal claim about approval of all nasal products.
+- Score after this batch was 7/16. Gate 10 now walks the ether footnotes. The complete run opened 265 pages 1,590 times. Gate 2 has 170 missing ledgers and 209 quotes matched. A second short build produced 207 files. The next run restored 265. Investigate concurrent builds and verify actual pages before reporting success.
 
 ## Done
 
@@ -61,7 +64,7 @@ Gate 13 passes only because there are no pictures yet.
 
 ## The next three steps
 
-1. Repair the 42 drugs in `data/drugs.js`, about six at a time, through `tools/entry.mjs`: open the sources, write plain text, add spec sheets where a source gives them. Start with ether, chloroform, nitrous oxide, cocaine, morphine and tsusensan.
+1. Repair the 42 drugs in `data/drugs.js`, about six at a time, through `tools/entry.mjs`: open the sources, write plain text, add spec sheets where a source gives them. Next are procaine, cyclopropane, thiopental, trichloroethylene, curare and lidocaine.
 2. Do the same for people, kit, cases, terms, events and news. Give each case a cause (data/causes.js), a field and a list of the people it names.
 3. Write the check that fills evidence/_links.json (gate 7: each source answered, archived or gone, with a date), run the M1 review of 40 claims, fix the misses, tag `m1` and go on to M2.
 
@@ -86,7 +89,7 @@ If a machine cannot reach the web from its shell, `--offline` with `check` or `a
 
 ## Sites that refuse programs
 
-The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.springer.com, jamanetwork.com, nature.com and some others. Do not go around them. 32 cited sources are at the Wood Library-Museum alone, and the claims that rest on them need another source or have to go. What does answer programs: the National Library of Medicine’s own service for PubMed and PMC (`tools/read.mjs` uses it), Europe PMC search and archive.org.
+The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.springer.com, jamanetwork.com, nature.com BMJ and NCBI Books and some others. Do not go around them. 32 cited sources are at the Wood Library-Museum alone, and the claims that rest on them need another source or have to go. What does answer programs: the National Library of Medicine’s own service for PubMed and PMC (`tools/read.mjs` uses it), Europe PMC search and archive.org.
 
 ## Decisions
 
@@ -110,7 +113,7 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 | 2 | Sources read through a summary | |
 | 3 | Weak sources, the ether screen entry | |
 | 4 | Case files not on records | |
-| 5 | Every page behind a # | |
+| 5 | Every page behind a # | b22590e |
 | 6 | No violet or green drugs | |
 | 7 | One survey behind the map | |
 | 8 | Missing fields, narrow history | |

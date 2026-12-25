@@ -30,42 +30,51 @@ const STATUS = {
 };
 const DRUGS = [
 {
-  id: "tsusensan", name: "Tsusensan", cls: "old", year: 1804, yearIs: "first patient", who: "Hanaoka Seishu", status: "gone",
-  one: "A drinkable general anesthetic, 42 years before Boston.",
-  body: "[[person-hanaoka|Hanaoka Seishu]] mixed it from datura, angel’s trumpet and monkshood, and had patients drink it. The recipe took him almost 20 years. He used it on October 13, 1804, to remove a breast tumor. Japan was closed to most of the world, so the West missed it.",
-  sources: ["izuo", "hektHanaoka", "wlm"]
+  id: "tsusensan", name: "Mafutsusan", cls: "old", year: 1804, yearIs: "breast surgery", who: "Hanaoka Seishu", status: "gone",
+  one: "[[person-hanaoka|Hanaoka Seishu]] used this oral anesthetic to remove a breast tumor in Japan in 1804.",
+  body: "Hanaoka wanted to remove the tumor and spare the breast. His patient was Kan Aiya. [[person-long|Crawford Long]] tried [[drug-ether|ether]] 38 years later.\n\nHanaoka called the drug Mafutsusan in his case report. Many of his students used the same name in their manuscripts. The name Tsusensan appears on his epitaph.\n\nThe drug took effect slowly. Doctors had trouble controlling the depth of anesthesia.",
+  disagree: "Hektoen International credits Hanaoka with the name Tsusensan. Matsuki found no instance of it in documents from the Edo period.",
+  spec: { family: "Herbal general anesthetic", firstPatient: "Kan Aiya, 1804", origin: "Japan", route: "Oral", replacedBy: "[[drug-ether|Ether]]", left: "Slow onset and poor control of the depth of anesthesia", aka: "Tsusensan" },
+  sources: ["jsaHistory", "rscWilkinson", "matsuki1804", "izuo1804", "siLong", "matsukiName", "hektHanaoka"]
 },
 {
-  id: "morphine", name: "Morphine", cls: "opi", year: 1804, yearIs: "isolated", who: "Friedrich Sertürner", status: "use",
-  one: "Taken from the poppy and named for a god of dreams.",
-  body: "Sertürner, a pharmacist, pulled it out of opium and called it morphium, after Morpheus. By 1817 it was on sale as a painkiller and as a treatment for opium addiction, which went as you would expect.",
-  sources: ["wlm", "wlmMorphine", "asa"],
-  disagree: "The Australian society dates the isolation to 1804. The Wood Library-Museum says 1805 on its timeline and about 1804 on its morphine page. This site uses 1804."
+  id: "morphine", name: "Morphine", cls: "opi", year: 1805, yearIs: "letter on the discovery", who: "Friedrich Sertürner", status: "use",
+  one: "Friedrich Sertürner, a German apprentice pharmacist, isolated morphine from opium.",
+  body: "He reported the discovery in letters to a pharmacy journal in 1805 and 1806. The early name, morphium, came from Morpheus, the Greek god of dreams. In 1817 the French chemist Gay-Lussac proposed the name morphine.\n\nThe hypodermic needle and syringe brought morphine into wide use nearly 50 years after its isolation. It became the standard for comparing new opioids for pain after surgery. In 1997 a team from Ferrara reported a trial of morphine and [[drug-fentanyl|fentanyl]] for cesarean sections. The patients had spinal anesthesia with [[drug-bupivacaine|bupivacaine]]. The two opioids gave similar pain relief during surgery, but morphine gave better relief afterward.",
+  disagree: "The Australian Society of Anaesthetists dates the isolation to 1804. Hamilton and Baskett give 1805.",
+  spec: { family: "Opioid, an alkaloid from opium", made: "Isolated in 1804 or 1805", origin: "Opium", who: "Listed in 2025", route: "Oral, intravenous, epidural, spinal and nasal", aka: "Morphium" },
+  sources: ["asa", "morphineLetters", "morphinePast", "sibilla1997", "who25"]
 },
 {
-  id: "ether", name: "Diethyl ether", cls: "vol", year: 1842, yearIs: "first patient", who: "Crawford Long", status: "gone",
-  one: "The one that started it, and started the fight over credit.",
-  body: "Valerius Cordus made it in 1540. Three centuries passed before anyone used it for surgery. [[person-long|Crawford Long]] did on March 30, 1842, and told almost nobody until 1849. [[person-morton|William Morton]] did it in public in 1846 and got the statue. Ether burns, works slowly and leaves patients sick. It is also easy on the heart and the breathing, which is why it held on into the 1970s. It left behind a [[kit-screen|screen]] at the head of the table.",
-  sources: ["wlmEther", "wlm", "chang", "siLong"]
+  id: "ether", name: "Diethyl ether", cls: "vol", year: 1842, yearIs: "Long’s operation on Venable", who: "Crawford Long", status: "lim",
+  one: "James Venable had two growths removed under ether in 1842.",
+  body: "[[person-long|Crawford Long]] took the first from Venable’s neck on March 30 in Jefferson, Georgia. Long removed the second on June 6. He waited until 1849 to publish his account.\n\nBy then [[person-morton|William Morton]] had demonstrated ether at Massachusetts General Hospital. On October 16, 1846, John Warren operated on another patient’s neck.\n\nEther remained the standard general anesthetic into the 1960s. Newer drugs such as [[drug-halothane|halothane]] caught fire less readily and caused less vomiting after surgery. A 2025 review still reported some use of ether in poorer countries because it cost so little.",
+  disagree: "Chang and colleagues date the discovery of ether anesthesia to 1846. The Australian Society of Anaesthetists’ timeline lists a dental case as early as January 1842.",
+  spec: { family: "Nonhalogenated ether", made: "Valerius Cordus recorded a synthesis in 1540", firstPatient: "Miss Hobbie, dental extraction attributed to January 1842", route: "Inhalation", replacedBy: "Halothane and other inhaled agents", left: "Risk of explosion", aka: "Ethoxyethane, sulfuric ether", bloodGas: "12.1" },
+  sources: ["siLong", "asa", "changEther", "chirality"]
 },
 {
-  id: "nitrous", name: "Nitrous oxide", cls: "vol", year: 1844, yearIs: "first patient", who: "Horace Wells", status: "use",
-  one: "A party gas with a 180-year career.",
-  body: "Joseph Priestley made it. Humphry Davy suggested in 1800 that it might dull surgical pain, and surgeons ignored him. [[person-wells|Horace Wells]] had his own tooth pulled under it on December 11, 1844. Its [[slang|MAC]] is 104%, so doing the whole job with it would take more than all the air in the room. It works as an assistant, and it is half of the [[slang|second gas effect]]. In 2025 the WHO kept it on the essential list and told hospitals to prefer small cylinders over leaky pipes.",
-  sources: ["wlmNitrous", "wlm", "n2o", "who25"],
-  disagree: "Priestley’s discovery is 1772 at the Wood Library-Museum and 1773 at the Australian society."
+  id: "nitrous", name: "Nitrous oxide", cls: "vol", year: 1844, yearIs: "Wells’s tooth extraction", who: "Horace Wells, John Riggs, Gardner Quincy Colton", status: "use",
+  one: "On December 11, 1844, the dentist Horace Wells had a molar pulled under nitrous oxide.",
+  body: "The day before, [[person-wells|Wells]] had seen Gardner Quincy Colton give a public demonstration of the gas in Hartford, Connecticut. One of the participants bruised his legs and seemed untroubled. For the extraction, Colton gave the gas and John Riggs pulled the tooth.\n\n[[drug-ether|Ether]] and [[drug-chloroform|chloroform]] soon overshadowed nitrous oxide. In 1863 Colton popularized it in dentistry. Dentists still use it to sedate children.\n\nIn 2025 the World Health Organization expressed a preference for cylinders where patients receive care. Leaks from central pipes waste gas and contribute to greenhouse gas emissions.",
+  disagree: "Huang and Johnson date the isolation of nitrous oxide to 1772. The Australian Society of Anaesthetists dates Joseph Priestley’s first preparation to 1773.",
+  spec: { made: "Joseph Priestley, 1772 or 1773", firstPatient: "Dental use documented for Horace Wells, December 11, 1844", who: "Listed since 1977, children’s list since 2007", route: "Inhaled", aka: "Laughing gas", mac: "104%", bloodGas: "0.47" },
+  sources: ["asa", "n2o", "who25"]
 },
 {
-  id: "chloroform", name: "Chloroform", cls: "vol", year: 1847, yearIs: "first patient", who: "James Young Simpson", status: "gone",
-  one: "Royal approval, and a body count.",
-  body: "[[person-simpson|Simpson]] tried it on himself and his dinner guests on November 4, 1847, and was using it on patients within days. [[case-greener|Hannah Greener]] died under it on January 28, 1848, less than three months later. [[person-snow|John Snow]] gave it to Queen Victoria anyway, twice. The cause of the deaths took decades to pin down. A. Goodman Levy showed in animals that chloroform could throw the heart into fibrillation.",
-  sources: ["asa", "embSimpson", "lSnow", "wlmLevy"]
+  id: "chloroform", name: "Chloroform", cls: "vol", year: 1847, yearIs: "Simpson’s trial", who: "James Young Simpson", status: "gone",
+  one: "[[person-simpson|James Young Simpson]] tried chloroform on himself on November 4, 1847.",
+  body: "That month the Edinburgh obstetrician began using it to relieve the pain of childbirth. On January 28, 1848, [[case-greener|Hannah Greener]] died under chloroform during an operation on a toenail. She was fifteen.\n\nDoctors disagreed about the deaths. Some blamed the effect on breathing alone. Others suspected a direct effect on the heart. British commissions investigated from 1864 to 1910 without settling the question. In 1911 Alfred Goodman Levy showed in animals that chloroform could disrupt the heart’s rhythm.\n\n[[person-waters|Ralph Waters]] tried unsuccessfully to bring chloroform back in 1947.",
+  spec: { family: "Organohalogen compound", made: "1831, Samuel Guthrie in the United States and Eugène Soubeiran in France", maker: "Duncan and Flockhart of Edinburgh supplied Simpson", route: "Inhalation", left: "Safer alternatives became available", aka: "Trichloromethane" },
+  sources: ["wawersik", "asa", "chirality", "atsdrChloroform"]
 },
 {
-  id: "cocaine", name: "Cocaine", cls: "loc", year: 1884, yearIs: "first patient", who: "Carl Koller", status: "lim",
-  one: "The first local anesthetic.",
-  body: "[[person-koller|Carl Koller]] put it in eyes in 1884 and made eye surgery bearable. William Halsted used it for the first nerve block of the jaw the same year. [[person-bier|August Bier]] used it for the first spinal in 1898. It hangs on in nasal surgery, because it numbs and shrinks blood vessels at once, and the FDA approved a nasal solution as recently as 2020.",
-  sources: ["wlm", "wlmCocaine", "bdj", "cocNow"]
+  id: "cocaine", name: "Cocaine", cls: "loc", year: 1884, yearIs: "eye surgery", who: "Carl Koller", status: "lim",
+  one: "Carl Koller used cocaine to numb the eye for glaucoma surgery in Vienna in 1884.",
+  body: "[[person-koller|Koller]] had tested it on a frog’s eye and on his own. The operation took place on September 11. The patient reported no pain. In 1898 [[person-bier|August Bier]] used cocaine for spinal anesthesia.\n\n[[drug-procaine|Procaine]] later overtook cocaine as a local anesthetic. In nasal surgery, cocaine both numbs the lining of the nose and narrows nearby blood vessels. The surgeon sees more clearly through a scope because there is less bleeding. The FDA approved a nasal solution called Goprelto on December 14, 2017. The label lists cocaine as a Schedule II controlled substance.",
+  disagree: "The Australian Society of Anaesthetists dates Richard Willstätter’s synthesis to 1898. Drake and Scott date his first total synthesis to 1901.",
+  spec: { family: "Ester local anesthetic", made: "Total synthesis, Richard Willstätter, 1901 according to Drake and Scott", firstPatient: "Koller’s first glaucoma patient, September 11, 1884", approvals: "United States, Goprelto, December 14, 2017", maker: "Genus Lifesciences (Goprelto)", origin: "Coca leaves", route: "Nasal (Goprelto)", aka: "Goprelto (cocaine hydrochloride)" },
+  sources: ["asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc"]
 },
 {
   id: "procaine", name: "Procaine", cls: "loc", year: 1905, yearIs: "first patient", who: "Alfred Einhorn, Heinrich Braun", status: "lim",
