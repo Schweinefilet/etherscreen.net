@@ -16,6 +16,6 @@
   {"part":"spec.maker","text":"Endo Laboratories","type":"claim","source":"camp","quote":"Mozes J. Lewenstein, head of the Endo Laboratories Narcotics Division","checked":"2026-12-25","unmatched":true},
   {"part":"spec.aka","text":"Narcan","type":"claim","source":"dmNarcan","quote":"NARCAN- naloxone hydrochloride nasal spray","checked":"2026-12-25"},
   {"part":"spec.made","text":"Jack Fishman, early 1960s","type":"claim","source":"camp","quote":"Developed in the early 1960s by Jack Fishman","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"naloxone ... 400 micrograms (hydrochloride) in 1 mL","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"naloxone ... 400 micrograms (hydrochloride) in 1 mL","checked":"2026-12-25"},
   {"part":"spec.route","text":"Into a vein, a muscle or under the skin","type":"claim","source":"labNal","quote":"may be administered intravenously, intramuscularly, or subcutaneously.","checked":"2026-12-25"}
 ]

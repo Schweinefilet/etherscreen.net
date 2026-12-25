@@ -1,7 +1,7 @@
 [
   {"part":"one","text":"Desflurane has been restricted in the European Union since January 1, 2026.","type":"claim","source":"desg","quote":"The use of the inhalational anaesthetic desflurane will be prohibited from 1 January 2026","checked":"2026-12-25"},
   {"part":"body","text":"The United States approved it in 1992.","type":"claim","source":"labDes","quote":"Initial U.S. Approval: 1992","checked":"2026-12-25"},
-  {"part":"body","text":"[[person-eger|Edmond Eger]] worked on early studies of it in people.","type":"claim","source":"lEger","quote":"early human pharmacological studies of drugs, such as isoflurane, sevoflurane and desflurane","checked":"2026-12-25","unmatched":true},
+  {"part":"body","text":"[[person-eger|Edmond Eger]] worked on early studies of it in people.","type":"claim","source":"lEger","quote":"early human pharmacological studies of drugs, such as isoflurane, sevoflurane and desflurane","checked":"2026-12-25"},
   {"part":"body","text":"It dissolves very little in blood, so patients wake quickly.","type":"claim","source":"labDes","quote":"Blood/Gas 0.424","checked":"2026-12-25"},
   {"part":"body","text":"It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own.","type":"claim","source":"labDes","quote":"757 mm Hg @ 22.8°C","checked":"2026-12-25","also":[{"source":"labDes","quote":"specifically designed and designated for use with desflurane","checked":"2026-12-25"}]},
   {"part":"body","text":"It should not be used to put children to sleep, unlike [[drug-sevoflurane|sevoflurane]].","type":"claim","source":"labDes","quote":"SUPRANE is contraindicated as an inhalation agent for the induction of anesthesia in pediatric patients","checked":"2026-12-25"},
@@ -13,7 +13,7 @@
   {"part":"spec.route","text":"Inhaled","type":"claim","source":"labDes","quote":"SUPRANE is contraindicated as an inhalation agent for the induction of anesthesia in pediatric patients","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Suprane","type":"claim","source":"labDes","quote":"The minimum alveolar concentration (MAC) of SUPRANE decreases with increasing patient age.","checked":"2026-12-25"},
   {"part":"spec.family","text":"Halogenated ether","type":"claim","source":"labDes","quote":"1,2,2,2-tetrafluoroethyl difluoromethyl ether","checked":"2026-12-25"},
-  {"part":"spec.firstPatient","text":"Earliest found: volunteers, reported in January 1990","type":"claim","source":"jonesDes","quote":"desflurane possesses these characteristics in healthy young volunteers","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: volunteers, reported in January 1990","type":"claim","source":"jonesDes","quote":"desflurane possesses these characteristics in healthy young volunteers","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Baxter","type":"claim","source":"labDes","quote":"Manufactured for Baxter Healthcare Corporation","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
   {"part":"spec.mac","text":"About 6%","type":"claim","source":"satuito","quote":"with a MAC of 6%","checked":"2026-12-25","unmatched":true},

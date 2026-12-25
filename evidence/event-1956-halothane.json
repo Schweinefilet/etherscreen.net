@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"Doctors in Britain begin to use [[drug-halothane|halothane]], the first strong inhaled anesthetic that did not burn.","type":"claim","source":"natHalo","quote":"was introduced into clinical practice in the United Kingdom in 1956","checked":"2026-12-25","unmatched":true,"also":[{"source":"natHalo","quote":"Halothane, a potent nonflammable inhalational anesthetic","unmatched":true,"checked":"2026-12-25"}]}
+  {"part":"text","text":"Doctors in Britain begin to use [[drug-halothane|halothane]], the first strong inhaled anesthetic that did not burn.","type":"claim","source":"natHalo","quote":"was introduced into clinical practice in the United Kingdom in 1956","checked":"2026-12-25","also":[{"source":"natHalo","quote":"Halothane, a potent nonflammable inhalational anesthetic","checked":"2026-12-25"}]}
 ]

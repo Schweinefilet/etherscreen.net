@@ -10,7 +10,7 @@
   {"part":"body","text":"Illicit fentanyl began to appear on American streets in 2013.","type":"claim","source":"comer","quote":"Starting in 2013, illicitly manufactured fentanyl and its analogs began to appear on the streets","checked":"2026-12-25"},
   {"part":"works","text":"Fentanyl acts on opioid receptors to relieve pain and sedate.","type":"claim","source":"labFen","quote":"Fentanyl is an opioid agonist whose principal actions of therapeutic value are analgesic and sedation.","checked":"2026-12-25"},
   {"part":"dose","text":"Before surgery, 50 to 100 mcg into a muscle, 30 to 60 minutes ahead.","type":"claim","source":"labFen","quote":"50 to 100 mcg (0.05 to 0.1 mg) (1 to 2 mL) may be administered intramuscularly 30 to 60 minutes prior to surgery.","checked":"2026-12-25"},
-  {"part":"dose","text":"During minor but painful surgery, 2 mcg/kg in all.","type":"claim","source":"labFen","quote":"mcg/kg (0.002 mg/kg) ... For use in minor, but painful","checked":"2026-12-25","unmatched":true},
+  {"part":"dose","text":"During minor but painful surgery, 2 mcg/kg in all.","type":"claim","source":"labFen","quote":"mcg/kg (0.002 mg/kg) ... For use in minor, but painful","checked":"2026-12-25"},
   {"part":"spec.family","text":"Opioid","type":"claim","source":"labFen","quote":"Fentanyl is an opioid agonist whose principal actions of therapeutic value are analgesic and sedation.","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, 1968, as Innovar","type":"claim","source":"hektJanssen","quote":"resulted in the FDA's approval of Innovar (1968)","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Sublimaze","type":"claim","source":"labSubli","quote":"SUBLIMAZE® (FENTANYL CITRATE) INJECTION CII","checked":"2026-12-25"},

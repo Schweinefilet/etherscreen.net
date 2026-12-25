@@ -14,7 +14,7 @@
   {"part":"spec.aka","text":"Naropin","type":"claim","source":"dmNar","quote":"Naropin","checked":"2026-12-25"},
   {"part":"spec.family","text":"Amide local anesthetic","type":"claim","source":"ropiSynth","quote":"long-acting amide local anesthetic agent","checked":"2026-12-25"},
   {"part":"spec.made","text":"1957","type":"claim","source":"ropiSynth","quote":"synthesized in 1957","checked":"2026-12-25"},
-  {"part":"spec.firstPatient","text":"Earliest found: 12 volunteers, reported in November 1989","type":"claim","source":"scottRopi","quote":"The volunteers were all healthy men","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: 12 volunteers, reported in November 1989","type":"claim","source":"scottRopi","quote":"The volunteers were all healthy men","checked":"2026-12-25"},
   {"part":"spec.maker","text":"AstraZeneca (Naropin)","type":"claim","source":"ropiSynth","quote":"Naropin ® (ropivacaine HCl) injection; prescribing information (Canada) AstraZeneca","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"},
   {"part":"spec.route","text":"Epidural, nerve block and infiltration","type":"claim","source":"ropiSynth","quote":"epidural or spinal block, or by topical application or local infiltration.","checked":"2026-12-25"}

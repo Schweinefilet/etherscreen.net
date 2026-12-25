@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"[[case-jackson|Michael Jackson]] dies of [[drug-propofol|propofol]] intoxication in Los Angeles.","type":"claim","source":"levyMJ","quote":"Michael Jackson was pronounced dead on June 25, 2009 at 2:26 pm in the afternoon at UCLA Medical Center.","checked":"2026-12-25","also":[{"source":"murrayCourt","quote":"died as a result of acute Propofol intoxication with the contributing effect of benzodiazepines","unmatched":true,"checked":"2026-12-25"}]}
+  {"part":"text","text":"[[case-jackson|Michael Jackson]] dies of [[drug-propofol|propofol]] intoxication in Los Angeles.","type":"claim","source":"levyMJ","quote":"Michael Jackson was pronounced dead on June 25, 2009 at 2:26 pm in the afternoon at UCLA Medical Center.","checked":"2026-12-25","also":[{"source":"murrayCourt","quote":"died as a result of acute Propofol intoxication with the contributing effect of benzodiazepines","checked":"2026-12-25"}]}
 ]

@@ -14,12 +14,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "rcsMac": {
-  "url": "https://www.ndcn.ox.ac.uk/divisions/nda/history",
-  "checked": "2026-12-25",
-  "status": 202,
-  "ok": true
- },
  "aagbiHewer": {
   "url": "https://anaesthetists.org/Home/Heritage-centre/Biographies/Christopher-Langton-Hewer-1896-1986",
   "checked": "2026-12-25",
@@ -80,18 +74,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "mhausDan": {
-  "url": "https://www.mhaus.org/blog/past-present-and-furture-of-dantrolene/",
-  "checked": "2026-12-25",
-  "status": 404,
-  "archive": "https://web.archive.org/web/20190817225042/https://www.mhaus.org/blog/past-present-and-furture-of-dantrolene/"
- },
- "iowaXe": {
-  "url": "https://medicine.uiowa.edu/content/first-reported-use-xenon-anesthetic-humans-world",
-  "checked": "2026-12-25",
-  "status": 404,
-  "archive": "https://web.archive.org/web/20231106123121/https://medicine.uiowa.edu/content/first-reported-use-xenon-anesthetic-humans-world"
- },
  "csiro": {
   "url": "https://mdedge.com/fedprac/article/269103/pain/green-whistle-provides-pain-relief-not-us",
   "checked": "2026-12-25",
@@ -127,15 +109,9 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "bier": {
-  "url": "https://asa2.silverchair.com/anesthesiology/article/89/2/500/36948/The-Centennial-of-Spinal-Anesthesia",
-  "checked": "2026-12-25",
-  "ok": true
- },
  "smith": {
-  "url": "https://scilit.com/publications/7423e45b02c657acc23e158d3d0b67a2",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20281549/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "sux": {
@@ -194,9 +170,9 @@
   "ok": true
  },
  "jci": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6159986",
+  "url": "https://europepmc.org/articles/PMC6159986?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
+  "status": 403
  },
  "coch": {
   "url": "https://www.cochrane.org/evidence/CD002788_comparison-two-muscle-relaxants-rocuronium-and-succinylcholine-facilitate-rapid-sequence-induction",
@@ -204,9 +180,9 @@
   "ok": true
  },
  "nmb": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1279945",
+  "url": "https://europepmc.org/articles/PMC1279945?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
+  "status": 403
  },
  "miller": {
   "url": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
@@ -214,9 +190,8 @@
   "ok": true
  },
  "crul": {
-  "url": "https://scilit.com/publications/12b593dd6bd6353a23dd111e0b935bad",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6107106/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "payne": {
@@ -240,9 +215,9 @@
   "ok": true
  },
  "dex": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1291306",
+  "url": "https://europepmc.org/articles/PMC1291306?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
+  "status": 403
  },
  "ropi": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3106379",
@@ -250,9 +225,9 @@
   "ok": true
  },
  "camp": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6710079",
+  "url": "https://europepmc.org/articles/PMC6710079?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
+  "status": 403
  },
  "xenon": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3626616",
@@ -265,9 +240,9 @@
   "ok": true
  },
  "cph": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1351016",
+  "url": "https://europepmc.org/articles/PMC1351016?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
+  "status": 403
  },
  "aoyagi": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
@@ -388,9 +363,9 @@
   "ok": true
  },
  "dalrymple": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2094136",
+  "url": "https://europepmc.org/articles/PMC2094136?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
+  "status": 403
  },
  "ibs": {
   "url": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
@@ -411,12 +386,6 @@
   "url": "https://kjzz.org/content/510975/man-who-created-midazolam-not-happy-its-used-death-row",
   "checked": "2026-12-25",
   "ok": true
- },
- "rap": {
-  "url": "https://www.pharmaceuticalonline.com/doc/injectable-anesthesia-drug-being-withdrawn-fr-0001",
-  "checked": "2026-12-25",
-  "status": 410,
-  "archive": "https://web.archive.org/web/20240226204139/https://www.pharmaceuticalonline.com/doc/injectable-anesthesia-drug-being-withdrawn-fr-0001"
  },
  "xtalks": {
   "url": "https://xtalks.com/fda-approves-cypsedo-cipepofol-a-new-iv-anesthetic-for-surgery-4890/",
@@ -711,9 +680,8 @@
   "ok": true
  },
  "murrayCourt": {
-  "url": "https://www.casemine.com/judgement/us/5914f54eadd7b04934989d79",
+  "url": "https://hallapproved.com/ca/cases/appeals/2014/2653269/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "levyMJ": {
@@ -1081,12 +1049,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "cdekEnfl": {
-  "url": "https://cdek.wustl.edu/api/26555/",
-  "checked": "2026-12-25",
-  "status": 503,
-  "archive": "https://web.archive.org/web/20220524051740/http://cdek.wustl.edu/api/26555/"
- },
  "dewolf": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2235802",
   "checked": "2026-12-25",
@@ -1103,9 +1065,9 @@
   "ok": true
  },
  "ramsaySnow": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1325279",
+  "url": "https://europepmc.org/articles/PMC1325279?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
+  "status": 403
  },
  "hektSnow": {
   "url": "https://hekint.org/2025/02/03/john-snow/",
@@ -1127,28 +1089,10 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "snaccEger": {
-  "url": "https://anesthesia.ucsf.edu/node/6651",
-  "checked": "2026-12-25",
-  "status": 404,
-  "gone": true
- },
- "csaEger": {
-  "url": "https://nxtbook.com/allen/csvt/2017/index.php?startid=88",
-  "checked": "2026-12-25",
-  "status": 404,
-  "archive": "https://web.archive.org/web/20230206230555/https://www.nxtbook.com/allen/csvt/2017/index.php?startid=88"
- },
  "brainOral": {
   "url": "https://anaesthetists.org/Home/Heritage-centre/Collection/Oral-Histories/Dr-Archie-Brain-The-Laryngeal-Mask",
   "checked": "2026-12-25",
   "ok": true
- },
- "brainNews": {
-  "url": "https://anaesthetists.org/Home/Resources-publications/Anaesthesia-News-magazine/Anaesthesia-News-Digital-May-2021/Archie-Brain-celebrating-30-years-of-development-in-laryngeal-mask-airways",
-  "checked": "2026-12-25",
-  "status": 404,
-  "archive": "https://web.archive.org/web/20250216044459/https://anaesthetists.org/Home/Resources-publications/Anaesthesia-News-magazine/Anaesthesia-News-Digital-May-2021/Archie-Brain-celebrating-30-years-of-development-in-laryngeal-mask-airways"
  },
  "lMacBlade": {
   "url": "https://litfl.com/macintosh-laryngoscope/",
@@ -1240,16 +1184,9 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "swerdlow": {
-  "url": "https://scilit.com/publications/3741a7836e2d4afbb4bfae22ebd1e92a",
-  "checked": "2026-12-25",
-  "status": 200,
-  "ok": true
- },
  "rossaint": {
-  "url": "https://scilit.com/publications/0af19b78874f7b71d93d04852f24e6ab",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12502972/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "chau": {
@@ -1261,12 +1198,6 @@
   "url": "https://www.chm.bris.ac.uk/sillymolecules/sux.pdf",
   "checked": "2026-12-25",
   "ok": true
- },
- "manHalo": {
-  "url": "https://www.digitalcollections.manchester.ac.uk/view/MH-02004-00444",
-  "checked": "2026-12-25",
-  "status": 0,
-  "archive": "https://web.archive.org/web/20260613124933/https://www.digitalcollections.manchester.ac.uk/view/MH-02004-00444"
  },
  "jonesMethoxy": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1984080",
@@ -1298,12 +1229,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "mossDose": {
-  "url": "https://www.scilit.com/publications/810bb8f9733e3dc77aaab3f23d6bbe42",
-  "checked": "2026-12-25",
-  "status": 200,
-  "ok": true
- },
  "curareStruct": {
   "url": "https://rcsb.org/structure/7SMR",
   "checked": "2026-12-25",
@@ -1315,9 +1240,8 @@
   "ok": true
  },
  "flemingRap": {
-  "url": "https://scilit.com/publications/10aaa102662b8608044e93850b7de36a",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10551582/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "consiglio": {
@@ -1337,9 +1261,9 @@
   "ok": true
  },
  "denb62": {
-  "url": "https://scilit.com/publications/a3bb98247ad3cd1b4b886defc5b2d0bf",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13885389/",
   "checked": "2026-12-25",
-  "status": 200,
+  "status": 203,
   "ok": true
  },
  "albright79": {
@@ -1383,30 +1307,18 @@
   "ok": true
  },
  "satuito": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4751520",
+  "url": "https://europepmc.org/articles/PMC4751520?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
- },
- "cdekHalo": {
-  "url": "https://cdek.wustl.edu/api/34635/",
-  "checked": "2026-12-25",
-  "status": 503,
-  "archive": "https://web.archive.org/web/20220521223321/http://cdek.wustl.edu/api/34635/"
+  "status": 403
  },
  "artusio": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/13794589/",
   "checked": "2026-12-25",
   "ok": true
  },
- "frostIso": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1805391",
-  "checked": "2026-12-25",
-  "ok": true
- },
  "holaday": {
-  "url": "https://www.scilit.com/publications/98fda6bae0dde0712d3ab6290d363d4d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6781380/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "sevoRev": {
@@ -1415,9 +1327,8 @@
   "ok": true
  },
  "jonesDes": {
-  "url": "https://scilit.com/publications/c37330b06a63cec8c3373b39c830476b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2297103/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "litflWalker": {
@@ -1431,9 +1342,9 @@
   "ok": true
  },
  "ct1341": {
-  "url": "https://scilit.com/publications/538ad48eb87bbd0806c406b1954e7ca3",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/5555513/",
   "checked": "2026-12-25",
-  "status": 200,
+  "status": 203,
   "ok": true
  },
  "valkEto": {
@@ -1472,21 +1383,18 @@
   "ok": true
  },
  "wierdaRoc": {
-  "url": "https://scilit.com/publications/b4fe0384dfbef715c3cfd680f5c4eb5b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2334630/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "westRemi": {
-  "url": "https://www.scilit.com/publications/56539d5c1dda3bd1ee98ffc364869e4b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7902033/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "scottRopi": {
-  "url": "https://scilit.com/publications/603c5c1e860a7f0874ef6715c5295622",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2679230/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "ropiSynth": {
@@ -1495,9 +1403,8 @@
   "ok": true
  },
  "wierdaRap": {
-  "url": "https://scilit.com/publications/cfce30306a933021af4cb4dab58b7b43",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8103650/",
   "checked": "2026-12-25",
-  "status": 200,
   "ok": true
  },
  "dexHist": {
@@ -1516,9 +1423,9 @@
   "ok": true
  },
  "cipPhase": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748126",
+  "url": "https://europepmc.org/articles/PMC8748126?pdf=render",
   "checked": "2026-12-25",
-  "ok": true
+  "status": 403
  },
  "mcgCurare": {
   "url": "https://www.mcgill.ca/oss/article/medical-history/jungle-operating-room",
@@ -1650,12 +1557,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "timaruMac": {
-  "url": "https://www.timaru.govt.nz/community/our-district/hall-of-fame/category-three/sir-robert-macintosh",
-  "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20260512004647/https://www.timaru.govt.nz/community/our-district/hall-of-fame/category-three/sir-robert-macintosh"
- },
  "snowPaper": {
   "url": "https://johnsnow.matrix.msu.edu/work.php/id=15-78-C8/",
   "checked": "2026-12-25",
@@ -1674,6 +1575,118 @@
  "statFtc": {
   "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/",
   "checked": "2026-12-25",
+  "ok": true
+ },
+ "oehmeBier": {
+  "url": "https://www.aerzteblatt.de/archiv/13611",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "lBier": {
+  "url": "https://litfl.com/august-bier/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "lMac": {
+  "url": "https://litfl.com/robert-reynolds-macintosh/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "cornetAlth": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/900959/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "homiIso": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4260598/",
+  "checked": "2026-12-25",
+  "status": 203,
+  "ok": true
+ },
+ "fieldMethoxy": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1984095",
+  "checked": "2026-12-25",
+  "status": 200,
+  "ok": true
+ },
+ "merkel63": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13935000/",
+  "checked": "2026-12-25",
+  "status": 203,
+  "ok": true
+ },
+ "suckling57": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13471840/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "johnstone56": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13364102/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pollockEllis": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28272142/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaBull79": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/510837/",
+  "checked": "2026-12-25",
+  "status": 203,
+  "ok": true
+ },
+ "mhausReport": {
+  "url": "https://www.mhaus.org/index.cfm/_api/render/file/?fileID=7F237697-F3E2-49A2-97629E4F5DC2652A&fileEXT=.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "snyder67": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6048486/",
+  "checked": "2026-12-25",
+  "status": 203,
+  "ok": true
+ },
+ "iowaHist": {
+  "url": "https://anesthesia.medicine.uiowa.edu/about-us/our-history",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "cullen51": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14834873/",
+  "checked": "2026-12-25",
+  "status": 203,
+  "ok": true
+ },
+ "frRapa": {
+  "url": "https://www.govinfo.gov/content/pkg/FR-2014-07-02/html/2014-15371.htm",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bioRaplon": {
+  "url": "https://www.bioworld.com/articles/544662-fda-approves-organon-s-short-acting-neuromuscular-blocker-raplon",
+  "checked": "2026-12-25",
+  "status": 403
+ },
+ "ulsterClouds": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2773596",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "giesecke": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20506766/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "natHalo": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41085307/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mac65": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/5844267/",
+  "checked": "2026-12-25",
+  "status": 203,
   "ok": true
  }
 }

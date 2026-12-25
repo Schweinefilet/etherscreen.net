@@ -1,515 +1,110 @@
-2026-12-25. 129 quotes matched, 69 took the page’s own words, 204 left.
+2026-12-25. 125 quotes matched, 0 took the page’s own words, 102 left.
 
-case-ebert.json: quote is not on the page (cph): "Ibsen related how the first patient was a 12-year-old girl who had paralysis of all four extremities."
-    for: Polio had paralyzed her arms and legs, and she could no longer breathe or swallow.
-case-ebert.json: quote is not on the page (cph): "Some 345 patients had bulbar polio affecting the respiratory and swallowing muscles."
-    for: Polio had paralyzed her arms and legs, and she could no longer breathe or swallow.
-case-ebert.json: quote is not on the page (cph): "A tracheotomy was done under local anesthesia, a cuffed endotracheal tube was placed."
-    for: [[person-ibsen|Bjørn Ibsen]], an anesthesiologist, had a [[kit-cuff|cuffed tube]] put into her windpipe through a cut in the neck.
-case-ebert.json: quote is not on the page (cph): "only one Emerson tank respirator and six cuirass respirators"
-    for: The Blegdam Hospital had one iron lung and six machines worn over the chest, far too few.
-case-ebert.json: quote is not on the page (cph): "During the first 3 wk of the epidemic 27 of 31 patients with bulbar polio died, 19 of them within 3 days of admission."
-    for: In the first three weeks of the epidemic, 27 of the 31 patients with her form of polio had died, most of them within three days.
-case-ebert.json: quote is not on the page (cph): "severe carbon dioxide retention"
-    for: Ibsen saw from their blood tests that they were not breathing out enough carbon dioxide.
-case-ebert.json: quote is not on the page (cph): "Ibsen soon recognized that the high blood bicarbonate levels were not an alkalosis of unknown origin."
-    for: Ibsen saw from their blood tests that they were not breathing out enough carbon dioxide.
-case-ebert.json: quote is not on the page (cph): "One report states that 1,500 students in all took part in this activity with a total of 165,000 h."
-    for: About 1,500 students squeezed the bags for 165,000 hours in all.
-case-ebert.json: quote is not on the page (cph): "Nevertheless the mortality rate is said to have dropped from ∼90% to ∼25% as a result of this heroic intervention."
-    for: Deaths fell from about 90% to about 25%.
-case-ebert.json: quote is not on the page (cph): "the mortality rate is said to have dropped from ∼90% to ∼25%"
-    for: A medical history gives the fall in deaths as from about 90% to about 25%.
-case-explosion.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-case-melbourne.json: denb62 could not be opened: 403 from scilit.com in a browser too. Use another source.
-case-melbourne.json: denb62 could not be opened: 403 from scilit.com in a browser too. Use another source.
-case-tham-luang.json: quote is not on the page (aaHarris): "Richard Harris, the Adelaide anaesthetist, played a crucial role in the Tham Luang cave rescue."
-    page: "in the Second World War Richard Harris: Tham Luang cave rescue"
-    for: The divers called Richard Harris, an anesthetist from Adelaide who dives in caves.
-drug-althesin.json: swerdlow could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-althesin.json: swerdlow could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-althesin.json: swerdlow could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-althesin.json: swerdlow could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-althesin.json: ct1341 could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-atracurium.json: quote is not on the page (nmb): "a benzylisoquinoline molecule that breaks down irreversibly at physiological pH and temperature"
-    for: Atracurium is a muscle relaxant that breaks down by itself in the body.
-drug-atracurium.json: quote is not on the page (nmb): "In 1981 Stenlake and colleagues, in a collaborative enterprise between the University of Strathclyde and Wellcome Laboratories, synthesized atracurium."
-    for: John Stenlake’s group at the University of Strathclyde worked on it with Wellcome Laboratories.
-drug-atracurium.json: quote is not on the page (nmb): "identified petaline, a quaternary salt that underwent Hofmann elimination"
-    for: In 1956 the group had identified petaline, a salt that falls apart by itself in a process called Hofmann elimination.
-drug-atracurium.json: quote is not on the page (nmb): "a benzylisoquinoline molecule that breaks down irreversibly at physiological pH and temperature"
-    for: Benzylisoquinoline
-drug-atracurium.json: quote is not on the page (nmb): "a collaborative enterprise between the University of Strathclyde and Wellcome Laboratories, synthesized atracurium"
-    for: University of Strathclyde with Wellcome Laboratories
-drug-cipepofol.json: quote is not on the page (cipPhase): "Phase 1a, 1b clinical trials of ciprofol were completed in Australia"
-    for: Phase 1 trials in Australia
-drug-curare.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-curare.json: mossDose could not be opened: 403 from www.scilit.com in a browser too. Use another source.
-drug-dantrolene.json: mhausDan could not be opened: 429 from web.archive.org. 
-drug-dantrolene.json: mhausDan could not be opened: 429 from web.archive.org. 
-drug-dantrolene.json: mhausDan could not be opened: 429 from web.archive.org. 
-drug-dantrolene.json: mhausDan could not be opened: 429 from web.archive.org. 
-drug-dantrolene.json: mhausDan could not be opened: 429 from web.archive.org. 
-drug-dantrolene.json: quote is not on the page (danSynth): "Dantrolene was synthesized by Snyder et al. in 1967 as a new class of skeletal muscle relaxant."
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-ebert.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+case-melbourne.json: denb62 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+case-melbourne.json: denb62 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-althesin.json: ct1341 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-althesin.json: ct1341 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-atracurium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-atracurium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-atracurium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-atracurium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-atracurium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-cipepofol.json: cipPhase could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-cipepofol.json: cipPhase could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dantrolene.json: snyder67 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-dantrolene.json: fdaBull79 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-dantrolene.json: fdaBull79 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-dantrolene.json: quote is not on the page (danSynth): "Dantrolene was synthesized by Snyder et al. ... in 1967 as a new class of skeletal muscle relaxant"
     page: "Dantrolene was synthesized by Snyder et al. 6 in 1967 as a new class of skeletal muscle relaxant."
     for: Snyder and colleagues, 1967
-drug-dantrolene.json: mhausDan could not be opened: 429 from web.archive.org. 
-drug-desflurane.json: snaccEger could not be opened: 404 from anesthesia.ucsf.edu. 
-drug-desflurane.json: jonesDes could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-desflurane.json: quote is not on the page (satuito): "with a MAC of 6%."
-    for: About 6%
-drug-dexmedetomidine.json: quote is not on the page (dex): "yet were still easily arousable, a unique feature not observed with other clinically available sedatives"
-    for: Dexmedetomidine is a sedative from which patients wake easily when spoken to or touched.
-drug-dexmedetomidine.json: quote is not on the page (dex): "The first α2-adrenoceptor agonist was synthesized in the early 1960s to be used as a nasal decongestant."
-    for: The first drug of its type was made in the early 1960s to clear blocked noses.
-drug-dexmedetomidine.json: quote is not on the page (dex): "Veterinarians employed xylazine and detomidine for a long time to induce analgesia and sedation in animals"
-    for: Vets used two others, xylazine and detomidine, to calm animals and ease their pain.
-drug-dexmedetomidine.json: quote is not on the page (dex): "Dexmedetomidine, an imidazole compound, is the pharmacologically active dextroisomer of medetomidine"
-    for: Dexmedetomidine is the active half of a third, medetomidine.
-drug-dexmedetomidine.json: quote is not on the page (dex): "Dexmedetomidine was approved by the Food and Drug Administration at the end of 1999"
-    for: The FDA approved it for people at the end of 1999.
-drug-dexmedetomidine.json: quote is not on the page (dex): "Dexmedetomidine seems to have few respiratory side effects"
-    for: It has little effect on breathing, but it lowers the pulse and blood pressure.
-drug-dexmedetomidine.json: quote is not on the page (dex): "thus can decrease blood pressure and heart rate."
-    for: It has little effect on breathing, but it lowers the pulse and blood pressure.
-drug-dexmedetomidine.json: quote is not on the page (dex): "the need for rescue midazolam for sedation was diminished by 80%"
-    for: Patients on it need less of other drugs, among them [[drug-midazolam|midazolam]] and [[drug-isoflurane|isoflurane]].
-drug-dexmedetomidine.json: quote is not on the page (dex): "The first report of reduced isoflurane requirements in humans with dexmedetomidine was published in 1991"
-    for: Patients on it need less of other drugs, among them [[drug-midazolam|midazolam]] and [[drug-isoflurane|isoflurane]].
-drug-dexmedetomidine.json: quote is not on the page (dex): "One of the highest densities of α2 receptors has been detected in the locus coeruleus"
-    for: Many of those receptors sit in a part of the brain stem called the locus coeruleus.
-drug-dexmedetomidine.json: quote is not on the page (dex): "Dexmedetomidine, an imidazole compound, is the pharmacologically active dextroisomer of medetomidine"
-    for: Alpha-2 agonist, an imidazole compound
-drug-enflurane.json: cdekEnfl could not be opened: 503 from cdek.wustl.edu. 
-drug-enflurane.json: cdekEnfl could not be opened: 503 from cdek.wustl.edu. 
-drug-enflurane.json: cdekEnfl could not be opened: 503 from cdek.wustl.edu. 
-drug-enflurane.json: cdekEnfl could not be opened: 503 from cdek.wustl.edu. 
-drug-enflurane.json: cdekEnfl could not be opened: 503 from cdek.wustl.edu. 
-drug-fentanyl.json: quote is not on the page (labFen): "Low Dose – 2 mcg/kg (0.002 mg/kg) (0.04 mL/kg). For use in minor, but painful, surgical procedures."
-    page: "mcg/kg (0.002 mg/kg) (0.002–0.02 mg/kg) (0.02–0.05 mg/kg) (0.04 mL/kg). (0.04–0.4 mL/kg). (0.4–1 mL/kg). For use in minor, but painful,"
-    for: During minor but painful surgery, 2 mcg/kg in all.
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-halothane.json: cdekHalo could not be opened: 503 from cdek.wustl.edu. 
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-drug-isoflurane.json: snaccEger could not be opened: 404 from anesthesia.ucsf.edu. 
-drug-isoflurane.json: cdekEnfl could not be opened: 503 from cdek.wustl.edu. 
-drug-isoflurane.json: quote is not on the page (frostIso): "A new anesthetic agent--Forane. Preliminary observations in man."
-    for: Earliest found: a report published in 1972
-drug-isoflurane.json: quote is not on the page (satuito): "Having the lowest MAC value (1.15%) of the currently available volatile anesthetics"
-    for: 1.15%
-drug-methoxyflurane.json: quote is not on the page (jonesMethoxy): "Methoxyflurane as an obstetric analgesic: a comparison with trichloroethylene"
-    for: In the 1960s it was compared with [[drug-nitrous|nitrous oxide]] and [[drug-trichloroethylene|trichloroethylene]] for pain in childbirth.
-drug-naloxone.json: quote is not on the page (camp): "approval of naloxone for the purpose of reversing overdose in 1971"
-    for: Naloxone reverses opioids and was approved for overdose in 1971.
-drug-naloxone.json: quote is not on the page (camp): "Developed in the early 1960s by Jack Fishman"
-    for: Jack Fishman developed it in the early 1960s, when he worked for Mozes Lewenstein at Endo Laboratories.
-drug-naloxone.json: quote is not on the page (camp): "Mozes J. Lewenstein, head of the Endo Laboratories Narcotics Division"
-    for: Jack Fishman developed it in the early 1960s, when he worked for Mozes Lewenstein at Endo Laboratories.
-drug-naloxone.json: quote is not on the page (camp): "naloxone was the outcome of the quest to reduce one of the less savory aspects of chronic opiate use: constipation."
-    for: They were looking for a way to relieve the constipation that long use of opioids causes.
-drug-naloxone.json: quote is not on the page (camp): "Not until 1971 did they seek FDA approval, which was obtained with little fanfare."
-    for: The company did not ask the FDA for approval until 1971.
-drug-naloxone.json: quote is not on the page (camp): "Use was largely confined to hospital settings and emergency medical response."
-    for: For years it was used mostly in hospitals and by emergency crews.
-drug-naloxone.json: quote is not on the page (camp): "Popular access to naloxone was first facilitated in Italy in 1991 in response to a heroin epidemic"
-    for: Italy made it easier for the public to get in 1991, during a heroin epidemic.
-drug-naloxone.json: quote is not on the page (camp): "Canada made naloxone available without prescription in March 2016"
-    for: Canada dropped the need for a prescription in March 2016.
-drug-naloxone.json: quote is not on the page (camp): "approval of naloxone for the purpose of reversing overdose in 1971"
-    for: United States, 1971
-drug-naloxone.json: quote is not on the page (camp): "Mozes J. Lewenstein, head of the Endo Laboratories Narcotics Division"
-    for: Endo Laboratories
-drug-naloxone.json: quote is not on the page (camp): "Developed in the early 1960s by Jack Fishman"
-    for: Jack Fishman, early 1960s
-drug-naloxone.json: quote is not on the page (whoEml): "Specific antidotes"
-    page: "specific"
-    for: Listed in 2025
-drug-neostigmine.json: quote is not on the page (viets): "When Aeschlimann and Reinert synthesized and analysed forty-five analogues of physostigmine,"
-    page: "When Aeschlimann and Reinert4 synthesized and analysed forty-five analogues of physostigmine,"
-    for: John Aeschlimann and Marc Reinert made 45 relatives of physostigmine, and number 32 became neostigmine.
-drug-neostigmine.json: quote is not on the page (viets): "When Aeschlimann and Reinert synthesized and analysed forty-five analogues of physostigmine,"
-    page: "When Aeschlimann and Reinert4 synthesized and analysed forty-five analogues of physostigmine,"
-    for: John Aeschlimann and Marc Reinert, 1931
-drug-pancuronium.json: quote is not on the page (nmb): "In 1964, Hewett and Savage synthesized an aminosteroidal with two quaternary ammonium groups."
-    for: Hewett and Savage, 1964
-drug-propofol.json: quote is not on the page (jci): "by 5 votes to 4, we decided to continue development."
-    for: That version was dropped, and a meeting at the company voted by five to four to go on.
-drug-propofol.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-drug-propofol.json: quote is not on the page (dex): "yet were still easily arousable, a unique feature not observed with other clinically available sedatives"
-    for: Another sedative, [[drug-dexmedetomidine|dexmedetomidine]], is used for patients on a ventilator, who can be woken from it easily.
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: flemingRap could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-drug-rapacuronium.json: wierdaRap could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-remifentanil.json: westRemi could not be opened: 403 from www.scilit.com in a browser too. Use another source.
-drug-rocuronium.json: quote is not on the page (nmb): "established that with the aminosteroidals the speed of onset is related to the potency, with less potent drugs having a faster onset of action"
-    for: In 1988 William Bowman had shown that weaker steroid relaxants start to work faster.
-drug-rocuronium.json: quote is not on the page (nmb): "has a speed of onset only marginally slower than that of suxamethonium"
-    for: Rocuronium starts almost as quickly as [[drug-sux|succinylcholine]].
-drug-rocuronium.json: quote is not on the page (nmb): "established that with the aminosteroidals the speed of onset is related to the potency"
-    for: Aminosteroid
-drug-rocuronium.json: wierdaRoc could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-ropivacaine.json: scottRopi could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-sevoflurane.json: snaccEger could not be opened: 404 from anesthesia.ucsf.edu. 
-drug-sevoflurane.json: holaday could not be opened: 403 from www.scilit.com in a browser too. Use another source.
-drug-sux.json: rap could not be opened: 429 from web.archive.org. 
-drug-vecuronium.json: quote is not on the page (nmb): "By demethylation of the A ring nitrogen Savage came up with vecuronium"
-    for: Vecuronium is pancuronium with one methyl group removed.
-drug-vecuronium.json: quote is not on the page (nmb): "blocked the cardiac muscarinic receptors and caused tachycardia"
-    for: [[drug-pancuronium|Pancuronium]] blocked receptors in the heart and raised the pulse.
-drug-vecuronium.json: quote is not on the page (nmb): "By demethylation of the A ring nitrogen Savage came up with vecuronium"
-    for: David Savage made vecuronium by changing one of its rings, and the new drug spared the heart.
-drug-vecuronium.json: quote is not on the page (nmb): "devoid of cardiac effects"
-    for: David Savage made vecuronium by changing one of its rings, and the new drug spared the heart.
-drug-vecuronium.json: crul could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-vecuronium.json: crul could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-vecuronium.json: crul could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-vecuronium.json: crul could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-vecuronium.json: crul could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-vecuronium.json: crul could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-vecuronium.json: quote is not on the page (nmb): "By demethylation of the A ring nitrogen Savage came up with vecuronium"
-    for: David Savage
-drug-xenon.json: iowaXe could not be opened: 429 from web.archive.org. 
-drug-xenon.json: iowaXe could not be opened: 429 from web.archive.org. 
-drug-xenon.json: rossaint could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-xenon.json: rossaint could not be opened: 403 from scilit.com in a browser too. Use another source.
-drug-xenon.json: rossaint could not be opened: 403 from scilit.com in a browser too. Use another source.
-event-1853-snow.json: quote is not on the page (ramsaySnow): "on April 7, 1853, Queen Victoria asked John Snow to administer chloroform analgesia."
-    for: [[person-snow|John Snow]] gives [[drug-chloroform|chloroform]] to Queen Victoria.
-event-1898-bier.json: quote is not on the page (bier): "ON August 16, 1898, August Bier (1861–1949) performed the first operation with spinal anesthesia"
-    for: [[person-bier|August Bier]] performs the first operation under spinal anesthesia, with [[drug-cocaine|cocaine]].
-event-1898-bier.json: quote is not on the page (bier): "cocaine intrathecally before performing the operation."
-    for: [[person-bier|August Bier]] performs the first operation under spinal anesthesia, with [[drug-cocaine|cocaine]].
-event-1946-smith.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-event-1956-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-event-1956-halothane.json: manHalo could not be opened: no answer from www.digitalcollections.manchester.ac.uk (ECONNREFUSED). Try again later.
-event-1963-eger.json: csaEger could not be opened: 429 from web.archive.org. 
-event-2001-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-event-2001-rapacuronium.json: rap could not be opened: 429 from web.archive.org. 
-event-2009-jackson.json: murrayCourt could not be opened: 403 from www.casemine.com in a browser too. Use another source.
-kit-blade.json: rcsMac could not be opened: The page came back with no text in it.
-kit-cuff.json: quote is not on the page (cph): "A tracheotomy was done under local anesthesia, a cuffed endotracheal tube was placed."
-    for: In Copenhagen in 1952 a cuffed tube was placed through the neck of [[case-ebert|Vivi Ebert]], who had polio.
-kit-lma.json: brainNews could not be opened: 429 from web.archive.org. 
-person-bier.json: quote is not on the page (bier): "ON August 16, 1898, August Bier (1861–1949) performed the first operation with spinal anesthesia"
-    for: August Bier gave the first spinal anesthetic with cocaine in Kiel in 1898.
-person-bier.json: quote is not on the page (bier): "at the Royal Surgical Hospital of the University of Kiel, Germany."
-    for: August Bier gave the first spinal anesthetic with cocaine in Kiel in 1898.
-person-bier.json: quote is not on the page (bier): "cocaine intrathecally before performing the operation."
-    for: He injected a small amount of [[drug-cocaine|cocaine]] into the fluid around the spinal cord before the operation.
-person-bier.json: quote is not on the page (bier): "On August 24, 1898 I had Dr. Hildebrandt perform a lumbar puncture on me and inject a half-syringe"
-    for: On August 24, 1898, he and his assistant, August Hildebrandt, tried the method on each other.
-person-bier.json: quote is not on the page (bier): "The Pravaz syringe failed to fit the needle used for puncture."
-    for: The syringe did not fit the needle, so Bier’s own injection failed.
-person-bier.json: quote is not on the page (bier): "A strong blow to the shin with an iron hammer did not provoke pain."
-    for: Hildebrandt’s worked, and he felt no pain when Bier hit his shin with an iron hammer.
-person-bier.json: quote is not on the page (bier): "we proceeded without feeling any symptoms to dine and drink wine and smoke cigars."
-    for: The two men then had dinner, with wine and cigars.
-person-bier.json: quote is not on the page (bier): "The symptoms finally resolved nine days after the lumbar puncture."
-    for: Bier felt ill for nine days.
-person-bier.json: quote is not on the page (bier): "Some experts give this credit to the New York neurologist J. Leonard Corning."
-    for: Some experts credit the first spinal to J. Leonard Corning, a neurologist in New York.
-person-eger.json: csaEger could not be opened: 429 from web.archive.org. 
-person-eger.json: csaEger could not be opened: 429 from web.archive.org. 
-person-eger.json: csaEger could not be opened: 429 from web.archive.org. 
-person-eger.json: csaEger could not be opened: 429 from web.archive.org. 
-person-eger.json: snaccEger could not be opened: 404 from anesthesia.ucsf.edu. 
-person-eger.json: csaEger could not be opened: 429 from web.archive.org. 
-person-eger.json: snaccEger could not be opened: 404 from anesthesia.ucsf.edu. 
-person-glen.json: quote is not on the page (jci): "studies of veterinary medicine at the University of Glasgow"
-    for: He grew up on the island of Arran and qualified as a vet in Glasgow in 1963.
-person-glen.json: quote is not on the page (jci): "by 5 votes to 4, we decided to continue development."
-    for: When that version failed, a company meeting voted by five to four to carry on.
-person-glen.json: quote is not on the page (jci): "In 2018, the Albert and Mary Lasker Foundation honors John (Iain) Baird Glen, BVMS, PhD,"
-    for: Glen received a Lasker Award in 2018.
-person-ibsen.json: quote is not on the page (cph): "A tracheotomy was done under local anesthesia, a cuffed endotracheal tube was placed."
-    for: Bjørn Ibsen treated polio patients in Copenhagen in 1952 with a tube in the windpipe and air pushed in by hand.
-person-ibsen.json: quote is not on the page (cph): "During the first 3 wk of the epidemic 27 of 31 patients with bulbar polio died, 19 of them within 3 days of admission."
-    for: In the first three weeks, 27 of the 31 patients whose breathing or swallowing failed had died.
-person-ibsen.json: quote is not on the page (cph): "Ibsen soon recognized that the high blood bicarbonate levels were not an alkalosis of unknown origin."
-    for: Doctors there had read the blood tests as a sign of too much alkali.
-person-ibsen.json: quote is not on the page (cph): "severe carbon dioxide retention"
-    for: Ibsen saw that the patients were failing to breathe out carbon dioxide.
-person-ibsen.json: quote is not on the page (cph): "Ibsen related how the first patient was a 12-year-old girl who had paralysis of all four extremities."
-    for: His first patient was [[case-ebert|Vivi Ebert]], aged 12.
-person-ibsen.json: quote is not on the page (cph): "A tracheotomy was done under local anesthesia, a cuffed endotracheal tube was placed."
-    for: He used a [[kit-cuff|cuffed tube]] and a bag, and she lived.
-person-ibsen.json: quote is not on the page (cph): "One report states that 1,500 students in all took part in this activity with a total of 165,000 h."
-    for: About 1,500 students then squeezed bags for the other patients.
-person-ibsen.json: quote is not on the page (cph): "the mortality rate is said to have dropped from ∼90% to ∼25%"
-    for: Deaths fell from about 90% to about 25%.
-person-macintosh.json: rcsMac could not be opened: The page came back with no text in it.
-person-macintosh.json: timaruMac could not be opened: 403 from www.timaru.govt.nz. It refuses programs. Use another source.
-person-macintosh.json: timaruMac could not be opened: 403 from www.timaru.govt.nz. It refuses programs. Use another source.
-person-macintosh.json: timaruMac could not be opened: 403 from www.timaru.govt.nz. It refuses programs. Use another source.
-person-macintosh.json: rcsMac could not be opened: The page came back with no text in it.
-person-macintosh.json: rcsMac could not be opened: The page came back with no text in it.
-person-macintosh.json: rcsMac could not be opened: The page came back with no text in it.
-person-macintosh.json: rcsMac could not be opened: The page came back with no text in it.
-person-macintosh.json: rcsMac could not be opened: The page came back with no text in it.
-person-simpson.json: quote is not on the page (dalrymple): "Simpson, being an avid self promoter, had made up the religious objections himself."
-    for: Theodore Dalrymple, writing in the BMJ, holds that Simpson made the objections up himself.
-person-smith.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-person-smith.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-person-smith.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-person-smith.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-person-smith.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-person-smith.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-person-smith.json: smith could not be opened: 403 from scilit.com in a browser too. Use another source.
-person-snow.json: quote is not on the page (ramsaySnow): "logged more than 5000 anesthetic procedures in 12 years of practice"
-    for: John Snow gave anesthetics for a living and traced how cholera spreads.
-person-snow.json: quote is not on the page (ramsaySnow): "He mapped out the spread of cholera"
-    for: John Snow gave anesthetics for a living and traced how cholera spreads.
-person-snow.json: quote is not on the page (ramsaySnow): "was born on March 15, 1813, in the city of York."
-    for: Snow came from York and was apprenticed to a surgeon and apothecary in Newcastle.
-person-snow.json: quote is not on the page (ramsaySnow): "John Snow became an apprentice to William Hardcastle, a surgeon-apothecary in Newcastle-Upon-Tyne."
-    for: Snow came from York and was apprenticed to a surgeon and apothecary in Newcastle.
-person-snow.json: quote is not on the page (ramsaySnow): "James Robinson, demonstrated the administration of the anesthetic gas ether for the first time in England."
-    for: After he saw [[drug-ether|ether]] demonstrated in London, he designed an inhaler that controlled how much the patient breathed.
-person-snow.json: quote is not on the page (ramsaySnow): "designed an inhaler that would allow for the accurate, controlled delivery of ether"
-    for: After he saw [[drug-ether|ether]] demonstrated in London, he designed an inhaler that controlled how much the patient breathed.
-person-snow.json: quote is not on the page (ramsaySnow): "on April 7, 1853, Queen Victoria asked John Snow to administer chloroform analgesia."
-    for: On April 7, 1853, he gave [[drug-chloroform|chloroform]] to Queen Victoria during the birth of Prince Leopold.
-person-snow.json: quote is not on the page (ramsaySnow): "ordered the removal of the Broad Street pump handle"
-    for: During a cholera outbreak, a London parish took the handle off the Broad Street water pump after he presented his findings.
-person-snow.json: quote is not on the page (ramsaySnow): "logged more than 5000 anesthetic procedures in 12 years of practice"
-    for: He recorded more than 5,000 anesthetics in 12 years.
-term-mac.json: csaEger could not be opened: 429 from web.archive.org. 
-term-mac.json: csaEger could not be opened: 429 from web.archive.org. 
+drug-dantrolene.json: fdaBull79 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-dantrolene.json: fdaBull79 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-desflurane.json: satuito could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-dexmedetomidine.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-halothane.json: suckling57 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-halothane.json: johnstone56 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-halothane.json: johnstone56 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-halothane.json: johnstone56 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-halothane.json: johnstone56 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-isoflurane.json: homiIso could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+drug-isoflurane.json: satuito could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-methoxyflurane.json: fieldMethoxy could not be opened: pmc.ncbi.nlm.nih.gov refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-naloxone.json: camp could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-pancuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-propofol.json: jci could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-propofol.json: dex could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-rapacuronium.json: bioRaplon could not be opened: 403 from www.bioworld.com. 
+drug-rapacuronium.json: bioRaplon could not be opened: 403 from www.bioworld.com. 
+drug-rocuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-rocuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-rocuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-vecuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-vecuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-vecuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-vecuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-vecuronium.json: nmb could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+drug-xenon.json: cullen51 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+event-1853-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+event-1963-eger.json: merkel63 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+kit-cuff.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-eger.json: merkel63 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+person-eger.json: mac65 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+person-glen.json: jci could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-glen.json: jci could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-glen.json: jci could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-ibsen.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-ibsen.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-ibsen.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-ibsen.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-ibsen.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-ibsen.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-ibsen.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-ibsen.json: cph could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-simpson.json: dalrymple could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-smith.json: smith could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+person-smith.json: smith could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+person-smith.json: smith could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+person-snow.json: ramsaySnow could not be opened: 403 from europepmc.org. It refuses programs. Use another source.
+term-mac.json: mac65 could not be opened: 403 from pubmed.ncbi.nlm.nih.gov in a browser too. Use another source.
 
 Took the page’s own words, to be read against the sentence:
 
-case-bromiley.json (chfg): "I started the Clinical Human Factors Group in 2007, working with a group of likeminded experts and clinicians."
-    page: "I started the Clinical Human Factors Group in 2007, working with a group of likeminded experts and clinicians,"
-    for: In 2007 he started the Clinical Human Factors Group.
-case-explosion.json (timeBranton): "Mrs. Maude Branton, 43, clergyman's wife."
-    page: "Mrs. Maude Branton, 43, clergyman's wife,"
-    for: Anesthetic gases exploded in operating rooms and killed patients in 1931 and 1938.
-case-explosion.json (timeBranton): "Mrs. Maude Branton, 43, clergyman's wife."
-    page: "Mrs. Maude Branton, 43, clergyman's wife,"
-    for: In 1931 Time magazine reported the death of Maude Branton, 43, a clergyman’s wife.
-case-explosion.json (timeBranton): "The mixture exploded, the lungs burst."
-    page: "The mixture exploded, the lungs burst,"
-    for: The ether, oxygen and nitrous oxide she was breathing had exploded in a Los Angeles hospital.
-case-greener.json (snowPaper): "in about half a minute I observed the muscles of the arm become rigid."
-    page: ""in about half a minute I observed the muscles of the arm become rigid,"
-    for: After half a minute her arms went stiff.
-case-las-vegas.json (mmwrVegas): "Clinic A is a free-standing private endoscopy clinic in southern Nevada,"
-    page: "Clinic A is a free-standing private endoscopy clinic in southern Nevada"
-    for: All six had been to one endoscopy clinic, and five of them on the same day in September.
-case-logsdail.json (paLogsdail): "her brain was starved of oxygen for a prolonged period"
-    page: "her brain was starved of oxygen "for a prolonged period"."
-    for: Her brain had been without oxygen for too long, and she died on August 23.
-case-pearl-harbor.json (crowhurst): "caused hundreds of perioperative deaths in the 1178 casualties of the battle."
-    page: "caused hundreds of perioperative deaths in the 1178 casualties of the"
-    for: A story spread afterward that [[drug-thiopental|thiopental]] had killed hundreds of the wounded in surgery.
-case-pearl-harbor.json (bennetts): "had three full-time nurse anaesthetists."
-    page: "had three full-time nurse anaesthetists"
-    for: Tripler Army Hospital had three nurse anesthetists.
-case-tham-luang.json (deepAna): "It is a matter of record that all 12 boys and their coach were successfully brought out."
-    page: "It is a matter of record that all 12 boys and their coach were successfully brought out"
-    for: Twelve boys and their coach were carried out of a flooded cave under anesthesia in 2018.
-case-tham-luang.json (aaHarris): "This was June 23rd so they were just inside that window."
-    page: "This was June 23 rd so they were just inside that window"
-    for: The boys, from a soccer team, went into the cave on June 23, 2018, and flood water trapped them.
-case-tham-luang.json (aaHarris): "twelve boys and their coach from the Wild Boars soccer team in Chiang Rai province."
-    page: "twelve boys and their coach from the Wild Boars soccer team in Chiang Rai province,"
-    for: The boys, from a soccer team, went into the cave on June 23, 2018, and flood water trapped them.
-case-tham-luang.json (aaHarris): "the cave was still flooding, the water level was going up."
-    page: "the cave was still flooding, the water level was going up"
-    for: The boys, from a soccer team, went into the cave on June 23, 2018, and flood water trapped them.
-case-tham-luang.json (deepAna): "approximately 2.6 km of cave, of which approximately 1.1 km was fully flooded."
-    page: "approximately 2.6 km of cave, of which approximately 1.1 km was fully flooded,"
-    for: The way out was about 2.6 kilometers, and 1.1 of them were under water.
-case-tham-luang.json (deepAna): "any attempt to extricate the team without anaesthesia would result in panic."
-    page: "any attempt to extricate the team without anaesthesia would result in panic,"
-    for: A boy who panicked under water could have drowned himself and the diver with him.
-case-tham-luang.json (deepAna): "Ketamine hydrochloride was the obvious final choice."
-    page: "Ketamine hydrochloride was the obvious final choice"
-    for: Harris gave each boy a tablet to calm him, then [[drug-ketamine|ketamine]] and a drug to dry the saliva.
-case-tham-luang.json (deepAna): "an intramuscular injection of atropine (as an anti-sialagogue)."
-    page: "an intramuscular injection of atropine (as an anti-sialagogue)"
-    for: Harris gave each boy a tablet to calm him, then [[drug-ketamine|ketamine]] and a drug to dry the saliva.
-case-tham-luang.json (deepAna): "hands were then clipped together with cable ties and a carabiner behind his back."
-    page: "hands were then clipped together with cable ties and a carabiner behind his back,"
-    for: The boys breathed a mixture rich in oxygen through a full face mask, with their hands tied behind them.
-case-tham-luang.json (deepAna): "would take approximately 3 hours on rescue day one, but only around 90 mins by day three."
-    page: "would take approximately 3 hours on rescue day one, but only around 90 mins by day three"
-    for: The trip took about three hours on the first day.
-case-tham-luang.json (deepAna): "Each child received 3 or 4 top-up doses of ketamine during the egress."
-    page: "Each child received 3 or 4 ‘top-up doses’ of ketamine during the egress,"
-    for: The ketamine did not last that long, so each boy got three or four more injections on the way.
-case-tham-luang.json (deepAna): "It is a matter of record that all 12 boys and their coach were successfully brought out."
-    page: "It is a matter of record that all 12 boys and their coach were successfully brought out"
-    for: All thirteen lived.
-case-tham-luang.json (deepAna): "One of the present authors (RJH) was the anaesthesiologist who performed the initial anaesthetic procedures."
-    page: "One of the present authors (RJH) was the anaesthesiologist who performed the initial anaesthetic procedures,"
-    for: The team published how it was done, for others who may face the same choice.
-case-tham-luang.json (aaHarris): "In 2018 the Association gave Dr Harris the Pask Award."
-    page: "In 2018 the Association gave Dr Harris the Pask Award,"
-    for: The Association of Anaesthetists gave Harris its Pask Award in 2018.
-case-tham-luang.json (aaHarris): "The Pask Award is given to those who’ve rendered distinguished service."
-    page: "The Pask Award is given to those who've rendered distinguished service,"
-    for: The Association of Anaesthetists gave Harris its Pask Award in 2018.
-drug-dantrolene.json (dan): "was effective in treating porcine stress syndrome in an in vivo animal study."
-    page: "was effective in treating porcine stress syndrome in an in vivo animal study"
-    for: In Cape Town [[person-harrison|Gaisford Harrison]] showed that it treated the condition in pigs.
-drug-desflurane.json (labDes): "specifically designed and designated for use with desflurane."
-    page: "specifically designed and designated for use with desflurane"
-    for: It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own.
-drug-dexmedetomidine.json (labDex): "PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients."
-    page: "PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients"
-    for: Precedex
-drug-enflurane.json (labEnf): "Nevertheless, ENFLURANE® should not be used in patients with convulsive disorders."
-    page: "Nevertheless, ENFLURANE should not be used in patients with convulsive disorders."
-    for: The Canadian product monograph said not to use it in people with convulsive disorders.
-drug-enflurane.json (labEnf): "In general, inspired concentrations of 2.0% to 4.5% ENFLURANE® produce surgical anesthesia in 7 to 10 minutes."
-    page: "In general, inspired concentrations of 2.0% to 4.5% ENFLURANE produce surgical anesthesia in 7 to 10 minutes."
-    for: To start anesthesia, 2.0% to 4.5% in the inhaled gas.
-drug-enflurane.json (labEnf): "Surgical levels of anesthesia may be maintained with 0.5% to 3.0% ENFLURANE®."
-    page: "Surgical levels of anesthesia may be maintained with 0.5% to 3.0% ENFLURANE."
-    for: To maintain it, 0.5% to 3.0%.
-drug-etomidate.json (etom): "Etomidate was introduced into clinical practice in 1972."
-    page: "Etomidate was introduced into clinical practice in 1972"
-    for: It reached patients in 1972.
-drug-etomidate.json (etom): "inhibition of adrenal steroid synthesis that far outlasts its hypnotic action."
-    page: "inhibition of adrenal steroid synthesis that far outlasts its hypnotic action"
-    for: It also stops the adrenal glands from making steroid hormones, and that lasts much longer than the sleep.
-drug-etomidate.json (etom): "the molecular targets underlying the anesthetic actions of etomidate are GABAA receptors."
-    page: "the molecular targets underlying the anesthetic actions of etomidate are GABA A receptors,"
-    for: Etomidate acts on the GABA receptor, which quiets nerve cells.
-drug-isoflurane.json (labIso): "Blood/gas | 1.43"
-    page: "Blood/gas 1.43"
-    for: 1.43
-drug-ketamine.json (deepAna): "Ketamine hydrochloride was the obvious final choice."
-    page: "Ketamine hydrochloride was the obvious final choice"
-    for: Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].
-drug-ketamine.json (ket): "an arylcycloalkylamine that exists as S(+) and R(−) isomers."
-    page: "an arylcycloalkylamine that exists as S(+) and R(−) isomers"
-    for: Arylcycloalkylamine
-drug-ketamine.json (ket): "developed by Parke Davis consultant and organic chemist Calvin Stevens in 1962."
-    page: "developed by Parke Davis consultant and organic chemist Calvin Stevens in 1962"
-    for: Calvin Stevens, 1962
-drug-ketamine.json (ket): "the first human anesthetic dose was administered on August 3, 1964 by two University of Michigan professors."
-    page: "the first human anesthetic dose was administered on August 3, 1964 by two University of Michigan professors:"
-    for: August 3, 1964, University of Michigan
-drug-methoxyflurane.json (porter): "introduced to the market by Abbott Laboratories as Penthrane in the early 1960s."
-    page: "introduced to the market by Abbott Laboratories as Penthrane in the early 1960s"
-    for: Abbott Laboratories sold it as Penthrane, a general anesthetic, from the early 1960s.
-drug-methoxyflurane.json (labMet): "belongs to the fluorinated hydrocarbon group of volatile anaesthetic agents."
-    page: "belongs to the fluorinated hydrocarbon group of volatile anaesthetic agents"
-    for: Fluorinated hydrocarbon
-drug-methoxyflurane.json (labMet): "a blood/gas coefficient of 13."
-    page: "a blood/gas coefficient of 13"
-    for: 13
-drug-midazolam.json (labDex): "PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients."
-    page: "PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients"
-    for: For patients on a ventilator there is also [[drug-dexmedetomidine|dexmedetomidine]], which sedates in another way.
-drug-propofol.json (labDex): "PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients."
-    page: "PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients"
-    for: Another sedative, [[drug-dexmedetomidine|dexmedetomidine]], is used for patients on a ventilator, who can be woken from it easily.
-drug-remifentanil.json (remif): "It is a 4-anilidopiperidine with ester side chain."
-    page: "It is a 4-anilidopiperidine with ester side chain,"
-    for: Opioid, a 4-anilidopiperidine
-drug-ropivacaine.json (dmNar): "Lumbar Epidural | 5 | (0.5%) | 15 to 30 | 75 to 150"
-    page: "Lumbar Epidural 5 (0.5%) 15 to 30 75 to 150"
-    for: For surgery with an epidural in the lower back, 75 to 150 mg as the 0.5% solution.
-drug-ropivacaine.json (ropiSynth): "Naropin® (ropivacaine HCl) injection; prescribing information (Canada) AstraZeneca."
-    page: "Naropin ® (ropivacaine HCl) injection; prescribing information (Canada) AstraZeneca"
-    for: AstraZeneca (Naropin)
-drug-sevoflurane.json (labSev): "anesthetic and sedation drugs that block NMDA receptors and/or potentiate GABA activity,"
-    page: "anesthetic and sedation drugs that block NMDA receptors and/or potentiate GABA activity"
-    for: Drugs of this kind strengthen GABA, which quiets nerve cells, or block NMDA receptors, which excite them.
-drug-sux.json (dorkins): "Feldman notes the contributions of Brucke and his associates and Mayrhofer and Hassfurther in Austria."
-    page: "notes the contributions of Brucke and his associates and Mayrhofer and Hassfurther in"
-    for: The first patients were in Austria and Sweden in 1951.
-drug-sux.json (sux): "increasingly replacing succinylcholine in the prehospital environment."
-    page: "increasingly replacing succinylcholine in the prehospital environment"
-    for: Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it.
-drug-sux.json (dorkins): "Feldman notes the contributions of Brucke and his associates and Mayrhofer and Hassfurther in Austria."
-    page: "notes the contributions of Brucke and his associates and Mayrhofer and Hassfurther in"
-    for: Austria and Sweden, 1951
-event-1847-first-reported-ether.json (asa): "The case occurred in Auxerre, France, on July 10."
-    page: "The case occurred in Auxerre, France, on July 10"
-    for: Alexis Montigny, a blacksmith in Auxerre, France, dies in the first reported death under [[drug-ether|ether]].
-event-1902-mathias-seifert-coins.json (seifert): "The word "anesthesiology" was coined in 1902 by Mathias J. Seifert, MD, of Chicago, Illinois."
-    page: "The word 'anesthesiology' was coined in 1902 by Mathias J. Seifert, MD, of Chicago, Illinois."
-    for: Mathias Seifert of Chicago coins the word anesthesiology.
-event-1923-herb.json (strickland): "after it was demonstrated to Dr. Herb and other anesthetists and surgeons on March 11, 1923"
-    page: "was demonstrated to Dr. Herb and other anesthetists and surgeons on March 11, 1923,"
-    for: [[person-herb|Isabella Herb]] gives ethylene and oxygen to four patients, three days after she saw it demonstrated.
-event-1941-pearl-harbor.json (crowhurst): "caused hundreds of perioperative deaths in the 1178 casualties of the battle."
-    page: "caused hundreds of perioperative deaths in the 1178 casualties of the"
-    for: The attack on Pearl Harbor later gives rise to [[case-pearl-harbor|the story that thiopental killed hundreds]].
-event-1964-ketamine.json (ket): "the first human anesthetic dose was administered on August 3, 1964 by two University of Michigan professors."
-    page: "the first human anesthetic dose was administered on August 3, 1964 by two University of Michigan professors:"
-    for: The first person receives an anesthetic dose of [[drug-ketamine|ketamine]].
-event-2018-tham-luang.json (aaHarris): "twelve boys and their coach from the Wild Boars soccer team in Chiang Rai province."
-    page: "twelve boys and their coach from the Wild Boars soccer team in Chiang Rai province,"
-    for: Twelve boys and their coach are found alive in [[case-tham-luang|the cave at Tham Luang]].
-kit-blade.json (lMacBlade): "The new laryngoscope is designed so that when its short curved blade is in position the tip will fit into the angle."
-    page: "The new laryngoscope is designed so that when its short curved blade is in position the tip will fit into the angle"
-    for: The Macintosh blade is a curved laryngoscope blade introduced in 1943.
-kit-blade.json (lMacBlade): "before the morning had finished he had gone out and soldered a Davis blade on to a laryngoscope handle."
-    page: "before the morning had finished he had gone out and soldered a Davis blade on to a laryngoscope handle"
-    for: Before the morning was over, his technician Richard Salt had soldered a blade from the gag to a laryngoscope handle.
-kit-blade.json (lMacBlade): "Rather than passing beyond the epiglottis and directly lifting it, as with straight laryngoscopes."
-    page: "Rather than passing beyond the epiglottis and directly lifting it, as with straight laryngoscopes,"
-    for: A straight blade passes beyond the epiglottis and lifts it.
-kit-blade.json (lMacBlade): "The curve, although convenient when intubating with naturally curved tubes, is not of primary importance."
-    page: "The curve, although convenient when intubating with naturally curved tubes, is not of primary importance"
-    for: Macintosh said that the curve was not the important part.
-kit-capnograph.json (apsfCap): "probably the most reliable method known to avoid esophageal intubation."
-    page: "probably the most reliable method known to avoid esophageal intubation"
-    for: The capnograph shows the carbon dioxide in each breath, which confirms that a breathing tube is in the windpipe.
-person-aoyagi.json (aoyagi): "This was commercialized as the initial product of an 'ear oximeter.'"
-    page: "This was commercialized as the initial product of an “ear oximeter.”"
-    for: Nihon Kohden sold it as an ear oximeter.
-person-brain.json (brainOral): "I could put plaster of Paris against them and see what the resulting space was"
-    page: "I could then put plaster of Paris against them and see what the resulting space was…"
-    for: To learn the shape of the throat, he poured plaster over specimens from post mortems.
-person-guedel.json (lGuedel): "his subdivision of the third stage of ether anaesthesia according to eye position and movement."
-    page: "his subdivision of the third stage of ether anaesthesia according to eye position and movement,"
-    for: Arthur Guedel charted the signs of ether depth and designed an airway that carries his name.
-person-herb.json (strickland): "Isabella Coler, probably in Clyman, WI, on November 6, 1863 or 1864."
-    page: "Isabella Coler, probably in Clyman, WI, on November 6, 1863i or 1864.’"
-    for: She was born Isabella Coler in Wisconsin.
-person-janssen.json (hektJanssen): "ultimately developed more than 80 pharmaceutical compounds."
-    page: "ultimately developed more than 80 pharmaceutical compounds,"
-    for: Janssen’s company developed more than 80 drugs.
-person-koller.json (lKoller): "arranged for Josef Brettauer to present his work as a preliminary communication."
-    page: "arranged for Josef Brettauer to present his work as a preliminary communication"
-    for: He could not get to the congress in Heidelberg that September, so Josef Brettauer read the paper for him.
-person-long.json (siLong): "Long delayed publication for seven years for what he considered to be very good reasons."
-    page: "Long delayed publication for seven years for what he considered to be very good reasons,"
-    for: Long waited seven years to publish.
-person-morton.json (siMorton): "In March 1844 William Morton began studying medicine with Dr. Charles T. Jackson."
-    page: "In March 1844 William Morton began studying medicine with Dr. Charles T. Jackson"
-    for: In March 1844 he began to study medicine with the chemist Charles Jackson.
+
