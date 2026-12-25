@@ -16,6 +16,7 @@ It is a plain static site. There is no build step and nothing to install. Open `
 - `js/site.js` draws the pages, except for the text of the Access and Death rates pages, which is written there.
 - `js/map.js` runs the map on the Access page. `#access-ken` opens it on Kenya, and any other country works the same way.
 - `css/site.css` is the look. Colors are at the top.
+- `img/drape.webp` is the cloth at the top of the page. `tools/make-drape.py` makes it.
 - `check.mjs` checks the data. Run `node check.mjs` before you commit.
 
 ## Add an entry
