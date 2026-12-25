@@ -545,5 +545,6 @@ const SOURCES = {
   stratling02: ["Strätling and Schmucker, History of inhaled oxygen therapy, 2002", "https://pubmed.ncbi.nlm.nih.gov/12469283/", "B"],
   sternbachVaron: ["Sternbach and Varon, The discovery and rediscovery of oxygen, J Emerg Med, 2005", "https://pubmed.ncbi.nlm.nih.gov/15707822/", "B"],
   reedy04: ["Reedy, History of oxygen and blindness in premature infants, 2004", "https://pubmed.ncbi.nlm.nih.gov/15077858/", "B"],
-  pc977: ["Oxygen, PubChem", "https://pubchem.ncbi.nlm.nih.gov/compound/977", "B"]
+  pc977: ["Oxygen, PubChem", "https://pubchem.ncbi.nlm.nih.gov/compound/977", "B"],
+  pcNames9034: ["PubChem, other names of methohexital", "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/9034/synonyms/TXT", "B"]
 };

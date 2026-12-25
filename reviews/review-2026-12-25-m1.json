@@ -1,0 +1,701 @@
+{
+ "when": "2026-12-25T18:33:37.105Z",
+ "scope": "m1",
+ "seed": 285476,
+ "rows": [
+  {
+   "ref": "drug-althesin",
+   "part": "body",
+   "text": "Althesin was a mixture of two steroids, alphaxalone and alphadolone.",
+   "sources": [
+    {
+     "key": "kharasch",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4438265",
+     "quote": "a mixture of alphaxalone (3α-hydroxy-5α-pregnane-11,20-dione) and alphadolone acetate"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-thiopental",
+   "part": "body",
+   "text": "Abbott Laboratories supplied the drug.",
+   "sources": [
+    {
+     "key": "mayoCentury",
+     "address": "https://history.mayoclinic.org/anesthesiology/department-history/2024-2025-centennial-celebration/",
+     "quote": "In 1934 Abbott Laboratories provided him with vials of sodium pentothal"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-methoxyflurane",
+   "part": "spec.bloodGas",
+   "text": "13",
+   "sources": [
+    {
+     "key": "labMet",
+     "address": "https://www.medicines.org.uk/emc/product/1939/smpc",
+     "quote": "a blood/gas coefficient of 13"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-sudbury",
+   "part": "why",
+   "text": "The blame was shared out, and some of it went to the hospital.",
+   "sources": [
+    {
+     "key": "cbcSudbury",
+     "address": "https://amp.cbc.ca/news/canada/sudbury/sudbury-general-hospital-gas-deaths-1973-1.3800189",
+     "quote": "Some blamed the hospital"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "'Shared out' reads as an outcome. The CBC page reports who pointed fingers: 'Some blamed the hospital, others pointed the finger at doctors and nurses', but 'most of the focus was on the contractor and architect', and 'In the end, no specific fault was assigned.' Fix: 'Some blamed the hospital, others its doctors and nurses, but most of the focus was on the contractor and the architect. In the end no specific fault was assigned.'",
+   "fixed": "Rewritten: most of the focus was on the contractor and architect, and no fault was assigned."
+  },
+  {
+   "ref": "drug-flumazenil",
+   "part": "body",
+   "text": "Walter Hunkeler and his colleagues at Hoffmann-La Roche in Basel found the first antidote while looking for something else.",
+   "sources": [
+    {
+     "key": "hunkeler93",
+     "address": "https://chimia.ch/chimia/article/download/1993_141/1552/12207",
+     "quote": "Hoffmann-La Roche AG in Basel."
+    },
+    {
+     "key": "hunkeler93",
+     "address": "https://chimia.ch/chimia/article/download/1993_141/1552/12207",
+     "quote": "No one was"
+    },
+    {
+     "key": "hunkeler93",
+     "address": "https://chimia.ch/chimia/article/download/1993_141/1552/12207",
+     "quote": "looking for them, but they were discovered nevertheless."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Correct. 'Looking for something else' is borne out by the body of the paper: they were testing whether a changed ring would give a more potent substance."
+  },
+  {
+   "ref": "event-1960-melbourne",
+   "part": "text",
+   "text": "Michael Denborough and Richard Lovell describe [[slang|malignant hyperthermia]] in the Lancet, after [[case-melbourne|a student]] says that ten of his relatives died under anesthesia.",
+   "sources": [
+    {
+     "key": "lDen",
+     "address": "https://litfl.com/michael-denborough/",
+     "quote": "Lancet 1960; 276(7140): 45"
+    },
+    {
+     "key": "lDen",
+     "address": "https://litfl.com/michael-denborough/",
+     "quote": "The patient was terrified as 10 of his family members had died during following general anaesthesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-desflurane",
+   "part": "body",
+   "text": "A European regulation now allows it only when there is a medical reason.",
+   "sources": [
+    {
+     "key": "desg",
+     "address": "https://www.anaesthesia.ie/sustainability/desflurance-guidance/",
+     "quote": "Regulation (EU) 2024/573 on fluorinated greenhouse gases"
+    },
+    {
+     "key": "desg",
+     "address": "https://www.anaesthesia.ie/sustainability/desflurance-guidance/",
+     "quote": "unless its use is required on medical grounds"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-atropine",
+   "part": "spec.form",
+   "text": "Given as the sulfate salt, an equal mixture of two mirror image forms. The base is drawn.",
+   "sources": [
+    {
+     "key": "labAtro",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbfdf718-befe-ad22-e053-6294a90a3715",
+     "quote": "sterile, nonpyrogenic isotonic solution of atropine sulfate monohydrate in water"
+    },
+    {
+     "key": "labAtro",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbfdf718-befe-ad22-e053-6294a90a3715",
+     "quote": "is a racemic mixture of equal parts of d- and l-hyocyamine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-methohexital",
+   "part": "spec.route",
+   "text": "Intravenous in adults, and rectal or intramuscular in children",
+   "sources": [
+    {
+     "key": "labBrev",
+     "address": "https://www.drugs.com/pro/brevital-sodium.html",
+     "quote": "For Intravenous Use in Adults For Rectal and Intramuscular Use Only in Pediatric Patients"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-pierce",
+   "part": "body",
+   "text": "The idea for a foundation came to him after a symposium in Boston on preventable deaths.",
+   "sources": [
+    {
+     "key": "apsfPierce",
+     "address": "https://www.apsf.org/article/a-tribute-to-ellison-c-jeep-pierce-jr-md-the-beloved-founding-leader-of-the-apsf/",
+     "quote": "the International Symposium on Preventable Anesthesia Mortality and Morbidity in Boston"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-isoflurane",
+   "part": "works",
+   "text": "It appears to share a site of action with [[drug-halothane|halothane]].",
+   "sources": [
+    {
+     "key": "chau",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2989583",
+     "quote": "Their results thus suggest a common site of action for isoflurane, halothane and chloroform"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "kit-blade",
+   "part": "body",
+   "text": "A straight blade passes beyond the epiglottis and lifts it.",
+   "sources": [
+    {
+     "key": "lMacBlade",
+     "address": "https://litfl.com/macintosh-laryngoscope/",
+     "quote": "Rather than passing beyond the epiglottis and directly lifting it, as with straight laryngoscopes"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-greener",
+   "part": "why",
+   "text": "He thought that a cloth let the drug act too fast, and that another method would avoid it.",
+   "sources": [
+    {
+     "key": "snowLetter",
+     "address": "https://johnsnow.matrix.msu.edu/work.php/id=15-78-22/",
+     "quote": "I look on the result as only what was to be apprehended from the over-rapid action of chloroform"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-divinyl-ether",
+   "part": "body",
+   "text": "Sold as Vinethene, it suited only short operations, because longer use was toxic.",
+   "sources": [
+    {
+     "key": "gavrusCyclo",
+     "address": "https://erudit.org/fr/revue/scientia/2010/v33/n1/1000843ar.pdf",
+     "quote": "ethyl chloride and di-vinyl ether for short-term administration (they were toxic if administered for longer periods)"
+    },
+    {
+     "key": "oleary66",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/5948755/",
+     "quote": "Vinethene for obstetric anesthesia"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The toxicity and short use are supported (Gavrus). The name is not: Gavrus never says Vinethene, and the PubMed record of O'Leary 1966 has only a title, no abstract, and its indexing says only 'Ethers'. Neither source says that Vinethene is divinyl ether or that it was sold under that name. Not contradicted, but unproven here. Fix: cite a source that says Vinethene is divinyl (vinyl) ether, or write 'It suited only short operations, because longer use was toxic.'",
+   "fixed": "Added the timeline that names Vinethene as divinyl ether."
+  },
+  {
+   "ref": "case-woolley-roe",
+   "part": "changed",
+   "text": "The judges ruled that Graham had not been negligent.",
+   "sources": [
+    {
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "that Dr Graham was not negligent"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Correct, but the free vLex text stops inside Lord Justice Somervell's judgment. It shows him agreeing with the trial judge; the opinions of Denning and Morris are not visible there."
+  },
+  {
+   "ref": "drug-trichloroethylene",
+   "part": "spec.replacedBy",
+   "text": "Nitrous oxide in childbirth",
+   "sources": [
+    {
+     "key": "smgTri",
+     "address": "https://collection.sciencemuseumgroup.org.uk/objects/co75740/bottle-of-trichloroethylene-england-1940-1960",
+     "quote": "The use of Trilene in obstetrics has declined since the development of portable inhalers delivering nitrous oxide"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-snow",
+   "part": "body",
+   "text": "He gave [[drug-chloroform|chloroform]] to Queen Victoria at the birth of Prince Leopold in 1853, and looked after her again when Princess Beatrice was born in 1857.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Chloroform used on Queen Victoria for birth of 8th child - Prince Leopold."
+    },
+    {
+     "key": "hektSnow",
+     "address": "https://hekint.org/2025/02/03/john-snow/",
+     "quote": "administration of anesthesia to Queen Victoria during the births of Prince Leopold (1853) and Princess Beatrice (1857)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-tham-luang",
+   "part": "changed",
+   "text": "All thirteen lived.",
+   "sources": [
+    {
+     "key": "deepAna",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7481118/",
+     "quote": "It is a matter of record that all 12 boys and their coach were successfully brought out"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The quote says 'successfully brought out', not that they lived. The rest of the paper supports it: all reached the field hospital with recorded observations, and it speaks of the 'positive outcome'."
+  },
+  {
+   "ref": "person-griffith",
+   "part": "body",
+   "text": "Griffith was born in Montreal and led anesthesia at the Homeopathic Hospital there from 1923.",
+   "sources": [
+    {
+     "key": "casGriffith",
+     "address": "https://www.cas.ca/en/about-cas/history/important-contributors/contributors/dr-harold-randall-griffith,-md,-cm,-oc",
+     "quote": "He became the Chief of Anesthesia at the Homeopathic Hospital in Montreal in 1923"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Correct. The birthplace is on the same page ('was born in Montreal') but not in the quote; add it."
+  },
+  {
+   "ref": "drug-epinephrine",
+   "part": "spec.form",
+   "text": "It is a single mirror image form, shown by the wedge.",
+   "sources": [
+    {
+     "key": "labEpi",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33fa2443-5c80-4967-98bb-f60d3144421c",
+     "quote": "( R )- or (-)-3,4-Dihydroxy"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-2026-desflurane",
+   "part": "text",
+   "text": "The EU restricts [[drug-desflurane|desflurane]] to cases of medical need.",
+   "sources": [
+    {
+     "key": "desg",
+     "address": "https://www.anaesthesia.ie/sustainability/desflurance-guidance/",
+     "quote": "The use of the inhalational anaesthetic desflurane will be prohibited from 1 January 2026"
+    },
+    {
+     "key": "des",
+     "address": "https://theworld.org/stories/2026/03/25/eu-bans-an-anesthetic-with-a-large-impact-on-the-climate",
+     "quote": "Starting Jan. 1, the European Union banned its use except when medically necessary."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-althesin",
+   "part": "works",
+   "text": "Its steroids act on the GABA receptor, which quiets nerve cells.",
+   "sources": [
+    {
+     "key": "kharasch",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4438265",
+     "quote": "bind to gamma-aminobutyric acid receptor class A (GABAA) receptors"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Correct. 'Quiets nerve cells' rests on the next sentence of the page ('inhibit neurotransmission'), which is not in the quote."
+  },
+  {
+   "ref": "drug-sufentanil",
+   "part": "spec.approvals",
+   "text": "United States, 1984",
+   "sources": [
+    {
+     "key": "labSuf",
+     "address": "https://www.drugs.com/pro/sufentanil.html",
+     "quote": "Initial U.S. Approval: 1984"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-atracurium",
+   "part": "spec.maker",
+   "text": "Hospira (2021 label)",
+   "sources": [
+    {
+     "key": "labAtr",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4665",
+     "quote": "Lake Forest, IL 60045 USA"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The label says 'Manufactured by: Gland Pharma Limited; Hyderabad 500043, India' and 'Manufactured for: Hospira, Inc.' The field is shown to readers as 'Maker', so Hospira is wrong as it stands. The quote also holds only an address and leaves out both company names. The 2021 date is right (Revised: 07/2021). Fix: 'Gland Pharma, for Hospira (2021 label)', quoting both lines.",
+   "fixed": "Now Gland Pharma, for Hospira. Eleven other maker lines that rested on a distributor were reworded."
+  },
+  {
+   "ref": "drug-atropine",
+   "part": "body",
+   "text": "In 1867 Albert von Bezold, aged 23, found that it stops the vagus nerve and [[drug-chloroform|chloroform]] from slowing the heart.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1867 Atropine first noted to prevent the bradycardic effects of vagal stimulation (and chloroform)"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Dr Albert von Bezold at the University of Jena"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "at the age of 23."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The age belongs to another event. The page says 'Dr Albert von Bezold at the University of Jena in Germany where he later became the Professor of Physiology at the age of 23.' So 23 is his age when he became professor, not in 1867. The three-part quote cuts out the words between 'Jena' and 'at the age of 23', which hides this. The page adds that he died at 32. Fix: 'In 1867 Albert von Bezold found that it stops the vagus nerve and chloroform from slowing the heart.'",
+   "fixed": "The age was removed."
+  },
+  {
+   "ref": "drug-thiopental",
+   "part": "body",
+   "text": "A 1957 relative, [[drug-methohexital|methohexital]], is stronger and lets patients wake sooner.",
+   "sources": [
+    {
+     "key": "barbHistory",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2424120",
+     "quote": "methohexital showed itself to be more potent than thiopental and to lead to quicker recovery in patients"
+    },
+    {
+     "key": "stoelt57",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13425037/",
+     "quote": "1957 May-Jun"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "Stronger and quicker recovery are supported. The year is not: the cited history says methohexital was developed at Lilly 'in 1956'. The 1957 paper is only a preliminary report on 'barbiturate 25398', and its record never names methohexital. Fix: 'A relative developed in 1956, methohexital, is stronger and lets patients wake sooner', or 'first reported in 1957' with a source that links 25398 to methohexital.",
+   "fixed": "Now dated 1956, the year in the cited history."
+  },
+  {
+   "ref": "drug-morphine",
+   "part": "disagree",
+   "text": "Hamilton and Baskett give 1805.",
+   "sources": [
+    {
+     "key": "morphinePast",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10764185/",
+     "quote": "Morphine was isolated from opium by Friedrich Serturner in 1805."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-lorazepam",
+   "part": "dose",
+   "text": "By vein, 2 mg or 0.044 mg/kg, whichever is smaller.",
+   "sources": [
+    {
+     "key": "labLoraz",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+     "quote": "the usual recommended initial dose of lorazepam for intravenous injection is 2 mg total, or 0.02 mg/lb (0.044 mg/kg), whichever is smaller."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Correct for sedation before surgery, which the sentence before it on the site states. The label gives other doses for status epilepticus."
+  },
+  {
+   "ref": "drug-flumazenil",
+   "part": "body",
+   "text": "It went on sale in Switzerland and France in 1987 as Anexate, and the United States approved it in December 1991.",
+   "sources": [
+    {
+     "key": "hunkeler93",
+     "address": "https://chimia.ch/chimia/article/download/1993_141/1552/12207",
+     "quote": "In 1987, flumazenil"
+    },
+    {
+     "key": "hunkeler93",
+     "address": "https://chimia.ch/chimia/article/download/1993_141/1552/12207",
+     "quote": "was launched in Switzerland and France as Anexate."
+    },
+    {
+     "key": "fdaRomazicon",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020073",
+     "quote": "12/20/1991 ORIG-1 Approval"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-thiopental",
+   "part": "body",
+   "text": "Before thiopental some patients in Germany had [[drug-tribromoethanol|tribromoethanol]] through a tube in the rectum.",
+   "sources": [
+    {
+     "key": "avertin",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+     "quote": "Die Kranken schlafen ohne jede Erregung ein"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "both designed rectal tubes for Avertin's instillation"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-lipid-emulsion",
+   "part": "body",
+   "text": "The American society for nerve blocks covers it in its advice on this poisoning.",
+   "sources": [
+    {
+     "key": "asra17",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29356773/",
+     "quote": "The advisory focuses on new information regarding the mechanisms of lipid resuscitation"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-alfentanil",
+   "part": "body",
+   "text": "Patients were unconscious in about 75 seconds, but a quarter of them went rigid.",
+   "sources": [
+    {
+     "key": "langeAlf",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6797453/",
+     "quote": "Alfentanil produced unconsciousness in 75 +/- 18s, but muscle rigidity occurred in 27% of patients."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "27% of 15 patients. 'A quarter' is a fair rounding."
+  },
+  {
+   "ref": "person-smith",
+   "part": "body",
+   "text": "It meant that a paralyzed patient needs another drug to be asleep.",
+   "sources": [
+    {
+     "key": "cur",
+     "address": "https://curiousclinicians.com/2022/03/30/episode-46-the-man-who-purposefully-paralyzed-himself/",
+     "quote": "after Smith published his account, it was recognized that paralytics do not sedate"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-logsdail",
+   "part": "changed",
+   "text": "In 2021 the coroner called the death wholly avoidable and said that neglect had played a major part.",
+   "sources": [
+    {
+     "key": "pfdLogsdail",
+     "address": "https://www.judiciary.uk/wp-content/uploads/2021/09/Glenda-Logsdail-Prevention-of-future-deaths-report-2021-0295_Published.pdf",
+     "quote": "Her death was wholly avoidable"
+    },
+    {
+     "key": "pfdLogsdail",
+     "address": "https://www.judiciary.uk/wp-content/uploads/2021/09/Glenda-Logsdail-Prevention-of-future-deaths-report-2021-0295_Published.pdf",
+     "quote": "was contributed to in major part by neglect."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-morton",
+   "part": "body",
+   "text": "The surgeon John Collins Warren invited him to show his discovery at the hospital.",
+   "sources": [
+    {
+     "key": "siMorton",
+     "address": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0118.pdf",
+     "quote": "John Collins Warren, the surgical chief at Massachusetts General invited Morton to demonstrate his discovery there."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Correct, though the page says that Henry J. Bigelow and Warren both invited him."
+  },
+  {
+   "ref": "drug-bupivacaine",
+   "part": "body",
+   "text": "He took the substance to his own dentist and asked to have it used for a root canal.",
+   "sources": [
+    {
+     "key": "flaten",
+     "address": "https://tidsskriftet.no/node/61798/pdf",
+     "quote": "Han skulle rotfylle en tann, og tok med substansen til sin tannlege og ba om at den ble benyttet som bedøvelse."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-nitrous",
+   "part": "works",
+   "text": "Mice bred without one part of the NMDA receptor, which excites nerve cells, respond to it less.",
+   "sources": [
+    {
+     "key": "chau",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2989583",
+     "quote": "the sensitivity to N2O was significantly reduced in knockout mice lacking the NR2A subunit"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1846-morton",
+   "part": "text",
+   "text": "[[person-morton|William Morton]] demonstrates [[drug-ether|ether]] at Massachusetts General Hospital.",
+   "sources": [
+    {
+     "key": "changEther",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608178",
+     "quote": "On October 16, 1846, Morton publicly administered inhaled ether to a patient at Massachusetts General Hospital"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-sux",
+   "part": "dose",
+   "text": "For placing a breathing tube, an average of 0.6 mg/kg by vein.",
+   "sources": [
+    {
+     "key": "labSux",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4621",
+     "quote": "The average dose required to produce neuromuscular blockade and to facilitate tracheal intubation is 0.6 mg/kg"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-propanidid",
+   "part": "dose",
+   "text": "In a 1975 study of cesarean births, 7 mg/kg by vein to start anesthesia.",
+   "sources": [
+    {
+     "key": "mahom75",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/239456/",
+     "quote": "In 50 healthy mothers scheduled for elective Caesarean section, anaesthesia was induced with propanidid (7 mg/kg body weight)."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Correct. The abstract says only 'injection'; the PubMed indexing says 'Injections, Intravenous'."
+  }
+ ]
+}

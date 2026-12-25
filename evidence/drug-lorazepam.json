@@ -13,7 +13,7 @@
   {"part":"spec.family","text":"Benzodiazepine","type":"claim","source":"patLoraz","quote":"benzodiazepin","checked":"2026-12-25"},
   {"part":"spec.made","text":"Stanley Bell, 1963 patent filing","type":"claim","source":"patLoraz","quote":"Stanley C Bell","checked":"2026-12-25","also":[{"source":"patLoraz","quote":"1963-06-04","checked":"2026-12-25"}]},
   {"part":"spec.approvals","text":"United States, tablets in 1977 and injection in 1980","type":"claim","source":"fdaLoraz","quote":"On September 30, 1977, FDA approved Ativan (lorazepam) oral tablet","checked":"2026-12-25","also":[{"source":"fdaLoraz","quote":"On July 25, 1980, FDA approved Ativan (lorazepam) injection","checked":"2026-12-25"}]},
-  {"part":"spec.maker","text":"Hikma (Ativan injection)","type":"claim","source":"labLoraz","quote":"Packager: Hikma Pharmaceuticals USA Inc.","checked":"2026-12-25"},
+  {"part":"spec.maker","text":"Hikma, as packager of Ativan injection","type":"claim","source":"labLoraz","quote":"Packager: Hikma Pharmaceuticals USA Inc.","checked":"2026-12-25"},
   {"part":"spec.route","text":"Intravenous, intramuscular","type":"claim","source":"labLoraz","quote":"the usual recommended dose of lorazepam for intramuscular injection","checked":"2026-12-25","also":[{"source":"labLoraz","quote":"the usual recommended initial dose of lorazepam for intravenous injection","checked":"2026-12-25"}]},
   {"part":"spec.aka","text":"Ativan","type":"claim","source":"fdaLoraz","quote":"Ativan (lorazepam)","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"- lorazepam","checked":"2026-12-25"},

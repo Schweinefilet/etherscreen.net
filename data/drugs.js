@@ -49,7 +49,7 @@ const DRUGS = [
   works: "Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord. [[drug-naloxone|Naloxone]] takes its place on the receptor and undoes it.",
   dose: "For pain in an adult, 0.1 to 0.2 mg/kg by vein every four hours as needed.",
   disagree: "The Australian Society of Anaesthetists dates the isolation to 1804. Hamilton and Baskett give 1805.",
-  spec: { family: "Opioid, an alkaloid from opium", made: "Isolated in 1804 or 1805", origin: "Opium", who: "Listed in 2025", route: "Oral, intravenous, epidural, spinal and nasal", aka: "Morphium", firstPatient: "Sertürner tried it on himself and three young volunteers", approvals: "United States, 1941", maker: "Hospira (injection)", formula: "C17H19NO3", form: "Given as the sulfate salt. The base is drawn." },
+  spec: { family: "Opioid, an alkaloid from opium", made: "Isolated in 1804 or 1805", origin: "Opium", who: "Listed in 2025", route: "Oral, intravenous, epidural, spinal and nasal", aka: "Morphium", firstPatient: "Sertürner tried it on himself and three young volunteers", approvals: "United States, 1941", maker: "Hospira, as distributor of the injection", formula: "C17H19NO3", form: "Given as the sulfate salt. The base is drawn." },
   sources: ["asa", "morphineLetters", "morphinePast", "sibilla1997", "reisfield", "labMor", "labNal", "who25", "pc5288826"]
 },
 {
@@ -114,12 +114,12 @@ const DRUGS = [
 {
   id: "thiopental", name: "Thiopental", cls: "ind", year: 1934, yearIs: "first clinical use", who: "Ralph Waters, John Lundy", status: "lim",
   one: "For more than fifty years, thiopental was the leading drug for starting general anesthesia.",
-  body: "On March 8, 1934, [[person-waters|Ralph Waters]] used it at the University of Wisconsin. Three months later John Lundy began a trial at the Mayo Clinic. Abbott Laboratories supplied the drug. Lundy reported his results in 1935. The Wisconsin team published a year later.\n\n[[drug-propofol|Propofol]] largely displaced thiopental because patients recovered faster. In a German survey published in 2026, the three most common drugs for starting general anesthesia for cesarean sections were propofol, thiopental and [[drug-ketamine|ketamine]]. A 1957 relative, [[drug-methohexital|methohexital]], is stronger and lets patients wake sooner. Before thiopental some patients in Germany had [[drug-tribromoethanol|tribromoethanol]] through a tube in the rectum.",
+  body: "On March 8, 1934, [[person-waters|Ralph Waters]] used it at the University of Wisconsin. Three months later John Lundy began a trial at the Mayo Clinic. Abbott Laboratories supplied the drug. Lundy reported his results in 1935. The Wisconsin team published a year later.\n\n[[drug-propofol|Propofol]] largely displaced thiopental because patients recovered faster. In a German survey published in 2026, the three most common drugs for starting general anesthesia for cesarean sections were propofol, thiopental and [[drug-ketamine|ketamine]]. A relative made in 1956, [[drug-methohexital|methohexital]], is stronger and lets patients wake sooner. Before thiopental some patients in Germany had [[drug-tribromoethanol|tribromoethanol]] through a tube in the rectum.",
   works: "Barbiturates change how nerve cells signal to each other, mostly where GABA is the messenger.",
   dose: "To start anesthesia in an adult, 4 to 6 mg/kg by vein.",
   disagree: "Alistair McKenzie dates the synthesis of thiopental to 1932. The Australian Society of Anaesthetists gives 1934.",
   spec: { family: "Barbiturate, a sulfur derivative of pentobarbital", made: "Volwiler and Tabern, 1932 or 1934", firstPatient: "March 8, 1934, University of Wisconsin", maker: "Abbott Laboratories", who: "Alternative to propofol, 2025", route: "Intravenous", replacedBy: "Largely by propofol", aka: "Thiopentone, Pentothal", approvals: "Britain, current product, February 21, 2017", formula: "C11H18N2O2S", form: "Given as the sodium salt. The acid is drawn. It is a mixture of two mirror image forms, so the drawing shows no wedges." },
-  sources: ["mayoCentury", "asa", "barbHistory", "chirality", "helmerCS", "stoelt57", "avertin", "labThi", "mckenzieHistory", "who25", "las", "pc3000715", "mitra"]
+  sources: ["mayoCentury", "asa", "barbHistory", "chirality", "helmerCS", "avertin", "labThi", "mckenzieHistory", "who25", "las", "pc3000715", "mitra"]
 },
 {
   id: "trichloroethylene", name: "Trichloroethylene", cls: "vol", year: 1935, yearIs: "clinical series published", who: "Cecil Striker and colleagues", status: "gone",
@@ -175,7 +175,7 @@ const DRUGS = [
   body: "Reid Hunt tested it on animals in 1906, but he had already given them curare, so he did not see that it paralyzed. Daniel Bovet observed the paralysis in 1949, and he won a Nobel Prize in 1957. The first patients were in Austria and Sweden in 1951. It reached the United States in 1952.\n\nIt can raise the potassium in the blood enough to stop the heart, and it can set off malignant hyperthermia, which [[drug-dantrolene|dantrolene]] treats. In about one patient in 2,500 the enzyme that breaks it down is faulty, and the paralysis lasts far longer. Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it. [[drug-rapacuronium|Rapacuronium]] was meant to do the same job, but it was withdrawn in 2001.",
   works: "Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle and holds them open, so the muscle cannot contract again. An enzyme in the blood breaks it down.",
   dose: "For placing a breathing tube, an average of 0.6 mg/kg by vein.",
-  spec: { family: "Depolarizing muscle relaxant", route: "Intravenous", aka: "Suxamethonium, Quelicin", made: "Reid Hunt and René Taveau, 1906", firstPatient: "Austria and Sweden, 1951", approvals: "United States, 1952", maker: "Hospira (Quelicin)", who: "Listed in 2025", formula: "C14H30N2O4+2", form: "Given as the chloride salt. The positive ion is drawn." },
+  spec: { family: "Depolarizing muscle relaxant", route: "Intravenous", aka: "Suxamethonium, Quelicin", made: "Reid Hunt and René Taveau, 1906", firstPatient: "Austria and Sweden, 1951", approvals: "United States, 1952", maker: "Hospira, as distributor of Quelicin", who: "Listed in 2025", formula: "C14H30N2O4+2", form: "Given as the chloride salt. The positive ion is drawn." },
   sources: ["labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "whoEml", "pc5314"]
 },
 {
@@ -211,7 +211,7 @@ const DRUGS = [
   body: "[[person-janssen|Paul Janssen]] made it in 1960. He expected a stronger and more selective drug to be safer than [[drug-morphine|morphine]]. The American anesthesiologist Robert Dripps opposed its approval, because it was strong and could be abused. The FDA approved it in 1968 as half of a mixture called Innovar.\n\nOne dose by vein relieves pain for 30 to 60 minutes. It slows breathing. [[drug-naloxone|Naloxone]] reverses it. Illicit fentanyl began to appear on American streets in 2013. Janssen’s company later made two relatives, [[drug-sufentanil|sufentanil]] in 1974 and [[drug-alfentanil|alfentanil]] in 1976. The search that led to fentanyl had begun with [[drug-meperidine|meperidine]].",
   works: "Fentanyl acts on opioid receptors to relieve pain and sedate.",
   dose: "Before surgery, 50 to 100 mcg into a muscle, 30 to 60 minutes ahead. During minor but painful surgery, 2 mcg/kg in all.",
-  spec: { family: "Opioid", approvals: "United States, 1968, as Innovar", aka: "Sublimaze", made: "Paul Janssen, 1960", maker: "Hospira (generic injection)", who: "Listed in 2025", route: "Intravenous or intramuscular", formula: "C22H28N2O", form: "Given as the citrate salt. The base is drawn." },
+  spec: { family: "Opioid", approvals: "United States, 1968, as Innovar", aka: "Sublimaze", made: "Paul Janssen, 1960", maker: "Hospira, as distributor of a generic injection", who: "Listed in 2025", route: "Intravenous or intramuscular", formula: "C22H28N2O", form: "Given as the citrate salt. The base is drawn." },
   sources: ["labFen", "comer", "hektJanssen", "asa", "fentSeries", "labSubli", "whoEml", "pc3345"]
 },
 {
@@ -237,7 +237,7 @@ const DRUGS = [
   body: "Baird and Reid published their pilot study in humans in October 1967. Its effect lasted about as long as that of [[drug-curare|tubocurarine]]. Pancuronium raised the pulse and blood pressure. The liver broke down part of the drug.\n\nA single group of atoms distinguishes it from [[drug-vecuronium|vecuronium]]. Vecuronium lacks a methyl group and wears off sooner. It entered practice in the 1980s.",
   works: "Pancuronium blocks the receptors through which nerves tell muscles to contract.",
   dose: "At the start of an operation, 0.04 to 0.1 mg/kg by vein. For placing a breathing tube, 0.06 to 0.1 mg/kg.",
-  spec: { family: "Aminosteroid", approvals: "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003", aka: "Pavulon", firstPatient: "Baird and Reid, pilot study, 1967", maker: "Hospira (2019 label)", who: "Not on the 2025 list", route: "Intravenous", formula: "C35H60N2O4+2", form: "Given as the bromide salt. The positive ion is drawn." },
+  spec: { family: "Aminosteroid", approvals: "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003", aka: "Pavulon", firstPatient: "Baird and Reid, pilot study, 1967", maker: "Hospira, as distributor (2019 label)", who: "Not on the 2025 list", route: "Intravenous", formula: "C35H60N2O4+2", form: "Given as the bromide salt. The positive ion is drawn." },
   sources: ["miller", "bairdPilot", "labPan", "pavulonIE", "whoEml", "pc441289"]
 },
 {
@@ -303,7 +303,7 @@ const DRUGS = [
   works: "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-halothane|halothane]]. [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.",
   dose: "To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes. To keep the patient asleep, 1% to 2.5% with nitrous oxide.",
   disagree: "A thesis from the University of Cape Town dates the release to 1981. The current label gives 1979 for the first American approval.",
-  spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "1965", firstPatient: "Earliest found: a report published in 1972", approvals: "United States, 1979", maker: "Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539", formula: "C3H2ClF5O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
+  spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "1965", firstPatient: "Earliest found: a report published in 1972", approvals: "United States, 1979", maker: "Made for Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539", formula: "C3H2ClF5O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
   sources: ["isoBall", "lEger", "labIso", "chau", "spEnfl", "homiIso", "whoEml", "macTable", "gwpUba", "pc3763", "mitra"]
 },
 {
@@ -312,7 +312,7 @@ const DRUGS = [
   body: "J. B. Stenlake and four colleagues designed it around a reaction that breaks the molecule down. The reaction, called Hofmann elimination, needs no enzyme and runs at the body’s normal acidity. So the block lasts about as long in patients whose kidneys or liver work badly.\n\nR. Hughes and D. J. Chapple tested it in cats, dogs and monkeys. A report on anesthetized people followed in 1981. The block wore off quickly by itself, and [[drug-neostigmine|neostigmine]] could reverse it. [[drug-sugammadex|Sugammadex]] does not work on it, because that drug binds only steroid relaxants.",
   works: "Atracurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: "To start, 0.4 to 0.5 mg/kg by vein for most patients, which allows a breathing tube after 2 to 2.5 minutes. That lasts 20 to 35 minutes.",
-  spec: { family: "Benzylisoquinoline", made: "J. B. Stenlake and colleagues", aka: "Tracrium", firstPatient: "Earliest found: a report in February 1981", maker: "Hospira (2021 label)", who: "Listed in 2025", route: "Intravenous", formula: "C53H72N2O12+2", form: "Given as the besylate salt. The positive ion is drawn. It is a mixture of ten isomers, so the drawing shows no wedges." },
+  spec: { family: "Benzylisoquinoline", made: "J. B. Stenlake and colleagues", aka: "Tracrium", firstPatient: "Earliest found: a report in February 1981", maker: "Gland Pharma, for Hospira (2021 label)", who: "Listed in 2025", route: "Intravenous", formula: "C53H72N2O12+2", form: "Given as the besylate salt. The positive ion is drawn. It is a mixture of ten isomers, so the drawing shows no wedges." },
   sources: ["fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "neoSug", "miller", "obTracrium", "whoEml", "pc47319"]
 },
 {
@@ -338,7 +338,7 @@ const DRUGS = [
   one: "Desflurane has been restricted in the European Union since January 1, 2026.",
   body: "The United States approved it in 1992. [[person-eger|Edmond Eger]] worked on early studies of it in people. It dissolves very little in blood, so patients wake quickly. It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own. It should not be used to put children to sleep, unlike [[drug-sevoflurane|sevoflurane]].\n\nA kilogram of it warms the planet as much as 2.5 tonnes of carbon dioxide. A European regulation now allows it only when there is a medical reason.",
   dose: "To keep an adult asleep, 2.5% to 8.5% of the gas breathed.",
-  spec: { approvals: "United States, 1992", bloodGas: "0.424", route: "Inhaled", aka: "Suprane", family: "Halogenated ether", firstPatient: "Earliest found: volunteers, reported in January 1990", maker: "Baxter", who: "Not on the 2025 list", mac: "5.72%", gwp: "2,590", left: "Limited in the European Union because it warms the climate", formula: "C3H2F6O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
+  spec: { approvals: "United States, 1992", bloodGas: "0.424", route: "Inhaled", aka: "Suprane", family: "Halogenated ether", firstPatient: "Earliest found: volunteers, reported in January 1990", maker: "Made for Baxter", who: "Not on the 2025 list", mac: "5.72%", gwp: "2,590", left: "Limited in the European Union because it warms the climate", formula: "C3H2F6O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
   sources: ["desg", "labDes", "lEger", "jonesDes", "whoEml", "macTable", "gwpUba", "pc42113"]
 },
 {
@@ -477,7 +477,7 @@ const DRUGS = [
   works: "Methohexital is a barbiturate, and one dose wears off as the drug spreads from the brain to the rest of the body.",
   dose: "To start anesthesia in adults, 1 to 1.5 mg/kg by vein, which lasts 5 to 7 minutes.",
   spec: { family: "Barbiturate", made: "Lilly Research Laboratories, Indianapolis, 1956", firstPatient: "Earliest found: a report of May 1957", maker: "Eli Lilly", route: "Intravenous in adults, and rectal or intramuscular in children", replacedBy: "Etomidate and propofol, for most uses", aka: "Methohexitone, Brevital, Brietal", who: "Not on the 2025 list", formula: "C14H18N2O3", form: "It is given as the sodium salt, a mixture of mirror image forms. The drug itself is drawn, and the drawing does not separate them." },
-  sources: ["labBrev", "huopEct", "barbHistory", "stoelt57", "drumJack", "ect26", "asa", "whoEml", "pc9034"]
+  sources: ["labBrev", "huopEct", "barbHistory", "stoelt57", "pcNames9034", "drumJack", "ect26", "asa", "whoEml", "pc9034"]
 },
 {
   id: "propanidid", name: "Propanidid", cls: "ind", year: 1964, yearIs: "first patients", who: "J. W. Dundee, R. S. J. Clarke, Bayer", status: "lim",
@@ -609,13 +609,13 @@ const DRUGS = [
   body: "Oliver and Schafer found its effect in 1895 in an extract of the back part of the pituitary gland, which sits under the brain. It was isolated and put on sale in the United States in 1928. In the early 1950s Vincent du Vigneaud worked out its structure and synthesized it, and he won the 1955 Nobel Prize.\n\nUntil the 1990s it was used for diabetes insipidus, in which the kidneys lose too much water, and for bleeding in the gut. In 1997 Landry and colleagues studied whether a shortage of the hormone helps cause the low blood pressure of septic shock. Under general anesthesia, patients who take ACE inhibitors, a kind of blood pressure pill, may not respond to [[drug-norepinephrine|norepinephrine]] or [[drug-ephedrine|ephedrine]], and vasopressin can work. No company sought US approval until 2012, and the price rose 5,400 percent between 2010 and 2020.",
   works: "Vasopressin narrows blood vessels through V1 receptors in their muscle. Through V2 receptors it makes the kidneys hold on to water.",
   dose: "For shock after heart surgery, 0.03 to 0.1 units per minute by vein. For septic shock, 0.01 to 0.07 units per minute by vein.",
-  spec: { family: "Peptide hormone", made: "Synthesized by Vincent du Vigneaud, 1950s", approvals: "United States, 2014", maker: "Par (Vasostrict)", route: "Intravenous", aka: "Antidiuretic hormone, Vasostrict", who: "Not on the 2025 list", formula: "C46H65N15O12S2" },
+  spec: { family: "Peptide hormone", made: "Synthesized by Vincent du Vigneaud, 1950s", approvals: "United States, 2014", maker: "Par, as packager of Vasostrict", route: "Intravenous", aka: "Antidiuretic hormone, Vasostrict", who: "Not on the 2025 list", formula: "C46H65N15O12S2" },
   sources: ["labVaso", "vasoRev", "vasoPrice", "landry97", "whoEml", "pc644077"]
 },
 {
   id: "atropine", name: "Atropine", cls: "ach", year: 1831, yearIs: "first made as pure crystals", who: "Heinrich Mein", status: "use",
   one: "Belladonna, or deadly nightshade, contains atropine, which speeds a slow heart and dries saliva.",
-  body: "The German apothecary Heinrich Mein obtained atropine as pure crystals in 1831. The nightshade it came from is named for Atropos, the Greek Fate who cut the thread of life. In 1867 Albert von Bezold, aged 23, found that it stops the vagus nerve and [[drug-chloroform|chloroform]] from slowing the heart.\n\nIn 1882 Morat described work with Dastre in which patients had [[drug-morphine|morphine]] and atropine injected before the anesthetic. A reviewer in 1883 wrote that atropine removed the main danger by blocking the vagus. In 1962 A. T. Holt argued in the Lancet against giving it to every patient before surgery. Atropine enters the brain and can cause confusion and hallucinations, which [[drug-glycopyrrolate|glycopyrrolate]] does less often.",
+  body: "The German apothecary Heinrich Mein obtained atropine as pure crystals in 1831. The nightshade it came from is named for Atropos, the Greek Fate who cut the thread of life. In 1867 Albert von Bezold found that it stops the vagus nerve and [[drug-chloroform|chloroform]] from slowing the heart.\n\nIn 1882 Morat described work with Dastre in which patients had [[drug-morphine|morphine]] and atropine injected before the anesthetic. A reviewer in 1883 wrote that atropine removed the main danger by blocking the vagus. In 1962 A. T. Holt argued in the Lancet against giving it to every patient before surgery. Atropine enters the brain and can cause confusion and hallucinations, which [[drug-glycopyrrolate|glycopyrrolate]] does less often.",
   works: "Atropine blocks muscarinic receptors, where the messenger acetylcholine slows the heart and starts saliva.",
   dose: "To dry saliva or treat a slow heart in adults, 0.5 to 1 mg by vein, repeated every 1 to 2 hours. In cardiac arrest with a very slow rhythm, 1 mg every 3 to 5 minutes, up to 3 mg in total.",
   disagree: "The Australian Society of Anaesthetists’ timeline also credits Louis Nicolas Vauquelin with isolating atropine in 1809, though without saying it was pure.",
@@ -656,7 +656,7 @@ const DRUGS = [
   body: "Stanley Bell described how to make it in a patent assigned to the American Home Products Corporation. D. V. Heisterkamp and P. J. Cohen reported in 1975 on 69 patients given it or another drug before regional anesthesia, which numbs one part of the body. Larger doses of lorazepam weakened memory for what happened afterward, and [[drug-diazepam|diazepam]] did not.\n\nThe Food and Drug Administration approved Ativan tablets for anxiety in 1977 and the injection in 1980. A 1978 study found that it irritated veins very little, while undiluted diazepam usually hurt. Its label warns against adding [[drug-scopolamine|scopolamine]], because the pair can cause hallucinations and irrational behavior. [[drug-flumazenil|Flumazenil]] can reverse its effects.",
   works: "Lorazepam makes GABA, a messenger that quiets nerve cells, bind more tightly to its receptor.",
   dose: "Before surgery in adults, 0.05 mg/kg into a muscle, up to 4 mg. By vein, 2 mg or 0.044 mg/kg, whichever is smaller.",
-  spec: { family: "Benzodiazepine", made: "Stanley Bell, 1963 patent filing", approvals: "United States, tablets in 1977 and injection in 1980", maker: "Hikma (Ativan injection)", route: "Intravenous, intramuscular", aka: "Ativan", who: "Listed in 2025", formula: "C15H10Cl2N2O2", form: "The molecule has two mirror image forms, and the drawing does not separate them." },
+  spec: { family: "Benzodiazepine", made: "Stanley Bell, 1963 patent filing", approvals: "United States, tablets in 1977 and injection in 1980", maker: "Hikma, as packager of Ativan injection", route: "Intravenous, intramuscular", aka: "Ativan", who: "Listed in 2025", formula: "C15H10Cl2N2O2", form: "The molecule has two mirror image forms, and the drawing does not separate them." },
   sources: ["labLoraz", "patLoraz", "heister75", "fdaLoraz", "graham78", "labFlum", "whoEml", "pc3958"]
 },
 {

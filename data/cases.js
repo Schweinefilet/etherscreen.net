@@ -69,7 +69,7 @@ const CASES = [
   notPeople: "Suburban General, Sudbury General, General Hospital, In December",
   one: "Mixed-up pipes at a new emergency wing in Sudbury killed at least nine patients in 1973.",
   happened: "Sudbury General Hospital opened new emergency rooms in May 1973. The gas lines behind the wall had been swapped, so the oxygen outlet gave [[drug-nitrous|nitrous oxide]]. Patients who were short of oxygen were given a gas with none in it. Later, 23 deaths there looked suspicious. An inquest tied at least nine of them to the gas.",
-  why: "The plans for the gas system were wrong. Nobody tested the gas before patients came in. The blame was shared out, and some of it went to the hospital.",
+  why: "The plans for the gas system were wrong. Nobody tested the gas before patients came in. Some blamed the hospital, but most of the focus was on the contractor and the architect. In the end no specific fault was assigned.",
   changed: "In 1977 the same fault was found at Suburban General Hospital in Norristown, Pennsylvania. About 300 patients there had been given nitrous oxide by mistake, and as many as five may have died of it.\n\nIn December 1987 two patients died in the same way at a national hospital in Kyushu, Japan. A third patient objected to the mask, and the doctor sniffed the gas and found the mistake. Japan adopted a national standard for hospital gas pipes in 1990. [[case-murphey|Charlene Murphey]] died after a mix-up of drugs.",
   sources: ["cbcSudbury", "timeNorristown", "apsfJapan", "nprVandy"]
 },

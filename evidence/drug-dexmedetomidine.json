@@ -16,7 +16,7 @@
   {"part":"spec.aka","text":"Precedex","type":"claim","source":"labDex","quote":"PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients","checked":"2026-12-25"},
   {"part":"spec.made","text":"Farmos in Finland, from a drug it patented in 1981","type":"claim","source":"dexHist","quote":"It was first disclosed in a patent filed by the Finnish company Farmos Group Ltd. in 1981","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: six volunteers, reported in February 1991","type":"claim","source":"karhu","quote":"six healthy male volunteers.","checked":"2026-12-25"},
-  {"part":"spec.maker","text":"Orion, and Hospira in the United States","type":"claim","source":"dexHist","quote":"Farmos Group Ltd. merged with Orion Pharmaceuticals","checked":"2026-12-25"},
+  {"part":"spec.maker","text":"Orion, and Hospira in the United States","type":"claim","source":"dexHist","quote":"Farmos Group Ltd. merged with Orion Pharmaceuticals","checked":"2026-12-25","also":[{"source":"fdaDex","quote":"Hospira, Inc., Lake Forest, IL 60045 USA","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25"},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labDex","quote":"(dexmedetomidine hydrochloride) injection, for intravenous use","checked":"2026-12-25"},
   {"part":"spec.formula","text":"C13H16N2","type":"claim","source":"pc5311068","quote":"MolecularFormula: C13H16N2","checked":"2026-12-25"},

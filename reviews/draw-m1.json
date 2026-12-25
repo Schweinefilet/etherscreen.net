@@ -1,132 +1,199 @@
 {
  "scope": "m1",
- "seed": 1846,
- "drawn": "2026-12-25T18:08:38.126Z",
+ "seed": 165083,
+ "drawn": "2026-12-25T18:36:10.077Z",
  "rows": [
   {
    "row": 1,
-   "ref": "kit-lma",
-   "part": "body",
-   "text": "It could not be placed in [[case-bromiley|Elaine Bromiley]] in 2005.",
-   "reads": "It could not be placed in Elaine Bromiley in 2005.",
+   "ref": "drug-glycopyrrolate",
+   "part": "dose",
+   "text": "For a slow heart during surgery, 0.1 mg by vein, repeated every 2 to 3 minutes as needed.",
+   "reads": "For a slow heart during surgery, 0.1 mg by vein, repeated every 2 to 3 minutes as needed.",
    "sources": [
     {
-     "key": "harmerFull",
-     "address": "https://mobilesim.wordpress.com/wp-content/uploads/2011/03/bromiley-case-harmer-report-06.pdf",
-     "quote": "He tried two sizes of laryngeal mask (sizes 3 and 4) but was unable to insert either."
+     "key": "labGlyco",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
+     "quote": "single doses of 0.1 mg IV and repeated, as needed at intervals of 2 to 3 minutes"
     }
    ]
   },
   {
    "row": 2,
-   "ref": "drug-cocaine",
-   "part": "spec.maker",
-   "text": "Genus Lifesciences (Goprelto)",
-   "reads": "Genus Lifesciences (Goprelto)",
+   "ref": "drug-tsusensan",
+   "part": "spec.aka",
+   "text": "Tsusensan",
+   "reads": "Tsusensan",
    "sources": [
     {
-     "key": "gopLabel",
-     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/209963s005lbl.pdf",
-     "quote": "Manufactured by and Distributed by: Genus Lifesciences Inc."
+     "key": "matsukiName",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/26742420/",
+     "quote": "Mafutsusan, another name Tsusensan"
     }
    ]
   },
   {
    "row": 3,
-   "ref": "drug-althesin",
+   "ref": "person-macintosh",
    "part": "body",
-   "text": "Glaxo withdrew it at the end of February.",
-   "reads": "Glaxo withdrew it at the end of February.",
+   "text": "His book on spinal anesthesia warned of the danger behind [[case-woolley-roe|the Woolley and Roe case]].",
+   "reads": "His book on spinal anesthesia warned of the danger behind the Woolley and Roe case.",
    "sources": [
     {
-     "key": "hansard",
-     "address": "https://api.parliament.uk/historic-hansard/written_answers/1984/jun/12/althesin",
-     "quote": "At the end of February however the manufacturers, Glaxo Ltd., decided to withdraw the product voluntarily world-wide"
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "the publication of Professor Macintosh's book on Lumbar Puncture and Spinal Anaesthesia in 1951."
     }
    ]
   },
   {
    "row": 4,
-   "ref": "case-ebert",
-   "part": "changed",
-   "text": "Ebert left the hospital in 1959.",
-   "reads": "Ebert left the hospital in 1959.",
+   "ref": "drug-nitrous",
+   "part": "spec.made",
+   "text": "Joseph Priestley, 1772 or 1773",
+   "reads": "Joseph Priestley, 1772 or 1773",
    "sources": [
     {
-     "key": "ibs",
-     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
-     "quote": "she left Blegdam in 1959 after a seven-year convalescence."
+     "key": "n2o",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4819505",
+     "quote": "first isolated in 1772 by the English chemist Joseph Priestly"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1773 N20 (nitrous oxide) first prepared Joseph Priestley"
     }
    ]
   },
   {
    "row": 5,
-   "ref": "drug-vecuronium",
-   "part": "one",
-   "text": "Vecuronium is pancuronium with one methyl group removed.",
-   "reads": "Vecuronium is pancuronium with one methyl group removed.",
+   "ref": "drug-tribromoethanol",
+   "part": "spec.who",
+   "text": "Not on the 2025 list",
+   "reads": "Not on the 2025 list",
    "sources": [
     {
-     "key": "miller",
-     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
-     "quote": "vecuronium lacks the N-methyl group"
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "Injectable medicines"
     }
    ]
   },
   {
    "row": 6,
-   "ref": "case-albright",
-   "part": "why",
-   "text": "In January 1984 Sol Shnider’s group in San Francisco reported dangerous heart rhythms in sheep after bupivacaine and none after [[drug-lidocaine|lidocaine]].",
-   "reads": "In January 1984 Sol Shnider’s group in San Francisco reported dangerous heart rhythms in sheep after bupivacaine and none after lidocaine.",
+   "ref": "drug-meperidine",
+   "part": "body",
+   "text": "Many countries withdrew it for that reason.",
+   "reads": "Many countries withdrew it for that reason.",
    "sources": [
     {
-     "key": "csaBupi",
-     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
-     "quote": "serious cardiac arrhythmia occurs after bupivacaine but not lidocaine"
-    },
-    {
-     "key": "csaBupi",
-     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
-     "quote": "the January 1984 issue of"
+     "key": "mather",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736265",
+     "quote": "central nervous system (CNS) toxicity would subsequently become responsible for the withdrawal of pethidine in many countries."
     }
    ]
   },
   {
    "row": 7,
-   "ref": "drug-morphine",
-   "part": "spec.aka",
-   "text": "Morphium",
-   "reads": "Morphium",
+   "ref": "drug-fentanyl",
+   "part": "spec.family",
+   "text": "Opioid",
+   "reads": "Opioid",
    "sources": [
     {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "It was initially named \"morphium\""
+     "key": "labFen",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019115s042lbl.pdf",
+     "quote": "Fentanyl is an opioid agonist whose principal actions of therapeutic value are analgesic and sedation."
     }
    ]
   },
   {
    "row": 8,
-   "ref": "event-1954-beecher-and-todd",
-   "part": "text",
-   "text": "It was six times as high in patients given [[drug-curare|curare]].",
-   "reads": "It was six times as high in patients given curare.",
+   "ref": "drug-chlorpromazine",
+   "part": "disagree",
+   "text": "The same historian dates the synthesis to December 11, 1950 in one paper and December 11, 1951 in another.",
+   "reads": "The same historian dates the synthesis to December 11, 1950 in one paper and December 11, 1951 in another.",
    "sources": [
     {
-     "key": "miller",
-     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
-     "quote": "In 1954, Beecher and Todd[3] reported a sixfold increase in mortality in patients receiving dTc"
+     "key": "banSer",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181823",
+     "quote": "Synthesized by Paul Charpentier on December 11, 1950, in the Laboratories of Rhône Poulenc"
     },
     {
-     "key": "miller",
-     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
-     "quote": "versus those who had not received a relaxant."
+     "key": "banFifty",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2655089",
+     "quote": "Chlorpromazine was synthesized on December 11, 1951 by Paul Charpentier"
     }
    ]
   },
   {
    "row": 9,
+   "ref": "drug-chlorpromazine",
+   "part": "spec.aka",
+   "text": "Largactil, 4560 RP",
+   "reads": "Largactil, 4560 RP",
+   "sources": [
+    {
+     "key": "cpzRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7772402",
+     "quote": "The drug was called 4560 RP and then Largactil in France."
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "ref": "drug-lidocaine",
+   "part": "spec.made",
+   "text": "Stockholm, 1942 or 1943",
+   "reads": "Stockholm, 1942 or 1943",
+   "sources": [
+    {
+     "key": "leeLido",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224677/",
+     "quote": "It was first synthesised in 1942"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1943 Lignocaine (Xylocaine) first synthesized"
+    },
+    {
+     "key": "reigstadLocal",
+     "address": "https://tidsskriftet.no/2021/11/i-tidligere-tider/lokalbedovelsens-historie-fra-kokablader-til-effektiv-analgesi",
+     "quote": "oppfinnelsen av lidokain i 1943"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Nils Lofgren & Bengt Lundqvist - chemists at Institute of Chemistry at Stockholm University"
+    },
+    {
+     "key": "reigstadLocal",
+     "address": "https://tidsskriftet.no/2021/11/i-tidligere-tider/lokalbedovelsens-historie-fra-kokablader-til-effektiv-analgesi",
+     "quote": "oppfinnelsen av det epokegjørende lokalanestesimidlet lidokain i Sverige"
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "ref": "drug-sugammadex",
+   "part": "body",
+   "text": "Anton Bom, at Organon in Scotland, thought that ring-shaped sugar molecules called cyclodextrins would bind to it.",
+   "reads": "Anton Bom, at Organon in Scotland, thought that ring-shaped sugar molecules called cyclodextrins would bind to it.",
+   "sources": [
+    {
+     "key": "apsfSug",
+     "address": "https://www.apsf.org/article/the-development-and-regulatory-history-of-sugammadex-in-the-united-states/",
+     "quote": "Dr. Bom speculated that rocuronium would form complexes with cyclodextrins."
+    },
+    {
+     "key": "apsfSug",
+     "address": "https://www.apsf.org/article/the-development-and-regulatory-history-of-sugammadex-in-the-united-states/",
+     "quote": "Cyclodextrins are rigid, ring-shaped molecules composed of sugar units."
+    }
+   ]
+  },
+  {
+   "row": 12,
    "ref": "kit-oximeter",
    "part": "body",
    "text": "The American company Nellcor began to sell its N-100 in 1983.",
@@ -140,68 +207,181 @@
    ]
   },
   {
-   "row": 10,
-   "ref": "news-childrens-hospitals-cut-anesthetic-emissions",
-   "part": "text",
-   "text": "They lowered the flow of gas and used less [[drug-nitrous|nitrous oxide]].",
-   "reads": "They lowered the flow of gas and used less nitrous oxide.",
-   "sources": [
-    {
-     "key": "uwGreen",
-     "address": "https://newsroom.uw.edu/news-releases/greener-anesthesia-without-compromising-patient-care",
-     "quote": "lowering the flow of fresh gases on anesthesia machines"
-    },
-    {
-     "key": "uwGreen",
-     "address": "https://newsroom.uw.edu/news-releases/greener-anesthesia-without-compromising-patient-care",
-     "quote": "The number of cases using nitrous oxide — commonly used for starting general anesthesia in children — declined by 62.4%"
-    }
-   ]
-  },
-  {
-   "row": 11,
-   "ref": "drug-bupivacaine",
-   "part": "spec.family",
-   "text": "Amide local anesthetic",
-   "reads": "Amide local anesthetic",
-   "sources": [
-    {
-     "key": "labBup",
-     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4373",
-     "quote": "MARCAINE contains bupivacaine, an amide local anesthetic"
-    }
-   ]
-  },
-  {
-   "row": 12,
-   "ref": "person-griffith",
-   "part": "disagree",
-   "text": "The Canadian Anesthesiologists’ Society says that Griffith did.",
-   "reads": "The Canadian Anesthesiologists’ Society says that Griffith did.",
-   "sources": [
-    {
-     "key": "casGriffith",
-     "address": "https://www.cas.ca/en/about-cas/history/important-contributors/contributors/dr-harold-randall-griffith,-md,-cm,-oc",
-     "quote": "When he gave it to a young man undergoing an appendectomy on January 23, 1942"
-    }
-   ]
-  },
-  {
    "row": 13,
-   "ref": "case-melbourne",
-   "part": "why",
-   "text": "In most cases the fault lies in a channel that releases calcium inside muscle cells.",
-   "reads": "In most cases the fault lies in a channel that releases calcium inside muscle cells.",
+   "ref": "drug-hydromorphone",
+   "part": "body",
+   "text": "None of them, hydromorphone included, turned out to be free of side effects and addiction.",
+   "reads": "None of them, hydromorphone included, turned out to be free of side effects and addiction.",
    "sources": [
     {
-     "key": "mhReview",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4524368",
-     "quote": "In most cases, the syndrome is caused by a defect in the ryanodine receptor."
+     "key": "reisfield",
+     "address": "https://wmpllc.org/ojs/index.php/jom/article/download/1063/1075/2154",
+     "quote": "None of these drugs—including hydromorphone—proved to be the “holy grail” of opioids: a morphinelike analgesic with few side effects and little or no potential"
     }
    ]
   },
   {
    "row": 14,
+   "ref": "case-las-vegas",
+   "part": "happened",
+   "text": "Six people had fallen ill in the second half of 2007.",
+   "reads": "Six people had fallen ill in the second half of 2007.",
+   "sources": [
+    {
+     "key": "mmwrVegas",
+     "address": "https://www.cdc.gov/MMWR/Preview/MMWRhtml/mm5719a2.htm",
+     "quote": "a total of six cases diagnosed during July--December 2007."
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "ref": "drug-physostigmine",
+   "part": "dose",
+   "text": "After anesthesia in adults, 0.5 to 1 mg into a muscle or by vein.",
+   "reads": "After anesthesia in adults, 0.5 to 1 mg into a muscle or by vein.",
+   "sources": [
+    {
+     "key": "labPhys",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7d04b2c-fe34-480d-8f7c-7cbcf447a70b",
+     "quote": "Past Anesthesia Care: 0.5 to 1.0 mg intramuscularly or intravenously."
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "ref": "drug-droperidol",
+   "part": "one",
+   "text": "Droperidol calms patients and prevents vomiting, and a warning about the heart nearly ended its use in 2001.",
+   "reads": "Droperidol calms patients and prevents vomiting, and a warning about the heart nearly ended its use in 2001.",
+   "sources": [
+    {
+     "key": "labDrop",
+     "address": "https://www.drugs.com/pro/droperidol.html",
+     "quote": "Droperidol produces marked tranquilization and sedation."
+    },
+    {
+     "key": "labDrop",
+     "address": "https://www.drugs.com/pro/droperidol.html",
+     "quote": "is indicated to reduce the incidence of nausea and vomiting associated with surgical and diagnostic procedures."
+    },
+    {
+     "key": "edDrop",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7390553",
+     "quote": "Sales of droperidol fell 90% within one year of the release of the boxed warning."
+    }
+   ]
+  },
+  {
+   "row": 17,
+   "ref": "drug-curare",
+   "part": "disagree",
+   "text": "David Wilkinson describes seven patients to whom F. P. de Caux gave curare in London in 1928.",
+   "reads": "David Wilkinson describes seven patients to whom F. P. de Caux gave curare in London in 1928.",
+   "sources": [
+    {
+     "key": "deCaux",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1996757/",
+     "quote": "de Caux working at the North Middlesex Hospital, London, in 1928 utilised curare in a series of seven patients."
+    }
+   ]
+  },
+  {
+   "row": 18,
+   "ref": "person-waters",
+   "part": "body",
+   "text": "Waters gave [[drug-cyclopropane|cyclopropane]] to his first patient in August 1930.",
+   "reads": "Waters gave cyclopropane to his first patient in August 1930.",
+   "sources": [
+    {
+     "key": "gavrusCyclo",
+     "address": "https://erudit.org/fr/revue/scientia/2010/v33/n1/1000843ar.pdf",
+     "quote": "he anaesthetized his first patient on August 19, 1930"
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "ref": "drug-xenon",
+   "part": "works",
+   "text": "Xenon blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
+   "reads": "Xenon blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
+   "sources": [
+    {
+     "key": "xenon",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3626616",
+     "quote": "Xenon is an NMDA receptor antagonist"
+    },
+    {
+     "key": "chau",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2989583",
+     "quote": "The NMDA receptor probably mediates the effect of xenon"
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "ref": "drug-sufentanil",
+   "part": "dose",
+   "text": "Alongside other anesthetics for an operation of one to two hours, 1 to 2 mcg/kg in all by vein.",
+   "reads": "Alongside other anesthetics for an operation of one to two hours, 1 to 2 mcg/kg in all by vein.",
+   "sources": [
+    {
+     "key": "labSuf",
+     "address": "https://www.drugs.com/pro/sufentanil.html",
+     "quote": "Duration of anesthesia 1 to 2 hours Incremental or Infusion: 1 to 2 mcg/kg"
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "ref": "drug-remimazolam",
+   "part": "works",
+   "text": "Enzymes in the tissues break it down, and [[drug-flumazenil|flumazenil]] can reverse it.",
+   "reads": "Enzymes in the tissues break it down, and flumazenil can reverse it.",
+   "sources": [
+    {
+     "key": "remi",
+     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
+     "quote": "The breakdown of remimazolam largely via tissue esterases differentiates it from many other short-acting ester drugs"
+    },
+    {
+     "key": "remi",
+     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
+     "quote": "The benzodiazepine antagonist flumazenil can reverse the effects of remimazolam in case of adverse events"
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "ref": "drug-chloroform",
+   "part": "body",
+   "text": "Doctors disagreed about the deaths.",
+   "reads": "Doctors disagreed about the deaths.",
+   "sources": [
+    {
+     "key": "wawersik",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9487785/",
+     "quote": "reports of sudden deaths mounted. ... The opponents and supporters of chloroform were mainly at odds"
+    }
+   ]
+  },
+  {
+   "row": 23,
+   "ref": "event-1937-macintosh",
+   "part": "text",
+   "text": "[[person-macintosh|Robert Macintosh]] becomes professor of anesthetics at Oxford.",
+   "reads": "Robert Macintosh becomes professor of anesthetics at Oxford.",
+   "sources": [
+    {
+     "key": "aaMac",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Biographies/Robert-Reynolds-Macintosh-1897-1989",
+     "quote": "appointed Nuffield Professor of Anaesthetics in Oxford in 1937"
+    }
+   ]
+  },
+  {
+   "row": 24,
    "ref": "event-1974-aoyagi",
    "part": "text",
    "text": "[[person-aoyagi|Takuo Aoyagi]] publishes the principle of the [[kit-oximeter|pulse oximeter]].",
@@ -220,411 +400,256 @@
    ]
   },
   {
-   "row": 15,
-   "ref": "person-snow",
-   "part": "body",
-   "text": "He was apprenticed to a surgeon and apothecary in Newcastle.",
-   "reads": "He was apprenticed to a surgeon and apothecary in Newcastle.",
-   "sources": [
-    {
-     "key": "hektSnow",
-     "address": "https://hekint.org/2025/02/03/john-snow/",
-     "quote": "John was apprenticed to William Hardcastle, a surgeon apothecary in Newcastle upon Tyne"
-    }
-   ]
-  },
-  {
-   "row": 16,
-   "ref": "drug-remimazolam",
-   "part": "dose",
-   "text": "To start sedation in most adults, 5 mg by vein over one minute.",
-   "reads": "To start sedation in most adults, 5 mg by vein over one minute.",
-   "sources": [
-    {
-     "key": "labBya",
-     "address": "https://www.drugs.com/pro/Byfavo.html",
-     "quote": "Administer 5 mg intravenously over a 1-minute time period."
-    }
-   ]
-  },
-  {
-   "row": 17,
-   "ref": "case-logsdail",
-   "part": "disagree",
-   "text": "ITV gives 60.",
-   "reads": "ITV gives 60.",
-   "sources": [
-    {
-     "key": "itvLogsdail",
-     "address": "https://www.itv.com/news/anglia/2022-08-18/new-advice-to-doctors-could-cut-deaths-from-common-surgery-going-wrong",
-     "quote": "60-year-old radiographer"
-    }
-   ]
-  },
-  {
-   "row": 18,
-   "ref": "drug-propofol",
-   "part": "body",
-   "text": "It barely dissolves in water, so the first version used a castor oil product, as [[drug-althesin|Althesin]] did.",
-   "reads": "It barely dissolves in water, so the first version used a castor oil product, as Althesin did.",
-   "sources": [
-    {
-     "key": "las",
-     "address": "https://laskerfoundation.org/?p=2090",
-     "quote": "Propofol was poorly soluble in water and consequently was combined in a castor oil-based formulation."
-    }
-   ]
-  },
-  {
-   "row": 19,
-   "ref": "term-aqualumni",
-   "part": "text",
-   "text": "The name that [[person-waters|Ralph Waters’]] residents in Wisconsin gave themselves in 1937.",
-   "reads": "The name that Ralph Waters’ residents in Wisconsin gave themselves in 1937.",
-   "sources": [
-    {
-     "key": "nlmAqua",
-     "address": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584647X27-img",
-     "quote": "The anesthesiology residents who trained with Ralph Waters at the University of Wisconsin in 1937"
-    },
-    {
-     "key": "nlmAqua",
-     "address": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584647X27-img",
-     "quote": "dubbed themselves the \"Aqualumni\" and agreed to meet annually"
-    }
-   ]
-  },
-  {
-   "row": 20,
-   "ref": "drug-trichloroethylene",
-   "part": "spec.replacedBy",
-   "text": "Nitrous oxide in childbirth",
-   "reads": "Nitrous oxide in childbirth",
-   "sources": [
-    {
-     "key": "smgTri",
-     "address": "https://collection.sciencemuseumgroup.org.uk/objects/co75740/bottle-of-trichloroethylene-england-1940-1960",
-     "quote": "The use of Trilene in obstetrics has declined since the development of portable inhalers delivering nitrous oxide"
-    }
-   ]
-  },
-  {
-   "row": 21,
-   "ref": "person-pierce",
-   "part": "one",
-   "text": "Ellison Pierce founded the Anesthesia Patient Safety Foundation and was its first president.",
-   "reads": "Ellison Pierce founded the Anesthesia Patient Safety Foundation and was its first president.",
-   "sources": [
-    {
-     "key": "apsfPierce",
-     "address": "https://www.apsf.org/article/a-tribute-to-ellison-c-jeep-pierce-jr-md-the-beloved-founding-leader-of-the-apsf/",
-     "quote": "he created and was the first president of the organization that has been the beacon for patient safety"
-    }
-   ]
-  },
-  {
-   "row": 22,
-   "ref": "drug-remifentanil",
-   "part": "body",
-   "text": "After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.",
-   "reads": "After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.",
-   "sources": [
-    {
-     "key": "remif",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417946",
-     "quote": "The context-sensitive half-time in healthy adults was determined to be 3.2 minutes"
-    }
-   ]
-  },
-  {
-   "row": 23,
-   "ref": "person-morton",
-   "part": "body",
-   "text": "In March 1844 he began to study medicine with the chemist Charles Jackson.",
-   "reads": "In March 1844 he began to study medicine with the chemist Charles Jackson.",
-   "sources": [
-    {
-     "key": "siMorton",
-     "address": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0118.pdf",
-     "quote": "In March 1844 William Morton began studying medicine with Dr. Charles T. Jackson"
-    }
-   ]
-  },
-  {
-   "row": 24,
-   "ref": "person-ibsen",
-   "part": "one",
-   "text": "Bjørn Ibsen treated polio patients in Copenhagen in 1952 with a tube in the windpipe and air pushed in by hand.",
-   "reads": "Bjørn Ibsen treated polio patients in Copenhagen in 1952 with a tube in the windpipe and air pushed in by hand.",
-   "sources": [
-    {
-     "key": "ibsen24",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411485",
-     "quote": "he intended to treat respiratory failure with a tracheostomy and positive pressure ventilation with the help of an air-filled bag"
-    },
-    {
-     "key": "ibs",
-     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
-     "quote": "Ibsen improvised the first practical treatment for bulbar polio."
-    }
-   ]
-  },
-  {
    "row": 25,
-   "ref": "drug-ether",
-   "part": "body",
-   "text": "Ether remained the standard general anesthetic into the 1960s.",
-   "reads": "Ether remained the standard general anesthetic into the 1960s.",
+   "ref": "drug-isoflurane",
+   "part": "disagree",
+   "text": "The current label gives 1979 for the first American approval.",
+   "reads": "The current label gives 1979 for the first American approval.",
    "sources": [
     {
-     "key": "chirality",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11860141",
-     "quote": "it was not until the 1960s that the role of ether as the standard general anesthetic was superseded"
+     "key": "labIso",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d30eb8d-a62e-475f-926b-78ba63bee9c8",
+     "quote": "Initial U.S. Approval: 1979"
     }
    ]
   },
   {
    "row": 26,
-   "ref": "drug-propofol",
-   "part": "body",
-   "text": "In 1979, with doubts about that version, a meeting at the company voted by five to four to go on.",
-   "reads": "In 1979, with doubts about that version, a meeting at the company voted by five to four to go on.",
+   "ref": "drug-scopolamine",
+   "part": "spec.route",
+   "text": "Skin patch",
+   "reads": "Skin patch",
    "sources": [
     {
-     "key": "glenEssay",
-     "address": "https://laskerfoundation.org/wp-content/uploads/2021/02/2018cellglenessay.pdf",
-     "quote": "because of concerns about Cremophor"
-    },
-    {
-     "key": "glenEssay",
-     "address": "https://laskerfoundation.org/wp-content/uploads/2021/02/2018cellglenessay.pdf",
-     "quote": "voted by five votes to four to continue development"
+     "key": "labScop",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b877a694-a1d0-4280-937a-a06820b12a88",
+     "quote": "transdermal system"
     }
    ]
   },
   {
    "row": 27,
-   "ref": "drug-chloroform",
+   "ref": "drug-thiopental",
    "part": "body",
-   "text": "Doctors disagreed about the deaths.",
-   "reads": "Doctors disagreed about the deaths.",
+   "text": "In a German survey published in 2026, the three most common drugs for starting general anesthesia for cesarean sections were propofol, thiopental and [[drug-ketamine|ketamine]].",
+   "reads": "In a German survey published in 2026, the three most common drugs for starting general anesthesia for cesarean sections were propofol, thiopental and ketamine.",
    "sources": [
     {
-     "key": "wawersik",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/9487785/",
-     "quote": "reports of sudden deaths mounted. ... The opponents and supporters of chloroform were mainly at odds"
+     "key": "helmerCS",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13232899/",
+     "quote": "The three most frequently used agents for induction of general anaesthesia in CS were propofol, thiopental, and ketamine"
+    },
+    {
+     "key": "helmerCS",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13232899/",
+     "quote": "caesarean section (CS) ... in Germany"
+    },
+    {
+     "key": "helmerCS",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13232899/",
+     "quote": "Nationwide, anonymised, cross-sectional questionnaire survey."
     }
    ]
   },
   {
    "row": 28,
-   "ref": "person-bier",
-   "part": "body",
-   "text": "He injected [[drug-cocaine|cocaine]] into the back of a man of 34 who needed part of his leg removed, and the man felt no pain.",
-   "reads": "He injected cocaine into the back of a man of 34 who needed part of his leg removed, and the man felt no pain.",
+   "ref": "drug-remimazolam",
+   "part": "spec.firstPatient",
+   "text": "Healthy volunteers, 2008",
+   "reads": "Healthy volunteers, 2008",
    "sources": [
     {
-     "key": "lBier",
-     "address": "https://litfl.com/august-bier/",
-     "quote": "a 34 year old man with disseminated tuberculosis who required partial amputation of the leg"
-    },
-    {
-     "key": "lBier",
-     "address": "https://litfl.com/august-bier/",
-     "quote": "informed Bier that he had not felt any pain"
+     "key": "remi",
+     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
+     "quote": "and the first phase I study in healthy volunteers was completed later that year."
     }
    ]
   },
   {
    "row": 29,
-   "ref": "case-pearl-harbor",
-   "part": "happened",
-   "text": "In January 1943 the surgeon F. J. Halford, who had been assigned to Tripler in the emergency, published a paper against thiopental in war surgery.",
-   "reads": "In January 1943 the surgeon F. J. Halford, who had been assigned to Tripler in the emergency, published a paper against thiopental in war surgery.",
+   "ref": "drug-chloroform",
+   "part": "spec.mac",
+   "text": "0.77%",
+   "reads": "0.77%",
    "sources": [
     {
-     "key": "bennetts",
-     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
-     "quote": "published in Anesthesiology in January 1943 by Dr F. J. Halford"
-    },
-    {
-     "key": "bennetts",
-     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
-     "quote": "a civilian surgeon assigned, under emergency conditions"
+     "key": "macTable",
+     "address": "https://www.westernu.edu/mediafiles/veterinary/vet-anesthesia-analgesia/pharmacology-inhalant-anesthetics.pdf",
+     "quote": "Chloroform 8 400 61.2 0.77"
     }
    ]
   },
   {
    "row": 30,
-   "ref": "case-ebert",
-   "part": "disagree",
-   "text": "A 2024 history of Ibsen says that deaths fell from 87% to about 40% almost overnight.",
-   "reads": "A 2024 history of Ibsen says that deaths fell from 87% to about 40% almost overnight.",
+   "ref": "drug-halothane",
+   "part": "spec.route",
+   "text": "Inhaled",
+   "reads": "Inhaled",
    "sources": [
     {
-     "key": "ibsen24",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411485",
-     "quote": "mortality dropped dramatically from 87% to approximately 40% almost overnight"
+     "key": "labHal",
+     "address": "https://drugs.com/pro/halothane.html",
+     "quote": "Volatilized Halothane, USP acts as an inhalation anesthetic."
     }
    ]
   },
   {
    "row": 31,
-   "ref": "drug-halothane",
+   "ref": "drug-ropivacaine",
    "part": "spec.firstPatient",
-   "text": "Earliest found: Michael Johnstone, reported in September 1956",
-   "reads": "Earliest found: Michael Johnstone, reported in September 1956",
+   "text": "Earliest found: 12 volunteers, reported in November 1989",
+   "reads": "Earliest found: 12 volunteers, reported in November 1989",
    "sources": [
     {
-     "key": "johnstone56",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/13364102/",
-     "quote": "1956 Sep"
-    },
-    {
-     "key": "johnstone56",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/13364102/",
-     "quote": "The human cardiovascular response to fluothane anaesthesia"
+     "key": "scottRopi",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2679230/",
+     "quote": "The volunteers were all healthy men"
     }
    ]
   },
   {
    "row": 32,
-   "ref": "drug-chloroform",
-   "part": "spec.left",
-   "text": "Safer alternatives became available",
-   "reads": "Safer alternatives became available",
+   "ref": "drug-ondansetron",
+   "part": "dose",
+   "text": "To prevent vomiting after surgery in adults, 4 mg by vein over at least 30 seconds, just before anesthesia or after the operation.",
+   "reads": "To prevent vomiting after surgery in adults, 4 mg by vein over at least 30 seconds, just before anesthesia or after the operation.",
    "sources": [
     {
-     "key": "atsdrChloroform",
-     "address": "https://wwwn.cdc.gov/TSp/ToxFAQs/ToxFAQsDetails.aspx?faqid=52&toxid=16",
-     "quote": "it is no longer used during surgery due to availability of safer alternatives"
+     "key": "labOnd",
+     "address": "https://www.drugs.com/pro/ondansetron-injection.html",
+     "quote": "infuse undiluted syringe contents (4 mg) over at least 30 seconds"
+    },
+    {
+     "key": "labOnd",
+     "address": "https://www.drugs.com/pro/ondansetron-injection.html",
+     "quote": "Administer immediately before induction of anesthesia, or postoperatively"
     }
    ]
   },
   {
    "row": 33,
-   "ref": "drug-pancuronium",
-   "part": "spec.form",
-   "text": "Given as the bromide salt. The positive ion is drawn.",
-   "reads": "Given as the bromide salt. The positive ion is drawn.",
+   "ref": "drug-ondansetron",
+   "part": "spec.family",
+   "text": "Serotonin receptor blocker",
+   "reads": "Serotonin receptor blocker",
    "sources": [
     {
-     "key": "labPan",
-     "address": "https://www.drugs.com/pro/pancuronium.html",
-     "quote": "Generic name: pancuronium bromide"
+     "key": "labOnd",
+     "address": "https://www.drugs.com/pro/ondansetron-injection.html",
+     "quote": "Ondansetron is a selective 5-HT 3 receptor antagonist."
     }
    ]
   },
   {
    "row": 34,
-   "ref": "drug-cyclopropane",
-   "part": "spec.firstPatient",
-   "text": "August 19, 1930, according to Gavrus",
-   "reads": "August 19, 1930, according to Gavrus",
+   "ref": "drug-sugammadex",
+   "part": "spec.route",
+   "text": "Intravenous",
+   "reads": "Intravenous",
    "sources": [
     {
-     "key": "gavrusCyclo",
-     "address": "https://erudit.org/fr/revue/scientia/2010/v33/n1/1000843ar.pdf",
-     "quote": "he anaesthetized his first patient on August 19, 1930"
+     "key": "labSug",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022225Orig1s012lbl.pdf",
+     "quote": "(sugammadex) Injection, for intravenous use"
     }
    ]
   },
   {
    "row": 35,
-   "ref": "drug-ether",
+   "ref": "drug-fentanyl",
    "part": "body",
-   "text": "By then [[person-morton|William Morton]] had demonstrated ether at Massachusetts General Hospital.",
-   "reads": "By then William Morton had demonstrated ether at Massachusetts General Hospital.",
+   "text": "Janssen’s company later made two relatives, [[drug-sufentanil|sufentanil]] in 1974 and [[drug-alfentanil|alfentanil]] in 1976.",
+   "reads": "Janssen’s company later made two relatives, sufentanil in 1974 and alfentanil in 1976.",
    "sources": [
     {
-     "key": "changEther",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608178",
-     "quote": "On October 16, 1846, Morton publicly administered inhaled ether to a patient at Massachusetts General Hospital"
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1974 Sufentanil synthesized Janssen Pharmaceutica"
     },
     {
      "key": "asa",
      "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "First successful public demonstration of anaesthesia with diethyl ether ... William Thomas Green Morton"
+     "quote": "1976 Alfentanil synthesized Janssen Pharmaceutica"
     }
    ]
   },
   {
    "row": 36,
-   "ref": "drug-remimazolam",
-   "part": "spec.aka",
-   "text": "Byfavo, CNS 7056",
-   "reads": "Byfavo, CNS 7056",
+   "ref": "person-bier",
+   "part": "disagree",
+   "text": "Bier answered that Corning had done the groundwork without seeing what it was worth.",
+   "reads": "Bier answered that Corning had done the groundwork without seeing what it was worth.",
    "sources": [
     {
-     "key": "dcBya",
-     "address": "https://www.drugs.com/newdrugs/fda-approves-byfavo-remimazolam-induction-maintenance-procedural-sedation-5288.html",
-     "quote": "the US Food and Drug Administration (FDA) has approved Byfavo"
+     "key": "oehmeBier",
+     "address": "https://www.aerzteblatt.de/archiv/13611",
+     "quote": "Das letztere ist Corning passiert, der zweifellos die Vorarbeiten für die Rückenmarksanästhesie ausgeführt hat"
     },
     {
-     "key": "remi",
-     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
-     "quote": "Alternative names for remimazolam include, GW502056, CNS 7056"
+     "key": "oehmeBier",
+     "address": "https://www.aerzteblatt.de/archiv/13611",
+     "quote": "aber man hat ihre Tragweite nicht begriffen"
     }
    ]
   },
   {
    "row": 37,
-   "ref": "drug-midazolam",
-   "part": "dose",
-   "text": "Before surgery, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
-   "reads": "Before surgery, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
+   "ref": "drug-halothane",
+   "part": "spec.left",
+   "text": "Liver damage in some patients",
+   "reads": "Liver damage in some patients",
    "sources": [
     {
-     "key": "labMid",
-     "address": "https://www.medsafe.govt.nz/PROFS/Datasheet/m/MidazolaminjPfizer.pdf",
-     "quote": "0.07 to 0.08 mg/kg intramuscular (approximately 5 mg intramuscular)"
+     "key": "who23",
+     "address": "https://list.essentialmeds.org/recommendations/1323/print?format=pdf",
+     "quote": "Halothane has also been associated with hepatotoxicity that in some cases can lead to liver failure"
     }
    ]
   },
   {
    "row": 38,
-   "ref": "drug-morphine",
-   "part": "spec.maker",
-   "text": "Hospira (injection)",
-   "reads": "Hospira (injection)",
+   "ref": "event-1979-albright",
+   "part": "text",
+   "text": "George Albright warns that [[case-albright|bupivacaine can stop the heart]].",
+   "reads": "George Albright warns that bupivacaine can stop the heart.",
    "sources": [
     {
-     "key": "labMor",
-     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/202515s037lbl.pdf",
-     "quote": "Distributed by Hospira, Inc., Lake Forest, IL 60045 USA"
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "In 1979, Stanford Assistant Professor George A. Albright, MD (1931-2020), submitted a manuscript to Anesthesiology"
+    },
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "administration of highly lipid soluble local anesthetics resulted in almost immediate cardiovascular collapse"
     }
    ]
   },
   {
    "row": 39,
-   "ref": "drug-sevoflurane",
-   "part": "one",
-   "text": "Sevoflurane is mild enough to the airway for children to breathe it to sleep.",
-   "reads": "Sevoflurane is mild enough to the airway for children to breathe it to sleep.",
+   "ref": "drug-lorazepam",
+   "part": "spec.family",
+   "text": "Benzodiazepine",
+   "reads": "Benzodiazepine",
    "sources": [
     {
-     "key": "labSev",
-     "address": "https://www.rxabbvie.com/pdf/ultanepi.pdf",
-     "quote": "Sevoflurane has a nonpungent odor and is suitable for mask induction in pediatric patients."
+     "key": "patLoraz",
+     "address": "https://patents.google.com/patent/US3296249A/en",
+     "quote": "benzodiazepin"
     }
    ]
   },
   {
    "row": 40,
-   "ref": "drug-propofol",
-   "part": "body",
-   "text": "The final version is an emulsion of soybean oil, with purified fats from egg.",
-   "reads": "The final version is an emulsion of soybean oil, with purified fats from egg.",
+   "ref": "case-jackson",
+   "part": "happened",
+   "text": "Jackson died on June 25, 2009.",
+   "reads": "Jackson died on June 25, 2009.",
    "sources": [
     {
-     "key": "labPro",
-     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2022/019627s069lbl.pdf",
-     "quote": "100 mg of soybean oil (100 mg/mL)"
-    },
-    {
-     "key": "labPro",
-     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2022/019627s069lbl.pdf",
-     "quote": "12 mg of purified egg phospholipids (12 mg/mL)"
+     "key": "levyMJ",
+     "address": "https://www.hilarispublisher.com/open-access/the-michael-jackson-autopsy-insights-provided-by-a-forensic-anesthesiologist-2157-7145.1000138.pdf",
+     "quote": "Michael Jackson was pronounced dead on June 25, 2009 at 2:26 pm in the afternoon at UCLA Medical Center"
     }
    ]
   }

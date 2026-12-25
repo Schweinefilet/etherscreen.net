@@ -14,7 +14,7 @@
   {"part":"spec.made","text":"J. B. Stenlake and colleagues","type":"claim","source":"stenlake83","quote":"Atracurium: conception and inception. Stenlake JB, Waigh RD, Urwin J, Dewar GH, Coker GG.","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Tracrium","type":"claim","source":"obTracrium","quote":"NDA 018831","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: a report in February 1981","type":"claim","source":"payne","quote":"A preliminary assessment of atracurium, a new competitive neuromuscular blocking agent","checked":"2026-12-25"},
-  {"part":"spec.maker","text":"Hospira (2021 label)","type":"claim","source":"labAtr","quote":"Lake Forest, IL 60045 USA","checked":"2026-12-25"},
+  {"part":"spec.maker","text":"Gland Pharma, for Hospira (2021 label)","type":"claim","source":"labAtr","quote":"Gland Pharma Limited;","checked":"2026-12-25","also":[{"source":"labAtr","quote":"Hospira, Inc.","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injection: 10 mg/mL (besylate).","checked":"2026-12-25"},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labAtr","quote":"Atracurium besylate should be administered intravenously.","checked":"2026-12-25"},
   {"part":"spec.formula","text":"C53H72N2O12+2","type":"claim","source":"pc47319","quote":"MolecularFormula: C53H72N2O12+2","checked":"2026-12-25"},

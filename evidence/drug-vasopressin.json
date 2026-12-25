@@ -14,7 +14,7 @@
   {"part":"spec.family","text":"Peptide hormone","type":"claim","source":"labVaso","quote":"Vasopressin is a polypeptide hormone.","checked":"2026-12-25"},
   {"part":"spec.made","text":"Synthesized by Vincent du Vigneaud, 1950s","type":"claim","source":"vasoRev","quote":"In the early 1950s, Vincent du Vigneaud characterized the structure of AVP and eventually synthesized it","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, 2014","type":"claim","source":"labVaso","quote":"Initial U.S. Approval: 2014","checked":"2026-12-25"},
-  {"part":"spec.maker","text":"Par (Vasostrict)","type":"claim","source":"labVaso","quote":"Packager: Par Health USA, LLC","checked":"2026-12-25"},
+  {"part":"spec.maker","text":"Par, as packager of Vasostrict","type":"claim","source":"labVaso","quote":"Packager: Par Health USA, LLC","checked":"2026-12-25"},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labVaso","quote":"for intravenous use","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Antidiuretic hormone, Vasostrict","type":"claim","source":"vasoRev","quote":"Arginine vasopressin (AVP), also known as antidiuretic hormone (ADH)","checked":"2026-12-25","also":[{"source":"labVaso","quote":"Vasostrict ® is indicated","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"},

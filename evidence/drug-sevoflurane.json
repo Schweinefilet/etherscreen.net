@@ -18,7 +18,7 @@
   {"part":"spec.family","text":"Organohalogen compound","type":"claim","source":"chirality","quote":"isoflurane, desflurane, sevoflurane, enflurane, methoxyflurane","checked":"2026-12-25"},
   {"part":"spec.made","text":"Early 1970s","type":"claim","source":"sevoRev","quote":"Although sevoflurane was synthesized in the early 1970s","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: six volunteers, reported in February 1981","type":"claim","source":"holaday","quote":"six healthy adult male volunteers","checked":"2026-12-25"},
-  {"part":"spec.maker","text":"AbbVie, under license from Maruishi","type":"claim","source":"labSev","quote":"under license from Maruishi Pharmaceutical Company LTD.","checked":"2026-12-25"},
+  {"part":"spec.maker","text":"AbbVie, under license from Maruishi","type":"claim","source":"labSev","quote":"AbbVie Inc., North Chicago, IL 60064, USA under license from Maruishi Pharmaceutical","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
   {"part":"spec.gwp","text":"195","type":"claim","source":"gwpUba","quote":"HFE-347mmz1 (Sevoflurane) CH2F-O-CH(CF3)2 216 195 195","checked":"2026-12-25"},
   {"part":"spec.formula","text":"C4H3F7O","type":"claim","source":"pc5206","quote":"MolecularFormula: C4H3F7O","checked":"2026-12-25"}

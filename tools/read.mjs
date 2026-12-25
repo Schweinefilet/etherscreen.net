@@ -92,7 +92,7 @@ export async function read(url, fresh = false, look = false) {
     text = [['-layout'], []].map(o => execFileSync('pdftotext', [...o, p, '-'], { maxBuffer: 1e9 }).toString()).join('\n\n').replace(/[ \t]+/g, ' ');
   } else {
     const raw = new TextDecoder(/charset=([\w-]+)/i.exec(type)?.[1] || 'utf-8').decode(bytes);
-    text = from.includes('/rest/pug/') ? Object.entries(JSON.parse(raw).PropertyTable?.Properties?.[0] ?? {}).map(([k, v]) => `${k}: ${v}`).join('\n') : type.includes('text/plain') ? raw : strip(raw);
+    text = from.includes('/rest/pug/') && from.endsWith('/JSON') ? Object.entries(JSON.parse(raw).PropertyTable?.Properties?.[0] ?? {}).map(([k, v]) => `${k}: ${v}`).join('\n') : type.includes('text/plain') ? raw : strip(raw);
     // A PubMed record with no abstract is short, and that is all there is.
     if (r.ok && r.status !== 202 && (look || (text.length < 400 && !/db=pubmed|\/rest\/pug\//.test(from)) || (from.includes('db=pmc') && !/<body[\s>]/.test(raw)))) { text = await show(url); shown = true; }
   }
