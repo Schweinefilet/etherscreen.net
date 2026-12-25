@@ -111,7 +111,7 @@ const PEOPLE = [
 {
   id: 'ibsen', name: 'Bjørn Ibsen', life: '1915 to 2007', born: 1915, country: 'Denmark',
   one: 'Two hundred students and a rubber bag.',
-  body: 'Copenhagen, August 27, 1952. Vivi Ebert, 12, was dying of polio. He had a tube put in her windpipe, squeezed air in by hand, and she lived. About 200 medical students at a time then squeezed bags in shifts for the rest, about 1,500 of them before it was over. Deaths among the sickest fell from 87% to 11% by the following March. Intensive care grew out of that ward.',
+  body: 'Copenhagen, August 27, 1952. [[case-ebert|Vivi Ebert]], 12, was dying of polio. He had a tube put in her windpipe, squeezed air in by hand, and she lived. About 200 medical students at a time then squeezed bags in shifts for the rest, about 1,500 of them before it was over. Deaths among the sickest fell from 87% to 11% by the following March. Intensive care grew out of that ward.',
   sources: ['ibs', 'cph', 'asa']
 },
 {

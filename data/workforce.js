@@ -4,6 +4,7 @@
 //   rate      the same, for every 100,000 people. This is what colors the map.
 //   others    nurses and other people who give anesthesia, for every 100,000. Left out where nobody reported any.
 //   rate2016  the older survey, used only where the new one has no figure
+//   survey    what the 2024 survey says, where a better source contradicts it. The rate is then the better source’s, named in "from"
 // Codes are the three-letter ISO ones, the same as in world.js. Countries that are not here show as "no figure".
 const WORKFORCE = {
   ALB: { doctors: 210, rate: 7.43 }, // Albania
@@ -67,7 +68,7 @@ const WORKFORCE = {
   IRQ: { doctors: 800, rate: 1.9 }, // Iraq
   ISR: { doctors: 550, rate: 5.79 }, // Israel
   ITA: { doctors: 15000, rate: 25.34 }, // Italy
-  JPN: { doctors: 4576, rate: 3.67, others: 0.02 }, // Japan
+  JPN: { doctors: 10350, rate: 8, others: 0.02, survey: 3.67, from: 'the health ministry’s 2022 count' }, // Japan
   JOR: { doctors: 474, rate: 4.6 }, // Jordan
   KAZ: { doctors: 2570, rate: 13.4 }, // Kazakhstan
   KEN: { doctors: 208, rate: 0.37 }, // Kenya
@@ -141,7 +142,7 @@ const WORKFORCE = {
   CHE: { doctors: 2695, rate: 30.81, others: 21.72 }, // Switzerland
   SYR: { doctors: 450, rate: 2.32 }, // Syria
   TWN: { others: 16.97 }, // Taiwan
-  TZA: { doctors: 1570, rate: 2.48, others: 2.37 }, // Tanzania
+  TZA: { doctors: 85, rate: 0.14, others: 2.37, survey: 2.48, from: 'the medical register in June 2022' }, // Tanzania
   THA: { doctors: 1167, rate: 1.66, others: 7.13 }, // Thailand
   TLS: { doctors: 12, rate: 0.88, others: 1.39 }, // Timor-Leste
   TGO: { doctors: 10, rate: 0.12, others: 1.73 }, // Togo

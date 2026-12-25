@@ -1,6 +1,20 @@
 // The timeline. "on" is a year, a year and month, or a full date. Full dates feed the "Today in anesthesia history" box.
-// "kind" is one of: Drug, First, Idea, Safety, Kit, Death, Failure, Withdrawn.
+// "kind" is one of: Drug, First, Idea, Safety, Kit, Death, Failure, Withdrawn, Case.
 const EVENTS = [
+  // Case files
+  { on: '1938', kind: 'Case', text: 'Cyclopropane explodes at the Lahey Clinic: [[case-explosion|the exploding anesthetic]].', sources: ['woodbridge'] },
+  { on: '1941-12-07', kind: 'Case', text: 'Pearl Harbor, and the start of [[case-pearl-harbor|the thiopental story]].', sources: ['crowhurst'] },
+  { on: '1947-10-13', kind: 'Case', text: 'Two spinals in Chesterfield: [[case-woolley-roe|Woolley and Roe]].', sources: ['rcoaGraham', 'roeWiki'] },
+  { on: '1973-05', kind: 'Case', text: 'Sudbury General opens a wing where [[case-sudbury|the oxygen outlet gives nitrous oxide]].', sources: ['cbcSudbury', 'starSudbury'] },
+  { on: '1979-10', kind: 'Case', text: 'George Albright warns that [[case-albright|bupivacaine can stop the heart]].', sources: ['shannon'] },
+  { on: '2002-10-26', kind: 'Case', text: 'Russian forces pump opioids into [[case-moscow|a Moscow theater]].', sources: ['riches'] },
+  { on: '2005-03-29', kind: 'Case', text: '[[case-bromiley|Elaine Bromiley]] goes in for a routine operation.', sources: ['harmer'] },
+  { on: '2008-01-02', kind: 'Case', text: 'Nevada calls the CDC about [[case-las-vegas|a hepatitis C cluster]].', sources: ['mmwrVegas'] },
+  { on: '2009-06-25', kind: 'Case', text: '[[case-jackson|Michael Jackson]] dies of propofol.', sources: ['wikiJackson'] },
+  { on: '2017-12-27', kind: 'Case', text: '[[case-murphey|Charlene Murphey]] dies after the wrong drug.', sources: ['kffTrial'] },
+  { on: '2018-07-02', kind: 'Case', text: 'Twelve boys and their coach are found alive in [[case-tham-luang|the cave at Tham Luang]].', sources: ['globalHarris'] },
+  { on: '2020-08-18', kind: 'Case', text: '[[case-logsdail|Glenda Logsdail]] goes in to have her appendix out.', sources: ['pfdLogsdail'] },
+  // Everything else
   { on: '1540', kind: 'Drug', text: 'Valerius Cordus synthesizes [[drug-ether|diethyl ether]].', sources: ['wlm'] },
   { on: '1800-07', kind: 'Idea', text: 'Humphry Davy suggests [[drug-nitrous|nitrous oxide]] could relieve surgical pain. Nobody follows up.', sources: ['wlm'] },
   { on: '1804-10-13', kind: 'First', text: '[[person-hanaoka|Hanaoka Seishu]] removes a breast tumor under [[drug-tsusensan|tsusensan]].', sources: ['izuo'] },
@@ -13,7 +27,7 @@ const EVENTS = [
   { on: '1846-12-21', kind: 'First', text: 'William Scott in Scotland and Robert Liston in London amputate limbs under ether, two months after Boston.', sources: ['wlm'] },
   { on: '1847-07-10', kind: 'Death', text: 'First reported ether death: Alexis Montigny, in Auxerre, France.', sources: ['asa'] },
   { on: '1847-11-04', kind: 'Drug', text: '[[person-simpson|James Young Simpson]] and his dinner guests try [[drug-chloroform|chloroform]].', sources: ['asa'] },
-  { on: '1848-01-28', kind: 'Death', text: 'Hannah Greener dies under [[drug-chloroform|chloroform]].', sources: ['asa'] },
+  { on: '1848-01-28', kind: 'Death', text: '[[case-greener|Hannah Greener]] dies under [[drug-chloroform|chloroform]].', sources: ['asa'] },
   { on: '1853-04-07', kind: 'First', text: '[[person-snow|John Snow]] gives chloroform to Queen Victoria.', sources: ['lSnow', 'wlm'] },
   { on: '1884-09-15', kind: 'Drug', text: '[[person-koller|Carl Koller’s]] paper on [[drug-cocaine|cocaine]] and the eye is read out in Heidelberg.', sources: ['bdj', 'lKoller'] },
   { on: '1894', kind: 'Safety', text: 'Codman and Cushing develop the first anesthesia record.', sources: ['wlm'] },
@@ -33,11 +47,11 @@ const EVENTS = [
   { on: '1943', kind: 'Kit', text: 'The [[kit-blade|Macintosh blade]].', sources: ['wlmMac'] },
   { on: '1946-01-10', kind: 'First', text: '[[person-smith|Scott Smith]] is paralyzed awake, on purpose.', sources: ['cur', 'smith'] },
   { on: '1951-01', kind: 'First', text: 'Stuart Cullen anesthetizes a patient with [[drug-xenon|xenon]] in Iowa.', sources: ['iowaXe'] },
-  { on: '1952-08-27', kind: 'First', text: '[[person-ibsen|Bjørn Ibsen]] ventilates Vivi Ebert by hand in Copenhagen.', sources: ['ibs'] },
+  { on: '1952-08-27', kind: 'First', text: '[[person-ibsen|Bjørn Ibsen]] ventilates [[case-ebert|Vivi Ebert]] by hand in Copenhagen.', sources: ['ibs'] },
   { on: '1953', kind: 'Safety', text: '[[person-apgar|Virginia Apgar]] publishes the score.', sources: ['wlm', 'apg'] },
   { on: '1954', kind: 'Safety', text: 'Beecher and Todd count the dead: [[mortality|1 in 1,560]].', sources: ['bt'] },
   { on: '1956', kind: 'Drug', text: 'Michael Johnstone introduces [[drug-halothane|halothane]].', sources: ['wlm'] },
-  { on: '1960', kind: 'Safety', text: 'Michael Denborough describes [[slang|malignant hyperthermia]], after a student tells him that ten relatives died under anesthesia.', sources: ['lDen'] },
+  { on: '1960', kind: 'Safety', text: 'Michael Denborough describes [[slang|malignant hyperthermia]], after [[case-melbourne|a student]] tells him that ten relatives died under anesthesia.', sources: ['lDen'] },
   { on: '1963', kind: 'Idea', text: '[[person-eger|Edmond Eger]] describes [[slang|MAC]].', sources: ['wlm'] },
   { on: '1964-08-03', kind: 'Drug', text: 'First human dose of [[drug-ketamine|ketamine]].', sources: ['ket'] },
   { on: '1974', kind: 'Kit', text: '[[person-aoyagi|Takuo Aoyagi]] publishes the principle of the [[kit-oximeter|pulse oximeter]], in Japanese.', sources: ['aoyagi'] },

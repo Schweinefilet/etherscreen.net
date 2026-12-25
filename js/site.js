@@ -1,14 +1,16 @@
 // Draws every page from the files in data/. No libraries, no build step.
-// Pages live at #name (see PAGES) and entries at #drug-id, #person-id and #kit-id.
+// Pages live at #name (see PAGES) and entries at #drug-id, #person-id, #kit-id and #case-id.
 {
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
 const MONTHS = 'January February March April May June July August September October November December'.split(' ');
-const KINDS = { drug: DRUGS, person: PEOPLE, kit: KIT };
+const KINDS = { drug: DRUGS, person: PEOPLE, kit: KIT, case: CASES };
+CASES.forEach(c => { c.body = [c.happened, c.why, c.changed].join(' '); });
 
 DRUGS.sort((a, b) => a.year - b.year);
 PEOPLE.sort((a, b) => a.born - b.born);
 KIT.sort((a, b) => a.year - b.year);
+CASES.sort((a, b) => a.year - b.year);
 EVENTS.sort((a, b) => a.on < b.on ? -1 : a.on > b.on ? 1 : 0);
 TERMS.sort((a, b) => sortName(a.name).localeCompare(sortName(b.name)));
 function sortName(n) { return n.replace(/^The /, '').toLowerCase(); }
@@ -56,12 +58,13 @@ const count = s => DRUGS.filter(d => d.status === s).length;
 const order = ['gone', 'lim', 'use'];
 const PAGES = {
   home: ['', () => {
-    const d = daily(DRUGS), p = daily(PEOPLE), t = daily(TERMS);
+    const d = daily(DRUGS), p = daily(PEOPLE), t = daily(TERMS), c = daily(CASES);
     return `<h1 class="unseen" tabindex="-1">etherscreen.net</h1><div class="cols"><div>
 ${box('Anesthesia news', NEWS.map(n => `<p><a href="${n.url}">${n.title}</a><br>${link(n.text)} <span class="mute">${n.from}, ${n.date}</span></p>`).join(''), 'news')}
 <div class="two">${box('Formulary status', `<div class="fleet"><div class="stack-b" aria-hidden="true">${order.map(s => `<i class="${STATUS[s][2]}" style="flex:${count(s)}"></i>`).join('')}</div><div><div class="key">${order.map(s => `<span>${STATUS[s][0]}</span><b>${count(s)}</b><i class="${STATUS[s][2]}"></i>`).join('')}</div><p class="mute">${DRUGS.length} drugs in the database, ${DRUGS[0].year} to ${DRUGS[DRUGS.length - 1].year}.</p></div></div><p class="more">See <a href="#graveyard">the graveyard</a></p>`)}
 ${box('Today in anesthesia history', today() + '<p class="more"><a href="#timeline">Full timeline</a></p>')}</div>
 ${box('Drug of the day', `${syringe(d.cls, d.name, CLASSES[d.cls][0], d.year)}<p><b>${d.one}</b></p><p>${link(d.body)}</p><p class="more"><a href="#drug-${d.id}">Open the entry</a></p>`)}
+${box('From the case files', `<p><a href="#case-${c.id}"><b>${c.name}</b></a> <span class="mute">${c.where}, ${c.year}</span></p><p>${link(c.happened)}</p><p class="more">All <a href="#cases">${CASES.length} cases</a></p>`)}
 ${box('Newest drugs', `<ul class="d">${[...DRUGS].reverse().slice(0, 6).map(x => `<li><a href="#drug-${x.id}">${x.name}</a><span>${x.year}</span></li>`).join('')}</ul>`)}
 </div><div>
 ${box('Hall of fame', `<p><a href="#person-${p.id}"><b>${p.name}</b></a> <span class="mute">${p.country}</span></p><p>${link(p.body)}</p><p class="more">More <a href="#people">profiles</a></p>`)}
@@ -82,12 +85,14 @@ ${box('Entries wanted', `<ul class="d">${WANTED.map(x => `<li><span>${x[0]}</spa
 
   kit: ['Kit', () => page('Kit', '<p>A short list, on purpose. These changed the job.</p>' + table(['What', 'Year', 'Who', 'Why'], KIT.map(k => row([['What', `<a href="#kit-${k.id}">${k.name}</a>`], ['Year', k.year], ['Who', k.who], ['Why', k.one]])).join('')))],
 
+  cases: ['Case files', () => page('Case files', '<p>What went wrong, or very nearly did, and what the job looks like because of it. Each file says what happened, why, and what changed.</p>' + table(['Year', 'Case', 'Where', 'In a line'], CASES.map(c => row([['Year', c.year], ['Case', `<a href="#case-${c.id}"><b>${c.name}</b></a>`], ['Where', c.where], ['In a line', c.one]])).join('')))],
+
   timeline: ['Timeline', () => page('Timeline', `<div class="f"><select id="fe" aria-label="Kind"><option value="">Everything</option>${options([...new Set(EVENTS.map(e => e.kind))].sort().map(k => [k, k]))}</select></div><table class="stack"><thead><tr><th scope="col">Date</th><th scope="col">Kind</th><th scope="col">What happened</th></tr></thead><tbody id="te"></tbody></table>`)],
 
   slang: ['Terms and slang', () => page('Terms and slang', `<div class="body">${TERMS.map(t => `<p><b>${t.name}</b><br>${link(t.text)} ${footnotes(t.sources)}</p>`).join('')}</div>`)],
 
   access: ['Access', () => page('Access', `${accessMap.html()}
-<div class="cols access"><div class="body"><p><span class="big">5 billion</span>people could not get safe, affordable surgery and anesthesia when they needed it. That was the Lancet Commission’s count in 2015. It put the shortfall at 143 million operations a year.</p><p>Drugs are the easy half. Someone has to give them. The 2024 workforce survey covered 172 of the 193 countries in the United Nations and found 8.8 anesthesia providers of every kind for each 100,000 people. Physicians make up 6.6 of that. In much of the world, nurses and others do most of the work.</p><p>Physician numbers have grown in most countries since 2016. They have not in the African region or in the poorest countries.</p><p class="mute">Each country counted its own, and not all counted the same way. Japan dropped from 9.64 to 3.67 between surveys, which is more likely a change in the counting than in the doctors.</p></div><div>${box('A few to compare', bars(compare(FIGURES.compare), 40))}</div></div>${accessMap.table()}`) + box('Sources', sourceList(FIGURES.accessSources))],
+<div class="cols access"><div class="body"><p><span class="big">5 billion</span>people could not get safe, affordable surgery and anesthesia when they needed it. That was the Lancet Commission’s count in 2015. It put the shortfall at 143 million operations a year.</p><p>Drugs are the easy half. Someone has to give them. The 2024 workforce survey covered 172 of the 193 countries in the United Nations and found 8.8 anesthesia providers of every kind for each 100,000 people. Physicians make up 6.6 of that. In much of the world, nurses and others do most of the work.</p><p>Physician numbers have grown in most countries since 2016. They have not in the African region or in the poorest countries.</p><p class="mute">Each country counted its own, and not all counted the same way. Two of the survey’s figures look wrong, so the map uses a better source for them. Japan’s own health ministry counted 10,350 anesthesiologists in 2022, which is about 8 per 100,000. The survey says 3.67. Tanzania’s medical register had 85 in June 2022, about 0.14 per 100,000. The survey says 2.48. We have not checked the other countries this way.</p></div><div>${box('A few to compare', bars(compare(FIGURES.compare), 40))}</div></div>${accessMap.table()}`) + box('Sources', sourceList(FIGURES.accessSources))],
 
   mortality: ['Death rates', () => page('Death rates', `<div class="body"><p><span class="big">1 in 1,560</span>That was the anesthesia death rate Beecher and Todd found across ten American hospitals from 1948 to 1952. They pointed out that in 1952 it was killing more than twice as many Americans as polio.</p></div>${bars(FIGURES.deaths.rows, 641)}<div class="body"><p>Those are deaths per million anesthetics. The last two bars come from one review in The Lancet, so they are the fairest comparison here: about ten times safer in fifty years. The same review found the risk two to three times higher in developing countries.</p><p>American death certificates from 1999 to 2005 give a lower number, 8.2 per million surgical discharges. That is a different kind of count, and death certificates miss cases, so it does not get a bar. The drop is real. Its exact size is arguable, because every study counted differently.</p></div>`) + box('Sources', sourceList(FIGURES.deaths.sources))],
 
@@ -101,11 +106,13 @@ const entry = (kind, x) => {
   const facts = {
     drug: () => [['Class', classTag(x.cls)], ['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], ['Who', x.who], ['Status', statusTag(x.status)]],
     person: () => [['Life', x.life], ['Country', x.country]],
-    kit: () => [['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], ['Who', x.who]]
+    kit: () => [['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], ['Who', x.who]],
+    case: () => [['Year', x.year], ['Where', x.where]]
   }[kind]();
+  const text = kind !== 'case' ? `<p>${link(x.body)}</p>` : [['What happened', x.happened], ['Why', x.why], ['What changed', x.changed]].map(s => `<h2>${s[0]}</h2><p>${link(s[1])}</p>`).join('');
   const others = kind === 'drug' ? DRUGS.filter(d => d.cls === x.cls && d !== x) : [];
   const dates = EVENTS.filter(e => e.text.includes(`[[${me}|`));
-  return `<div class="cols"><div>${page(x.name, `<div class="body"><p><b>${x.one}</b></p><p>${link(x.body)}</p></div><div class="pn"><span>${prev ? `<a href="#${kind}-${prev.id}">Previous: ${prev.name}</a>` : ''}</span><span style="text-align:right">${next ? `<a href="#${kind}-${next.id}">Next: ${next.name}</a>` : ''}</span></div>`)}
+  return `<div class="cols"><div>${page(x.name, `<div class="body"><p><b>${x.one}</b></p>${text}</div><div class="pn"><span>${prev ? `<a href="#${kind}-${prev.id}">Previous: ${prev.name}</a>` : ''}</span><span style="text-align:right">${next ? `<a href="#${kind}-${next.id}">Next: ${next.name}</a>` : ''}</span></div>`)}
 ${x.disagree ? box('Where the sources disagree', `<p>${x.disagree}</p>`) : ''}${box('Sources', sourceList(x.sources))}</div><div>
 ${kind === 'drug' ? syringe(x.cls, x.name, 'Date', 'Initials') : ''}${box('Data', `<dl>${facts.map(f => `<dt>${f[0]}</dt><dd>${f[1]}</dd>`).join('')}</dl>`)}
 ${dates.length ? box('On the timeline', dates.map(e => `<p><b>${when(e)}</b><br>${plain(e.text)}</p>`).join('')) : ''}
@@ -137,6 +144,7 @@ const find = () => {
     ...DRUGS.map(d => ['drug-' + d.id, d.name, d.one, [d.name, d.id, d.who, d.year, CLASSES[d.cls][0], plain(d.body)]]),
     ...PEOPLE.map(p => ['person-' + p.id, p.name, p.one, [p.name, p.country, p.life, plain(p.body)]]),
     ...KIT.map(k => ['kit-' + k.id, k.name, k.one, [k.name, k.who, k.year, plain(k.body)]]),
+    ...CASES.map(c => ['case-' + c.id, c.name, c.one, [c.name, c.where, c.year, plain(c.body)]]),
     ...TERMS.map(t => ['slang', t.name, plain(t.text), [t.name, plain(t.text)]]),
     ...accessMap.places.filter(p => accessMap.value(p) !== undefined).map(p => ['access-' + p.code.toLowerCase(), p.name + ' on the map', accessMap.details(p), [p.name]]),
     ...EVENTS.map(e => ['timeline', when(e), plain(e.text), [when(e), plain(e.text)]])
@@ -151,7 +159,7 @@ function show() {
   const asked = location.hash.slice(1) || 'home';
   const country = asked.match(/^access-([a-z]{3})$/);
   const hash = country ? 'access' : asked;
-  const m = hash.match(/^(drug|person|kit)-(.+)$/);
+  const m = hash.match(/^(drug|person|kit|case)-(.+)$/);
   const x = m && KINDS[m[1]].find(e => e.id === m[2]);
   const p = Object.hasOwn(PAGES, hash) && PAGES[hash];
   $('#v').innerHTML = x ? entry(m[1], x) : p ? p[1]() : page('No such page', '<p>Nothing lives at that address. Try the <a href="#drugs">drug database</a>, the <a href="#people">people</a> or the search box.</p>');
@@ -187,6 +195,6 @@ $('#q').oninput = find;
 addEventListener('hashchange', () => { show(); scrollTo(0, 0); const h = $('#v h1'); if (h) h.focus({ preventScroll: true }); });
 
 $('#date').textContent = `${MONTHS[now.getMonth()]} ${now.getDate()}, ${now.getFullYear()}`;
-$('#tally').textContent = `${DRUGS.length} drugs | ${PEOPLE.length} profiles | ${EVENTS.length} events`;
+$('#tally').textContent = `${DRUGS.length} drugs | ${PEOPLE.length} profiles | ${CASES.length} cases`;
 show();
 }

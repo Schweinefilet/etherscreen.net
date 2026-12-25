@@ -65,6 +65,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:t
 .f select{height:44px;font:16px Arial,sans-serif;background:var(--panel);color:var(--ink);border:1px solid var(--mute);padding:0 8px;max-width:100%}
 .big{font:800 40px/1 Archivo,Arial Black,sans-serif;display:block}
 .body p{font-size:16px;line-height:1.55;max-width:68ch}
+.body h2{font-size:16px;margin:18px 0 -8px}
 .row{display:grid;grid-template-columns:minmax(90px,150px) 1fr 58px;gap:8px;align-items:center;margin:6px 0}
 .row div{background:var(--tint);height:18px}
 .row div i{display:block;height:100%;background:#0f6e8c}

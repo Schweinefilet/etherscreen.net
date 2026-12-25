@@ -1,6 +1,6 @@
 # etherscreen.net
 
-A history and reference site about anesthesiology. Drugs, people, a short list of kit, a timeline, terms and slang, access, and death rates. Every entry lists its sources.
+A history and reference site about anesthesiology. Drugs, people, a short list of kit, case files, a timeline, terms and slang, access, and death rates. Every entry lists its sources.
 
 It is a plain static site. There is no build step and nothing to install. Open `index.html` in a browser, or put the folder on any static host. It is not deployed anywhere yet.
 
@@ -8,7 +8,7 @@ It is a plain static site. There is no build step and nothing to install. Open `
 
 - `index.html` is the shell: banner, menu, footer.
 - `data/` holds everything a reader reads. This is the part you edit.
-  - `drugs.js`, `people.js`, `kit.js`, `events.js`, `terms.js`, `news.js`
+  - `drugs.js`, `people.js`, `kit.js`, `cases.js`, `events.js`, `terms.js`, `news.js`
   - `figures.js` holds the numbers in the charts
   - `workforce.js` holds the numbers behind the world map, one line per country
   - `world.js` holds the country outlines. It is made by `tools/make-map.mjs` and nobody edits it by hand
@@ -23,7 +23,7 @@ It is a plain static site. There is no build step and nothing to install. Open `
 
 1. Add any new source to `data/sources.js`.
 2. Copy an existing entry in the right file and change it. The comment at the top of each file explains the fields.
-3. Link to other entries inside the text like this: `[[drug-ether|ether]]`, `[[person-snow|John Snow]]`, `[[kit-screen|the screen]]`, `[[slang|MAC]]`.
+3. Link to other entries inside the text like this: `[[drug-ether|ether]]`, `[[person-snow|John Snow]]`, `[[kit-screen|the screen]]`, `[[case-ebert|Vivi Ebert]]`, `[[slang|MAC]]`.
 4. Run `node check.mjs`.
 
 ## House rules

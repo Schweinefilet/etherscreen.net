@@ -13,7 +13,7 @@ const accessMap = (() => {
 
   const details = p => {
     if (value(p) === undefined) return p.others === undefined ? 'The survey has no figure.' : `The survey has no figure for doctors. Nurses and others: ${p.others} per 100,000.`;
-    const people = p.rate === undefined ? `${p.rate2016} doctors per 100,000 people, from the 2016 survey.` : `${p.rate} doctors per 100,000 people. That is ${say(p.doctors)} ${p.doctors === 1 ? 'doctor' : 'doctors'} for the whole country.`;
+    const people = p.rate === undefined ? `${p.rate2016} doctors per 100,000 people, from the 2016 survey.` : `${p.rate} doctors per 100,000 people. That is ${say(p.doctors)} ${p.doctors === 1 ? 'doctor' : 'doctors'} for the whole country${p.survey === undefined ? '' : `, by ${p.from}. The 2024 survey says ${p.survey}, which looks wrong`}.`;
     return people + (p.others === undefined ? '' : ` Nurses and others add ${p.others}.`);
   };
 
@@ -27,7 +27,7 @@ const accessMap = (() => {
 <p class="map-out" id="mp" role="status">Point at a country, or tap one.</p>
 </div>`;
 
-  const table = () => `<details class="map-table"><summary>Every country in a table</summary><table><thead><tr><th scope="col">Country</th><th scope="col">Doctors per 100,000</th><th scope="col">Nurses and others per 100,000</th></tr></thead><tbody>${places.filter(p => value(p) !== undefined || p.others !== undefined).map(p => `<tr><td>${p.name}</td><td>${value(p) === undefined ? 'No figure' : value(p) + (p.rate === undefined ? ' (2016)' : '')}</td><td>${p.others ?? 'Not reported'}</td></tr>`).join('')}</tbody></table></details>`;
+  const table = () => `<details class="map-table"><summary>Every country in a table</summary><table><thead><tr><th scope="col">Country</th><th scope="col">Doctors per 100,000</th><th scope="col">Nurses and others per 100,000</th></tr></thead><tbody>${places.filter(p => value(p) !== undefined || p.others !== undefined).map(p => `<tr><td>${p.name}</td><td>${value(p) === undefined ? 'No figure' : value(p) + (p.rate === undefined ? ' (2016)' : p.survey === undefined ? '' : ` (survey: ${p.survey})`)}</td><td>${p.others ?? 'Not reported'}</td></tr>`).join('')}</tbody></table></details>`;
 
   const start = first => {
     const $ = id => document.getElementById(id);

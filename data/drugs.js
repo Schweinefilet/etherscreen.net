@@ -57,7 +57,7 @@ const DRUGS = [
 {
   id: 'chloroform', name: 'Chloroform', cls: 'vol', year: 1847, yearIs: 'first patient', who: 'James Young Simpson', status: 'gone',
   one: 'Royal approval, and a body count.',
-  body: '[[person-simpson|Simpson]] tried it on himself and his dinner guests on November 4, 1847, and was using it on patients within days. Hannah Greener died under it on January 28, 1848, less than three months later. [[person-snow|John Snow]] gave it to Queen Victoria anyway, twice. The cause of the deaths took decades to pin down. A. Goodman Levy showed in animals that chloroform could throw the heart into fibrillation.',
+  body: '[[person-simpson|Simpson]] tried it on himself and his dinner guests on November 4, 1847, and was using it on patients within days. [[case-greener|Hannah Greener]] died under it on January 28, 1848, less than three months later. [[person-snow|John Snow]] gave it to Queen Victoria anyway, twice. The cause of the deaths took decades to pin down. A. Goodman Levy showed in animals that chloroform could throw the heart into fibrillation.',
   sources: ['asa', 'embSimpson', 'lSnow', 'wlmLevy']
 },
 {
