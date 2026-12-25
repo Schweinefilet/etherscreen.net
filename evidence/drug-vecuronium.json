@@ -16,6 +16,6 @@
   {"part":"spec.made","text":"David Savage, 1973","type":"claim","source":"mirakhur","quote":"Vecuronium was synthesised in 1973","checked":"2026-12-25","unmatched":true},
   {"part":"spec.approvals","text":"United States, April 30, 1984","type":"claim","source":"obNorcuron","quote":"Apr 30, 1984","checked":"2026-12-25","unmatched":true},
   {"part":"spec.maker","text":"Organon (Norcuron)","type":"claim","source":"obNorcuron","quote":"Organon USA Inc","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Powder for injection: 10 mg (bromide) in vial.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative","type":"claim","source":"whoEml","quote":"Powder for injection: 10 mg (bromide) in vial.","checked":"2026-12-25","unmatched":true},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labVec","quote":"Vecuronium bromide for injection is for intravenous use only.","checked":"2026-12-25","unmatched":true}
 ]

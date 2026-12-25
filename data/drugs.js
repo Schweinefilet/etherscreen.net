@@ -42,27 +42,27 @@ const DRUGS = [
   id: "morphine", name: "Morphine", cls: "opi", year: 1805, yearIs: "letter on the discovery", who: "Friedrich Sertürner", status: "use",
   one: "Friedrich Sertürner, a German apprentice pharmacist, isolated morphine from opium.",
   body: "He reported the discovery in letters to a pharmacy journal in 1805 and 1806. The early name, morphium, came from Morpheus, the Greek god of dreams. In 1817 the French chemist Gay-Lussac proposed the name morphine.\n\nThe hypodermic needle and syringe brought morphine into wide use nearly 50 years after its isolation. It became the standard for comparing new opioids for pain after surgery. In 1997 a team from Ferrara reported a trial of morphine and [[drug-fentanyl|fentanyl]] for cesarean sections. The patients had spinal anesthesia with [[drug-bupivacaine|bupivacaine]]. The two opioids gave similar pain relief during surgery, but morphine gave better relief afterward.",
-  works: "Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord.",
+  works: "Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord. [[drug-naloxone|Naloxone]] takes its place on the receptor and undoes it.",
   dose: "For pain in an adult, 0.1 to 0.2 mg/kg by vein every four hours as needed.",
   disagree: "The Australian Society of Anaesthetists dates the isolation to 1804. Hamilton and Baskett give 1805.",
   spec: { family: "Opioid, an alkaloid from opium", made: "Isolated in 1804 or 1805", origin: "Opium", who: "Listed in 2025", route: "Oral, intravenous, epidural, spinal and nasal", aka: "Morphium", firstPatient: "Sertürner tried it on himself and three young volunteers", approvals: "United States, 1941", maker: "Hospira (injection)" },
-  sources: ["asa", "morphineLetters", "morphinePast", "sibilla1997", "labMor", "who25"]
+  sources: ["asa", "morphineLetters", "morphinePast", "sibilla1997", "labMor", "labNal", "who25"]
 },
 {
   id: "ether", name: "Diethyl ether", cls: "vol", year: 1842, yearIs: "Long’s operation on Venable", who: "Crawford Long", status: "lim",
   one: "James Venable had two growths removed under ether in 1842.",
-  body: "[[person-long|Crawford Long]] took the first from Venable’s neck on March 30 in Jefferson, Georgia. Long removed the second on June 6. He waited until 1849 to publish his account.\n\nBy then [[person-morton|William Morton]] had demonstrated ether at Massachusetts General Hospital. On October 16, 1846, John Warren operated on another patient’s neck.\n\nEther remained the standard general anesthetic into the 1960s. Newer drugs such as [[drug-halothane|halothane]] caught fire less readily and caused less vomiting after surgery. A 2025 review still reported some use of ether in poorer countries because it cost so little.",
+  body: "[[person-long|Crawford Long]] took the first from Venable’s neck on March 30 in Jefferson, Georgia. Long removed the second on June 6. He waited until 1849 to publish his account.\n\nBy then [[person-morton|William Morton]] had demonstrated ether at Massachusetts General Hospital. On October 16, 1846, John Warren operated on another patient’s neck.\n\nEther remained the standard general anesthetic into the 1960s. Newer drugs such as [[drug-halothane|halothane]] caught fire less readily and caused less vomiting after surgery. A 2025 review still reported some use of ether in poorer countries because it cost so little. At the Mayo Clinic the nurse [[person-magaw|Alice Magaw]] gave it by dripping it onto an open mask.",
   works: "Ether opens a potassium channel called TREK-1, which quiets nerve cells.",
   dose: "In a study in Malta, most patients were put to sleep with 15% ether.",
   disagree: "Chang and colleagues date the discovery of ether anesthesia to 1846. The Australian Society of Anaesthetists’ timeline lists a dental case as early as January 1842.",
   spec: { family: "Nonhalogenated ether", made: "Valerius Cordus recorded a synthesis in 1540", firstPatient: "Miss Hobbie, dental extraction attributed to January 1842", route: "Inhalation", replacedBy: "Halothane and other inhaled agents", left: "Risk of explosion", aka: "Ethoxyethane, sulfuric ether", bloodGas: "12.1", who: "Listed in 1977, removed in 2005", mac: "1.92%" },
-  sources: ["siLong", "asa", "changEther", "chirality", "chau", "consiglio", "emlEther", "macTable"]
+  sources: ["siLong", "asa", "changEther", "chirality", "mayoMagaw", "chau", "consiglio", "emlEther", "macTable"]
 },
 {
   id: "nitrous", name: "Nitrous oxide", cls: "vol", year: 1844, yearIs: "Wells’s tooth extraction", who: "Horace Wells, John Riggs, Gardner Quincy Colton", status: "use",
   one: "On December 11, 1844, the dentist Horace Wells had a molar pulled under nitrous oxide.",
   body: "The day before, [[person-wells|Wells]] had seen Gardner Quincy Colton give a public demonstration of the gas in Hartford, Connecticut. One of the participants bruised his legs and seemed untroubled. For the extraction, Colton gave the gas and John Riggs pulled the tooth.\n\n[[drug-ether|Ether]] and [[drug-chloroform|chloroform]] soon overshadowed nitrous oxide. In 1863 Colton popularized it in dentistry. Dentists still use it to sedate children.\n\nIn 2025 the World Health Organization expressed a preference for cylinders where patients receive care. Leaks from central pipes waste gas and contribute to greenhouse gas emissions.",
-  works: "How nitrous oxide works is not fully understood. Mice bred without one part of the NMDA receptor, which excites nerve cells, respond to it less.",
+  works: "How nitrous oxide works is not fully understood. Mice bred without one part of the NMDA receptor, which excites nerve cells, respond to it less. Like [[drug-xenon|xenon]], it also strengthens a potassium channel that quiets nerve cells.",
   dose: "For anesthesia, 35% to 75% of the gas breathed, mixed with oxygen. For pain relief, 30% to 60%.",
   disagree: "Huang and Johnson date the isolation of nitrous oxide to 1772. The Australian Society of Anaesthetists dates Joseph Priestley’s first preparation to 1773.",
   spec: { made: "Joseph Priestley, 1772 or 1773", firstPatient: "Dental use documented for Horace Wells, December 11, 1844", who: "Listed since 1977, children’s list since 2007", route: "Inhaled", aka: "Laughing gas", mac: "104%", bloodGas: "0.47", approvals: "New Zealand, November 27, 1986 (BOC)", maker: "BOC (New Zealand)", gwp: "273" },
@@ -129,11 +129,11 @@ const DRUGS = [
   id: "curare", name: "Tubocurarine", cls: "rel", year: 1935, yearIs: "isolated", who: "Harold King", status: "gone",
   one: "Harold King isolated tubocurarine in 1935 from a London museum’s sample of curare.",
   body: "In 1942 [[person-griffith|Harold Griffith and Enid Johnson]] used a curare extract called Intocostrin to relax a patient’s muscles during surgery in Montreal. McGill University says that Johnson gave it, during an operation to remove the appendix. The two then used curare regularly at the Homeopathic Hospital.\n\nTubocurarine could cause a fall in blood pressure. In 1967 Baird and Reid reported on a newer muscle relaxant, [[drug-pancuronium|pancuronium]]. It lasted about as long as tubocurarine and caused fewer problems with the circulation.",
-  works: "Tubocurarine blocks the receptors through which nerves tell muscles to contract.",
+  works: "Tubocurarine blocks the receptors through which nerves tell muscles to contract. It does not dull the mind, as [[person-smith|Scott Smith]] showed when he was paralyzed with it while awake.",
   dose: "In a study in 1981, surgical patients received 0.25 to 0.75 mg/kg.",
   disagree: "The Canadian Anesthesiologists’ Society credits Griffith and Johnson with the first use of curare during anesthesia. The society also says that Griffith gave the drug himself. David Wilkinson describes seven patients to whom F. P. de Caux gave curare in London in 1928.",
   spec: { family: "Curare alkaloid", made: "Isolated from curare in 1935", firstPatient: "Clinical use reported by Ranyard West, 1935", left: "Fell out of use as safer muscle relaxants became available", aka: "d-Tubocurarine, dTc", maker: "Squibb (Intocostrin)", who: "Listed in 1977, removed in 1982", replacedBy: "Relaxants modeled on it" },
-  sources: ["asa", "casGriffith", "gillLetters", "mcgJohnson", "mossTubocurarine", "miller", "curareStruct", "mossDose", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo"]
+  sources: ["asa", "casGriffith", "gillLetters", "mcgJohnson", "mossTubocurarine", "miller", "curareStruct", "smith", "cur", "mossDose", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo"]
 },
 {
   id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1931, yearIs: "first described", who: "John Aeschlimann, Marc Reinert", status: "use",
@@ -150,11 +150,11 @@ const DRUGS = [
   firm: "Astra",
   one: "A bitter substance in barley led chemists in Sweden to lidocaine.",
   body: "The substance was gramine. When Holger Erdtman tasted it, his mouth went numb. After several changes to the molecule, Nils Löfgren and Bengt Lundqvist found a compound that lasted longer than [[drug-procaine|procaine]]. They called it LL30 after their initials.\n\nTorsten Gordh had trained with [[person-waters|Ralph Waters]] in Madison. In 1944 he began three years of trials with medical students and surgical patients. Astra called the drug Xylocain. Sales began in 1948. On November 19 that year, the FDA approved it as Xylocaine.",
-  disagree: "Lee and Schraag date the first synthesis of lidocaine to 1942. The Australian Society of Anaesthetists gives 1943.",
-  works: "Lidocaine keeps charged particles from crossing the wall of the nerve cell, so no signal starts.",
+  works: "Lidocaine keeps charged particles from crossing the wall of the nerve cell, so no signal starts. [[drug-suzetrigine|Suzetrigine]], a pain tablet, blocks one kind of sodium channel in the nerves that carry pain.",
   dose: "The most for a healthy adult is 4.5 mg/kg. With epinephrine, the most is 7 mg/kg.",
+  disagree: "Lee and Schraag date the first synthesis of lidocaine to 1942. The Australian Society of Anaesthetists gives 1943.",
   spec: { family: "Amide local anesthetic", made: "Stockholm, 1942 or 1943", firstPatient: "Clinical trials in 1944", approvals: "Sweden, 1948 and United States, November 19, 1948", maker: "Astra", who: "Listed in 2025", route: "Injection, topical", aka: "Lignocaine, Xylocain, Xylocaine, LL30" },
-  sources: ["reigstadLocal", "lakar", "holmdahl", "fdaXylo", "leeLido", "asa", "labLid", "who25"]
+  sources: ["reigstadLocal", "lakar", "holmdahl", "fdaXylo", "labLid", "labSuz", "fdaJour", "leeLido", "asa", "who25"]
 },
 {
   id: "xenon", name: "Xenon", cls: "vol", year: 1951, yearIs: "first patient", who: "Stuart Cullen", status: "lim",
@@ -168,20 +168,20 @@ const DRUGS = [
 {
   id: "sux", name: "Succinylcholine", cls: "rel", year: 1951, yearIs: "first clinical trials", who: "Daniel Bovet, Stephen Thesleff and others", status: "use",
   one: "Succinylcholine is a muscle relaxant that starts within a minute and lasts about five.",
-  body: "Reid Hunt tested it on animals in 1906, but he had already given them curare, so he did not see that it paralyzed. Daniel Bovet observed the paralysis in 1949, and he won a Nobel Prize in 1957. The first patients were in Austria and Sweden in 1951. It reached the United States in 1952.\n\nIt can raise the potassium in the blood enough to stop the heart, and it can set off malignant hyperthermia, which [[drug-dantrolene|dantrolene]] treats. In about one patient in 2,500 the enzyme that breaks it down is faulty, and the paralysis lasts far longer. Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it.",
+  body: "Reid Hunt tested it on animals in 1906, but he had already given them curare, so he did not see that it paralyzed. Daniel Bovet observed the paralysis in 1949, and he won a Nobel Prize in 1957. The first patients were in Austria and Sweden in 1951. It reached the United States in 1952.\n\nIt can raise the potassium in the blood enough to stop the heart, and it can set off malignant hyperthermia, which [[drug-dantrolene|dantrolene]] treats. In about one patient in 2,500 the enzyme that breaks it down is faulty, and the paralysis lasts far longer. Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it. [[drug-rapacuronium|Rapacuronium]] was meant to do the same job, but it was withdrawn in 2001.",
   works: "Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle and holds them open, so the muscle cannot contract again. An enzyme in the blood breaks it down.",
   dose: "For placing a breathing tube, an average of 0.6 mg/kg by vein.",
   spec: { family: "Depolarizing muscle relaxant", route: "Intravenous", aka: "Suxamethonium, Quelicin", made: "Reid Hunt and René Taveau, 1906", firstPatient: "Austria and Sweden, 1951", approvals: "United States, 1952", maker: "Hospira (Quelicin)", who: "Listed in 2025" },
-  sources: ["labSux", "dorkins", "sux", "whoEml"]
+  sources: ["labSux", "dorkins", "sux", "rapaTrachea", "rap", "whoEml"]
 },
 {
   id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "clinical trials", who: "Charles Suckling, Michael Johnstone", status: "lim",
   one: "Halothane was the inhaled anesthetic that did not burn.",
-  body: "The chemist Charles Suckling identified it. Michael Johnstone, an anesthetist in Manchester, led the first trials in patients in 1956. [[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]], which it competed with, could explode.\n\nLater it was found to damage the liver in some patients, and sometimes the liver failed. The label says to consider another drug for anyone who had unexplained jaundice after it. In 2023 the WHO added [[drug-sevoflurane|sevoflurane]] to its list of essential medicines and marked halothane for removal in 2025.",
+  body: "The chemist Charles Suckling identified it. Michael Johnstone, an anesthetist in Manchester, led the first trials in patients in 1956. [[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]], which it competed with, could explode.\n\nLater it was found to damage the liver in some patients, and sometimes the liver failed. The label says to consider another drug for anyone who had unexplained jaundice after it. In 2023 the WHO added [[drug-sevoflurane|sevoflurane]] to its list of essential medicines and marked halothane for removal in 2025. From the late 1960s through most of the 1980s, [[drug-enflurane|enflurane]] was the most used inhaled anesthetic.",
   works: "Halothane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-isoflurane|isoflurane]] and [[drug-chloroform|chloroform]].",
   dose: "To keep a patient asleep, 0.5% to 1.5% of the gas breathed.",
   spec: { route: "Inhaled", bloodGas: "2.5", family: "Organohalogen compound", made: "Identified by Charles Suckling, 1955", firstPatient: "Trials led by Michael Johnstone, 1956", approvals: "United States, 1958", maker: "Imperial Chemical Industries", who: "Listed in 1977, removed in 2025", aka: "Fluothane", mac: "0.75%", left: "Liver damage in some patients" },
-  sources: ["labHal", "manHalo", "who23", "chau", "chirality", "cdekHalo", "emlHalo", "macTable"]
+  sources: ["labHal", "manHalo", "who23", "spEnfl", "chau", "chirality", "cdekHalo", "emlHalo", "macTable"]
 },
 {
   id: "bupivacaine", name: "Bupivacaine", cls: "loc", year: 1957, yearIs: "chemistry published", who: "Bo af Ekenstam", status: "use",
@@ -213,11 +213,11 @@ const DRUGS = [
 {
   id: "ketamine", name: "Ketamine", cls: "ind", year: 1964, yearIs: "first patient", who: "Calvin Stevens, Edward Domino, Guenter Corssen", status: "use",
   one: "Ketamine puts patients to sleep, relieves pain and raises the blood pressure.",
-  body: "It replaced a related drug, phencyclidine, which left patients delirious for a long time. The chemist Calvin Stevens made ketamine for Parke-Davis in 1962. The first person received it on August 3, 1964. Edward Domino’s wife suggested the word dissociative for the state it causes. The United States approved it in 1970.\n\nIt became a common anesthetic on battlefields. [[drug-propofol|Propofol]] lowers the blood pressure, and ketamine raises it. Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].",
+  body: "It replaced a related drug, phencyclidine, which left patients delirious for a long time. The chemist Calvin Stevens made ketamine for Parke-Davis in 1962. The first person received it on August 3, 1964. Edward Domino’s wife suggested the word dissociative for the state it causes. The United States approved it in 1970.\n\nIt became a common anesthetic on battlefields. [[drug-propofol|Propofol]] lowers the blood pressure, [[drug-etomidate|etomidate]] hardly changes it, and ketamine raises it. Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].",
   works: "Ketamine blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: "To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute. Into a muscle, 6.5 to 13 mg/kg.",
   spec: { approvals: "United States, 1970", maker: "Parke-Davis", route: "Intravenous or intramuscular", aka: "Ketalar", family: "Arylcycloalkylamine", made: "Calvin Stevens, 1962", firstPatient: "August 3, 1964, University of Michigan", who: "Listed in 2025" },
-  sources: ["labKet", "ket", "labPro", "deepAna", "whoEml"]
+  sources: ["labKet", "ket", "labPro", "labEto", "deepAna", "whoEml"]
 },
 {
   id: "enflurane", name: "Enflurane", cls: "vol", year: 1966, yearIs: "first patients", who: "Ross Terrell", status: "unknown",
@@ -268,11 +268,11 @@ const DRUGS = [
   id: "midazolam", name: "Midazolam", cls: "ben", year: 1973, yearIs: "first made", who: "Armin Walser, Hoffmann-La Roche", status: "use",
   one: "Midazolam is a sedative that leaves patients with little memory of a procedure.",
   body: "Armin Walser, a Swiss chemist at Hoffmann-La Roche, wanted a version of Valium that could be injected. He says that his group found it in 1973. It was made to dissolve in water. The FDA approved it in 1985.\n\nDeaths were reported in the first years, and in 1989 a California anesthesiologist urged smaller doses for older patients. [[drug-remimazolam|Remimazolam]] is a newer relative that wears off faster. A nurse looking for it in 2017 took [[drug-vecuronium|vecuronium]] by mistake, and [[case-murphey|Charlene Murphey]] died.",
-  works: "Midazolam strengthens GABA, the main signal that quiets nerve cells.",
+  works: "Midazolam strengthens GABA, the main signal that quiets nerve cells. For patients on a ventilator there is also [[drug-dexmedetomidine|dexmedetomidine]], which sedates in another way.",
   dose: "Before surgery, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
   disagree: "The Anesthesia Patient Safety Foundation gives 1985 for the approval. KJZZ gives 1984.",
   spec: { family: "Benzodiazepine", aka: "Versed", made: "Armin Walser’s team, Hoffmann-La Roche, 1973", firstPatient: "Earliest found: Reves and colleagues, 1978", approvals: "United States, December 20, 1985", maker: "Hoffmann-La Roche", who: "Listed in 2025", route: "Intravenous, intramuscular, rectal, nasal and oral" },
-  sources: ["labMid", "kjzz", "apsfMid", "remi", "nprVandy", "walserMid", "revesMid", "obVersed", "whoEml"]
+  sources: ["labMid", "kjzz", "apsfMid", "remi", "nprVandy", "labDex", "walserMid", "revesMid", "obVersed", "whoEml"]
 },
 {
   id: "dantrolene", name: "Dantrolene", cls: "oth", year: 1979, yearIs: "approved", who: "Keith Ellis, Gaisford Harrison", status: "use",
@@ -289,18 +289,18 @@ const DRUGS = [
   body: "[[drug-pancuronium|Pancuronium]] blocked receptors in the heart and raised the pulse. David Savage made vecuronium by changing one of its rings, and the new drug spared the heart. J. F. Crul and L. D. J. Booij reported its first use in patients in 1980. Eighteen people received it under the name Org NC 45. Their pulse and blood pressure did not change at the doses tested. Repeated doses did not build up.\n\n[[drug-sugammadex|Sugammadex]] can reverse it.",
   works: "Vecuronium takes the place of acetylcholine at the receptors where nerve meets muscle, and the muscle does not contract.",
   dose: "To start, 0.08 to 0.1 mg/kg by vein, which allows a breathing tube after 2.5 to 3 minutes. That lasts about 25 to 30 minutes.",
-  spec: { family: "Aminosteroid", firstPatient: "Reported in 1980 by Crul and Booij", aka: "Org NC 45", made: "David Savage, 1973", approvals: "United States, April 30, 1984", maker: "Organon (Norcuron)", who: "Listed in 2025", route: "Intravenous" },
+  spec: { family: "Aminosteroid", firstPatient: "Reported in 1980 by Crul and Booij", aka: "Org NC 45", made: "David Savage, 1973", approvals: "United States, April 30, 1984", maker: "Organon (Norcuron)", who: "Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative", route: "Intravenous" },
   sources: ["miller", "nmb", "crul", "labSug", "labVec", "mirakhur", "obNorcuron", "whoEml"]
 },
 {
   id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1981, yearIs: "released in North America", who: "Ross Terrell, Louise Speers", status: "use",
   one: "Isoflurane was held back for years by a cancer report that turned out to be wrong.",
   body: "Ross Terrell made it in 1965. Louise Speers, in the same laboratory, found a way to purify it. In 1975, when a launch was being planned, Thomas Corbett reported liver cancer in mice that had breathed it. The FDA withheld approval until more tests were done.\n\n[[person-eger|Edmond Eger]] and Corbett set up a new study together. The feed of the first mice turned out to hold a fire retardant that causes cancer. It was released in North America in 1981. Its smell limits how fast a patient can be put to sleep with it, unlike [[drug-sevoflurane|sevoflurane]].",
-  works: "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-halothane|halothane]].",
+  works: "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-halothane|halothane]]. [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.",
   dose: "To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes. To keep the patient asleep, 1% to 2.5% with nitrous oxide.",
   disagree: "Ball and Westhorpe date the release to 1981. The current label gives 1979 for the first American approval.",
   spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "Ross Terrell, 1965", firstPatient: "Earliest found: a report published in 1972", approvals: "United States, 1979", maker: "Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539" },
-  sources: ["isoBall", "labIso", "chau", "frostIso", "whoEml", "satuito", "gwpUba"]
+  sources: ["isoBall", "labIso", "chau", "cdekEnfl", "frostIso", "whoEml", "satuito", "gwpUba"]
 },
 {
   id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported", who: "John Stenlake", status: "use",
@@ -315,10 +315,10 @@ const DRUGS = [
   id: "propofol", name: "Propofol", cls: "ind", year: 1986, yearIs: "approved", who: "John (Iain) Glen", status: "use",
   one: "Propofol is a white emulsion that puts patients to sleep in about 40 seconds.",
   body: "[[person-glen|Iain Glen]], a vet at the drug company ICI, showed in 1973 that it worked in animals. It barely dissolves in water, so the first version used a castor oil product, as [[drug-althesin|Althesin]] did. That version was dropped, and a meeting at the company voted by five to four to go on.\n\nThe final version is an emulsion of soybean oil, with purified fats from egg. Britain approved it in 1986 and the United States in 1989. It often lowers the blood pressure. Shared vials of it spread hepatitis C at a clinic in [[case-las-vegas|Las Vegas]], and [[case-jackson|Michael Jackson]] died of it in 2009.",
-  works: "Propofol strengthens the effect of GABA, the main signal that quiets nerve cells.",
+  works: "Propofol strengthens the effect of GABA, the main signal that quiets nerve cells. Another sedative, [[drug-dexmedetomidine|dexmedetomidine]], is used for patients on a ventilator, who can be woken from it easily.",
   dose: "To start anesthesia in a healthy adult under 65, 2 to 2.5 mg/kg by vein. To keep the patient asleep, 100 to 200 mcg/kg each minute.",
   spec: { maker: "ICI", approvals: "Britain, 1986 and United States, 1989", route: "Intravenous", aka: "Diprivan", family: "Alkylphenol", made: "First seen to work, in mice, May 1973", firstPatient: "Kay and Rolly, Belgium, 1977", who: "Listed in 2025" },
-  sources: ["labPro", "las", "jci", "mmwrVegas", "murrayCourt", "glenBio", "glenEssay", "whoEml"]
+  sources: ["labPro", "las", "jci", "mmwrVegas", "murrayCourt", "labDex", "dex", "glenBio", "glenEssay", "whoEml"]
 },
 {
   id: "sevoflurane", name: "Sevoflurane", cls: "vol", year: 1990, yearIs: "approved in Japan", who: "Bernard Regan", status: "use",

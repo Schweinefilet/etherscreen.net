@@ -28,7 +28,8 @@ for (const { kind, x, ref } of all) {
   text(ref + '.name', x.name); for (const [part, t] of partsOf(kind, x)) text(`${ref}.${part}`, t, true, part);
   for (const p of ['one', ...KINDS[kind].parts]) if (!x[p]) bad(ref, `no ${p}`);
   for (const k of NEEDS[kind] ?? []) if (!x[k]) bad(ref, `no ${k}`);
-  if (YEARS[kind] && !Number.isInteger(x[YEARS[kind]])) bad(ref, `${YEARS[kind]} is not a number`);
+  // A person whose dates were searched for and not found has an "order" instead of a birth year. It only sets their place in lists and is never shown.
+  if (YEARS[kind] && !Number.isInteger(x[YEARS[kind]]) && !(kind === 'person' && x.life === 'Dates not found' && Number.isInteger(x.order))) bad(ref, `${YEARS[kind]} is not a number`);
   if (kind !== 'page' || x.sources) cite(ref, x.sources);
 }
 for (const x of d.DRUGS) { if (!d.CLASSES[x.cls]) bad('drug-' + x.id, 'unknown class'); if (!d.STATUS[x.status]) bad('drug-' + x.id, 'unknown status'); if (x.from && !d.DRUGS.some(o => o.id === x.from)) bad('drug-' + x.id, `came from ${x.from}, which has no entry`); }

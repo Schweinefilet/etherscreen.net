@@ -9,8 +9,8 @@ const KIT = [
 {
   id: "cuff", name: "The cuffed tube", year: 1928, yearIs: "published", who: "Arthur Guedel, Ralph Waters",
   one: "The cuffed tube has a balloon that seals the windpipe so that nothing leaks past it.",
-  body: "[[person-guedel|Guedel]] and [[person-waters|Waters]] put an inflatable cuff on a breathing tube. To show that it worked, Guedel anesthetized his own dog, intubated him, and sank him in a tank of water in front of an audience. In one of these experiments the dog was under for an hour. He was fished out, woken up and extubated. His name was Airway.",
-  sources: ["lGuedel", "wlmGuedel"]
+  body: "[[person-guedel|Arthur Guedel]] and [[person-waters|Ralph Waters]] described it in 1928. To test the seal, a dog was put to sleep, given the tube and held under water for an hour. No air leaked. A seal like that lets the anesthetist breathe for the patient and use the same gas again.\n\nIn Copenhagen in 1952 a cuffed tube was placed through the neck of [[case-ebert|Vivi Ebert]], who had polio. The [[kit-lma|laryngeal mask]] of the 1980s gave anesthetists a choice that does not enter the windpipe.",
+  sources: ["lWaters", "lGuedel", "cph", "ibs", "brainOral"]
 },
 {
   id: "blade", name: "The Macintosh blade", year: 1943, yearIs: "introduced", who: "Robert Macintosh",
@@ -19,10 +19,10 @@ const KIT = [
   sources: ["lMacBlade", "rcsMac", "mclachlan"]
 },
 {
-  id: "capnograph", name: "The capnograph", year: 1943, yearIs: "principle patented", who: "Karl Luft, James Elam and others",
+  id: "capnograph", name: "The capnograph", year: 1978, yearIs: "standard in the Netherlands", who: "No single inventor found",
   one: "The capnograph shows the carbon dioxide in each breath, which confirms that a breathing tube is in the windpipe.",
-  body: "Luft worked out in Germany how to measure carbon dioxide with infrared light. Elam and others brought it to anesthesia in the 1950s. Bob Smalhout in the Netherlands did much of the work of learning to read the waveforms. The British college’s campaign puts the lesson in four words: no trace, wrong place.",
-  sources: ["wlmCapno", "rcoaCap"]
+  body: "Its use in patients goes back to the Second World War. The Netherlands was among the first countries to use it for monitoring, and made it a standard in 1978. The American standard of 1986 encouraged it but did not require it. The [[kit-oximeter|pulse oximeter]] became a requirement there in 1989.\n\nA tube in the gullet gives no trace. A cardiac arrest does not explain a flat trace, so the tube has to be checked first. In 2020 [[case-logsdail|Glenda Logsdail]] died after a tube went into her gullet, and the coroner found no sign that anyone had looked for the trace.",
+  sources: ["pumaGuide", "apsfCap", "graven", "capCom", "aoyagi", "pfdLogsdail"]
 },
 {
   id: "oximeter", name: "The pulse oximeter", year: 1974, yearIs: "principle published", who: "Takuo Aoyagi",

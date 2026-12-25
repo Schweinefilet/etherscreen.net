@@ -6,26 +6,26 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
 
-`node goal.mjs`, run in parts on December 25 for the commit that filled the spec sheets, after `node build.mjs`:
+`node goal.mjs`, run in parts on December 25 for the commit that closed gate 8, after `node build.mjs`:
 
 ```
-PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 330 sources.
-FAIL   2 Ledger        106 to fix. 1266 claims and 1 voice sentences. 0 quotes matched word for word against the page, 1588 not on this machine
+PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 335 sources.
+FAIL   2 Ledger        87 to fix. 1411 claims and 1 voice sentences. 0 quotes matched word for word against the page, 1776 not on this machine
 PASS   3 Sources       88 entries, 0 excused
 FAIL   4 Backlog       360 to fix. 342 leads
-FAIL   5 Old faults    16 to fix. 11 of 25 people worked mainly in the United States or Britain
+FAIL   5 Old faults    15 to fix. 17 of 25 people worked mainly in the United States or Britain
 PASS   6 Addresses     88 pages, 254 old links
-FAIL   7 Links         330 to fix. No link checker yet
-FAIL   8 Web of links  34 to fix. 312 links between 88 entries
+FAIL   7 Links         335 to fix. No link checker yet
+PASS   8 Web of links  358 links between 88 entries
 PASS   9 Browser       264 pages opened at 3 widths, light and dark, 1584 times in all
 PASS  10 Access        33 pages of every type, then the keyboard walk
-PASS  11 Weight        heaviest entry page 98 KB (drugs/ether/index.html)
-PASS  12 Style         10,373 words
+PASS  11 Weight        heaviest entry page 99 KB (drugs/ether/index.html)
+PASS  12 Style         10,755 words
 PASS  13 Pictures      0 pictures, shown 0 times
 PASS  14 People        17 living or recently dead people in 15 cases
 FAIL  15 Review        1 to fix
 PASS  16 Site pages
-GATES 10/16 PASS
+GATES 11/16 PASS
 ```
 
 Gate 13 passes only because there are no pictures yet.
@@ -46,8 +46,9 @@ Gate 13 passes only because there are no pictures yet.
 - One-liners and closing jokes on drugs, people, kit, cases, terms and events are now plain facts taken from the entries’ own text. They have the entry’s sources but no claim-level quotes until each entry is repaired.
 - Rapacuronium and cipepofol rewritten with ledgers, on grade A papers and the US regulation. That closed gate 3. Their quotes are marked `unmatched` because this machine cannot open websites. Run `node tools/entry.mjs verify` on one that can.
 - The owner follows on a private preview. After each batch: `node tools/preview.mjs folder`, `node tools/preview-check.mjs folder`, then publish the folder to the same private page.
-- Work stops at each newly passing gate until the owner says go. Score after gate 14: 10/16 (1, 3, 6, 9, 10, 11, 12, 13, 14, 16).
+- Work stops at each newly passing gate until the owner says go. Score after gate 8: 11/16 (1, 3, 6, 8, 9, 10, 11, 12, 13, 14, 16).
 - Gate 14, December 25: the last eleven case files were rewritten from sources, each with its list of people and a cause. Every case file now has a ledger. The two Thai rescuers in the cave case, the staff in the Logsdail case and the nurses in the Las Vegas case stay unnamed. The Las Vegas case names the clinic’s owner, whose convictions were upheld except for one. The Hutter theory in Woolley and Roe was left out, because its page can’t be read by programs.
+- Gate 8, December 25: every entry has two links in and two out, and every event links to an entry. The last twelve people and the cuff and capnograph pages that still carried old text were rewritten from sources, so all 88 entries have a ledger. Cut because no source that programs can open backs it: the dog’s name and the public tank in the cuff story, Luft, Elam and Smalhout on the capnograph page, Macintosh’s birth name and escapes, Smith’s age and presidency, the part Severinghaus played for Aoyagi. The capnograph is dated by 1978, when the Netherlands made it a standard. Smith’s birth year was searched for and not found, so his entry has an `order` that only places him in lists. Five events have ledgers now, 66 do not.
 - Spec sheets, December 25, at the owner’s request: 169 empty fields were filled, each with a source. 345 of 396 fields now hold a value. 17 were searched for and not found, and `evidence/_searches.json` says where. The other 34 have not been looked up or do not apply, such as a WHO listing for mafutsusan, and their rows are left out of the page. “Earliest found” in First patient means the earliest report we came across, not a claim that it was the first. The Orange Book dates for etomidate, midazolam and vecuronium come from a copy of the FDA data (grade C). Replace them with the FDA page when it can be opened. The MAC values for old inhaled drugs come from a veterinary school table of human values (grade C).
 - The line under the site name and the site description are both “The ultimate anesthesiology site.” by the owner’s word. Do not add to it.
 - Gate 12: 28 short entries rewritten from sources that were opened, sentence by sentence (12 drugs, 13 people, 3 kit) plus the Melbourne, bupivacaine and Murphey cases. Their quotes are `unmatched` until `verify` runs on a machine with web access.
@@ -65,20 +66,20 @@ Gate 13 passes only because there are no pictures yet.
 
 ## Half done, and in which files
 
-- `data/cases.js`, `data/events.js`, `data/sources.js`: the 15 case files were corrected on December 25 in a separate check that read the sources through a tool that summarizes. The corrected text is in. All except Moscow, Melbourne, the bupivacaine editorial and Murphey still need a ledger, a cause, a field and a list of people, so gates 2, 5 and 14 fail on it.
+- `data/cases.js`, `data/events.js`, `data/sources.js`: the 15 case files were corrected on December 25 in a separate check that read the sources through a tool that summarizes. The corrected text is in. They now have ledgers. Most of `data/events.js` does not.
 - `case-murphey` was rewritten on the inspection report, NPR, WPLN and the APSF statement. What those do not back was cut.
 - `tools/views-extra.mjs`: the Access and Death rates pages have lost their old prose, which was full of remarks about method. New text belongs in data/pages.js as entries `access`, `mortality` and `labels`, with ledgers. That file does not exist yet.
 - `js/map.js` can show doctors, everyone, or the change since 2016, but `data/workforce.js` holds a 2016 figure only where the new survey has none.
 
 ## Not reviewed, treat as unproven
 
-- All drugs except those in the M1 repair log (15 of 42 have ledgers). Three helpers were checking them on another machine. The one with drugs 15 to 28 stopped partway, and nobody reviewed its output. None of that earlier work is in the repo.
-- The 25 people, the five kit entries other than the screen, the 72 events, 15 terms and 5 news items. Some closing jokes may be left in the texts. The owner wants them gone.
+- Every entry has a ledger, but no fresh reader has checked them yet. That is the M1 review.
+- 66 of the 72 events, the 15 terms and the 5 news items have no ledger.
 
 ## The next three steps
 
-1. Repair the 42 drugs in `data/drugs.js`, about six at a time, through `tools/entry.mjs`: open the sources, write plain text, add spec sheets where a source gives them. Next are neostigmine, xenon, succinylcholine, halothane, bupivacaine and methoxyflurane.
-2. Do the same for people, kit, cases, terms, events and news. Give each case a cause (data/causes.js), a field and a list of the people it names.
+1. Write ledgers for the remaining events, terms and news items (gate 2).
+2. Run `node tools/entry.mjs verify` on the owner’s Mac, which can open websites, and mend each quote that does not match.
 3. Write the check that fills evidence/_links.json (gate 7: each source answered, archived or gone, with a date), run the M1 review of 40 claims, fix the misses, tag `m1` and go on to M2.
 
 ## Setting up a machine
@@ -114,6 +115,7 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 
 ## Gates that were changed, and why
 
+- Gates 1 and 12 accept a person without a birth year when the life line says “Dates not found” and an `order` is set. The year used to sort Scott Smith had no source we could open, and the page gave it to search engines as fact.
 - Gate 2 is stricter: a quote marked `unmatched` counts as a fault.
 - `check.mjs` was rewritten for the new layout. It read index.html, which the build replaced, and it knew only the first sections. It now checks every section and holds the full style rules.
 - The old links in gate 6 are opened six at a time. The check on each is the same.

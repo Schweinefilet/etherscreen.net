@@ -13,12 +13,12 @@ const CASES = [
 {
   id: "explosion", name: "The exploding anesthetic", year: 1938, where: "Boston, United States", cause: "fire",
   people: [{ name: "Maude Branton", status: "historic" }, { name: "Philip Woodbridge", status: "historic" }, { name: "Ralph Tovell", status: "historic" }, { name: "Warren Horton", status: "historic" }],
-  notPeople: "Lahey Clinic, Los Angeles, Hartford Hospital, Massachusetts Institute",
+  notPeople: "Lahey Clinic, Los Angeles, Hartford Hospital, Massachusetts Institute, Second World, War British",
   one: "Anesthetic gases exploded in operating rooms and killed patients in 1931 and 1938.",
   happened: "[[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]] burn, and mixed with oxygen they explode. In 1931 Time magazine reported the death of Maude Branton, 43, a clergyman’s wife. The ether, oxygen and nitrous oxide she was breathing had exploded in a Los Angeles hospital. A coroner’s jury found that nobody was to blame. In 1938 a mixture of cyclopropane and oxygen exploded at the Lahey Clinic in Boston and killed a patient. The staff had taken all the precautions known at the time. Soon after, Hartford Hospital in Connecticut had an explosion like it.",
   why: "Sparks of static electricity set the gases off. The precautions of the day did not stop the sparks.",
-  changed: "Philip Woodbridge at Lahey and Ralph Tovell at Hartford looked for a way to stop the sparks. They worked with Warren Horton, who ran biological engineering at the Massachusetts Institute of Technology. The result was the Horton intercoupler, a device that kept the patient, the table, the gas machine and the anesthesiologist at the same electrical charge. In 1939 Woodbridge wrote to a maker of operating room equipment about it.\n\nWhat ended the explosions was a change of drug. [[drug-halothane|Halothane]], which does not burn, reached patients in 1956.",
-  sources: ["timeBranton", "woodbridge", "fireMac", "bokochCyclo", "labHal", "manHalo"]
+  changed: "Philip Woodbridge at Lahey and Ralph Tovell at Hartford looked for a way to stop the sparks. They worked with Warren Horton, who ran biological engineering at the Massachusetts Institute of Technology. The result was the Horton intercoupler, a device that kept the patient, the table, the gas machine and the anesthesiologist at the same electrical charge. In 1939 Woodbridge wrote to a maker of operating room equipment about it.\n\nIn the Second World War British anesthetists favored [[drug-trichloroethylene|trichloroethylene]], because it did not catch fire. What ended the explosions was a change of drug. [[drug-halothane|Halothane]], which does not burn, reached patients in 1956.",
+  sources: ["timeBranton", "woodbridge", "fireMac", "asa", "bokochCyclo", "labHal", "manHalo"]
 },
 {
   id: "pearl-harbor", name: "Thiopental at Pearl Harbor", year: 1941, where: "Hawaii, United States", cause: "toxicity",
