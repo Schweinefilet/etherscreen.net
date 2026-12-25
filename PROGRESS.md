@@ -6,7 +6,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
 
-`node goal.mjs`, run on the starting commit 37e31f6 after `node build.mjs`:
+`node goal.mjs`, run for the commit that closed gate 3 (2fd90b8) after `node build.mjs`:
 
 ```
 PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 259 sources.
