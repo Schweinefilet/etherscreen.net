@@ -1,0 +1,76 @@
+// Opens a source and keeps its text on this machine, outside the repo, so that quotes can be checked word for word.
+//   node tools/read.mjs <address or source key> [word or phrase ...]   prints the text, or only the lines around each phrase
+//   node tools/read.mjs --search <words>                               looks for papers in Europe PMC, open ones first
+// It says what it is and it takes no for an answer. A site that refuses is not tried another way.
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import { homedir, tmpdir } from 'node:os';
+import { join } from 'node:path';
+import vm from 'node:vm';
+
+export const CACHE = join(homedir(), '.etherscreen-tools', 'cache');
+const AGENT = 'Mozilla/5.0 (compatible; source-checker/1.0)';
+const REFUSAL = /just a moment\.\.\.|enable javascript and cookies|captcha|access denied|403 forbidden|are you a robot|verify you are human|unusual traffic/i;
+const file = url => join(CACHE, createHash('sha1').update(url).digest('hex') + '.json');
+export const cached = url => existsSync(file(url)) ? JSON.parse(readFileSync(file(url), 'utf8')) : null;
+
+const NAMED = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', eacute: 'é', oslash: 'ø', ouml: 'ö', uuml: 'ü', auml: 'ä', deg: '°', middot: '·', pound: '£', times: '×' };
+const decode = s => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&([a-z]+);/gi, (m, n) => NAMED[n] ?? m);
+const strip = html => decode(html.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(script|style|noscript|svg|nav|template)\b[\s\S]*?<\/\1>/gi, ' ')
+  .replace(/<\/(p|div|li|h\d|tr|section|article|title|abstract|sec|caption|ref|blockquote|dd|dt)>|<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '))
+  .replace(/[ \t\u00a0]+/g, ' ').replace(/ ?\n[ \n]*/g, '\n').trim();
+
+export async function read(url, fresh = false) {
+  const kept = !fresh && cached(url);
+  if (kept) return kept;
+  let from = url, m;
+  // The National Library of Medicine offers its open papers and abstracts to programs at these addresses.
+  if (m = url.match(/PMC(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=${m[1]}`;
+  else if (m = url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${m[1]}&rettype=abstract&retmode=text`;
+  const r = await fetch(from, { headers: { 'user-agent': AGENT }, signal: AbortSignal.timeout(60000) });
+  const type = r.headers.get('content-type') || '', bytes = Buffer.from(await r.arrayBuffer());
+  let text;
+  if (type.includes('pdf') || bytes.subarray(0, 5).toString() === '%PDF-') {
+    const p = join(tmpdir(), 'read-' + process.pid + '-' + Math.random().toString(36).slice(2) + '.pdf');
+    writeFileSync(p, bytes);
+    text = execFileSync('pdftotext', ['-layout', p, '-'], { maxBuffer: 1e9 }).toString().replace(/[ \t]+/g, ' ');
+  } else {
+    const raw = new TextDecoder(/charset=([\w-]+)/i.exec(type)?.[1] || 'utf-8').decode(bytes);
+    text = type.includes('text/plain') ? raw : strip(raw);
+  }
+  if (!r.ok || (text.length < 3000 && REFUSAL.test(text))) throw new Error(`${r.status} from ${new URL(from).host}. ${REFUSAL.test(text) ? 'It refuses programs. Use another source.' : ''}`);
+  if (text.length < 80) throw new Error('The page came back with no text in it.');
+  const page = { url, date: new Date().toISOString().slice(0, 10), text };
+  mkdirSync(CACHE, { recursive: true });
+  writeFileSync(file(url), JSON.stringify(page));
+  return page;
+}
+
+// Spelling of quotes, dashes and spaces does not count. The words do.
+export const plain = s => s.normalize('NFKC').replace(/[‘’ʼ`´]/g, "'").replace(/[“”«»]/g, '"').replace(/[‐‑‒–—−]/g, '-').replace(/\u00ad|-\s*\n\s*/g, '').replace(/\s*\[\s*[\d,\s-]+\]/g, '').replace(/\s+/g, ' ').replace(/ ([,.;:)])/g, '$1').replace(/\( /g, '(').toLowerCase();
+export const holds = (text, quote) => {
+  const t = plain(text), t2 = plain(text.replace(/-\s*\n\s*/g, '-')), bits = plain(quote).split(/\s*(?:\.\.\.|…)\s*/).filter(Boolean);
+  const inOrder = t => { let at = 0; for (const b of bits) { const i = t.indexOf(b, at); if (i < 0) return false; at = i + b.length; } return bits.length > 0; };
+  return inOrder(t) || inOrder(t2);
+};
+
+if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop())) {
+  const [what, ...find] = process.argv.slice(2);
+  try {
+    if (what === '--search') {
+      const r = await (await fetch('https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=lite&pageSize=12&query=' + encodeURIComponent(find.join(' ')), { headers: { 'user-agent': AGENT } })).json();
+      for (const x of r.resultList.result) console.log(`${x.pmcid ? 'OPEN https://pmc.ncbi.nlm.nih.gov/articles/' + x.pmcid : x.pmid ? 'abstract https://pubmed.ncbi.nlm.nih.gov/' + x.pmid + '/' : '-'} | ${x.authorString?.slice(0, 50)} | ${x.title} | ${x.journalTitle || ''} ${x.pubYear}`);
+    } else {
+      const S = vm.runInNewContext(readFileSync(new URL('../data/sources.js', import.meta.url), 'utf8') + ';SOURCES');
+      const url = S[what]?.[1] || what, { text } = await read(url);
+      const lines = text.split('\n');
+      if (!find.length) { console.log(text.slice(0, 24000)); if (text.length > 24000) console.log(`\n[${text.length} characters in all. Add words to see the lines around them.]`); }
+      else for (const f of find) {
+        const hits = lines.map((l, i) => plain(l).includes(plain(f)) ? i : -1).filter(i => i >= 0);
+        console.log(`## ${f}: ${hits.length} lines`);
+        for (const i of hits.slice(0, 8)) { const l = lines[i], at = plain(l).indexOf(plain(f)); console.log('- ' + (l.length > 700 ? l.slice(Math.max(0, at - 300), at + 400) : lines.slice(Math.max(0, i - 1), i + 2).join(' / ').slice(0, 700))); }
+      }
+    }
+  } catch (e) { console.log(`Could not open it: ${e.message}`); process.exit(1); }
+}
