@@ -133,7 +133,7 @@ const DRUGS = [
   dose: "In a study in 1981, surgical patients received 0.25 to 0.75 mg/kg.",
   disagree: "The Canadian Anesthesiologists’ Society credits Griffith and Johnson with the first use of curare during anesthesia. The society also says that Griffith gave the drug himself. David Wilkinson describes seven patients to whom F. P. de Caux gave curare in London in 1928.",
   spec: { family: "Curare alkaloid", made: "Isolated from curare in 1935", firstPatient: "Clinical use reported by Ranyard West, 1935", left: "Fell out of use as safer muscle relaxants became available", aka: "d-Tubocurarine, dTc", maker: "Squibb (Intocostrin)", who: "Listed in 1977, removed in 1982", replacedBy: "Relaxants modeled on it" },
-  sources: ["asa", "casGriffith", "gillLetters", "mcgJohnson", "mossTubocurarine", "miller", "curareStruct", "smith", "cur", "mossDose", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo"]
+  sources: ["asa", "casGriffith", "gillLetters", "mcgJohnson", "mossTubocurarine", "miller", "curareStruct", "cur", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo"]
 },
 {
   id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1931, yearIs: "first described", who: "John Aeschlimann, Marc Reinert", status: "use",
@@ -159,11 +159,11 @@ const DRUGS = [
 {
   id: "xenon", name: "Xenon", cls: "vol", year: 1951, yearIs: "first patient", who: "Stuart Cullen", status: "lim",
   one: "Xenon is a noble gas that was first given to a surgical patient in 1951.",
-  body: "Stuart Cullen ran anesthesia at the University of Iowa. Two years earlier [[drug-ether|ether]] had exploded in an operating room there, and wool pants were blamed. Xenon leaves the blood quickly and has little effect on the heart and blood vessels.\n\nIt is distilled from liquid air, and it is scarce and expensive. Russia approved it for anesthesia in 2000 and Germany in 2005. In a trial in several countries, patients woke faster than after [[drug-isoflurane|isoflurane]] with [[drug-nitrous|nitrous oxide]].",
+  body: "Stuart Cullen ran anesthesia at the University of Iowa. In 1949 [[drug-ether|ether]] exploded in an operating room there, set off by wool pants, and Cullen began to look for a gas that would not burn. Xenon leaves the blood quickly and has little effect on the heart and blood vessels.\n\nIt is distilled from liquid air, and it is scarce and expensive. Russia approved it for anesthesia in 2000 and Germany in 2005. In a trial in several countries, patients woke faster than after [[drug-isoflurane|isoflurane]] with [[drug-nitrous|nitrous oxide]].",
   works: "Xenon blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: "In that trial patients breathed about 60% xenon in oxygen.",
   spec: { family: "Noble gas", approvals: "Russia, 2000 and Germany, 2005", bloodGas: "0.115", route: "Inhaled", made: "Discovered by William Ramsay, 1898", firstPatient: "Given by Stuart Cullen and Gross, 1951", who: "Not on the 2025 list", gwp: "None, it is part of the atmosphere" },
-  sources: ["xenon", "iowaXe", "rossaint", "chau", "whoEml"]
+  sources: ["xenon", "cullen51", "iowaHist", "rossaint", "chau", "whoEml"]
 },
 {
   id: "sux", name: "Succinylcholine", cls: "rel", year: 1951, yearIs: "first clinical trials", who: "Daniel Bovet, Stephen Thesleff and others", status: "use",
@@ -172,16 +172,16 @@ const DRUGS = [
   works: "Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle and holds them open, so the muscle cannot contract again. An enzyme in the blood breaks it down.",
   dose: "For placing a breathing tube, an average of 0.6 mg/kg by vein.",
   spec: { family: "Depolarizing muscle relaxant", route: "Intravenous", aka: "Suxamethonium, Quelicin", made: "Reid Hunt and René Taveau, 1906", firstPatient: "Austria and Sweden, 1951", approvals: "United States, 1952", maker: "Hospira (Quelicin)", who: "Listed in 2025" },
-  sources: ["labSux", "dorkins", "sux", "rapaTrachea", "rap", "whoEml"]
+  sources: ["labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "whoEml"]
 },
 {
-  id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "clinical trials", who: "Charles Suckling, Michael Johnstone", status: "lim",
+  id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "first patients", who: "Charles Suckling, Michael Johnstone", status: "lim",
   one: "Halothane was the inhaled anesthetic that did not burn.",
-  body: "The chemist Charles Suckling identified it. Michael Johnstone, an anesthetist in Manchester, led the first trials in patients in 1956. [[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]], which it competed with, could explode.\n\nLater it was found to damage the liver in some patients, and sometimes the liver failed. The label says to consider another drug for anyone who had unexplained jaundice after it. In 2023 the WHO added [[drug-sevoflurane|sevoflurane]] to its list of essential medicines and marked halothane for removal in 2025. From the late 1960s through most of the 1980s, [[drug-enflurane|enflurane]] was the most used inhaled anesthetic.",
+  body: "The chemist Charles Suckling made it in 1951 at Imperial Chemical Industries in Britain. Doctors in Britain began to use it in 1956, and Michael Johnstone published a study of it in patients that September. [[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]], which it competed with, could explode.\n\nLater it was found to damage the liver in some patients, and sometimes the liver failed. The label says to consider another drug for anyone who had unexplained jaundice after it. In 2023 the WHO added [[drug-sevoflurane|sevoflurane]] to its list of essential medicines and marked halothane for removal in 2025. For much of the 1970s and 1980s, [[drug-enflurane|enflurane]] was the most used inhaled anesthetic.",
   works: "Halothane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-isoflurane|isoflurane]] and [[drug-chloroform|chloroform]].",
   dose: "To keep a patient asleep, 0.5% to 1.5% of the gas breathed.",
-  spec: { route: "Inhaled", bloodGas: "2.5", family: "Organohalogen compound", made: "Identified by Charles Suckling, 1955", firstPatient: "Trials led by Michael Johnstone, 1956", approvals: "United States, 1958", maker: "Imperial Chemical Industries", who: "Listed in 1977, removed in 2025", aka: "Fluothane", mac: "0.75%", left: "Liver damage in some patients" },
-  sources: ["labHal", "manHalo", "who23", "spEnfl", "chau", "chirality", "cdekHalo", "emlHalo", "macTable"]
+  spec: { route: "Inhaled", bloodGas: "2.5", family: "Organohalogen compound", made: "Charles Suckling, 1951", firstPatient: "Earliest found: Michael Johnstone, reported in September 1956", approvals: "United States, 1958", maker: "Imperial Chemical Industries", who: "Listed in 1977, removed in 2025", aka: "Fluothane", mac: "0.75%", left: "Liver damage in some patients" },
+  sources: ["labHal", "ulsterClouds", "suckling57", "natHalo", "johnstone56", "who23", "spEnfl", "chau", "chirality", "giesecke", "emlHalo", "macTable"]
 },
 {
   id: "bupivacaine", name: "Bupivacaine", cls: "loc", year: 1957, yearIs: "chemistry published", who: "Bo af Ekenstam", status: "use",
@@ -199,7 +199,7 @@ const DRUGS = [
   works: "How it relieves pain is not fully understood.",
   dose: "For injury pain, one 3 ml bottle breathed through the inhaler, and a second if needed. The most is 6 ml in a day and 15 ml in a week.",
   spec: { route: "Inhaled", aka: "Penthrane, Penthrox", left: "Kidney and liver damage, United States", family: "Fluorinated hydrocarbon", firstPatient: "Earliest found: Joseph Artusio and colleagues, 1960", approvals: "United States, 1962", maker: "Abbott Laboratories (Penthrane)", who: "Not on the 2025 list", mac: "0.2%", bloodGas: "13" },
-  sources: ["fr", "porter", "labMet", "jonesMethoxy", "artusio", "whoEml", "macTable"]
+  sources: ["fr", "porter", "labMet", "jonesMethoxy", "fieldMethoxy", "artusio", "whoEml", "macTable"]
 },
 {
   id: "fentanyl", name: "Fentanyl", cls: "opi", year: 1960, yearIs: "first made", who: "Paul Janssen", status: "use",
@@ -220,12 +220,12 @@ const DRUGS = [
   sources: ["labKet", "ket", "labPro", "labEto", "deepAna", "whoEml"]
 },
 {
-  id: "enflurane", name: "Enflurane", cls: "vol", year: 1966, yearIs: "first patients", who: "Ross Terrell", status: "unknown",
+  id: "enflurane", name: "Enflurane", cls: "vol", year: 1972, yearIs: "approved", who: "Ross Terrell", status: "unknown",
   one: "Enflurane was the most widely used inhaled anesthetic for much of the 1970s and 1980s.",
-  body: "Ross Terrell made it in 1963, and patients first received it in 1966. It has the same atoms as [[drug-isoflurane|isoflurane]] in a different arrangement. It belongs to the same chemical group as [[drug-halothane|halothane]].\n\nAt high concentrations it changes the electrical activity of the brain in a way that resembles epilepsy. A 1984 paper reported grand mal seizures during ear surgery. The Canadian product monograph said not to use it in people with convulsive disorders. Doctors now rarely use it because of that reputation.",
+  body: "Ross Terrell made it in 1963, and it became available in the United States in 1972. It has the same atoms as [[drug-isoflurane|isoflurane]] in a different arrangement. It belongs to the same chemical group as [[drug-halothane|halothane]].\n\nAt high concentrations it changes the electrical activity of the brain in a way that resembles epilepsy. A 1984 paper reported grand mal seizures during ear surgery. The Canadian product monograph said not to use it in people with convulsive disorders. Doctors now rarely use it because of that reputation.",
   dose: "To start anesthesia, 2.0% to 4.5% in the inhaled gas. To maintain it, 0.5% to 3.0%.",
-  spec: { family: "Halogenated ether", made: "Ross Terrell, 1963", firstPatient: "1966", route: "Inhaled", left: "Seizure activity on the brain trace", approvals: "United States, 1972", maker: "AbbVie (Canada, 2012)", who: "Not on the 2025 list", mac: "1.68%", bloodGas: "1.91", gwp: "654" },
-  sources: ["spEnfl", "cdekEnfl", "chirality", "enfl", "dewolf", "labEnf", "whoEml", "macTable", "gwpUba"]
+  spec: { family: "Halogenated ether", made: "Ross Terrell, 1963", route: "Inhaled", left: "Seizure activity on the brain trace", approvals: "United States, 1972", maker: "AbbVie (Canada, 2012)", who: "Not on the 2025 list", mac: "1.68%", bloodGas: "1.91", gwp: "654" },
+  sources: ["spEnfl", "chirality", "enfl", "dewolf", "labEnf", "whoEml", "macTable", "gwpUba"]
 },
 {
   id: "pancuronium", name: "Pancuronium", cls: "rel", year: 1967, yearIs: "first clinical report", who: "W. L. Baird and A. M. Reid", status: "unknown",
@@ -251,9 +251,9 @@ const DRUGS = [
   one: "Glaxo withdrew Althesin worldwide in 1984 after reports of allergic reactions.",
   body: "Althesin was a mixture of two steroids, alphaxalone and alphadolone. It was dissolved in Cremophor EL, a castor oil product. It went on sale in Britain in 1972. British regulators received 491 reports of suspected reactions. Reactions were more common and more severe when patients had it a second time.\n\nIn January 1984, after Italy suspended it, a British committee looked again and advised no action. Glaxo withdrew it at the end of February. The first version of [[drug-propofol|propofol]] was dissolved in a castor oil product too, and [[person-glen|Iain Glen’s]] team had to replace it.",
   works: "Its steroids act on the GABA receptor, which quiets nerve cells.",
-  dose: "In a trial in 1971, 0.04 to 0.12 ml/kg by vein started anesthesia.",
-  spec: { family: "Steroid anesthetics", route: "Intravenous", left: "Allergic reactions", aka: "CT1341", firstPatient: "Earliest found: twenty volunteers, reported in January 1971", approvals: "Used from 1972 to 1984, never in the United States", who: "Not on the 2025 list" },
-  sources: ["hansard", "kharasch", "las", "swerdlow", "ct1341", "whoEml"]
+  dose: "In a study of 100 patients in 1977, 52 microliters per kg worked like 3 mg/kg of [[drug-thiopental|thiopental]].",
+  spec: { family: "Steroid anesthetics", route: "Intravenous", left: "Allergic reactions", aka: "CT1341", firstPatient: "Earliest found: a clinical study reported in January 1971", approvals: "Used from 1972 to 1984, never in the United States", who: "Not on the 2025 list" },
+  sources: ["hansard", "kharasch", "las", "cornetAlth", "ct1341", "whoEml"]
 },
 {
   id: "etomidate", name: "Etomidate", cls: "ind", year: 1972, yearIs: "introduced", who: "Janssen Pharmaceutica", status: "use",
@@ -277,11 +277,11 @@ const DRUGS = [
 {
   id: "dantrolene", name: "Dantrolene", cls: "oth", year: 1979, yearIs: "approved", who: "Keith Ellis, Gaisford Harrison", status: "use",
   one: "Dantrolene treats [[slang|malignant hyperthermia]].",
-  body: "Norwich Eaton, a company in upstate New York, developed it. Keith Ellis, a scientist there, found it by changing one of the company’s older drugs. In Cape Town [[person-harrison|Gaisford Harrison]] showed that it treated the condition in pigs.\n\nBefore there was an injection, doctors mixed their own from crushed pills. The FDA approved it for the condition in 1979. Deaths fell from 70% or 80% of cases in the 1970s to below 10%. The condition was first described in [[case-melbourne|a student in Melbourne]].",
+  body: "A group led by H. R. Snyder made it in 1967, as a new kind of muscle relaxant. Keith Ellis worked out how it acts. He read about pigs with stiff muscles and sent the drug to [[person-harrison|Gaisford Harrison]] in Cape Town to try. Harrison showed that it treated the condition in pigs.\n\nThe FDA approved it for people with the condition in 1979. Deaths fell from 70% or 80% of cases in the 1970s to below 10%. The condition was first described in [[case-melbourne|a student in Melbourne]].",
   works: "Dantrolene cuts the release of calcium inside muscle cells, so the muscle stops contracting and making heat.",
   dose: "At least 1 mg/kg by vein at once, repeated as needed up to 10 mg/kg in all.",
   spec: { maker: "Norwich Eaton", aka: "Ryanodex", family: "Hydantoin derivative", made: "Snyder and colleagues, 1967", approvals: "United States, 1974, and for malignant hyperthermia in 1979", who: "Not on the 2025 list", route: "Intravenous (Ryanodex)" },
-  sources: ["labDan", "dan", "mhausDan", "uctHarrison", "mhausDen", "danSynth", "whoEml"]
+  sources: ["labDan", "dan", "snyder67", "pollockEllis", "uctHarrison", "fdaBull79", "mhausDen", "mhausReport", "danSynth", "whoEml"]
 },
 {
   id: "vecuronium", name: "Vecuronium", cls: "rel", year: 1980, yearIs: "first patients reported", who: "David Savage, Organon", status: "use",
@@ -295,12 +295,12 @@ const DRUGS = [
 {
   id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1981, yearIs: "released", who: "Ross Terrell", status: "use",
   one: "Isoflurane was held back for years by a cancer report that turned out to be wrong.",
-  body: "It was first made in 1965, two years after [[drug-enflurane|enflurane]]. It did no harm to organs in tests, and its makers planned to release it in 1975. Shortly before that, Thomas Corbett reported liver tumors in mice that had been given it. More studies showed that the cause was a contaminant in the food of the mice, polybrominated biphenyls. The drug was released in 1981.\n\n[[person-eger|Edmond Eger]] helped to develop it. Its smell limits how fast a patient can be put to sleep with it, unlike [[drug-sevoflurane|sevoflurane]].",
+  body: "It was first made in 1965, two years after [[drug-enflurane|enflurane]]. It did no harm to organs in tests, and its makers planned to release it in 1975. Shortly before that, Thomas Corbett reported liver tumors in mice that had been given it. More studies showed that the cause was a contaminant in the food of the mice, polybrominated biphenyls. The drug was released in 1981.\n\n[[person-eger|Edmond Eger]] worked on early studies of it in people. Its smell limits how fast a patient can be put to sleep with it, unlike [[drug-sevoflurane|sevoflurane]].",
   works: "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-halothane|halothane]]. [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.",
   dose: "To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes. To keep the patient asleep, 1% to 2.5% with nitrous oxide.",
   disagree: "A thesis from the University of Cape Town dates the release to 1981. The current label gives 1979 for the first American approval.",
   spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "1965", firstPatient: "Earliest found: a report published in 1972", approvals: "United States, 1979", maker: "Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539" },
-  sources: ["isoBall", "snaccEger", "labIso", "chau", "cdekEnfl", "frostIso", "whoEml", "satuito", "gwpUba"]
+  sources: ["isoBall", "lEger", "labIso", "chau", "spEnfl", "homiIso", "whoEml", "satuito", "gwpUba"]
 },
 {
   id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported", who: "John Stenlake", status: "use",
@@ -323,19 +323,19 @@ const DRUGS = [
 {
   id: "sevoflurane", name: "Sevoflurane", cls: "vol", year: 1990, yearIs: "approved in Japan", who: "Bernard Regan", status: "use",
   one: "Sevoflurane is mild enough to the airway for children to breathe it to sleep.",
-  body: "Japan approved it first, on January 23, 1990. The United States followed in June 1995. It has no sharp smell, and [[drug-isoflurane|isoflurane]] does.\n\nIt leaves the blood quickly, so patients wake soon after it is turned off. In 2023 the WHO added it to the lists of essential medicines for adults and for children. The committee noted that it warms the climate less than [[drug-halothane|halothane]] and isoflurane. [[person-eger|Edmond Eger]] helped to develop it.",
+  body: "Japan approved it first, on January 23, 1990. The United States followed in June 1995. It has no sharp smell, and [[drug-isoflurane|isoflurane]] does.\n\nIt leaves the blood quickly, so patients wake soon after it is turned off. In 2023 the WHO added it to the lists of essential medicines for adults and for children. The committee noted that it warms the climate less than [[drug-halothane|halothane]] and isoflurane. [[person-eger|Edmond Eger]] worked on early studies of it in people.",
   works: "Drugs of this kind strengthen GABA, which quiets nerve cells, or block NMDA receptors, which excite them.",
   dose: "To keep a patient asleep, 0.5% to 3% of the gas breathed. Its [[slang|MAC]] at the age of 40 is 2.1% in oxygen.",
   spec: { approvals: "Japan, 1990 and United States, 1995", mac: "2.1% at age 40", bloodGas: "0.63 to 0.69", route: "Inhaled", aka: "Ultane", family: "Organohalogen compound", made: "Early 1970s", firstPatient: "Earliest found: six volunteers, reported in February 1981", maker: "AbbVie, under license from Maruishi", who: "Listed in 2025", gwp: "195" },
-  sources: ["labSev", "whoSevo", "labIso", "who23", "snaccEger", "chirality", "sevoRev", "holaday", "whoEml", "gwpUba"]
+  sources: ["labSev", "whoSevo", "labIso", "who23", "lEger", "chirality", "sevoRev", "holaday", "whoEml", "gwpUba"]
 },
 {
   id: "desflurane", name: "Desflurane", cls: "vol", year: 1992, yearIs: "approved in the United States", who: "Edmond Eger and others", status: "lim",
   one: "Desflurane has been restricted in the European Union since January 1, 2026.",
-  body: "The United States approved it in 1992. [[person-eger|Edmond Eger]] helped to develop it. It dissolves very little in blood, so patients wake quickly. It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own. It should not be used to put children to sleep, unlike [[drug-sevoflurane|sevoflurane]].\n\nA kilogram of it warms the planet as much as 2.5 tonnes of carbon dioxide. A European regulation now allows it only when there is a medical reason.",
+  body: "The United States approved it in 1992. [[person-eger|Edmond Eger]] worked on early studies of it in people. It dissolves very little in blood, so patients wake quickly. It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own. It should not be used to put children to sleep, unlike [[drug-sevoflurane|sevoflurane]].\n\nA kilogram of it warms the planet as much as 2.5 tonnes of carbon dioxide. A European regulation now allows it only when there is a medical reason.",
   dose: "To keep an adult asleep, 2.5% to 8.5% of the gas breathed.",
   spec: { approvals: "United States, 1992", bloodGas: "0.424", route: "Inhaled", aka: "Suprane", family: "Halogenated ether", firstPatient: "Earliest found: volunteers, reported in January 1990", maker: "Baxter", who: "Not on the 2025 list", mac: "About 6%", gwp: "2,590", left: "Limited in the European Union because it warms the climate" },
-  sources: ["desg", "labDes", "snaccEger", "jonesDes", "whoEml", "satuito", "gwpUba"]
+  sources: ["desg", "labDes", "lEger", "jonesDes", "whoEml", "satuito", "gwpUba"]
 },
 {
   id: "rocuronium", name: "Rocuronium", cls: "rel", year: 1994, yearIs: "approved", who: "Organon", status: "use",
@@ -366,12 +366,12 @@ const DRUGS = [
 },
 {
   id: "rapacuronium", name: "Rapacuronium", cls: "rel", year: 1999, yearIs: "approved", who: "Organon", status: "gone",
-  one: "Rapacuronium was withdrawn in 2001, less than two years after its approval.",
-  body: "Organon sold it in the United States as Raplon. It was proposed as a replacement for [[drug-sux|succinylcholine]] when a breathing tube has to go in quickly. Reports followed of bronchospasm, in which the muscle around the airways tightens. Five deaths during its use were reported to the company. The company’s withdrawal letter went out from March 27, 2001.\n\nA group at Columbia University looked for the cause. In 2003 they reported that the drug binds one type of receptor in the airways, M2, more tightly than another, M3. They proposed that this makes the nerves release more acetylcholine, which tightens the airway muscle. US regulations list the drug, like [[drug-methoxyflurane|methoxyflurane]], among those withdrawn for reasons of safety or effectiveness.",
+  one: "Rapacuronium was withdrawn in 2001 after patients died of spasm of the airways.",
+  body: "It was sold in the United States as Raplon. It was proposed as a replacement for [[drug-sux|succinylcholine]] when a breathing tube has to go in quickly. Some patients had bronchospasm, in which the muscle around the airways tightens, and some of them died. The company said in a letter dated March 27, 2001, that it was taking back every batch. In 2012 the FDA announced that it was withdrawing the approval.\n\nA group at Columbia University looked for the cause. In 2003 they reported that the drug binds one type of receptor in the airways, M2, more tightly than another, M3. They proposed that this makes the nerves release more acetylcholine, which tightens the airway muscle. US regulations list the drug, like [[drug-methoxyflurane|methoxyflurane]], among those withdrawn for reasons of safety or effectiveness.",
   works: "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
   dose: "For placing a breathing tube, 1.5 mg/kg in a trial in 1999.",
   spec: { family: "Aminosteroid", approvals: "United States, August 1999", maker: "Organon", left: "Bronchospasm", aka: "Raplon", firstPatient: "Earliest found: Wierda and colleagues, September 1993", who: "Not on the 2025 list" },
-  sources: ["rap", "rapaTrachea", "rapaMech", "cfrWithdrawn", "rapaPK", "flemingRap", "wierdaRap", "whoEml"]
+  sources: ["frRapa", "rapaMech", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "bioRaplon", "wierdaRap", "whoEml"]
 },
 {
   id: "dexmedetomidine", name: "Dexmedetomidine", cls: "oth", year: 1999, yearIs: "approved", who: "Abbott", status: "use",

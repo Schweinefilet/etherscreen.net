@@ -57,9 +57,9 @@ const PEOPLE = [
 {
   id: "bier", name: "August Bier", life: "1861 to 1949", born: 1861, died: 1949, country: "Germany", base: "DE",
   one: "August Bier gave the first spinal anesthetic with cocaine in Kiel in 1898.",
-  body: "He injected a small amount of [[drug-cocaine|cocaine]] into the fluid around the spinal cord before the operation. On August 24, 1898, he and his assistant, August Hildebrandt, tried the method on each other. The syringe did not fit the needle, so Bier’s own injection failed. Hildebrandt’s worked, and he felt no pain when Bier hit his shin with an iron hammer. The two men then had dinner, with wine and cigars. Bier felt ill for nine days.\n\nIn 1908 he numbed a limb by injecting [[drug-procaine|procaine]] into its veins, and the method still has his name.",
-  disagree: "Some experts credit the first spinal to J. Leonard Corning, a neurologist in New York.",
-  sources: ["bier", "reigstadLocal"]
+  body: "He injected [[drug-cocaine|cocaine]] into the back of a man of 34 who needed part of his leg removed, and the man felt no pain. On August 24, 1898, Bier and his assistant, August Hildebrandt, tried the method on each other. The syringe did not fit the needle, so Bier’s own injection failed. Hildebrandt’s worked, and he felt no pain when his shin was hit hard with an iron hammer. Both had severe headaches that lasted almost a week.\n\nIn 1908 he numbed a limb by injecting [[drug-procaine|procaine]] into its veins, and the method still has his name.",
+  disagree: "In 1905 Hildebrandt wrote that the credit belonged to J. Leonard Corning, a neurologist in New York. Bier answered that Corning had done the groundwork without seeing what it was worth.",
+  sources: ["lBier", "oehmeBier", "reigstadLocal"]
 },
 {
   id: "herb", name: "Isabella Herb", life: "1863 or 1864 to 1943", born: 1863, died: 1943, country: "United States", base: "US",
@@ -96,8 +96,8 @@ const PEOPLE = [
 {
   id: "macintosh", name: "Robert Macintosh", life: "1897 to 1989", born: 1897, died: 1989, country: "New Zealand, then England", base: "GB",
   one: "Robert Macintosh became professor of anesthetics at Oxford in 1937.",
-  body: "He was born in Timaru, New Zealand, and came to Britain in the First World War. He was a pilot, and he was shot down on May 26, 1917. He tried several times to escape from prison camps. In a talk at a golf club he told Lord Nuffield that a gift to Oxford for new professors had left out anesthetics, and Nuffield added a chair. In the Second World War he advised the air force and the navy, and he helped to test life jackets.\n\n[[person-magill|Ivan Magill]] had published a laryngoscope for anesthetists in 1926. Macintosh gave his a [[kit-blade|curved blade]]. His book on spinal anesthesia warned of the danger behind [[case-woolley-roe|the Woolley and Roe case]]. He was knighted in 1955.",
-  sources: ["rcsMac", "aaMac", "timaruMac", "mclachlan", "roeCourt"]
+  body: "He was born in Timaru, New Zealand, and came to Britain in the First World War. He was a pilot, and he was shot down over France in 1917. He tried several times to escape from the Germans. Lord Nuffield insisted on the Oxford chair, and the university did not want it. In the Second World War he advised the air force and the navy, and he helped to test life jackets.\n\n[[person-magill|Ivan Magill]] had published a laryngoscope for anesthetists in 1926. Macintosh gave his a [[kit-blade|curved blade]]. His book on spinal anesthesia warned of the danger behind [[case-woolley-roe|the Woolley and Roe case]]. He was knighted in 1955.",
+  sources: ["aaMac", "lMac", "mclachlan", "roeCourt"]
 },
 {
   id: "apgar", name: "Virginia Apgar", life: "1909 to 1974", born: 1909, died: 1974, country: "United States", base: "US",
@@ -110,8 +110,8 @@ const PEOPLE = [
   id: "smith", name: "Scott Smith", life: "Dates not found", country: "United States", base: "US",
   order: 1911,
   one: "Scott Smith was paralyzed with curare while awake in 1946 to show that it does not dull the mind.",
-  body: "Doctors had begun to use [[drug-curare|curare]] in surgery four years before. The question was whether the drug also acted on the brain. On January 10, 1946, colleagues gave Smith enough to stop every muscle, and put a tube in his windpipe. He stayed fully conscious. He could still see, hear and smell as well as before. His brain waves did not change. The paralysis was then reversed with [[drug-neostigmine|neostigmine]].\n\nThe paper appeared in January 1947, in the journal Anesthesiology. It meant that a paralyzed patient needs another drug to be asleep. Decades later Smith still remembered the panic.",
-  sources: ["smith", "cur", "asa"]
+  body: "Doctors had begun to use [[drug-curare|curare]] in surgery four years before. The question was whether the drug also acted on the brain. On January 10, 1946, colleagues gave Smith enough to stop every muscle, and put a tube in his windpipe. He stayed fully conscious. When they lifted his eyelids he saw double, because his eyes could not move. He could feel pain. They recorded his brain waves to confirm that he was awake. The paralysis was then reversed with [[drug-neostigmine|neostigmine]].\n\nThe paper appeared in January 1947, in the journal Anesthesiology. It meant that a paralyzed patient needs another drug to be asleep. Decades later Smith still remembered the panic.",
+  sources: ["cur", "asa", "smith"]
 },
 {
   id: "ibsen", name: "Bjørn Ibsen", life: "1915 to 2007", born: 1915, died: 2007, country: "Denmark", base: "DK",
@@ -140,8 +140,8 @@ const PEOPLE = [
 {
   id: "eger", name: "Edmond Eger II", life: "1930 to 2017", born: 1930, died: 2017, country: "United States", base: "US",
   one: "Edmond Eger gave anesthesia a standard way to compare the strength of inhaled drugs.",
-  body: "He was born in Chicago on September 3, 1930, and joined the University of California, San Francisco, in 1960. In 1963 he and Giles Merkel published the first paper on [[slang|MAC]], the minimal anesthetic concentration. They measured how much gas had to be in the lungs to stop a dog from moving. The drug they studied was halopropane, which was later dropped.\n\nHe helped to develop [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]]. In his last two decades of research he tried to find out how inhaled anesthetics work. A former colleague wrote that the question is still open. He died on August 26, 2017.",
-  sources: ["csaEger", "ucsfEger", "lEger", "snaccEger"]
+  body: "He was born in Chicago on September 3, 1930, and joined the University of California, San Francisco, in 1960. In 1963 he and Giles Merkel published a way to find doses of two inhaled drugs that are equally strong. In 1965 he and two colleagues proposed one measure for all of them, [[slang|MAC]], the minimum alveolar concentration. It is the amount of gas in the lungs that stops half of patients from moving.\n\nHe worked on early studies in people of [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]]. In his last two decades of research he tried to find out how inhaled anesthetics work. He died on August 26, 2017.",
+  sources: ["lEger", "ucsfEger", "merkel63", "mac65"]
 },
 {
   id: "aoyagi", name: "Takuo Aoyagi", life: "1936 to 2020", born: 1936, died: 2020, country: "Japan", base: "JP",

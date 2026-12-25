@@ -13,7 +13,7 @@ import { KINDS, ROWS, ROOT, load, slug, bare, words, style, sentences, joinRows,
 import { cached, read, holds, nearest, done } from './read.mjs';
 
 const today = new Date().toISOString().slice(0, 10);
-const NUMBER = new Set(['year', 'born', 'died', 'left']);
+const NUMBER = new Set(['year', 'born', 'died', 'left', 'order']);
 const LISTY = new Set(['teachers', 'students', 'aka', 'related', 'months']);
 const TEXTY = new Set(['one', 'body', 'happened', 'why', 'changed', 'disagree', 'text', 'works', 'dose']);
 const isText = k => TEXTY.has(k) || k.startsWith('spec.');

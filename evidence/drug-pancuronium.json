@@ -13,7 +13,7 @@
   {"part":"spec.family","text":"Aminosteroid","type":"claim","source":"miller","quote":"synthetic aminosteroid pancuronium","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"Ireland, Pavulon, licensed in 1999 and withdrawn in 2003","type":"claim","source":"pavulonIE","quote":"PAVULON Licence status Withdrawn: 30/04/2003 Active substances PANCURONIUM BROMIDE","checked":"2026-12-25","also":[{"source":"pavulonIE","quote":"Licence issued 01/04/1999","checked":"2026-12-25"}]},
   {"part":"spec.aka","text":"Pavulon","type":"claim","source":"pavulonIE","quote":"PAVULON Licence status Withdrawn: 30/04/2003 Active substances PANCURONIUM BROMIDE","checked":"2026-12-25"},
-  {"part":"spec.made","text":"Hewett and Savage, 1964","type":"claim","source":"nmb","quote":"In 1964, Hewett and Savage synthesized an aminosteroidal with two quaternary ammonium groups.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"Hewett and Savage, 1964","type":"claim","source":"nmb","quote":"In 1964, Hewett and Savage synthesized an aminosteroidal with two quaternary ammonium groups","checked":"2026-12-25","unmatched":true},
   {"part":"spec.firstPatient","text":"Baird and Reid, pilot study, 1967","type":"claim","source":"bairdPilot","quote":"pancuronium bromide. A pilot study in man. Baird WL, Reid AM.","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Hospira (2019 label)","type":"claim","source":"labPan","quote":"Distributed by Hospira, Inc., Lake Forest, IL 60045 USA","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25"},

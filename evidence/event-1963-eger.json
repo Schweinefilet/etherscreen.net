@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"[[person-eger|Edmond Eger]] and Giles Merkel publish the first paper on [[slang|MAC]].","type":"claim","source":"csaEger","quote":"In 1963 Ted and Giles Merkel published the first paper describing depth of anesthesia in dogs as the","checked":"2026-12-25","unmatched":true}
+  {"part":"text","text":"[[person-eger|Edmond Eger]] and Giles Merkel publish a way to compare the strength of inhaled drugs, which leads to [[slang|MAC]].","type":"claim","source":"lEger","quote":"as a means of comparing their potencies","checked":"2026-12-25","unmatched":true,"also":[{"source":"merkel63","quote":"A comparative study of halothane and halopropane anesthesia including method for determining equipotency","unmatched":true,"checked":"2026-12-25"}]}
 ]

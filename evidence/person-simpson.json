@@ -7,5 +7,5 @@
   {"part":"body","text":"Simpson answered religious objections to painless birth in print.","para":true,"type":"claim","source":"embSimpson","quote":"Religiously, other individuals referenced the book of Genesis and Eve's original sin","checked":"2026-12-25"},
   {"part":"body","text":"He was made a baronet in 1866.","type":"claim","source":"embSimpson","quote":"Simpson was made first baronet in 1866, which gave him the prefix sir.","checked":"2026-12-25"},
   {"part":"disagree","text":"The Embryo Project reports that people objected on religious grounds.","type":"claim","source":"embSimpson","quote":"Religiously, other individuals referenced the book of Genesis and Eve's original sin","checked":"2026-12-25"},
-  {"part":"disagree","text":"Theodore Dalrymple, writing in the BMJ, holds that Simpson made the objections up himself.","type":"claim","source":"dalrymple","quote":"Simpson, being an avid self promoter, had made up the religious objections himself.","checked":"2026-12-25","unmatched":true}
+  {"part":"disagree","text":"Theodore Dalrymple, writing in the BMJ, holds that Simpson made the objections up himself.","type":"claim","source":"dalrymple","quote":"Simpson, being an avid self promoter, had made up the religious objections himself","checked":"2026-12-25","unmatched":true}
 ]

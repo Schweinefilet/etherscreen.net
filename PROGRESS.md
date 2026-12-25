@@ -6,21 +6,21 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
 
-`node goal.mjs`, run in parts on December 25 for the commit that gave the timeline, terms and news their ledgers, after `node build.mjs`:
+`node goal.mjs`, run in parts on December 25 for the commit after the second quote check, after `node build.mjs`:
 
 ```
-PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 327 sources.
-FAIL   2 Ledger        1 to fix. 1507 claims and 1 voice sentences. 0 quotes matched word for word against the page, 1922 not on this machine
+PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 333 sources.
+FAIL   2 Ledger        1 to fix. 1506 claims and 1 voice sentences. 227 quotes wait for the word for word check
 PASS   3 Sources       88 entries, 0 excused
 FAIL   4 Backlog       359 to fix. 342 leads
 FAIL   5 Old faults    15 to fix. 17 of 25 people worked mainly in the United States or Britain
 PASS   6 Addresses     88 pages, 254 old links
-FAIL   7 Links         sources changed since the last run are not asked yet
-PASS   8 Web of links  365 links between 88 entries
+FAIL   7 Links         43 new sources are not asked yet. It passed on the owner’s Mac at 7e751b4: 315 answered, 10 archived, 2 gone
+PASS   8 Web of links  366 links between 88 entries
 PASS   9 Browser       264 pages opened at 3 widths, light and dark, 1584 times in all
 PASS  10 Access        33 pages of every type, then the keyboard walk
 PASS  11 Weight        heaviest entry page 99 KB (drugs/ether/index.html)
-PASS  12 Style         10,755 words
+PASS  12 Style         10,789 words
 PASS  13 Pictures      0 pictures, shown 0 times
 PASS  14 People        17 living or recently dead people in 15 cases
 FAIL  15 Review        1 to fix
@@ -54,6 +54,9 @@ Gate 13 passes only because there are no pictures yet.
 - Spec sheets, December 25, at the owner’s request: 169 empty fields were filled, each with a source. 345 of 396 fields now hold a value. 17 were searched for and not found, and `evidence/_searches.json` says where. The other 34 have not been looked up or do not apply, such as a WHO listing for mafutsusan, and their rows are left out of the page. “Earliest found” in First patient means the earliest report we came across, not a claim that it was the first. The Orange Book dates for etomidate, midazolam and vecuronium come from a copy of the FDA data (grade C). Replace them with the FDA page when it can be opened. The MAC values for old inhaled drugs come from a veterinary school table of human values (grade C).
 - The line under the site name and the site description are both “The ultimate anesthesiology site.” by the owner’s word. Do not add to it.
 - First run of `tools/online.mjs` on the owner’s Mac, December 25: 1,155 quotes matched, 408 did not, and 10 sources gave no answer. Most misses had three causes. Papers that PubMed Central shows but does not hand out as a file, two-column PDFs read across the columns, and quotes copied through a tool that tidies text. `read.mjs` now reads PDFs in reading order too, opens a page in Chrome when its text only appears there, and uses the Internet Archive for a page that is gone. `verify` gives the closest words on the page for each miss, and takes them over when they are nearly the same, with the same numbers. Read every one of those against its sentence before trusting it.
+- Second run of `tools/online.mjs` (7e751b4), December 25: 129 quotes matched, 69 took the page’s own words, 204 were left, and gate 7 passed. The 69 were read against their sentences and all hold. For the 204, no source that gave trouble is relied on any more. PubMed Central stops our Chrome with a browser check on papers it does not hand out as a file, so nine papers are now cited at Europe PMC, which gives out the PDF. Scilit refuses, so fourteen papers are cited at PubMed. The Murray opinion is cited at HallApproved. Nothing left to check needs the Internet Archive.
+- Facts that changed with better sources, December 25: dantrolene was made by Snyder’s group in 1967, and Keith Ellis worked out how it acts and sent it to Harrison (Anesthesiology, 2017). The old text said that Ellis found it. Halothane was made in 1951, not 1955. MAC became a standard in a 1965 paper, and the 1963 paper only compared two drugs. Enflurane is dated by 1972, when it was approved. Bier’s headache lasted almost a week in one account and nine days in another, and the page gives the one we can open. Cut because no source that programs can open backs it: Macintosh’s talk with Nuffield at the golf club, the pills crushed before dantrolene could be injected, the count of five deaths under rapacuronium, Scott Smith’s sense of smell, Bier’s wine and cigars.
+- The cloud browser can open many sites that the shell there cannot, among them PubMed’s `efetch` address, which gives several abstracts at once. Read new sources there before citing them. It cannot open the Internet Archive.
 - Sources that refuse programs were replaced: the Greener paper on Academia, Plarr’s Lives, FindLaw, CourtListener, Justia, Becker’s, CSIRO, SAGE, Core, DrugBank, Paperity, Otago. Cut with them: Louise Speers and the second mouse study on isoflurane, 156 operations by Hanaoka, Simpson’s view of Greener’s death, Goodman Levy’s cats, the first midazolam report. Not one of these is known to be wrong. We could not check them.
 - Gate 12: 28 short entries rewritten from sources that were opened, sentence by sentence (12 drugs, 13 people, 3 kit) plus the Melbourne, bupivacaine and Murphey cases. Their quotes are `unmatched` until `verify` runs on a machine with web access.
 - Owner’s decision, December 25, 9:44 AM: drugs may carry a standard dose from a label or a primary paper, and how the drug works. The parts are `works` and `dose` on a drug. A dose sentence needs a grade A source, in the entry tool and in gate 3. Doses anywhere else still fail gate 12. Doses on 39 of 42 drugs: no grade A dose was found for mafutsusan, cyclopropane or trichloroethylene. Mechanisms on 39: none found for trichloroethylene, enflurane or desflurane. The 17 drugs that still carried old text were rewritten from sources in the same batch, so every drug has a ledger.

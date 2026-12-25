@@ -17,6 +17,6 @@
   {"part":"spec.aka","text":"Ketalar","type":"claim","source":"labKet","quote":"rapid rate of administration of KETALAR","checked":"2026-12-25"},
   {"part":"spec.family","text":"Arylcycloalkylamine","type":"claim","source":"ket","quote":"an arylcycloalkylamine that exists as S(+) and R(−) isomers","checked":"2026-12-25"},
   {"part":"spec.made","text":"Calvin Stevens, 1962","type":"claim","source":"ket","quote":"developed by Parke Davis consultant and organic chemist Calvin Stevens in 1962","checked":"2026-12-25"},
-  {"part":"spec.firstPatient","text":"August 3, 1964, University of Michigan","type":"claim","source":"ket","quote":"the first human anesthetic dose was administered on August 3, 1964 by two University of Michigan professors:","checked":"2026-12-25"},
+  {"part":"spec.firstPatient","text":"August 3, 1964, University of Michigan","type":"claim","source":"ket","quote":"the first human anesthetic dose was administered on August 3, 1964 by two University of Michigan professors","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25"}
 ]

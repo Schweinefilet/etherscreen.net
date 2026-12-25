@@ -16,7 +16,7 @@ const KIT = [
   id: "blade", name: "The Macintosh blade", year: 1943, yearIs: "introduced", who: "Robert Macintosh",
   one: "The Macintosh blade is a curved laryngoscope blade introduced in 1943.",
   body: "[[person-macintosh|Robert Macintosh]] found the idea during a morning of tonsil operations. He opened a patient’s mouth with a gag and saw the vocal cords in full view. Before the morning was over, his technician Richard Salt had soldered a blade from the gag to a laryngoscope handle.\n\nA straight blade passes beyond the epiglottis and lifts it. The tip of the Macintosh blade stops short, in the angle between the tongue and the epiglottis. Macintosh said that the curve was not the important part. He took no royalties. [[person-magill|Ivan Magill]] had designed a laryngoscope of his own in 1926.",
-  sources: ["lMacBlade", "rcsMac", "mclachlan"]
+  sources: ["lMacBlade", "lMac", "mclachlan"]
 },
 {
   id: "capnograph", name: "The capnograph", year: 1978, yearIs: "standard in the Netherlands", who: "No single inventor found",
@@ -33,8 +33,8 @@ const KIT = [
 {
   id: "lma", name: "The laryngeal mask", year: 1981, yearIs: "first prototype", who: "Archie Brain",
   one: "The laryngeal mask is an inflatable mask that sits over the voice box.",
-  body: "[[person-brain|Archie Brain]] made the first one at home in London in 1981. He had noticed that the space around the voice box was about the size and shape of a dentist’s nose mask. He made the early versions himself. A first study, of women having laparoscopy, came out in 1983.\n\nFactories began to make it in a range of sizes in 1987, and it went on sale in Britain in 1988. The Association of Anaesthetists says it has been used more than 350 million times. It could not be placed in [[case-bromiley|Elaine Bromiley]] in 2005.",
+  body: "[[person-brain|Archie Brain]] made the first one at home in London in 1981. He had noticed that the space around the voice box was about the size and shape of a dentist’s nose mask. He made the early versions himself. A first study, of women having laparoscopy, came out in 1983.\n\nIt went on sale in Britain in 1988. The Association of Anaesthetists says it has been used more than 350 million times. It could not be placed in [[case-bromiley|Elaine Bromiley]] in 2005.",
   disagree: "Brain says he first tried it in Folkestone. Life in the Fast Lane places the first use at the William Harvey Hospital in Ashford.",
-  sources: ["brainOral", "lBrain", "brainNews", "harmerFull"]
+  sources: ["brainOral", "lBrain", "harmerFull"]
 }
 ];

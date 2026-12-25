@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"[[person-bier|August Bier]] performs the first operation under spinal anesthesia, with [[drug-cocaine|cocaine]].","type":"claim","source":"bier","quote":"ON August 16, 1898, August Bier (1861–1949) performed the first operation with spinal anesthesia","checked":"2026-12-25","unmatched":true,"also":[{"source":"bier","quote":"cocaine intrathecally before performing the operation.","unmatched":true,"checked":"2026-12-25"}]}
+  {"part":"text","text":"[[person-bier|August Bier]] performs the first operation under spinal anesthesia, with [[drug-cocaine|cocaine]].","type":"claim","source":"lBier","quote":"August 16, 1898, Bier performed the first spinal anaesthetic using 3mL of 0.5% solution of cocaine","checked":"2026-12-25","unmatched":true}
 ]

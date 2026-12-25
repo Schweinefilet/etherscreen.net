@@ -2,7 +2,7 @@
 const TERMS = [
   { id: "ether-screen", name: "Ether screen", text: "The [[kit-screen|drape]] that stands between the anesthesiologist at the head of the table and the operation. It once kept ether fumes away from the surgeons.", sources: ["behind"] },
   { id: "second-gas-effect", name: "Second gas effect", text: "When [[drug-nitrous|nitrous oxide]] is given with another gas, the other gas builds up in the lungs faster. The blood takes up so much nitrous oxide that what stays behind is more concentrated.", sources: ["taheri", "secgas"] },
-  { id: "mac", name: "MAC", text: "Minimum alveolar concentration, the amount of gas that keeps half of patients still when the surgeon cuts. A low MAC means a strong drug. [[person-eger|Edmond Eger]] and Giles Merkel described it in 1963.", sources: ["lEger", "csaEger"] },
+  { id: "mac", name: "MAC", text: "Minimum alveolar concentration, the amount of gas that keeps half of patients still when the surgeon cuts. A low MAC means a strong drug. [[person-eger|Edmond Eger]] and two colleagues proposed it as a standard in 1965.", sources: ["lEger", "mac65"] },
   { id: "milk-of-amnesia", name: "Milk of amnesia", text: "A nickname for [[drug-propofol|propofol]], which is a white liquid.", sources: ["milk", "labPro"] },
   { id: "the-blood-brain-barrier", name: "The blood-brain barrier", text: "A joking name for the [[kit-screen|ether screen]], with the surgeon on one side and the anesthesiologist on the other.", sources: ["sdn"] },
   { id: "gas-passer", name: "Gas passer", text: "A slang name for an anesthesiologist.", sources: ["gasp"] },

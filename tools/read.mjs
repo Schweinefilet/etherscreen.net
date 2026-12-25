@@ -12,7 +12,7 @@ import { TOOLS, ROOT } from './lib.mjs';
 
 export const CACHE = join(TOOLS, 'cache');
 const AGENT = 'Mozilla/5.0 (compatible; source-checker/1.0)';
-const REFUSAL = /just a moment\.\.\.|enable javascript and cookies|captcha|access denied|403 forbidden|are you a robot|verify you are human|unusual traffic/i;
+const REFUSAL = /checking your browser|just a moment\.\.\.|enable javascript and cookies|captcha|access denied|403 forbidden|are you a robot|verify you are human|unusual traffic/i;
 const file = url => join(CACHE, createHash('sha1').update(url).digest('hex') + '.json');
 export const cached = url => existsSync(file(url)) ? JSON.parse(readFileSync(file(url), 'utf8')) : null;
 
@@ -49,7 +49,19 @@ const show = url => queue = queue.catch(() => {}).then(async () => {
 });
 export const done = async () => { await queue.catch(() => {}); await chrome?.close(); chrome = null; };
 
-// The copy that the Internet Archive holds, for a page that is gone. Never used for a site that refuses.
+// The copy that the Internet Archive holds, for a page that is gone or a site that is down. Never used for a site that refuses.
+// The Archive answers few requests at a time, so its pages are asked for one by one, and after "too many requests" we wait as long as it says.
+let line = Promise.resolve();
+const fromArchive = url => line = line.catch(() => {}).then(async () => {
+  let r;
+  for (const wait of [30, 60, 120, 0]) {
+    r = await fetch(url, { headers: { 'user-agent': AGENT }, signal: AbortSignal.timeout(90000) }).catch(() => null);
+    if (r && r.status !== 429 && r.status < 500) break;
+    const say = +r?.headers.get('retry-after'); if (wait) { const s = say > 0 && say < 300 ? say : wait; console.log(`The Internet Archive asks us to wait ${s} seconds.`); await new Promise(done => setTimeout(done, s * 1000)); }
+  }
+  await new Promise(done => setTimeout(done, 5000));
+  return r;
+});
 const archived = url => { try { const a = Object.values(JSON.parse(readFileSync(join(ROOT, 'evidence', '_links.json'), 'utf8'))).find(l => l.url === url)?.archive; return a?.replace(/(\/web\/\d+)\//, '$1id_/'); } catch { return null; } };
 
 export async function read(url, fresh = false, look = false) {
@@ -57,7 +69,7 @@ export async function read(url, fresh = false, look = false) {
   if (kept?.v === 2 && (!look || kept.shown || kept.pdf)) return kept;
   let from = url, m;
   // The National Library of Medicine offers its open papers and abstracts to programs at these addresses.
-  if (m = url.match(/PMC(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=${m[1]}`;
+  if (m = url.match(/ncbi\.nlm\.nih\.gov\/.*PMC(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=${m[1]}`;
   else if (m = url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${m[1]}&rettype=abstract&retmode=text`;
   let r, why;
   for (let i = 0; i < (from.includes('eutils') ? 5 : 2); i++) {
@@ -66,7 +78,7 @@ export async function read(url, fresh = false, look = false) {
     if (r && !(r.status === 429 && from.includes('eutils'))) break;
     await new Promise(done => setTimeout(done, 1500 * 2 ** i * (.7 + Math.random())));
   }
-  if ([404, 410].includes(r?.status) && archived(url)) { from = archived(url); try { r = await fetch(from, { headers: { 'user-agent': AGENT }, signal: AbortSignal.timeout(60000) }); } catch { /* keep the first answer */ } }
+  if ((!r || [404, 410, 500, 502, 503, 504].includes(r.status)) && archived(url)) { const copy = await fromArchive(archived(url)); if (copy) { from = archived(url); r = copy; } }
   if (!r) throw new Error(`no answer from ${new URL(from).host} (${why?.cause?.code ?? why?.name}). Try again later.`);
   const type = r.headers.get('content-type') || '', bytes = Buffer.from(await r.arrayBuffer());
   let text, shown = false, pdf = false;

@@ -10,7 +10,7 @@
   {"part":"works","text":"Remifentanil switches on opioid receptors, which dulls pain and slows breathing.","type":"claim","source":"remif","quote":"a synthetic opioid receptor agonist","checked":"2026-12-25","also":[{"source":"dcUlt","quote":"Serious, life-threatening, or fatal respiratory depression may occur with use of ULTIVA","checked":"2026-12-25"}]},
   {"part":"dose","text":"To start anesthesia in adults, 0.5 to 1 mcg/kg each minute by infusion, with another anesthetic.","type":"claim","source":"dcUlt","quote":"should be administered at an infusion rate of 0.5 to 1 mcg/kg/min","checked":"2026-12-25"},
   {"part":"dose","text":"The rate is lowered once the breathing tube is in.","type":"claim","source":"dcUlt","quote":"the infusion rate of ULTIVA should be decreased in accordance with the dosing guidelines","checked":"2026-12-25"},
-  {"part":"spec.family","text":"Opioid, a 4-anilidopiperidine","type":"claim","source":"remif","quote":"It is a 4-anilidopiperidine with ester side chain,","checked":"2026-12-25"},
+  {"part":"spec.family","text":"Opioid, a 4-anilidopiperidine","type":"claim","source":"remif","quote":"It is a 4-anilidopiperidine with ester side chain","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, 1996","type":"claim","source":"dcUlt","quote":"Initial U.S. Approval: 1996","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Ultiva","type":"claim","source":"dcUlt","quote":"administration of ULTIVA","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: 24 surgical patients, reported in November 1993","type":"claim","source":"westRemi","quote":"24 patients undergoing elective inpatient surgery","checked":"2026-12-25","unmatched":true},
