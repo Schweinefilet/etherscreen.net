@@ -9,5 +9,8 @@ const CAUSES = {
   fire: 'Fire or explosion',
   breathing: 'Failure to breathe',
   monitoring: 'Lack of monitoring',
-  field: 'Anesthesia outside a hospital'
+  field: 'Anesthesia outside a hospital',
+  untreated: 'Pain left untreated',
+  consent: 'Consent and research ethics',
+  supply: 'Drug supply'
 };

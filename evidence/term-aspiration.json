@@ -1,5 +1,5 @@
 [
   {"part":"text","text":"Stomach contents get into the windpipe and the lungs.","type":"claim","source":"tLucas25","quote":"Pulmonary aspiration is a condition in which stomach contents are inhaled into the windpipe and lungs.","checked":"2026-12-25"},
   {"part":"text","text":"The danger of it is why patients [[term-fasting|fast]] before surgery.","type":"claim","source":"tGuler26","quote":"The purpose of preoperative fasting is to reduce gastric contents and minimize the risk of aspiration.","checked":"2026-12-25"},
-  {"part":"text","text":"One hospital study counted it once in about 8,300 cases.","type":"claim","source":"tZhou25","quote":"A retrospective study indicates that the incidence of pulmonary aspiration was 1:8,325.","checked":"2026-12-25"}
+  {"part":"text","text":"One study that looked back at patient records counted it once in about 8,300 cases.","type":"claim","source":"tZhou25","quote":"A retrospective study indicates that the incidence of pulmonary aspiration was 1:8,325.","checked":"2026-12-25"}
 ]

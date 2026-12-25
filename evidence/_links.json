@@ -1019,7 +1019,7 @@
   "ok": true
  },
  "dewolf": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2235802",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6591846/",
   "checked": "2026-12-25",
   "ok": true
  },
@@ -1367,7 +1367,7 @@
   "ok": true
  },
  "karhu": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1368383",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1675577/",
   "checked": "2026-12-25",
   "ok": true
  },
@@ -2863,11 +2863,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "tRamkumar25": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643153",
-  "checked": "2026-12-25",
-  "ok": true
- },
  "tMyatra25": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155",
   "checked": "2026-12-25",
@@ -3080,11 +3075,6 @@
  },
  "tRuenhunsa26": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749280",
-  "checked": "2026-12-25",
-  "ok": true
- },
- "tAlreyes26": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13752151",
   "checked": "2026-12-25",
   "ok": true
  },
@@ -4610,6 +4600,936 @@
  },
  "tKono26": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693878",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "gabaRev": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11695389",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "gabaPhen": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953830",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "gabaGhit": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8380214",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "franks84": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6462249/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "jurd03": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12475885/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kissin23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36917547/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "baiTrek": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13794677",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wiest26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12413878",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "macStat": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30422569/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kumarMac": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11694852",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "woodb63": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14053370/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kety51": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14833874/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "egerSaid05": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15781517/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "taheri99": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10475324/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hughes92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1539843/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "remiNeo": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13605714",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sufIcu": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13412574",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "nap5a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25204236/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "nap5b": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25204237/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "claimsAware": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10201677/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "alkire08": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18988836/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sanders17": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27984262/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "lennertz23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35618535/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mashour21": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8163502",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "marks73": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4683747/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pain5000": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970827",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "iasp20": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32694387/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "asapsYil": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13705988",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "asapsYoon": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11439044",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "roth18": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29761867/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "lipBite": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9549682",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pandIft": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12220573",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "apgar53": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13083014/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "aap15": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26416932/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "apgStat": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29262097/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "apgRace": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12511204",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "aldrete70": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/5534693/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pacuTools": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811074",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "halo66": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/5953371/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "halo68": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/5694147/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "keiding14": {
+  "url": "https://arxiv.org/pdf/1503.02853",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "read69": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5068092",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "birnie21": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8975204",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "avma01": {
+  "url": "https://www.avma.org/javma-news/2001-12-15/evolution-pain-management-children-holds-parallels-animals-december-15-2001",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "iflLawson": {
+  "url": "https://www.iflscience.com/in-1985-a-newborn-underwent-heart-surgery-without-pain-relief-because-doctors-didnt-think-babies-could-feel-pain-81717",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "friesen": {
+  "url": "https://ronlitman.substack.com/p/remembering-the-classics-does-the",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "aap87": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3627897/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "lawson88": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3389776/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "denholmFai": {
+  "url": "https://www.scotcourts.gov.uk/media/xntppx1s/fai-darren-denholm.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hlDent98": {
+  "url": "https://api.parliament.uk/historic-hansard/written-answers/1998/nov/19/dental-treatment-and-anaesthesia",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hlDent00": {
+  "url": "https://api.parliament.uk/historic-hansard/written-answers/2000/sep/27/dental-services-anaesthesia-and-sedation",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "robertsDent": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6953638",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kron01": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11388546/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "meakin01": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11388548/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "rajchert02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11867363/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "parke92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1393073/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bray98": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9836214/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labDipr17": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/019627s066lbl.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "krajcova15": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4642662",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "zionApp": {
+  "url": "https://static.case.law/ad2d/183/cases/0386-01.json",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bell03": {
+  "url": "https://einsteinmed.edu/uploadedFiles/EJBM/20Bell36.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "nycrr405": {
+  "url": "https://www.law.cornell.edu/regulations/new-york/10-NYCRR-405.4",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "zionPenn": {
+  "url": "https://pennstatelawreview.org/?p=4191",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "abdur05": {
+  "url": "https://static.case.law/sw3d/181/cases/0292-01.json",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "apAware04": {
+  "url": "https://www.nbcnews.com/health/health-news/awake-during-surgery-rare-frightening-flna1C9447664",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "cbsAware04": {
+  "url": "https://www.cbsnews.com/news/under-anesthesia-but-still-aware",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sebel04": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15333419/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "jcAware04": {
+  "url": "https://psnet.ahrq.gov/issue/preventing-and-managing-impact-anesthesia-awareness",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ictAware": {
+  "url": "https://www.infectioncontroltoday.com/view/joint-commission-issues-alert-patient-awareness-under-anesthesia",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "nap5Pandit": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25204697/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "rcnPolio53": {
+  "url": "https://rcnarchive.rcn.org.uk/volumes/101/Volume%20101%20Page%2082",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "facsBeecher": {
+  "url": "https://facs.org/for-medical-professionals/news-publications/news-and-articles/bulletin/2022/04/beechers-bombshell-and-the-complicated-history-of-informed-consent",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "statBeecher": {
+  "url": "https://www.statnews.com/2016/06/16/bioethics-lsd-henry-knowles-beecher/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaConsent66": {
+  "url": "https://www.govinfo.gov/content/pkg/FR-1966-08-30/pdf/FR-1966-08-30.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "cookFda": {
+  "url": "https://www.govinfo.gov/content/pkg/USCOURTS-caDC-12-05176/pdf/USCOURTS-caDC-12-05176-0.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "dpicLund": {
+  "url": "https://deathpenaltyinfo.org/pharmaceutical-company-restricts-access-to-drug-used-in-u-s-executions.md",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ukPropExp": {
+  "url": "https://www.gov.uk/government/news/new-export-control-of-propofol-announced",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "eu1352": {
+  "url": "https://www.legislation.gov.uk/eur/2011/1352/data.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "npsa21": {
+  "url": "https://xerte.nottingham.ac.uk/USER-FILES/26366-paaae-site/media/2007-NRLS-0396-Epidural-injectns-PSA-2007-03-28-v1.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "niSwindon": {
+  "url": "https://4ni.co.uk/uk-national-news/71307/epidural-drug-death-mother-killed-unlawfully",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "chopsy10": {
+  "url": "https://chopsybaby.com/magazine/?p=8255",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "goldIshak": {
+  "url": "https://static.case.law/ne2d/720/cases/1175-01.json",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mehta13": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23422795/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaFires": {
+  "url": "https://fda.gov/media/83903/download",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "brisReport": {
+  "url": "https://bristol-inquiry.org.uk/final_report/the_report.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hcBristol": {
+  "url": "https://api.parliament.uk/historic-hansard/commons/2001/jul/18/bristol-royal-infirmary-inquiry",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ewingFai": {
+  "url": "https://www.scotcourts.gov.uk/media/4cjcwbip/fai-gordon-ewing.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "npsEtherT": {
+  "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000366_text",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "rusdome": {
+  "url": "https://www.russellmuseum.org/?p=384",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mghlib": {
+  "url": "https://libguides.massgeneral.org/mghhistory/ether",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "friends": {
+  "url": "https://friendsofthepublicgarden.org/tour/ether-monument/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "nlmMon": {
+  "url": "https://digirepo.nlm.nih.gov/pdf/nlm:nlmuid-101208021-bk",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "woodnlm": {
+  "url": "https://hmddirectory.nlm.nih.gov/hmddir/print_collection/56",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wikW": {
+  "url": "https://en.wikipedia.org/wiki/Wood_Library-Museum_of_Anesthesiology",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "long1": {
+  "url": "https://crawfordlong.org",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "long2": {
+  "url": "https://crawfordlong.org/?p=9",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hstage": {
+  "url": "https://www.hartfordstage.org/stagenotes/ether-dome/tour",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bushn": {
+  "url": "https://bushnellpark.org/?p=2230",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ced1": {
+  "url": "https://cedarhillfoundation.org/notable-monument/wells-monument/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ced2": {
+  "url": "https://cedarhillfoundation.org/?p=1090",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "snowucla": {
+  "url": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_c.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "snowhim": {
+  "url": "https://himetop.unicampus.it/the-broad-street-pump-replica/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "snowroyal": {
+  "url": "https://www.royalparks.org.uk/visit/parks/brompton-cemetery/famous-graves-burials/dr-john-snow-1813-1858",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "snowpmc": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9925902",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "snowg3": {
+  "url": "https://waymarking.com/waymarks/wmN2K8_John_Snow_Brompton_Cemetery_London_UK",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "snowg2": {
+  "url": "https://www.findagrave.com/memorial/12443",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "visitw": {
+  "url": "https://visitwakayama.jp/en/attractions/detail_507.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "lexB": {
+  "url": "https://lex.dk/Blegdamshospitalet",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "aaHer": {
+  "url": "https://anaesthetists.org/Home/Heritage-centre",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "gk1": {
+  "url": "https://www.anzca.edu.au/resources/museum/significance-assessment-april-2023.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "gk2": {
+  "url": "https://www.geoffreykayemuseum.org.au/about/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hesQ": {
+  "url": "https://portal.historicenvironment.scot/designation/LB29561",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "simpcan": {
+  "url": "https://www.scottish-people.info/features/featurefirst8059.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "rcpe": {
+  "url": "https://www.rcpe.ac.uk/walkingtour/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "simpov": {
+  "url": "https://ddo.openvirtualworlds.org/omeka/items/show/1836",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "oot5": {
+  "url": "https://oldoperatingtheatre.com/about/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "oot2": {
+  "url": "https://hmddirectory.nlm.nih.gov/hmddir/print_collection/182",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ndox": {
+  "url": "https://www.ouh.nhs.uk/anaesthetic-fellowships/about/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ndsm": {
+  "url": "https://collection.sciencemuseumgroup.org.uk/people/cp120895",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sid1": {
+  "url": "https://www.nationalarchives.gov.uk/hospital-records/hospitals/92/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sid3": {
+  "url": "https://ezitis.myzen.co.uk/queenmarysidcup.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sid4": {
+  "url": "https://www.lam-sid-lhs.co.uk/sir-harold-gillies",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "che2": {
+  "url": "https://derbyshirevch.org/?p=655",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "che4": {
+  "url": "https://her.derbyshire.gov.uk/Monument/MDR23372",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kiel1": {
+  "url": "https://lakartidningen.se/digitala-arkivet/digitala-arkivet-1998/spinalanestesin-firar-100-arsjubileum-i-ar-mannen-och-nalarna-som-ar-dess-histor/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "aoaBier": {
+  "url": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/August-Bier-1861-1949",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ct6": {
+  "url": "https://www.heartofcapetown.co.za",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hct3": {
+  "url": "https://www.heartofcapetown.co.za/operating-theatres/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ct1": {
+  "url": "https://blogs.uct.ac.za/memory/?p=14604",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mut4": {
+  "url": "https://muttermuseum.org/about/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mut1": {
+  "url": "https://library.jefferson.edu/archives/collections/highlights/Anesthesia",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mor2": {
+  "url": "https://digirepo.nlm.nih.gov/pdf/nlm:nlmuid-101495446-bk",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mor1": {
+  "url": "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101604516-bk",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "morimr": {
+  "url": "https://storage.imrpress.com/IMR/hmed/application/10.12968/hmed.2018.79.7.417.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bro2": {
+  "url": "https://www.rbht.nhs.uk/sites/default/files/Misc/Panel%20displays%20-%20merged-compressed.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "brgard": {
+  "url": "https://londongardenstrust.org/conservation/inventory/site-record/?ID=KAC122",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "brlost": {
+  "url": "https://ezitis.myzen.co.uk/royalbrompton.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sm1": {
+  "url": "https://www.sciencemuseum.org.uk/see-and-do/medicine-wellcome-galleries",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "smEar": {
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co75860/early-inhaler-for-ether-anaesthesia",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "smMort": {
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co75839/copy-of-mortons-inhaler-for-ether-anaesthesia",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "smsearch": {
+  "url": "https://collection.sciencemuseumgroup.org.uk/search/objects/museum/science-museum/gallery/medicine:-the-wellcome-galleries?q=anaesthetic",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "umassL": {
+  "url": "https://libraryguides.umassmed.edu/ether_painting",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "linda": {
+  "url": "https://www.lindahall.org/about/news/scientist-of-the-day/ether-dome",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "gac": {
+  "url": "https://artsandculture.google.com/asset/early-operation-using-ether-for-anesthesia-southworth-hawes/5AGzvXMm37XXmA",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "harv1": {
+  "url": "https://harvardartmuseums.org/collections/object/285736",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fst": {
+  "url": "https://fstoppers.com/historical/famous-ether-daguerreotype-shows-wrong-patient-904225",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pbsE": {
+  "url": "https://www.pbs.org/newshour/health/the-medical-story-behind-thomas-eakins-gory-masterpiece",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "phEnc": {
+  "url": "https://philadelphiaencyclopedia.org/?p=15584",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pafa": {
+  "url": "https://www.pafa.org/museum/collection/item/portrait-dr-samuel-d-gross-gross-clinic",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pmaG": {
+  "url": "https://philamuseum.org/collection/object/299524",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "penn": {
+  "url": "https://archives.upenn.edu/?p=12208",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "awk3": {
+  "url": "https://m.scoop.co.nz/stories/GE0711/S00150.htm",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "coma1": {
+  "url": "https://www.kirkusreviews.com/book-reviews/a/robin-cook-11/coma/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tcmC": {
+  "url": "https://www.tcm.com/articles/18758/coma",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sfeC": {
+  "url": "https://sf-encyclopedia.com/entry/coma",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bfiG": {
+  "url": "https://bfidatadigipres.github.io/martin%20scorsese%20selects%20hidden%20gems%20of%20british%20cinema/2024/09/08/green-for-danger",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tcmG": {
+  "url": "https://www.tcm.com/articles/183485/green-for-danger",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wikGFDf": {
+  "url": "https://en.wikipedia.org/wiki/Green_for_Danger_(film)",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tcmGM": {
+  "url": "https://www.tcm.com/articles/88175/the-great-moment",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "er1": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19297069/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "cprtv": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26296584/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "baus": {
+  "url": "https://www.baus.org.uk/museum/1450/crawford_long_usa",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "baus2": {
+  "url": "https://www.baus.org.uk/museum/1451/william_morton_transkei",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "lindaL": {
+  "url": "https://www.lindahall.org/crawford-long/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "stpmc": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3590535",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wfsa": {
+  "url": "https://wfsahq.org/our-work/advocacy/campaigns/world-anaesthesia-day/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wordpm": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28654424/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hol1": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27456290/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hol2": {
+  "url": "https://www.americanheritage.com/holmes-anesthesia",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bu": {
+  "url": "https://www.bu.edu/articles/2014/birth-of-anesthesia-the-play",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hswil": {
+  "url": "https://hartfordstage.org/stagenotes/ether-dome/wilson",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sign": {
+  "url": "https://www.gutenberg.org/cache/epub/2097/pg2097.txt",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "shht": {
+  "url": "https://www.historytoday.com/node/56289",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "shsm": {
+  "url": "https://blog.sciencemuseum.org.uk/the-addictive-history-of-medicine-the-curious-case-of-the-7-percent-solution",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "smgGil": {
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co66839",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "welG": {
+  "url": "https://wellcomecollection.org/works/watu9tbc",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "docjt": {
+  "url": "https://japantimes.co.jp/culture/2016/02/20/books/book-reviews/doctors-wife-fictionalizes-life-japans-pioneering-anesthetist",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kado": {
+  "url": "https://globalcinema.kadokawa.co.jp/library/entry-3398.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wikDW": {
+  "url": "https://en.wikipedia.org/wiki/The_Doctor%27s_Wife_(Ariyoshi_novel)",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wjws": {
+  "url": "https://en.wikisource.org/wiki/Subjective_Effects_of_Nitrous_Oxide",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wjvar": {
+  "url": "https://www.gutenberg.org/cache/epub/621/pg621.txt",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "wjpm": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29559088/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "asa2": {
+  "url": "https://tsa.org/bulletin/january-2016/page3-2/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "asa3": {
+  "url": "https://ronlitman.substack.com/p/reader-response-1c4",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "atlT": {
+  "url": "https://atlasobscura.com/articles/twilight-sleep-childbirth-1910s-feminists",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bmjT": {
+  "url": "https://blogs.bmj.com/medical-humanities/?p=3936",
   "checked": "2026-12-25",
   "ok": true
  }

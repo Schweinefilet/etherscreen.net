@@ -10,5 +10,5 @@
   {"part":"body","text":"The surgeon also got a wound without blood.","type":"claim","source":"lBier","quote":"provided a blood free surgical site","checked":"2026-12-25"},
   {"part":"body","text":"He called it direct vein anesthesia.","type":"claim","source":"asa","quote":"which he called \"direct vein anaesthesia\"","checked":"2026-12-25"},
   {"part":"body","text":"It still carries his name.","type":"claim","source":"reigstadLocal","quote":"Metoden kalles fremdeles Biers blokade","checked":"2026-12-25"},
-  {"part":"body","text":"The label of [[drug-lidocaine|lidocaine]] lists this use today, and says that the cuff method is essential to its safety.","type":"claim","source":"labLid","quote":"tourniquet technique is essential in the performance of intravenous regional anesthesia","checked":"2026-12-25"}
+  {"part":"body","text":"The label of [[drug-lidocaine|lidocaine]] lists this use today, and says that proper use of the double cuff is essential.","type":"claim","source":"labLid","quote":"Proper use of the double tourniquet technique is essential in the performance of intravenous regional anesthesia","checked":"2026-12-25"}
 ]

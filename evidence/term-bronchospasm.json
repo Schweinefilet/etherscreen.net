@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"Wheezing from tightened airways in the lungs.","type":"claim","source":"tGohar26","quote":"Refractory wheezing or bronchospasm can be due to common obstructive airway disorders.","checked":"2026-12-25"},
+  {"part":"text","text":"A tightening of the airways in the lungs, often with wheezing.","type":"claim","source":"tGohar26","quote":"expressed on airway smooth muscle cells and mediate bronchoconstriction when activated","checked":"2026-12-25","also":[{"source":"tGohar26","quote":"Refractory wheezing or bronchospasm can be due to common obstructive airway disorders.","checked":"2026-12-25"}]},
   {"part":"text","text":"Under anesthesia it pushes up the pressure in the airways, less air gets in, and the carbon dioxide trace of the [[kit-capnograph|capnograph]] rises slowly.","type":"claim","source":"tSato26","quote":"it causes an increase in airway pressure and a decrease in tidal volume, which is visualized as a prolonged expiratory upstroke on capnometry","checked":"2026-12-25"}
 ]

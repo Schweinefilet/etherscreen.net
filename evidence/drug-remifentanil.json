@@ -1,5 +1,5 @@
 [
-  {"part":"one","text":"Remifentanil is an opioid whose effect fades within 5 to 10 minutes of stopping it.","type":"claim","source":"dcUlt","quote":"Analgesic activity will subside within 5 to 10 minutes after discontinuation of administration of ULTIVA.","checked":"2026-12-25"},
+  {"part":"one","text":"Remifentanil is an opioid whose pain relief fades within 5 to 10 minutes of stopping it.","type":"claim","source":"dcUlt","quote":"Analgesic activity will subside within 5 to 10 minutes after discontinuation of administration of ULTIVA.","checked":"2026-12-25"},
   {"part":"body","text":"A team at Glaxo Wellcome discovered it, and the FDA approved it in 1996.","type":"claim","source":"remi","quote":"the team at Glaxo Wellcome, who had discovered remifentanil","checked":"2026-12-25","also":[{"source":"dcUlt","quote":"Initial U.S. Approval: 1996","checked":"2026-12-25"}]},
   {"part":"body","text":"Enzymes in the blood and tissues break it down.","type":"claim","source":"remif","quote":"metabolized by nonspecific blood and tissue esterases to the renally excreted, inactive metabolite","checked":"2026-12-25"},
   {"part":"body","text":"Other opioids depend on an organ to remove them.","type":"claim","source":"remif","quote":"unlike other opioids that depend on end organ elimination for drug clearance","checked":"2026-12-25"},

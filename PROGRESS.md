@@ -4,7 +4,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Where it stands, December 25, 2026
 
-M0 is done and tagged `m0`. M1 waits only for its review: three samples of 40 claims had 5, 5 and 4 wrong, each time all were fixed and relatives were looked for, and a fourth sample is drawn. The entries for drugs, people, kit, techniques and terms (M3 to M5) are over their targets and still need links in, waveforms, family trees and their own reviews. Ideas, the job, countries, fields, hard history, places, documents, myths, culture and pictures are not started. Cases need 15 more and events 128.
+M0 is done and tagged `m0`. M1 waits only for its review: four samples of 40 claims had 5, 5, 4 and 6 wrong. Each time all were fixed and relatives were looked for. After the fourth, every sentence not yet read by a reviewer was read against the words round its quote, and all faults found were fixed. A fifth sample is drawn. Drugs, people, kit, cases, techniques, ideas, places, culture and terms are over their targets. They still need links in, waveforms, family trees and their own reviews. The job, countries, fields, hard history, documents, myths and pictures are not in yet, and events need 128 more.
 
 `node goal.mjs`, run in four parts at the same time after `node build.mjs`:
 
@@ -13,14 +13,14 @@ PASS   1 Data          All good. 86 drugs, 74 people, 16 kit, 15 case files, 17 
 PASS   2 Ledger        3420 claims and 2 voice sentences. 4611 quotes matched word for word against the page (59 s)
 PASS   3 Sources       208 entries, 0 excused
 FAIL   4 Backlog       161 to fix. 342 leads. drug 86/75, person 74/60, kit 16/16, case 15/30, tech 17/16, idea 0/14, field 0/11, job 0/9, place 0/20, doc 0/25, myth 0/14
-FAIL   5 Old faults    7 to fix. 37 of 74 people worked mainly in the United States or Britain
-PASS   6 Addresses     208 pages, 254 old links (76 s)
-PASS   7 Links         32258 internal links. Sources: 911 answered, 1 archived
-FAIL   8 Web of links  76 to fix. 796 links between 208 entries
-PASS   9 Browser       386 pages opened at 3 widths, light and dark, 2316 times in all (75 s)
-PASS  10 Access        37 pages of every type, then the keyboard walk
+FAIL   5 Old faults    4 to fix. 37 of 74 people worked mainly in the United States or Britain
+PASS   6 Addresses     280 pages, 254 old links (99 s)
+PASS   7 Links         41141 internal links. Sources: 1101 answered, 1 archived
+FAIL   8 Web of links  130 to fix. 1008 links between 280 entries
+PASS   9 Browser       461 pages opened at 3 widths, light and dark, 2766 times in all (97 s)
+PASS  10 Access        46 pages of every type, then the keyboard walk
 PASS  11 Weight        heaviest entry page 138 KB (drugs/sugammadex/index.html)
-PASS  12 Style         28,915 words
+PASS  12 Style         39,688 words
 PASS  13 Pictures      0 pictures, shown 0 times
 PASS  14 People        17 living or recently dead people in 15 cases
 FAIL  15 Review        3 to fix. review-2026-12-25-m1-1798234421058.json: 40 claims, 4 wrong, seed 919453
@@ -95,6 +95,8 @@ How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/
 - Batch of 90 entries: 17 techniques, 49 people, 10 kit, 14 drugs. Links to Fields pages that do not exist yet were taken out and wait in a list outside the repo: put a link to `field-childbirth`, `field-children`, `field-war`, `field-pain`, `field-heart` and `field-intensive-care` into people and techniques when those pages exist.
 - Dropped people: Hewitt, Botsford, Rovenstine, Mushin, Elam, Morris and Shang Deyan, for lack of sources that open. 37 of 74 people are based in the United States or Britain, which is the limit. Add one from elsewhere before the next from either.
 - The Sudbury case now rests on the debates of the Ontario legislature of March and May 1974 as well (grade A).
+- Batch of 72 entries: 15 ideas, 15 cases, 23 places and 19 on culture. `data/causes.js` has three new keys: `untreated`, `consent` and `supply`. Dropped from culture: “The House of God” and “Hits Under Ether”, with reasons in the backlog. The Chesterfield hospital in `place` entries is taken to be the old Royal.
+- Reading of every sentence no reviewer had seen: about 2,750 rows. 112 sentences said more than their page and 63 had a quote that did not carry the whole sentence. All were fixed. The common faults were the year of printing given as the year of the event, a patient group or a cap on the total dose left out, “most”, “first” or “half” without backing, and quotes cut too short. Two of the worst: maximum doses of lidocaine without their caps, and an ether study placed in Malta that was done in Uganda.
 
 ## Done
 
@@ -113,13 +115,13 @@ How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/
 
 ## Not reviewed, treat as unproven
 
-- Every entry has a ledger, but no fresh reader has checked them yet. That is the M1 review.
+- Entries from M4, M5 and M8 were read once against their sources by the reader described in the repair log, but have no milestone review yet.
 
 ## The next three steps
 
-1. Run `node tools/online.mjs` on a machine whose shell can open websites, such as the owner’s Mac. 109 quotes and 16 sources wait for it. Mend what it lists in `evidence/_unmatched.txt` (gates 2 and 7).
-2. Add the formula and the structure to the 42 drugs (owner’s request, above).
-3. Run the M1 review of 40 claims with a fresh reader, fix the misses and tag `m1`. Then go on in the order of GOAL.md. Gate 5 is large: eleven Fields pages, pictures, a second source for 30 countries, violet and green drugs, and people from outside the United States and Britain. Gate 4 is the backlog of 342 leads.
+1. Fifth M1 review of 40 claims with a fresh reader. Fix the misses. With at most one wrong, tag `m1`, then review M2 to M5 the same way.
+2. Add the events, countries and documents that are being researched, then write myths, the job, hard history and the eleven Fields pages.
+3. Links in for new entries (gate 8), waveforms, family trees, pages `access`, `mortality` and `labels`, map switches, about 60 pictures.
 
 ## Setting up a machine
 

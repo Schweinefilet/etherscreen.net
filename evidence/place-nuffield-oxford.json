@@ -1,0 +1,9 @@
+[
+  {"part":"one","text":"Oxford’s hospital calls its Nuffield Department the first independent department of anesthesia in Europe.","type":"claim","source":"ndox","quote":"which became the first independent department of anaesthesia in Europe","checked":"2026-12-25"},
+  {"part":"body","text":"In 1936 Lord Nuffield offered the university a large gift, and he wanted part of it to pay for a professor of anesthetics.","type":"claim","source":"ndsm","quote":"1936 - Lord Nuffield bestows large benefaction on University of Oxford, including request for Anaesthetics' clinical chair.","checked":"2026-12-25"},
+  {"part":"body","text":"The university turned that part down until he withdrew the whole gift.","type":"claim","source":"ndsm","quote":"University refused the offer for anaesthetics until Nuffield withdrew his entire benefaction","checked":"2026-12-25"},
+  {"part":"body","text":"[[person-macintosh|Robert Macintosh]] got the chair in 1937.","type":"claim","source":"aaMac","quote":"appointed Nuffield Professor of Anaesthetics in Oxford in 1937","checked":"2026-12-25"},
+  {"part":"body","text":"He gave the laryngoscope the [[kit-blade|curved blade]] that has his name.","type":"claim","source":"lMac","quote":"A new laryngoscope in the Lancet, introducing the curved Macintosh laryngoscope blade","checked":"2026-12-25"},
+  {"part":"body","text":"Today the hospital department is in the John Radcliffe Hospital and has 140 consultants.","para":true,"type":"claim","source":"ndox","quote":"The Nuffield Department of Anaesthetics is housed within the John Radcliffe Hospital. It employs 140 anaesthetic consultants","checked":"2026-12-25"},
+  {"part":"body","text":"They cover 48 operating rooms.","type":"claim","source":"ndox","quote":"covering 48 operating theatres","checked":"2026-12-25"}
+]

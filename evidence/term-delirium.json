@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"Sudden confusion that comes and goes, with trouble thinking and sleeping.","type":"claim","source":"tShiraishi26","quote":"a transient organic neuropsychiatric syndrome characterized by sudden cognitive impairment, altered levels of consciousness, and disturbances in sleep and arousal","checked":"2026-12-25"},
+  {"part":"text","text":"Sudden confusion that passes, with trouble thinking and sleeping.","type":"claim","source":"tShiraishi26","quote":"a transient organic neuropsychiatric syndrome characterized by sudden cognitive impairment, altered levels of consciousness, and disturbances in sleep and arousal","checked":"2026-12-25"},
   {"part":"text","text":"It is common in intensive care after surgery and more likely in old age.","type":"claim","source":"tUnver26","quote":"Delirium is a common and serious postoperative complication in intensive care units","checked":"2026-12-25","also":[{"source":"tShiraishi26","quote":"delirium is more likely to occur in the elderly","checked":"2026-12-25"}]}
 ]

@@ -101,21 +101,21 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | kit | The nerve stimulator | written kit-nerve-stimulator |  |
 | kit | The video laryngoscope | written kit-video-laryngoscope |  |
 | kit | The brain monitor | written kit-brain-monitor |  |
-| case | The National Halothane Study | open | |
-| case | Jeffrey Lawson | open | |
-| case | The British dental anesthetic deaths | open | |
-| case | Rapacuronium | open | |
-| case | Propofol infusion syndrome | open | |
-| case | Libby Zion | open | |
-| case | Awareness and the people who campaigned about it | open | |
-| case | The Copenhagen ward as a whole | open | |
-| case | Beecher’s ethics paper | open | |
-| case | The execution drug shortage | open | |
-| case | A wrong-route injection | open | |
-| case | An operating room fire | open | |
-| case | The first lipid rescue | open | |
-| case | The Bristol heart surgery inquiry | open | |
-| case | Libby Lee and other cases with a coroner’s record | open | |
+| case | The National Halothane Study | written case-halothane-study |  |
+| case | Jeffrey Lawson | written case-jeffrey-lawson |  |
+| case | The British dental anesthetic deaths | written case-dental-deaths |  |
+| case | Rapacuronium | written case-rapacuronium |  |
+| case | Propofol infusion syndrome | written case-propofol-infusion |  |
+| case | Libby Zion | written case-zion |  |
+| case | Awareness and the people who campaigned about it | written case-awareness-campaign |  |
+| case | The Copenhagen ward as a whole | written case-copenhagen-ward |  |
+| case | Beecher’s ethics paper | written case-beecher-paper |  |
+| case | The execution drug shortage | written case-execution-drugs |  |
+| case | A wrong-route injection | written case-epidural-iv |  |
+| case | An operating room fire | written case-frostick |  |
+| case | The first lipid rescue | written case-lipid-rescue |  |
+| case | The Bristol heart surgery inquiry | written case-bristol |  |
+| case | Libby Lee and other cases with a coroner’s record | written case-ewing |  |
 | tech | General anesthesia | written tech-general |  |
 | tech | Balanced anesthesia | written tech-balanced |  |
 | tech | Total intravenous anesthesia | written tech-tiva |  |
@@ -133,21 +133,21 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | tech | Awake craniotomy | written tech-awake-craniotomy |  |
 | tech | Hypnosis and mesmerism | written tech-hypnosis |  |
 | tech | Acupuncture anesthesia | written tech-acupuncture |  |
-| idea | How anesthetics work | open | |
-| idea | The Meyer and Overton rule | open | |
-| idea | GABA | open | |
-| idea | MAC | open | |
-| idea | The stages of ether | open | |
-| idea | The triad | open | |
-| idea | Uptake and distribution | open | |
-| idea | Context-sensitive half-time | open | |
-| idea | Awareness | open | |
-| idea | Consciousness | open | |
-| idea | Pain as a thing worth treating | open | |
-| idea | The physical status score | open | |
-| idea | Mallampati | open | |
-| idea | The Apgar score | open | |
-| idea | The Aldrete score | open | |
+| idea | How anesthetics work | written idea-mechanism |  |
+| idea | The Meyer and Overton rule | written idea-meyer-overton |  |
+| idea | GABA | written idea-gaba |  |
+| idea | MAC | written idea-mac |  |
+| idea | The stages of ether | written idea-stages |  |
+| idea | The triad | written idea-triad |  |
+| idea | Uptake and distribution | written idea-uptake |  |
+| idea | Context-sensitive half-time | written idea-half-time |  |
+| idea | Awareness | written idea-awareness |  |
+| idea | Consciousness | written idea-consciousness |  |
+| idea | Pain as a thing worth treating | written idea-pain |  |
+| idea | The physical status score | written idea-physical-status |  |
+| idea | Mallampati | written idea-mallampati |  |
+| idea | The Apgar score | written idea-apgar |  |
+| idea | The Aldrete score | written idea-aldrete |  |
 | field | Childbirth | open | |
 | field | Children | open | |
 | field | The heart | open | |
@@ -169,29 +169,29 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | job | Hours handoffs and fatigue | open | |
 | job | Addiction in the profession | open | |
 | job | Who may do it | open | |
-| place | The Ether Dome | open | |
-| place | The Ether Monument | open | |
-| place | The Wood Library-Museum | open | |
-| place | The Crawford Long Museum | open | |
-| place | Horace Wells in Hartford | open | |
-| place | The Broad Street pump | open | |
-| place | Hanaoka’s house Shunrinken | open | |
-| place | Blegdam Hospital | open | |
-| place | The Anaesthesia Heritage Centre in London | open | |
-| place | The Geoffrey Kaye Museum | open | |
-| place | Simpson’s house at 52 Queen Street | open | |
-| place | The Old Operating Theatre in London | open | |
-| place | The Nuffield Department in Oxford | open | |
-| place | Sidcup and the Queen’s Hospital | open | |
-| place | Woolley and Roe’s hospital in Chesterfield | open | |
-| place | Eyam or Snow’s grave at Brompton | open | |
-| place | Kiel where the first spinal was given | open | |
-| place | Groote Schuur and the Heart of Cape Town Museum | open | |
-| place | The Mütter Museum | open | |
-| place | Morton’s grave at Mount Auburn | open | |
-| place | Magill’s Royal Brompton | open | |
-| place | The Science Museum in London | open | |
-| place | The Horace Wells grave at Cedar Hill | open | |
+| place | The Ether Dome | written place-ether-dome |  |
+| place | The Ether Monument | written place-ether-monument |  |
+| place | The Wood Library-Museum | written place-wood-library-museum |  |
+| place | The Crawford Long Museum | written place-crawford-long-museum |  |
+| place | Horace Wells in Hartford | written place-wells-hartford |  |
+| place | The Broad Street pump | written place-broad-street-pump |  |
+| place | Hanaoka’s house Shunrinken | written place-shunrinken |  |
+| place | Blegdam Hospital | written place-blegdam-hospital |  |
+| place | The Anaesthesia Heritage Centre in London | written place-museum-of-anaesthesia |  |
+| place | The Geoffrey Kaye Museum | written place-kaye-museum |  |
+| place | Simpson’s house at 52 Queen Street | written place-simpson-house |  |
+| place | The Old Operating Theatre in London | written place-old-operating-theatre |  |
+| place | The Nuffield Department in Oxford | written place-nuffield-oxford |  |
+| place | Sidcup and the Queen’s Hospital | written place-sidcup |  |
+| place | Woolley and Roe’s hospital in Chesterfield | written place-chesterfield |  |
+| place | Eyam or Snow’s grave at Brompton | written place-snow-grave |  |
+| place | Kiel where the first spinal was given | written place-kiel |  |
+| place | Groote Schuur and the Heart of Cape Town Museum | written place-groote-schuur |  |
+| place | The Mütter Museum | written place-mutter-museum |  |
+| place | Morton’s grave at Mount Auburn | written place-morton-grave |  |
+| place | Magill’s Royal Brompton | written place-brompton-hospital |  |
+| place | The Science Museum in London | written place-science-museum |  |
+| place | The Horace Wells grave at Cedar Hill | written place-cedar-hill |  |
 | doc | Bigelow 1846 on insensibility | open | |
 | doc | Long 1849 | open | |
 | doc | Morton’s patent 4848 | open | |
@@ -237,27 +237,27 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | myth | Anesthesia damages the old brain | open | |
 | myth | Children and one anesthetic | open | |
 | myth | Anesthesiologists are not doctors | open | |
-| culture | Hinckley’s painting The First Operation with Ether | open | |
-| culture | The Southworth and Hawes daguerreotype | open | |
-| culture | The Gross Clinic and the Agnew Clinic | open | |
-| culture | The film Awake | open | |
-| culture | Coma by Robin Cook | open | |
-| culture | Green for Danger | open | |
-| culture | The Great Moment | open | |
+| culture | Hinckley’s painting The First Operation with Ether | written culture-first-operation-with-ether |  |
+| culture | The Southworth and Hawes daguerreotype | written culture-ether-daguerreotypes |  |
+| culture | The Gross Clinic and the Agnew Clinic | written culture-gross-and-agnew-clinics |  |
+| culture | The film Awake | written culture-awake |  |
+| culture | Coma by Robin Cook | written culture-coma |  |
+| culture | Green for Danger | written culture-green-for-danger |  |
+| culture | The Great Moment | written culture-great-moment |  |
 | culture | The House of God | open | |
-| culture | ER and Grey’s Anatomy at the head of the table | open | |
-| culture | Stamps for anesthesia | open | |
-| culture | World Anaesthesia Day | open | |
-| culture | The word anesthesia | open | |
+| culture | ER and Grey’s Anatomy at the head of the table | written culture-tv-medical-dramas |  |
+| culture | Stamps for anesthesia | written culture-stamps |  |
+| culture | World Anaesthesia Day | written culture-world-anaesthesia-day |  |
+| culture | The word anesthesia | written culture-word-anesthesia |  |
 | culture | Hits Under Ether or The Exquisite Horror of ether dreams | open | |
-| culture | Dr Jekyll or Sherlock Holmes and cocaine | open | |
-| culture | Laughing gas prints by Gillray | open | |
-| culture | The Ether Monument’s inscription | open | |
-| culture | The Doctor’s Wife novel about Hanaoka | open | |
-| culture | William James on nitrous oxide | open | |
-| culture | Michael Crichton or Frankenstein | open | |
-| culture | Poppies and the ASA lighthouse seal | open | |
-| culture | Twilight sleep in the magazines | open | |
+| culture | Dr Jekyll or Sherlock Holmes and cocaine | written culture-sherlock-holmes |  |
+| culture | Laughing gas prints by Gillray | written culture-gillray-laughing-gas |  |
+| culture | The Ether Monument’s inscription | written culture-ether-monument-words |  |
+| culture | The Doctor’s Wife novel about Hanaoka | written culture-doctors-wife |  |
+| culture | William James on nitrous oxide | written culture-william-james |  |
+| culture | Michael Crichton or Frankenstein | written culture-coma |  |
+| culture | Poppies and the ASA lighthouse seal | written culture-asa-seal |  |
+| culture | Twilight sleep in the magazines | written culture-twilight-sleep-magazines |  |
 | hard | Long’s enslaved patient | open | |
 | hard | Surgery on enslaved women without ether | open | |
 | hard | Beecher’s 1966 paper and his own past | open | |

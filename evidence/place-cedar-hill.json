@@ -1,0 +1,13 @@
+[
+  {"part":"one","text":"Horace Wells and his wife, Elizabeth, lie at Cedar Hill Cemetery under a monument of 1909.","type":"claim","source":"ced2","quote":"his wife Elizabeth were originally buried in Hartford’s Old North Cemetery and were moved here in 1908","checked":"2026-12-25","also":[{"source":"ced1","quote":"Charles T. Wells erected this monument in honor of his father, Horace Wells, in 1909.","checked":"2026-12-25"}]},
+  {"part":"body","text":"[[person-wells|Wells]] died in New York in 1848.","type":"claim","source":"lhWells","quote":"died in a New York City prison cell on January 24, 1848","checked":"2026-12-25"},
+  {"part":"body","text":"He and Elizabeth were first buried in Hartford’s Old North Cemetery, and they were moved here in 1908.","type":"claim","source":"ced2","quote":"his wife Elizabeth were originally buried in Hartford’s Old North Cemetery and were moved here in 1908","checked":"2026-12-25"},
+  {"part":"body","text":"Their son, Charles, put up the monument in 1909.","type":"claim","source":"ced1","quote":"Charles T. Wells erected this monument in honor of his father, Horace Wells, in 1909.","checked":"2026-12-25"},
+  {"part":"body","text":"Louis Potter and Montague Flagg designed it.","type":"claim","source":"ced1","quote":"Louis Potter of New York and Montague Flagg of Hartford designed the monument.","checked":"2026-12-25"},
+  {"part":"body","text":"The front reads “There shall be no pain”.","para":true,"type":"claim","source":"ced1","quote":"The front piece reads “There shall be no pain”","checked":"2026-12-25"},
+  {"part":"body","text":"Morning glories on the left go with the words “I awaken to glory”.","type":"claim","source":"ced1","quote":"the left sculpture depicts morning glories and is inscribed “I awaken to glory”","checked":"2026-12-25"},
+  {"part":"body","text":"Poppies on the right go with “I sleep to awaken”.","type":"claim","source":"ced1","quote":"the right sculpture depicts poppies and is inscribed “I sleep to awaken.”","checked":"2026-12-25"},
+  {"part":"body","text":"Thieves took the two end pieces in the early 1980s.","type":"claim","source":"ced1","quote":"the end pieces were stolen in the early 1980s","checked":"2026-12-25"},
+  {"part":"body","text":"The sculptor Anatole Mikhailov made new ones, and the work was finished in 2004.","type":"claim","source":"ced1","quote":"sculptor Anatole Mikhailov reproduced the end sculptures","checked":"2026-12-25","also":[{"source":"ced1","quote":"Completed in 2004","checked":"2026-12-25"}]},
+  {"part":"body","text":"The city has [[place-wells-hartford|more memorials to Wells]].","type":"claim","source":"hstage","quote":"This bronze plaque created by Enoch S. Woods in honor of Horace Wells was erected in 1894","checked":"2026-12-25"}
+]

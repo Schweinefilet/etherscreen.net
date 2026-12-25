@@ -11,7 +11,7 @@
   {"part":"works","text":"Tetracaine steadies the membrane of a nerve cell, so that the nerve’s signal neither starts nor travels.","type":"claim","source":"tetraLab","quote":"stabilizes the neuronal membrane and prevents initiation and transmission of nerve impulses","checked":"2026-12-25"},
   {"part":"works","text":"Enzymes in the blood break it down.","type":"claim","source":"tetraLab","quote":"detoxified by plasma esterases to aminobenzoic acid","checked":"2026-12-25"},
   {"part":"dose","text":"For spinal anesthesia of the legs, 10 mg.","type":"claim","source":"tetraLab","quote":"Perineum and lower extremities 1.0 (= 10 mg)","checked":"2026-12-25"},
-  {"part":"dose","text":"For anesthesia up to the lower edge of the ribs, 15 to 20 mg.","type":"claim","source":"tetraLab","quote":"Up to costal margin(= 15 mg to 20 mg)","checked":"2026-12-25"},
+  {"part":"dose","text":"For anesthesia up to the lower edge of the ribs, 15 to 20 mg, but more than 15 mg is rarely needed.","type":"claim","source":"tetraLab","quote":"Doses exceeding 15 mg are rarely required and should be used only in exceptional cases","checked":"2026-12-25","also":[{"source":"tetraLab","quote":"Up to costal margin(= 15 mg to 20 mg)","checked":"2026-12-25"}]},
   {"part":"spec.family","text":"Ester local anesthetic","type":"claim","source":"tetraLab","quote":"local anesthetic of the ester-linkage type","checked":"2026-12-25"},
   {"part":"spec.made","text":"Otto Eisleb, 1928","type":"claim","source":"asa","quote":"Tetracaine (Amethocaine) synthesized O Eisleb.","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"1933, by Kless","type":"claim","source":"asa","quote":"First used clinically by Kless in 1933","checked":"2026-12-25"},

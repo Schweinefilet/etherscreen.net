@@ -1,0 +1,12 @@
+[
+  {"part":"one","text":"Citizens of Boston put up the monument on William Morton’s grave at Mount Auburn Cemetery.","type":"claim","source":"mor2","quote":"Over his grave in Mount Auburn cemetery, Boston, is a monument “erected by citizens of Boston","checked":"2026-12-25"},
+  {"part":"body","text":"[[person-morton|Morton]] had shown [[drug-ether|ether]] in public in 1846.","type":"claim","source":"changEther","quote":"On October 16, 1846, Morton publicly administered inhaled ether to a patient at Massachusetts General Hospital","checked":"2026-12-25"},
+  {"part":"body","text":"He died poor.","type":"claim","source":"mor2","quote":"He died financially poor.","checked":"2026-12-25"},
+  {"part":"body","text":"An appeal went out for money for a simple monument and for his family.","type":"claim","source":"mor1","quote":"desire to erect a simple monument over his remains at Mount Auburn, and also to make some* provision for his surviving family","checked":"2026-12-25"},
+  {"part":"body","text":"The doctor Jacob Bigelow wrote the words on the stone.","type":"claim","source":"mor2","quote":"written by the late Dr. Jacob Bigelow, of Boston","checked":"2026-12-25"},
+  {"part":"body","text":"They call Morton “inventor and revealer of anaesthetic inhalation”.","para":true,"type":"claim","source":"mor2","quote":"William T. G. Morton, inventor and revealer of Anaesthetic Inhalation.","checked":"2026-12-25"},
+  {"part":"body","text":"Before him, the stone says, surgery was agony “in all time”.","type":"claim","source":"mor2","quote":"Before whom, in all time, surgery was agony.","checked":"2026-12-25"},
+  {"part":"body","text":"It ends with the words “since whom science has control of pain”.","type":"claim","source":"mor2","quote":"Since whom science has control of pain.","checked":"2026-12-25"},
+  {"part":"body","text":"In Hartford, the base of a statue gives [[person-wells|Horace Wells]] the title “the discoverer of anaesthesia”.","type":"claim","source":"hstage","quote":"HORACE WELLS THE DISCOVERER OF ANAESTHESIA.","checked":"2026-12-25"},
+  {"part":"disagree","text":"A medical journal gives the first line as “inventor and revealer of inhalation anaesthesia”.","type":"claim","source":"morimr","quote":"Inventor and revealer of inhalation anaesthesia: before whom, surgery was agony","checked":"2026-12-25"}
+]

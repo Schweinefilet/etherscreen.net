@@ -1,0 +1,9 @@
+[
+  {"part":"one","text":"Preston Sturges made a film in 1944 about William Morton and the discovery of ether anesthesia.","type":"claim","source":"tcmGM","quote":"The Great Moment (1944), Sturges' one movie of the period that wasn't an all-out comedy","checked":"2026-12-25","also":[{"source":"tcmGM","quote":"The film tells the true story of W.T.G. Morton, the Boston dentist","checked":"2026-12-25"}]},
+  {"part":"body","text":"Joel McCrea plays [[person-morton|Morton]].","type":"claim","source":"tcmGM","quote":"Cast: Joel McCrea (W.T.G. Morton)","checked":"2026-12-25"},
+  {"part":"body","text":"The story starts in 1868, after his death, and then goes back.","type":"claim","source":"tcmGM","quote":"starting in 1868, after Morton's death, then flashing back through various periods of his life","checked":"2026-12-25"},
+  {"part":"body","text":"Sturges took it from the book Triumph over Pain by René Fülöp-Miller.","type":"claim","source":"tcmGM","quote":"Sturges based his script on Rene Fulop-Miller's book Triumph over Pain","checked":"2026-12-25"},
+  {"part":"body","text":"Many people disputed the claim in the book that Morton was the first or only discoverer.","type":"claim","source":"tcmGM","quote":"Many disputed its claims that Morton was the first or sole discoverer of ether as an anesthetic.","checked":"2026-12-25"},
+  {"part":"body","text":"[[person-long|Crawford Long]] had used [[drug-ether|ether]] in an operation in 1842.","type":"claim","source":"smgMorton","quote":"Dr. Crawford Williamson Long first used ether as an anesthetic during surgery on March 30, 1842.","checked":"2026-12-25"},
+  {"part":"body","text":"The film was first called Great Without Glory.","para":true,"type":"claim","source":"tcmGM","quote":"The film version, originally titled Great Without Glory","checked":"2026-12-25"}
+]

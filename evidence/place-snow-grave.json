@@ -1,0 +1,13 @@
+[
+  {"part":"one","text":"John Snow was buried in Brompton Cemetery in London in 1858.","type":"claim","source":"snowpmc","quote":"He died from a stroke aged 45, in 1858. He was buried in London's Brompton Cemetery, where his final memorial lies.","checked":"2026-12-25"},
+  {"part":"body","text":"[[person-snow|Snow]] studied the effects of [[drug-ether|ether]] and [[drug-chloroform|chloroform]] and made instruments for giving them.","type":"claim","source":"snowroyal","quote":"He studied the effects of ether and chloroform, which could be fatal, and developed instruments for putting patients safely to sleep","checked":"2026-12-25"},
+  {"part":"body","text":"He died of a stroke at 45.","type":"claim","source":"snowpmc","quote":"He died from a stroke aged 45, in 1858.","checked":"2026-12-25"},
+  {"part":"body","text":"Colleagues and friends put up the first monument on the grave.","type":"claim","source":"snowg3","quote":"erected over his grave by his professional brethren and friends","checked":"2026-12-25"},
+  {"part":"body","text":"Its lettering was restored in 1938 by anesthetists from Britain and the United States.","type":"claim","source":"snowg3","quote":"Inscription restored in 1938 by members of the Section of Anaesthetics of the Royal Society of Medicine and Anaesthetists in the United States of America","checked":"2026-12-25"},
+  {"part":"body","text":"An air raid destroyed the monument in April 1941.","para":true,"type":"claim","source":"snowg3","quote":"The original memorial to John Snow was destroyed by enemy action in April 1941.","checked":"2026-12-25"},
+  {"part":"body","text":"The stone there now is a copy.","type":"claim","source":"snowg2","quote":"This is a replica.","checked":"2026-12-25"},
+  {"part":"body","text":"The Association of Anaesthetists put it up in September 1951.","type":"claim","source":"snowg3","quote":"This replica was erected by the Association of Anaesthetists of great Britain and Ireland in September 1951","checked":"2026-12-25"},
+  {"part":"body","text":"The [[place-broad-street-pump|Broad Street pump]] in Soho is his other landmark in London.","type":"claim","source":"snowucla","quote":"the replica of the Broad Street pump","checked":"2026-12-25"},
+  {"part":"disagree","text":"The text of the stone as copied by a visitor says the monument was restored in 1895.","type":"claim","source":"snowg3","quote":"Restored in 1895 by Sir Benjamin W Richardson FRCS and a few surviving friends","checked":"2026-12-25"},
+  {"part":"disagree","text":"Another page on the grave gives 1885.","type":"claim","source":"snowg2","quote":"It was restored in 1885 and in 1938.","checked":"2026-12-25"}
+]

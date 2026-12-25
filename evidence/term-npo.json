@@ -1,4 +1,4 @@
 [
   {"part":"text","text":"Short for the Latin nil per os, nothing by mouth.","type":"claim","source":"tCorovic26","quote":"keeping patients NPO (“nil per os”) after midnight","checked":"2026-12-25"},
-  {"part":"text","text":"It is the order to [[term-fasting|fast]] before a procedure, and in many hospitals it still begins at midnight.","type":"claim","source":"tCorovic26","quote":"nearly half of the sites still followed traditional NPO from midnight protocols for morning procedures","checked":"2026-12-25"}
+  {"part":"text","text":"It is the order to [[term-fasting|fast]] before a procedure, and many anesthesiologists still let it begin at midnight.","type":"claim","source":"tDeMeyer26","quote":"approximately 50.4% of surveyed anaesthetists in Canada, Australia and New Zealand, and Europe still follow a 'nil per os from midnight' approach","checked":"2026-12-25","also":[{"source":"tCorovic26","quote":"nearly half of the sites still followed traditional NPO from midnight protocols for morning procedures","checked":"2026-12-25"}]}
 ]

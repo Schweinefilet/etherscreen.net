@@ -6,6 +6,6 @@
   {"part":"body","text":"A straight blade passes beyond the epiglottis and lifts it.","para":true,"type":"claim","source":"lMacBlade","quote":"Rather than passing beyond the epiglottis and directly lifting it, as with straight laryngoscopes","checked":"2026-12-25"},
   {"part":"body","text":"The tip of the Macintosh blade stops short, in the angle between the tongue and the epiglottis.","type":"claim","source":"lMacBlade","quote":"when its short curved blade is in position the tip will fit into the angle","checked":"2026-12-25"},
   {"part":"body","text":"Macintosh said that the curve was not the important part.","type":"claim","source":"lMacBlade","quote":"The curve, although convenient when intubating with naturally curved tubes, is not of primary importance","checked":"2026-12-25"},
-  {"part":"body","text":"He took no royalties.","type":"claim","source":"lMacBlade","quote":"Macintosh did not seek patent protection elsewhere and received no royalties from the instrument.","checked":"2026-12-25"},
-  {"part":"body","text":"[[person-magill|Ivan Magill]] had designed a laryngoscope of his own in 1926.","type":"claim","source":"mclachlan","quote":"The improved laryngoscope for anaesthetists published by Magill in 1926","checked":"2026-12-25"}
+  {"part":"body","text":"He received no royalties from it.","type":"claim","source":"lMacBlade","quote":"Macintosh did not seek patent protection elsewhere and received no royalties from the instrument.","checked":"2026-12-25"},
+  {"part":"body","text":"[[person-magill|Ivan Magill]] had published a laryngoscope of his own in 1926.","type":"claim","source":"mclachlan","quote":"The improved laryngoscope for anaesthetists published by Magill in 1926","checked":"2026-12-25"}
 ]

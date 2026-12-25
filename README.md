@@ -8,7 +8,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 
 ## Where things are
 
-- `data/` holds everything a reader reads. `drugs.js`, `people.js`, `kit.js`, `techniques.js`, `cases.js`, `events.js`, `terms.js` and `news.js` are the entries. `causes.js` holds the case categories. `sources.js` holds every link under a short key, with a grade from A to D. `figures.js` holds the numbers in the charts. `workforce.js` holds the numbers behind the map and `world.js` the country outlines, made by `tools/make-map.mjs`. `site.js` holds the pages about the site itself. `old-links.json` maps the old # addresses to the new ones.
+- `data/` holds everything a reader reads. `drugs.js`, `people.js`, `kit.js`, `techniques.js`, `ideas.js`, `cases.js`, `places.js`, `culture.js`, `events.js`, `terms.js` and `news.js` are the entries. `causes.js` holds the case categories. `sources.js` holds every link under a short key, with a grade from A to D. `figures.js` holds the numbers in the charts. `workforce.js` holds the numbers behind the map and `world.js` the country outlines, made by `tools/make-map.mjs`. `site.js` holds the pages about the site itself. `old-links.json` maps the old # addresses to the new ones.
 - `evidence/` holds one ledger per entry: each sentence, its source, an exact quote and the date. It is not published.
 - `js/` holds the scripts that run in the reader’s browser, `css/site.css` is the look, `img/drape.webp` is the cloth and the bar in the header, made by `tools/make-drape.sh`, and `fonts/` holds the one font.
 - `tools/` holds the workshop:
