@@ -164,7 +164,7 @@ const GATES = {
     for (const f of distPages(root)) { const t = unhtml(readFileSync(join(root, 'dist', f), 'utf8')); if (/[\u2013\u2014]/.test(t)) bad.push(`dist/${f}: dash used as punctuation`); }
     const order = { drug: 'year', kit: 'year', case: 'year', person: 'born', doc: 'year' };
     for (const [k, K] of Object.entries(KINDS)) if (k !== 'page') {
-      const l = [...d[K.list]].sort((a, b) => order[k] ? a[order[k]] - b[order[k]] : a.name.localeCompare(b.name));
+      const l = [...d[K.list]].sort((a, b) => order[k] ? (a[order[k]] ?? a.order) - (b[order[k]] ?? b.order) : a.name.localeCompare(b.name));
       for (let i = 1; i < l.length; i++) for (const p of ['one', K.parts[0]]) if (l[i][p] && opening(l[i][p]) === opening(l[i - 1][p] ?? '')) bad.push(`${k}-${l[i].id} and ${k}-${l[i - 1].id} open the same way: "${opening(l[i][p])}"`);
     }
     return { bad, note: `${n.toLocaleString('en-US')} words` };

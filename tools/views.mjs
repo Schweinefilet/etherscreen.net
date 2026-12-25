@@ -13,7 +13,7 @@ const day = Math.floor(Date.now() / 864e5), daily = l => l[day % l.length];
 
 export function setup(d, { links, ledger, SITE }) {
   const by = { drug: 'year', kit: 'year', case: 'year', person: 'born', doc: 'year' };
-  for (const [k, K] of Object.entries(KINDS)) d[K.list].sort((a, b) => by[k] ? a[by[k]] - b[by[k]] : (a.order ?? 99) - (b.order ?? 99) || a.name.replace(/^The /, '').localeCompare(b.name.replace(/^The /, '')));
+  for (const [k, K] of Object.entries(KINDS)) d[K.list].sort((a, b) => by[k] ? (a[by[k]] ?? a.order) - (b[by[k]] ?? b.order) : (a.order ?? 99) - (b.order ?? 99) || a.name.replace(/^The /, '').localeCompare(b.name.replace(/^The /, '')));
   d.EVENTS.sort((a, b) => a.on < b.on ? -1 : a.on > b.on ? 1 : 0);
   d.TERMS.sort((a, b) => a.name.replace(/^The /, '').localeCompare(b.name.replace(/^The /, ''), 'en', { sensitivity: 'base' }));
   const all = entries(d), byRef = Object.fromEntries(all.map(e => [e.ref, e])), terms = Object.fromEntries(d.TERMS.map(t => ['term-' + t.id, t]));

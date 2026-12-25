@@ -4,10 +4,10 @@
 //   disagree optional, for when the sources contradict each other
 const PEOPLE = [
 {
-  id: "hanaoka", name: "Hanaoka Seishu", life: "1760 to 1835", born: 1760, country: "Japan",
+  id: "hanaoka", name: "Hanaoka Seishu", life: "1760 to 1835", born: 1760, died: 1835, country: "Japan", base: "JP",
   one: "Hanaoka Seishu removed a breast tumor under general anesthesia on October 13, 1804.",
-  body: "He spent almost 20 years on a drinkable anesthetic, [[drug-tsusensan|tsusensan]], and his wife was among the first people he tried it on. On October 13, 1804, he used it to remove a breast tumor, and he went on to do more than 150 of those operations. Boston held its famous demonstration 42 years later. Japan was closed, so news of his work barely left.",
-  sources: ["izuo", "hektHanaoka", "wlm"]
+  body: "He was born in a village in Wakayama, the son and grandson of doctors. He spent decades working on an anesthetic that patients could drink. He called it [[drug-tsusensan|Mafutsusan]], and it held six herbs. His wife, Kae, was the first person to try it. In all he did 156 operations for breast cancer.\n\nThe operation of 1804 came 38 years before [[person-long|Crawford Long]] used [[drug-ether|ether]] in Georgia.",
+  sources: ["jsaHistory", "kotler", "izuo1804"]
 },
 {
   id: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
@@ -16,11 +16,11 @@ const PEOPLE = [
   sources: ["siLong", "georgiaLong", "changEther"]
 },
 {
-  id: "wells", name: "Horace Wells", life: "1815 to 1848", born: 1815, country: "United States",
+  id: "wells", name: "Horace Wells", life: "1815 to 1848", born: 1815, died: 1848, country: "United States", base: "US",
   one: "Horace Wells was a Hartford dentist who had his own tooth pulled under nitrous oxide in 1844.",
-  body: "A Hartford dentist who saw a [[drug-nitrous|nitrous oxide]] show on December 10, 1844, and had his own tooth pulled under the gas the next day. In January 1845 he demonstrated it in Boston. The patient groaned, the crowd called it humbug, and the patient said afterwards that he had felt almost nothing. His former partner [[person-morton|Morton]] was paying attention. Wells died in New York at 33.",
-  sources: ["lhWells", "wlm", "asa"],
-  disagree: "The Smithsonian ends the partnership with Morton in the fall of 1843. The Linda Hall Library says 1844."
+  body: "The eldest son of a farmer and miller in Vermont, he began to practice in Hartford in 1836. [[person-morton|William Morton]] was his partner for a time. On December 10 that year he went to Gardner Quincy Colton’s public show of [[drug-nitrous|nitrous oxide]]. The next day Colton gave him the gas, and the dentist John Riggs pulled the tooth.\n\nWells then took the gas to Boston, where a student agreed to have a tooth out in front of an audience. The audience called him a fraud and a humbug. Later he experimented with [[drug-chloroform|chloroform]]. He died in New York on January 24, 1848.",
+  disagree: "The Smithsonian’s guide to Morton’s papers ends the partnership in the fall of 1843. The Linda Hall Library says the fall of 1844.",
+  sources: ["asa", "lhWells", "siMorton"]
 },
 {
   id: "morton", name: "William T. G. Morton", life: "1819 to 1868 or 1869", born: 1819, died: 1869, country: "United States", base: "US",
@@ -30,10 +30,11 @@ const PEOPLE = [
   sources: ["changEther", "siMorton", "smgMorton"]
 },
 {
-  id: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, country: "Scotland",
+  id: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, died: 1870, country: "Scotland", base: "GB",
   one: "James Young Simpson was the Edinburgh obstetrician who introduced chloroform in 1847.",
-  body: "On November 4, 1847, the Edinburgh obstetrician tried [[drug-chloroform|chloroform]] on himself and his guests. Within days he was using it on patients. The story goes that he then beat back the clergy, who thought childbirth ought to hurt. One doctor who went back through the story in the BMJ decided that Simpson had made up the objections himself, and then demolished them.",
-  sources: ["asa", "embSimpson", "dalrymple"]
+  body: "Born in Bathgate in 1811, he won the chair of midwifery at Edinburgh in 1840 by one vote. In January 1847 he began to use [[drug-ether|ether]] in childbirth. On November 4 he tried [[drug-chloroform|chloroform]] on himself, and that month he gave it to patients. When [[case-greener|Hannah Greener]] died under it three months later, he blamed fluid in her lungs.\n\nSimpson answered religious objections to painless birth in print. He was made a baronet in 1866.",
+  disagree: "The Embryo Project reports that people objected on religious grounds. Theodore Dalrymple, writing in the BMJ, holds that Simpson made the objections up himself.",
+  sources: ["asa", "embSimpson", "wawersik", "knight", "dalrymple"]
 },
 {
   id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
@@ -48,22 +49,24 @@ const PEOPLE = [
   sources: ["mayoMagaw", "strickland"]
 },
 {
-  id: "koller", name: "Carl Koller", life: "1857 to 1944", born: 1857, country: "Austria, then United States",
+  id: "koller", name: "Carl Koller", life: "1857 to 1944", born: 1857, died: 1944, country: "Austria, then United States", base: "AT",
   one: "Carl Koller showed in 1884 that cocaine numbs the eye.",
-  body: "In September 1884 he showed that [[drug-cocaine|cocaine]] numbs the eye. He could not get to the Heidelberg meeting, so a friend read the paper for him. Sigmund Freud had noted the numbing too, and moved on, and regretted it in print later. In January 1885 Koller fought a duel over an antisemitic insult. Vienna was finished for him after that. He was in New York by 1888.",
-  sources: ["wlm", "bdj", "lKoller"]
+  body: "He was a young doctor in Vienna, and he and Sigmund Freud tested [[drug-cocaine|cocaine]] on themselves. Koller put it in a frog’s eye and then in his own, and found that the surface lost all feeling. He could not get to the congress in Heidelberg that September, so Josef Brettauer read the paper for him.\n\nIn January 1885 an antisemitic remark at the hospital led to a duel with a colleague. Koller moved to the United States in 1888 and later led eye care at Mount Sinai Hospital in New York. Ten years after that move [[person-bier|August Bier]] used cocaine for the first spinal anesthetic.",
+  sources: ["asa", "aaoKoller", "lKoller", "pbsKoller", "redmanCoc"]
 },
 {
-  id: "bier", name: "August Bier", life: "1861 to 1949", born: 1861, country: "Germany",
+  id: "bier", name: "August Bier", life: "1861 to 1949", born: 1861, died: 1949, country: "Germany", base: "DE",
   one: "August Bier gave the first spinal anesthetic with cocaine in Kiel in 1898.",
-  body: "He put [[drug-cocaine|cocaine]] around a patient’s spinal cord in Kiel on August 16, 1898. Eight days later he and his assistant, August Hildebrandt, tried it on each other. The syringe did not fit the needle, so Bier leaked spinal fluid and felt everything. Hildebrandt’s worked. To make sure, Bier hit him in the shin with an iron hammer. They went to dinner, with wine and cigars. Bier then spent nine days in bed, because he could not stand up without feeling ill.",
-  sources: ["bier", "wlm"]
+  body: "He injected a small amount of [[drug-cocaine|cocaine]] into the fluid around the spinal cord before the operation. On August 24, 1898, he and his assistant, August Hildebrandt, tried the method on each other. The syringe did not fit the needle, so Bier’s own injection failed. Hildebrandt’s worked, and he felt no pain when Bier hit his shin with an iron hammer. The two men then had dinner, with wine and cigars. Bier felt ill for nine days.\n\nIn 1908 he numbed a limb by injecting [[drug-procaine|procaine]] into its veins, and the method still has his name.",
+  disagree: "Some experts credit the first spinal to J. Leonard Corning, a neurologist in New York.",
+  sources: ["bier", "reigstadLocal"]
 },
 {
-  id: "herb", name: "Isabella Herb", life: "about 1863 to 1943", born: 1863, country: "United States",
+  id: "herb", name: "Isabella Herb", life: "1863 or 1864 to 1943", born: 1863, died: 1943, country: "United States", base: "US",
   one: "Isabella Herb was the first physician anesthetist at the Mayo Clinic.",
-  body: "She became the Mayo Clinic’s first physician anesthetist in November 1899, then ran anesthesia at Rush and Presbyterian in Chicago from 1909. In 1917 she published “A new anesthetic shield” in JAMA. It was a new design for the [[kit-screen|ether screen]]. In March 1923 she gave the first surgical anesthetics with ethylene and oxygen, three days after seeing it demonstrated. Ethylene explodes, so everything that moved in the room, people included, was grounded to the hospital water pipes. She was president of the American Association of Anesthetists in 1922.",
-  sources: ["strickland", "wlmHerb", "wlm"]
+  body: "She was born Isabella Coler in Wisconsin. In November 1899 she joined the Mayo Clinic, where the nurse [[person-magaw|Alice Magaw]] had been giving the anesthetics. She later moved to Presbyterian Hospital and Rush Medical College in Chicago, at the invitation of the head of surgery there. In 1917 she described a new design for the [[kit-screen|ether screen]]. She was president of the American Association of Anesthetists in 1922.\n\nOn March 11, 1923, she agreed to be the first to use a new gas, ethylene, on patients. Ethylene [[case-explosion|explodes]], so the machines, the tables and the staff were all grounded.",
+  disagree: "Herb published her screen in 1917. A medical journal in Indianapolis had already written in 1907 that a number of hospitals used one.",
+  sources: ["strickland", "mayoMagaw", "herb17", "monitor07"]
 },
 {
   id: "waters", name: "Ralph Waters", life: "1883 to 1979", born: 1883, died: 1979, country: "United States", base: "US",
@@ -72,10 +75,10 @@ const PEOPLE = [
   sources: ["mcgoldrick", "lakar", "gavrusCyclo", "asa", "wawersik"]
 },
 {
-  id: "guedel", name: "Arthur Guedel", life: "1883 to 1956", born: 1883, country: "United States",
+  id: "guedel", name: "Arthur Guedel", life: "1883 to 1956", born: 1883, died: 1956, country: "United States", base: "US",
   one: "Arthur Guedel charted the signs of ether depth and designed an airway that carries his name.",
-  body: "In the First World War he taught nurses and orderlies to give [[drug-ether|ether]], then rode a motorcycle around six hospitals to check on them. They needed something simple to go by, so he drew up a chart of eye signs and published it in 1920. The curved airway in every crash cart carries his name. He also helped to develop the [[kit-cuff|cuffed tube]].",
-  sources: ["ucsfGuedel", "wlmGuedel", "lGuedel", "wlm"]
+  body: "Guedel grew up in Cambridge City, Indiana, and left school at 13 to help support his family. In the First World War he was an Army doctor in France, in charge of anesthesia at six hospitals. He went round them each week by motorcycle. In 1920 he published his signs, which tell from the eyes how deep a patient is under [[drug-ether|ether]].\n\nWith [[person-waters|Ralph Waters]] he developed the [[kit-cuff|cuffed tube]]. He introduced the rubber airway in 1933.",
+  sources: ["lGuedel", "ucsfGuedel", "lWaters"]
 },
 {
   id: "magill", name: "Ivan Magill", life: "1888 to 1986", born: 1888, died: 1986, country: "Northern Ireland, then England", base: "GB",
@@ -84,17 +87,17 @@ const PEOPLE = [
   sources: ["mclachlan"]
 },
 {
-  id: "griffith", name: "Harold Griffith and Enid Johnson", life: "Griffith 1894 to 1985, Johnson 1909 to 2001", born: 1894, country: "Canada",
+  id: "griffith", name: "Harold Griffith and Enid Johnson", life: "Griffith 1894 to 1985, Johnson died 2001 at 91", born: 1894, died: 1985, country: "Canada", base: "CA",
   one: "Harold Griffith and Enid Johnson used curare during an operation in Montreal in 1942.",
-  body: "On January 23, 1942, in Montreal, a young man had his appendix out with [[drug-curare|curare]] on board. It let him relax without being pushed dangerously deep. Griffith became the first president of the Canadian society in 1943. Johnson, the resident who gave the injection, is often left out of the account. She moved to Cape Breton, where the hospital told her she could not use curare because it was too dangerous.",
-  sources: ["casGriffith", "mcgJohnson", "asa", "wlm"]
+  body: "Griffith was born in Montreal and led anesthesia at the Homeopathic Hospital there from 1923. In 1933 he saw [[person-waters|Ralph Waters]] demonstrate [[drug-cyclopropane|cyclopropane]], and he brought it into use in Canada. Johnson was his resident. On January 23, 1942, a young man had his appendix removed with [[drug-curare|curare]] to relax his muscles. Griffith was the first president of the Canadian society of anesthetists.\n\nJohnson went to work in Sydney, on Cape Breton Island. She was not allowed to use curare there, because it was thought too dangerous.",
+  disagree: "McGill University says that Johnson gave the curare. The Canadian Anesthesiologists’ Society says that Griffith did.",
+  sources: ["casGriffith", "gavrusCyclo", "asa", "mcgJohnson"]
 },
 {
-  id: "macintosh", name: "Robert Macintosh", life: "1897 to 1989", born: 1897, country: "New Zealand, then England",
-  one: "Robert Macintosh held the first chair of anesthetics outside the United States, at Oxford.",
-  body: "Born Rewi Rawhiti in Timaru, he became Robert later. He was shot down over France in 1917 and tried several times to escape. He played golf with Lord Nuffield, who made cars and money. Nuffield would not pay for Oxford’s new medical chairs unless one was for anesthesia, and in 1937 Macintosh became the first professor of it outside the United States. The curved [[kit-blade|laryngoscope blade]] followed in 1943. He was knighted in 1955.",
-  sources: ["rcoaMac", "rcsMac", "wlmMac"],
-  disagree: "He died in August 1989. The surgeons’ college says the 23rd and the anaesthetists’ college says the 28th."
+  id: "macintosh", name: "Robert Macintosh", life: "1897 to 1989", born: 1897, died: 1989, country: "New Zealand, then England", base: "GB",
+  one: "Robert Macintosh became professor of anesthetics at Oxford in 1937.",
+  body: "He was born in Timaru, New Zealand, and came to Britain in the First World War. Late in the war he was shot down over France and taken prisoner. He played golf with Lord Nuffield, who gave his name to the chair. In the Second World War his department worked on artificial ventilation, and on a vaporizer that gave a known amount of [[drug-ether|ether]].\n\n[[person-magill|Ivan Magill]] had published a laryngoscope for anesthetists in 1926. Macintosh gave his a [[kit-blade|curved blade]]. His book on spinal anesthesia warned of the danger behind [[case-woolley-roe|the Woolley and Roe case]]. He was knighted in 1955.",
+  sources: ["rcsMac", "aaMac", "mclachlan", "roeCourt"]
 },
 {
   id: "apgar", name: "Virginia Apgar", life: "1909 to 1974", born: 1909, died: 1974, country: "United States", base: "US",
@@ -104,16 +107,17 @@ const PEOPLE = [
   sources: ["apc", "apg", "mcgoldrick", "gavrusCyclo"]
 },
 {
-  id: "smith", name: "Scott Smith", life: "Dates wanted", born: 1911, country: "United States",
+  id: "smith", name: "Scott Smith", life: "Dates not found", country: "United States", base: "US",
+  order: 1911,
   one: "Scott Smith was paralyzed with curare while awake in 1946 to show that it does not dull the mind.",
-  body: "Some doctors thought [[drug-curare|curare]] might also dull the mind. On January 10, 1946, in Salt Lake City, colleagues gave the 34-year-old enough to stop every muscle, including the ones he breathed with. They ventilated him. He stayed fully conscious, remembered all of it, and dictated his notes once [[drug-neostigmine|neostigmine]] gave him his voice back. The paper came out in January 1947. In 1955 he became president of the American Society of Anesthesiologists.",
-  sources: ["smith", "cur", "wlmSmith"]
+  body: "Doctors had begun to use [[drug-curare|curare]] in surgery four years before. The question was whether the drug also acted on the brain. On January 10, 1946, colleagues gave Smith enough to stop every muscle, and put a tube in his windpipe. He stayed fully conscious. He could still see, hear and smell as well as before. His brain waves did not change. The paralysis was then reversed with [[drug-neostigmine|neostigmine]].\n\nThe paper appeared in January 1947, in the journal Anesthesiology. It meant that a paralyzed patient needs another drug to be asleep. Decades later Smith still remembered the panic.",
+  sources: ["smith", "cur", "asa"]
 },
 {
-  id: "ibsen", name: "Bjørn Ibsen", life: "1915 to 2007", born: 1915, country: "Denmark",
+  id: "ibsen", name: "Bjørn Ibsen", life: "1915 to 2007", born: 1915, died: 2007, country: "Denmark", base: "DK",
   one: "Bjørn Ibsen treated polio patients in Copenhagen in 1952 with a tube in the windpipe and air pushed in by hand.",
-  body: "Copenhagen, August 27, 1952. [[case-ebert|Vivi Ebert]], 12, was dying of polio. He had a tube put in her windpipe, squeezed air in by hand, and she lived. About 200 medical students at a time then squeezed bags in shifts for the rest, about 1,500 of them before it was over. Deaths among the sickest fell from 87% to 11% by the following March. Intensive care grew out of that ward.",
-  sources: ["ibs", "cph", "asa"]
+  body: "He was an anesthesiologist, called in when a polio epidemic filled the Blegdam Hospital. In the first three weeks, 27 of the 31 patients whose breathing or swallowing failed had died. Doctors there had read the blood tests as a sign of too much alkali. Ibsen saw that the patients were failing to breathe out carbon dioxide. His first patient was [[case-ebert|Vivi Ebert]], aged 12. He used a [[kit-cuff|cuffed tube]] and a bag, and she lived. About 1,500 students then squeezed bags for the other patients. Deaths fell from about 90% to about 25%.\n\nIn 1954 he published the anesthesiologist’s view of the epidemic.",
+  sources: ["cph", "ibs", "ibsen54"]
 },
 {
   id: "janssen", name: "Paul Janssen", life: "1926 to 2003", born: 1926, died: 2003, country: "Belgium", base: "BE",
@@ -140,10 +144,10 @@ const PEOPLE = [
   sources: ["csaEger", "ucsfEger", "snaccEger"]
 },
 {
-  id: "aoyagi", name: "Takuo Aoyagi", life: "1936 to 2020", born: 1936, country: "Japan",
+  id: "aoyagi", name: "Takuo Aoyagi", life: "1936 to 2020", born: 1936, died: 2020, country: "Japan", base: "JP",
   one: "Takuo Aoyagi worked out the principle of the pulse oximeter in Japan.",
-  body: "In 1972, at Nihon Kohden, he was trying to measure blood flow by shining light through an ear. The pulse kept spoiling the reading. He worked out how to cancel it, and saw that the thing he was canceling could tell him how much oxygen the arteries carried. He published in 1974, in Japanese. His company’s version never went on sale, and rivals built the [[kit-oximeter|pulse oximeter]] that everyone knows. The credit reached him in the 1980s, when John Severinghaus told the Americans whose idea it was.",
-  sources: ["aoyagi", "jst", "ieee"]
+  body: "He worked in research at the Tokyo company Nihon Kohden. He wanted to measure how much blood the heart pumps, without a needle in an artery. The pulse disturbed his readings, so he found a way to cancel it. That led him to a way to read the oxygen in arterial blood from the pulse itself. He published it in Japanese in 1974. Nihon Kohden sold it as an ear oximeter.\n\nAnother company, Nellcor, made the [[kit-oximeter|pulse oximeter]] common after 1983. The American standard of 1986 encouraged pulse oximetry and the [[kit-capnograph|capnograph]], and the version of 1989 required the oximeter. Aoyagi died on April 18, 2020.",
+  sources: ["aoyagi", "apsfCap"]
 },
 {
   id: "glen", name: "John (Iain) Glen", life: "Dates not found", born: 1940, country: "Scotland", base: "GB",

@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"Beecher and Todd publish an anesthetic [[mortality|death rate]] of 1 in 1,560.","type":"claim","source":"bt","quote":"There was one anesthesia death for every 1,560 patients, a death rate of 0.06%.","checked":"2026-12-25","unmatched":true},
+  {"part":"text","text":"It was six times as high in patients given [[drug-curare|curare]].","type":"claim","source":"miller","quote":"In 1954, Beecher and Todd[3] reported a sixfold increase in mortality in patients receiving dTc","checked":"2026-12-25","unmatched":true,"also":[{"source":"miller","quote":"versus those who had not received a relaxant.","unmatched":true,"checked":"2026-12-25"}]}
+]
