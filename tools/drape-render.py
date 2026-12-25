@@ -86,9 +86,9 @@ sheet[:, 1:, 0] = sheet[:, :1, 0] + np.cumsum(step, 1); sheet[:, :, 0] -= np.rou
 wide = np.concatenate([sheet - shift, sheet, sheet + shift, (sheet + 2 * shift)[:, :1]], 1)
 cloth = [grid('sheet', wide, wide.shape[1], FV, cotton)]
 
-# The stitches along the hem, each one a short bead lying in its groove.
-line, turn, beads = wide[HEM + 1], np.linspace(0, 2 * np.pi, 7), []
-for k in range(0, len(line) - 5, 5):
+# The stitches along both hems, each one a short bead lying in its groove.
+turn, beads = np.linspace(0, 2 * np.pi, 7), []
+for line, k in [(wide[r], k) for r in (HEM + 1, 7) for k in range(0, wide.shape[1] - 5, 5)]:
     run = line[k:k + 4]
     if run[-1][0] < -20 or run[0][0] > W + 20: continue
     along = run[-1] - run[0]; along /= np.linalg.norm(along)
