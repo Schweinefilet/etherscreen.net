@@ -15,5 +15,7 @@
   {"part":"spec.approvals","text":"United States, August 1999","type":"claim","source":"rap","quote":"FDA approved Raplon for this indication in August 1999","checked":"2026-12-25","unmatched":true},
   {"part":"spec.maker","text":"Organon","type":"claim","source":"rap","quote":"The drug's sponsor, Organon Inc., of West Orange, NJ","checked":"2026-12-25","unmatched":true},
   {"part":"spec.left","text":"Bronchospasm","type":"claim","source":"rapaPK","quote":"Rapacuronium has been withdrawn from sale because of this adverse effect","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.aka","text":"Raplon","type":"claim","source":"rap","quote":"FDA approved Raplon for this indication in August 1999","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.aka","text":"Raplon","type":"claim","source":"rap","quote":"FDA approved Raplon for this indication in August 1999","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: Wierda and colleagues, September 1993","type":"claim","source":"wierdaRap","quote":"Time Course of Action and Endotracheal Intubating Conditions of Org 9487","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25","unmatched":true}
 ]

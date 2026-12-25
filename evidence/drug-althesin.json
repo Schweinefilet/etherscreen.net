@@ -13,5 +13,8 @@
   {"part":"spec.family","text":"Steroid anesthetics","type":"claim","source":"swerdlow","quote":"CT1341 is a mixture of two steroids which on intravenous injection produces clinical anaesthesia","checked":"2026-12-25","unmatched":true},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"swerdlow","quote":"CT1341 is a mixture of two steroids which on intravenous injection produces clinical anaesthesia","checked":"2026-12-25","unmatched":true},
   {"part":"spec.left","text":"Allergic reactions","type":"claim","source":"hansard","quote":"which has been known for some time to be associated with serious hypersensitivity reactions.","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.aka","text":"CT1341","type":"claim","source":"swerdlow","quote":"CT1341 is a mixture of two steroids","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.aka","text":"CT1341","type":"claim","source":"swerdlow","quote":"CT1341 is a mixture of two steroids","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: twenty volunteers, reported in January 1971","type":"claim","source":"ct1341","quote":"were studied in twenty volunteers divided into three groups.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.approvals","text":"Used from 1972 to 1984, never in the United States","type":"claim","source":"kharasch","quote":"From 1972 to 1984 Althesin® was widely used, with the exception of the United States","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25","unmatched":true}
 ]

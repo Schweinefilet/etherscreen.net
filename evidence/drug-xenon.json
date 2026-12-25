@@ -11,5 +11,9 @@
   {"part":"spec.family","text":"Noble gas","type":"claim","source":"xenon","quote":"it is a naturally occurring gas in Earth’s atmosphere","checked":"2026-12-25","unmatched":true},
   {"part":"spec.approvals","text":"Russia, 2000 and Germany, 2005","type":"claim","source":"xenon","quote":"Russia was the first country to approve the application of Xenon in anesthesia in 2000.","checked":"2026-12-25","unmatched":true,"also":[{"source":"xenon","quote":"Germany was the next country to authorize in 2005.","unmatched":true,"checked":"2026-12-25"}]},
   {"part":"spec.bloodGas","text":"0.115","type":"claim","source":"xenon","quote":"it demonstrates a low blood-gas partition coefficient of 0.115","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.route","text":"Inhaled","type":"claim","source":"rossaint","quote":"xenon in oxygen provides effective and safe anesthesia","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.route","text":"Inhaled","type":"claim","source":"rossaint","quote":"xenon in oxygen provides effective and safe anesthesia","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"Discovered by William Ramsay, 1898","type":"claim","source":"xenon","quote":"In 1898, Sir William Ramsay who was a Professor of Chemistry at University College London discovered Xenon.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Given by Stuart Cullen and Gross, 1951","type":"claim","source":"xenon","quote":"Xenon was used as a surgical anesthetic agent for the first time by Stuart C. Cullen and Gross in 1951","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.gwp","text":"None, it is part of the atmosphere","type":"claim","source":"xenon","quote":"Xenon has no undesirable ecological effects since it is a naturally occurring gas in Earth's atmosphere.","checked":"2026-12-25","unmatched":true}
 ]

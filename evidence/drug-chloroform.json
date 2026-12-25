@@ -16,5 +16,9 @@
   {"part":"spec.maker","text":"Duncan and Flockhart of Edinburgh supplied Simpson","type":"claim","source":"asa","quote":"Simpson arranged for (John) Duncan & (William) Flockhart & Co (chemists) of Edinburgh to supply. They produced a high-grade chloroform","checked":"2026-12-25"},
   {"part":"spec.route","text":"Inhalation","type":"claim","source":"atsdrChloroform","quote":"chloroform was used as an inhaled anesthetic during surgery","checked":"2026-12-25"},
   {"part":"spec.left","text":"Safer alternatives became available","type":"claim","source":"atsdrChloroform","quote":"it is no longer used during surgery due to availability of safer alternatives","checked":"2026-12-25"},
-  {"part":"spec.aka","text":"Trichloromethane","type":"claim","source":"asa","quote":"Chloroform (trichloromethane = CHCl3)","checked":"2026-12-25"}
+  {"part":"spec.aka","text":"Trichloromethane","type":"claim","source":"asa","quote":"Chloroform (trichloromethane = CHCl3)","checked":"2026-12-25"},
+  {"part":"spec.firstPatient","text":"James Young Simpson himself, November 4, 1847","type":"claim","source":"wawersik","quote":"The first narcosis with chloroform was performed by James Young Simpson on himself on November 4, 1847.","checked":"2026-12-25"},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.mac","text":"0.77%","type":"claim","source":"macTable","quote":"Chloroform 8 400 61.2 0.77","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.bloodGas","text":"8","type":"claim","source":"macTable","quote":"Chloroform 8 400 61.2 0.77","checked":"2026-12-25","unmatched":true}
 ]

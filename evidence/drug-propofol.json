@@ -13,5 +13,9 @@
   {"part":"spec.maker","text":"ICI","type":"claim","source":"glenBio","quote":"He joined Imperial Chemical Industries (ICI) Pharmaceuticals Division in 1972;","checked":"2026-12-25","unmatched":true},
   {"part":"spec.approvals","text":"Britain, 1986 and United States, 1989","type":"claim","source":"las","quote":"In 1986, the drug received regulatory approval in the UK.","checked":"2026-12-25","unmatched":true,"also":[{"source":"las","quote":"US FDA approval followed in 1989, and it is now approved in more than 90 countries.","unmatched":true,"checked":"2026-12-25"}]},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labPro","quote":"induces anesthesia, with minimal excitation, usually within 40 seconds from the start of injection","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.aka","text":"Diprivan","type":"claim","source":"labPro","quote":"DIPRIVAN 100 mcg/kg/min to 200 mcg/kg/min","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.aka","text":"Diprivan","type":"claim","source":"labPro","quote":"DIPRIVAN 100 mcg/kg/min to 200 mcg/kg/min","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.family","text":"Alkylphenol","type":"claim","source":"glenEssay","quote":"a range of related alkyl phenols","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"First seen to work, in mice, May 1973","type":"claim","source":"glenEssay","quote":"was first observed in mice.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Kay and Rolly, Belgium, 1977","type":"claim","source":"glenEssay","quote":"The first study by Kay and Rolly in Belgium in 1977","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25","unmatched":true}
 ]

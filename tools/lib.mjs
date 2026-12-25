@@ -42,6 +42,7 @@ export function load(root = ROOT) {
   const d = vm.runInNewContext(`${code}\n;({${names.map(n => `${n}: typeof ${n} === 'undefined' ? undefined : ${n}`).join(',')}})`);
   for (const k of [...Object.values(KINDS), ...Object.values(ROWS)]) d[k.list] ??= [];
   d.PICTURES ??= []; d.CAUSES ??= {}; d.WANTED ??= []; d.WAVEFORMS ??= []; d.SITE_PAGES ??= []; d.CHANGES ??= [];
+  const searched = join(root, 'evidence', '_searches.json'); d.SEARCHED = existsSync(searched) ? JSON.parse(readFileSync(searched, 'utf8')) : {};
   return d;
 }
 

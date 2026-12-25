@@ -13,5 +13,9 @@
   {"part":"dose","text":"For slowed breathing after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.","type":"claim","source":"labNal","quote":"naloxone hydrochloride should be injected in increments of 0.1 to 0.2 mg intravenously at two to three minute intervals","checked":"2026-12-25","unmatched":true},
   {"part":"spec.family","text":"Opioid antagonist","type":"claim","source":"labNal","quote":"naloxone antagonizes opioid effects","checked":"2026-12-25","unmatched":true},
   {"part":"spec.approvals","text":"United States, 1971","type":"claim","source":"camp","quote":"approval of naloxone for the purpose of reversing overdose in 1971","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.maker","text":"Endo Laboratories","type":"claim","source":"camp","quote":"Mozes J. Lewenstein, head of the Endo Laboratories Narcotics Division","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.maker","text":"Endo Laboratories","type":"claim","source":"camp","quote":"Mozes J. Lewenstein, head of the Endo Laboratories Narcotics Division","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.aka","text":"Narcan","type":"claim","source":"dmNarcan","quote":"NARCAN- naloxone hydrochloride nasal spray","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"Jack Fishman, early 1960s","type":"claim","source":"camp","quote":"Developed in the early 1960s by Jack Fishman","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Specific antidotes","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.route","text":"Into a vein, a muscle or under the skin","type":"claim","source":"labNal","quote":"may be administered intravenously, intramuscularly, or subcutaneously.","checked":"2026-12-25","unmatched":true}
 ]

@@ -12,5 +12,11 @@
   {"part":"dose","text":"To start anesthesia, 0.3 mg/kg by vein over 30 to 60 seconds.","type":"claim","source":"labEto","quote":"The usual dose for induction in these patients is 0.3 mg/kg, injected over a period of 30 to 60 seconds.","checked":"2026-12-25","unmatched":true},
   {"part":"dose","text":"The range is 0.2 to 0.6 mg/kg.","type":"claim","source":"labEto","quote":"will vary between 0.2 mg/kg and 0.6 mg/kg of body weight","checked":"2026-12-25","unmatched":true},
   {"part":"spec.maker","text":"Janssen","type":"claim","source":"etom","quote":"synthesized by Janssen Pharmaceuticals","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labEto","quote":"The usual dose for induction in these patients is 0.3 mg/kg, injected over a period of 30 to 60 seconds.","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labEto","quote":"The usual dose for induction in these patients is 0.3 mg/kg, injected over a period of 30 to 60 seconds.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.family","text":"Imidazole derivative","type":"claim","source":"labEto","quote":"(R)-(+)-ethyl-1-(1-phenylethyl)-1H-imidazole-5","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"Janssen, 1964","type":"claim","source":"valkEto","quote":"It was initially developed as an antifungal agent in 1964 by Janssen Pharmaceuticals","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"In use in Europe from 1972","type":"claim","source":"valkEto","quote":"It was introduced to clinical practice in Europe in 1972","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.approvals","text":"United States, September 7, 1982","type":"claim","source":"obAmidate","quote":"Sep 07, 1982","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.aka","text":"Amidate, Hypnomidate","type":"claim","source":"valkEto","quote":"marketed in the USA as Amidate®","checked":"2026-12-25","unmatched":true}
 ]

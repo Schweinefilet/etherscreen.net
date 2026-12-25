@@ -10,5 +10,14 @@
   {"part":"works","text":"It appears to share a site of action with [[drug-isoflurane|isoflurane]] and [[drug-chloroform|chloroform]].","type":"claim","source":"chau","quote":"Their results thus suggest a common site of action for isoflurane, halothane and chloroform","checked":"2026-12-25","unmatched":true},
   {"part":"dose","text":"To keep a patient asleep, 0.5% to 1.5% of the gas breathed.","type":"claim","source":"labHal","quote":"The maintenance dose varies from 0.5 to 1.5%.","checked":"2026-12-25","unmatched":true},
   {"part":"spec.route","text":"Inhaled","type":"claim","source":"labHal","quote":"Volatilized Halothane, USP acts as an inhalation anesthetic.","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.bloodGas","text":"2.5","type":"claim","source":"labHal","quote":"2.5 at 37° C","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.bloodGas","text":"2.5","type":"claim","source":"labHal","quote":"2.5 at 37° C","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.family","text":"Organohalogen compound","type":"claim","source":"chirality","quote":"Organohalogen compounds—chloroform, halothane","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"Identified by Charles Suckling, 1955","type":"claim","source":"manHalo","quote":"identified in 1955 by Dr Charles Suckling DSc (1920-2013).","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Trials led by Michael Johnstone, 1956","type":"claim","source":"manHalo","quote":"led the clinical trials of Halothane in 1956","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.approvals","text":"United States, 1958","type":"claim","source":"cdekHalo","quote":"Pain (approved 1958)","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.maker","text":"Imperial Chemical Industries","type":"claim","source":"manHalo","quote":"was later manufactured by Imperial Chemical Industries (ICI) in Cheshire.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Listed in 1977, removed in 2025","type":"claim","source":"emlHalo","quote":"Removed in 2025 (TRS 1064) for Anaesthetics and therapeutic gases","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.aka","text":"Fluothane","type":"claim","source":"manHalo","quote":"Flutech Fluothane (Halothane) Vaporiser","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.mac","text":"0.75%","type":"claim","source":"macTable","quote":"Halothane 2.4 220 50.2 0.75","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.left","text":"Liver damage in some patients","type":"claim","source":"manHalo","quote":"it was later found that Halothane sometimes caused liver disease","checked":"2026-12-25","unmatched":true}
 ]

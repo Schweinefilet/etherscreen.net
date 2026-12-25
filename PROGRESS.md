@@ -6,26 +6,26 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
 
-`node goal.mjs`, run in parts on December 25 for the commit that closed gate 12, after `node build.mjs`:
+`node goal.mjs`, run in parts on December 25 for the commit that filled the spec sheets, after `node build.mjs`:
 
 ```
-PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 282 sources.
-FAIL   2 Ledger        134 to fix. 637 claims and 1 voice sentences. 0 quotes matched word for word against the page, 848 not on this machine
+PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 330 sources.
+FAIL   2 Ledger        106 to fix. 1266 claims and 1 voice sentences. 0 quotes matched word for word against the page, 1588 not on this machine
 PASS   3 Sources       88 entries, 0 excused
 FAIL   4 Backlog       360 to fix. 342 leads
-FAIL   5 Old faults    19 to fix. 11 of 25 people worked mainly in the United States or Britain
+FAIL   5 Old faults    16 to fix. 11 of 25 people worked mainly in the United States or Britain
 PASS   6 Addresses     88 pages, 254 old links
-FAIL   7 Links         282 to fix. No link checker yet
-FAIL   8 Web of links  64 to fix. 267 links between 88 entries
+FAIL   7 Links         330 to fix. No link checker yet
+FAIL   8 Web of links  34 to fix. 312 links between 88 entries
 PASS   9 Browser       264 pages opened at 3 widths, light and dark, 1584 times in all
 PASS  10 Access        33 pages of every type, then the keyboard walk
-PASS  11 Weight        heaviest entry page 97 KB (drugs/ether/index.html)
-PASS  12 Style         10,271 words
+PASS  11 Weight        heaviest entry page 98 KB (drugs/ether/index.html)
+PASS  12 Style         10,373 words
 PASS  13 Pictures      0 pictures, shown 0 times
-FAIL  14 People        45 to fix. 5 living or recently dead people in 15 cases
+PASS  14 People        17 living or recently dead people in 15 cases
 FAIL  15 Review        1 to fix
 PASS  16 Site pages
-GATES 9/16 PASS
+GATES 10/16 PASS
 ```
 
 Gate 13 passes only because there are no pictures yet.
@@ -46,7 +46,10 @@ Gate 13 passes only because there are no pictures yet.
 - One-liners and closing jokes on drugs, people, kit, cases, terms and events are now plain facts taken from the entries’ own text. They have the entry’s sources but no claim-level quotes until each entry is repaired.
 - Rapacuronium and cipepofol rewritten with ledgers, on grade A papers and the US regulation. That closed gate 3. Their quotes are marked `unmatched` because this machine cannot open websites. Run `node tools/entry.mjs verify` on one that can.
 - The owner follows on a private preview. After each batch: `node tools/preview.mjs folder`, `node tools/preview-check.mjs folder`, then publish the folder to the same private page.
-- Work stops at each newly passing gate until the owner says go. Score after gate 12: 9/16 (1, 3, 6, 9, 10, 11, 12, 13, 16).
+- Work stops at each newly passing gate until the owner says go. Score after gate 14: 10/16 (1, 3, 6, 9, 10, 11, 12, 13, 14, 16).
+- Gate 14, December 25: the last eleven case files were rewritten from sources, each with its list of people and a cause. Every case file now has a ledger. The two Thai rescuers in the cave case, the staff in the Logsdail case and the nurses in the Las Vegas case stay unnamed. The Las Vegas case names the clinic’s owner, whose convictions were upheld except for one. The Hutter theory in Woolley and Roe was left out, because its page can’t be read by programs.
+- Spec sheets, December 25, at the owner’s request: 169 empty fields were filled, each with a source. 345 of 396 fields now hold a value. 17 were searched for and not found, and `evidence/_searches.json` says where. The other 34 have not been looked up or do not apply, such as a WHO listing for mafutsusan, and their rows are left out of the page. “Earliest found” in First patient means the earliest report we came across, not a claim that it was the first. The Orange Book dates for etomidate, midazolam and vecuronium come from a copy of the FDA data (grade C). Replace them with the FDA page when it can be opened. The MAC values for old inhaled drugs come from a veterinary school table of human values (grade C).
+- The line under the site name and the site description are both “The ultimate anesthesiology site.” by the owner’s word. Do not add to it.
 - Gate 12: 28 short entries rewritten from sources that were opened, sentence by sentence (12 drugs, 13 people, 3 kit) plus the Melbourne, bupivacaine and Murphey cases. Their quotes are `unmatched` until `verify` runs on a machine with web access.
 - Owner’s decision, December 25, 9:44 AM: drugs may carry a standard dose from a label or a primary paper, and how the drug works. The parts are `works` and `dose` on a drug. A dose sentence needs a grade A source, in the entry tool and in gate 3. Doses anywhere else still fail gate 12. Doses on 39 of 42 drugs: no grade A dose was found for mafutsusan, cyclopropane or trichloroethylene. Mechanisms on 39: none found for trichloroethylene, enflurane or desflurane. The 17 drugs that still carried old text were rewritten from sources in the same batch, so every drug has a ledger.
 - Going live: the owner asked for the site at etherscreen.net on December 25. Branch `live` holds what is public. Cloudflare builds it with `node build.mjs` and serves only `dist/` (`wrangler.jsonc`). Cloudflare watches `live`, so every push to it is a public release. Push there only when the owner asks for one. Move `live` forward only to a commit of `goal` whose build, gates 1, 3, 6, 9, 10, 11, 12, 16 and preview check pass.

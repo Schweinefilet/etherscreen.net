@@ -12,5 +12,11 @@
   {"part":"dose","text":"The most in a day is 400 mg.","type":"claim","source":"labBup","quote":"Do not exceed a total daily dosage of 400 mg in 24 hours.","checked":"2026-12-25","unmatched":true},
   {"part":"dose","text":"The 0.75% solution is not recommended in childbirth.","type":"claim","source":"labBup","quote":"The 0.75% (7.5 mg/mL) concentration of MARCAINE is not recommended for obstetrical anesthesia","checked":"2026-12-25","unmatched":true},
   {"part":"spec.approvals","text":"United States, 1972","type":"claim","source":"labBup","quote":"Initial U.S. Approval: 1972","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.aka","text":"Marcaine","type":"claim","source":"labBup","quote":"The 0.75% (7.5 mg/mL) concentration of MARCAINE","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.aka","text":"Marcaine","type":"claim","source":"labBup","quote":"The 0.75% (7.5 mg/mL) concentration of MARCAINE","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.family","text":"Amide local anesthetic","type":"claim","source":"labBup","quote":"MARCAINE contains bupivacaine, an amide local anesthetic","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"Bo af Ekenstam, 1957","type":"claim","source":"bupHist","quote":"bupivacaine (created in 1957)","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Ekenstam himself, under the skin and then at the dentist","type":"claim","source":"flaten","quote":"Han testet det på seg selv, satte «kvadler» subkutant","checked":"2026-12-25","unmatched":true,"also":[{"source":"flaten","quote":"Han skulle rotfylle en tann","unmatched":true,"checked":"2026-12-25"}]},
+  {"part":"spec.maker","text":"Bofors, then Astra","type":"claim","source":"flaten","quote":"ble overtatt og videreutviklet av Astra.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.route","text":"Infiltration, nerve block, caudal, epidural and behind the eye","type":"claim","source":"labBup","quote":"for infiltration, perineural, caudal, epidural, or retrobulbar use","checked":"2026-12-25","unmatched":true}
 ]

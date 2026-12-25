@@ -13,5 +13,11 @@
   {"part":"spec.made","text":"Ross Terrell, 1963","type":"claim","source":"spEnfl","quote":"It was synthesized by Ross Terrell in 1963.","checked":"2026-12-25","unmatched":true},
   {"part":"spec.firstPatient","text":"1966","type":"claim","source":"cdekEnfl","quote":"it was first used clinically in 1966","checked":"2026-12-25","unmatched":true},
   {"part":"spec.route","text":"Inhaled","type":"claim","source":"spEnfl","quote":"It was the most widely used inhalation","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.left","text":"Seizure activity on the brain trace","type":"claim","source":"enfl","quote":"Because of its perceived proconvulsant effects, enflurane is not commonly used in clinical practice.","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.left","text":"Seizure activity on the brain trace","type":"claim","source":"enfl","quote":"Because of its perceived proconvulsant effects, enflurane is not commonly used in clinical practice.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.approvals","text":"United States, 1972","type":"claim","source":"cdekEnfl","quote":"Pain (approved 1972)","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.maker","text":"AbbVie (Canada, 2012)","type":"claim","source":"labEnf","quote":"AbbVie Corporation","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.mac","text":"1.68%","type":"claim","source":"macTable","quote":"Enflurane 1.9 98 56.5 1.68","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.bloodGas","text":"1.91","type":"claim","source":"labEnf","quote":"The blood/gas coefficient is 1.91 at","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.gwp","text":"654","type":"claim","source":"gwpUba","quote":"HCFE-235ca2 (Enflurane) CHF2-O-CF2-CHFCl 583 654 654","checked":"2026-12-25","unmatched":true}
 ]

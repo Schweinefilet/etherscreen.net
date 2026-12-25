@@ -14,5 +14,9 @@
   {"part":"spec.approvals","text":"United States, 1970","type":"claim","source":"labKet","quote":"Initial U.S. Approval: 1970","checked":"2026-12-25","unmatched":true},
   {"part":"spec.maker","text":"Parke-Davis","type":"claim","source":"ket","quote":"developed by Parke Davis consultant and organic chemist Calvin Stevens in 1962","checked":"2026-12-25","unmatched":true},
   {"part":"spec.route","text":"Intravenous or intramuscular","type":"claim","source":"labKet","quote":"Intravenous route: Initially, 1 to 4.5 mg/kg","checked":"2026-12-25","unmatched":true,"also":[{"source":"labKet","quote":"Intramuscular route: Initially, 6.5 to 13 mg/kg.","unmatched":true,"checked":"2026-12-25"}]},
-  {"part":"spec.aka","text":"Ketalar","type":"claim","source":"labKet","quote":"rapid rate of administration of KETALAR","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.aka","text":"Ketalar","type":"claim","source":"labKet","quote":"rapid rate of administration of KETALAR","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.family","text":"Arylcycloalkylamine","type":"claim","source":"ket","quote":"an arylcycloalkylamine that exists as S(+) and R(−) isomers.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"Calvin Stevens, 1962","type":"claim","source":"ket","quote":"developed by Parke Davis consultant and organic chemist Calvin Stevens in 1962.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"August 3, 1964, University of Michigan","type":"claim","source":"ket","quote":"the first human anesthetic dose was administered on August 3, 1964 by two University of Michigan professors.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25","unmatched":true}
 ]
