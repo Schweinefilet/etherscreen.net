@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"An order ends the company’s exclusive contracts at five hospitals in Dallas and five in Houston.","type":"claim","source":"beckerFtc","quote":"USAP has significantly reduced its footprint in Houston and Dallas by divesting its exclusive contracts with 10 hospitals.","checked":"2026-12-25","unmatched":true,"also":[{"source":"statFtc","quote":"contracts with five hospitals in Houston and five hospitals in Dallas","unmatched":true,"checked":"2026-12-25"}]},
-  {"part":"text","text":"It settles charges that the company broke antitrust law.","type":"claim","source":"beckerFtc","quote":"resolves charges","checked":"2026-12-25","unmatched":true}
+  {"part":"text","text":"An order ends the company’s exclusive contracts at five hospitals in Dallas and five in Houston.","type":"claim","source":"beckerFtc","quote":"USAP has significantly reduced its footprint in Houston and Dallas by divesting its exclusive contracts with 10 hospitals.","checked":"2026-12-25","also":[{"source":"statFtc","quote":"contracts with five hospitals in Houston and five hospitals in Dallas","checked":"2026-12-25"}]},
+  {"part":"text","text":"It settles charges that the company broke antitrust law.","type":"claim","source":"beckerFtc","quote":"resolves charges","checked":"2026-12-25"}
 ]

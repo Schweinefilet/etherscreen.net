@@ -5,10 +5,10 @@
   {"part":"body","text":"It belongs to the same chemical group as [[drug-halothane|halothane]].","type":"claim","source":"chirality","quote":"Organohalogen compounds—chloroform, halothane, isoflurane, desflurane, sevoflurane, enflurane, methoxyflurane","checked":"2026-12-25"},
   {"part":"body","text":"At high concentrations it changes the electrical activity of the brain in a way that resembles epilepsy.","para":true,"type":"claim","source":"enfl","quote":"At higher concentrations, enflurane produces a different EEG pattern","checked":"2026-12-25","also":[{"source":"enfl","quote":"archetypal epileptogenic volatile general anesthetic","checked":"2026-12-25"}]},
   {"part":"body","text":"A 1984 paper reported grand mal seizures during ear surgery.","type":"claim","source":"dewolf","quote":"Enflurane-Induced Grand Mal Seizures During Otic Microsurgery","checked":"2026-12-25"},
-  {"part":"body","text":"The Canadian product monograph said not to use it in people with convulsive disorders.","type":"claim","source":"labEnf","quote":"Nevertheless, ENFLURANE® should not be used in patients with convulsive disorders.","checked":"2026-12-25","unmatched":true},
+  {"part":"body","text":"The Canadian product monograph said not to use it in people with convulsive disorders.","type":"claim","source":"labEnf","quote":"Nevertheless, ENFLURANE should not be used in patients with convulsive disorders.","checked":"2026-12-25"},
   {"part":"body","text":"Doctors now rarely use it because of that reputation.","type":"claim","source":"enfl","quote":"Because of its perceived proconvulsant effects, enflurane is not commonly used in clinical practice.","checked":"2026-12-25"},
-  {"part":"dose","text":"To start anesthesia, 2.0% to 4.5% in the inhaled gas.","type":"claim","source":"labEnf","quote":"In general, inspired concentrations of 2.0% to 4.5% ENFLURANE® produce surgical anesthesia in 7 to 10 minutes.","checked":"2026-12-25","unmatched":true},
-  {"part":"dose","text":"To maintain it, 0.5% to 3.0%.","type":"claim","source":"labEnf","quote":"Surgical levels of anesthesia may be maintained with 0.5% to 3.0% ENFLURANE®.","checked":"2026-12-25","unmatched":true},
+  {"part":"dose","text":"To start anesthesia, 2.0% to 4.5% in the inhaled gas.","type":"claim","source":"labEnf","quote":"In general, inspired concentrations of 2.0% to 4.5% ENFLURANE produce surgical anesthesia in 7 to 10 minutes.","checked":"2026-12-25"},
+  {"part":"dose","text":"To maintain it, 0.5% to 3.0%.","type":"claim","source":"labEnf","quote":"Surgical levels of anesthesia may be maintained with 0.5% to 3.0% ENFLURANE.","checked":"2026-12-25"},
   {"part":"spec.family","text":"Halogenated ether","type":"claim","source":"cdekEnfl","quote":"a halogenated ether structural isomer of isoflurane","checked":"2026-12-25","unmatched":true},
   {"part":"spec.made","text":"Ross Terrell, 1963","type":"claim","source":"spEnfl","quote":"It was synthesized by Ross Terrell in 1963.","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"1966","type":"claim","source":"cdekEnfl","quote":"it was first used clinically in 1966","checked":"2026-12-25","unmatched":true},
@@ -19,5 +19,5 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
   {"part":"spec.mac","text":"1.68%","type":"claim","source":"macTable","quote":"Enflurane 1.9 98 56.5 1.68","checked":"2026-12-25"},
   {"part":"spec.bloodGas","text":"1.91","type":"claim","source":"labEnf","quote":"The blood/gas coefficient is 1.91 at","checked":"2026-12-25"},
-  {"part":"spec.gwp","text":"654","type":"claim","source":"gwpUba","quote":"HCFE-235ca2 (Enflurane) CHF2-O-CF2-CHFCl 583 654 654","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.gwp","text":"654","type":"claim","source":"gwpUba","quote":"HCFE-235ca2 (Enflurane) CHF2-O-CF2-CHFCl 583 654 654","checked":"2026-12-25"}
 ]

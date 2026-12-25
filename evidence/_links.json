@@ -15,10 +15,10 @@
   "ok": true
  },
  "rcsMac": {
-  "url": "https://livesonline.rcseng.ac.uk/biogs/E007442b.htm",
+  "url": "https://www.ndcn.ox.ac.uk/divisions/nda/history",
   "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20160421175821/http://livesonline.rcseng.ac.uk/biogs/E007442b.htm"
+  "status": 202,
+  "ok": true
  },
  "aagbiHewer": {
   "url": "https://anaesthetists.org/Home/Heritage-centre/Biographies/Christopher-Langton-Hewer-1896-1986",
@@ -41,10 +41,9 @@
   "ok": true
  },
  "siMorton": {
-  "url": "https://sova.si.edu/record/nmah.ac.0118",
+  "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0118.pdf",
   "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20251211093237/https://sova.si.edu/record/nmah.ac.0118"
+  "ok": true
  },
  "siLong": {
   "url": "https://www.smithsonianmag.com/science-nature/ether-went-from-recreational-frolic-drug-first-surgery-anesthetic-180971820/",
@@ -94,10 +93,9 @@
   "archive": "https://web.archive.org/web/20231106123121/https://medicine.uiowa.edu/content/first-reported-use-xenon-anesthetic-humans-world"
  },
  "csiro": {
-  "url": "https://www.csiro.au/en/research/health-medical/biomedical/penthrox-green-whistle",
+  "url": "https://mdedge.com/fedprac/article/269103/pain/green-whistle-provides-pain-relief-not-us",
   "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20260721015701/https://www.csiro.au/en/research/health-medical/biomedical/penthrox-green-whistle"
+  "ok": true
  },
  "apg": {
   "url": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
@@ -191,10 +189,9 @@
   "ok": true
  },
  "isoBall": {
-  "url": "https://journals.sagepub.com/doi/pdf/10.1177/0310057X0703500401",
+  "url": "https://open.uct.ac.za/server/api/core/bitstreams/55a3a95d-b92a-46d4-92f8-53084642af6d/content",
   "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20230601232516/https://journals.sagepub.com/doi/pdf/10.1177/0310057X0703500401"
+  "ok": true
  },
  "jci": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6159986",
@@ -231,11 +228,6 @@
   "url": "https://read.qxmd.com/read/16958557/the-early-toxicology-of-physostigmine-a-tale-of-beans-great-men-and-egos",
   "checked": "2026-12-25",
   "ok": true
- },
- "aesch": {
-  "url": "https://bioweb.supagro.inrae.fr/ESTHER/paper/Aeschlimann_1931_J.Pharmacol.Exp.Ther_43_413",
-  "checked": "2026-12-25",
-  "status": 0
  },
  "remi": {
   "url": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
@@ -309,10 +301,9 @@
   "ok": true
  },
  "fr": {
-  "url": "https://regulations.justia.com/regulations/fedreg/2005/09/06/05-17559.html",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2005-09-06/html/05-17559.htm",
   "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20150916233621/http://regulations.justia.com/regulations/fedreg/2005/09/06/05-17559.html"
+  "ok": true
  },
  "hansard": {
   "url": "https://api.parliament.uk/historic-hansard/written_answers/1984/jun/12/althesin",
@@ -483,9 +474,9 @@
   "ok": true
  },
  "milk": {
-  "url": "https://www.startribune.com/doctors-propofol-s-bad-rap-undeserved/132355313",
+  "url": "https://www.deadiversion.usdoj.gov/drug_chem_info/propofol.pdf",
   "checked": "2026-12-25",
-  "status": 429
+  "ok": true
  },
  "quote": {
   "url": "https://quoteinvestigator.com/2025/08/21/war-boredom/",
@@ -496,11 +487,6 @@
   "url": "https://en.wikipedia.org/wiki/Second_gas_effect",
   "checked": "2026-12-25",
   "ok": true
- },
- "knight": {
-  "url": "https://www.academia.edu/67698734/An_Unexplained_Death",
-  "checked": "2026-12-25",
-  "status": 403
  },
  "snowLetter": {
   "url": "https://johnsnow.matrix.msu.edu/work.php/id=15-78-22/",
@@ -533,19 +519,14 @@
   "ok": true
  },
  "timeNorristown": {
-  "url": "https://time.com/archive/6849022/medicine-breath-of-death/",
+  "url": "https://content.time.com/time/subscriber/article/0,33009,915271,00.html",
   "checked": "2026-12-25",
-  "status": 406
+  "ok": true
  },
  "apsfJapan": {
   "url": "https://www.apsf.org/article/fatal-pipeline-accidents-spur-japanese-standards/",
   "checked": "2026-12-25",
   "ok": true
- },
- "shannon": {
-  "url": "https://www.springermedicine.com/thirty-years-after-the-bupivacaine-controversy-what-have-we-lear/22141424",
-  "checked": "2026-12-25",
-  "status": 503
  },
  "mmwrVegas": {
   "url": "https://www.cdc.gov/MMWR/Preview/MMWRhtml/mm5719a2.htm",
@@ -594,11 +575,6 @@
   "checked": "2026-12-25",
   "status": 200,
   "ok": true
- },
- "ja": {
-  "url": "https://jamanetwork.com/journals/jama/fullarticle/vol/262/pg/773",
-  "checked": "2026-12-25",
-  "status": 403
  },
  "law": {
   "url": "https://resources.wfsahq.org/anesthesia-and-analgesia/the-global-anesthesia-workforce-survey-updates-and-trends-in-the-anesthesia-workforce/",
@@ -725,9 +701,8 @@
   "ok": true
  },
  "desaiCourt": {
-  "url": "https://www.courtlistener.com/opinion/4634504/desai-dipak-vs-state/",
+  "url": "https://www.ournevadajudges.com/assets/docs/cases/pdf/36920-64591.pdf",
   "checked": "2026-12-25",
-  "status": 202,
   "ok": true
  },
  "cdcTable": {
@@ -1118,10 +1093,9 @@
   "ok": true
  },
  "hughesAtr": {
-  "url": "https://bioweb.supagro.inrae.fr/ESTHER/paper/Hughes_1981_Br.J.Anaesth_53_31",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6161627/",
   "checked": "2026-12-25",
-  "status": 0,
-  "archive": "https://web.archive.org/web/20250215195926/https://bioweb.supagro.inrae.fr/ESTHER/paper/Hughes_1981_Br.J.Anaesth_53_31"
+  "ok": true
  },
  "georgiaLong": {
   "url": "https://www.georgiaencyclopedia.org/articles/science-medicine/crawford-long-1815-1878",
@@ -1154,9 +1128,10 @@
   "ok": true
  },
  "snaccEger": {
-  "url": "https://snacc.org/wp-content/uploads/2017/winter/obit.html",
+  "url": "https://anesthesia.ucsf.edu/node/6651",
   "checked": "2026-12-25",
-  "status": 0
+  "status": 404,
+  "gone": true
  },
  "csaEger": {
   "url": "https://nxtbook.com/allen/csvt/2017/index.php?startid=88",
@@ -1324,10 +1299,10 @@
   "ok": true
  },
  "mossDose": {
-  "url": "https://anesthesiology.weill.cornell.edu/publications/role-of-histamine-in-the-hypotensive-action-of-d-tubocurarine-in-humans",
+  "url": "https://www.scilit.com/publications/810bb8f9733e3dc77aaab3f23d6bbe42",
   "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20260513131240/https://anesthesiology.weill.cornell.edu/publications/role-of-histamine-in-the-hypotensive-action-of-d-tubocurarine-in-humans"
+  "status": 200,
+  "ok": true
  },
  "curareStruct": {
   "url": "https://rcsb.org/structure/7SMR",
@@ -1356,16 +1331,10 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "desaiLaw": {
-  "url": "https://caselaw.findlaw.com/nv-supreme-court/1869405.html",
-  "checked": "2026-12-25",
-  "status": 403
- },
  "beckDesai": {
-  "url": "https://www.beckersasc.com/gastroenterology-and-endoscopy/nevada-supreme-court-overturns-2nd-degree-murder-conviction-against-physician-linked-to-las-vegas-hepatitis-c-outbreak-4-insights.html",
+  "url": "https://knpr.org/knpr/2017-07-28/nevada-high-court-cuts-murder-conviction-for-doctor-who-caused-hepatitis-outbreak",
   "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20240221134844/https://www.beckersasc.com/gastroenterology-and-endoscopy/nevada-supreme-court-overturns-2nd-degree-murder-conviction-against-physician-linked-to-las-vegas-hepatitis-c-outbreak-4-insights.html"
+  "ok": true
  },
  "denb62": {
   "url": "https://scilit.com/publications/a3bb98247ad3cd1b4b886defc5b2d0bf",
@@ -1461,12 +1430,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "mirakhur": {
-  "url": "https://www.otago.ac.nz/__data/assets/pdf_file/0019/256015/rk-mirakhur-116033.pdf",
-  "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20240718140223/https://www.otago.ac.nz/__data/assets/pdf_file/0019/256015/rk-mirakhur-116033.pdf"
- },
  "ct1341": {
   "url": "https://scilit.com/publications/538ad48eb87bbd0806c406b1954e7ca3",
   "checked": "2026-12-25",
@@ -1497,11 +1460,6 @@
   "url": "https://www.kjzz.org/2017-07-27/content-510975-man-who-created-midazolam-not-happy-its-used-death-row",
   "checked": "2026-12-25",
   "ok": true
- },
- "revesMid": {
-  "url": "https://paperity.org/p/51150893/comparison-of-two-benzodiazepines-for-anaesthesia-induction-midazolam-and-diazepam",
-  "checked": "2026-12-25",
-  "status": 403
  },
  "danSynth": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9382853",
@@ -1583,9 +1541,9 @@
   "ok": true
  },
  "kotler": {
-  "url": "https://core.ac.uk/download/129189266.pdf",
+  "url": "https://69th.anesth-meeting.org/assets/docs/pdf/seishu.pdf",
   "checked": "2026-12-25",
-  "status": 403
+  "ok": true
  },
  "aaMac": {
   "url": "https://anaesthetists.org/Home/Heritage-centre/Biographies/Robert-Reynolds-Macintosh-1897-1989",
@@ -1657,12 +1615,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "harrison75": {
-  "url": "https://go.drugbank.com/articles/A6519",
-  "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20230618125413/https://go.drugbank.com/articles/A6519"
- },
  "apsfHist": {
   "url": "https://www.apsf.org/about-apsf/apsf-history/",
   "checked": "2026-12-25",
@@ -1684,10 +1636,9 @@
   "ok": true
  },
  "beckerFtc": {
-  "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/ftc-moves-to-unwind-anesthesia-giants-acquisition-spree-9-things-to-know/",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
   "checked": "2026-12-25",
-  "status": 403,
-  "archive": "https://web.archive.org/web/20261223050558/https://www.beckershospitalreview.com/legal-regulatory-issues/ftc-moves-to-unwind-anesthesia-giants-acquisition-spree-9-things-to-know/"
+  "ok": true
  },
  "uwGreen": {
   "url": "https://newsroom.uw.edu/news-releases/greener-anesthesia-without-compromising-patient-care",
@@ -1696,6 +1647,32 @@
  },
  "nwPhones": {
   "url": "https://www.newswise.com/articles/wearing-headphones-during-surgery-may-reduce-nausea-and-vomiting-afterward/?sc=c107",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "timaruMac": {
+  "url": "https://www.timaru.govt.nz/community/our-district/hall-of-fame/category-three/sir-robert-macintosh",
+  "checked": "2026-12-25",
+  "status": 403,
+  "archive": "https://web.archive.org/web/20260512004647/https://www.timaru.govt.nz/community/our-district/hall-of-fame/category-three/sir-robert-macintosh"
+ },
+ "snowPaper": {
+  "url": "https://johnsnow.matrix.msu.edu/work.php/id=15-78-C8/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "snowList": {
+  "url": "https://johnsnow.matrix.msu.edu/work.php/id=15-78-37/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "winlaton": {
+  "url": "https://northeasthistorytour.blogspot.com/2015/12/an-unwelcome-winlaton-first-nz175619.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "statFtc": {
+  "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/",
   "checked": "2026-12-25",
   "ok": true
  }

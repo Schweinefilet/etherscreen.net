@@ -1,4 +1,4 @@
 [
   {"part":"text","text":"In a trial of 192 patients, 35.4% felt sick or vomited with headphones and 52.1% did without.","type":"claim","source":"nwPhones","quote":"In the study, 192 adults aged 18 to 65 under general anesthesia were randomly assigned to one of two groups.","checked":"2026-12-25","also":[{"source":"nwPhones","quote":"Within 48 hours of surgery, 35.4% of patients who wore headphones experienced PONV, compared to 52.1% of those who did not","checked":"2026-12-25"}]},
-  {"part":"text","text":"It was presented at the yearly meeting of the American society.","type":"claim","source":"nwPhones","quote":"presented at the ANESTHESIOLOGY® 2026 annual meeting","checked":"2026-12-25","unmatched":true}
+  {"part":"text","text":"It was presented at the yearly meeting of the American society.","type":"claim","source":"nwPhones","quote":"presented at the ANESTHESIOLOGY® 2026 annual meeting","checked":"2026-12-25"}
 ]
