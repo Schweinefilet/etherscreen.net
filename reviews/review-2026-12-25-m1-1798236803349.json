@@ -1,0 +1,738 @@
+{
+ "when": "2026-12-25T22:13:23.349Z",
+ "scope": "m1",
+ "seed": 188382,
+ "rows": [
+  {
+   "ref": "term-extubation",
+   "part": "text",
+   "text": "Patients can still run into trouble at that moment.",
+   "sources": [
+    {
+     "key": "tKrupic26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719105",
+     "quote": "all patients should still be considered at potential risk of adverse events during emergence and cessation of anesthesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-colton",
+   "part": "body",
+   "text": "In 1849 he went to California, where he looked for gold and treated the miners.",
+   "sources": [
+    {
+     "key": "coltonObit",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10139455",
+     "quote": "Dr. Colton went to California in 1849, where he searched for gold and practised medicine among the miners."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-benzocaine",
+   "part": "body",
+   "text": "Benzocaine can change hemoglobin so that the blood no longer carries oxygen well, and the blood turns the color of chocolate.",
+   "sources": [
+    {
+     "key": "guayMeth",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/19224791/",
+     "quote": "Chocolate-colored blood suggests methemoglobinemia"
+    },
+    {
+     "key": "guayMeth",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/19224791/",
+     "quote": "A single spray of benzocaine may induce methemoglobinemia."
+    },
+    {
+     "key": "priloCdc",
+     "address": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00032499.htm",
+     "quote": "not capable of binding oxygen"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Close call, passed. The review says \"Chocolate-colored blood suggests methemoglobinemia but other colors may be found\". Our \"can\" opens the sentence, but \"the blood turns the color of chocolate\" reads as if it always does. \"may turn\" would match the page."
+  },
+  {
+   "ref": "idea-pain",
+   "part": "one",
+   "text": "Much of today’s care for lasting pain goes back to clinics that anesthesiologists opened in the 1940s.",
+   "sources": [
+    {
+     "key": "senBonica",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/17543824/",
+     "quote": "Many of the current ideas and styles of practice that influence the specialty today can be traced back to John Bonica"
+    },
+    {
+     "key": "pain5000",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11970827",
+     "quote": "An anesthesiologist, he is recognized as one of the pioneers of pain management"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "FAIL. The source traces current ideas to one man and his model, not to clinics: \"Many of the current ideas and styles of practice ... can be traced back to John Bonica, M.D., and his model of pain management introduced more than 50 years ago\". Only one clinic of the 1940s is given (\"Bonica founded the first pain clinic in the United States in 1947\", pain5000). The other clinics on the page, \"early block clinics\" of Rovenstine and Lundy, are undated and came before Bonica. Plural clinics of the 1940s as the origin is ours.",
+   "fixed": "Now says that many ideas go back to John Bonica, as the page does"
+  },
+  {
+   "ref": "idea-stages",
+   "part": "body",
+   "text": "Snow’s book of that year announced them on its cover.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Containing a Description of the Various Stages of Etherization"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-dexmedetomidine",
+   "part": "body",
+   "text": "Six healthy men had received it by 1991.",
+   "sources": [
+    {
+     "key": "karhu",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1675577/",
+     "quote": "agonist dexmedetomidine was studied in six healthy male volunteers."
+    },
+    {
+     "key": "karhu",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1675577/",
+     "quote": "1991"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "FAIL. The page is one study, printed February 1991, with \"six healthy male volunteers\". It does not say how many had received the drug by 1991, and our sentence reads as that total. The total is wrong: PubMed 2568211 (Clin Pharmacol Ther, July 1989) gave it to \"five healthy male volunteers\", and PubMed 1969252 and 1974394 (1990) gave it to women having minor surgery. The entry field \"Earliest found: six volunteers, reported in 1991\" is outdated for the same reason.",
+   "fixed": "Rests on the 1989 study in five volunteers. The field for the first patient too"
+  },
+  {
+   "ref": "case-rapacuronium",
+   "part": "happened",
+   "text": "By then all batches had been withdrawn.",
+   "sources": [
+    {
+     "key": "frRapa",
+     "address": "https://www.govinfo.gov/content/pkg/FR-2014-07-02/html/2014-15371.htm",
+     "quote": "In a letter dated March 27, 2001, the NDA holder announced that it voluntarily withdrew all batches of RAPLON for Injection from the market"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-cisatracurium",
+   "part": "body",
+   "text": "A larger trial of 1,006 patients, published in 2019, was stopped early and found no clear difference.",
+   "sources": [
+    {
+     "key": "roseTrial",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741345",
+     "quote": "We enrolled 1006 patients early after the onset of moderate-to-severe ARDS"
+    },
+    {
+     "key": "roseTrial",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741345",
+     "quote": "The trial was stopped at the second interim analysis for futility."
+    },
+    {
+     "key": "roseTrial",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741345",
+     "quote": "there was no significant difference in mortality at 90 days"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The stored quotes carry no year, but the page record gives 23 May 2019 (N Engl J Med 380:21). The \"difference\" is in deaths at 90 days, which the sentence before makes clear."
+  },
+  {
+   "ref": "idea-half-time",
+   "part": "one",
+   "text": "It is the time a drug’s level in the blood takes to halve once a drip stops, and it depends on how long the drip ran.",
+   "sources": [
+    {
+     "key": "hughes92",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1539843/",
+     "quote": "The time required for the plasma drug concentration to decline by 50% after terminating each infusion"
+    },
+    {
+     "key": "hughes92",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1539843/",
+     "quote": "where \"context\" refers to infusion duration"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-longfellow",
+   "part": "body",
+   "text": "She was born Frances Appleton in Boston, a merchant’s daughter, and married the poet Henry Wadsworth Longfellow in 1843.",
+   "sources": [
+    {
+     "key": "npsFanny",
+     "address": "https://www.nps.gov/long/learn/historyculture/fanny-longfellow.htm",
+     "quote": "Her father was a prosperous merchant, manufacturer, and congressman"
+    },
+    {
+     "key": "npsFanny",
+     "address": "https://www.nps.gov/long/learn/historyculture/fanny-longfellow.htm",
+     "quote": "Frances “Fanny” Elizabeth Appleton was born in Boston, Massachusetts, on 6 October 1817"
+    },
+    {
+     "key": "npsFanny",
+     "address": "https://www.nps.gov/long/learn/historyculture/fanny-longfellow.htm",
+     "quote": "The couple was married on 13 July 1843"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "tech-one-lung",
+   "part": "body",
+   "text": "The physiologist Henry Head had made a tube with two channels in London in 1889, to study the lungs of dogs.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1889 Double-lumen endobronchial tube invented (see previous entry & 1939) Dr Henry Head (physiologist & neurologist) to study differential lung function in dogs"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "London is in the words right after the quote (\"at The (now Royal) London Hospital\")."
+  },
+  {
+   "ref": "case-explosion",
+   "part": "happened",
+   "text": "Soon after, Hartford Hospital in Connecticut had an explosion like it.",
+   "sources": [
+    {
+     "key": "woodbridge",
+     "address": "https://anecdotesanaesthesia.wordpress.com/2022/05/31/18-philip-dudley-woodbridge/",
+     "quote": "a similar devastating incident occurred in Ralph Tovells' department at the Hartford Hospital."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Connecticut is not on the page, but it is where Hartford Hospital is. \"Soon after\" is \"Shortly thereafter\" on the page."
+  },
+  {
+   "ref": "case-dental-deaths",
+   "part": "happened",
+   "text": "Another was to attach the heart monitor as soon as he was asleep, before the dentist began.",
+   "sources": [
+    {
+     "key": "denholmFai",
+     "address": "https://www.scotcourts.gov.uk/media/xntppx1s/fai-darren-denholm.pdf",
+     "quote": "The attaching of the ECG monitor to Darren immediately after he was anaesthetised and before"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "kit-blade",
+   "part": "body",
+   "text": "A straight blade passes beyond the epiglottis and lifts it.",
+   "sources": [
+    {
+     "key": "lMacBlade",
+     "address": "https://litfl.com/macintosh-laryngoscope/",
+     "quote": "Rather than passing beyond the epiglottis and directly lifting it, as with straight laryngoscopes"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "term-postoperative-nausea-and-vomiting",
+   "part": "text",
+   "text": "Feeling sick or being sick after an anesthetic, which happens to about 30 percent of patients.",
+   "sources": [
+    {
+     "key": "tYu26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552719",
+     "quote": "with an incidence rate of about 30% in the general population, rising to as high as 80% in high-risk groups"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-divinyl-ether",
+   "part": "spec.family",
+   "text": "Nonhalogenated ether with two double bonds",
+   "sources": [
+    {
+     "key": "pc8024",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/8024",
+     "quote": "SMILES: C=COC=C IUPACName: ethenoxyethene"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "idea-gaba",
+   "part": "body",
+   "text": "Through this receptor drugs bring sleep, block memory and dampen reflexes in the spinal cord.",
+   "sources": [
+    {
+     "key": "gabaRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11695389",
+     "quote": "Three main components of general anesthesia are mediated by GABAARs: hypnosis ... depression of spinal reflexes ... and amnesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-vasopressin",
+   "part": "dose",
+   "text": "For shock after heart surgery in adults, 0.03 to 0.1 units per minute by vein.",
+   "sources": [
+    {
+     "key": "labVaso",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1147beb-743e-4c62-8927-91192447f8b8",
+     "quote": "Post-cardiotomy shock: 0.03 to 0.1 units/minute"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "\"Adults\" and \"by vein\" come from the indication and preparation lines of the same label. The label gives 0.03 as the starting dose and says data above 0.1 are limited, which fits the range."
+  },
+  {
+   "ref": "person-pirogov",
+   "part": "body",
+   "text": "In the Crimean War he sorted the wounded into four groups: the hopeless, those who needed surgery at once, those who could wait, and the slightly wounded.",
+   "sources": [
+    {
+     "key": "koutsPirogov",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289555",
+     "quote": "the hopeless who were relegated to the priest and nurses, those who needed operations urgently, those whose operations could be postponed"
+    },
+    {
+     "key": "koutsPirogov",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289555",
+     "quote": "the slightly wounded who were able to walk"
+    },
+    {
+     "key": "koutsPirogov",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289555",
+     "quote": "During the Crimean War, Pirogov conceived of the first “triage” system for the wounded soldiers"
+    },
+    {
+     "key": "koutsPirogov",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289555",
+     "quote": "The injured patients were classified into four categories"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "news-eu-restricts-desflurane",
+   "part": "text",
+   "text": "Since January 1 hospitals in the European Union may use [[drug-desflurane|desflurane]] only when it is medically necessary.",
+   "sources": [
+    {
+     "key": "des",
+     "address": "https://theworld.org/stories/2026/03/25/eu-bans-an-anesthetic-with-a-large-impact-on-the-climate",
+     "quote": "Starting Jan. 1, the European Union banned its use except when medically necessary."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "tech-bier-block",
+   "part": "body",
+   "text": "A rubber bandage wound around the limb first squeezed the blood out.",
+   "sources": [
+    {
+     "key": "lBier",
+     "address": "https://litfl.com/august-bier/",
+     "quote": "An Esmarch Bandage was used to exsanguinate the limb."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Close call, passed. The page says \"An Esmarch Bandage was used to exsanguinate the limb\". It does not say rubber or wound, but that is what an Esmarch bandage is; another LITFL page (bier-block) quotes \"a broad Esmarch-type rubber bandage\"."
+  },
+  {
+   "ref": "tech-one-lung",
+   "part": "body",
+   "text": "He and the surgeon Viking Björk made it common in lung surgery from 1950.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1950 Double-lumen endobronchial tube first popularized for use in humans for one-lung anaesthesia (see 1939 & Drs Eric Carlens & Viking Olov Björk"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "\"He\" is Eric Carlens, named in the sentence before. Page: \"first popularized for use in humans for one-lung anaesthesia\"; Björk is given as thoracic surgeon, which supports lung surgery."
+  },
+  {
+   "ref": "drug-remifentanil",
+   "part": "works",
+   "text": "Remifentanil switches on opioid receptors, which dulls pain and slows breathing.",
+   "sources": [
+    {
+     "key": "remif",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417946",
+     "quote": "a synthetic opioid receptor agonist"
+    },
+    {
+     "key": "dcUlt",
+     "address": "https://www.drugs.com/pro/ultiva.html",
+     "quote": "Serious, life-threatening, or fatal respiratory depression may occur with use of ULTIVA"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-cinchocaine",
+   "part": "works",
+   "text": "Cinchocaine keeps a nerve from sending its signal along.",
+   "sources": [
+    {
+     "key": "dibuMono",
+     "address": "https://www.drugs.com/monograph/dibucaine.html",
+     "quote": "Blocks the generation and conduction of nerve impulses by decreasing the rate of depolarization of the nerve membrane."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-awareness-campaign",
+   "part": "happened",
+   "text": "She reached a settlement out of court, and she lived with post-traumatic stress disorder.",
+   "sources": [
+    {
+     "key": "apAware04",
+     "address": "https://www.nbcnews.com/health/health-news/awake-during-surgery-rare-frightening-flna1C9447664",
+     "quote": "Since her ordeal in 1998, which brought her an out-of-court settlement, she has suffered from post-traumatic stress disorder"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-zion",
+   "part": "why",
+   "text": "A grand jury met in 1986 and found too little evidence to charge anyone with a crime.",
+   "sources": [
+    {
+     "key": "bell03",
+     "address": "https://einsteinmed.edu/uploadedFiles/EJBM/20Bell36.pdf",
+     "quote": "Fourth Grand Jury of the April/May term in 1986"
+    },
+    {
+     "key": "bell03",
+     "address": "https://einsteinmed.edu/uploadedFiles/EJBM/20Bell36.pdf",
+     "quote": "although there was insufficient evidence to return an indictment"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The page adds that the inquiry was about a murder indictment. \"insufficient evidence to return an indictment\" supports our sentence."
+  },
+  {
+   "ref": "person-hodgins",
+   "part": "body",
+   "text": "Born in Toronto, she trained as a nurse in Boston and graduated in 1900.",
+   "sources": [
+    {
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "Born in Toronto, Canada, Hodgins moved to Boston in 1898 where she graduated from Boston City Hospital's Training School for Nurses in 1900."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-denborough",
+   "part": "body",
+   "text": "He was born in Rhodesia, now Zimbabwe, trained in Cape Town and Oxford, and moved to Melbourne in 1960.",
+   "sources": [
+    {
+     "key": "emhgDen",
+     "address": "https://www.emhg.org/in-memoriam/2018/6/26/michael-a-denborough",
+     "quote": "was born in Rhodesia in July 1929"
+    },
+    {
+     "key": "emhgDen",
+     "address": "https://www.emhg.org/in-memoriam/2018/6/26/michael-a-denborough",
+     "quote": "Michael studied at University of Cape Town and was granted a Rhodes scholarship to study at Oxford"
+    },
+    {
+     "key": "emhgDen",
+     "address": "https://www.emhg.org/in-memoriam/2018/6/26/michael-a-denborough",
+     "quote": "Michael and Erica settled in Melbourne in 1960"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Close call, passed. \"now Zimbabwe\" is not on the cited page, which says only Rhodesia. LITFL (litfl.com/michael-denborough) confirms \"Salisbury, Rhodesia (now Harare, Zimbabwe)\"."
+  },
+  {
+   "ref": "drug-cipepofol",
+   "part": "one",
+   "text": "Cipepofol is a relative of propofol that hurts less at the injection site.",
+   "sources": [
+    {
+     "key": "xtalks",
+     "address": "https://xtalks.com/fda-approves-cypsedo-cipepofol-a-new-iv-anesthetic-for-surgery-4890/",
+     "quote": "belongs to the same family as propofol"
+    },
+    {
+     "key": "ganCip",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/38150544/",
+     "quote": "Thirty participants (18.0%) had injection-site pain with HSK3486 versus 64 (77.1%) with propofol"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-prilocaine",
+   "part": "body",
+   "text": "In 1985 a cream of prilocaine and lidocaine, called EMLA, was reported to numb the skin of volunteers.",
+   "sources": [
+    {
+     "key": "emla85",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/4041328/",
+     "quote": "EMLA cream (a eutectic mixture of lignocaine and prilocaine in their base form) were studied in volunteers"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Numbing is in the sentence after the quote: \"EMLA cream 2.5% and 5% produced analgesia of the area tested\"."
+  },
+  {
+   "ref": "drug-ethyl-chloride",
+   "part": "spec.aka",
+   "text": "Chloroethane",
+   "sources": [
+    {
+     "key": "pc6337",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/6337",
+     "quote": "Title: Chloroethane"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "culture-tv-medical-dramas",
+   "part": "one",
+   "text": "Researchers have checked how television hospital dramas show breathing tubes and the restarting of hearts.",
+   "sources": [
+    {
+     "key": "er1",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/19297069/",
+     "quote": "Positioning prior to endotracheal intubation on a television medical drama"
+    },
+    {
+     "key": "cprtv",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/26296584/",
+     "quote": "aimed to reassess the accuracy of CPR portrayed by popular medical TV shows"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The first source is a title only, without abstract, and covers one drama. With the second source (Grey's Anatomy and House) the general sentence holds."
+  },
+  {
+   "ref": "drug-ethyl-chloride",
+   "part": "spec.route",
+   "text": "Inhaled, and sprayed on the skin",
+   "sources": [
+    {
+     "key": "smgEc",
+     "address": "https://collection.sciencemuseumgroup.org.uk/objects/co75753/ethyl-chloride-spray-united-kingdom-1925-1940",
+     "quote": "to spray liquid ethyl chloride on to a face mask to be inhaled by the patient."
+    },
+    {
+     "key": "smgEc",
+     "address": "https://collection.sciencemuseumgroup.org.uk/objects/co75753/ethyl-chloride-spray-united-kingdom-1925-1940",
+     "quote": "When applied to skin, ethyl chloride evaporates"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-chlorpromazine",
+   "part": "body",
+   "text": "Within three years psychiatrists around the world were using it.",
+   "sources": [
+    {
+     "key": "banFifty",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2655089",
+     "quote": "within a short period of three years, from 1953 to 1955, CPZ treatment in psychiatry spread around the world."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Close call, passed. The page counts the three years \"from 1953 to 1955\". In our entry the sentence follows March 1952, so the count seems to start a little earlier than on the page."
+  },
+  {
+   "ref": "drug-neostigmine",
+   "part": "body",
+   "text": "A 2024 review found that [[drug-sugammadex|sugammadex]] works better.",
+   "sources": [
+    {
+     "key": "neoSug",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11352768",
+     "quote": "sugammadex consistently outperforms neostigmine in reversing neuromuscular blockade"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Close call, passed. It is a narrative review from July 2024. \"Works better\" is fair for \"consistently outperforms neostigmine in reversing neuromuscular blockade\"; the page notes that sugammadex does not act on benzylisoquinoline relaxants."
+  },
+  {
+   "ref": "person-gray",
+   "part": "body",
+   "text": "He worked as a family doctor, took a diploma in anesthetics in 1941, sold his practice and made anesthesia his career.",
+   "sources": [
+    {
+     "key": "rcpGray",
+     "address": "https://history.rcplondon.ac.uk/inspiring-physicians/thomas-cecil-gray",
+     "quote": "When he gained the diploma in 1941, he sold his practice and became a full time anaesthetist."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The family practice is in the text before the quote (\"a trainee in general practice\", \"purchase a practice in Wallasey\")."
+  },
+  {
+   "ref": "drug-etomidate",
+   "part": "body",
+   "text": "In 1983 Iain Ledingham and Ian Watt reported that more intensive care patients died when it was used.",
+   "sources": [
+    {
+     "key": "etom",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3108152",
+     "quote": "reported retrospective data showing increased mortality"
+    },
+    {
+     "key": "etom",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3108152",
+     "quote": "increased mortality among intensive care patients"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "FAIL. The page names only \"Ledingham and Watt\" (references: \"Ledingham IM\", \"Watt I\"). The first name Ian for Watt is on neither page I opened and a search did not find it. Our sentence also drops a limit: the page says \"increased mortality among intensive care patients receiving prolonged etomidate infusions for sedation, in comparison to patients receiving benzodiazepines\". \"When it was used\" makes it any use.",
+   "fixed": "First names out, long infusions and the comparison with benzodiazepines in"
+  },
+  {
+   "ref": "drug-tetracaine",
+   "part": "spec.aka",
+   "text": "Amethocaine",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Tetracaine (Amethocaine)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-wood-library-museum",
+   "part": "body",
+   "text": "The main emphasis is on the time since the 1840s, when [[person-long|Crawford Long]] and [[person-morton|William Morton]] gave ether.",
+   "sources": [
+    {
+     "key": "woodnlm",
+     "address": "https://hmddirectory.nlm.nih.gov/hmddir/print_collection/56",
+     "quote": "with an emphasis on the era of modern surgical anesthesia, beginning in the 1840s"
+    },
+    {
+     "key": "siLong",
+     "address": "https://www.smithsonianmag.com/science-nature/ether-went-from-recreational-frolic-drug-first-surgery-anesthetic-180971820/",
+     "quote": "The date was March 30, 1842."
+    },
+    {
+     "key": "changEther",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608178",
+     "quote": "On October 16, 1846, Morton publicly administered inhaled ether to a patient at Massachusetts General Hospital"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The page says this of the museum objects (\"These artifacts date from ancient times to the present, with an emphasis on the era...\"). In the entry the sentence follows the one on the museum, so it is right."
+  },
+  {
+   "ref": "drug-ethyl-chloride",
+   "part": "spec.left",
+   "text": "Toxic if given for long",
+   "sources": [
+    {
+     "key": "gavrusCyclo",
+     "address": "https://erudit.org/fr/revue/scientia/2010/v33/n1/1000843ar.pdf",
+     "quote": "(they were toxic if administered for longer periods)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  }
+ ]
+}

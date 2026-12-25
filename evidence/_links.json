@@ -1366,11 +1366,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "karhu": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/1675577/",
-  "checked": "2026-12-25",
-  "ok": true
- },
  "suzSynth": {
   "url": "https://www.mdpi.com/1420-3049/31/2/358",
   "checked": "2026-12-25",
@@ -5530,6 +5525,11 @@
  },
  "bmjT": {
   "url": "https://blogs.bmj.com/medical-humanities/?p=3936",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kallioDex": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2568211/",
   "checked": "2026-12-25",
   "ok": true
  }

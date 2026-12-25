@@ -4,7 +4,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Where it stands, December 25, 2026
 
-M0 is done and tagged `m0`. M1 waits only for its review: four samples of 40 claims had 5, 5, 4 and 6 wrong. Each time all were fixed and relatives were looked for. After the fourth, every sentence not yet read by a reviewer was read against the words round its quote, and all faults found were fixed. A fifth sample is drawn. Drugs, people, kit, cases, techniques, ideas, places, culture and terms are over their targets. They still need links in, waveforms, family trees and their own reviews. The job, countries, fields, hard history, documents, myths and pictures are not in yet, and events need 128 more.
+M0 is done and tagged `m0`. M1 waits only for its review: the first four samples of 40 claims had 5, 5, 4 and 6 wrong. Each time all were fixed and relatives were looked for. After the fourth, every sentence not yet read by a reviewer was read against the words round its quote, and all faults found were fixed. A fifth sample had 3 wrong, all fixed, so M1 is still open and needs a sixth. Drugs, people, kit, cases, techniques, ideas, places, culture and terms are over their targets. They still need links in, waveforms, family trees and their own reviews. The job, countries, fields, hard history, documents, myths and pictures are not in yet, and events need 128 more.
 
 `node goal.mjs`, run in four parts at the same time after `node build.mjs`:
 
@@ -97,6 +97,19 @@ How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/
 - The Sudbury case now rests on the debates of the Ontario legislature of March and May 1974 as well (grade A).
 - Batch of 72 entries: 15 ideas, 15 cases, 23 places and 19 on culture. `data/causes.js` has three new keys: `untreated`, `consent` and `supply`. Dropped from culture: “The House of God” and “Hits Under Ether”, with reasons in the backlog. The Chesterfield hospital in `place` entries is taken to be the old Royal.
 - Reading of every sentence no reviewer had seen: about 2,750 rows. 112 sentences said more than their page and 63 had a quote that did not carry the whole sentence. All were fixed. The common faults were the year of printing given as the year of the event, a patient group or a cap on the total dose left out, “most”, “first” or “half” without backing, and quotes cut too short. Two of the worst: maximum doses of lidocaine without their caps, and an ether study placed in Malta that was done in Uganda.
+- Fifth M1 review (seed 188382): 3 of 40 wrong. A claim about where pain clinics began that went past its page (`idea-pain`), a single study told as the total of people treated by a year (`drug-dexmedetomidine`), and a first name no page gives together with a dropped limit to long infusions (`drug-etomidate`). All fixed. Not yet done: the search for relatives. Look at every “Earliest found” line for an older report in PubMed, and at the first names in `first-names-to-source.txt` (below).
+
+## Handed over in the evening of December 25, 2026
+
+Drafts, tools and notes that are not in git lie in `~/.etherscreen-tools/handoff/` on the owner’s Mac. None of the drafts has been read by the main agent. Read them sentence by sentence against their quotes before `node tools/entry.mjs add`.
+
+- `events.txt`: 79 events, January to May, checked by the program. `events-leads.md`: dates and source keys for June to December, and doubts.
+- `countries.txt`: 6 of 30 countries, checked by the program. `countries-notes.md`: sources for the other 24 or more, and doubts.
+- `docs.txt`: 26 of 29 documents, checked by the program. `docs-notes.md`: which lead is which entry, the three not written, doubts, and two places where `person-bier`, `tech-spinal` and `person-morton` may be wrong now.
+- `me/my/`: search results for the 16 myths (`o1.txt` to `o3.txt`), not yet read.
+- `me/relink.txt`: links to Fields pages, to be put back once those pages exist.
+- `first-names-to-source.txt`: about 15 first names that stand on none of the pages their entry cites. Find a page or use the surname alone.
+- `me/`: small tools. `push.sh "message"` checks, builds, commits and pushes. `gates.sh` runs the gates in four parts. `edit.py` changes sentences in entries, `mark.py` marks backlog rows, `find.mjs` searches open papers, `ctx2.sh` prints rows with their quotes, `prog.py` writes the gate list here.
 
 ## Done
 
@@ -119,8 +132,8 @@ How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/
 
 ## The next three steps
 
-1. Fifth M1 review of 40 claims with a fresh reader. Fix the misses. With at most one wrong, tag `m1`, then review M2 to M5 the same way.
-2. Add the events, countries and documents that are being researched, then write myths, the job, hard history and the eleven Fields pages.
+1. Finish the search for relatives of the fifth review’s misses, then draw a sixth M1 sample of 40 for a fresh reader. With at most one wrong, tag `m1`, then review M2 to M5 the same way.
+2. Read and add the drafts of events, countries and documents, finish those three lists, then write myths, the job, hard history and the eleven Fields pages.
 3. Links in for new entries (gate 8), waveforms, family trees, pages `access`, `mortality` and `labels`, map switches, about 60 pictures.
 
 ## Setting up a machine

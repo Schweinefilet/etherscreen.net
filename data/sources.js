@@ -272,7 +272,6 @@ const SOURCES = {
   ropiSynth: ["Li, Clinical utility and practical use of ropivacaine, 2014", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4166907", "B"],
   wierdaRap: ["Wierda and colleagues, Org 9487 in patients, Anesthesia and Analgesia, 1993", "https://pubmed.ncbi.nlm.nih.gov/8103650/", "A"],
   dexHist: ["de Andrade Horn, Classics in Chemical Neuroscience: Medetomidine, 2024", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11587509", "B"],
-  karhu: ["Karhuvaara and colleagues, atipamezole in volunteers, 1991", "https://pubmed.ncbi.nlm.nih.gov/1675577/", "A"],
   suzSynth: ["Medhat, Suzetrigine, a medicinal and chemical drug profile, 2026", "https://www.mdpi.com/1420-3049/31/2/358", "B"],
   mcgCurare: ["McGill Office for Science and Society, curare in the operating room", "https://www.mcgill.ca/oss/article/medical-history/jungle-operating-room", "C"],
   obTracrium: ["Orange Book data on Tracrium, by Assyro", "https://www.assyro.com/tools/fda-orange-book/product/tracrium", "C"],
@@ -1103,5 +1102,6 @@ const SOURCES = {
   asa2: ["Texas Society of Anesthesiologists, on the ASA seal, 2016", "https://tsa.org/bulletin/january-2016/page3-2/", "B"],
   asa3: ["Letter by Randy Clark, president of the American Society of Anesthesiologists, on the seal", "https://ronlitman.substack.com/p/reader-response-1c4", "C"],
   atlT: ["Atlas Obscura, twilight sleep", "https://atlasobscura.com/articles/twilight-sleep-childbirth-1910s-feminists", "C"],
-  bmjT: ["Medical Humanities, twilight sleep in McClure’s Magazine, 2024", "https://blogs.bmj.com/medical-humanities/?p=3936", "B"]
+  bmjT: ["Medical Humanities, twilight sleep in McClure’s Magazine, 2024", "https://blogs.bmj.com/medical-humanities/?p=3936", "B"],
+  kallioDex: ["Kallio and colleagues, dexmedetomidine in volunteers, Clinical Pharmacology and Therapeutics, 1989", "https://pubmed.ncbi.nlm.nih.gov/2568211/", "A"]
 };

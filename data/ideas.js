@@ -62,7 +62,7 @@ const IDEAS = [
 },
 {
   id: "pain", name: "Pain as a thing worth treating", year: 1953, who: "John Bonica, Ronald Melzack, Patrick Wall and Kanwaljeet Anand",
-  one: "Much of today’s care for lasting pain goes back to clinics that anesthesiologists opened in the 1940s.",
+  one: "Many of today’s ideas about treating lasting pain go back to an anesthesiologist, John Bonica.",
   body: "[[person-bonica|John Bonica]] founded the first pain clinic in the United States in 1947. His book The Management of Pain followed in 1953. He built on others, since Emery Rovenstine and [[person-lundy|John Lundy]] had run clinics for painful conditions before him. In 1965 Ronald Melzack and Patrick Wall published the gate control theory. It changed how pain is understood and opened the way to new treatments.\n\nR. M. Marks and E. J. Sachar reported in 1973 that medical inpatients got too little opioid. In 1987 [[person-anand|Kanwaljeet Anand]] and his colleagues reported a trial in premature babies having a vessel near the heart closed. The stress reaction was much greater in babies who got no [[drug-fentanyl|fentanyl]].\n\nThe International Association for the Study of Pain adopted a definition in 1979 and revised it in 2020. It calls pain an unpleasant sensory and emotional experience, linked to real or possible damage or resembling it.",
   sources: ["senBonica", "pain5000", "uwBonica", "marks73", "anand87", "iasp20"]
 },
