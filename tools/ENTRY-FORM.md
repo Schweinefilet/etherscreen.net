@@ -48,7 +48,7 @@ Fields by section, besides `name` and `one`:
 | culture | year, type | body |
 | term, event | term: name. event: on, kind | text |
 
-Drug `spec.*` parts, each a short phrase with evidence: family, made, firstPatient, approvals, maker, who, route, replacedBy, left, aka, mac, bloodGas, gwp, origin. Leave out what no source gives. The page then says “Not found”.
+Drug `spec.*` parts, each a short phrase with evidence: family, made, firstPatient, approvals, maker, who, route, replacedBy, left, aka, mac, bloodGas, gwp, origin. Leave out what no source gives, and the page leaves out the row. If you searched for it, add the field to `evidence/_searches.json` with the date and where you looked, and the page says “Not found”.
 
 `works` says how a drug acts, in one to three sentences. `dose` gives the standard published dose, one sentence for each use, and is the only place where amounts may stand. Each of its sentences needs a grade A source, such as the current label or a primary paper.
 

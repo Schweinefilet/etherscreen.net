@@ -12,5 +12,10 @@
   {"part":"dose","text":"For adults having a procedure, the same start, then usually 0.6 mcg/kg an hour.","type":"claim","source":"labDex","quote":"the maintenance infusion is generally initiated at 0.6 mcg/kg/hour","checked":"2026-12-25","unmatched":true},
   {"part":"spec.family","text":"Alpha-2 agonist, an imidazole compound","type":"claim","source":"dex","quote":"Dexmedetomidine, an imidazole compound, is the pharmacologically active dextroisomer of medetomidine","checked":"2026-12-25","unmatched":true},
   {"part":"spec.approvals","text":"United States, 1999","type":"claim","source":"fdaDex","quote":"Initial U.S. Approval: 1999","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.aka","text":"Precedex","type":"claim","source":"labDex","quote":"PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients.","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.aka","text":"Precedex","type":"claim","source":"labDex","quote":"PRECEDEX is indicated for sedation of initially intubated and mechanically ventilated adult patients.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.made","text":"Farmos in Finland, from a drug it patented in 1981","type":"claim","source":"dexHist","quote":"It was first disclosed in a patent filed by the Finnish company Farmos Group Ltd. in 1981","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: six volunteers, reported in February 1991","type":"claim","source":"karhu","quote":"six healthy male volunteers.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.maker","text":"Orion, and Hospira in the United States","type":"claim","source":"dexHist","quote":"Farmos Group Ltd. merged with Orion Pharmaceuticals","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labDex","quote":"(dexmedetomidine hydrochloride) injection, for intravenous use","checked":"2026-12-25","unmatched":true}
 ]

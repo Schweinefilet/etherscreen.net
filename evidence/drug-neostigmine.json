@@ -12,5 +12,10 @@
   {"part":"dose","text":"The most in total is 0.07 mg/kg or 5 mg, whichever is less.","type":"claim","source":"labNeo","quote":"The recommended maximum total dose is 0.07 mg/kg or up to a total of 5 mg, whichever is less.","checked":"2026-12-25","unmatched":true},
   {"part":"spec.family","text":"Cholinesterase inhibitor","type":"claim","source":"labNeo","quote":"Neostigmine methylsulfate is a competitive cholinesterase inhibitor.","checked":"2026-12-25","unmatched":true},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labNeo","quote":"(Neostigmine Methylsulfate Injection), for intravenous use","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.aka","text":"Prostigmin, Bloxiverz","type":"claim","source":"viets","quote":"prostigmin","checked":"2026-12-25","unmatched":true,"also":[{"source":"labNeo","quote":"BLOXIVERZ (Neostigmine Methylsulfate Injection)","unmatched":true,"checked":"2026-12-25"}]}
+  {"part":"spec.aka","text":"Prostigmin, Bloxiverz","type":"claim","source":"viets","quote":"prostigmin","checked":"2026-12-25","unmatched":true,"also":[{"source":"labNeo","quote":"BLOXIVERZ (Neostigmine Methylsulfate Injection)","unmatched":true,"checked":"2026-12-25"}]},
+  {"part":"spec.made","text":"Described by John Aeschlimann and Marc Reinert in 1931","type":"claim","source":"aesch","quote":"The pharmacological action of some analogues of physostigmine","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: Mary Walker’s two patients with myasthenia, 1935","type":"claim","source":"litflWalker","quote":"two cases where myasthenia was relieved by prostigmin","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.approvals","text":"United States, 1939","type":"claim","source":"labNeo","quote":"Initial U.S. Approval: 1939","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.maker","text":"Roche (Prostigmin)","type":"claim","source":"litflWalker","quote":"The action of prostigmin (Roche) in neuromuscular disorders.","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injection: 500 micrograms/mL (methylsulfate) in 1 mL ampoule","checked":"2026-12-25","unmatched":true}
 ]

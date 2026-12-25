@@ -15,7 +15,7 @@ const SITE_PAGES = [
 <h2>Grades</h2>
 <p>A is a primary paper, a court, a coroner, a regulator or an archive. B is a scholarly history, a review, a museum or a professional society. C is journalism. D is an encyclopedia, a blog or a forum. An entry needs at least one A or B. The <a href="/sources/">list of sources</a> is sorted this way.</p>
 <h2>Disagreements</h2>
-<p>When good sources contradict each other the entry says so in a box of its own. When a fact could not be found, the spec sheet says “Not found”.</p>
+<p>When good sources contradict each other the entry says so in a box of its own. “Not found” in a spec sheet means that we looked and came up empty. A row that is missing has not been looked up, or does not apply to that drug.</p>
 <h2>What is left out</h2>
 <p>Doses are the standard ones in drug labels and published papers, and each has its source. Pages that touch on misuse, suicide or executions give history, policy and outcomes, and no methods or amounts. Living people, and people who died in the last 25 years, appear only for what is on the public record.</p>
 <h2>Checks</h2>
@@ -38,5 +38,5 @@ const SITE_PAGES = [
 <p>The license for the words and the data has not been set yet.</p>` }
 ];
 const CHANGES = [
-  { on: '2026-12-25', text: 'Drugs, people, kit and case files got individual pages. The first numbered notes appeared on the ether screen page. Many entries were rewritten from their sources, and the first standard doses were added.' }
+  { on: '2026-12-25', text: 'Drugs, people, kit and case files got individual pages. The first numbered notes appeared on the ether screen page. Every drug and case file was rewritten from its sources. Standard doses, how each drug works and most of the empty spec sheet rows were added.' }
 ];

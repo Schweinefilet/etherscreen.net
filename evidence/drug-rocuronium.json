@@ -15,5 +15,7 @@
   {"part":"spec.approvals","text":"United States, March 17, 1994","type":"claim","source":"dfZem","quote":"1994/03/17","checked":"2026-12-25","unmatched":true},
   {"part":"spec.maker","text":"Organon","type":"claim","source":"dfZem","quote":"ORGANON USA INC","checked":"2026-12-25","unmatched":true},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labRoc","quote":"ROCURONIUM BROMIDE injection, for intravenous use","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.aka","text":"Zemuron","type":"claim","source":"dfZem","quote":"ZEMURON","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.aka","text":"Zemuron","type":"claim","source":"dfZem","quote":"ZEMURON","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: Wierda and colleagues, April 1990","type":"claim","source":"wierdaRoc","quote":"CLINICAL OBSERVATIONS ON THE NEUROMUSCULAR BLOCKING ACTION OF ORG 9426","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25","unmatched":true}
 ]

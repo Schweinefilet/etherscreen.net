@@ -12,5 +12,8 @@
   {"part":"dose","text":"The rate is lowered once the breathing tube is in.","type":"claim","source":"dcUlt","quote":"the infusion rate of ULTIVA should be decreased in accordance with the dosing guidelines","checked":"2026-12-25","unmatched":true},
   {"part":"spec.family","text":"Opioid, a 4-anilidopiperidine","type":"claim","source":"remif","quote":"It is a 4-anilidopiperidine with ester side chain.","checked":"2026-12-25","unmatched":true},
   {"part":"spec.approvals","text":"United States, 1996","type":"claim","source":"dcUlt","quote":"Initial U.S. Approval: 1996","checked":"2026-12-25","unmatched":true},
-  {"part":"spec.aka","text":"Ultiva","type":"claim","source":"dcUlt","quote":"administration of ULTIVA","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.aka","text":"Ultiva","type":"claim","source":"dcUlt","quote":"administration of ULTIVA","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: 24 surgical patients, reported in November 1993","type":"claim","source":"westRemi","quote":"24 patients undergoing elective inpatient surgery","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.maker","text":"Glaxo Wellcome","type":"claim","source":"remi","quote":"the team at Glaxo Wellcome, who had discovered remifentanil","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-25","unmatched":true}
 ]

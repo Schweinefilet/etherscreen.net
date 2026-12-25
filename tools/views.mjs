@@ -60,6 +60,8 @@ export function setup(d, { links, ledger, SITE }) {
   const into = {}; for (const e of all) for (const l of new Set(partsOf(e.kind, e.x).flatMap(p => linksIn(p[1])))) if (l !== e.ref) (into[l] ??= []).push(e.ref);
   const eventsOf = ref => d.EVENTS.filter(e => linksIn(e.text).includes(ref));
 
+  // Spec sheet fields that somebody looked for without success, and where they looked. A field that is empty and not in here has its row left out.
+  const SEARCHED = d.SEARCHED ?? {};
   const ctx = { ledger, d, all, byRef, terms, href, link, a, dl, box, page, table, bars, when, esc, notes, ledger, picture, sourceLink, statusTag, classTag, syringe, SPEC, short, eventsOf, into, SITE, daily, MONTHS };
   const X = extra.setup(ctx);
 
@@ -79,7 +81,7 @@ export function setup(d, { links, ledger, SITE }) {
     const K = KINDS[kind], ref = `${kind}-${x.id}`, L = ledger(kind, x.id) ?? [], f = notes(), rows = p => L.filter(r => r.part === p), list = d[K.list], i = list.indexOf(x), prev = list[i - 1], next = list[i + 1];
     const text = K.parts.map(p => (K.parts.length > 1 ? `<h2>${{ happened: 'What happened', why: 'Why', changed: 'What changed' }[p]}</h2>` : '') + f.prose(rows(p), x[p])).join('');
     const one = `<div class="one">${f.prose(rows('one'), x.one)}</div>`, how = ['works', 'dose'].map((p, i) => x[p] ? box(['How it works', x.status === 'gone' ? 'Dose when it was in use' : 'Standard dose'][i], f.prose(rows(p), x[p])) : '').join(''), dis = x.disagree ? box('Where the sources disagree', f.prose(rows('disagree'), x.disagree)) : '';
-    const spec = kind === 'drug' ? box('Spec sheet', dl(Object.entries(SPEC).map(([k, label]) => { const r = rows('spec.' + k); return [label, x.spec?.[k] ? link(x.spec[k]) + (r.length ? f.mark([...new Set(r.flatMap(cites).map(c => c.source))]) : '') : ['mac', 'bloodGas', 'gwp'].includes(k) && x.cls !== 'vol' ? undefined : k === 'left' && x.status === 'use' || k === 'replacedBy' && x.status !== 'gone' ? undefined : k === 'origin' ? undefined : '<span class="mute">Not found</span>']; }))) : '';
+    const spec = kind === 'drug' ? box('Spec sheet', dl(Object.entries(SPEC).map(([k, label]) => { const r = rows('spec.' + k); return [label, x.spec?.[k] ? link(x.spec[k]) + (r.length ? f.mark([...new Set(r.flatMap(cites).map(c => c.source))]) : '') : ['mac', 'bloodGas', 'gwp'].includes(k) && x.cls !== 'vol' ? undefined : k === 'left' && x.status === 'use' || k === 'replacedBy' && x.status !== 'gone' ? undefined : SEARCHED[ref]?.[k] ? '<span class="mute">Not found</span>' : undefined]; }))) : '';
     const others = kind === 'drug' ? d.DRUGS.filter(o => o.cls === x.cls && o !== x) : [], dates = eventsOf(ref), back = (into[ref] ?? []), F = facts[kind]?.(x) ?? [];
     const side = [kind === 'drug' ? syringe(x.cls, x.name, 'Date', 'Initials') : '', x.picture ? picture(x.picture) : '', F.some(r => r[1]) ? box('Data', dl(F)) : '', spec, X.side?.(kind, x) ?? '', dates.length ? box('On the timeline', dates.slice(0, 8).map(e => `<p><b>${when(e.on)}</b><br>${bare(e.text)}</p>`).join('')) : '',
       back.length ? box('What links here', `<ul class="d">${back.slice(0, 14).map(b => `<li>${a(b)}<span>${KINDS[byRef[b].kind].title}</span></li>`).join('')}</ul>${back.length > 14 ? `<p class="mute">And ${back.length - 14} more.</p>` : ''}`) : '',

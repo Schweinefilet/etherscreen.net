@@ -84,7 +84,7 @@ writeFileSync(join(out, 'index.html'), `<!DOCTYPE html>
 <meta charset="utf-8">
 <title>etherscreen.net</title>
 <meta name="claude:search" content="etherscreen.net is a dense reference site about the history of anesthesiology, laid out like an old enthusiast portal. Browse the drug database, people, case files, kit, a dated timeline, a world access map, country pages, death rates and terms, with sources under each entry. Private preview of every page. Boxes with dark title bars, underlined links, surgical green ground. Anesthesia wiki, encyclopedia, history site.">
-<meta name="description" content="Anesthesia history and reference. Drugs, people, case files, kit, dates and terms, with sources.">
+<meta name="description" content="The ultimate anesthesiology site.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="css/site.css">

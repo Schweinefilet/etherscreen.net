@@ -1,0 +1,100 @@
+{
+ "drug-methoxyflurane": {
+  "made": {
+   "on": "2026-12-25",
+   "where": "Porter 2018, the UK product characteristics, the Federal Register notice of 2005 and a web search on its first synthesis"
+  },
+  "gwp": {
+   "on": "2026-12-25",
+   "where": "the German Environment Agency table of 2026 and two reviews of anesthetic gases and climate"
+  }
+ },
+ "drug-halothane": {
+  "gwp": {
+   "on": "2026-12-25",
+   "where": "the German Environment Agency table of 2026 and two reviews of anesthetic gases and climate"
+  }
+ },
+ "drug-fentanyl": {
+  "firstPatient": {
+   "on": "2026-12-25",
+   "where": "Comer 2018, a 2014 review of the synthesis of fentanyls and a web search on its first clinical use"
+  }
+ },
+ "drug-naloxone": {
+  "firstPatient": {
+   "on": "2026-12-25",
+   "where": "Campbell 2019, a 1974 paper on naloxone in volunteers and a web search on its first clinical report"
+  }
+ },
+ "drug-althesin": {
+  "made": {
+   "on": "2026-12-25",
+   "where": "Kharasch 2015, the record of the 1971 clinical study and a web search on its history"
+  },
+  "maker": {
+   "on": "2026-12-25",
+   "where": "Kharasch 2015 and the record of the 1971 clinical study"
+  }
+ },
+ "drug-dantrolene": {
+  "firstPatient": {
+   "on": "2026-12-25",
+   "where": "Inan 2010, Yang 2023 and the Malignant Hyperthermia Association history"
+  }
+ },
+ "drug-desflurane": {
+  "made": {
+   "on": "2026-12-25",
+   "where": "the FDA label, the record of the 1990 volunteer study and a web search on its synthesis"
+  }
+ },
+ "drug-rocuronium": {
+  "made": {
+   "on": "2026-12-25",
+   "where": "Raghavendra 2002, the University of Otago review and a web search on its synthesis"
+  }
+ },
+ "drug-remifentanil": {
+  "made": {
+   "on": "2026-12-25",
+   "where": "Sivak and Davis 2010, a 2014 review of fentanyl synthesis and a web search on its discovery"
+  }
+ },
+ "drug-rapacuronium": {
+  "made": {
+   "on": "2026-12-25",
+   "where": "a 1995 laboratory paper on Org 9487, the University of Otago review and a web search"
+  }
+ },
+ "drug-suzetrigine": {
+  "firstPatient": {
+   "on": "2026-12-25",
+   "where": "Medhat 2026, the 2025 trial paper and a web search on phase 1 studies"
+  }
+ },
+ "drug-cipepofol": {
+  "made": {
+   "on": "2026-12-25",
+   "where": "Teng 2021 and a web search on its discovery"
+  }
+ },
+ "drug-xenon": {
+  "mac": {
+   "on": "2026-12-25",
+   "where": "Esencan 2013 and a web search for a table of MAC values"
+  }
+ },
+ "drug-atracurium": {
+  "approvals": {
+   "on": "2026-12-25",
+   "where": "the Pfizer label, the Washington University record and Orange Book data, which give only a second product, approved in 1985"
+  }
+ },
+ "drug-nitrous": {
+  "family": {
+   "on": "2026-12-25",
+   "where": "the Medsafe data sheet and Huang and Johnson 2016"
+  }
+ }
+}
