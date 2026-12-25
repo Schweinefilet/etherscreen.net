@@ -207,5 +207,12 @@ const SOURCES = {
   tzPlan: ["Tanzania’s national surgical plan, an assessment, East and Central African Journal of Surgery, 2024", "https://www.ecajs.org/article/122588-an-assessment-of-progress-and-challenges-in-the-implementation-of-the-national-surgical-obstetric-and-anesthesia-plan-nsoap-in-tanzania", "B"],
   natearth: ["Natural Earth, country outlines", "https://www.naturalearthdata.com/", "A"],
   alkire: ["Alkire and colleagues, Global access to surgical care, 2015", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4820251", "B"],
-  hms: ["Harvard Medical School, Lancet Commission on Global Surgery, 2015", "https://hms.harvard.edu/news/access-denied", "B"]
+  hms: ["Harvard Medical School, Lancet Commission on Global Surgery, 2015", "https://hms.harvard.edu/news/access-denied", "B"],
+  monitor07: ["Central States Medical Monitor, Indianapolis, 1907, on hospitals that screen off the anesthetist", "https://archive.org/stream/medicalartandin00unkngoog/medicalartandin00unkngoog_djvu.txt", "A"],
+  keenMayo: ["Charles H. Mayo, on goiter, in Keen’s Surgery, volume III", "https://archive.org/stream/surgeryitsprinc00keengoog/surgeryitsprinc00keengoog_djvu.txt", "A"],
+  annual08: ["The Medical Annual, 1908, on Rowling’s apparatus", "https://archive.org/download/in.ernet.dli.2015.20395/2015.20395.The-Medical-Annual-1908_djvu.txt", "A"],
+  herb17: ["Herb, A New Anesthetic Shield, JAMA, March 3, 1917", "https://archive.org/stream/sim_jama_1917-03-03_68_9/sim_jama_1917-03-03_68_9_djvu.txt", "A"],
+  modhosp14: ["The Modern Hospital, December 1914, operating table advertisement", "https://archive.org/stream/sim_modern-hospital_1914-12_3_6/sim_modern-hospital_1914-12_3_6_djvu.txt", "A"],
+  bourdPub: ["Bourdillon and colleagues, Anesthesia screen use and communication, 2021", "https://pubmed.ncbi.nlm.nih.gov/33812208/", "A"],
+  velcro21: ["Horo, letter on the ether screen, Annals of Cardiac Anaesthesia, 2021", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8081153", "A"]
 };

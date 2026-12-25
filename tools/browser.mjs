@@ -88,8 +88,8 @@ async function oldLinks(browser, base, root, out) {
   const old = JSON.parse(readFileSync(join(root, 'data/old-links.json'), 'utf8')), tab = await browser.newPage();
   for (const [hash, want] of old) {
     await tab.goto('about:blank'); await tab.goto(`${base}/#${hash}`, { waitUntil: 'load' });
-    try { await tab.waitForFunction(w => location.pathname + location.hash === w, { timeout: 3000 }, want); const ok = await tab.evaluate(() => !!document.querySelector('main h1') && !/No such page/.test(document.title)); if (!ok) throw 0; }
-    catch { out.old.push(`#${hash} ends at ${await tab.evaluate(() => location.pathname + location.hash)}, not ${want}`); }
+    try { await tab.waitForFunction(w => location.pathname + location.search + location.hash === w, { timeout: 3000 }, want); const ok = await tab.evaluate(() => !!document.querySelector('main h1') && !/No such page/.test(document.title)); if (!ok) throw 0; }
+    catch { out.old.push(`#${hash} ends at ${await tab.evaluate(() => location.pathname + location.search + location.hash)}, not ${want}`); }
   }
   await tab.close();
 }

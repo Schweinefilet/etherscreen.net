@@ -1,0 +1,140 @@
+// The pages that are worked out from the data and not written: countries, news, reports, trees, compare, the search index and the open data.
+import { KINDS, ROWS, bare, slug, partsOf, words, linksIn } from './lib.mjs';
+
+export function setup(c) {
+  const { d, all, byRef, link, a, dl, box, page, table, bars, when, esc, short, eventsOf, MONTHS } = c;
+  const YEAR = 365 * 864e5;
+
+  /* Countries */
+  const W = d.WORLD.places, places = Object.entries(W).map(([code, [name, shape, dot]]) => ({ code, name, id: slug(name), shape, dot, ...d.WORKFORCE[code] }));
+  for (const p of places) p.value = p.rate ?? p.rate2016;
+  const byCode = Object.fromEntries(places.map(p => [p.code, p])), known = places.filter(p => p.value !== undefined).sort((x, y) => x.name.localeCompare(y.name)), rated = [...known].sort((x, y) => y.value - x.value);
+  const say = n => n.toLocaleString('en-US'), written = Object.fromEntries(d.COUNTRIES.map(x => [x.id, x]));
+  const change = p => p.rate !== undefined && p.rate2016 !== undefined && p.rate2016 > 0 ? p.rate / p.rate2016 : undefined;
+  const countryFacts = p => [
+    ['Doctors who give anesthesia', p.rate === undefined ? `${p.rate2016} per 100,000 people (2016 survey)` : `${p.rate} per 100,000 people${p.doctors ? `, ${say(p.doctors)} in all` : ''}`],
+    ['Source of that figure', p.from ? `${p.from[0].toUpperCase()}${p.from.slice(1)}. The 2024 survey says ${p.survey}` : p.rate === undefined ? '2016 workforce survey' : '2024 workforce survey'],
+    ['Nurses and others', p.others === undefined ? 'Not reported' : `${p.others} per 100,000`],
+    ['In the 2016 survey', p.rate2016 === undefined ? undefined : `${p.rate2016} per 100,000`],
+    ['Second source', p.second ? `${link(p.second.text)} <a href="${esc(d.SOURCES[p.second.source][1])}">${esc(d.SOURCES[p.second.source][0])}</a>` : undefined],
+    ['Rank', `${rated.indexOf(p) + 1} of ${rated.length}`], ['Recommended minimum', p.value >= 5 ? 'Above 5 per 100,000' : 'Below 5 per 100,000']
+  ];
+  const belongs = p => all.filter(({ kind, x }) => !['country', 'page'].includes(kind) && (x.countries?.includes(p.code) || String(x.country ?? x.where ?? '').split(/, (?:then|born in) |, | then /).some(s => s.trim() === p.name || (p.code === 'GBR' && /^(England|Scotland|Wales|Northern Ireland|Britain|London)$/.test(s.trim())))));
+  const neighbors = p => { const i = rated.indexOf(p); return rated.slice(Math.max(0, i - 2), i + 3); };
+  const near = p => (p.near ?? []).map(k => byCode[k]).filter(n => n?.value !== undefined);
+  const countryBody = p => ({ facts: box('In numbers', dl(countryFacts(p))), side: box('Next to it in the ranking', bars(neighbors(p).map(n => [`<a href="/countries/${n.id}/">${n.name}</a>`, n.value]), Math.max(...neighbors(p).map(n => n.value)))) + (belongs(p).length ? box('On this site', `<ul class="d">${belongs(p).slice(0, 16).map(e => `<li>${a(e.ref)}<span>${KINDS[e.kind].title}</span></li>`).join('')}</ul>`) : '') + `<p class="more"><a href="/access/?c=${p.code.toLowerCase()}">Show it on the map</a><br><a href="/compare/?a=country-${p.id}">Compare with another</a></p>` });
+
+  /* Dates */
+  const inFull = d.EVENTS.filter(e => e.on.length === 10);
+  const today = now => {
+    const md = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`, hits = inFull.filter(e => e.on.slice(5) === md);
+    if (hits.length) return hits.map(e => `<p><b>${e.on.slice(0, 4)}</b> ${link(e.text)}</p>`).join('');
+    const ago = e => { const [, m, dd] = e.on.split('-').map(Number); let t = Date.UTC(now.getFullYear(), m - 1, dd); if (t > now) t = Date.UTC(now.getFullYear() - 1, m - 1, dd); return now - t; };
+    return `<p class="mute">Nothing logged for ${MONTHS[now.getMonth()]} ${now.getDate()}. The last two:</p>` + [...inFull].sort((x, y) => ago(x) - ago(y)).slice(0, 2).map(e => `<p><b>${when(e.on)}</b><br>${link(e.text)}</p>`).join('');
+  };
+  const dayCard = (k, x) => k === 'term' ? `<p><b>${x.name}</b></p><p>${link(x.text)}</p>`
+    : k === 'drug' ? `${c.syringe(x.cls, x.name, d.CLASSES[x.cls][0], x.year)}<p><b>${link(x.one)}</b></p><p>${link(x.body.split('\n\n')[0])}</p><p class="more"><a href="/drugs/${x.id}/">Open the entry</a></p>`
+    : k === 'case' ? `<p>${a('case-' + x.id)} <span class="mute">${x.where}, ${x.year}</span></p><p>${link(x.happened.split('\n\n')[0])}</p>`
+    : `<p><b>${a('person-' + x.id)}</b> <span class="mute">${x.life}</span></p><p>${link(x.one)}</p><p>${link(x.body.split('\n\n')[0])}</p>`;
+  const news = [...d.NEWS].sort((x, y) => Date.parse(y.date) - Date.parse(x.date)), fresh = news.filter(n => Date.now() - Date.parse(n.date) < YEAR);
+  const newsList = l => l.map(n => `<p id="${n.id}"><a href="${esc(n.url)}">${n.title}</a><br>${link(n.text)} <span class="mute">${n.from}, ${n.date}</span></p>`).join('');
+
+  /* Formulary reports */
+  const reports = () => {
+    const D = d.DRUGS, dec = {}, tally = f => Object.entries(D.reduce((o, x) => { for (const k of [f(x)].flat()) if (k) o[k] = (o[k] ?? 0) + 1; return o; }, {})).sort((x, y) => y[1] - x[1]);
+    for (let y = Math.floor(Math.max(1800, Math.min(...D.map(x => x.year))) / 10) * 10; y <= 2020; y += 10) dec[y] = D.filter(x => Math.floor(x.year / 10) * 10 === y);
+    const gone = D.filter(x => x.leftYear).map(x => [x, x.leftYear - x.year]).sort((x, y) => x[1] - y[1]);
+    const chart = (t, note, rows, heads, body) => box(t, `<p>${note}</p>${bars(rows)}${table(heads, body)}`);
+    return page('Formulary reports', `<p>Worked out from the ${D.length} drugs in <a href="/drugs/">the database</a> each time the site is built. They describe what is on this site and not every drug ever sold.</p>`)
+      + chart('Drugs by decade', 'By the year each entry uses, which is the first patient where a source gives one.', Object.entries(dec).filter(([, l]) => l.length).map(([y, l]) => [y + 's', l.length]), ['Decade', 'Number', 'Drugs'], Object.entries(dec).filter(([, l]) => l.length).map(([y, l]) => [y + 's', l.length, l.map(x => a('drug-' + x.id)).join(', ')]))
+      + (gone.length ? chart('How long the withdrawn ones lasted', 'Years from the start to the withdrawal, where both dates have a source.', gone.map(([x, n]) => [x.name, n]), ['Drug', 'From', 'To', 'Years', 'Why'], gone.map(([x, n]) => [a('drug-' + x.id), x.year, x.leftYear, n, bare(x.spec?.left ?? '')])) : '')
+      + (tally(x => x.origin).length ? chart('Where they came from', 'The country where each was first made or first given.', tally(x => x.origin), ['Country', 'Number', 'Drugs'], tally(x => x.origin).map(([k, n]) => [k, n, D.filter(x => [x.origin].flat().includes(k)).map(x => a('drug-' + x.id)).join(', ')])) : '')
+      + (tally(x => x.firm).length ? chart('Who made them', 'The firm or university behind the first version, where a source names it.', tally(x => x.firm).slice(0, 12), ['Maker', 'Number', 'Drugs'], tally(x => x.firm).map(([k, n]) => [k, n, D.filter(x => x.firm === k).map(x => a('drug-' + x.id)).join(', ')])) : '')
+      + box('On the WHO list', table(['Drug', 'What the list says'], D.filter(x => x.spec?.who).map(x => [a('drug-' + x.id), link(x.spec.who)])))
+      + (D.some(x => x.shortage) ? box('In shortage', table(['Drug', 'Status', 'As of'], D.filter(x => x.shortage).map(x => [a('drug-' + x.id), x.shortage.split('|')[0], x.shortage.split('|')[1]]))) : '');
+  };
+
+  /* Family trees, from the "from" field */
+  const trees = () => {
+    const D = d.DRUGS, kids = id => D.filter(x => x.from === id), node = x => `<li>${a('drug-' + x.id)} <span class="mute">${x.year}${x.status === 'gone' ? ', gone' : ''}</span>${kids(x.id).length ? `<ul>${kids(x.id).map(node).join('')}</ul>` : ''}</li>`;
+    const groups = [['Inhaled agents', ['vol']], ['Muscle relaxants', ['rel', 'rev']], ['Opioids', ['opi', 'oan']], ['Local anesthetics', ['loc']], ['Induction agents and sedatives', ['ind', 'ben']]];
+    return page('Family trees', '<p>Which molecule came from which. A branch means the entry has a source for the descent.</p>') + groups.map(([t, cls]) => { const roots = D.filter(x => cls.includes(x.cls) && (!x.from || !cls.includes(byRef['drug-' + x.from]?.x.cls))), fam = roots.filter(x => kids(x.id).length), lone = roots.filter(x => !kids(x.id).length); return box(t, `<ul class="tree">${fam.map(node).join('')}</ul>${lone.length ? `<p class="mute">With no relative on this site: ${lone.map(x => a('drug-' + x.id)).join(', ')}.</p>` : ''}`); }).join('');
+  };
+
+  const compareIndex = () => Object.fromEntries([
+    ...d.DRUGS.map(x => ['drug-' + x.id, { n: x.name, k: 'Drugs', u: `/drugs/${x.id}/`, f: [['Class', d.CLASSES[x.cls][0]], ['Year', `${x.year}, ${x.yearIs}`], ['Who', x.who], ['Status', d.STATUS[x.status][0]], ...Object.entries(c.SPEC).filter(([k]) => x.spec?.[k]).map(([k, l]) => [l, bare(x.spec[k])]), ['In a line', bare(x.one)]] }]),
+    ...d.PEOPLE.map(x => ['person-' + x.id, { n: x.name, k: 'People', u: `/people/${x.id}/`, f: [['Life', x.life], ['Country', x.country], ['In a line', bare(x.one)]] }]),
+    ...known.map(p => ['country-' + p.id, { n: p.name, k: 'Countries', u: `/countries/${p.id}/`, f: countryFacts(p).filter(f => f[1]).map(([k, v]) => [k, v.replace(/<[^>]+>/g, '')]) }])
+  ]);
+
+  /* Waveforms: line drawings made here from the descriptions in the data */
+  const waves = () => page('Waveforms', '<p>Drawings of what the monitor shows, made in code from published descriptions. They are not recordings.</p>') + d.WAVEFORMS.map(w => box(w.name, `<svg class="wave" viewBox="0 0 640 150" role="img" aria-label="${esc(w.alt)}"><path class="grid" d="M0 130H640M0 30H640"/><path class="line" d="${w.path}"/></svg><div class="body"><p>${link(w.text)} <span class="src">[${w.sources.map((k, i) => `<a href="${esc(d.SOURCES[k][1])}" aria-label="Source: ${esc(d.SOURCES[k][0])}">${i + 1}</a>`).join(', ')}]</span></p></div>`, '', w.id)).join('');
+
+  const siteText = (id, title, html, desc) => ({ path: id, title, section: 'This site', desc, active: id, body: page(title, `<div class="body">${html}</div>`) });
+
+  const nav = () => [
+    ['Drugs', [['Drug database', 'drugs'], ['Family trees', 'trees'], ['Formulary reports', 'reports'], ['The graveyard', 'graveyard'], ['Label color code', 'labels']]],
+    ['Practice', [['Fields', 'fields', 'FIELDS'], ['Techniques', 'techniques', 'TECHNIQUES'], ['Ideas', 'ideas', 'IDEAS'], ['The job', 'job', 'JOB'], ['Kit', 'kit'], ['Waveforms', 'waveforms', 'WAVEFORMS'], ['Terms and slang', 'terms']]],
+    ['History', [['People', 'people'], ['Case files', 'cases'], ['Timeline', 'timeline'], ['Documents', 'documents', 'DOCUMENTS'], ['Places', 'places', 'PLACES'], ['Hard history', 'hard-history', 'HARD'], ['Culture', 'culture', 'CULTURE'], ['Myths', 'myths', 'MYTHS']]],
+    ['World', [['Access map', 'access'], ['Countries', 'countries'], ['Death rates', 'mortality'], ['News', 'news']]],
+    ['This site', [['About', 'about'], ['How entries are made', 'method'], ['Sources', 'sources'], ['Corrections', 'corrections'], ['What changed', 'changes'], ['Compare', 'compare'], ['Open data', 'data'], ['Disclaimer', 'disclaimer']]]
+  ].map(([n, items]) => [n, items.filter(i => !i[2] || d[i[2]].length).map(i => i.slice(0, 2))]);
+
+  const STEPS = [[1, 'Under 1'], [3, '1 to 3'], [5, '3 to 5'], [10, '5 to 10'], [20, '10 to 20'], [Infinity, '20 or more']];
+  const mapHtml = () => { const short5 = known.filter(p => p.value < 5).length; return `<div class="map" id="map">
+<p class="map-lead">Doctors who give anesthesia, for every 100,000 people. The World Federation says a country needs at least 5. <b>${short5} of the ${known.length} places with a figure fall short.</b></p>
+<div class="map-tools"><select id="mf" aria-label="Find a country"><option value="">Find a country</option></select><select id="mw" aria-label="What the map shows"><option value="doctors">Doctors</option><option value="everyone">Everyone who gives anesthesia</option><option value="change">Change since 2016</option></select><span class="map-zoom"><button id="mi" aria-label="Zoom in">+</button><button id="mo" aria-label="Zoom out">&minus;</button><button id="mr">Whole world</button></span></div>
+<div class="map-box"><svg id="ms" viewBox="0 0 ${d.WORLD.width} ${d.WORLD.height}" role="img" aria-label="World map of who gives anesthesia. The same numbers are in the table below."></svg><div class="map-tip" id="mt" hidden></div></div>
+<ul class="map-key" id="mk">${STEPS.map((s, i) => `<li><i class="k${i}"></i>${s[1]}</li>`).join('')}<li><i class="kx"></i>No figure</li></ul>
+<p class="map-out" id="mp" role="status">Point at a country, or tap one.</p></div>`; };
+  const bigTable = () => `<details class="map-table"><summary>Every country in a table</summary><div class="scroll" tabindex="0" role="region" aria-label="Table of countries">${table(['Country', 'Doctors', 'Nurses and others', '2016 survey'], known.map(p => [`<a href="/countries/${p.id}/">${p.name}</a>`, p.rate === undefined ? 'No newer figure' : p.rate + (p.survey === undefined ? '' : ` (survey: ${p.survey})`), p.others ?? 'Not reported', p.rate2016 ?? '']), '')}</div></details>`;
+
+  const pages = ({ prosePage, entryPage, simpleSources }) => {
+    const out = [];
+    const acc = t => `${mapHtml()}<div class="cols access"><div>${t}</div><div>${box('A few to compare', bars(d.FIGURES.compare.map(k => [byCode[k].name, byCode[k].value]), 40))}</div></div>${bigTable()}`;
+    out.push(prosePage('access', acc, { section: 'World', scripts: ['map.js'] }) ?? { path: 'access', title: 'Access', section: 'World', desc: 'Who gives anesthesia, country by country.', scripts: ['map.js'], body: page('Access', acc('')) + simpleSources(d.FIGURES.accessSources) });
+    const dr = d.FIGURES.deaths, mort = t => t + bars(dr.rows, Math.max(...dr.rows.map(r => r[1]))) + '<p class="mute">Deaths per million anesthetics.</p>';
+    out.push(prosePage('mortality', mort, { section: 'World' }) ?? { path: 'mortality', title: 'Death rates', section: 'World', desc: 'How often anesthesia has killed, then and now.', body: page('Death rates', mort('')) + simpleSources(dr.sources) });
+    out.push({ path: 'countries', title: 'Countries', section: 'World', desc: `${known.length} countries and who gives anesthesia in each.`, active: 'countries', body: page('Countries', `<p>Doctors who give anesthesia, per 100,000 people. ${d.COUNTRIES.length ? `Names in bold have a written history. ` : ''}<a href="/access/">See the map</a>.</p>` + table(['Country', 'Doctors', 'Nurses and others', 'Change since 2016'], known.map(p => [written[p.id] ? `<b><a href="/countries/${p.id}/">${p.name}</a></b>` : `<a href="/countries/${p.id}/">${p.name}</a>`, p.value + (p.rate === undefined ? ' (2016)' : ''), p.others ?? 'Not reported', change(p) ? `${change(p) >= 1 ? '+' : ''}${Math.round((change(p) - 1) * 100)}%` : '']), 'stack sort')) });
+    for (const p of known) {
+      const b = countryBody(p), x = written[p.id];
+      if (x) { const e = entryPage('country', x); e.body = e.body.replace('</div></div><div>', `</div></div>`).replace(/<\/div><div>(?![\s\S]*<\/div><div>)/, `${b.facts}</div><div>${b.side}`); out.push(e); }
+      else out.push({ path: `countries/${p.id}`, title: p.name, section: 'Countries', desc: `Anesthesia in ${p.name}: ${p.value} doctors for every 100,000 people, and how that compares.`, active: 'countries', crumb: ['countries', 'Countries'], body: `<div class="cols"><div>${page(p.name, dl(countryFacts(p)))}${simpleSources([...new Set(['gaws', p.from && p.fromSource, p.rate2016 !== undefined && d.SOURCES.gaws16 ? 'gaws16' : null, p.second?.source].filter(k => d.SOURCES[k]))])}</div><div>${b.side}</div></div>` });
+    }
+    out.push({ path: 'news', title: 'News', section: 'World', desc: 'Dated news about anesthesia. Items older than a year move to the archive.', active: 'news', body: page('News', newsList(fresh) || '<p>Nothing in the last year.</p>') + (news.length > fresh.length ? box('Archive, older than a year', newsList(news.filter(n => !fresh.includes(n)))) : '') });
+    out.push({ path: 'reports', title: 'Formulary reports', section: 'Drugs', desc: 'Drugs by decade, how long the withdrawn ones lasted, where they came from and what the WHO lists.', active: 'reports', body: reports() });
+    out.push({ path: 'trees', title: 'Family trees', section: 'Drugs', desc: 'Which anesthetic drug came from which.', active: 'trees', body: trees() });
+    out.push({ path: 'compare', title: 'Compare', section: 'This site', desc: 'Two drugs, two people or two countries side by side.', active: 'compare', scripts: ['compare.js'], body: page('Compare', '<div class="f"><select id="ca" aria-label="First"></select><select id="cb" aria-label="Second"></select></div><div id="co"><noscript><p>This page needs JavaScript. The same facts are on each entry.</p></noscript></div>') });
+    if (d.WAVEFORMS.length) out.push({ path: 'waveforms', title: 'Waveforms', section: 'Practice', desc: 'What the traces on the monitor look like and what they mean.', active: 'waveforms', body: waves() });
+    for (const s of d.SITE_PAGES ?? []) out.push(siteText(s.id, s.title, s.html.replace(/\{(\w+)\}/g, (_, k) => ({ entries: all.filter(e => e.kind !== 'page').length, sources: Object.keys(d.SOURCES).length })[k] ?? '') + (s.id === 'changes' ? (d.CHANGES ?? []).map(x => `<p><b>${when(x.on)}</b><br>${link(x.text)}</p>`).join('') : ''), s.desc));
+    return out;
+  };
+
+  /* Files the scripts load when they need them, the feed and the open data */
+  const files = () => {
+    const f = {}, fold = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ø/gi, 'o').replace(/[‘’]/g, "'").toLowerCase();
+    const common = new Set('the a an of in on at to for and or was were is are it its he she his her they their that this with by from as be had has have not but who which when after before into than then them no one two first more most other said'.split(' '));
+    const keys = t => [...new Set(fold(bare(t)).match(/[a-z0-9]{3,}/g) ?? [])].filter(w => !common.has(w)).join(' ');
+    f['js/search.json'] = [
+      ...all.filter(e => e.kind !== 'page').map(({ kind, x, ref }) => [c.href(ref), x.name, KINDS[kind].title, bare(x.one), keys([x.spec?.aka, x.who, x.year, x.country, x.where, x.life].filter(Boolean).join(' ')), keys(partsOf(kind, x).map(p => p[1]).join(' '))]),
+      ...d.TERMS.map(t => [`/terms/#${t.id}`, t.name, 'Terms', short(t.text, 120), '', keys(t.text)]),
+      ...known.filter(p => !written[p.id]).map(p => [`/countries/${p.id}/`, p.name, 'Countries', `${p.value} doctors per 100,000 people`, '', '']),
+      ...d.PAGES_TEXT.map(x => [`/${x.id}/`, x.name, 'Pages', bare(x.one), '', keys(x.body)]), ...[['trees', 'Family trees'], ['reports', 'Formulary reports'], ['graveyard', 'The graveyard'], ['timeline', 'Timeline'], ['waveforms', 'Waveforms'], ['about', 'About'], ['corrections', 'Corrections'], ['data', 'Open data'], ['compare', 'Compare']].map(([p, n]) => [`/${p}/`, n, 'Pages', '', '', '']),
+      ...d.EVENTS.map(e => ['/timeline/', when(e.on), 'Timeline', bare(e.text), '', keys(e.text)])
+    ];
+    f['js/previews.json'] = Object.fromEntries([...all.filter(e => e.kind !== 'page').map(({ x, ref }) => [ref, bare(x.one)]), ...d.TERMS.map(t => ['term-' + t.id, short(t.text, 180)])]);
+    f['js/compare.json'] = compareIndex();
+    f['js/world.json'] = { width: d.WORLD.width, height: d.WORLD.height, places: Object.fromEntries(places.map(p => [p.code, { name: p.name, id: p.value !== undefined ? p.id : undefined, shape: p.shape, dot: p.dot, doctors: p.doctors, rate: p.rate, others: p.others, rate2016: p.rate2016, survey: p.survey, from: p.from }])) };
+    f['js/home.json'] = { today: inFull.map(e => [e.on, link(e.text)]), drug: d.DRUGS.map(x => dayCard('drug', x)), person: d.PEOPLE.map(x => dayCard('person', x)), case: d.CASES.map(x => dayCard('case', x)), term: d.TERMS.map(x => dayCard('term', x)), all: all.filter(e => e.kind !== 'page').map(e => c.href(e.ref)) };
+    const iso = t => new Date(t).toISOString(), items = [...news.map(n => ({ id: `${c.SITE}/news/#${n.id}`, t: n.title, u: n.url, on: iso(n.date), s: bare(n.text) })), ...(d.CHANGES ?? []).map(x => ({ id: `${c.SITE}/changes/#${x.on}`, t: 'New on the site', u: `${c.SITE}/changes/`, on: iso(x.on), s: bare(x.text) }))].sort((x, y) => y.on.localeCompare(x.on)).slice(0, 40);
+    f['feed.xml'] = `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>etherscreen.net</title><id>${c.SITE}/</id><link href="${c.SITE}/"/><link rel="self" href="${c.SITE}/feed.xml"/><updated>${items[0]?.on ?? iso(Date.now())}</updated><author><name>etherscreen.net</name></author>\n${items.map(i => `<entry><title>${esc(i.t)}</title><id>${esc(i.id)}</id><link href="${esc(i.u)}"/><updated>${i.on}</updated><summary>${esc(i.s)}</summary></entry>`).join('\n')}\n</feed>\n`;
+    const csv = rows => { const h = [...new Set(rows.flatMap(r => Object.keys(r)))]; return [h.join(','), ...rows.map(r => h.map(k => { const v = r[k] === undefined ? '' : String(typeof r[k] === 'object' ? JSON.stringify(r[k]) : r[k]); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; }).join(','))].join('\n') + '\n'; };
+    const clean = x => Object.fromEntries(Object.entries(x).filter(([, v]) => v !== undefined).map(([k, v]) => [k, typeof v === 'string' ? bare(v) : k === 'spec' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, bare(b)])) : v]));
+    for (const [k, K] of [...Object.entries(KINDS), ...Object.entries(ROWS)]) if (k !== 'page' && d[K.list].length) { const l = d[K.list].map(clean); f[`data/${K.file}.json`] = l; f[`data/${K.file}.csv`] = csv(l); }
+    const wf = known.map(p => ({ code: p.code, name: p.name, doctors: p.doctors, rate: p.rate, others: p.others, rate2016: p.rate2016, survey: p.survey, from: p.from })); f['data/workforce.json'] = wf; f['data/workforce.csv'] = csv(wf);
+    const src = Object.entries(d.SOURCES).map(([key, s]) => ({ key, label: s[0], address: s[1], grade: s[2] })); f['data/sources.json'] = src; f['data/sources.csv'] = csv(src);
+    return f;
+  };
+
+  return { nav, pages, files, today, dayCard, country: k => byCode[k], freshNews: () => fresh, homeExtra: () => box('The kit', `<ul class="d">${d.KIT.slice(0, 8).map(x => `<li>${a('kit-' + x.id)}<span>${x.year}</span></li>`).join('')}</ul><p class="more"><a href="/kit/">All of it</a></p>`) };
+}

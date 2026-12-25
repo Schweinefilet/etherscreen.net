@@ -2,7 +2,7 @@
 //   node tools/read.mjs <address or source key> [word or phrase ...]   prints the text, or only the lines around each phrase
 //   node tools/read.mjs --search <words>                               looks for papers in Europe PMC, open ones first
 // It says what it is and it takes no for an answer. A site that refuses is not tried another way.
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { homedir, tmpdir } from 'node:os';
@@ -21,6 +21,16 @@ const strip = html => decode(html.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(sc
   .replace(/<\/(p|div|li|h\d|tr|section|article|title|abstract|sec|caption|ref|blockquote|dd|dt)>|<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '))
   .replace(/[ \t\u00a0]+/g, ' ').replace(/ ?\n[ \n]*/g, '\n').trim();
 
+// NCBI allows three requests a second from one address. Helpers share a file so that they take turns.
+async function turn() {
+  const f = join(CACHE, '..', 'ncbi-turn');
+  for (;;) {
+    let last = 0; try { last = statSync(f).mtimeMs; } catch {}
+    if (Date.now() - last > 500) { writeFileSync(f, ''); return; }
+    await new Promise(done => setTimeout(done, 200 + Math.random() * 300));
+  }
+}
+
 export async function read(url, fresh = false) {
   const kept = !fresh && cached(url);
   if (kept) return kept;
@@ -28,7 +38,14 @@ export async function read(url, fresh = false) {
   // The National Library of Medicine offers its open papers and abstracts to programs at these addresses.
   if (m = url.match(/PMC(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=${m[1]}`;
   else if (m = url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${m[1]}&rettype=abstract&retmode=text`;
-  const r = await fetch(from, { headers: { 'user-agent': AGENT }, signal: AbortSignal.timeout(60000) });
+  let r, why;
+  for (let i = 0; i < 5; i++) {
+    if (from.includes('eutils')) await turn();
+    try { r = await fetch(from, { headers: { 'user-agent': AGENT }, signal: AbortSignal.timeout(40000) }); } catch (e) { why = e; r = null; }
+    if (r && !(r.status === 429 && from.includes('eutils'))) break;
+    await new Promise(done => setTimeout(done, 1500 * 2 ** i * (.7 + Math.random())));
+  }
+  if (!r) throw new Error(`no answer from ${new URL(from).host} (${why?.cause?.code ?? why?.name}). Try again later.`);
   const type = r.headers.get('content-type') || '', bytes = Buffer.from(await r.arrayBuffer());
   let text;
   if (type.includes('pdf') || bytes.subarray(0, 5).toString() === '%PDF-') {
@@ -52,7 +69,10 @@ export const plain = s => s.normalize('NFKC').replace(/[‘’ʼ`´]/g, "'").rep
 export const holds = (text, quote) => {
   const t = plain(text), t2 = plain(text.replace(/-\s*\n\s*/g, '-')), bits = plain(quote).split(/\s*(?:\.\.\.|…)\s*/).filter(Boolean);
   const inOrder = t => { let at = 0; for (const b of bits) { const i = t.indexOf(b, at); if (i < 0) return false; at = i + b.length; } return bits.length > 0; };
-  return inOrder(t) || inOrder(t2);
+  if (inOrder(t) || inOrder(t2)) return true;
+  // Scans break words over lines. Compare once more with every hyphen and the space after it taken out.
+  const flat = s => s.replace(/-\s*/g, ''), f = flat(plain(text)); let at = 0;
+  return bits.length > 0 && bits.every(b => { const i = f.indexOf(flat(b), at); at = i + 1; return i >= 0; });
 };
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop())) {
