@@ -27,7 +27,9 @@ try {
     if (pic) { out(pic, card(p.cardTitle ?? p.title ?? 'etherscreen.net', p.section ?? '')); map.push(p.path); }
   }
   for (const f of ['css', 'fonts', 'favicon.svg', 'img']) if (existsSync(join(ROOT, f))) cpSync(join(ROOT, f), join(stage, f), { recursive: true });
-  for (const f of ['site.js', 'map.js', 'compare.js', 'home.js']) if (existsSync(join(ROOT, 'js', f))) cpSync(join(ROOT, 'js', f), join(stage, 'js', f));
+  const slim = readFileSync(join(ROOT, 'js/drape.js'), 'utf8').replace(/^\s*\/\/.*\n|^\s*\/\*.*\*\/\s*\n/gm, '').replace(/ +\/\/ [^\n`]*$/gm, '').replace(/^\s+/gm, '');
+  out('js/drape.js', slim); // comments and indents stay here
+  for (const f of ['site.js', 'map.js', 'compare.js', 'home.js', 'drape.json']) if (existsSync(join(ROOT, 'js', f))) cpSync(join(ROOT, 'js', f), join(stage, 'js', f));
   for (const [f, x] of Object.entries(site.files())) out(f, typeof x === 'string' ? x : JSON.stringify(x));
   out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${map.map(p => `<url><loc>${SITE}/${p ? p + '/' : ''}</loc></url>`).join('\n')}\n</urlset>\n`);
   out('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);

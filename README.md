@@ -10,13 +10,14 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 
 - `data/` holds everything a reader reads. `drugs.js`, `people.js`, `kit.js`, `cases.js`, `events.js`, `terms.js` and `news.js` are the entries. `causes.js` holds the case categories. `sources.js` holds every link under a short key, with a grade from A to D. `figures.js` holds the numbers in the charts. `workforce.js` holds the numbers behind the map and `world.js` the country outlines, made by `tools/make-map.mjs`. `site.js` holds the pages about the site itself. `old-links.json` maps the old # addresses to the new ones.
 - `evidence/` holds one ledger per entry: each sentence, its source, an exact quote and the date. It is not published.
-- `js/` holds the scripts that run in the reader’s browser, `css/site.css` is the look, `img/drape.webp` is the cloth in the header, made by `tools/make-drape.py`, and `fonts/` holds the one font.
+- `js/` holds the scripts that run in the reader’s browser, `css/site.css` is the look, `img/drape.webp` is the cloth, bar and clips in the header, made by `tools/make-drape.sh`, and `fonts/` holds the one font.
 - `tools/` holds the workshop:
   - `tools/lib.mjs` says what the sections are and holds the style rules
   - `tools/read.mjs` opens a source and keeps its text, `tools/fulltext.mjs` searches old books, and `tools/entry.mjs` checks, writes and verifies entries
   - `tools/links.mjs` asks every source whether it still answers, and `tools/online.mjs` runs that and the quote check in one go on a machine that can open websites
   - `tools/ENTRY-FORM.md` describes the form for writing entries and `tools/RESEARCH-BRIEF.md` is the brief for a research helper
   - `tools/views.mjs`, `tools/views-extra.mjs` and `tools/card.mjs` draw the pages and the preview cards, with letters from `tools/glyphs.json`, made by `tools/make-glyphs.mjs`
+  - `tools/make-drape.sh` makes the header’s cloth: `tools/drape-sim.mjs` hangs a sheet from the clips, `tools/drape-render.py` lights it with Blender’s path tracer, and `tools/drape-pack.py` packs the picture and the pose. `js/drape.js` lays the same cloth over the picture as a live one that can be pulled. The picture stays for readers without scripts or WebGL 2, or with reduced motion
   - `tools/browser.mjs` runs the browser checks
   - `tools/preview.mjs` packs every page into a phone preview for a viewer with no real addresses, and `tools/preview-check.mjs` tries it at 320, 390 and 400 pixels
 

@@ -177,7 +177,7 @@ ${p.body}
 </main>
 <footer>${NAV.map(([name, items]) => `<p><b>${name}</b> ${items.map(([t, u]) => `<a href="/${u}/">${t}</a>`).join(' | ')}</p>`).join('')}<p>History and reference only. It is not medical advice. Check any dose against the current label. <a href="/disclaimer/">Read more</a></p></footer>
 </div>
-<script src="/js/site.js" defer></script>${(p.scripts ?? []).map(s => `<script src="/js/${s}" defer></script>`).join('')}
+<script src="/js/site.js" defer></script><script src="/js/drape.js" defer></script>${(p.scripts ?? []).map(s => `<script src="/js/${s}" defer></script>`).join('')}
 </body>
 </html>
 `;

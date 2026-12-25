@@ -20,7 +20,7 @@ for (const f of files) {
   if (names[name]) throw Error(`preview: ${url} and ${names[name][0]} would share the name ${name}`);
   const section = url.split('/').filter(Boolean).length > 1 ? url.split('/')[1] : url === '/' ? 'home' : 'lists';
   names[name] = [url, section];
-  (parts[section] ??= []).push([url, need(html.match(/<title>(.*?)<\/title>/s), `no title in ${f}`)[1], [...html.matchAll(/<script src="(\/js\/(?!site\.js)[^"]+)"/g)].map(m => m[1]), need(html.match(/<main id="main">([\s\S]*)<\/main>/), `no main in ${f}`)[1]]);
+  (parts[section] ??= []).push([url, need(html.match(/<title>(.*?)<\/title>/s), `no title in ${f}`)[1], [...html.matchAll(/<script src="(\/js\/(?!site\.js|drape\.js)[^"]+)"/g)].map(m => m[1]), need(html.match(/<main id="main">([\s\S]*)<\/main>/), `no main in ${f}`)[1]]);
 }
 for (const [s, rows] of Object.entries(parts)) writeFileSync(join(out, 'pages', s + '.json'), '[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n]\n');
 
@@ -29,6 +29,7 @@ const site = read('js/site.js'), cut = site.indexOf('/* Tables that sort and fil
 need(cut > 0, 'js/site.js no longer has its tables part'); need(site.trimEnd().endsWith('}'), 'js/site.js no longer ends in a block');
 const wrap = (name, code) => `scripts[${JSON.stringify(name)}] = (location, history, fetch) => {\n${code}\n};\n`;
 let js = 'const scripts = {};\n' + wrap('site', site.slice(0, cut) + '}') + wrap('tables', "{ const $$ = s => document.querySelectorAll(s);\n" + site.slice(cut));
+js += wrap('drape', read('js/drape.js'));
 for (const s of new Set(Object.values(parts).flat().flatMap(r => r[2]))) js += wrap(s, read(s.slice(1)));
 writeFileSync(join(out, 'js/preview.js'), js + `const NAMES = ${JSON.stringify(names)};\n` + String.raw`
 const urls = Object.fromEntries(Object.entries(NAMES).map(([n, [u]]) => [u, n])), main = document.querySelector('#main'), nav = document.querySelector('nav[aria-label=Main]');
@@ -62,7 +63,7 @@ const show = async () => {
 };
 const asked = u => grab(u.replace(/^\//, '')).then(v => ({ ok: true, json: async () => v }));
 nav.querySelectorAll('a').forEach(a => { a.dataset.u = a.getAttribute('href'); });
-scripts.site({ pathname: '/', search: '', hash: '' }, { replaceState() {} }, asked);
+scripts.site({ pathname: '/', search: '', hash: '' }, { replaceState() {} }, asked); scripts.drape(location, history, asked);
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented) return; const h = a.getAttribute('href');
   if (h.startsWith('/')) { e.preventDefault(); const r = document.querySelector('#results'); if (r.contains(a)) { r.hidden = true; document.querySelector('#q').blur(); } go(h); }
@@ -71,7 +72,7 @@ document.addEventListener('click', e => {
 });
 addEventListener('hashchange', show); show();
 `);
-for (const f of ['compare', 'home', 'previews', 'search', 'world']) copyFileSync(join(dist, `js/${f}.json`), join(out, `js/${f}.json`));
+for (const f of ['compare', 'drape', 'home', 'previews', 'search', 'world']) copyFileSync(join(dist, `js/${f}.json`), join(out, `js/${f}.json`));
 copyFileSync(join(dist, 'img/drape.webp'), join(out, 'img/drape.webp')); copyFileSync(join(dist, 'favicon.svg'), join(out, 'favicon.svg'));
 const font = readFileSync(join(dist, 'fonts/archivo-800.woff2')).toString('base64');
 writeFileSync(join(out, 'css/site.css'), need(read('css/site.css').includes('/fonts/archivo-800.woff2') && read('css/site.css'), 'the font moved').replace('/fonts/archivo-800.woff2', `data:font/woff2;base64,${font}`).replaceAll(':target', '.is-target') + '\n#preview-note{position:fixed;inset:auto 8px 8px;z-index:9;margin:0;padding:8px 10px;background:#123;color:#fff}\nmain h1:focus{outline:0}\n');

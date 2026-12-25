@@ -113,6 +113,7 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 
 ## Decisions
 
+- Owner’s decision, December 25: the header’s cloth was remade to look and feel real, which replaces “do not redesign it” in GOAL.md for the cloth. It still holds only the bar, the clips, the cloth and the site name. The header keeps its 214 pixels. The sheet is 360 long and hangs on behind the site. It is a simulation and a path tracer, no AI picture. It moves when touched, gives one short stir on load and then sleeps. The build strips comments and indents from `js/drape.js` for gate 11.
 - The owner asked for less cleverness than GOAL.md section 6 allows: no catchphrases, no quips as one-liners, no paragraphs that explain how careful the site is. That wins. One-liners are now plain facts with a source.
 - Terms and events are rows on one page each, with an anchor for every row. They have ledgers but no pages of their own, because a page with two sentences on it helps nobody.
 - The word range covers the one-liner and the body together.
