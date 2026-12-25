@@ -89,6 +89,8 @@ footer{background:#0c1a19;color:#cfe0dc;border-radius:4px;padding:16px;text-alig
 .cols2 li{break-inside:avoid}
 .src{color:var(--mute);font-size:13px;white-space:nowrap}
 main h1:focus{outline:0}
+/* .unseen is for screen readers only and never shows. .skip shows when it is tabbed to. */
+.unseen{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip{position:absolute;left:-999px;background:#fff;color:#111}
 .skip:focus{left:8px;top:8px;z-index:9;background:#fff;color:#111;padding:10px}
 

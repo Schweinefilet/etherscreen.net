@@ -57,7 +57,7 @@ const order = ['gone', 'lim', 'use'];
 const PAGES = {
   home: ['', () => {
     const d = daily(DRUGS), p = daily(PEOPLE), t = daily(TERMS);
-    return `<h1 class="skip" tabindex="-1">etherscreen.net</h1><div class="cols"><div>
+    return `<h1 class="unseen" tabindex="-1">etherscreen.net</h1><div class="cols"><div>
 ${box('Anesthesia news', NEWS.map(n => `<p><a href="${n.url}">${n.title}</a><br>${link(n.text)} <span class="mute">${n.from}, ${n.date}</span></p>`).join(''), 'news')}
 <div class="two">${box('Formulary status', `<div class="fleet"><div class="stack-b" aria-hidden="true">${order.map(s => `<i class="${STATUS[s][2]}" style="flex:${count(s)}"></i>`).join('')}</div><div><div class="key">${order.map(s => `<span>${STATUS[s][0]}</span><b>${count(s)}</b><i class="${STATUS[s][2]}"></i>`).join('')}</div><p class="mute">${DRUGS.length} drugs in the database, ${DRUGS[0].year} to ${DRUGS[DRUGS.length - 1].year}.</p></div></div><p class="more">See <a href="#graveyard">the graveyard</a></p>`)}
 ${box('Today in anesthesia history', today() + '<p class="more"><a href="#timeline">Full timeline</a></p>')}</div>
