@@ -91,6 +91,7 @@ How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/
 - Family trees has no page until one drug has a sourced parent. The report tables for country, maker and WHO list appear once enough drugs hold the field.
 
 - Third review of M1, December 25: 4 of 40 wrong. Two were hedges or negatives made too wide (vecuronium, hydromorphone). Two were names or years that the stored quote did not hold (Woolley and Roe, halothane in 1977). A script then compared every name and number on the site with its quotes, and those that no quote held with the whole page cited. That left about 90 to read by eye. All but the ones fixed hold. All WHO list lines were compared with the full 2025 list too.
+- Fourth review of M1, December 25: 6 of 40 wrong. The slips were a pronoun that pointed at the wrong danger (1939 letter), a dropped “probably” (Isabella Herb), a final count given as the reason a trial stopped, two claims to a first that other sources dispute (curare 1942, ultrasound 1992) and a guideline for childbirth stated for everyone. All six are fixed. Lists of every sentence with the same marks were read by eye (195 firsts, 103 trials and years, 87 patient groups, 75 hedges, 413 very short quotes, 16 dose routes) and about 35 more were corrected. Before the fifth sample every other sentence is read against the words round its quote.
 - Batch of 90 entries: 17 techniques, 49 people, 10 kit, 14 drugs. Links to Fields pages that do not exist yet were taken out and wait in a list outside the repo: put a link to `field-childbirth`, `field-children`, `field-war`, `field-pain`, `field-heart` and `field-intensive-care` into people and techniques when those pages exist.
 - Dropped people: Hewitt, Botsford, Rovenstine, Mushin, Elam, Morris and Shang Deyan, for lack of sources that open. 37 of 74 people are based in the United States or Britain, which is the limit. Add one from elsewhere before the next from either.
 - The Sudbury case now rests on the debates of the Ontario legislature of March and May 1974 as well (grade A).
@@ -166,7 +167,7 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 | 1 | Sources hang on the entry | 8c011c8 |
 | 2 | Sources read through a summary | de989e9 |
 | 3 | Weak sources, the ether screen entry | b22590e |
-| 4 | Case files not on records | |
+| 4 | Case files not on records | 088a266 |
 | 5 | Every page behind a # | b22590e |
 | 6 | No violet or green drugs | 44ab08c |
 | 7 | One survey behind the map | 44ab08c |

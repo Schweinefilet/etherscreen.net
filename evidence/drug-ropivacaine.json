@@ -1,5 +1,5 @@
 [
-  {"part":"one","text":"Ropivacaine is a local anesthetic that is less toxic to the heart than bupivacaine.","type":"claim","source":"ropi","quote":"ropivacaine seems to be less neurotoxic and cardiotoxic than bupivacaine","checked":"2026-12-25"},
+  {"part":"one","text":"Ropivacaine is a local anesthetic that seems to be less toxic to the heart than bupivacaine.","type":"claim","source":"ropi","quote":"ropivacaine seems to be less neurotoxic and cardiotoxic than bupivacaine","checked":"2026-12-25"},
   {"part":"body","text":"Bo af Ekenstam made it at Bofors in Sweden along with [[drug-bupivacaine|bupivacaine]].","type":"claim","source":"flaten","quote":"Den kreative Bo af Ekenstam var kjemiker på AB Bofors Nobelkrut der han utviklet","checked":"2026-12-25"},
   {"part":"body","text":"Astra took the other two drugs of the family but did not want this one.","type":"claim","source":"flaten","quote":"Astra var ikke interessert i den tredje substansen, propyl-formen","checked":"2026-12-25"},
   {"part":"body","text":"A Norwegian firm, Apothekernes Laboratorium, bought the rights.","type":"claim","source":"flaten","quote":"Norske Apothekernes Laboratorium AS (AL) fikk disse rettighetene mens jeg var","checked":"2026-12-25"},

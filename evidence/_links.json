@@ -4592,5 +4592,25 @@
   "url": "https://www.ola.org/en/legislative-business/house-documents/parliament-29/session-4/1974-05-13/hansard-1",
   "checked": "2026-12-25",
   "ok": true
+ },
+ "tGarg25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643160",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "murphyAln": {
+  "url": "https://doi.org/10.1097/ALN.0000000000001609",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "halstedRev": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7945057",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "tKono26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693878",
+  "checked": "2026-12-25",
+  "ok": true
  }
 }

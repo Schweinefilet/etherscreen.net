@@ -570,7 +570,6 @@ const SOURCES = {
   tMartinovic25: ["Martinović and colleagues, Aquaporins in the Capillaries of the Dura Mater of Pigs, Int J Mol Sci, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12347163", "B"],
   tZhou25: ["Zhou and colleagues, Current Practice of Perioperative Gastric Regurgitation and Pulmonary Aspiration Management in …, Risk Manag Healthc Policy, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410378", "B"],
   tMartinOrr25: ["Martin-Orr and colleagues, Management of High Spinal Anesthesia for Cesarean Section in the Semi-Fowler's Position, Cureus, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476286", "B"],
-  tRamkumar25: ["Ramkumar and colleagues, All India Difficult Airway Association 2025 guidelines for the management of unanticipated …, Indian J Anaesth, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643153", "B"],
   tMyatra25: ["Myatra and colleagues, All India Difficult Airway Association 2025 guidelines for the management of unanticipated …, Indian J Anaesth, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155", "B"],
   tHadri25: ["Hadri and colleagues, High Spinal Anesthesia Leading to Cardiac Arrest During Cesarean Section of a Patient With …, Cureus, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12664715", "B"],
   tOnuki26: ["Onuki and colleagues, Laryngospasm Complicating Awake Nasal Intubation in Ludwig's Angina, Clin Case Rep, 2026", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12753190", "B"],
@@ -915,5 +914,9 @@ const SOURCES = {
   etidoFda: ["Duranest, NDA 017751, Drugs@FDA", "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=017751", "A"],
   pc37497: ["Etidocaine, PubChem", "https://pubchem.ncbi.nlm.nih.gov/compound/37497", "B"],
   olaMar74: ["Legislative Assembly of Ontario, debates, March 13, 1974", "https://www.ola.org/en/legislative-business/house-documents/parliament-29/session-4/1974-03-13/hansard-1", "A"],
-  olaMay74: ["Legislative Assembly of Ontario, debates, May 13, 1974", "https://www.ola.org/en/legislative-business/house-documents/parliament-29/session-4/1974-05-13/hansard-1", "A"]
+  olaMay74: ["Legislative Assembly of Ontario, debates, May 13, 1974", "https://www.ola.org/en/legislative-business/house-documents/parliament-29/session-4/1974-05-13/hansard-1", "A"],
+  tGarg25: ["Garg and colleagues, Difficult airway cart, Code D and airway alert card, All India Difficult Airway Association, Indian J Anaesth, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643160", "B"],
+  murphyAln: ["Murphy and colleagues, methadone in spinal fusion surgery, Anesthesiology, 2017", "https://doi.org/10.1097/ALN.0000000000001609", "A"],
+  halstedRev: ["William Stewart Halsted, Surgeon, a book review, Annals of Medical History, 1931", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7945057", "B"],
+  tKono26: ["Kono and colleagues, Abdominal circumference and hypotension during elective cesarean section, PLoS One, 2026", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693878", "B"]
 };

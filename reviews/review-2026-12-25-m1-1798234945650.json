@@ -1,0 +1,723 @@
+{
+ "when": "2026-12-25T21:42:25.650Z",
+ "scope": "m1",
+ "seed": 240726,
+ "rows": [
+  {
+   "ref": "drug-lorazepam",
+   "part": "body",
+   "text": "Larger doses of lorazepam weakened memory for what happened afterward, and [[drug-diazepam|diazepam]] did not.",
+   "sources": [
+    {
+     "key": "heister75",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/238548/",
+     "quote": "was found to affect anterograde recall significantly. None of the other drugs tested affected recall."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Page: lorazepam 3 and 5 mg significant; diazepam 5 or 10 mg did not. Fine."
+  },
+  {
+   "ref": "kit-record",
+   "part": "body",
+   "text": "Writing by hand has a weakness.",
+   "sources": [
+    {
+     "key": "recordTest",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10083991/",
+     "quote": "Charting of data to the anesthetic record remained incomplete and inaccurate in all groups"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine. The abstract does not say the charts were kept by hand, but that is implied."
+  },
+  {
+   "ref": "drug-chloroprocaine",
+   "part": "body",
+   "text": "A large dose meant for the [[tech-epidural|epidural space]] outside the spinal sac had entered the fluid inside it by accident.",
+   "sources": [
+    {
+     "key": "chloroRev",
+     "address": "https://dovepress.com/ambulatory-surgery-with-chloroprocaine-spinal-anesthesia-a-review-peer-reviewed-article-AA",
+     "quote": "accidentally high doses of intrathecal CP during epidural labor analgesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Abstract states it as our sentence does. The body of the same review hedges: 'several reports of neurologic deficits possibly associated with inadvertent intrathecal injection of large volumes of CP during labor analgesia'. LOOSE; safer: 'had apparently entered'."
+  },
+  {
+   "ref": "drug-articaine",
+   "part": "body",
+   "text": "Its core is a ring called thiophene, which holds a sulfur atom.",
+   "sources": [
+    {
+     "key": "artiLab",
+     "address": "https://www.drugs.com/pro/septocaine.html",
+     "quote": "2-thiophene-carboxylic acid, methyl ester hydrochloride"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Page gives only the chemical name with thiophene. That thiophene holds sulfur is textbook chemistry, not on the page. Fine."
+  },
+  {
+   "ref": "drug-atropine",
+   "part": "works",
+   "text": "Atropine blocks muscarinic receptors, where the messenger acetylcholine slows the heart and starts saliva.",
+   "sources": [
+    {
+     "key": "labAtro",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbfdf718-befe-ad22-e053-6294a90a3715",
+     "quote": "Atropine is an antimuscarinic agent since it antagonizes the muscarine-like actions of acetylcholine and other choline esters."
+    },
+    {
+     "key": "labAtro",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbfdf718-befe-ad22-e053-6294a90a3715",
+     "quote": "as an antisialagogue, an antivagal agent"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "drug-morphine",
+   "part": "dose",
+   "text": "For pain in an adult, 0.1 to 0.2 mg/kg by vein every four hours as needed.",
+   "sources": [
+    {
+     "key": "labMor",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/202515s037lbl.pdf",
+     "quote": "Initiate treatment in a dosing range of 0.1 mg to 0.2 mg per kg every 4 hours as needed to manage pain."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Section heading on page is 'Direct Intravenous Injection', 'Adults:'. The label's use is pain severe enough to need an opioid when other treatments are inadequate; 'for pain' is a little broad. LOOSE; could read 'For severe pain in an adult'."
+  },
+  {
+   "ref": "person-safar",
+   "part": "body",
+   "text": "In 1958 he opened an intensive care unit in Baltimore that a colleague called the first of the modern kind.",
+   "sources": [
+    {
+     "key": "apSafar",
+     "address": "https://archive.seattletimes.com/archive/20030805/cpr05/dr-peter-safar-creator-of-abcs-of-cpr-dies",
+     "quote": "Dr. Safar established the first intensive-care unit in 1958 at Baltimore City Hospital, Kochanek said."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Page proves it, stored quote alone does not: it says 'the first intensive-care unit'. The 'modern' part is in the next sentence: 'There already were such units for specific ailments, but Dr. Safar established the modern ICU that most people are familiar with today, he said.' LOOSE; add that as a second quote."
+  },
+  {
+   "ref": "drug-remimazolam",
+   "part": "one",
+   "text": "Remimazolam is a sedative for short procedures that the FDA approved in July 2020.",
+   "sources": [
+    {
+     "key": "dcBya",
+     "address": "https://www.drugs.com/newdrugs/fda-approves-byfavo-remimazolam-induction-maintenance-procedural-sedation-5288.html",
+     "quote": "Dublin, Ireland – 2 July 2020"
+    },
+    {
+     "key": "dcBya",
+     "address": "https://www.drugs.com/newdrugs/fda-approves-byfavo-remimazolam-induction-maintenance-procedural-sedation-5288.html",
+     "quote": "for the induction and maintenance of procedural sedation in adults undergoing procedures lasting 30 minutes or less"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "drug-sevoflurane",
+   "part": "dose",
+   "text": "Its [[slang|MAC]] at the age of 40 is 2.1% in oxygen.",
+   "sources": [
+    {
+     "key": "labSev",
+     "address": "https://www.rxabbvie.com/pdf/ultanepi.pdf",
+     "quote": "Minimum alveolar concentration (MAC) of sevoflurane in oxygen for a 40-year-old adult is 2.1%."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "person-morton",
+   "part": "body",
+   "text": "He and Jackson did not say that the drug was [[drug-ether|ether]], but that soon came out.",
+   "sources": [
+    {
+     "key": "siMorton",
+     "address": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0118.pdf",
+     "quote": "They did not reveal that the anesthetic agent was sulfuric ether although it soon became apparent."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "person-dogliotti",
+   "part": "body",
+   "text": "He saw it as standing between the spinal method of [[person-bier|August Bier]] and the numbing of single nerves beside the spine.",
+   "sources": [
+    {
+     "key": "litflDog",
+     "address": "https://litfl.com/achille-mario-dogliotti/",
+     "quote": "an intermediate position between the Corning–Bier method of spinal anesthesia and paravertebral anesthesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "case-murphey",
+   "part": "changed",
+   "text": "The hospital took vecuronium off the list of drugs that could be had by override.",
+   "sources": [
+    {
+     "key": "cmsVandy",
+     "address": "https://s3.documentcloud.org/documents/6535181/Vanderbilt-Corrective-Plan.pdf",
+     "quote": "vecuronium from the AcuDose"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Page proves it, but the stored fragment 'vecuronium from the AcuDose' does not. A clean run is elsewhere in the same PDF: 'This workgroup determined to remove vecuronium from the AcuDose (Hospital's automated dispensing cabinet) override status list'. LOOSE; replace the quote. Rocuronium stayed on the list, worth a clause."
+  },
+  {
+   "ref": "drug-methadone",
+   "part": "dose",
+   "text": "In a trial of spinal fusion surgery, 0.2 mg/kg by vein at the start of the operation.",
+   "sources": [
+    {
+     "key": "murphyMtd",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/28418966/",
+     "quote": "methadone 0.2 mg/kg at the start of surgery"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The cited PubMed abstract does not give the route of the methadone. The journal's own page for the same paper (doi.org/10.1097/ALN.0000000000001609) does: 'intravenous methadone (0.2 mg/kg) given at induction'. True, but LOOSE; add that source and quote since this is a dose."
+  },
+  {
+   "ref": "person-baraka",
+   "part": "disagree",
+   "text": "Others name Al Minufiyah as his birthplace and 1964 as the year.",
+   "sources": [
+    {
+     "key": "barakaThree",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5062223",
+     "quote": "was born in Al Minufiyah Egypt"
+    },
+    {
+     "key": "barakaTwo",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5044752",
+     "quote": "joined the American University Beirut (AUB) in 1964"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Each source gives one of the two facts. Fine."
+  },
+  {
+   "ref": "case-explosion",
+   "part": "changed",
+   "text": "In 1939 Woodbridge wrote to a maker of operating room equipment about it.",
+   "sources": [
+    {
+     "key": "woodbridge",
+     "address": "https://anecdotesanaesthesia.wordpress.com/2022/05/31/18-philip-dudley-woodbridge/",
+     "quote": "In 1939 Woodbridge wrote to the manufacturer of operating room equipment"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "WRONG. 'It' is the Horton intercoupler and static sparks. The page says the letter was about a different danger: 'Another potential hazard was the chance of administering an anesthetic gas in error. In 1939 Woodbridge wrote to the manufacturer of operating room equipment urging the adoption of matching pins and holes for flush valve cylinders', which became the Pin Index Safety System. The stored quote stops just before the words that show this. Fix: 'In 1939 Woodbridge also wrote to a maker of operating room equipment about another danger, giving the wrong gas. He urged pins and holes that match for each gas.' and extend the quote. Or drop the sentence.",
+   "fixed": "Now says the 1939 letter was about giving the wrong gas, with the words that show it"
+  },
+  {
+   "ref": "person-oduro",
+   "part": "body",
+   "text": "He became a full professor in 1976, retired in 1988 and worked on under contract for ten more years.",
+   "sources": [
+    {
+     "key": "ampoGhana",
+     "address": "https://journal.gcps.edu.gh/index.php/pmjg/article/download/46/38",
+     "quote": "1976 to 1988. On his retirement he worked from 1988"
+    },
+    {
+     "key": "ampoGhana",
+     "address": "https://journal.gcps.edu.gh/index.php/pmjg/article/download/46/38",
+     "quote": "to 1998 on contract"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "person-herb",
+   "part": "body",
+   "text": "She was born Isabella Coler in Wisconsin.",
+   "sources": [
+    {
+     "key": "strickland",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Isabella-Coler-Herb-M.D._-An-Early-Leader-in-Anesthesiology.pdf",
+     "quote": "Isabella Coler, probably in Clyman, WI, on November 6"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "WRONG (dropped hedge). Page: 'Dr. Herb was born Isabella Coler, probably in Clyman, WI', in a passage warning of 'significant discrepancies in the available information'. She was certainly 'raised and educated in Clyman'. Fix: 'She was born Isabella Coler, probably in Clyman, Wisconsin, and grew up there.'",
+   "fixed": "Now says probably in Clyman, Wisconsin, and that she grew up there"
+  },
+  {
+   "ref": "drug-ether",
+   "part": "spec.who",
+   "text": "Listed in 1977, removed in 2005",
+   "sources": [
+    {
+     "key": "emlEther",
+     "address": "https://list.essentialmeds.org/medicines/589/print?format=pdf",
+     "quote": "First added in 1977 (TRS 615) for Anaesthetics and therapeutic gases Removed in 2005 (TRS 933)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "drug-norepinephrine",
+   "part": "body",
+   "text": "In 1989 the journal Chest printed an article titled “Is Levophed lethal?”",
+   "sources": [
+    {
+     "key": "levoLethal",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2721247/",
+     "quote": "Chest. 1989 Jun;95(6):1177-8. doi: 10.1378/chest.95.6.1177. Is Levophed lethal?"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "kit-video-laryngoscope",
+   "part": "body",
+   "text": "In very sick adults, a trial in 2023 was stopped early because the first try worked in 85.1 percent with video and 70.8 percent without.",
+   "sources": [
+    {
+     "key": "videoDevice",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/37326325/",
+     "quote": "The trial was stopped for efficacy at the time of the single preplanned interim analysis."
+    },
+    {
+     "key": "videoDevice",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/37326325/",
+     "quote": "600 of the 705 patients (85.1%) in the video-laryngoscope group and in 504 of the 712 patients (70.8%)"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "WRONG (cause and year). 85.1 and 70.8 percent are from the final analysis of 1,417 patients. The full paper (PMC11075576) says the trial was stopped on November 17, 2022 on the interim analysis of 1,000 patients: 'successful intubation on the first attempt occurred in 425 of 494 patients (86.0%) ... and in 365 of 506 patients (72.1%)'. The cited abstract does not link the final figures to the stop. 2023 is the year of publication. Fix: 'A trial in critically ill adults, published in 2023, was stopped early because video was working better. In the final count the first try worked in 85.1 percent with video and 70.8 percent without.'",
+   "fixed": "Now says published in 2023, stopped because video was working better, with the final count in its own sentence"
+  },
+  {
+   "ref": "drug-atropine",
+   "part": "spec.who",
+   "text": "Listed in 2025",
+   "sources": [
+    {
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "Injection: 1 mg/mL (sulfate) in 1 mL ampoule or vial."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Page is the WHO 24th list, 2025; atropine listed under antidotes. Fine."
+  },
+  {
+   "ref": "person-melman",
+   "part": "body",
+   "text": "Others at the journal disagreed, and the block is now used around the world.",
+   "sources": [
+    {
+     "key": "spaMelman",
+     "address": "https://pedsanesthesia.org/?p=5966",
+     "quote": "Fortunately, others on the editorial board disagreed"
+    },
+    {
+     "key": "spaMelman",
+     "address": "https://pedsanesthesia.org/?p=5966",
+     "quote": "making pediatric regional anesthesia and caudal blockade ubiquitous throughout the world"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "drug-oxygen",
+   "part": "dose",
+   "text": "During general anesthesia about 30 percent oxygen is usually enough, and it can be raised to 100 percent.",
+   "sources": [
+    {
+     "key": "spcOxygen",
+     "address": "https://docetp.mpa.se/LMF/Conoxia%20medicinal%20gas,%20cryogenic%20ENG%20SmPC_09001bee807a3a3c.pdf",
+     "quote": "During general anaesthesia a fraction of inspired oxygen about 0.3 is usually adequate."
+    },
+    {
+     "key": "spcOxygen",
+     "address": "https://docetp.mpa.se/LMF/Conoxia%20medicinal%20gas,%20cryogenic%20ENG%20SmPC_09001bee807a3a3c.pdf",
+     "quote": "The fraction of inspired oxygen can be increased up to 1.0."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "drug-diazepam",
+   "part": "spec.aka",
+   "text": "Valium",
+   "sources": [
+    {
+     "key": "rscValium",
+     "address": "https://edu.rsc.org/feature/librium-and-valium-anxious-times/2020182.article",
+     "quote": "was given the trade name Valium."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "tech-general",
+   "part": "body",
+   "text": "[[drug-thiopental|Thiopental]] was first used in 1934, and [[drug-curare|curare]] to relax the muscles in 1942.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1934 Thiopentone ... first used for induction of general anaesthesia on March 8"
+    },
+    {
+     "key": "casGriffith",
+     "address": "https://www.cas.ca/en/about-cas/history/important-contributors/contributors/dr-harold-randall-griffith,-md,-cm,-oc",
+     "quote": "he and his resident Dr Enid Johnson on January 23, 1942 used curare for the first time during anesthesia"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "WRONG on curare. The other source of this same sentence (ASA timeline) gives earlier uses: '1912 Curare (in the form of \"curarine\") first used to produce intraoperative relaxation of abdominal muscles' (Lawen, Leipzig); '1928 Curare first used during anaesthesia for surgery in England. This also appears to be the first time anywhere in the world' (de Caux; column order restored); and 1942 only as 'first used in the North Americas during surgery'. The CAS page does claim a first, but the site's own curare entry already records the dispute. Thiopental half is right. Fix: 'Thiopental was first used in 1934. In 1942 doctors in Montreal used curare to relax the muscles during surgery, and it caught on.' or without 'and it caught on' unless sourced.",
+   "fixed": "Now says doctors in Montreal used curare in 1942, with no claim to a first"
+  },
+  {
+   "ref": "person-beecher",
+   "part": "body",
+   "text": "He came from Kansas as Harry Unangst and took a new name when he entered medical school at Harvard.",
+   "sources": [
+    {
+     "key": "harvBeecher",
+     "address": "https://www.harvardmagazine.com/2017/02/henry-knowles-beecher",
+     "quote": "changing his name from Harry Unangst to Henry Knowles Beecher"
+    },
+    {
+     "key": "harvBeecher",
+     "address": "https://www.harvardmagazine.com/2017/02/henry-knowles-beecher",
+     "quote": "A Kansan who earned bachelor’s and master’s degrees from the University of Kansas"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Page: 'had already reshaped his identity when he enrolled at HMS'. So the change came by the time he enrolled, not necessarily on entering. LOOSE; 'had taken a new name by the time he entered'."
+  },
+  {
+   "ref": "drug-methadone",
+   "part": "body",
+   "text": "In 1986 Gourlay’s team gave it during surgery and compared it with [[drug-morphine|morphine]].",
+   "sources": [
+    {
+     "key": "gourlay86",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/3954126/",
+     "quote": "a double-blind, parallel-group comparison of intravenous methadone with morphine for the control of postoperative pain."
+    },
+    {
+     "key": "gourlay86",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/3954126/",
+     "quote": "The patients were administered a 20-mg intraoperative opioid dose"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "1986 is the year the paper was published. LOOSE at most."
+  },
+  {
+   "ref": "drug-mivacurium",
+   "part": "dose",
+   "text": "The block then lasts about 13 to 23 minutes.",
+   "sources": [
+    {
+     "key": "mivaUk",
+     "address": "https://www.medicines.org.uk/emc/medicine/757",
+     "quote": "produce clinically effective block for approximately 13, 16, 20 and 23 minutes respectively"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine; matches the dose range in the sentence before."
+  },
+  {
+   "ref": "person-clover",
+   "part": "body",
+   "text": "He died of kidney failure at 57.",
+   "sources": [
+    {
+     "key": "aaClover",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Joseph-Clover-1825-1882",
+     "quote": "Clover died of uraemia aged 57"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "drug-pancuronium",
+   "part": "body",
+   "text": "It entered practice in the 1980s.",
+   "sources": [
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "introduction of vecuronium,[7] an aminosteroid, and atracurium,[8][9] a benzylisoquinolinium, into practice in the 1980s"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "drug-chloroprocaine",
+   "part": "body",
+   "text": "It came back in this century for short operations, because spinal [[drug-lidocaine|lidocaine]] often left patients with nerve symptoms for a while.",
+   "sources": [
+    {
+     "key": "chloroSeattle",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15673893/",
+     "quote": "being investigated as a short-acting alternative to lidocaine, which frequently causes transient neurologic symptoms (TNS) in surgical patients"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Page calls it 'currently being investigated' and reports 'its first 10 mo of clinical use at our institution' with mostly ambulatory surgery. The stored quote alone proves the reason, not the comeback. LOOSE; add the quote 'its first 10 mo of clinical use at our institution', or the chloroRev line 'abandoned in the 1980s'."
+  },
+  {
+   "ref": "term-difficult-airway",
+   "part": "text",
+   "text": "Guidelines in India tell doctors to give such a patient a card about it, for the next anesthesiologist.",
+   "sources": [
+    {
+     "key": "tRamkumar25",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643153",
+     "quote": "an “Airway Alert Card” must be given to the parturient and her responsible relatives to avoid similar life-threatening situations in future."
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "WRONG as sourced (dropped patient group). The quoted guideline is for obstetrics: the card 'must be given to the parturient and her responsible relatives'. Our 'such a patient' is anyone with a difficult airway. The general advice exists: tMyatra25, already cited on the entry (PMC12643155), says 'a copy must be given to the patient/surrogate and maintained in the department for future reference' of a 'difficult airway alert form'; and AIDAA's card paper (PMC12643160) says 'A printable ‘Airway Alert Card’ for the patient is a lifelong safety tool' and 'It records the history for future airway management, particularly if the patient requires anaesthesia again.' Fix: keep the sentence and quote PMC12643160 (new source) and tMyatra25, or say 'Guidelines in India for women giving birth tell doctors to ...'.",
+   "fixed": "Now quotes the association's paper on the alert card, which covers any patient"
+  },
+  {
+   "ref": "event-1973-sudbury",
+   "part": "text",
+   "text": "Sudbury General admits the first patients to a new wing where [[case-sudbury|the gas pipes are mixed up]].",
+   "sources": [
+    {
+     "key": "cbcSudbury",
+     "address": "https://amp.cbc.ca/news/canada/sudbury/sudbury-general-hospital-gas-deaths-1973-1.3800189",
+     "quote": "the first patients being admitted to the new emergency rooms in May, 1973"
+    },
+    {
+     "key": "cbcSudbury",
+     "address": "https://amp.cbc.ca/news/canada/sudbury/sudbury-general-hospital-gas-deaths-1973-1.3800189",
+     "quote": "killed by mixed up gas lines"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine. Page: a new wing, first patients admitted to its emergency rooms in May 1973; gas line mix-up."
+  },
+  {
+   "ref": "drug-oliceridine",
+   "part": "spec.aka",
+   "text": "Olinvyk, TRV130",
+   "sources": [
+    {
+     "key": "oliRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560257",
+     "quote": "oliceridine (TRV130)"
+    },
+    {
+     "key": "oliFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210730",
+     "quote": "OLINVYK OLICERIDINE"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "tech-ultrasound",
+   "part": "disagree",
+   "text": "The Australian Society of Anaesthetists puts the first arm block with ultrasound pictures in 1992, by Fried and Fritz.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1992 First use of ultrasound to perform an axillary block of the brachial plexus (see 1978, 1981 & 2006) Fried & Fritz"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "WRONG (claim reshaped). Page: 'First use of ultrasound to perform an axillary block of the brachial plexus (see 1978, 1981 & 2006)'. It claims a first for the armpit route only, and never says pictures. The same timeline puts the first use of (Doppler) ultrasound for the nerves of the arm in 1978. Fix: 'The Australian Society of Anaesthetists puts the first arm block through the armpit with ultrasound in 1992, by Fried and Fritz.'",
+   "fixed": "Now says through the armpit with ultrasound, and no longer mentions pictures"
+  },
+  {
+   "ref": "case-las-vegas",
+   "part": "one",
+   "text": "Reused syringes and shared vials spread hepatitis C at endoscopy clinics in Las Vegas.",
+   "sources": [
+    {
+     "key": "cdcTable",
+     "address": "https://www.cdc.gov/hepatitis/Outbreaks/PDFs/HealthcareInvestigationTable.pdf",
+     "quote": "Syringe reuse contaminating singleuse medications vials (propofol) that were used for >1 patient"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Page proves it, stored quote does not name hepatitis C or the place. The row sits under 'Hepatitis C (HCV) Outbreaks by Setting', 'single-purpose endoscopy clinics ... NV', and reference 26 names Las Vegas. LOOSE; add the quote 'Hepatitis C virus infections from unsafe injection practices at an endoscopy clinic in Las Vegas, Nevada, 2007-2008'."
+  },
+  {
+   "ref": "drug-ketamine",
+   "part": "spec.maker",
+   "text": "Parke-Davis",
+   "sources": [
+    {
+     "key": "ket",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126726/",
+     "quote": "developed by Parke Davis consultant and organic chemist Calvin Stevens in 1962"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "drug-ketamine",
+   "part": "spec.family",
+   "text": "Arylcycloalkylamine",
+   "sources": [
+    {
+     "key": "ket",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126726/",
+     "quote": "an arylcycloalkylamine that exists as S(+) and R(−) isomers"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  },
+  {
+   "ref": "person-nabi",
+   "part": "body",
+   "text": "At twelve he left a small town in Punjab for London with his father, and he studied medicine at St. Bartholomew’s Hospital.",
+   "sources": [
+    {
+     "key": "manzarNabi",
+     "address": "https://apicareonline.com/index.php/APIC/article/download/1917/2793",
+     "quote": "was born on 29th September 1916 in a small town Rahon"
+    },
+    {
+     "key": "manzarNabi",
+     "address": "https://apicareonline.com/index.php/APIC/article/download/1917/2793",
+     "quote": "England in 1928 at the tender age of 12 years"
+    },
+    {
+     "key": "manzarNabi",
+     "address": "https://apicareonline.com/index.php/APIC/article/download/1917/2793",
+     "quote": "was selected for medical schooling at St. Bartholomew’s in London"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine. Page says England and names a London school; Rahon is 'now in East Punjab, India'."
+  },
+  {
+   "ref": "drug-bupivacaine",
+   "part": "spec.family",
+   "text": "Amide local anesthetic",
+   "sources": [
+    {
+     "key": "labBup",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4373",
+     "quote": "MARCAINE contains bupivacaine, an amide local anesthetic"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Fine."
+  }
+ ]
+}
