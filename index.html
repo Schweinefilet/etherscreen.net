@@ -1,272 +1,68 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Second Gas</title>
-<meta name="claude:search" content="Second Gas is a dense reference site about anesthesiology, laid out like an old enthusiast portal or fan database. Browse a sortable drug database, people profiles, a dated timeline, access and mortality figures, and operating room slang. Boxes with dark title bars, underlined links, surgical green ground. Anesthesia wiki, encyclopedia, history site.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>etherscreen.net</title>
+<meta name="claude:search" content="etherscreen.net is a dense reference site about anesthesiology, laid out like an old enthusiast portal or fan database. Browse a sortable drug database, people profiles, the kit that changed the job, a dated timeline, access and mortality figures, and operating room slang. Every entry lists its sources. Boxes with dark title bars, underlined links, surgical green ground. Anesthesia wiki, encyclopedia, history site.">
+<meta name="description" content="Anesthesia history and reference. Drugs, people, kit, dates and slang, with a source for every entry.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#4f7f78,#17302d);--panel:light-dark(#fbfcfa,#101b1a);--ink:light-dark(#15201f,#dfe9e6);--mute:light-dark(#50615e,#9db3ae);--bar:light-dark(#16302d,#28504a);--link:light-dark(#0b4a7a,#8ec8f0);--line:light-dark(#c4d1cd,#2c4642);--tint:light-dark(#e3ebe8,#1a2d2a);--hot:#ffd400}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Arial,Helvetica,sans-serif;overflow-x:clip}
-a{color:var(--link)}a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid var(--hot);outline-offset:1px}
-.w{max-width:1116px;margin:auto;padding:0 8px}
-.scroll{overflow-x:auto}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-<style>
-.top{display:flex;justify-content:space-between;gap:12px;color:#fff;font-size:13px;padding:7px 4px}
-.ban{display:block;position:relative;height:178px;background:#0d2321;border-radius:4px 4px 0 0;overflow:hidden;color:#fff;text-decoration:none}
-.ban svg{position:absolute;inset:0;width:100%;height:100%}
-.ban b,.ban i{position:absolute;left:22px}
-.ban b{top:34px;font:800 clamp(38px,8vw,66px)/1 Archivo,Arial Black,sans-serif;letter-spacing:-.02em;text-shadow:0 2px 0 #000}
-.ban i{top:112px;font:bold 15px/1.3 Arial,sans-serif;font-style:normal;max-width:56%;text-shadow:0 1px 2px #000}
-@media(max-width:700px){.ban svg{left:38%;opacity:.55}.ban b,.ban i{left:14px}.ban i{max-width:62%}}
-</style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#home" id="skip">Skip to content</a>
 <div class="w">
 <div class="top"><span id="date"></span><span id="tally"></span></div>
-<a class="ban" href="#home" aria-label="Second Gas home">
+<a class="ban" href="#home" aria-label="etherscreen.net home">
 <svg viewBox="0 0 1100 178" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
 <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c211f"/><stop offset="1" stop-color="#2d5b53"/></linearGradient>
 <radialGradient id="g2" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#fdf6d8" stop-opacity=".85"/><stop offset=".45" stop-color="#b9d3c4" stop-opacity=".42"/><stop offset="1" stop-color="#3c6d64" stop-opacity=".55"/></radialGradient>
 <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98a4b"/><stop offset="1" stop-color="#6d3f1c"/></linearGradient></defs>
 <path d="M0 0H1100V178H0z" fill="url(#g1)"/>
 <path d="M690 0H980L1080 178H560z" fill="#fff3bf" opacity=".1"/>
-<g fill="none" stroke="#0a1c1a" stroke-width="9" opacity=".55"><path d="M380 178Q800 60 1220 178"/><path d="M380 146Q800 24 1220 146"/><path d="M380 114Q800 -12 1220 114"/><path d="M380 82Q800 -48 1220 82"/></g>
-<g fill="none" stroke="#7fb0a5" stroke-width="1.5" opacity=".5"><path d="M380 172Q800 54 1220 172"/><path d="M380 140Q800 18 1220 140"/><path d="M380 108Q800 -18 1220 108"/></g>
+<g fill="none" stroke="#0a1c1a" stroke-width="9" opacity=".55">
+<path d="M380 178Q800 60 1220 178"/>
+<path d="M380 146Q800 24 1220 146"/>
+<path d="M380 114Q800 -12 1220 114"/>
+<path d="M380 82Q800 -48 1220 82"/></g>
+<g fill="none" stroke="#7fb0a5" stroke-width="1.5" opacity=".5">
+<path d="M380 172Q800 54 1220 172"/>
+<path d="M380 140Q800 18 1220 140"/>
+<path d="M380 108Q800 -18 1220 108"/></g>
 <ellipse cx="830" cy="170" rx="150" ry="13" fill="#061413" opacity=".7"/>
-<path d="M900 84L1012 60Q1024 58 1026 70L1028 88Q1028 98 1016 100L904 118z" fill="url(#g3)"/><path d="M906 90L1014 66" stroke="#f0bd80" stroke-width="3"/>
+<path d="M900 84L1012 60Q1024 58 1026 70L1028 88Q1028 98 1016 100L904 118z" fill="url(#g3)"/>
+<path d="M906 90L1014 66" stroke="#f0bd80" stroke-width="3"/>
 <path d="M1024 58h16v46h-16z" fill="#8d5526"/>
-<path d="M770 88l-62-8q-12 0-12 16t12 18l62 2z" fill="#bcd6c9" opacity=".6"/><path d="M700 82q-10 2-10 16t10 18" stroke="#eef7ee" stroke-width="4" fill="none"/>
-<circle cx="832" cy="98" r="72" fill="#1b3f3a"/><path d="M778 118q14-16 30-10t28-6 30 6 22 12q4 24-22 36t-54 0-34-38z" fill="#d9b36a"/><path d="M790 124q20-10 44-6t46 4" stroke="#8c6a2c" stroke-width="4" fill="none" stroke-dasharray="3 9"/>
+<path d="M770 88l-62-8q-12 0-12 16t12 18l62 2z" fill="#bcd6c9" opacity=".6"/>
+<path d="M700 82q-10 2-10 16t10 18" stroke="#eef7ee" stroke-width="4" fill="none"/>
+<circle cx="832" cy="98" r="72" fill="#1b3f3a"/>
+<path d="M778 118q14-16 30-10t28-6 30 6 22 12q4 24-22 36t-54 0-34-38z" fill="#d9b36a"/>
+<path d="M790 124q20-10 44-6t46 4" stroke="#8c6a2c" stroke-width="4" fill="none" stroke-dasharray="3 9"/>
 <circle cx="832" cy="98" r="72" fill="url(#g2)" stroke="#e9f5ec" stroke-width="3"/>
-<path d="M784 66q14-26 42-30" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none" opacity=".85"/><path d="M886 128q-10 22-30 30" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".45"/>
-</svg><b>Second Gas</b><i>The ultimate anesthesiology site. Drugs, people, history, and who still goes without.</i></a>
-<style>
-nav{display:flex;flex-wrap:wrap;align-items:center;background:#0c1a19;border-radius:0 0 4px 4px;padding:4px 10px}
-nav>a,nav button{font:15px Arial,sans-serif;color:#fff;background:none;border:0;padding:0 13px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
-nav>a:hover,nav button:hover,nav button[aria-expanded=true]{color:var(--hot)}
-.m{position:relative}.m button::after{content:"";border:4px solid transparent;border-top-color:currentColor;margin:4px 0 0 6px}
-.sub{display:none;position:absolute;z-index:5;top:42px;left:0;width:240px;background:#0c1a19;border:1px solid #47736b;padding:4px 0}
-.m.on .sub{display:block}.sub a{display:block;color:#fff;padding:10px 14px;text-decoration:none}.sub a:hover{background:#28504a}
-#q{margin-left:auto;width:200px;height:36px;font:16px Arial,sans-serif;border:0;border-radius:3px;padding:0 10px;background:#fff;color:#111}
-@media(max-width:700px){#q{width:100%;height:44px;margin:4px 0 6px;order:-1}nav{padding:4px}nav>a,nav button{padding:0 9px}.m:nth-of-type(n+3) .sub{left:auto;right:0}}
-</style>
-<nav aria-label="Main"><a href="#home">Home</a>
+<path d="M784 66q14-26 42-30" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none" opacity=".85"/>
+<path d="M886 128q-10 22-30 30" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".45"/>
+</svg><b>etherscreen.net</b><i>The ultimate anesthesiology site. Drugs, people, history, and who still goes without.</i></a>
+<nav aria-label="Main">
+<a href="#home">Home</a>
 <div class="m"><button aria-expanded="false">Drugs</button><div class="sub"><a href="#drugs">Drug database</a><a href="#graveyard">The graveyard</a><a href="#labels">Label color code</a></div></div>
-<div class="m"><button aria-expanded="false">People</button><div class="sub"><a href="#people">All profiles</a><a href="#person-apgar">Virginia Apgar</a><a href="#person-snow">John Snow</a><a href="#person-smith">Scott Smith</a></div></div>
-<div class="m"><button aria-expanded="false">Reference</button><div class="sub"><a href="#timeline">Timeline</a><a href="#mortality">Death rates</a><a href="#slang">Terms and slang</a></div></div>
-<a href="#access">Access</a><a href="#sources">Sources</a>
-<input id="q" type="search" placeholder="Search" aria-label="Search the site" autocomplete="off"></nav>
-<style>
-main{background:var(--panel);border-radius:4px;margin:8px 0;padding:10px}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:12px;align-items:start}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
-.box{margin:0 0 12px}.box>h2,.box>h1{margin:0;background:var(--bar);color:#fff;font:bold 15px/1.3 Arial,sans-serif;padding:4px 8px;border-radius:3px 3px 0 0}
-.box>h1{font-size:20px;padding:7px 10px}
-.in{border:1px solid var(--line);border-top:0;padding:9px}.in>:first-child{margin-top:0}.in>:last-child{margin-bottom:0}
-.more{text-align:right;margin:7px 0 0}.mute{color:var(--mute);font-size:13px}
-.news p{margin:0 0 11px}.news p>a:first-child{font-weight:bold}
-ul.d{list-style:none;margin:0;padding:0}ul.d li{display:flex;gap:8px;justify-content:space-between;padding:4px 0;border-bottom:1px dotted var(--line)}ul.d li span:last-child{color:var(--mute);text-align:right}
-.fleet{display:grid;grid-template-columns:44px 1fr;gap:12px}.stack-b{display:flex;flex-direction:column;border:1px solid var(--ink)}.key{display:grid;grid-template-columns:1fr auto 14px;gap:5px 8px;align-items:center}.key i{height:14px}
-.s-use{background:#2f8f6b}.s-lim{background:#e2a400}.s-gone{background:#b3261e}
-.lab{display:inline-block;padding:1px 6px;font-size:13px;border:1px solid #0006;color:#111;white-space:nowrap}
-.tag{font-size:13px;white-space:nowrap}.tag::before{content:"";display:inline-block;width:10px;height:10px;margin-right:5px;background:var(--c)}
-table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--line)}th{background:var(--tint)}tbody tr:hover{background:var(--tint)}th button{font:bold 14px Arial,sans-serif;background:none;border:0;color:var(--ink);padding:4px 0;cursor:pointer;text-decoration:underline dotted}
-.f{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.f select{height:44px;font:16px Arial,sans-serif;background:var(--panel);color:var(--ink);border:1px solid var(--mute);padding:0 8px;max-width:100%}
-.big{font:800 40px/1 Archivo,Arial Black,sans-serif;display:block}.body p{font-size:16px;line-height:1.55;max-width:68ch}
-.row{display:grid;grid-template-columns:minmax(90px,150px) 1fr 58px;gap:8px;align-items:center;margin:6px 0}.row div{background:var(--tint);height:18px}.row div i{display:block;height:100%;background:#0f6e8c}.row b{text-align:right}
-.syr{border:1px solid #0008;color:#111;font:13px Arial,sans-serif;margin:0 0 10px}.syr b{display:block;font:800 23px/1.1 Archivo,Arial Black,sans-serif;padding:10px;overflow-wrap:anywhere}.syr span{display:flex;justify-content:space-between;background:#fff;padding:5px 10px;border-top:1px solid #0008}
-dl{display:grid;grid-template-columns:96px 1fr;gap:5px 8px;margin:0}dt{color:var(--mute)}dd{margin:0}
-.pn{display:flex;justify-content:space-between;gap:12px;margin-top:12px}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:2px 0 2px 6.5em}.stack td::before{content:attr(data-l);float:left;width:6em;margin-left:-6.5em;color:var(--mute)}}
-footer{background:#0c1a19;color:#cfe0dc;border-radius:4px;padding:16px;text-align:center;margin-bottom:10px}footer a{color:#fff}
-</style>
-<main id="v" aria-live="polite"></main>
-<footer><a href="#drugs">Drugs</a> | <a href="#people">People</a> | <a href="#timeline">Timeline</a> | <a href="#access">Access</a> | <a href="#sources">Sources</a><br>Working name, first draft. History and reference only. It gives no doses and no medical advice.</footer>
+<div class="m"><button aria-expanded="false">People</button><div class="sub"><a href="#people">All profiles</a><a href="#person-apgar">Virginia Apgar</a><a href="#person-snow">John Snow</a><a href="#person-herb">Isabella Herb</a></div></div>
+<div class="m"><button aria-expanded="false">Reference</button><div class="sub"><a href="#timeline">Timeline</a><a href="#kit">Kit</a><a href="#mortality">Death rates</a><a href="#slang">Terms and slang</a></div></div>
+<a href="#access">Access</a>
+<a href="#sources">Sources</a>
+<input id="q" type="search" placeholder="Search" aria-label="Search the site" autocomplete="off">
+</nav>
+<main id="v"><p>This site needs JavaScript to draw its pages.</p></main>
+<footer><a href="#drugs">Drugs</a> | <a href="#people">People</a> | <a href="#kit">Kit</a> | <a href="#timeline">Timeline</a> | <a href="#access">Access</a> | <a href="#sources">Sources</a><br>History and reference only. It gives no doses and no medical advice.</footer>
 </div>
-<script>{
-const $=s=>document.querySelector(s);
-const S={
-wlm:['Wood Library-Museum, History of Anesthesia','https://www.woodlibrarymuseum.org/history-of-anesthesia/'],
-asa:['Australian Society of Anaesthetists, history timeline (PDF)','https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf'],
-rev:['Review of anesthetic agent history (PubMed 30969702)','https://pubmed.ncbi.nlm.nih.gov/30969702/'],
-thio:['Springer, barbiturates in anesthesia','https://link.springer.com/10.1007/978-1-4614-8441-7_47'],
-fr:['Federal Register, Penthrane determination, 2005','https://regulations.justia.com/regulations/fedreg/2005/09/06/05-17559.html'],
-wd:['Wikipedia, withdrawn drugs','https://en.wikipedia.org/wiki/Withdrawn_drug'],
-ket:['Li and Vlisides, Ketamine: 50 Years of Modulating the Mind','https://pmc.ncbi.nlm.nih.gov/articles/PMC5126726/'],
-las:['Lasker Foundation, John B. Glen','https://laskerfoundation.org/?p=2090'],
-jci:['JCI, 2018 Lasker award to John Baird Glen','https://pmc.ncbi.nlm.nih.gov/articles/PMC6159986'],
-prop:['Wikipedia, Propofol','https://en.wikipedia.org/wiki/Propofol'],
-des:['The World, EU restricts desflurane','https://theworld.org/stories/2026/03/25/eu-bans-an-anesthetic-with-a-large-impact-on-the-climate'],
-desg:['Irish College of Anaesthesiologists, desflurane guidance','https://www.anaesthesia.ie/sustainability/desflurance-guidance/'],
-rap:['Pharmaceutical Online, Raplon withdrawal','https://www.pharmaceuticalonline.com/doc/injectable-anesthesia-drug-being-withdrawn-fr-0001'],
-smith:['Smith and colleagues, Anesthesiology, January 1947','https://doi.org/10.1097/00000542-194701000-00001'],
-cur:['Curious Clinicians, episode 46','https://curiousclinicians.com/?p=1846'],
-apg:['National Library of Medicine, Virginia Apgar','https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html'],
-apc:['Columbia, Virginia Apgar','https://www.cuimc.columbia.edu/news/virginia-apgars-legacy-continues-50-years-after-her-death'],
-ibs:['Smithsonian, the Copenhagen polio outbreak','https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/'],
-cph:['West, The physiological challenges of the 1952 Copenhagen epidemic','https://pmc.ncbi.nlm.nih.gov/articles/PMC1351016'],
-bt:['AHRQ, Beecher and Todd, 1954','https://psnet.ahrq.gov/issue/study-deaths-associated-anesthesia-and-surgery-based-study-599-548-anesthesias-ten'],
-li:['Li and colleagues, Anesthesiology, 2009','https://pubmed.ncbi.nlm.nih.gov/19322941/'],
-sr:['Mortality in Anesthesia: A Systematic Review, 2009','https://pmc.ncbi.nlm.nih.gov/articles/PMC2763076'],
-ja:['JAMA, 1989, volume 262, page 773','https://jamanetwork.com/journals/jama/fullarticle/vol/262/pg/773'],
-law:['Law and colleagues, Global Anesthesia Workforce Survey, 2024','https://journals.lww.com/anesthesia-analgesia/fulltext/2024/07000/the_global_anesthesia_workforce_survey__updates.3.aspx'],
-wf:['WFSA Global Anesthesia Workforce Survey, 2017','https://pubmed.ncbi.nlm.nih.gov/28753173/'],
-npr:['NPR, country figures from the 2017 survey','https://www.npr.org/sections/goatsandsoda/2017/08/10/530885138/imagine-facing-surgery-without-an-anesthesiologist-on-hand']};
-const C={vol:['Inhaled agent','#cfe3ea'],ind:['Induction agent','#ffe600'],rel:['Muscle relaxant','#ff5a4d'],rev:['Relaxant reversal','repeating-linear-gradient(135deg,#ff5a4d 0 9px,#fff 9px 18px)'],opi:['Opioid','#7fc4ea'],ben:['Benzodiazepine','#ff9a3c'],loc:['Local anesthetic','#c3c7c9'],old:['Before the labels','#e4d3b2']};
-const T={use:['In use','#2f8f6b','s-use'],lim:['Restricted or regional','#e2a400','s-lim'],gone:['Gone','#b3261e','s-gone']};
-// id, name, class, first year, who, status, one-liner, body, sources, unsourced claims to check
-const D=[
-['tsusensan','Tsusensan','old',1804,'Hanaoka Seishu','gone','A drinkable general anesthetic, 42 years before Boston.','[[person-hanaoka|Hanaoka Seishu]] mixed it from plants and had patients swallow it. Datura did much of the work. Getting the recipe right took him years, and Japan was closed to most of the world, so the West missed it.','wlm','plant ingredients'],
-['morphine','Morphine','opi',1805,'Friedrich Sertürner','use','The first drug anyone pulled out of a plant and named.','Sertürner isolated it from opium. The Australian society says 1804. The Wood Library-Museum says 1805. Pick a side. By 1817 it was on sale as a painkiller and as a cure for opium addiction, which went as you would expect.','wlm asa',''],
-['ether','Diethyl ether','vol',1842,'Crawford Long','gone','The one that started it, and started the fight over credit.','Valerius Cordus made it in 1540. Three centuries passed before anyone used it for surgery. [[person-long|Crawford Long]] did on March 30, 1842, and told almost nobody until 1849. [[person-morton|William Morton]] did it in public in 1846 and got the statue. Ether burns, smells and wakes patients slowly. It is also forgiving, which is why it lasted a century.','wlm asa','reasons for its decline'],
-['nitrous','Nitrous oxide','vol',1844,'Horace Wells','use','A party gas with a 180-year career.','Joseph Priestley found it. Humphry Davy suggested in 1800 that it might dull surgical pain, and surgeons ignored him. [[person-wells|Horace Wells]] had his own tooth pulled under it on December 11, 1844. It is too weak to do the job alone, and it is still in the room. It is also half of the [[slang|second gas effect]].','wlm asa','potency note'],
-['chloroform','Chloroform','vol',1847,'James Young Simpson','gone','Royal approval, and a body count.','[[person-simpson|Simpson]] tested it on himself and his dinner guests on November 4, 1847. It smelled better than ether and did not burn. It also stopped hearts. Hannah Greener died under it on January 28, 1848, less than three months later. [[person-snow|John Snow]] gave it to Queen Victoria anyway, twice, and she was a fan.','wlm asa','cardiac mechanism'],
-['cocaine','Cocaine','loc',1884,'Karl Koller','lim','The first local anesthetic.','[[person-koller|Karl Koller]] put it in eyes in 1884 and made eye surgery bearable. William Halsted used it for the first mandibular nerve block the same year. August Bier used it for the first spinal in 1898. It hangs on in nose and throat work, because it numbs and shrinks blood vessels at once.','wlm','current ENT use'],
-['procaine','Procaine','loc',1905,'Alfred Einhorn','lim','Novocain. Your dentist has not used it in decades.','Einhorn developed it as a cocaine without the cocaine problem. The brand name outlived the drug. People still ask for Novocain and get [[drug-lidocaine|lidocaine]] or one of its cousins.','wlm','current dental practice'],
-['cyclopropane','Cyclopropane','vol',1930,'Ralph Waters','gone','Fast, smooth, and explosive.','Henderson and Lucas found its anesthetic effect in Toronto in 1929. [[person-waters|Ralph Waters]] gave it to the first patient in October 1930 and published in 1934. It worked beautifully. It also exploded, so operating rooms filled up with grounded floors and conductive shoes. [[drug-halothane|Halothane]] ended the argument.','asa wlm','floors and shoes'],
-['thiopental','Thiopental','ind',1934,'Ralph Waters, John Lundy','lim','Ran induction for half a century.','Volwiler and Tabern made it at Abbott. [[person-waters|Waters]] gave it first, on March 8, 1934. Lundy at Mayo ran the proper trial and got most of the fame. [[drug-propofol|Propofol]] took its job. US production stopped in 2011, after its use in executions made it a problem to manufacture.','asa thio','2011 US exit'],
-['curare','Tubocurarine','rel',1942,'Harold Griffith, Enid Johnson','gone','Arrow poison, promoted.','Harold King isolated it in 1935. [[person-griffith|Griffith and Johnson]] used curare in Montreal on January 23, 1942, and surgeons finally got loose muscles without dangerously deep anesthesia. Some people then wondered whether it also put patients to sleep. [[person-smith|Scott Smith]] volunteered to find out.','asa wlm',''],
-['lidocaine','Lidocaine','loc',1944,'Torsten Gordh','use','Synthesized by Löfgren, tested on volunteers, used on everyone since.','Löfgren and Lundqvist made it in Stockholm in 1943. The Wood Library-Museum has Gordh introducing it in 1944. The Australian society says 1948. The gap probably comes down to whether you count the first patient or the first sale.','wlm asa','explanation of the date gap'],
-['sux','Succinylcholine','rel',1951,'Several groups at once','use','Everyone complains about it. Everyone keeps it in the drawer.','It paralyzes in under a minute and wears off in several. The price is a list of side effects long enough to be its own exam question, with malignant hyperthermia at the top. An enzyme in the blood breaks it down. A few people are born without a working copy, and stay paralyzed for hours.','','date, onset, side effects'],
-['halothane','Halothane','vol',1956,'Michael Johnstone','lim','It did not burn. That was enough.','Charles Suckling made it at ICI in 1951, designing for a gas that would not explode. Johnstone introduced it in 1956 and [[drug-ether|ether]] and [[drug-cyclopropane|cyclopropane]] were finished in rich countries. Then came rare, severe liver failure. It left US practice and stayed on in places where it is the drug they can afford.','wlm asa rev','current regional use'],
-['methoxyflurane','Methoxyflurane','vol',1960,'Joseph Artusio, Alan van Poznak','lim','Off the US market, on Australian ambulances.','It breaks down into fluoride that injures kidneys. The FDA ruled in 2005 that it had left the US market for safety or effectiveness reasons. In small inhaled doses it kills pain well, so Australian ambulances carry it as a green whistle.','wlm rev fr','the green whistle'],
-['fentanyl','Fentanyl','opi',1960,'Paul Janssen','use','The operating room workhorse with the worst press in medicine.','Janssen made it in 1960. It is strong, quick and easy on the heart, so it made modern cardiac anesthesia possible. The version in the news is illicit and unmeasured. The version in the drawer is counted, signed for and locked up.','','all of it'],
-['bupivacaine','Bupivacaine','loc',1963,'Bo af Ekenstam','use','Long labors, long blocks.','It lasts for hours, which made it the epidural drug. In a vein it can stop the heart, and for decades nobody had a good answer. The answer turned out to be intravenous fat, the same emulsion that carries [[drug-propofol|propofol]].','','all of it'],
-['ketamine','Ketamine','ind',1964,'Edward Domino, Guenter Corssen','use','You are awake. You have also left.','Calvin Stevens made it at Parke-Davis in 1962 as a gentler cousin of PCP. The first human dose came on August 3, 1964. Domino needed a word for the state it caused, and his wife supplied it: dissociative. It spares breathing and blood pressure, so it earns its keep in wars, ambulances and hospitals with no ventilator.','ket wlm','field use'],
-['enflurane','Enflurane','vol',1966,'Robert Virtue','gone','The bridge between halothane and everything after.','Trials began in 1966 and it reached practice in 1972. It was easier on the liver and heart than [[drug-halothane|halothane]]. At high doses it could trigger seizure activity. [[drug-isoflurane|Isoflurane]], its own isomer, replaced it.','wlm rev','seizure activity'],
-['althesin','Althesin','ind',1972,'Glaxo','gone','A good drug in a bad solvent.','It would not dissolve in water, so it shipped in castor oil. The oil is the main suspect in the anaphylaxis that got it withdrawn in 1984. [[drug-propofol|Propofol]] nearly met the same end and was saved by changing the recipe.','wd las','maker and launch year'],
-['etomidate','Etomidate','ind',1972,'Janssen','use','The one you reach for when the heart is failing.','It barely touches blood pressure. It also switches off the adrenal glands for hours, a fact learned the hard way when intensive care units ran it as an infusion. Now it gets one dose and a debate.','','all of it'],
-['isoflurane','Isoflurane','vol',1972,'Ross Terrell','use','Purple cap, bad smell, no drama.','The Wood Library-Museum puts its clinical introduction at 1972. US approval came in 1979, after a cancer scare that turned out to be wrong. It is cheap, stable and still around.','wlm','approval date, cancer scare, chemist'],
-['midazolam','Midazolam','ben',1976,'Hoffmann-La Roche','use','You were awake for that. You just do not remember.','The first benzodiazepine that dissolved in water, so it stopped burning on the way in. Its gift is amnesia. Patients chat through a procedure and swear later that they slept.','','all of it'],
-['propofol','Propofol','ind',1986,'John (Iain) Glen','use','The white one.','[[person-glen|Iain Glen]], a vet at ICI, showed it worked in animals in 1973. The first formula used castor oil, like [[drug-althesin|Althesin]], and had to be scrapped. His team rebuilt it as an emulsion of soybean oil and egg lecithin, which is why it looks like milk. Britain got it in 1986 and the US in 1989.','las jci prop',''],
-['desflurane','Desflurane','vol',1992,'Ross Terrell','lim','Quick on, quick off, terrible for the sky.','Patients wake from it fast. It needs a heated vaporizer and warms the planet thousands of times more than the same weight of carbon dioxide. Since January 1, 2026, the EU allows it only when medically necessary.','wlm des desg','chemist, vaporizer'],
-['sevoflurane','Sevoflurane','vol',1994,'Bernard Regan','use','The one that does not make children fight the mask.','It smells mild, so a child can breathe it to sleep. That made it the default for kids and then for most adults. Japan had it several years before the 1994 date the Wood Library-Museum gives.','wlm','chemist, Japan date, market share'],
-['rocuronium','Rocuronium','rel',1994,'Organon','use','Succinylcholine speed without the list.','At a big enough dose it works almost as fast as [[drug-sux|succinylcholine]]. The catch was that it stayed for an hour. [[drug-sugammadex|Sugammadex]] removed the catch.','','all of it'],
-['rapacuronium','Rapacuronium','rel',1999,'Organon','gone','Approved, sold, pulled. Under two years.','It was meant to retire [[drug-sux|succinylcholine]]. The FDA approved it in 1999. Reports of severe bronchospasm followed, with five deaths, and the maker pulled it on March 27, 2001.','rap wd',''],
-['sugammadex','Sugammadex','rev',2008,'Anton Bom','use','It swallows the relaxant whole.','A ring of sugars wraps around a [[drug-rocuronium|rocuronium]] molecule and takes it out of play. Europe approved it in 2008. The FDA worried about allergic reactions and held out until 2015.','','all of it'],
-['remimazolam','Remimazolam','ben',2020,'Paion','use','Midazolam with an exit plan.','Enzymes in the tissues chew it up in minutes, and an antidote already exists. Whether that is worth the price is what people are arguing about now.','','all of it']
-].map(a=>({id:a[0],n:a[1],c:a[2],y:a[3],w:a[4],s:a[5],one:a[6],b:a[7],src:a[8],chk:a[9]}));
-const P=[
-['hanaoka','Hanaoka Seishu','1760 to 1835','Japan','Operated under general anesthesia in 1804.','He spent about twenty years on a drinkable anesthetic, [[drug-tsusensan|tsusensan]], and in 1804 used it to remove a breast tumor. Boston held its famous demonstration 42 years later. Japan was closed, so news of his work barely left.','wlm','years of development, tumor surgery'],
-['long','Crawford Long','1815 to 1878','United States','Did it first. Forgot to mention it.','On March 30, 1842, in Jefferson, Georgia, he gave [[drug-ether|ether]] to James Venable and cut a growth off his neck. He published in 1849, three years after [[person-morton|Morton]] had become famous. Lesson: write it up.','wlm asa',''],
-['wells','Horace Wells','1815 to 1848','United States','Right idea, wrong audience.','A Hartford dentist who saw a [[drug-nitrous|nitrous oxide]] show on December 10, 1844, and had his own tooth pulled under the gas the next day. In 1845 he demonstrated it in Boston. It went badly and the crowd called it humbug. His former partner [[person-morton|Morton]] was paying attention.','wlm asa','partnership'],
-['morton','William T. G. Morton','1819 to 1868','United States','October 16, 1846.','A dentist who gave [[drug-ether|ether]] to Edward Gilbert Abbott at Massachusetts General Hospital in front of people who mattered. That date is still World Anaesthesia Day. He then tried to patent the thing by hiding what was in it, and spent the rest of his life arguing over credit.','wlm asa','the patent fight'],
-['simpson','James Young Simpson','1811 to 1870','Scotland','Drugged his own dinner party.','On November 4, 1847, the Edinburgh obstetrician tried [[drug-chloroform|chloroform]] on himself and his guests. Within days he was using it on patients. He fought critics who thought pain in childbirth should be left alone.','asa wlm','critics'],
-['snow','John Snow','1813 to 1858','England','The cholera man had a day job.','Epidemiologists claim him for the pump. He earned his living giving anesthetics. He built an ether inhaler in 1847 with a water bath to control the vapor, and gave [[drug-chloroform|chloroform]] to Queen Victoria for two births, in 1853 and 1857.','wlm asa',''],
-['koller','Karl Koller','1857 to 1944','Austria, then United States','Beat Freud to it.','In 1884 he showed that [[drug-cocaine|cocaine]] numbs the eye. His friend Sigmund Freud had been studying the same drug and missed the point. Local anesthesia starts here.','wlm','Freud'],
-['guedel','Arthur Guedel','1883 to 1956','United States','Read the depth of sleep in the eyes.','He published his eye signs of [[drug-ether|ether]] anesthesia in 1920, so that people with little training could judge depth by looking. The curved plastic airway in every crash cart carries his name.','wlm','training motive'],
-['waters','Ralph Waters','1883 to 1979','United States','Turned a chore into a department.','He arrived at Wisconsin in 1927 and built the first academic anesthesiology department. He brought in [[drug-cyclopropane|cyclopropane]], gave the first [[drug-thiopental|thiopental]] in 1934, and trained the people who went on to run everyone else’s departments.','asa wlm','trainees'],
-['griffith','Harold Griffith and Enid Johnson','Griffith, 1894 to 1985','Canada','Put arrow poison to work.','On January 23, 1942, in Montreal, they used [[drug-curare|curare]] during surgery. It let patients relax without being pushed dangerously deep. He became the first president of the Canadian society in 1943. She usually gets left out of the sentence.','asa wlm',''],
-['apgar','Virginia Apgar','1909 to 1974','United States','The score is an anesthesiologist’s work.','In 1949 she became the first woman named full professor at Columbia’s medical school. She presented her newborn score in 1952 and published it in 1953: heart rate, breathing, tone, reflexes and color, zero to two each. It gave delivery rooms a reason to look at the baby.','apg apc asa',''],
-['smith','Scott Smith','Dates wanted','United States','Had himself paralyzed, awake, to settle a bet with biology.','Some doctors thought [[drug-curare|curare]] might also dull the mind. On January 10, 1946, colleagues gave him enough to stop every muscle, including the ones he breathed with. They ventilated him. He stayed fully conscious, remembered all of it, and dictated his notes when he could talk again. The paper came out in January 1947.','smith cur',''],
-['ibsen','Bjørn Ibsen','1915 to 2007','Denmark','Two hundred students and a rubber bag.','Copenhagen, August 27, 1952. Vivi Ebert, 12, was dying of polio. He ventilated her by hand through a tube in her windpipe and she lived. About 200 medical students then squeezed bags in shifts for the rest. Intensive care grew out of that ward.','ibs cph asa',''],
-['eger','Edmond Eger II','1930 to 2017','United States','Gave the gases a common ruler.','In 1963 he described MAC, the minimum alveolar concentration: how much gas keeps half of patients from moving when cut. Before that, comparing two agents was mostly opinion. Every [[drugs|inhaled agent]] since gets a MAC.','wlm','definition wording'],
-['glen','John (Iain) Glen','Born 1940','Scotland','A vet found propofol.','He joined ICI in 1972 and went back through compounds the company had shelved. One was [[drug-propofol|propofol]]. He had to argue for it, reformulate it and argue again. He won a Lasker in 2018.','las jci','']
-].map(a=>({id:a[0],n:a[1],d:a[2],k:a[3],one:a[4],b:a[5],src:a[6],chk:a[7]}));
-// year, month, day (0 = unknown), kind, text, sources
-const E=[
-[1540,0,0,'Drug','Valerius Cordus synthesizes [[drug-ether|diethyl ether]].','wlm'],
-[1800,7,0,'Idea','Humphry Davy suggests [[drug-nitrous|nitrous oxide]] could relieve surgical pain. Nobody follows up.','wlm'],
-[1804,0,0,'Drug','[[person-hanaoka|Hanaoka Seishu]] formulates [[drug-tsusensan|tsusensan]].','wlm'],
-[1842,3,30,'First','[[person-long|Crawford Long]] etherizes James Venable in Jefferson, Georgia.','wlm asa'],
-[1844,12,11,'First','[[person-wells|Horace Wells]] has a tooth pulled under [[drug-nitrous|nitrous oxide]].','asa'],
-[1845,0,0,'Failure','Wells demonstrates it in Boston. The verdict is humbug.','wlm'],
-[1846,10,16,'First','[[person-morton|William Morton]] demonstrates [[drug-ether|ether]] at Massachusetts General Hospital.','wlm asa'],
-[1846,12,19,'First','James Robinson gives the first ether anesthetic in England, for a tooth.','asa wlm'],
-[1846,12,21,'First','William Scott in Scotland and Robert Liston in London amputate limbs under ether, two months after Boston.','wlm'],
-[1847,7,10,'Death','First reported ether death: Alexis Montigny, in Auxerre, France.','asa'],
-[1847,11,4,'Drug','[[person-simpson|James Young Simpson]] and his dinner guests try [[drug-chloroform|chloroform]].','asa'],
-[1848,1,28,'Death','Hannah Greener dies under [[drug-chloroform|chloroform]].','asa'],
-[1853,0,0,'First','[[person-snow|John Snow]] gives chloroform to Queen Victoria.','wlm asa'],
-[1884,0,0,'Drug','[[person-koller|Karl Koller]] introduces [[drug-cocaine|cocaine]] for eye surgery.','wlm'],
-[1894,0,0,'Safety','Codman and Cushing develop the first anesthesia record.','wlm'],
-[1898,0,0,'First','August Bier performs the first spinal, with [[drug-cocaine|cocaine]].','wlm'],
-[1902,0,0,'Idea','Mathias Seifert coins the words anesthesiology and anesthesiologist.','wlm'],
-[1920,0,0,'Safety','[[person-guedel|Arthur Guedel]] publishes his eye signs of ether.','wlm'],
-[1927,0,0,'Idea','[[person-waters|Ralph Waters]] arrives at Wisconsin.','wlm asa'],
-[1930,10,0,'Drug','First patient receives [[drug-cyclopropane|cyclopropane]].','asa'],
-[1934,3,8,'Drug','[[person-waters|Waters]] gives the first [[drug-thiopental|thiopental]] induction.','asa'],
-[1940,7,0,'Idea','The journal Anesthesiology begins publication.','wlm'],
-[1942,1,23,'Drug','[[person-griffith|Griffith and Johnson]] use [[drug-curare|curare]] in Montreal.','asa'],
-[1946,1,10,'First','[[person-smith|Scott Smith]] is paralyzed awake, on purpose.','cur smith'],
-[1952,8,27,'First','[[person-ibsen|Bjørn Ibsen]] ventilates Vivi Ebert by hand in Copenhagen.','ibs'],
-[1953,0,0,'Safety','[[person-apgar|Virginia Apgar]] publishes the score.','wlm apg'],
-[1954,0,0,'Safety','Beecher and Todd count the dead: [[mortality|1 in 1,560]].','bt'],
-[1956,0,0,'Drug','Michael Johnstone introduces [[drug-halothane|halothane]].','wlm'],
-[1963,0,0,'Idea','[[person-eger|Edmond Eger]] describes MAC.','wlm'],
-[1964,8,3,'Drug','First human dose of [[drug-ketamine|ketamine]].','ket'],
-[1984,0,0,'Withdrawn','[[drug-althesin|Althesin]] leaves the market.','wd'],
-[1985,0,0,'Safety','The Anesthesia Patient Safety Foundation is founded.','wlm'],
-[1986,0,0,'Safety','The American society approves its first monitoring standard.','wlm'],
-[1986,0,0,'Drug','[[drug-propofol|Propofol]] is approved in Britain.','las jci'],
-[1992,0,0,'Drug','[[drug-desflurane|Desflurane]] arrives.','wlm'],
-[1994,0,0,'Drug','[[drug-sevoflurane|Sevoflurane]] arrives.','wlm'],
-[2001,3,27,'Withdrawn','[[drug-rapacuronium|Rapacuronium]] is pulled after five deaths.','rap'],
-[2026,1,1,'Withdrawn','The EU restricts [[drug-desflurane|desflurane]] to medical necessity.','des desg']];
-const G=[['Second gas effect','Give nitrous oxide with another inhaled agent. The lungs absorb the nitrous so fast that the other gas is left more concentrated and gets in quicker. The site is named after it.'],['MAC','Minimum alveolar concentration. The amount of gas that keeps half of patients still when the surgeon cuts. A low MAC means a strong drug. [[person-eger|Eger]] described it in 1963.'],['Milk of amnesia','[[drug-propofol|Propofol]]. It is white, and you will not recall the joke.'],['The blood-brain barrier','The drape between the surgeon and the anesthesiologist. Which side is which depends on who is telling it.'],['Gas passer','You. Said with affection, mostly.'],['Hours of boredom, moments of terror','The standard description of the job, borrowed from soldiers and pilots.'],['Bucking','The patient coughs against the breathing tube. The surgeon looks up. Everyone knows who to blame.'],['The redhead rule','The belief that redheads need more anesthetic. Studies disagree with each other. The belief is not bothered.'],['Emergence','Waking up. The takeoff and landing comparison is old because it is accurate.'],['Malignant hyperthermia','A rare inherited reaction to inhaled agents and [[drug-sux|succinylcholine]]. Muscle runs hot and does not stop. Dantrolene treats it, and every site should have some.']];
-const N=[['FTC moves to unwind US Anesthesia Partners deals in Texas','https://modernhealthcare.com/providers/mh-ftc-us-anesthesia-partners-texas-settlement','Modern Healthcare','Dec 22, 2026','A proposed final order would make the company drop some hospital contracts and clinician ties to settle the antitrust case.'],['Children’s hospitals cut anesthetic emissions by 43% to 91%','https://newsroom.uw.edu/news-releases/greener-anesthesia-without-compromising-patient-care','UW Medicine','Dec 7, 2026','Lower gas flows and less [[drug-nitrous|nitrous oxide]] did most of it.'],['Headphones in surgery linked to less nausea','https://www.anesthesiologynews.com/','Anesthesiology News','Dec 2026','A randomized trial in gynecologic surgery found a 32% lower risk with noise-canceling sets.'],['EU restricts desflurane','https://theworld.org/stories/2026/03/25/eu-bans-an-anesthetic-with-a-large-impact-on-the-climate','The World','Mar 25, 2026','In force since January. See the [[drug-desflurane|desflurane]] entry.']];
-const M='January February March April May June July August September October November December'.split(' ');
-const L=t=>t.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,'<a href="#$1">$2</a>');
-const box=(t,h,k='')=>`<section class="box ${k}"><h2>${t}</h2><div class="in">${h}</div></section>`;
-const page=(t,h)=>`<section class="box"><h1>${t}</h1><div class="in">${h}</div></section>`;
-const tag=s=>`<span class="tag" style="--c:${T[s][1]}">${T[s][0]}</span>`;
-const lab=c=>`<span class="lab" style="background:${C[c][1]}">${C[c][0]}</span>`;
-const cite=s=>s?s.split(' ').map(k=>`<li><a href="${S[k][1]}">${S[k][0]}</a></li>`).join(''):'';
-const srcBox=x=>box('Sources',(x.src?`<ul style="margin:0;padding-left:18px">${cite(x.src)}</ul>`:'<p>None yet.</p>')+(x.chk?`<p class="mute">Citation needed: ${x.chk}.</p>`:''));
-const now=new Date(),day=Math.floor(new Date(now.getFullYear(),now.getMonth(),now.getDate(),12)/864e5),pick=a=>a[day%a.length];
-const dt=e=>e[1]?`${M[e[1]-1]}${e[2]?' '+e[2]:''}, ${e[0]}`:e[0];
-const today=()=>{const f=E.filter(e=>e[2]),hit=f.filter(e=>e[1]===now.getMonth()+1&&e[2]===now.getDate());
- if(hit.length)return hit.map(e=>`<p><b>${e[0]}</b> ${L(e[4])}</p>`).join('');
- const ago=e=>{const y=now.getFullYear(),n=new Date(y,now.getMonth(),now.getDate());let d=new Date(y,e[1]-1,e[2]);if(d>n)d=new Date(y-1,e[1]-1,e[2]);return Math.round((n-d)/864e5)};
- const s=[...f].sort((a,b)=>ago(a)-ago(b)).slice(0,2);return `<p class="mute">Nothing logged for ${M[now.getMonth()]} ${now.getDate()}. Most recent:</p>`+s.map(e=>`<p><b>${dt(e)}</b><br>${L(e[4])}</p>`).join('')};
-const bars=(a,max,u='')=>a.map(([n,v,t])=>`<div class="row"><span>${n}</span><div><i style="width:${v/max*100}%"></i></div><b>${t||v}${u}</b></div>`).join('');
-const cnt=s=>D.filter(d=>d.s===s).length;
-const V={
-home(){const d=pick(D),p=pick(P),g=pick(G);return `<div class="cols"><div>
-${box('Anesthesia news',N.map(n=>`<p><a href="${n[1]}">${n[0]}</a><br>${L(n[4])} <span class="mute">${n[2]}, ${n[3]}</span></p>`).join(''),'news')}
-<div class="two">${box('Formulary status',`<div class="fleet"><div class="stack-b">${['gone','lim','use'].map(s=>`<i class="${T[s][2]}" style="flex:${cnt(s)}"></i>`).join('')}</div><div><div class="key">${['gone','lim','use'].map(s=>`<span>${T[s][0]}</span><b>${cnt(s)}</b><i class="${T[s][2]}"></i>`).join('')}</div><p class="mute">${D.length} drugs in the database, 1804 to 2020.</p></div></div><p class="more">See <a href="#graveyard">the graveyard</a></p>`)}
-${box('Today in anesthesia history',today()+'<p class="more"><a href="#timeline">Full timeline</a></p>')}</div>
-${box('Drug of the day',`<div class="syr" style="background:${C[d.c][1]}"><b>${d.n}</b><span><i style="font-style:normal">${C[d.c][0]}</i><i style="font-style:normal">${d.y}</i></span></div><p><b>${d.one}</b></p><p>${L(d.b)}</p><p class="more"><a href="#drug-${d.id}">Open the entry</a></p>`)}
-${box('Newest drugs',`<ul class="d">${[...D].sort((a,b)=>b.y-a.y).slice(0,6).map(x=>`<li><a href="#drug-${x.id}">${x.n}</a><span>${x.y}</span></li>`).join('')}</ul>`)}
-</div><div>
-${box('Hall of fame',`<p><a href="#person-${p.id}"><b>${p.n}</b></a> <span class="mute">${p.d}, ${p.k}</span></p><p>${L(p.b)}</p><p class="more">More <a href="#people">profiles</a></p>`)}
-${box('Who gets an anesthesiologist',`<p>Physician providers per 100,000 people</p>${bars([['United States',20.82],['Mexico',6.42],['World',6.6],['African region',.6],['Low income',.3]].sort((a,b)=>b[1]-a[1]),21)}<p class="mute">Countries from the 2017 survey, the rest from 2024.</p><p class="more"><a href="#access">Access page</a></p>`)}
-${box('Slang of the day',`<p><b>${g[0]}</b></p><p>${L(g[1])}</p><p class="more"><a href="#slang">More terms</a></p>`)}
-${box('Entries wanted',`<ul class="d">${[['Trichloroethylene','drug'],['Vecuronium','drug'],['Dexmedetomidine','drug'],['Isabella Herb','person'],['Robert Macintosh','person'],['Takuo Aoyagi and the pulse oximeter','person'],['The laryngeal mask','device']].map(x=>`<li><span>${x[0]}</span><span>${x[1]}</span></li>`).join('')}</ul>`)}
-</div></div>`},
-drugs(){return page('Drug database',`<div class="f"><select id="fs" aria-label="Status"><option value="">Any status</option>${Object.keys(T).map(k=>`<option value="${k}">${T[k][0]}</option>`).join('')}</select><select id="fc" aria-label="Class"><option value="">Any class</option>${Object.keys(C).map(k=>`<option value="${k}">${C[k][0]}</option>`).join('')}</select></div><table class="stack"><thead><tr>${[['n','Drug'],['y','First used'],['c','Class'],['w','Who'],['s','Status']].map(h=>`<th><button data-k="${h[0]}">${h[1]}</button></th>`).join('')}</tr></thead><tbody id="tb"></tbody></table><p class="mute">First used means first human use where a source gives it. Some entries use the approval or synthesis year, and the entry says so.</p>`)},
-graveyard(){return page('The graveyard',`<p>Drugs that left, or got sent somewhere else.</p><table class="stack"><thead><tr><th>Drug</th><th>First used</th><th>Status</th><th>Epitaph</th></tr></thead><tbody>${D.filter(d=>d.s!=='use').map(d=>`<tr><td data-l="Drug"><a href="#drug-${d.id}">${d.n}</a></td><td data-l="First used">${d.y}</td><td data-l="Status">${tag(d.s)}</td><td data-l="Epitaph">${d.one}</td></tr>`).join('')}</tbody></table>`)},
-labels(){return page('Label color code',`<div class="body"><p>US syringe labels follow a color standard, so a tired person can tell a relaxant from an opioid at a glance. The drug pages here use the same colors.</p></div><div class="two">${Object.keys(C).filter(k=>!['vol','old'].includes(k)).map(k=>`<div class="syr" style="background:${C[k][1]}"><b>${C[k][0]}</b><span>${D.filter(d=>d.c===k).map(d=>`<a style="color:#0b4a7a" href="#drug-${d.id}">${d.n}</a>`).join(', ')}</span></div>`).join('')}</div><p class="mute">Citation needed: the ASTM and ISO label standards. Inhaled agents come in vaporizers with their own colors and get a neutral label here.</p>`)},
-people(){return page('People',`<table class="stack"><thead><tr><th>Name</th><th>Dates</th><th>Country</th><th>Known for</th></tr></thead><tbody>${P.map(p=>`<tr><td data-l="Name"><a href="#person-${p.id}">${p.n}</a></td><td data-l="Dates">${p.d}</td><td data-l="Country">${p.k}</td><td data-l="Known for">${p.one}</td></tr>`).join('')}</tbody></table>`)},
-timeline(){return page('Timeline',`<div class="f"><select id="fe" aria-label="Kind"><option value="">Everything</option>${[...new Set(E.map(e=>e[3]))].map(k=>`<option>${k}</option>`).join('')}</select></div><table class="stack"><thead><tr><th>Date</th><th>Kind</th><th>What happened</th></tr></thead><tbody id="te"></tbody></table>`)},
-slang(){return page('Terms and slang',`<div class="body">${G.map(g=>`<p><b>${g[0]}</b><br>${L(g[1])}</p>`).join('')}</div><p class="mute">Written from general knowledge. Citation needed throughout.</p>`)},
-access(){return page('Access',`<div class="cols"><div class="body"><p><span class="big">5 billion</span>people could not get safe, affordable surgery and anesthesia when they needed it, by the 2015 Lancet Commission count.</p><p>Drugs are the easy half. Someone has to give them. The 2024 workforce survey counted 669,735 anesthesia providers worldwide, or 8.8 for every 100,000 people. Physicians make up 6.6 of that.</p><p>In low-income countries the physician figure is 0.3. Nurses and other non-physician providers carry the work at 1.7. In 66 countries every kind of provider added together still comes to fewer than 5 per 100,000.</p><p>The total is growing. Physician density still fell in low-income countries and in the African region between the two surveys. [[|]]</p></div><div>${box('Physicians per 100,000 people',bars([['Switzerland',54.22],['Russia',20.91],['United States',20.82],['South Africa',16.18],['Cuba',15.68],['Canada',12.42],['Mexico',6.42],['China',5.12],['Namibia',4.7]],54.22)+'<p class="mute">2017 survey, by way of NPR.</p>')}${box('2024 survey',bars([['World',6.6],['African region',.6],['Low income',.3]],6.6)+'<p class="mute">Physicians only. Different scale from the box above.</p>')}</div></div>`.replace(' [[|]]',''))+box('Sources',`<ul style="margin:0;padding-left:18px">${cite('law wf npr')}</ul>`)},
-mortality(){return page('Death rates',`<div class="body"><p><span class="big">1 in 1,560</span>That was the anesthesia death rate Beecher and Todd found across ten US hospitals from 1948 to 1952. They pointed out that it killed more Americans than polio did in 1952.</p></div>${bars([['1948 to 1952',641],['1970s and 80s, high end',500],['1970s and 80s, low end',100],['1990s and 2000s',100,'under 100'],['US, 1999 to 2005',8.2]],641)}<p>Deaths per million. The drop is real. Its size is arguable, because each study counted differently. The older studies divide by anesthetics given. The last one divides by surgical hospital discharges and uses death certificates, which miss cases.</p>`)+box('Sources',`<ul style="margin:0;padding-left:18px">${cite('bt ja sr li')}</ul>`)},
-sources(){const need=[...D,...P].filter(x=>x.chk);return page('Sources',`<p>Every entry lists where it came from, and names what still has no citation. ${need.length} of ${D.length+P.length} entries have something left to check.</p><ul style="columns:300px;padding-left:18px">${Object.keys(S).map(k=>`<li><a href="${S[k][1]}">${S[k][0]}</a></li>`).join('')}</ul>`)+box('Still to check',`<ul class="d">${need.map(x=>`<li><a href="#${x.w?'drug':'person'}-${x.id}">${x.n}</a><span>${x.chk}</span></li>`).join('')}</ul>`)}};
-const entry=(x,a,k)=>{const i=a.indexOf(x),pr=a[i-1],nx=a[i+1],me=k+'-'+x.id,re='[['+me+'|',back=[...D.filter(d=>d.b.includes(re)).map(d=>['drug-'+d.id,d.n]),...P.filter(p=>p.b.includes(re)).map(p=>['person-'+p.id,p.n])];
-return `<div class="cols"><div>${page(x.n,`<div class="body"><p><b>${x.one}</b></p><p>${L(x.b)}</p></div><div class="pn"><span>${pr?`<a href="#${k}-${pr.id}">Previous: ${pr.n}</a>`:''}</span><span style="text-align:right">${nx?`<a href="#${k}-${nx.id}">Next: ${nx.n}</a>`:''}</span></div>`)}${srcBox(x)}</div><div>${k==='drug'?`<div class="syr" style="background:${C[x.c][1]}"><b>${x.n}</b><span><i style="font-style:normal">Date</i><i style="font-style:normal">Initials</i></span></div>`:''}${box('Data',k==='drug'?`<dl><dt>Class</dt><dd>${lab(x.c)}</dd><dt>First used</dt><dd>${x.y}</dd><dt>Who</dt><dd>${x.w}</dd><dt>Status</dt><dd>${tag(x.s)}</dd></dl>`:`<dl><dt>Life</dt><dd>${x.d}</dd><dt>Country</dt><dd>${x.k}</dd></dl>`)}${back.length?box('What links here',`<ul class="d">${back.map(b=>`<li><a href="#${b[0]}">${b[1]}</a><span></span></li>`).join('')}</ul>`):''}${k==='drug'?box('Same class',`<ul class="d">${D.filter(d=>d.c===x.c&&d!==x).map(d=>`<li><a href="#drug-${d.id}">${d.n}</a><span>${d.y}</span></li>`).join('')||'<li>Nothing else yet.</li>'}</ul>`):''}</div></div>`};
-let sk='y',sd=1;
-const rows=()=>{const s=$('#fs').value,c=$('#fc').value,val=d=>sk==='c'?C[d.c][0]:sk==='s'?T[d.s][0]:d[sk];
-$('#tb').innerHTML=D.filter(d=>(!s||d.s===s)&&(!c||d.c===c)).sort((a,b)=>{const x=val(a),y=val(b);return (typeof x==='number'?x-y:x.localeCompare(y))*sd}).map(d=>`<tr><td data-l="Drug"><a href="#drug-${d.id}"><b>${d.n}</b></a></td><td data-l="First used">${d.y}</td><td data-l="Class">${lab(d.c)}</td><td data-l="Who">${d.w}</td><td data-l="Status">${tag(d.s)}</td></tr>`).join('')||'<tr><td colspan="5">Nothing matches both filters.</td></tr>'};
-const ev=()=>{const k=$('#fe').value;$('#te').innerHTML=E.filter(e=>!k||e[3]===k).map(e=>`<tr><td data-l="Date" style="white-space:nowrap"><b>${dt(e)}</b></td><td data-l="Kind">${e[3]}</td><td data-l="Event">${L(e[4])} <span class="mute">[${e[5].split(' ').map((s,i)=>`<a href="${S[s][1]}" aria-label="Source: ${S[s][0]}">${i+1}</a>`).join(', ')}]</span></td></tr>`).join('')};
-const show=()=>{const h=location.hash.slice(1)||'home',m=h.match(/^(drug|person)-(.+)$/),a=m&&(m[1]==='drug'?D:P),x=m&&a.find(z=>z.id===m[2]);
-$('#v').innerHTML=x?entry(x,a,m[1]):(Object.hasOwn(V,h)?V[h]:V.home)();
-if(h==='drugs'){rows();$('#fs').onchange=$('#fc').onchange=rows;document.querySelectorAll('th button').forEach(b=>b.onclick=()=>{sd=sk===b.dataset.k?-sd:1;sk=b.dataset.k;rows()})}
-if(h==='timeline'){ev();$('#fe').onchange=ev}};
-const plain=t=>t.replace(/\[\[[^|]*\|([^\]]+)\]\]/g,'$1');
-const find=()=>{const q=$('#q').value.trim().toLowerCase();if(q.length<2)return show();
-const all=[...D.map(d=>['drug-'+d.id,d.n,d.one,[d.n,d.w,d.y,C[d.c][0],plain(d.b)].join(' ')]),...P.map(p=>['person-'+p.id,p.n,p.one,p.n+' '+p.k+' '+plain(p.b)]),...G.map(g=>['slang',g[0],plain(g[1]),g[0]+' '+plain(g[1])]),...E.map(e=>['timeline',String(dt(e)),plain(e[4]),dt(e)+' '+plain(e[4])])].filter(r=>r[3].toLowerCase().includes(q)).sort((a,b)=>b[1].toLowerCase().includes(q)-a[1].toLowerCase().includes(q));
-$('#v').innerHTML=page('Search results','<p id="sc"></p>'+all.map(r=>`<p><a href="#${r[0]}"><b>${r[1]}</b></a><br>${r[2]}</p>`).join(''));$('#sc').textContent=all.length?`${all.length} for “${q}”`:`Nothing for “${q}”. Try a drug, a surname or a year.`};
-const shut=()=>document.querySelectorAll('.m.on').forEach(m=>{m.classList.remove('on');m.firstChild.setAttribute('aria-expanded','false')});
-document.querySelectorAll('.m button').forEach(b=>b.onclick=e=>{e.stopPropagation();const o=b.parentNode.classList.contains('on');shut();if(!o){b.parentNode.classList.add('on');b.setAttribute('aria-expanded','true')}});
-document.addEventListener('click',e=>{shut();const a=e.target.closest&&e.target.closest('a[href^="#"]');if(a){$('#q').value='';if(a.getAttribute('href')===(location.hash||'#home'))show()}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
-$('#q').oninput=find;addEventListener('hashchange',()=>{show();scrollTo(0,0)});
-$('#date').textContent=`${M[now.getMonth()]} ${now.getDate()}, ${now.getFullYear()}`;$('#tally').textContent=`${D.length} drugs | ${P.length} profiles | ${E.length} events`;
-show();
-}</script>
-</body></html>
+<script src="data/sources.js"></script>
+<script src="data/drugs.js"></script>
+<script src="data/people.js"></script>
+<script src="data/kit.js"></script>
+<script src="data/events.js"></script>
+<script src="data/terms.js"></script>
+<script src="data/news.js"></script>
+<script src="data/figures.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
