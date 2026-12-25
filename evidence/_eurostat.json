@@ -1,0 +1,211 @@
+{
+ "dataset": "hlth_rs_spec, med_spec SURG_ANE",
+ "address": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_spec/default/table",
+ "read": "2026-12-25",
+ "rows": {
+  "BEL": {
+   "country": "Belgium",
+   "year": "2015",
+   "number": 1931,
+   "per100k": 17.13
+  },
+  "BGR": {
+   "country": "Bulgaria",
+   "year": "2015",
+   "number": 1583,
+   "per100k": 22.05
+  },
+  "CZE": {
+   "country": "Czechia",
+   "year": "2013",
+   "number": 1989,
+   "per100k": 18.92
+  },
+  "DNK": {
+   "country": "Denmark",
+   "year": "2014",
+   "number": 1029,
+   "per100k": 18.23
+  },
+  "DEU": {
+   "country": "Germany",
+   "year": "2015",
+   "number": 21214,
+   "per100k": 25.97
+  },
+  "EST": {
+   "country": "Estonia",
+   "year": "2015",
+   "number": 257,
+   "per100k": 19.54
+  },
+  "IRL": {
+   "country": "Ireland",
+   "year": "2016",
+   "number": 748,
+   "per100k": 15.73
+  },
+  "GRC": {
+   "country": "Greece",
+   "year": "2015",
+   "number": 2227,
+   "per100k": 20.58
+  },
+  "ESP": {
+   "country": "Spain",
+   "year": "2015",
+   "number": 11093,
+   "per100k": 23.88
+  },
+  "FRA": {
+   "country": "France",
+   "year": "2016",
+   "number": 11805,
+   "per100k": 17.69
+  },
+  "HRV": {
+   "country": "Croatia",
+   "year": "2015",
+   "number": 877,
+   "per100k": 20.84
+  },
+  "ITA": {
+   "country": "Italy",
+   "year": "2016",
+   "number": 13046,
+   "per100k": 21.52
+  },
+  "CYP": {
+   "country": "Cyprus",
+   "year": "2015",
+   "number": 176,
+   "per100k": 20.76
+  },
+  "LVA": {
+   "country": "Latvia",
+   "year": "2015",
+   "number": 354,
+   "per100k": 17.9
+  },
+  "LTU": {
+   "country": "Lithuania",
+   "year": "2015",
+   "number": 891,
+   "per100k": 30.67
+  },
+  "LUX": {
+   "country": "Luxembourg",
+   "year": "2016",
+   "number": 95,
+   "per100k": 16.28
+  },
+  "HUN": {
+   "country": "Hungary",
+   "year": "2009",
+   "number": 1245,
+   "per100k": 12.42
+  },
+  "MLT": {
+   "country": "Malta",
+   "year": "2016",
+   "number": 102,
+   "per100k": 22.4
+  },
+  "NLD": {
+   "country": "Netherlands",
+   "year": "2015",
+   "number": 2053,
+   "per100k": 12.12
+  },
+  "AUT": {
+   "country": "Austria",
+   "year": "2015",
+   "number": 2691,
+   "per100k": 31.14
+  },
+  "POL": {
+   "country": "Poland",
+   "year": "2015",
+   "number": 5062,
+   "per100k": 13.33
+  },
+  "PRT": {
+   "country": "Portugal",
+   "year": "2015",
+   "number": 1827,
+   "per100k": 17.64
+  },
+  "ROU": {
+   "country": "Romania",
+   "year": "2015",
+   "number": 2021,
+   "per100k": 10.2
+  },
+  "SVN": {
+   "country": "Slovenia",
+   "year": "2015",
+   "number": 330,
+   "per100k": 15.99
+  },
+  "FIN": {
+   "country": "Finland",
+   "year": "2014",
+   "number": 813,
+   "per100k": 14.89
+  },
+  "SWE": {
+   "country": "Sweden",
+   "year": "2014",
+   "number": 1667,
+   "per100k": 17.19
+  },
+  "ISL": {
+   "country": "Iceland",
+   "year": "2015",
+   "number": 57,
+   "per100k": 17.23
+  },
+  "NOR": {
+   "country": "Norway",
+   "year": "2015",
+   "number": 860,
+   "per100k": 16.57
+  },
+  "CHE": {
+   "country": "Switzerland",
+   "year": "2016",
+   "number": 2048,
+   "per100k": 24.46
+  },
+  "GBR": {
+   "country": "United Kingdom",
+   "year": "2016",
+   "number": 15884,
+   "per100k": 24.21
+  },
+  "MNE": {
+   "country": "Montenegro",
+   "year": "2016",
+   "number": 83,
+   "per100k": 13.34
+  },
+  "MKD": {
+   "country": "North Macedonia",
+   "year": "2015",
+   "number": 225,
+   "per100k": 10.87
+  },
+  "SRB": {
+   "country": "Serbia",
+   "year": "2015",
+   "number": 966,
+   "per100k": 13.61
+  },
+  "TUR": {
+   "country": "T\u00fcrkiye",
+   "year": "2015",
+   "number": 6206,
+   "per100k": 7.93
+  }
+ }
+}

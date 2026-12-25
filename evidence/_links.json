@@ -316,11 +316,10 @@
   "status": 200,
   "ok": true
  },
- "astm": {
-  "url": "https://cdn.standards.iteh.ai/samples/51135/b16eb1d704db4385aae8bb8a10014081/ASTM-D4774-06.pdf",
+ "anzcaLabels": {
+  "url": "https://www.safetyandquality.gov.au/sites/default/files/migrated/Joint-statement-supporting-user-applied-labelling-standardisation-for-all-injectable-medicines-and-fluids-January-2017.pdf",
   "checked": "2026-12-25",
-  "status": 404,
-  "gone": true
+  "ok": true
  },
  "desg": {
   "url": "https://www.anaesthesia.ie/sustainability/desflurance-guidance/",
@@ -1920,6 +1919,827 @@
  },
  "pc86301664": {
   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/86301664",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "eurostatAne": {
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_spec/default/table",
+  "checked": "2026-12-25",
+  "status": 200,
+  "ok": true
+ },
+ "labSuf": {
+  "url": "https://www.drugs.com/pro/sufentanil.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labAlf": {
+  "url": "https://www.drugs.com/pro/alfentanil.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labMep": {
+  "url": "https://www.drugs.com/pro/meperidine-injection.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labMtd": {
+  "url": "https://www.drugs.com/pro/methadone-injection.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labHyd": {
+  "url": "https://www.drugs.com/pro/hydromorphone-injection.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labDil": {
+  "url": "https://www.drugs.com/pro/dilaudid-injection.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fentSeries": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137794",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kugler77": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/196518/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "nieSuf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12772/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "rosowSuf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6230606/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sebelSuf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6119930/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kayAlf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6109467/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kayVol": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6108728/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "leeuwen": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6784598/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "langeAlf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6797453/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mather": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736265",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mepDecline": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9680368",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "indro": {
+  "url": "https://indro-online.de/?p=2524",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "gourlay86": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3954126/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "murphyMtd": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28418966/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "khaMtd": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11233225",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sharmaMtd": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3560937",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "reisfield": {
+  "url": "https://wmpllc.org/ojs/index.php/jom/article/download/1063/1075/2154",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "felden": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21841049/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc41693": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/41693",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc51263": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/51263",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc4058": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4058",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc4095": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4095",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5284570": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284570",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labBrev": {
+  "url": "https://www.drugs.com/pro/brevital-sodium.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "stoelt57": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13425037/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "drumJack": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21323038/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "huopEct": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12214048",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ect26": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42299517/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "orguc": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016615",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "baldo23": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10264870",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mahom75": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/239456/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "avertin": {
+  "url": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "liTbe": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13482190",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labDrop": {
+  "url": "https://www.drugs.com/pro/droperidol.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bissNla": {
+  "url": "https://general-anaesthesia.com/neuroleptanaesthesia.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "jackDrop": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17519460/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "apsfDrop": {
+  "url": "https://www.apsf.org/article/fda-issues-box-warning-for-droperidol-arrythmia-concerns-cited/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "edDrop": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7390553",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "amisul": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10644345",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "alon92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1388337/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "banSer": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181823",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "banFifty": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2655089",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "cpzRev": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7772402",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labCpz": {
+  "url": "https://www.drugs.com/pro/chlorpromazine.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc9034": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9034",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc15004": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/15004",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6400": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6400",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3168": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3168",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc2726": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2726",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labOnd": {
+  "url": "https://www.drugs.com/pro/ondansetron-injection.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labZof": {
+  "url": "https://www.drugs.com/pro/zofran-injection.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sangerEm": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6131675",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "leeser91": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1827966/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mazurek": {
+  "url": "https://csahq.org/wp-content/uploads/2023/05/mazurek-dr-chauncey-leake-and-the-development-of-divinyl-oxide-from-bench-to-bedside-2007.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "gelfBell": {
+  "url": "https://ualberta.ca/anesthesiology-pain-medicine/research/gelfan-bell/who-were-gelfan-and-bell.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "oleary66": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/5948755/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ecThesis": {
+  "url": "https://era.ed.ac.uk/bitstreams/da03988c-8b48-47f9-b959-f8950fbc418b/download",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ec1903": {
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267806/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ec1902": {
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5046390/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "smgEc": {
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co75753/ethyl-chloride-spray-united-kingdom-1925-1940",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "rcpsgEc": {
+  "url": "https://heritage.rcpsg.ac.uk/items/show/756",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fiserova": {
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1475355/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ivle17": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409727",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "weinb98": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9579517/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "rosenb06": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16810015/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "litz06": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16867094/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "asra17": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29356773/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "lastCase": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12234403",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "roths10": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2958894",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labLip": {
+  "url": "https://www.drugs.com/pro/intralipid.html",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc4595": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4595",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6325": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6325",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc8024": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/8024",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6337": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6337",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc9844": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9844",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labEpi": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33fa2443-5c80-4967-98bb-f60d3144421c",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "takamine": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12717538/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mightyPen": {
+  "url": "https://www.sciencehistory.org/distillations/magazine/a-mighty-pen.",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "crileReview": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8768240",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5816": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5816",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labNorepi": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a780de58-8e50-4e61-ade8-0b6224708231",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaLevophed": {
+  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=007513",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "eulerFacts": {
+  "url": "https://www.nobelprize.org/prizes/medicine/1970/euler/facts/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "eulerLecture": {
+  "url": "https://nobelprize.org/uploads/2018/06/euler-lecture.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "levoLethal": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2721247/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "soap2": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20200382/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "nganKee15": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25635593/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc439260": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/439260",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labPhenyl": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71b8fb8a-e13a-246f-f7b4-aa912b9ccd54",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "patPhenyl": {
+  "url": "https://patents.google.com/patent/US1932347A/en",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kreulOrth": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14847229/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaPhenylSum": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/203826Orig1s000SumR.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaPhenylMed": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/203826Orig1s000MedR.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaPhenyl": {
+  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203826",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "csPressors": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11355940",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "neosynNz": {
+  "url": "https://www.Medsafe.govt.nz/profs/Datasheet/n/Neosynephrineinj.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6041": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6041",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labEphed": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecd9746-25c7-4bd4-9503-eb97e7db5aa5",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "chenBio": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10166149",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hkuEphed": {
+  "url": "https://mmea.hku.hk/?p=2775",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaEphedSum": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208289Orig1s000SumR.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc9294": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9294",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labVaso": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1147beb-743e-4c62-8927-91192447f8b8",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "vasoRev": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5453886",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "vasoPrice": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9353103",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "landry97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9054839/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc644077": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/644077",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labAtro": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbfdf718-befe-ad22-e053-6294a90a3715",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "aubert83": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6919783",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "holt62": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13961445/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "atroDelir": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13725180",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc174174": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/174174",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labGlyco": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "patGlyco": {
+  "url": "https://patents.google.com/patent/US2956062",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaRobinul": {
+  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=012827",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ramamurthy71": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4255894/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "ramamurthy72": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/5042867/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "howardGly": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28183573/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3494": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3494",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labScop": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b877a694-a1d0-4280-937a-a06820b12a88",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "vanHoosen": {
+  "url": "https://archive.org/stream/scopolaminemorph00vanh/scopolaminemorph00vanh_djvu.txt",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "twilight": {
+  "url": "https://embryo.asu.edu/pages/twilight-sleep",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "martin97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9253580/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3000322": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3000322",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labDiaz": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae52866a-0b9a-4baf-af1b-f9d5e00c0e56",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sternbachOral": {
+  "url": "https://digital.sciencehistory.org/works/v405sb56q",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "rscValium": {
+  "url": "https://edu.rsc.org/feature/librium-and-valium-anxious-times/2020182.article",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "stovner65": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4165431/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "graham78": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25030/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "selander81": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7347079/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaValium": {
+  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=016087",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3016": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3016",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labLoraz": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "patLoraz": {
+  "url": "https://patents.google.com/patent/US3296249A/en",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaLoraz": {
+  "url": "https://fda.gov/media/130820/download",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "heister75": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/238548/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3958": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3958",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labFlum": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8175c1eb-80af-48f1-813c-c8f0e736d894",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hunkeler93": {
+  "url": "https://chimia.ch/chimia/article/download/1993_141/1552/12207",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaRomazicon": {
+  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020073",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3373": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3373",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labPhys": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7d04b2c-fe34-480d-8f7c-7cbcf447a70b",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pal1900": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3896015/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "berg25": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40288328/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5983": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5983",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "labEnlon": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=312042cf-df60-4dc5-90dd-4e77ebd4a781",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaTensilon": {
+  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=007959",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fdaEnlon": {
+  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=088873",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "hunter52": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14935057/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "cronnelly82": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7125261/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "viennaEdro": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12888114",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3202": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3202",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "spcOxygen": {
+  "url": "https://docetp.mpa.se/LMF/Conoxia%20medicinal%20gas,%20cryogenic%20ENG%20SmPC_09001bee807a3a3c.pdf",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "stratling02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12469283/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "sternbachVaron": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15707822/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "reedy04": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15077858/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc977": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/977",
   "checked": "2026-12-25",
   "ok": true
  }

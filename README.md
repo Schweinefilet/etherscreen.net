@@ -20,6 +20,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
   - `tools/make-icons.py` makes the ground of the cards, `favicon.svg` and the phone icon from the full size render that `tools/make-drape.sh` leaves in its work folder
   - `tools/structure.mjs` fetches the structure of a drug from PubChem into `data/structures.js` and draws it, and `tools/ring-layout.py` lays sugammadex out as an open ring. `check.mjs` counts the atoms of each drawing against its formula
   - `tools/make-drape.sh` makes the header’s cloth: `tools/drape-sim.mjs` hangs a sheet from the bar, `tools/drape-render.py` lights it with Blender’s path tracer, and `tools/drape-pack.py` packs the picture and the pose. `js/drape.js` lays the same cloth over the picture as a live one that can be pulled. The picture stays for readers without scripts or WebGL 2, or with reduced motion
+  - `tools/review.mjs` draws random claims for a review and keeps the log in the folder reviews
   - `tools/browser.mjs` runs the browser checks
   - `tools/preview.mjs` packs every page into a phone preview for a viewer with no real addresses, and `tools/preview-check.mjs` tries it at 320, 390 and 400 pixels
 

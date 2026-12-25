@@ -1,0 +1,632 @@
+{
+ "scope": "m1",
+ "seed": 1846,
+ "drawn": "2026-12-25T18:08:38.126Z",
+ "rows": [
+  {
+   "row": 1,
+   "ref": "kit-lma",
+   "part": "body",
+   "text": "It could not be placed in [[case-bromiley|Elaine Bromiley]] in 2005.",
+   "reads": "It could not be placed in Elaine Bromiley in 2005.",
+   "sources": [
+    {
+     "key": "harmerFull",
+     "address": "https://mobilesim.wordpress.com/wp-content/uploads/2011/03/bromiley-case-harmer-report-06.pdf",
+     "quote": "He tried two sizes of laryngeal mask (sizes 3 and 4) but was unable to insert either."
+    }
+   ]
+  },
+  {
+   "row": 2,
+   "ref": "drug-cocaine",
+   "part": "spec.maker",
+   "text": "Genus Lifesciences (Goprelto)",
+   "reads": "Genus Lifesciences (Goprelto)",
+   "sources": [
+    {
+     "key": "gopLabel",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/209963s005lbl.pdf",
+     "quote": "Manufactured by and Distributed by: Genus Lifesciences Inc."
+    }
+   ]
+  },
+  {
+   "row": 3,
+   "ref": "drug-althesin",
+   "part": "body",
+   "text": "Glaxo withdrew it at the end of February.",
+   "reads": "Glaxo withdrew it at the end of February.",
+   "sources": [
+    {
+     "key": "hansard",
+     "address": "https://api.parliament.uk/historic-hansard/written_answers/1984/jun/12/althesin",
+     "quote": "At the end of February however the manufacturers, Glaxo Ltd., decided to withdraw the product voluntarily world-wide"
+    }
+   ]
+  },
+  {
+   "row": 4,
+   "ref": "case-ebert",
+   "part": "changed",
+   "text": "Ebert left the hospital in 1959.",
+   "reads": "Ebert left the hospital in 1959.",
+   "sources": [
+    {
+     "key": "ibs",
+     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
+     "quote": "she left Blegdam in 1959 after a seven-year convalescence."
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "ref": "drug-vecuronium",
+   "part": "one",
+   "text": "Vecuronium is pancuronium with one methyl group removed.",
+   "reads": "Vecuronium is pancuronium with one methyl group removed.",
+   "sources": [
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "vecuronium lacks the N-methyl group"
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "ref": "case-albright",
+   "part": "why",
+   "text": "In January 1984 Sol Shnider’s group in San Francisco reported dangerous heart rhythms in sheep after bupivacaine and none after [[drug-lidocaine|lidocaine]].",
+   "reads": "In January 1984 Sol Shnider’s group in San Francisco reported dangerous heart rhythms in sheep after bupivacaine and none after lidocaine.",
+   "sources": [
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "serious cardiac arrhythmia occurs after bupivacaine but not lidocaine"
+    },
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "the January 1984 issue of"
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "ref": "drug-morphine",
+   "part": "spec.aka",
+   "text": "Morphium",
+   "reads": "Morphium",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "It was initially named \"morphium\""
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "ref": "event-1954-beecher-and-todd",
+   "part": "text",
+   "text": "It was six times as high in patients given [[drug-curare|curare]].",
+   "reads": "It was six times as high in patients given curare.",
+   "sources": [
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "In 1954, Beecher and Todd[3] reported a sixfold increase in mortality in patients receiving dTc"
+    },
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "versus those who had not received a relaxant."
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "ref": "kit-oximeter",
+   "part": "body",
+   "text": "The American company Nellcor began to sell its N-100 in 1983.",
+   "reads": "The American company Nellcor began to sell its N-100 in 1983.",
+   "sources": [
+    {
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "The model N-100 was marketed by Nellcor in 1983 with an extensive advertising campaign."
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "ref": "news-childrens-hospitals-cut-anesthetic-emissions",
+   "part": "text",
+   "text": "They lowered the flow of gas and used less [[drug-nitrous|nitrous oxide]].",
+   "reads": "They lowered the flow of gas and used less nitrous oxide.",
+   "sources": [
+    {
+     "key": "uwGreen",
+     "address": "https://newsroom.uw.edu/news-releases/greener-anesthesia-without-compromising-patient-care",
+     "quote": "lowering the flow of fresh gases on anesthesia machines"
+    },
+    {
+     "key": "uwGreen",
+     "address": "https://newsroom.uw.edu/news-releases/greener-anesthesia-without-compromising-patient-care",
+     "quote": "The number of cases using nitrous oxide — commonly used for starting general anesthesia in children — declined by 62.4%"
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "ref": "drug-bupivacaine",
+   "part": "spec.family",
+   "text": "Amide local anesthetic",
+   "reads": "Amide local anesthetic",
+   "sources": [
+    {
+     "key": "labBup",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4373",
+     "quote": "MARCAINE contains bupivacaine, an amide local anesthetic"
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "ref": "person-griffith",
+   "part": "disagree",
+   "text": "The Canadian Anesthesiologists’ Society says that Griffith did.",
+   "reads": "The Canadian Anesthesiologists’ Society says that Griffith did.",
+   "sources": [
+    {
+     "key": "casGriffith",
+     "address": "https://www.cas.ca/en/about-cas/history/important-contributors/contributors/dr-harold-randall-griffith,-md,-cm,-oc",
+     "quote": "When he gave it to a young man undergoing an appendectomy on January 23, 1942"
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "ref": "case-melbourne",
+   "part": "why",
+   "text": "In most cases the fault lies in a channel that releases calcium inside muscle cells.",
+   "reads": "In most cases the fault lies in a channel that releases calcium inside muscle cells.",
+   "sources": [
+    {
+     "key": "mhReview",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4524368",
+     "quote": "In most cases, the syndrome is caused by a defect in the ryanodine receptor."
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "ref": "event-1974-aoyagi",
+   "part": "text",
+   "text": "[[person-aoyagi|Takuo Aoyagi]] publishes the principle of the [[kit-oximeter|pulse oximeter]].",
+   "reads": "Takuo Aoyagi publishes the principle of the pulse oximeter.",
+   "sources": [
+    {
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "Dr. Takuo Aoyagi invented pulse oximetry in 1974."
+    },
+    {
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "The improvement of ear-piece oximeter"
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "ref": "person-snow",
+   "part": "body",
+   "text": "He was apprenticed to a surgeon and apothecary in Newcastle.",
+   "reads": "He was apprenticed to a surgeon and apothecary in Newcastle.",
+   "sources": [
+    {
+     "key": "hektSnow",
+     "address": "https://hekint.org/2025/02/03/john-snow/",
+     "quote": "John was apprenticed to William Hardcastle, a surgeon apothecary in Newcastle upon Tyne"
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "ref": "drug-remimazolam",
+   "part": "dose",
+   "text": "To start sedation in most adults, 5 mg by vein over one minute.",
+   "reads": "To start sedation in most adults, 5 mg by vein over one minute.",
+   "sources": [
+    {
+     "key": "labBya",
+     "address": "https://www.drugs.com/pro/Byfavo.html",
+     "quote": "Administer 5 mg intravenously over a 1-minute time period."
+    }
+   ]
+  },
+  {
+   "row": 17,
+   "ref": "case-logsdail",
+   "part": "disagree",
+   "text": "ITV gives 60.",
+   "reads": "ITV gives 60.",
+   "sources": [
+    {
+     "key": "itvLogsdail",
+     "address": "https://www.itv.com/news/anglia/2022-08-18/new-advice-to-doctors-could-cut-deaths-from-common-surgery-going-wrong",
+     "quote": "60-year-old radiographer"
+    }
+   ]
+  },
+  {
+   "row": 18,
+   "ref": "drug-propofol",
+   "part": "body",
+   "text": "It barely dissolves in water, so the first version used a castor oil product, as [[drug-althesin|Althesin]] did.",
+   "reads": "It barely dissolves in water, so the first version used a castor oil product, as Althesin did.",
+   "sources": [
+    {
+     "key": "las",
+     "address": "https://laskerfoundation.org/?p=2090",
+     "quote": "Propofol was poorly soluble in water and consequently was combined in a castor oil-based formulation."
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "ref": "term-aqualumni",
+   "part": "text",
+   "text": "The name that [[person-waters|Ralph Waters’]] residents in Wisconsin gave themselves in 1937.",
+   "reads": "The name that Ralph Waters’ residents in Wisconsin gave themselves in 1937.",
+   "sources": [
+    {
+     "key": "nlmAqua",
+     "address": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584647X27-img",
+     "quote": "The anesthesiology residents who trained with Ralph Waters at the University of Wisconsin in 1937"
+    },
+    {
+     "key": "nlmAqua",
+     "address": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584647X27-img",
+     "quote": "dubbed themselves the \"Aqualumni\" and agreed to meet annually"
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "ref": "drug-trichloroethylene",
+   "part": "spec.replacedBy",
+   "text": "Nitrous oxide in childbirth",
+   "reads": "Nitrous oxide in childbirth",
+   "sources": [
+    {
+     "key": "smgTri",
+     "address": "https://collection.sciencemuseumgroup.org.uk/objects/co75740/bottle-of-trichloroethylene-england-1940-1960",
+     "quote": "The use of Trilene in obstetrics has declined since the development of portable inhalers delivering nitrous oxide"
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "ref": "person-pierce",
+   "part": "one",
+   "text": "Ellison Pierce founded the Anesthesia Patient Safety Foundation and was its first president.",
+   "reads": "Ellison Pierce founded the Anesthesia Patient Safety Foundation and was its first president.",
+   "sources": [
+    {
+     "key": "apsfPierce",
+     "address": "https://www.apsf.org/article/a-tribute-to-ellison-c-jeep-pierce-jr-md-the-beloved-founding-leader-of-the-apsf/",
+     "quote": "he created and was the first president of the organization that has been the beacon for patient safety"
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "ref": "drug-remifentanil",
+   "part": "body",
+   "text": "After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.",
+   "reads": "After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.",
+   "sources": [
+    {
+     "key": "remif",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417946",
+     "quote": "The context-sensitive half-time in healthy adults was determined to be 3.2 minutes"
+    }
+   ]
+  },
+  {
+   "row": 23,
+   "ref": "person-morton",
+   "part": "body",
+   "text": "In March 1844 he began to study medicine with the chemist Charles Jackson.",
+   "reads": "In March 1844 he began to study medicine with the chemist Charles Jackson.",
+   "sources": [
+    {
+     "key": "siMorton",
+     "address": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0118.pdf",
+     "quote": "In March 1844 William Morton began studying medicine with Dr. Charles T. Jackson"
+    }
+   ]
+  },
+  {
+   "row": 24,
+   "ref": "person-ibsen",
+   "part": "one",
+   "text": "Bjørn Ibsen treated polio patients in Copenhagen in 1952 with a tube in the windpipe and air pushed in by hand.",
+   "reads": "Bjørn Ibsen treated polio patients in Copenhagen in 1952 with a tube in the windpipe and air pushed in by hand.",
+   "sources": [
+    {
+     "key": "ibsen24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411485",
+     "quote": "he intended to treat respiratory failure with a tracheostomy and positive pressure ventilation with the help of an air-filled bag"
+    },
+    {
+     "key": "ibs",
+     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
+     "quote": "Ibsen improvised the first practical treatment for bulbar polio."
+    }
+   ]
+  },
+  {
+   "row": 25,
+   "ref": "drug-ether",
+   "part": "body",
+   "text": "Ether remained the standard general anesthetic into the 1960s.",
+   "reads": "Ether remained the standard general anesthetic into the 1960s.",
+   "sources": [
+    {
+     "key": "chirality",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11860141",
+     "quote": "it was not until the 1960s that the role of ether as the standard general anesthetic was superseded"
+    }
+   ]
+  },
+  {
+   "row": 26,
+   "ref": "drug-propofol",
+   "part": "body",
+   "text": "In 1979, with doubts about that version, a meeting at the company voted by five to four to go on.",
+   "reads": "In 1979, with doubts about that version, a meeting at the company voted by five to four to go on.",
+   "sources": [
+    {
+     "key": "glenEssay",
+     "address": "https://laskerfoundation.org/wp-content/uploads/2021/02/2018cellglenessay.pdf",
+     "quote": "because of concerns about Cremophor"
+    },
+    {
+     "key": "glenEssay",
+     "address": "https://laskerfoundation.org/wp-content/uploads/2021/02/2018cellglenessay.pdf",
+     "quote": "voted by five votes to four to continue development"
+    }
+   ]
+  },
+  {
+   "row": 27,
+   "ref": "drug-chloroform",
+   "part": "body",
+   "text": "Doctors disagreed about the deaths.",
+   "reads": "Doctors disagreed about the deaths.",
+   "sources": [
+    {
+     "key": "wawersik",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9487785/",
+     "quote": "reports of sudden deaths mounted. ... The opponents and supporters of chloroform were mainly at odds"
+    }
+   ]
+  },
+  {
+   "row": 28,
+   "ref": "person-bier",
+   "part": "body",
+   "text": "He injected [[drug-cocaine|cocaine]] into the back of a man of 34 who needed part of his leg removed, and the man felt no pain.",
+   "reads": "He injected cocaine into the back of a man of 34 who needed part of his leg removed, and the man felt no pain.",
+   "sources": [
+    {
+     "key": "lBier",
+     "address": "https://litfl.com/august-bier/",
+     "quote": "a 34 year old man with disseminated tuberculosis who required partial amputation of the leg"
+    },
+    {
+     "key": "lBier",
+     "address": "https://litfl.com/august-bier/",
+     "quote": "informed Bier that he had not felt any pain"
+    }
+   ]
+  },
+  {
+   "row": 29,
+   "ref": "case-pearl-harbor",
+   "part": "happened",
+   "text": "In January 1943 the surgeon F. J. Halford, who had been assigned to Tripler in the emergency, published a paper against thiopental in war surgery.",
+   "reads": "In January 1943 the surgeon F. J. Halford, who had been assigned to Tripler in the emergency, published a paper against thiopental in war surgery.",
+   "sources": [
+    {
+     "key": "bennetts",
+     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
+     "quote": "published in Anesthesiology in January 1943 by Dr F. J. Halford"
+    },
+    {
+     "key": "bennetts",
+     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
+     "quote": "a civilian surgeon assigned, under emergency conditions"
+    }
+   ]
+  },
+  {
+   "row": 30,
+   "ref": "case-ebert",
+   "part": "disagree",
+   "text": "A 2024 history of Ibsen says that deaths fell from 87% to about 40% almost overnight.",
+   "reads": "A 2024 history of Ibsen says that deaths fell from 87% to about 40% almost overnight.",
+   "sources": [
+    {
+     "key": "ibsen24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411485",
+     "quote": "mortality dropped dramatically from 87% to approximately 40% almost overnight"
+    }
+   ]
+  },
+  {
+   "row": 31,
+   "ref": "drug-halothane",
+   "part": "spec.firstPatient",
+   "text": "Earliest found: Michael Johnstone, reported in September 1956",
+   "reads": "Earliest found: Michael Johnstone, reported in September 1956",
+   "sources": [
+    {
+     "key": "johnstone56",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13364102/",
+     "quote": "1956 Sep"
+    },
+    {
+     "key": "johnstone56",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13364102/",
+     "quote": "The human cardiovascular response to fluothane anaesthesia"
+    }
+   ]
+  },
+  {
+   "row": 32,
+   "ref": "drug-chloroform",
+   "part": "spec.left",
+   "text": "Safer alternatives became available",
+   "reads": "Safer alternatives became available",
+   "sources": [
+    {
+     "key": "atsdrChloroform",
+     "address": "https://wwwn.cdc.gov/TSp/ToxFAQs/ToxFAQsDetails.aspx?faqid=52&toxid=16",
+     "quote": "it is no longer used during surgery due to availability of safer alternatives"
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "ref": "drug-pancuronium",
+   "part": "spec.form",
+   "text": "Given as the bromide salt. The positive ion is drawn.",
+   "reads": "Given as the bromide salt. The positive ion is drawn.",
+   "sources": [
+    {
+     "key": "labPan",
+     "address": "https://www.drugs.com/pro/pancuronium.html",
+     "quote": "Generic name: pancuronium bromide"
+    }
+   ]
+  },
+  {
+   "row": 34,
+   "ref": "drug-cyclopropane",
+   "part": "spec.firstPatient",
+   "text": "August 19, 1930, according to Gavrus",
+   "reads": "August 19, 1930, according to Gavrus",
+   "sources": [
+    {
+     "key": "gavrusCyclo",
+     "address": "https://erudit.org/fr/revue/scientia/2010/v33/n1/1000843ar.pdf",
+     "quote": "he anaesthetized his first patient on August 19, 1930"
+    }
+   ]
+  },
+  {
+   "row": 35,
+   "ref": "drug-ether",
+   "part": "body",
+   "text": "By then [[person-morton|William Morton]] had demonstrated ether at Massachusetts General Hospital.",
+   "reads": "By then William Morton had demonstrated ether at Massachusetts General Hospital.",
+   "sources": [
+    {
+     "key": "changEther",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608178",
+     "quote": "On October 16, 1846, Morton publicly administered inhaled ether to a patient at Massachusetts General Hospital"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "First successful public demonstration of anaesthesia with diethyl ether ... William Thomas Green Morton"
+    }
+   ]
+  },
+  {
+   "row": 36,
+   "ref": "drug-remimazolam",
+   "part": "spec.aka",
+   "text": "Byfavo, CNS 7056",
+   "reads": "Byfavo, CNS 7056",
+   "sources": [
+    {
+     "key": "dcBya",
+     "address": "https://www.drugs.com/newdrugs/fda-approves-byfavo-remimazolam-induction-maintenance-procedural-sedation-5288.html",
+     "quote": "the US Food and Drug Administration (FDA) has approved Byfavo"
+    },
+    {
+     "key": "remi",
+     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
+     "quote": "Alternative names for remimazolam include, GW502056, CNS 7056"
+    }
+   ]
+  },
+  {
+   "row": 37,
+   "ref": "drug-midazolam",
+   "part": "dose",
+   "text": "Before surgery, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
+   "reads": "Before surgery, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
+   "sources": [
+    {
+     "key": "labMid",
+     "address": "https://www.medsafe.govt.nz/PROFS/Datasheet/m/MidazolaminjPfizer.pdf",
+     "quote": "0.07 to 0.08 mg/kg intramuscular (approximately 5 mg intramuscular)"
+    }
+   ]
+  },
+  {
+   "row": 38,
+   "ref": "drug-morphine",
+   "part": "spec.maker",
+   "text": "Hospira (injection)",
+   "reads": "Hospira (injection)",
+   "sources": [
+    {
+     "key": "labMor",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/202515s037lbl.pdf",
+     "quote": "Distributed by Hospira, Inc., Lake Forest, IL 60045 USA"
+    }
+   ]
+  },
+  {
+   "row": 39,
+   "ref": "drug-sevoflurane",
+   "part": "one",
+   "text": "Sevoflurane is mild enough to the airway for children to breathe it to sleep.",
+   "reads": "Sevoflurane is mild enough to the airway for children to breathe it to sleep.",
+   "sources": [
+    {
+     "key": "labSev",
+     "address": "https://www.rxabbvie.com/pdf/ultanepi.pdf",
+     "quote": "Sevoflurane has a nonpungent odor and is suitable for mask induction in pediatric patients."
+    }
+   ]
+  },
+  {
+   "row": 40,
+   "ref": "drug-propofol",
+   "part": "body",
+   "text": "The final version is an emulsion of soybean oil, with purified fats from egg.",
+   "reads": "The final version is an emulsion of soybean oil, with purified fats from egg.",
+   "sources": [
+    {
+     "key": "labPro",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2022/019627s069lbl.pdf",
+     "quote": "100 mg of soybean oil (100 mg/mL)"
+    },
+    {
+     "key": "labPro",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2022/019627s069lbl.pdf",
+     "quote": "12 mg of purified egg phospholipids (12 mg/mL)"
+    }
+   ]
+  }
+ ]
+}

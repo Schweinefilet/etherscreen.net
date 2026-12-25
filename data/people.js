@@ -38,8 +38,8 @@ const PEOPLE = [
 {
   id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
   one: "John Snow gave anesthetics in London and showed that cholera spreads through water.",
-  body: "He was the son of a laborer in York. He was apprenticed to a surgeon and apothecary in Newcastle. In December 1846 he saw [[drug-ether|ether]] used in London, days after it first came to England. He made an inhaler of his own in August 1847. His book on ether came out in 1847. He described five stages of anesthesia.\n\nHe gave [[drug-chloroform|chloroform]] to Queen Victoria at the birth of Prince Leopold in 1853, and looked after her again when Princess Beatrice was born in 1857. In 1854 cholera killed about 600 people in Soho. Snow mapped the cases and found that nearly all the deaths were close to one water pump. He persuaded the local authorities to take the handle off the pump. He died of a stroke in June 1858, at 45.",
-  sources: ["hektSnow", "asa"]
+  body: "He was the son of a laborer in York. He was apprenticed to a surgeon and apothecary in Newcastle. In December 1846 he saw [[drug-ether|ether]] used in London, days after it first came to England. He made an inhaler of his own in August 1847. His book on ether came out in 1847. He described five stages of anesthesia.\n\nHe gave [[drug-chloroform|chloroform]] to Queen Victoria at the birth of Prince Leopold in 1853, and looked after her again when Princess Beatrice was born in 1857. In 1854 cholera killed about 600 people in Soho. Snow mapped the cases and found that nearly all the deaths were close to one water pump. He persuaded the local authorities to take the handle off the pump. He died of a stroke in June 1858, at 45. He also gave [[drug-ethyl-chloride|ethyl chloride]] in 1851.",
+  sources: ["hektSnow", "asa", "ec1903"]
 },
 {
   id: "magaw", name: "Alice Magaw", life: "1860 to 1928", born: 1860, died: 1928, country: "United States", base: "US",
@@ -63,15 +63,15 @@ const PEOPLE = [
 {
   id: "herb", name: "Isabella Herb", life: "1863 or 1864 to 1943", born: 1863, died: 1943, country: "United States", base: "US",
   one: "Isabella Herb was the first physician anesthetist at the Mayo Clinic.",
-  body: "She was born Isabella Coler in Wisconsin. In November 1899 she joined the Mayo Clinic, where the nurse [[person-magaw|Alice Magaw]] had been giving the anesthetics. She later moved to Presbyterian Hospital and Rush Medical College in Chicago, at the invitation of the head of surgery there. In 1917 she described a new design for the [[kit-screen|ether screen]]. She was president of the American Association of Anesthetists in 1922.\n\nOn March 11, 1923, she agreed to be the first to use a new gas, ethylene, on patients. Ethylene [[case-explosion|explodes]], so the machines, the tables and the staff were all grounded.",
+  body: "She was born Isabella Coler in Wisconsin. In November 1899 she joined the Mayo Clinic, where the nurse [[person-magaw|Alice Magaw]] had been giving the anesthetics. She later moved to Presbyterian Hospital and Rush Medical College in Chicago, at the invitation of the head of surgery there. In 1917 she described a new design for the [[kit-screen|ether screen]]. She was president of the American Association of Anesthetists in 1922.\n\nOn March 11, 1923, she agreed to be the first to use a new gas, [[drug-ethylene|ethylene]], on patients. Ethylene [[case-explosion|explodes]], so the machines, the tables and the staff were all grounded.",
   disagree: "Herb published her screen in 1917. A medical journal in Indianapolis had already written in 1907 that a number of hospitals used one.",
   sources: ["strickland", "mayoMagaw", "herb17", "monitor07"]
 },
 {
   id: "waters", name: "Ralph Waters", life: "1883 to 1979", born: 1883, died: 1979, country: "United States", base: "US",
   one: "Ralph Waters set up a separate department of anesthesiology at the University of Wisconsin in 1927.",
-  body: "His training program in Madison took three years. [[person-apgar|Virginia Apgar]] was one of his trainees. Torsten Gordh was another, and went on to run the first trials of [[drug-lidocaine|lidocaine]] in Stockholm. At least 27 of the department’s former trainees became heads of departments themselves.\n\nWaters gave [[drug-cyclopropane|cyclopropane]] to his first patient in August 1930. On March 8, 1934, he used [[drug-thiopental|thiopental]] to start an anesthetic. In 1947 he tried to bring back [[drug-chloroform|chloroform]] and failed.",
-  sources: ["mcgoldrick", "lakar", "gavrusCyclo", "asa", "wawersik"]
+  body: "His training program in Madison took three years. [[person-apgar|Virginia Apgar]] was one of his trainees. Torsten Gordh was another, and went on to run the first trials of [[drug-lidocaine|lidocaine]] in Stockholm. At least 27 of the department’s former trainees became heads of departments themselves.\n\nWaters gave [[drug-cyclopropane|cyclopropane]] to his first patient in August 1930. On March 8, 1934, he used [[drug-thiopental|thiopental]] to start an anesthetic. In 1947 he tried to bring back [[drug-chloroform|chloroform]] and failed. In 1931 he tried [[drug-divinyl-ether|divinyl ether]] on a few dogs, and the heart of one stopped.",
+  sources: ["mcgoldrick", "lakar", "gavrusCyclo", "asa", "wawersik", "mazurek"]
 },
 {
   id: "guedel", name: "Arthur Guedel", life: "1883 to 1956", born: 1883, died: 1956, country: "United States", base: "US",
@@ -82,7 +82,7 @@ const PEOPLE = [
 {
   id: "magill", name: "Ivan Magill", life: "1888 to 1986", born: 1888, died: 1986, country: "Northern Ireland, then England", base: "GB",
   one: "Ivan Magill developed breathing tubes for facial surgery after the First World War.",
-  body: "He was born in Larne, in County Antrim, and graduated in Belfast in 1913. In 1919 he joined a hospital for facial and jaw injuries at Sidcup, in Kent. The drugs they had were [[drug-chloroform|chloroform]], [[drug-ether|ether]], ethyl chloride and nitrous oxide. The surgeon Harold Gillies asked him to find a way to get the anesthetic gas out of the patient’s airway. Magill chose rubber tubes, because rubber did not injure the throat.\n\nHe designed forceps for guiding the tubes in 1920 and a laryngoscope in 1926. His breathing circuit was on every British anesthetic machine for more than 50 years. For chest surgery he came to prefer [[drug-cyclopropane|cyclopropane]], and called it a godsend. He was knighted in 1960. He gave his last anesthetic at 84.",
+  body: "He was born in Larne, in County Antrim, and graduated in Belfast in 1913. In 1919 he joined a hospital for facial and jaw injuries at Sidcup, in Kent. The drugs they had were [[drug-chloroform|chloroform]], [[drug-ether|ether]], [[drug-ethyl-chloride|ethyl chloride]] and nitrous oxide. The surgeon Harold Gillies asked him to find a way to get the anesthetic gas out of the patient’s airway. Magill chose rubber tubes, because rubber did not injure the throat.\n\nHe designed forceps for guiding the tubes in 1920 and a laryngoscope in 1926. His breathing circuit was on every British anesthetic machine for more than 50 years. For chest surgery he came to prefer [[drug-cyclopropane|cyclopropane]], and called it a godsend. He was knighted in 1960. He gave his last anesthetic at 84.",
   sources: ["mclachlan"]
 },
 {
@@ -121,7 +121,7 @@ const PEOPLE = [
 {
   id: "janssen", name: "Paul Janssen", life: "1926 to 2003", born: 1926, died: 2003, country: "Belgium", base: "BE",
   one: "Paul Janssen founded the company that made fentanyl and etomidate.",
-  body: "He qualified as a doctor at Ghent in 1951. His father, also a doctor, imported and sold medicines. In 1960 Paul Janssen made [[drug-fentanyl|fentanyl]]. He expected a stronger and more selective drug to be safer than [[drug-morphine|morphine]]. His company’s other drugs for anesthesia include droperidol and [[drug-etomidate|etomidate]].\n\nThe American anesthesiologist Robert Dripps opposed approval of fentanyl, because it was strong and could be abused. In 1968 the FDA approved it as half of a mixture with droperidol, called Innovar. Janssen’s company developed more than 80 drugs.",
+  body: "He qualified as a doctor at Ghent in 1951. His father, also a doctor, imported and sold medicines. In 1960 Paul Janssen made [[drug-fentanyl|fentanyl]]. He expected a stronger and more selective drug to be safer than [[drug-morphine|morphine]]. His company’s other drugs for anesthesia include [[drug-droperidol|droperidol]] and [[drug-etomidate|etomidate]].\n\nThe American anesthesiologist Robert Dripps opposed approval of fentanyl, because it was strong and could be abused. In 1968 the FDA approved it as half of a mixture with droperidol, called Innovar. Janssen’s company developed more than 80 drugs.",
   sources: ["hektJanssen", "etom", "comer"]
 },
 {

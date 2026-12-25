@@ -10,5 +10,6 @@
   {"part":"body","text":"In 1854 cholera killed about 600 people in Soho.","type":"claim","source":"hektSnow","quote":"A major outbreak of cholera with some six hundred deaths swept through Soho, London, in 1854","checked":"2026-12-25"},
   {"part":"body","text":"Snow mapped the cases and found that nearly all the deaths were close to one water pump.","type":"claim","source":"hektSnow","quote":"plotting the locations of all reported cholera cases as dots","checked":"2026-12-25","also":[{"source":"hektSnow","quote":"nearly all the deaths had taken place within a short distance of the","checked":"2026-12-25"}]},
   {"part":"body","text":"He persuaded the local authorities to take the handle off the pump.","type":"claim","source":"hektSnow","quote":"Snow persuaded the local authorities to remove the handle of the pump","checked":"2026-12-25"},
-  {"part":"body","text":"He died of a stroke in June 1858, at 45.","type":"claim","source":"hektSnow","quote":"Aged only forty-five, he had a fatal stroke in June 1858 and was buried in the Brompton Cemetery.","checked":"2026-12-25"}
+  {"part":"body","text":"He died of a stroke in June 1858, at 45.","type":"claim","source":"hektSnow","quote":"Aged only forty-five, he had a fatal stroke in June 1858 and was buried in the Brompton Cemetery.","checked":"2026-12-25"},
+  {"part":"body","text":"He also gave [[drug-ethyl-chloride|ethyl chloride]] in 1851.","type":"claim","source":"ec1903","quote":"ethyl chloride was used to produce general anaesthesia so far back as 1851 by Snow","checked":"2026-12-25"}
 ]

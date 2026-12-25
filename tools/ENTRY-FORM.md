@@ -38,7 +38,7 @@ Fields by section, besides `name` and `one`:
 
 | Section | Fields | Text |
 | --- | --- | --- |
-| drug | cls (vol ind rel rev opi oan ben loc vas ach oth old), year, yearIs, who, status (use lim gone), from (id of the drug it was derived from), spec.* | body |
+| drug | cls (vol ind rel rev opi oan ben loc ban vas ach eme oth old), year, yearIs, who, status (use lim gone), from (id of the drug it was derived from), spec.* | body |
 | person | life, born, died, country, base (two-letter code of the main place of work), teachers, students (ids) | body |
 | kit | year, yearIs, who | body |
 | case | year, where, cause (a key of data/causes.js), field, people | happened, why, changed |

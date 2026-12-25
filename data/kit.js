@@ -26,7 +26,7 @@ const KIT = [
 },
 {
   id: "oximeter", name: "The pulse oximeter", year: 1974, yearIs: "principle published", who: "Takuo Aoyagi",
-  one: "The pulse oximeter reads the oxygen in arterial blood by shining light through tissue.",
+  one: "The pulse oximeter reads the [[drug-oxygen|oxygen]] in arterial blood by shining light through tissue.",
   body: "[[person-aoyagi|Takuo Aoyagi]] was trying to measure how much blood the heart pumps, with a dye and a light on the ear. The pulse spoiled his readings, and that led him to the principle in 1974. The American company Nellcor began to sell its N-100 in 1983. Its tone changed as the oxygen fell.\n\nIn 1989 the American Society of Anesthesiologists made it a requirement for every anesthetic. One estimate cited in 2014 had about 77,700 operating rooms worldwide without one. The [[access|access map]] shows how unevenly anesthesia staff are spread.",
   sources: ["aoyagi", "lifebox"]
 },

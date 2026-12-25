@@ -51,6 +51,14 @@ How structures work. `node tools/structure.mjs get <id> <PubChem number>` stores
 
 How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/make-drape.sh`. The build sets each title on `tools/card-cloth.png` and writes a JPEG of about 100 KB. Finished cards are kept in the temporary folder of the machine, so a second build is quick. The home page’s card used to be blank because its title was empty.
 
+## Work log, December 25, 2026, second session
+
+- 30 drugs added, so 72 of 75. Four new label classes (vasopressor, anticholinergic, antiemetic, benzodiazepine antagonist) with colors from the Australian statement of 2017. The old source for label colors, a sample page of ASTM D4774, is gone from the web, so it was replaced.
+- 32 countries have a second source for their number of doctors, from Eurostat. Its figures are older, from 2009 to 2016, and the text says so.
+- `tools/ring-layout.py` now also lays out vasopressin.
+- `tools/review.mjs` draws the claims for a review and keeps the log.
+- Doubts kept on purpose: the lipid emulsion dose rests on a case report that repeats the American guideline. The date propanidid was withdrawn rests on one paper of 2025.
+
 ## M1 repair log
 
 - December 25, turn 1. Started on the fetched tip 37e31f6. PubMed 20693870 returned its abstract with access to the private tools cache. All 18 existing screen quotes matched here.

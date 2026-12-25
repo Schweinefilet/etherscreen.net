@@ -4,39 +4,39 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 
 | Section | Lead | State | Why, or a note |
 | --- | --- | --- | --- |
-| drug | Epinephrine | open | |
-| drug | Norepinephrine | open | |
-| drug | Phenylephrine | open | |
-| drug | Ephedrine | open | |
-| drug | Vasopressin | open | |
-| drug | Atropine | open | |
-| drug | Glycopyrrolate | open | |
-| drug | Scopolamine | open | |
-| drug | Diazepam | open | |
-| drug | Lorazepam | open | |
-| drug | Flumazenil | open | |
-| drug | Physostigmine | open | |
-| drug | Edrophonium | open | |
+| drug | Epinephrine | written drug-epinephrine |  |
+| drug | Norepinephrine | written drug-norepinephrine |  |
+| drug | Phenylephrine | written drug-phenylephrine |  |
+| drug | Ephedrine | written drug-ephedrine |  |
+| drug | Vasopressin | written drug-vasopressin |  |
+| drug | Atropine | written drug-atropine |  |
+| drug | Glycopyrrolate | written drug-glycopyrrolate |  |
+| drug | Scopolamine | written drug-scopolamine |  |
+| drug | Diazepam | written drug-diazepam |  |
+| drug | Lorazepam | written drug-lorazepam |  |
+| drug | Flumazenil | written drug-flumazenil |  |
+| drug | Physostigmine | written drug-physostigmine |  |
+| drug | Edrophonium | written drug-edrophonium |  |
 | drug | Mivacurium | open | |
 | drug | Cisatracurium | open | |
 | drug | Gallamine | open | |
 | drug | Gantacurium | open | |
-| drug | Sufentanil | open | |
-| drug | Alfentanil | open | |
+| drug | Sufentanil | written drug-sufentanil |  |
+| drug | Alfentanil | written drug-alfentanil |  |
 | drug | Carfentanil | open | |
-| drug | Meperidine | open | |
-| drug | Methadone | open | |
-| drug | Hydromorphone | open | |
+| drug | Meperidine | written drug-meperidine |  |
+| drug | Methadone | written drug-methadone |  |
+| drug | Hydromorphone | written drug-hydromorphone |  |
 | drug | Oliceridine | open | |
-| drug | Methohexital | open | |
-| drug | Propanidid | open | |
-| drug | Droperidol | open | |
-| drug | Chlorpromazine | open | |
-| drug | Tribromoethanol | open | |
-| drug | Ethylene | open | |
-| drug | Divinyl ether | open | |
-| drug | Ethyl chloride | open | |
-| drug | Fluroxene | open | |
+| drug | Methohexital | written drug-methohexital |  |
+| drug | Propanidid | written drug-propanidid |  |
+| drug | Droperidol | written drug-droperidol |  |
+| drug | Chlorpromazine | written drug-chlorpromazine |  |
+| drug | Tribromoethanol | written drug-tribromoethanol |  |
+| drug | Ethylene | written drug-ethylene |  |
+| drug | Divinyl ether | written drug-divinyl-ether |  |
+| drug | Ethyl chloride | written drug-ethyl-chloride |  |
+| drug | Fluroxene | written drug-fluroxene |  |
 | drug | Tetracaine | open | |
 | drug | Cinchocaine | open | |
 | drug | Chloroprocaine | open | |
@@ -45,9 +45,9 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | drug | Articaine | open | |
 | drug | Benzocaine | open | |
 | drug | Etidocaine | open | |
-| drug | Ondansetron | open | |
-| drug | Lipid emulsion | open | |
-| drug | Oxygen | open | |
+| drug | Ondansetron | written drug-ondansetron |  |
+| drug | Lipid emulsion | written drug-lipid-emulsion |  |
+| drug | Oxygen | written drug-oxygen |  |
 | person | Hua Tuo | open | |
 | person | Ibn Sina and the sleeping sponge | open | |
 | person | Humphry Davy | open | |
