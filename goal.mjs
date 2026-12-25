@@ -31,7 +31,7 @@ const GATES = {
     return { bad: r.status === 0 ? [] : (r.stdout + r.stderr).trim().split('\n').filter(l => l && !/^\d+ to fix$/.test(l)), note: r.stdout.trim().split('\n').pop() };
   }],
   2: ['Ledger', root => {
-    const d = load(root), bad = []; let claims = 0, voice = 0, seen = 0, unseen = 0;
+    const d = load(root), bad = []; let claims = 0, voice = 0, seen = 0, unseen = 0, waiting = 0;
     for (const [ref, rows, parts, isEntry] of booked(root, d)) {
       if (!rows) { bad.push(`${ref}: no ledger`); continue; }
       let c = 0, v = 0;
@@ -45,6 +45,7 @@ const GATES = {
         if (r.type !== 'claim' || !cs.length) bad.push(`${ref}: no source for "${r.text.slice(0, 50)}"`);
         for (const e of cs) {
           if (!d.SOURCES[e.source]) bad.push(`${ref}: unknown source ${e.source}`);
+          if (e.unmatched) waiting++;
           if (!e.quote?.trim() || e.quote.split(/\s+/).length > 25) bad.push(`${ref}: no quote, or one over 25 words, for "${r.text.slice(0, 50)}"`);
           else if (d.SOURCES[e.source]) { const p = cached(d.SOURCES[e.source][1]); if (!p) unseen++; else { seen++; if (!holds(p.text, e.quote)) bad.push(`${ref}: the quote is not on the page ${e.source}: "${e.quote.slice(0, 60)}"`); } }
           if (!/^\d{4}-\d\d-\d\d$/.test(e.checked ?? '') || age(e.checked) < -1) bad.push(`${ref}: no date for "${r.text.slice(0, 50)}"`);
@@ -53,6 +54,7 @@ const GATES = {
       claims += c; voice += v;
       if (isEntry && v > (c + v) / 3) bad.push(`${ref}: ${v} of ${c + v} sentences are voice`);
     }
+    if (waiting) bad.push(`${waiting} quotes have not been matched against the page by a program. Run node tools/entry.mjs verify where the sources can be reached`);
     return { bad, note: `${claims} claims and ${voice} voice sentences. ${seen} quotes matched word for word against the page${unseen ? `, ${unseen} not on this machine` : ''}` };
   }],
   3: ['Sources', root => {

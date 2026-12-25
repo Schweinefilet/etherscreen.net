@@ -1,15 +1,21 @@
 // Opens the built site in a real browser for the scoreboard: layout, accessibility, weight, old links and the keyboard.
 // Needs Chrome, and two test tools that stay out of the repo:
 //   mkdir -p ~/.etherscreen-tools && cd ~/.etherscreen-tools && npm install puppeteer-core axe-core
+// On a machine with no Chrome, add @sparticuz/chromium to that line. ETHERSCREEN_TOOLS names another folder and CHROME another browser.
 import { createServer } from 'node:http';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, extname } from 'node:path';
-import { homedir } from 'node:os';
 import { createRequire } from 'node:module';
-import { gzipSync } from 'node:zlib';
+import { TOOLS } from './lib.mjs';
 
-const TOOLS = join(homedir(), '.etherscreen-tools') + '/', need = createRequire(TOOLS);
-const CHROME = process.env.CHROME ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const need = createRequire(TOOLS + '/'), PLAIN = ['--no-first-run', '--disable-extensions', '--disable-background-networking', '--hide-scrollbars'];
+async function chrome() {
+  const here = [process.env.CHROME, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(f => f && existsSync(f));
+  if (here) return { executablePath: here, args: process.getuid?.() === 0 ? [...PLAIN, '--no-sandbox'] : PLAIN };
+  let pack; try { pack = need('@sparticuz/chromium'); } catch { throw new Error('No Chrome found. Set CHROME to its path.'); }
+  pack = pack.default ?? pack;
+  return { executablePath: await pack.executablePath(), args: [...PLAIN, '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage'] };
+}
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain', '.csv': 'text/csv' };
 const LIMIT = 150 * 1024;
 
@@ -43,7 +49,7 @@ const smallTargets = () => [...document.querySelectorAll('nav a, nav button, mai
 export async function run(root, only) {
   const puppeteer = need('puppeteer-core'), axe = readFileSync(need.resolve('axe-core/axe.min.js'), 'utf8');
   const web = await serve(join(root, 'dist')), base = `http://127.0.0.1:${web.port}`;
-  const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ['--no-first-run', '--disable-extensions', '--disable-background-networking', '--hide-scrollbars'] });
+  const browser = await puppeteer.launch({ ...await chrome(), headless: true });
   const out = { old: [], look: [], access: [], weight: [], note: '', accessNote: '', weightNote: '' }, pages = only ?? list(root);
   const seen = {}, typeOf = f => { const p = f.split('/'); return p.length > 2 ? p[0] + '/*' : f; };
   const sample = new Set(only ?? pages.filter(f => { const t = typeOf(f); seen[t] = (seen[t] ?? 0) + 1; return seen[t] <= 2; }));
@@ -85,13 +91,17 @@ export async function run(root, only) {
 }
 
 async function oldLinks(browser, base, root, out) {
-  const old = JSON.parse(readFileSync(join(root, 'data/old-links.json'), 'utf8')), tab = await browser.newPage();
-  for (const [hash, want] of old) {
-    await tab.goto('about:blank'); await tab.goto(`${base}/#${hash}`, { waitUntil: 'load' });
-    try { await tab.waitForFunction(w => location.pathname + location.search + location.hash === w, { timeout: 3000 }, want); const ok = await tab.evaluate(() => !!document.querySelector('main h1') && !/No such page/.test(document.title)); if (!ok) throw 0; }
-    catch { out.old.push(`#${hash} ends at ${await tab.evaluate(() => location.pathname + location.search + location.hash)}, not ${want}`); }
-  }
-  await tab.close();
+  const queue = JSON.parse(readFileSync(join(root, 'data/old-links.json'), 'utf8'));
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    const tab = await browser.newPage();
+    while (queue.length) {
+      const [hash, want] = queue.shift();
+      await tab.goto('about:blank'); await tab.goto(`${base}/#${hash}`, { waitUntil: 'load' });
+      try { await tab.waitForFunction(w => location.pathname + location.search + location.hash === w && document.readyState === 'complete', { timeout: 5000 }, want); const ok = await tab.evaluate(() => !!document.querySelector('main h1') && !/No such page/.test(document.title)); if (!ok) throw 0; }
+      catch { out.old.push(`#${hash} ends at ${await tab.evaluate(() => location.pathname + location.search + location.hash)}, not ${want}`); }
+    }
+    await tab.close();
+  }));
 }
 
 async function keyboard(browser, base, out) {

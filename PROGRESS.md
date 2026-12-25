@@ -2,34 +2,98 @@
 
 The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
-## Where it stands
+## Where it stands, December 25, 2026
 
-- Branch `goal`. `main` is untouched. The owner merges.
-- M0 done.
-- Next: M1, repair.
+M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
+
+`node goal.mjs`, run on this commit after `node build.mjs`:
+
+```
+PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 222 sources.
+FAIL   2 Ledger        179 to fix. 11 claims and 0 voice sentences. 0 quotes matched word for word against the page, 18 not on this machine
+FAIL   3 Sources       2 to fix. 88 entries, 0 excused
+FAIL   4 Backlog       360 to fix. 342 leads. drug 42/75, person 25/60, kit 6/16, case 15/30, tech 0/16, idea 0/14, field 0/11, job 0/9, place 0/20, doc 0/25, myth 0/14, culture 0/18, hard 0/8, country 0/30, term 15/80, event 72/250
+FAIL   5 Old faults    20 to fix. 0 of 25 people worked mainly in the United States or Britain
+PASS   6 Addresses     88 pages, 254 old links (65 s)
+FAIL   7 Links         222 to fix. 16558 internal links. Sources: 
+FAIL   8 Web of links  101 to fix. 210 links between 88 entries
+PASS   9 Browser       265 pages opened at 3 widths, light and dark, 1590 times in all
+FAIL  10 Access        1 to fix. 34 pages of every type, then the keyboard walk
+PASS  11 Weight        heaviest entry page 93 KB (drugs/ether/index.html)
+FAIL  12 Style         35 to fix. 8,411 words
+PASS  13 Pictures      0 pictures, shown 0 times
+FAIL  14 People        48 to fix. 0 living or recently dead people in 15 cases
+FAIL  15 Review        1 to fix. 
+PASS  16 Site pages    
+GATES 6/16 PASS
+```
+
+Gate 13 passes only because there are no pictures yet.
+
+`node goal.mjs --selftest` ended with `SELFTEST 16/16 CAUGHT`.
+
+## Done
+
+- The 16 gates and their self-test, the entry tool, the source reader and the research brief.
+- The ether screen entry (`kit-screen`), rebuilt on seven sources with a full ledger. It is the only entry with a ledger. The session that wrote it reported its 18 quotes matched by program. They could not be rechecked on the machine that made this commit.
+- The build: a page for every entry, footnotes, search, preview cards, preview images, compare, family trees, reports, country pages, feed, sitemap, open data, print, redirects from the old # addresses. 265 pages.
+- The pages about, method, corrections, changes, disclaimer and data.
+- Two names were taken out by the owner’s decision: the nurse in `case-murphey` and the girl in `case-sudbury`. Do not put either back, in text, titles, sources or addresses. Five sources whose addresses hold the nurse’s name were dropped for that reason.
+
+## Half done, and in which files
+
+- `data/cases.js`, `data/events.js`, `data/sources.js`: the 15 case files were corrected on December 25 in a separate check that read the sources through a tool that summarizes. The corrected text is in. None of it has a ledger, a cause, a field or a list of people yet, so gates 2, 5 and 14 fail on it.
+- `case-murphey`: some sentences rest on the five dropped sources, so its three listed sources do not back every sentence. Not backed yet: the powder and liquid warning, the second nurse’s testimony, the hospital’s silence, the anonymous tip, the 2019 change to the death record, the first charge, the license, the 2025 appeal and the end of probation. Find sources without the name in the address, or cut. The federal inspection report `cmsVandy` is grade A and covers the scan, the override, the drug, the monitoring and the medical examiner.
+- `tools/views-extra.mjs`: the Access and Death rates pages have lost their old prose, which was full of remarks about method. New text belongs in data/pages.js as entries `access`, `mortality` and `labels`, with ledgers. That file does not exist yet.
+- `js/map.js` can show doctors, everyone, or the change since 2016, but `data/workforce.js` holds a 2016 figure only where the new survey has none.
+
+## Not reviewed, treat as unproven
+
+- All 42 drug entries. Three helpers were checking them on another machine. The one with drugs 15 to 28 stopped partway, and nobody reviewed its output. None of that work is in the repo. `data/drugs.js` still holds the old text, so all 42 need the full repair.
+- The 25 people, the five kit entries other than the screen, the 72 events, 15 terms and 5 news items. Many still have quips as one-liners and closing jokes, which the owner wants gone.
+
+## The next three steps
+
+1. Repair the 42 drugs in `data/drugs.js`, about six at a time, through `tools/entry.mjs`: open the sources, write plain text, add spec sheets where a source gives them. Start with ether, chloroform, nitrous oxide, cocaine, morphine and tsusensan.
+2. Do the same for people, kit, cases, terms, events and news. Give each case a cause (create data/causes.js), a field and a list of the people it names.
+3. Write the check that fills evidence/_links.json (gate 7: each source answered, archived or gone, with a date), run the M1 review of 40 claims, fix the misses, tag `m1` and go on to M2.
+
+## Setting up a machine
+
+- Node 22 or newer. `pdftotext` (from poppler) for sources that are PDFs. git.
+- For the browser gates: `mkdir -p ~/.etherscreen-tools && cd ~/.etherscreen-tools && npm install puppeteer-core axe-core`. On a machine with no Chrome add `@sparticuz/chromium`.
+- `tools/browser.mjs` looks for Chrome at the path in `CHROME`, then at the usual Mac and Linux places, then uses that package. `ETHERSCREEN_TOOLS` moves the tools folder.
+- `tools/read.mjs` needs plain access to the web. The text of each source is kept in the cache folder inside the tools folder, which is not in git. A machine without it reports quotes as “not on this machine”.
+- Run `node build.mjs` after a clone. The dist folder is not in git, because the home page changes with the day.
 
 ## How the work goes
 
 1. Write entries in the form described in `tools/ENTRY-FORM.md`, in a scratch file.
 2. `node tools/entry.mjs check file` opens every source and looks for each quote word for word. Fix what it lists.
 3. `node tools/entry.mjs add file` writes `data/` and `evidence/`.
-4. `node build.mjs`, `node goal.mjs`, commit.
+4. `node build.mjs`, `node goal.mjs`, commit, push.
 
-Helpers get `tools/RESEARCH-BRIEF.md`. No more than three at a time.
+Helpers get `tools/RESEARCH-BRIEF.md`. No more than three at a time. Check their quotes before their work goes in.
 
-Test tools live outside the repo in `~/.etherscreen-tools`: puppeteer-core, axe-core and the saved text of every source that was read.
+If a machine cannot reach the web from its shell, `--offline` with `check` or `add` keeps each quote with the mark `unmatched`. Gate 2 fails on those until `node tools/entry.mjs verify` has found the words on the page.
+
+## Sites that refuse programs
+
+The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.springer.com, jamanetwork.com, nature.com and some others. Do not go around them. 32 cited sources are at the Wood Library-Museum alone, and the claims that rest on them need another source or have to go. What does answer programs: the National Library of Medicine’s own service for PubMed and PMC (`tools/read.mjs` uses it), Europe PMC search and archive.org.
 
 ## Decisions
 
 - The owner asked for less cleverness than GOAL.md section 6 allows: no catchphrases, no quips as one-liners, no paragraphs that explain how careful the site is. That wins. One-liners are now plain facts with a source.
-- `tools/read.mjs` says it is a program. Sites that refuse programs are not read another way, which rules out the Wood Library-Museum, the Royal College of Anaesthetists, Springer, JAMA and some others. Claims that rested on them get another source or go.
 - Terms and events are rows on one page each, with an anchor for every row. They have ledgers but no pages of their own, because a page with two sentences on it helps nobody.
 - The word range covers the one-liner and the body together.
-- Each quote in the ledger is matched by a program against the saved text of the page. Nobody types "checked" by hand.
+- Each quote in the ledger is matched by a program against the saved text of the page. Nobody types “checked” by hand.
+- The dist folder was taken out of git on December 25.
 
 ## Gates that were changed, and why
 
-None.
+- Gate 2 is stricter: a quote marked `unmatched` counts as a fault.
+- `check.mjs` was rewritten for the new layout. It read index.html, which the build replaced, and it knew only the first sections. It now checks every section and holds the full style rules.
+- The old links in gate 6 are opened six at a time. The check on each is the same.
 
 ## Old faults
 

@@ -68,7 +68,7 @@ export function setup(c) {
   ]);
 
   /* Waveforms: line drawings made here from the descriptions in the data */
-  const waves = () => page('Waveforms', '<p>Drawings of what the monitor shows, made in code from published descriptions. They are not recordings.</p>') + d.WAVEFORMS.map(w => box(w.name, `<svg class="wave" viewBox="0 0 640 150" role="img" aria-label="${esc(w.alt)}"><path class="grid" d="M0 130H640M0 30H640"/><path class="line" d="${w.path}"/></svg><div class="body"><p>${link(w.text)} <span class="src">[${w.sources.map((k, i) => `<a href="${esc(d.SOURCES[k][1])}" aria-label="Source: ${esc(d.SOURCES[k][0])}">${i + 1}</a>`).join(', ')}]</span></p></div>`, '', w.id)).join('');
+  const waves = () => page('Waveforms', '<p>Drawings of what the monitor shows, made in code from published descriptions. They are not recordings.</p>') + d.WAVEFORMS.map(w => box(w.name, `<svg class="wave" viewBox="0 0 640 150" role="img" aria-label="${esc(w.alt)}"><path class="grid" d="M0 130H640M0 30H640"/><path class="line" d="${w.path}"/></svg><div class="body"><p>${link(w.text)} <span class="src">[${w.sources.map((k, i) => `<a href="${esc(d.SOURCES[k][1])}" aria-label="${i + 1}, source: ${esc(d.SOURCES[k][0])}">${i + 1}</a>`).join(', ')}]</span></p></div>`, '', w.id)).join('');
 
   const siteText = (id, title, html, desc) => ({ path: id, title, section: 'This site', desc, active: id, body: page(title, `<div class="body">${html}</div>`) });
 

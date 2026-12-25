@@ -1,38 +1,36 @@
 # etherscreen.net
 
-A history and reference site about anesthesiology. Drugs, people, a short list of kit, case files, a timeline, terms and slang, access, and death rates. Every entry lists its sources.
+A history and reference site about anesthesiology. Drugs, people, a short list of kit, case files, a timeline, terms and slang, access, and death rates. It is private and not deployed anywhere.
 
-It is a plain static site. There is no build step and nothing to install. Open `index.html` in a browser, or put the folder on any static host. It is not deployed anywhere yet.
+It is a static site. `node build.mjs` turns the files in `data/` and `evidence/` into finished pages in the folder dist. There is nothing to install. The dist folder is not kept in git, so run the build after a fresh clone. `node build.mjs --serve` builds and then serves it at http://localhost:8080.
+
+The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the leads in `BACKLOG.md`, and what only the owner can do in `NEEDS-OWNER.md`.
 
 ## Where things are
 
-- `index.html` is the shell: banner, menu, footer.
-- `data/` holds everything a reader reads. This is the part you edit.
-  - `drugs.js`, `people.js`, `kit.js`, `cases.js`, `events.js`, `terms.js`, `news.js`
-  - `figures.js` holds the numbers in the charts
-  - `workforce.js` holds the numbers behind the world map, one line per country
-  - `world.js` holds the country outlines. It is made by `tools/make-map.mjs` and nobody edits it by hand
-  - `sources.js` holds every link, each under a short key
-- `js/site.js` draws the pages, except for the text of the Access and Death rates pages, which is written there.
-- `js/map.js` runs the map on the Access page. `#access-ken` opens it on Kenya, and any other country works the same way.
-- `css/site.css` is the look. Colors are at the top.
-- `img/drape.webp` is the cloth at the top of the page. `tools/make-drape.py` makes it.
-- `check.mjs` checks the data. Run `node check.mjs` before you commit.
+- `data/` holds everything a reader reads. `drugs.js`, `people.js`, `kit.js`, `cases.js`, `events.js`, `terms.js` and `news.js` are the entries. `sources.js` holds every link under a short key, with a grade from A to D. `figures.js` holds the numbers in the charts. `workforce.js` holds the numbers behind the map and `world.js` the country outlines, made by `tools/make-map.mjs`. `site.js` holds the pages about the site itself. `old-links.json` maps the old # addresses to the new ones.
+- `evidence/` holds one ledger per entry: each sentence, its source, an exact quote and the date. It is not published.
+- `js/` holds the scripts that run in the reader’s browser, `css/site.css` is the look, `img/drape.webp` is the cloth in the header, made by `tools/make-drape.py`, and `fonts/` holds the one font.
+- `tools/` holds the workshop:
+  - `tools/lib.mjs` says what the sections are and holds the style rules
+  - `tools/read.mjs` opens a source and keeps its text, `tools/fulltext.mjs` searches old books, and `tools/entry.mjs` checks, writes and verifies entries
+  - `tools/ENTRY-FORM.md` describes the form for writing entries and `tools/RESEARCH-BRIEF.md` is the brief for a research helper
+  - `tools/views.mjs`, `tools/views-extra.mjs` and `tools/card.mjs` draw the pages and the preview cards, with letters from `tools/glyphs.json`, made by `tools/make-glyphs.mjs`
+  - `tools/browser.mjs` runs the browser checks
 
-## Add an entry
+## Add or change an entry
 
-1. Add any new source to `data/sources.js`.
-2. Copy an existing entry in the right file and change it. The comment at the top of each file explains the fields.
-3. Link to other entries inside the text like this: `[[drug-ether|ether]]`, `[[person-snow|John Snow]]`, `[[kit-screen|the screen]]`, `[[case-ebert|Vivi Ebert]]`, `[[slang|MAC]]`.
-4. Run `node check.mjs`.
+1. Write it in the form that `tools/ENTRY-FORM.md` describes, in a scratch file.
+2. `node tools/entry.mjs check file` opens every source and looks for each quote. `node tools/entry.mjs add file` does that and then writes the entry and its ledger.
+3. Run `node check.mjs`, `node build.mjs` and `node goal.mjs`.
+
+## Checks
+
+`node check.mjs` checks the data. `node goal.mjs` prints the 16 gates of `GOAL.md` section 10, and `node goal.mjs --selftest` shows that each gate catches a planted fault. The browser gates need Chrome and two packages kept outside the repo. The top of `tools/browser.mjs` says how to set them up.
 
 ## House rules
 
 - History and reference only. No doses, no medical advice.
-- No claim without a source. If two sources disagree, say so in `disagree`.
+- No claim without a source that was opened and quoted in the ledger. If two sources disagree, say so in `disagree`.
 - Selective, not exhaustive. It is not a catalog of gas machines.
-- Dry voice, short sentences, no dashes as punctuation.
-
-## History
-
-The first import in the git log is the original draft, a single file under its working name. Everything after that is the rename and rewrite.
+- Dry voice, short sentences, no dashes as punctuation, no catchphrases.

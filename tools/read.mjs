@@ -5,11 +5,12 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { homedir, tmpdir } from 'node:os';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import vm from 'node:vm';
+import { TOOLS } from './lib.mjs';
 
-export const CACHE = join(homedir(), '.etherscreen-tools', 'cache');
+export const CACHE = join(TOOLS, 'cache');
 const AGENT = 'Mozilla/5.0 (compatible; source-checker/1.0)';
 const REFUSAL = /just a moment\.\.\.|enable javascript and cookies|captcha|access denied|403 forbidden|are you a robot|verify you are human|unusual traffic/i;
 const file = url => join(CACHE, createHash('sha1').update(url).digest('hex') + '.json');

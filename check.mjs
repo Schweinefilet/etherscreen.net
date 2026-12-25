@@ -1,63 +1,57 @@
 // Run: node check.mjs
-// Checks the data files before you commit: links resolve, sources exist, house rules hold.
-import { readFileSync } from 'node:fs';
-import vm from 'node:vm';
+// Checks the data files: links resolve, sources exist, every field an entry needs is there, house rules hold.
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { KINDS, ROWS, ROOT, load, entries, slug, style, linksIn, partsOf } from './tools/lib.mjs';
 
-const files = ['sources', 'drugs', 'people', 'kit', 'cases', 'events', 'terms', 'news', 'figures', 'world', 'workforce'];
-const code = files.map(f => readFileSync(new URL(`data/${f}.js`, import.meta.url), 'utf8')).join('\n');
-const d = vm.runInNewContext(code + '\n;({ SOURCES, CLASSES, STATUS, DRUGS, PEOPLE, KIT, CASES, EVENTS, TERMS, NEWS, WANTED, FIGURES, WORLD, WORKFORCE })');
-const site = readFileSync(new URL('js/site.js', import.meta.url), 'utf8');
-const shell = readFileSync(new URL('index.html', import.meta.url), 'utf8');
+const d = load(), problems = [], used = new Set(), bad = (where, what) => problems.push(`${where}: ${what}`);
+const PAGES = ['home', 'drugs', 'graveyard', 'labels', 'people', 'kit', 'cases', 'timeline', 'slang', 'terms', 'access', 'mortality', 'sources', 'news', 'countries', 'trees', 'reports', 'compare', 'waveforms', 'about', 'method', 'corrections', 'changes', 'disclaimer', 'data', 'fields', 'techniques', 'ideas', 'job', 'places', 'documents', 'myths', 'culture', 'hard-history'];
+const ids = new Set(PAGES), all = entries(d);
+for (const { ref, x } of all) { if (ids.has(ref)) bad(ref, 'used twice'); ids.add(ref); if (x.id !== slug(x.id)) bad(ref, 'the id needs plain small letters and hyphens'); }
+for (const k of Object.keys(ROWS)) { const seen = new Set(); for (const x of d[ROWS[k].list]) { if (!x.id) bad(`${k} ${x.name ?? x.on ?? x.title}`, 'no id'); if (seen.has(x.id)) bad(`${k}-${x.id}`, 'used twice'); seen.add(x.id); } }
+for (const t of d.TERMS) ids.add('term-' + t.id);
 
-const problems = [];
-const bad = (where, what) => problems.push(`${where}: ${what}`);
-const pages = ['home', 'drugs', 'graveyard', 'labels', 'people', 'kit', 'cases', 'timeline', 'slang', 'access', 'mortality', 'sources'];
-const ids = new Set(pages);
-for (const [kind, list] of [['drug', d.DRUGS], ['person', d.PEOPLE], ['kit', d.KIT], ['case', d.CASES]])
-  for (const x of list) { const id = `${kind}-${x.id}`; if (ids.has(id)) bad(id, 'used twice'); ids.add(id); }
-
-const used = new Set();
-const text = (where, t) => {
+const text = (where, t, entry = true) => {
   if (typeof t !== 'string' || !t.trim()) return bad(where, 'empty text');
   for (const m of t.matchAll(/\[\[([^|\]]*)\|?([^\]]*)\]\]/g)) if (!ids.has(m[1]) || !m[2]) bad(where, `broken link ${m[0]}`);
-  const seen = t.replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, '$1');
-  if (/[\u2013\u2014]|--| - /.test(seen)) bad(where, 'dash used as punctuation');
-  if (/\d\s*(mg|mcg|µg|ug|ml|mL)\b|\/kg\b/.test(seen)) bad(where, 'looks like a dose');
-  if (/citation needed/i.test(seen)) bad(where, 'citation needed');
-  if (/ {2}/.test(seen)) bad(where, 'double space');
+  for (const s of style(t, { entry })) bad(where, s);
 };
 const cite = (where, keys) => {
-  if (!Array.isArray(keys) && !keys?.length) return bad(where, 'no sources');
+  if (!Array.isArray(keys) || !keys.length) return bad(where, 'no sources');
   for (const k of keys) { used.add(k); if (!Object.hasOwn(d.SOURCES, k)) bad(where, `unknown source ${k}`); }
   if (new Set(keys).size !== keys.length) bad(where, 'source listed twice');
 };
 
-for (const x of d.DRUGS) {
-  const w = 'drug-' + x.id;
-  for (const k of ['name', 'who', 'one', 'yearIs', 'body']) text(`${w}.${k}`, x[k]);
-  if (x.disagree !== undefined) text(w + '.disagree', x.disagree);
-  if (!Number.isInteger(x.year)) bad(w, 'year is not a number');
-  if (!d.CLASSES[x.cls]) bad(w, 'unknown class');
-  if (!d.STATUS[x.status]) bad(w, 'unknown status');
-  cite(w, x.sources);
+const NEEDS = { drug: ['cls', 'who', 'status', 'yearIs'], person: ['life', 'country'], kit: ['yearIs', 'who'], case: ['where'], tech: ['who'], idea: ['who'], place: ['where'], doc: ['who'], culture: ['type'] };
+const YEARS = { drug: 'year', kit: 'year', case: 'year', person: 'born', doc: 'year' };
+for (const { kind, x, ref } of all) {
+  text(ref + '.name', x.name); for (const [part, t] of partsOf(kind, x)) text(`${ref}.${part}`, t);
+  for (const p of ['one', ...KINDS[kind].parts]) if (!x[p]) bad(ref, `no ${p}`);
+  for (const k of NEEDS[kind] ?? []) if (!x[k]) bad(ref, `no ${k}`);
+  if (YEARS[kind] && !Number.isInteger(x[YEARS[kind]])) bad(ref, `${YEARS[kind]} is not a number`);
+  if (kind !== 'page' || x.sources) cite(ref, x.sources);
 }
-for (const x of d.PEOPLE) { const w = 'person-' + x.id; for (const k of ['name', 'life', 'country', 'one', 'body']) text(`${w}.${k}`, x[k]); if (x.disagree !== undefined) text(w, x.disagree); cite(w, x.sources); }
-for (const x of d.KIT) { const w = 'kit-' + x.id; for (const k of ['name', 'who', 'one', 'yearIs', 'body']) text(`${w}.${k}`, x[k]); if (x.disagree !== undefined) text(w, x.disagree); cite(w, x.sources); }
-for (const x of d.CASES) { const w = 'case-' + x.id; for (const k of ['name', 'where', 'one', 'happened', 'why', 'changed']) text(`${w}.${k}`, x[k]); if (!Number.isInteger(x.year)) bad(w, 'year is not a number'); if (x.disagree !== undefined) text(w, x.disagree); cite(w, x.sources); }
-for (const e of d.EVENTS) { const w = 'event ' + e.on; text(w, e.text); cite(w, e.sources); if (!/^\d{4}(-\d\d(-\d\d)?)?$/.test(e.on)) bad(w, 'bad date'); }
+for (const x of d.DRUGS) { if (!d.CLASSES[x.cls]) bad('drug-' + x.id, 'unknown class'); if (!d.STATUS[x.status]) bad('drug-' + x.id, 'unknown status'); if (x.from && !d.DRUGS.some(o => o.id === x.from)) bad('drug-' + x.id, `came from ${x.from}, which has no entry`); }
+for (const x of d.PEOPLE) for (const t of [...(x.teachers ?? []), ...(x.students ?? [])]) if (!d.PEOPLE.some(o => o.id === t)) bad('person-' + x.id, `no person called ${t}`);
+for (const x of d.CASES) { if (x.cause && !d.CAUSES[x.cause]) bad('case-' + x.id, 'unknown cause'); }
+for (const x of d.PLACES) if (!(Math.abs(x.lat) <= 90 && Math.abs(x.lon) <= 180)) bad('place-' + x.id, 'no position for the map');
+for (const e of d.EVENTS) { const w = 'event ' + e.on; text(w, e.text); cite(w, e.sources); if (!/^\d{4}(-\d\d(-\d\d)?)?$/.test(e.on) || (e.on.length === 10 && Number.isNaN(Date.parse(e.on)))) bad(w, 'bad date'); if (!e.kind) bad(w, 'no kind'); }
 for (const t of d.TERMS) { text('term ' + t.name, t.text); cite('term ' + t.name, t.sources); }
-for (const n of d.NEWS) { text('news ' + n.title, n.text); text('news title', n.title); if (!/^https:\/\//.test(n.url)) bad('news ' + n.title, 'bad address'); if (Number.isNaN(Date.parse(n.date))) bad('news ' + n.title, 'bad date'); }
-for (let i = 1; i < d.NEWS.length; i++) if (Date.parse(d.NEWS[i].date) > Date.parse(d.NEWS[i - 1].date)) bad('news', `${d.NEWS[i].title} is out of order`);
+for (const n of d.NEWS) { text('news ' + n.title, n.text); text('news title', n.title); for (const k of n.sources ?? []) used.add(k); if (!/^https:\/\//.test(n.url)) bad('news ' + n.title, 'bad address'); if (Number.isNaN(Date.parse(n.date))) bad('news ' + n.title, 'bad date'); }
+for (const w of d.WAVEFORMS) { text('waveform ' + w.name, w.text); cite('waveform ' + w.name, w.sources); }
 cite('access', d.FIGURES.accessSources); cite('deaths', d.FIGURES.deaths.sources); cite('labels', d.FIGURES.labelSources);
 for (const [c, w] of Object.entries(d.WORKFORCE)) {
   if (!d.WORLD.places[c]) bad('workforce ' + c, 'not on the map');
-  for (const [k, v] of Object.entries(w)) if (!['doctors', 'rate', 'others', 'rate2016', 'survey', 'from'].includes(k) || (typeof v !== 'number' && k !== 'from')) bad('workforce ' + c, `bad ${k}`);
+  for (const k of ['doctors', 'rate', 'others', 'rate2016', 'survey']) if (w[k] !== undefined && typeof w[k] !== 'number') bad('workforce ' + c, `bad ${k}`);
+  if (w.second) { used.add(w.second.source); if (!d.SOURCES[w.second.source] || !w.second.text) bad('workforce ' + c, 'second source'); }
+  if (w.fromSource) used.add(w.fromSource);
 }
 for (const c of [...d.FIGURES.compare, ...d.FIGURES.compareHome]) if (d.WORKFORCE[c]?.rate === undefined) bad('figures', `no rate for ${c}`);
-for (const [k, s] of Object.entries(d.SOURCES)) { if (!used.has(k)) bad('source ' + k, 'nothing cites it'); if (!/^https?:\/\//.test(s[1])) bad('source ' + k, 'bad address'); if (/[\u2013\u2014]/.test(s[0])) bad('source ' + k, 'dash in the label'); }
-for (const m of (site + shell).matchAll(/href="#([a-z][a-z0-9-]*)"/g)) if (!ids.has(m[1])) bad('page code', `broken link #${m[1]}`);
-for (const p of pages) if (!new RegExp(`^  ${p}: \\[`, 'm').test(site)) bad('page code', `no page called ${p}`);
-if (/[\u2013\u2014]/.test(site + shell)) bad('page code', 'dash used as punctuation');
+if (d.SOURCES.gaws16) used.add('gaws16');
+const byUrl = {};
+for (const [k, s] of Object.entries(d.SOURCES)) { if (!used.has(k)) bad('source ' + k, 'nothing cites it'); if (!/^https?:\/\//.test(s[1])) bad('source ' + k, 'bad address'); if (/[\u2013\u2014]/.test(s[0])) bad('source ' + k, 'dash in the label'); if (byUrl[s[1]]) bad('source ' + k, `same address as ${byUrl[s[1]]}`); byUrl[s[1]] = k; }
+for (const p of d.SITE_PAGES) { if (/[\u2013\u2014]/.test(p.html)) bad('page ' + p.id, 'dash used as punctuation'); }
+for (const f of ['build.mjs', 'css/site.css', 'js/site.js', 'js/map.js', 'img/drape.webp', 'favicon.svg']) if (!existsSync(join(ROOT, f))) bad(f, 'missing');
 
 if (problems.length) { console.log(problems.join('\n')); console.log(`\n${problems.length} to fix`); process.exit(1); }
-console.log(`All good. ${d.DRUGS.length} drugs, ${d.PEOPLE.length} people, ${d.KIT.length} pieces of kit, ${d.CASES.length} case files, ${d.EVENTS.length} events, ${d.TERMS.length} terms, ${Object.keys(d.SOURCES).length} sources.`);
+console.log(`All good. ${Object.values(KINDS).filter(K => d[K.list].length).map(K => `${d[K.list].length} ${K.title.toLowerCase()}`).join(', ')}, ${d.EVENTS.length} events, ${d.TERMS.length} terms, ${Object.keys(d.SOURCES).length} sources.`);

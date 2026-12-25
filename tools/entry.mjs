@@ -3,8 +3,11 @@
 //   node tools/entry.mjs check <file>        says what is wrong, changes nothing
 //   node tools/entry.mjs add <file>          checks, then writes. An entry with the same id is replaced
 //   node tools/entry.mjs show <kind-id ...>  prints entries in the same form, ready to edit and add again
+//   node tools/entry.mjs verify              opens the source of every quote marked "unmatched" and takes the mark off when the words are there
+// --offline, with check or add, is for a machine that cannot reach the source. The quote is then kept with the mark "unmatched",
+// gate 2 fails on it, and verify settles it later on a machine that can.
 // The form is described in tools/ENTRY-FORM.md.
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { KINDS, ROWS, ROOT, load, slug, bare, words, style, sentences, joinRows, ledger, ledgerFile, linksIn, entries, partsOf } from './lib.mjs';
 import { cached, read, holds } from './read.mjs';
@@ -48,7 +51,7 @@ export function parse(src) {
   return out;
 }
 
-export async function check(p, d) {
+export async function check(p, d, { offline = false } = {}) {
   const bad = [...p.errors], keys = { ...d.SOURCES }, byUrl = Object.fromEntries(Object.entries(d.SOURCES).map(([k, s]) => [s[1], k])), rename = {};
   for (const s of p.sources) {
     if (!/^[ABCD]$/.test(s.grade)) bad.push(`source ${s.key}: grade must be A, B, C or D`);
@@ -81,7 +84,7 @@ export async function check(p, d) {
           grades.add(s[2]);
           const n = c.quote.split(/\s+/).length; if (n > 25) bad.push(`${at} quote is ${n} words. 25 is the limit`);
           let page = cached(s[1]);
-          if (!page) try { page = await read(s[1]); } catch (e) { bad.push(`${at} ${c.source} could not be opened: ${e.message}`); continue; }
+          if (!page) try { if (offline) throw new Error('no answer from here'); page = await read(s[1]); } catch (e) { if (offline && /^no answer from/.test(e.message)) { c.unmatched = true; c.checked = today; continue; } bad.push(`${at} ${c.source} could not be opened: ${e.message}`); continue; }
           if (!holds(page.text, c.quote)) bad.push(`${at} quote is not on the page (${c.source}): "${c.quote.slice(0, 90)}"`);
           c.checked = today;
         }
@@ -125,7 +128,7 @@ export function saveSources(S) {
   const file = join(ROOT, 'data', 'sources.js'), old = readFileSync(file, 'utf8');
   writeFileSync(file, old.slice(0, old.indexOf('const SOURCES')) + 'const SOURCES = {\n' + Object.entries(S).map(([k, s]) => `  ${ident(k)}: ${lit([...s])}`).join(',\n') + '\n};\n');
 }
-const rowsOut = it => Object.entries(it.parts).flatMap(([part, rows]) => rows.map(r => ({ part, text: r.text, ...(r.para && { para: true }), ...(r.head && { head: r.head }), type: r.type, ...(r.source && { source: r.source, quote: r.quote, checked: r.checked }), ...(r.also && { also: r.also }) })));
+const rowsOut = it => Object.entries(it.parts).flatMap(([part, rows]) => rows.map(r => ({ part, text: r.text, ...(r.para && { para: true }), ...(r.head && { head: r.head }), type: r.type, ...(r.source && { source: r.source, quote: r.quote, checked: r.checked, ...(r.unmatched && { unmatched: true }) }), ...(r.also && { also: r.also }) })));
 
 function put(d, it) {
   const K = KINDS[it.kind] ?? ROWS[it.kind], list = d[K.list], i = list.findIndex(x => (x.id ?? slug(x.name ?? x.title ?? '')) === it.id), old = list[i] ?? {};
@@ -163,10 +166,10 @@ if (process.argv[1]?.endsWith('entry.mjs')) {
   const [cmd, ...rest] = process.argv.slice(2), d = load();
   if (cmd === 'show') { for (const r of rest) console.log(show(d, r)); }
   else if (cmd === 'check' || cmd === 'add') {
-    const loose = rest.includes('--loose'), files = rest.filter(f => !f.startsWith('--'));
+    const loose = rest.includes('--loose'), offline = rest.includes('--offline'), files = rest.filter(f => !f.startsWith('--'));
     const p = parse(files.map(f => readFileSync(f, 'utf8')).join('\n'));
     if (loose) d.WANT_LINKS = true;
-    const { bad, keys } = await check(p, d);
+    const { bad, keys } = await check(p, d, { offline });
     if (bad.length) { console.log(bad.join('\n')); console.log(`\n${bad.length} to fix in ${p.items.length} entries`); process.exit(1); }
     if (cmd === 'add') {
       const touched = new Set();
@@ -176,5 +179,20 @@ if (process.argv[1]?.endsWith('entry.mjs')) {
       saveSources(S);
     }
     console.log(`${cmd === 'add' ? 'Wrote' : 'Good:'} ${p.items.length} entries, ${p.items.reduce((n, i) => n + Object.values(i.parts).flat().length, 0)} rows.`);
-  } else console.log('check, add or show. See the top of this file.');
+  } else if (cmd === 'verify') {
+    let good = 0; const left = [], S = d.SOURCES, tried = {};
+    for (const f of readdirSync(join(ROOT, 'evidence')).filter(f => !f.startsWith('_'))) {
+      const at = join(ROOT, 'evidence', f), rows = JSON.parse(readFileSync(at, 'utf8')); let changed = false;
+      for (const r of rows) for (const c of [r, ...(r.also ?? [])]) if (c.unmatched) {
+        const url = S[c.source]?.[1]; if (!url) { left.push(`${f}: unknown source ${c.source}`); continue; }
+        const page = await (tried[url] ??= read(url).catch(e => ({ error: e.message })));
+        if (page.error) left.push(`${f}: ${c.source} could not be opened: ${page.error}`);
+        else if (!holds(page.text, c.quote)) left.push(`${f}: quote is not on the page (${c.source}): "${c.quote}"\n    for: ${r.text.slice(0, 110)}`);
+        else { delete c.unmatched; c.checked = today; good++; changed = true; }
+      }
+      if (changed) writeFileSync(at, '[\n' + rows.map(r => '  ' + JSON.stringify(r)).join(',\n') + '\n]\n');
+    }
+    console.log(left.join('\n') + `${left.length ? '\n\n' : ''}${good} quotes matched, ${left.length} left.`);
+    process.exit(left.length ? 1 : 0);
+  } else console.log('check, add, show or verify. See the top of this file.');
 }

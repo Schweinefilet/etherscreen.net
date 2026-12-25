@@ -2,8 +2,11 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { homedir } from 'node:os';
 import vm from 'node:vm';
 
+// Test tools and the saved text of sources live here, outside the repo.
+export const TOOLS = process.env.ETHERSCREEN_TOOLS ?? join(homedir(), '.etherscreen-tools');
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // kind: file, constant, address, words allowed (one-liner and body together), target from GOAL.md section 4, parts of the text
@@ -72,7 +75,7 @@ export function sentences(t) {
 
 export const ledgerFile = (kind, id) => `evidence/${kind}-${id}.json`;
 export const ledger = (root, kind, id) => { const f = join(root, ledgerFile(kind, id)); return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null; };
-export const cites = r => r.source ? [{ source: r.source, quote: r.quote, checked: r.checked }, ...(r.also ?? [])] : [];
+export const cites = r => r.source ? [{ source: r.source, quote: r.quote, checked: r.checked, unmatched: r.unmatched }, ...(r.also ?? [])] : [];
 
 // House style. Returns what is wrong with a piece of text.
 const BANNED = ['it is worth noting', 'worth noting', 'revolutioni', 'paved the way', 'game changer', 'game-changer', 'stands as a testament', 'testament to', 'little did', 'needless to say', 'the rest is history', 'changed forever', 'changed everything', 'groundbreaking', 'pivotal', 'delve', 'tapestry', 'landscape of', 'played a crucial role', 'plays a crucial role', 'a crucial role', 'in the annals', 'unsung hero', 'ever-evolving', 'not only', 'at the end of the day', 'cutting edge', 'cutting-edge', 'citation needed', 'lesson:'];
