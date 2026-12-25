@@ -20,5 +20,6 @@
   {"part":"spec.firstPatient","text":"James Young Simpson himself, November 4, 1847","type":"claim","source":"wawersik","quote":"The first narcosis with chloroform was performed by James Young Simpson on himself on November 4, 1847.","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
   {"part":"spec.mac","text":"0.77%","type":"claim","source":"macTable","quote":"Chloroform 8 400 61.2 0.77","checked":"2026-12-25"},
-  {"part":"spec.bloodGas","text":"8","type":"claim","source":"macTable","quote":"Chloroform 8 400 61.2 0.77","checked":"2026-12-25"}
+  {"part":"spec.bloodGas","text":"8","type":"claim","source":"macTable","quote":"Chloroform 8 400 61.2 0.77","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"CHCl3","type":"claim","source":"pc6212","quote":"MolecularFormula: CHCl3","checked":"2026-12-25"}
 ]

@@ -19,5 +19,8 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"las","quote":"sodium thiopental, the then intravenous anesthetic induction agent of choice","checked":"2026-12-25"},
   {"part":"spec.replacedBy","text":"Largely by propofol","type":"claim","source":"chirality","quote":"It has largely replaced sodium thiopental because recovery from propofol is faster.","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Thiopentone, Pentothal","type":"claim","source":"mayoCentury","quote":"sodium pentothal (also known as sodium thiopental or thiopentone)","checked":"2026-12-25"},
-  {"part":"spec.approvals","text":"Britain, current product, February 21, 2017","type":"claim","source":"labThi","quote":"Date of first authorisation: 21 February 2017","checked":"2026-12-25"}
+  {"part":"spec.approvals","text":"Britain, current product, February 21, 2017","type":"claim","source":"labThi","quote":"Date of first authorisation: 21 February 2017","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C11H18N2O2S","type":"claim","source":"pc3000715","quote":"MolecularFormula: C11H18N2O2S","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the sodium salt. The acid is drawn.","type":"claim","source":"labThi","quote":"thiopental sodium","checked":"2026-12-25"},
+  {"part":"spec.form","text":"It is a mixture of two mirror image forms, so the drawing shows no wedges.","type":"claim","source":"mitra","quote":"S(-) thiopentone was found to be about twofold more potent than the R(+) thiopentone","checked":"2026-12-25","also":[{"source":"mitra","quote":"Almost all these synthetic chiral drugs are administered as racemic mixture","checked":"2026-12-25"}]}
 ]

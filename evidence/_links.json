@@ -1165,7 +1165,7 @@
   "ok": true
  },
  "jonesMethoxy": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1984080",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4895339/",
   "checked": "2026-12-25",
   "ok": true
  },
@@ -1705,6 +1705,221 @@
  },
  "bartkowski": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/11766254/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "mitra": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3249860",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5288826": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5288826",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3283": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3283",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc948": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/948",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6212": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6212",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc446220": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/446220",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc4914": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4914",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6351": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6351",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3000715": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3000715",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6575": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6575",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6000": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6000",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc4456": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4456",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3676": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3676",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc23991": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23991",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5314": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5314",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3562": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3562",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc2474": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2474",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc4116": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4116",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3345": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3345",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3821": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3821",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3226": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3226",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc441289": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/441289",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5284596": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284596",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc104845": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/104845",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc24733": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/24733",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc667484": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/667484",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc4192": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4192",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6914273": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6914273",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc39765": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/39765",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc3763": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3763",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc47319": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/47319",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc4943": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4943",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5206": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5206",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc42113": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/42113",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc441290": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/441290",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc60815": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/60815",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc175805": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/175805",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5311399": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5311399",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc5311068": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5311068",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc6918585": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6918585",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc9867812": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9867812",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc156445116": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/156445116",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "pc86301664": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/86301664",
   "checked": "2026-12-25",
   "ok": true
  }

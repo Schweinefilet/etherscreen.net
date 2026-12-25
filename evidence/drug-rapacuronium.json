@@ -17,5 +17,7 @@
   {"part":"spec.left","text":"Bronchospasm","type":"claim","source":"rapaPK","quote":"Rapacuronium has been withdrawn from sale because of this adverse effect","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Raplon","type":"claim","source":"frRapa","quote":"Rapacuronium bromide, formerly marketed as RAPLON for Injection","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: Wierda and colleagues, September 1993","type":"claim","source":"wierdaRap","quote":"Time Course of Action and Endotracheal Intubating Conditions of Org 9487","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25"}
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C37H61N2O4+","type":"claim","source":"pc5311399","quote":"MolecularFormula: C37H61N2O4+","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"cfrWithdrawn","quote":"All drug products containing rapacuronium bromide","checked":"2026-12-25"}
 ]

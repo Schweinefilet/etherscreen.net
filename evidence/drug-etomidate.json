@@ -18,5 +18,7 @@
   {"part":"spec.firstPatient","text":"In use in Europe from 1972","type":"claim","source":"valkEto","quote":"It was introduced to clinical practice in Europe in 1972","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, September 7, 1982","type":"claim","source":"obAmidate","quote":"Sep 07, 1982","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25"},
-  {"part":"spec.aka","text":"Amidate, Hypnomidate","type":"claim","source":"valkEto","quote":"marketed in the USA as Amidate®","checked":"2026-12-25"}
+  {"part":"spec.aka","text":"Amidate, Hypnomidate","type":"claim","source":"valkEto","quote":"marketed in the USA as Amidate®","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C14H16N2O2","type":"claim","source":"pc667484","quote":"MolecularFormula: C14H16N2O2","checked":"2026-12-25"},
+  {"part":"spec.form","text":"A single mirror image form, shown by the wedge.","type":"claim","source":"mitra","quote":"it is administered as an optically pure R(+) isomer","checked":"2026-12-25"}
 ]

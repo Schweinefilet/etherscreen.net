@@ -15,5 +15,7 @@
   {"part":"spec.made","text":"Snyder and colleagues, 1967","type":"claim","source":"pollockEllis","quote":"Dantrolene-a nitrofurantoin derivative-was developed by Snyder et al. in 1967","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, 1974, and for malignant hyperthermia in 1979","type":"claim","source":"labDan","quote":"Initial U.S. Approval: 1974","checked":"2026-12-25","also":[{"source":"fdaBull79","quote":"Dantrolene sodium approved for malignant hyperthermia","checked":"2026-12-25"},{"source":"fdaBull79","quote":"1979 Nov","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25"},
-  {"part":"spec.route","text":"Intravenous (Ryanodex)","type":"claim","source":"labDan","quote":"For intravenous use only","checked":"2026-12-25"}
+  {"part":"spec.route","text":"Intravenous (Ryanodex)","type":"claim","source":"labDan","quote":"For intravenous use only","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C14H10N4O5","type":"claim","source":"pc6914273","quote":"MolecularFormula: C14H10N4O5","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the sodium salt. The acid is drawn.","type":"claim","source":"labDan","quote":"RYANODEX ® (dantrolene sodium) for injectable suspension","checked":"2026-12-25"}
 ]

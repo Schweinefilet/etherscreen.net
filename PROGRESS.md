@@ -44,9 +44,12 @@ The owner’s decisions so far, which win over GOAL.md:
 4. No quips, no catchphrases, no paragraphs on how careful the site is.
 5. `live` is the public site. Push there only when he asks for a release.
 6. The cloth in the header belongs to another session of his, which also commits to `goal`. Fetch before each push and leave `js/drape.js` and the drape tools alone.
-7. New, 12:43 PM, not started: every drug entry gets its molecular formula and its skeletal structure. It can be small, inside the existing entry, and needs no box of its own.
+7. Every drug entry gets its molecular formula and its skeletal structure. It can be small, inside the existing entry, and needs no box of its own. Done for the first 42 on December 25.
+8. The preview card and the tab icon looked cheap (December 25). Both were remade from the cloth of the header. The clips are gone from them too.
 
-How to do number 7 (our suggestion, his only words are the ones above). The formula as text and the structure as inline SVG in `currentColor`, so that it reads in light and dark. Draw it from the record in PubChem or another sourced structure file, never by hand or from memory, and put the record in the ledger. Show stereochemistry for a single isomer, such as ropivacaine. Say which form is shown for a salt, such as succinylcholine chloride, and for a mixture, such as ketamine, atracurium and althesin, which is two steroids. Mafutsusan is a herbal mixture and has no structure of its own. Xenon is one atom. Let `check.mjs` count the atoms in each structure and compare them with the formula. Give every drawing alt text. The heaviest drug page is at 117 KB of the 150 KB that gate 11 allows.
+How structures work. `node tools/structure.mjs get <id> <PubChem number>` stores the record in `data/structures.js`, and the build draws it. `spec.formula` and `spec.form` hold the formula and the form that is drawn, each with a quote. `check.mjs` counts the atoms and fails when a drug has no structure. `node tools/structure.mjs verify` compares every record with PubChem again. Sugammadex is the one drawing whose layout is not PubChem’s, because that one folds over itself: `tools/ring-layout.py` sets PubChem’s atoms on a circle and refuses the result unless it reads back as the same isomer. The Liang paper on cipepofol says the drug has two chiral centers. The molecule has one, as PubChem shows, so that paper is not used for its form.
+
+How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/make-drape.sh`. The build sets each title on `tools/card-cloth.png` and writes a JPEG of about 100 KB. Finished cards are kept in the temporary folder of the machine, so a second build is quick. The home page’s card used to be blank because its title was empty.
 
 ## M1 repair log
 

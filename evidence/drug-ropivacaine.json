@@ -17,5 +17,8 @@
   {"part":"spec.firstPatient","text":"Earliest found: 12 volunteers, reported in November 1989","type":"claim","source":"scottRopi","quote":"The volunteers were all healthy men","checked":"2026-12-25"},
   {"part":"spec.maker","text":"AstraZeneca (Naropin)","type":"claim","source":"ropiSynth","quote":"Naropin ® (ropivacaine HCl) injection; prescribing information (Canada) AstraZeneca","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"},
-  {"part":"spec.route","text":"Epidural, nerve block and infiltration","type":"claim","source":"ropiSynth","quote":"epidural or spinal block, or by topical application or local infiltration.","checked":"2026-12-25"}
+  {"part":"spec.route","text":"Epidural, nerve block and infiltration","type":"claim","source":"ropiSynth","quote":"epidural or spinal block, or by topical application or local infiltration.","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C17H26N2O","type":"claim","source":"pc175805","quote":"MolecularFormula: C17H26N2O","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"dmNar","quote":"Ropivacaine hydrochloride is chemically described as","checked":"2026-12-25"},
+  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"dmNar","quote":"is supplied as the pure S-(-)-enantiomer","checked":"2026-12-25"}
 ]

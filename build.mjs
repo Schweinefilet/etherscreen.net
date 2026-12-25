@@ -22,11 +22,11 @@ try {
     const file = p.path === '404' ? '404.html' : (p.path ? p.path + '/' : '') + 'index.html';
     if (pages.has(file)) throw new Error(`Duplicate page: ${file}`);
     pages.add(file);
-    const pic = p.path === '404' ? null : 'cards/' + (p.path ? p.path.replace(/\//g, '-') : 'home') + '.png';
+    const pic = p.path === '404' ? null : 'cards/' + (p.path ? p.path.replace(/\//g, '-') : 'home') + '.jpg';
     out(file, site.shell(p, pic));
-    if (pic) { out(pic, card(p.cardTitle ?? p.title ?? 'etherscreen.net', p.section ?? '')); map.push(p.path); }
+    if (pic) { out(pic, card(p.cardTitle || p.title || 'etherscreen.net', p.section ?? '')); map.push(p.path); }
   }
-  for (const f of ['css', 'fonts', 'favicon.svg', 'img']) if (existsSync(join(ROOT, f))) cpSync(join(ROOT, f), join(stage, f), { recursive: true });
+  for (const f of ['css', 'fonts', 'favicon.svg', 'apple-touch-icon.png', 'img']) if (existsSync(join(ROOT, f))) cpSync(join(ROOT, f), join(stage, f), { recursive: true });
   const slim = readFileSync(join(ROOT, 'js/drape.js'), 'utf8').replace(/^\s*\/\/.*\n|^\s*\/\*.*\*\/\s*\n/gm, '').replace(/ +\/\/ [^\n`]*$/gm, '').replace(/^\s+/gm, '');
   out('js/drape.js', slim); // comments and indents stay here
   for (const f of ['site.js', 'map.js', 'compare.js', 'home.js', 'drape.json']) if (existsSync(join(ROOT, 'js', f))) cpSync(join(ROOT, 'js', f), join(stage, 'js', f));

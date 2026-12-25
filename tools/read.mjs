@@ -71,6 +71,8 @@ export async function read(url, fresh = false, look = false) {
   // The National Library of Medicine offers its open papers and abstracts to programs at these addresses.
   if (m = url.match(/ncbi\.nlm\.nih\.gov\/.*PMC(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=${m[1]}`;
   else if (m = url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)) from = `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${m[1]}&rettype=abstract&retmode=text`;
+  // PubChem offers its records to programs here. The page itself is empty until its scripts run.
+  else if (m = url.match(/^https:\/\/pubchem\.ncbi\.nlm\.nih\.gov\/compound\/(\d+)$/)) from = `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/${m[1]}/property/Title,MolecularFormula,IUPACName,SMILES,Charge,AtomStereoCount,DefinedAtomStereoCount,UndefinedAtomStereoCount/JSON`;
   let r, why;
   for (let i = 0; i < (from.includes('eutils') ? 5 : 2); i++) {
     if (from.includes('eutils')) await turn();
@@ -90,9 +92,9 @@ export async function read(url, fresh = false, look = false) {
     text = [['-layout'], []].map(o => execFileSync('pdftotext', [...o, p, '-'], { maxBuffer: 1e9 }).toString()).join('\n\n').replace(/[ \t]+/g, ' ');
   } else {
     const raw = new TextDecoder(/charset=([\w-]+)/i.exec(type)?.[1] || 'utf-8').decode(bytes);
-    text = type.includes('text/plain') ? raw : strip(raw);
+    text = from.includes('/rest/pug/') ? Object.entries(JSON.parse(raw).PropertyTable?.Properties?.[0] ?? {}).map(([k, v]) => `${k}: ${v}`).join('\n') : type.includes('text/plain') ? raw : strip(raw);
     // A PubMed record with no abstract is short, and that is all there is.
-    if (r.ok && r.status !== 202 && (look || (text.length < 400 && !from.includes('db=pubmed')) || (from.includes('db=pmc') && !/<body[\s>]/.test(raw)))) { text = await show(url); shown = true; }
+    if (r.ok && r.status !== 202 && (look || (text.length < 400 && !/db=pubmed|\/rest\/pug\//.test(from)) || (from.includes('db=pmc') && !/<body[\s>]/.test(raw)))) { text = await show(url); shown = true; }
   }
   if (!r.ok || (text.length < 3000 && REFUSAL.test(text))) throw new Error(`${r.status} from ${new URL(from).host}. ${REFUSAL.test(text) ? 'It refuses programs. Use another source.' : ''}`);
   if (text.length < 80) throw new Error('The page came back with no text in it.');

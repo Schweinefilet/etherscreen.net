@@ -63,7 +63,7 @@ export function setup(c) {
   };
 
   const compareIndex = () => Object.fromEntries([
-    ...d.DRUGS.map(x => ['drug-' + x.id, { n: x.name, k: 'Drugs', u: `/drugs/${x.id}/`, f: [['Class', d.CLASSES[x.cls][0]], ['Year', `${x.year}, ${x.yearIs}`], ['Who', x.who], ['Status', d.STATUS[x.status][0]], ...Object.entries(c.SPEC).filter(([k]) => x.spec?.[k]).map(([k, l]) => [l, bare(x.spec[k])]), ['In a line', bare(x.one)]] }]),
+    ...d.DRUGS.map(x => ['drug-' + x.id, { n: x.name, k: 'Drugs', u: `/drugs/${x.id}/`, f: [['Class', d.CLASSES[x.cls][0]], ['Year', `${x.year}, ${x.yearIs}`], ['Who', x.who], ['Status', d.STATUS[x.status][0]], ...(x.spec?.formula ? [['Formula', x.spec.formula]] : []), ...Object.entries(c.SPEC).filter(([k]) => x.spec?.[k]).map(([k, l]) => [l, bare(x.spec[k])]), ['In a line', bare(x.one)]] }]),
     ...d.PEOPLE.map(x => ['person-' + x.id, { n: x.name, k: 'People', u: `/people/${x.id}/`, f: [['Life', x.life], ['Country', x.country], ['In a line', bare(x.one)]] }]),
     ...known.map(p => ['country-' + p.id, { n: p.name, k: 'Countries', u: `/countries/${p.id}/`, f: countryFacts(p).filter(f => f[1]).map(([k, v]) => [k, v.replace(/<[^>]+>/g, '')]) }])
   ]);

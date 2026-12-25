@@ -16,7 +16,9 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
   - `tools/read.mjs` opens a source and keeps its text, `tools/fulltext.mjs` searches old books, and `tools/entry.mjs` checks, writes and verifies entries
   - `tools/links.mjs` asks every source whether it still answers, and `tools/online.mjs` runs that and the quote check in one go on a machine that can open websites
   - `tools/ENTRY-FORM.md` describes the form for writing entries and `tools/RESEARCH-BRIEF.md` is the brief for a research helper
-  - `tools/views.mjs`, `tools/views-extra.mjs` and `tools/card.mjs` draw the pages and the preview cards, with letters from `tools/glyphs.json`, made by `tools/make-glyphs.mjs`
+  - `tools/views.mjs`, `tools/views-extra.mjs` and `tools/card.mjs` draw the pages and the preview cards. A card is the page’s title on `tools/card-cloth.png`, with letters from `tools/glyphs.json`, made by `tools/make-glyphs.mjs`
+  - `tools/make-icons.py` makes the ground of the cards, `favicon.svg` and the phone icon from the full size render that `tools/make-drape.sh` leaves in its work folder
+  - `tools/structure.mjs` fetches the structure of a drug from PubChem into `data/structures.js` and draws it, and `tools/ring-layout.py` lays sugammadex out as an open ring. `check.mjs` counts the atoms of each drawing against its formula
   - `tools/make-drape.sh` makes the header’s cloth: `tools/drape-sim.mjs` hangs a sheet from the bar, `tools/drape-render.py` lights it with Blender’s path tracer, and `tools/drape-pack.py` packs the picture and the pose. `js/drape.js` lays the same cloth over the picture as a live one that can be pulled. The picture stays for readers without scripts or WebGL 2, or with reduced motion
   - `tools/browser.mjs` runs the browser checks
   - `tools/preview.mjs` packs every page into a phone preview for a viewer with no real addresses, and `tools/preview-check.mjs` tries it at 320, 390 and 400 pixels

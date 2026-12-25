@@ -24,5 +24,6 @@
   {"part":"spec.bloodGas","text":"0.47","type":"claim","source":"n2o","quote":"blood–gas partition coefficient = 0.47","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"New Zealand, November 27, 1986 (BOC)","type":"claim","source":"labNit","quote":"27 Nov 1986","checked":"2026-12-25"},
   {"part":"spec.maker","text":"BOC (New Zealand)","type":"claim","source":"labNit","quote":"BOC Limited","checked":"2026-12-25"},
-  {"part":"spec.gwp","text":"273","type":"claim","source":"epaGwp","quote":"Nitrous Oxide (N2O) has a GWP 273 times that of CO2 for a 100-year timescale.","checked":"2026-12-25"}
+  {"part":"spec.gwp","text":"273","type":"claim","source":"epaGwp","quote":"Nitrous Oxide (N2O) has a GWP 273 times that of CO2 for a 100-year timescale.","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"N2O","type":"claim","source":"pc948","quote":"MolecularFormula: N2O","checked":"2026-12-25"}
 ]

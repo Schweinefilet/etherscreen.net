@@ -50,6 +50,8 @@ Fields by section, besides `name` and `one`:
 
 Drug `spec.*` parts, each a short phrase with evidence: family, made, firstPatient, approvals, maker, who, route, replacedBy, left, aka, mac, bloodGas, gwp, origin. Leave out what no source gives, and the page leaves out the row. If you searched for it, add the field to `evidence/_searches.json` with the date and where you looked, and the page says “Not found”.
 
+Every drug shows its formula and skeletal structure. `node tools/structure.mjs get <id> <PubChem number>` fetches the record. In the entry, `spec.formula` holds the formula as PubChem writes it, quoted from the record (source address `https://pubchem.ncbi.nlm.nih.gov/compound/<number>`, grade B, quote `MolecularFormula: C13H16ClNO`). `spec.form` is one or two short sentences on which form is drawn: the salt it is given as, a mixture of mirror image forms, or a single isomer. Leave `spec.form` out when none of these applies.
+
 `works` says how a drug acts, in one to three sentences. `dose` gives the standard published dose, one sentence for each use, and is the only place where amounts may stand. Each of its sentences needs a grade A source, such as the current label or a primary paper.
 
 Use `status: unknown` when present use could not be confirmed. A single withdrawal does not establish worldwide withdrawal.

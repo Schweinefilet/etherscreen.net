@@ -21,5 +21,7 @@
   {"part":"spec.aka","text":"Morphium","type":"claim","source":"asa","quote":"It was initially named \"morphium\"","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Sertürner tried it on himself and three young volunteers","type":"claim","source":"morphineLetters","quote":"through self-administration and dosing three young volunteers","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, 1941","type":"claim","source":"labMor","quote":"Initial U.S. Approval: 1941","checked":"2026-12-25"},
-  {"part":"spec.maker","text":"Hospira (injection)","type":"claim","source":"labMor","quote":"Distributed by Hospira, Inc., Lake Forest, IL 60045 USA","checked":"2026-12-25"}
+  {"part":"spec.maker","text":"Hospira (injection)","type":"claim","source":"labMor","quote":"Distributed by Hospira, Inc., Lake Forest, IL 60045 USA","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C17H19NO3","type":"claim","source":"pc5288826","quote":"MolecularFormula: C17H19NO3","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the sulfate salt. The base is drawn.","type":"claim","source":"labMor","quote":"Morphine Sulfate Injection","checked":"2026-12-25"}
 ]

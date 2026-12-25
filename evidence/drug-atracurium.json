@@ -16,5 +16,8 @@
   {"part":"spec.firstPatient","text":"Earliest found: a report in February 1981","type":"claim","source":"payne","quote":"A preliminary assessment of atracurium, a new competitive neuromuscular blocking agent","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Hospira (2021 label)","type":"claim","source":"labAtr","quote":"Lake Forest, IL 60045 USA","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injection: 10 mg/mL (besylate).","checked":"2026-12-25"},
-  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labAtr","quote":"Atracurium besylate should be administered intravenously.","checked":"2026-12-25"}
+  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labAtr","quote":"Atracurium besylate should be administered intravenously.","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C53H72N2O12+2","type":"claim","source":"pc47319","quote":"MolecularFormula: C53H72N2O12+2","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the besylate salt. The positive ion is drawn.","type":"claim","source":"labAtr","quote":"atracurium besylate injection","checked":"2026-12-25"},
+  {"part":"spec.form","text":"It is a mixture of ten isomers, so the drawing shows no wedges.","type":"claim","source":"labAtr","quote":"results in only ten, instead of sixteen, possible different isomers","checked":"2026-12-25"}
 ]

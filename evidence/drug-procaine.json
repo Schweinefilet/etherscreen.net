@@ -20,5 +20,7 @@
   {"part":"spec.aka","text":"Novocain, Novocaine","type":"claim","source":"einhornHall","quote":"the substance he first named procaine, later to be known as Novocain","checked":"2026-12-25","also":[{"source":"asa","quote":"Procaine (Novocaine)","checked":"2026-12-25"}]},
   {"part":"spec.replacedBy","text":"[[drug-lidocaine|Lidocaine]] in most uses","type":"claim","source":"einhornHall","quote":"Although it has been replaced by Lidocaine, Novocain is still used today","checked":"2026-12-25","also":[{"source":"rscProcaine","quote":"procaine's days were almost over as a local anaesthetic","checked":"2026-12-25"}]},
   {"part":"spec.maker","text":"Hospira (2007 label)","type":"claim","source":"labNov","quote":"HOSPIRA, INC., LAKE FOREST, IL 60045 USA","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"}
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C13H20N2O2","type":"claim","source":"pc4914","quote":"MolecularFormula: C13H20N2O2","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labNov","quote":"procaine hydrochloride injection","checked":"2026-12-25"}
 ]

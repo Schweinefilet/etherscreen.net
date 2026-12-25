@@ -17,5 +17,7 @@
   {"part":"spec.firstPatient","text":"Earliest found: Mary Walker’s two patients with myasthenia, 1935","type":"claim","source":"litflWalker","quote":"two cases where myasthenia was relieved by prostigmin","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, 1939","type":"claim","source":"labNeo","quote":"Initial U.S. Approval: 1939","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Roche (Prostigmin)","type":"claim","source":"litflWalker","quote":"The action of prostigmin (Roche) in neuromuscular disorders.","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injection: 500 micrograms/mL (methylsulfate) in 1 mL ampoule","checked":"2026-12-25"}
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injection: 500 micrograms/mL (methylsulfate) in 1 mL ampoule","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C12H19N2O2+","type":"claim","source":"pc4456","quote":"MolecularFormula: C12H19N2O2+","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the methylsulfate salt. The positive ion is drawn.","type":"claim","source":"labNeo","quote":"Neostigmine Methylsulfate Injection","checked":"2026-12-25"}
 ]

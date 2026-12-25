@@ -1,6 +1,7 @@
 // Every page of the site as HTML. build.mjs calls this and writes the files.
 import { KINDS, entries, bare, slug, linksIn, partsOf, cites, sentences } from './lib.mjs';
 import * as extra from './views-extra.mjs';
+import { svg, pretty } from './structure.mjs';
 
 export const MONTHS = 'January February March April May June July August September October November December'.split(' ');
 export const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -77,10 +78,19 @@ export function setup(d, { links, ledger, SITE }) {
   };
   const TYPES = { person: x => ({ '@type': 'Person', name: x.name, ...(x.born && !/ and /.test(x.name) && { birthDate: String(x.born) }), ...(x.died && { deathDate: String(x.died) }) }), drug: x => ({ '@type': 'Drug', name: x.name, ...(x.spec?.aka && { alternateName: bare(x.spec.aka) }) }), place: x => ({ '@type': 'Place', name: x.name, address: x.where, ...(x.lat && { geo: { '@type': 'GeoCoordinates', latitude: +x.lat, longitude: +x.lon } }) }) };
 
+  // The formula and the skeletal structure, small and inside the entry. The drawing comes from data/structures.js.
+  function molecule(x, rows, f) {
+    const s = d.STRUCTURES[x.id]; if (!s) return '';
+    const noted = p => x.spec?.[p] ? f.mark([...new Set(rows('spec.' + p).flatMap(cites).map(c => c.source))]) : '', pics = (s.parts ?? []).map(p => svg(p, (s.parts.length > 1 ? p.title : x.name).toLowerCase())), wide = pics.some(p => +p.match(/width="(\d+)"/)[1] > 310);
+    const formula = (s.parts ?? []).map(p => p.formula).reduce((t, m) => t.replace(m, pretty(m)), x.spec?.formula ?? '');
+    return `<figure class="molecule${wide ? ' wide' : ''}">${pics.join('')}<figcaption>${formula ? `<b>${formula}</b>${noted('formula')}` : ''}${x.spec?.form ? ` ${link(x.spec.form)}${noted('form')}` : ''}</figcaption></figure>`;
+  }
+
   function entryPage(kind, x) {
     const K = KINDS[kind], ref = `${kind}-${x.id}`, L = ledger(kind, x.id) ?? [], f = notes(), rows = p => L.filter(r => r.part === p), list = d[K.list], i = list.indexOf(x), prev = list[i - 1], next = list[i + 1];
+    const one = `<div class="one">${f.prose(rows('one'), x.one)}</div>${kind === 'drug' ? molecule(x, rows, f) : ''}`;
     const text = K.parts.map(p => (K.parts.length > 1 ? `<h2>${{ happened: 'What happened', why: 'Why', changed: 'What changed' }[p]}</h2>` : '') + f.prose(rows(p), x[p])).join('');
-    const one = `<div class="one">${f.prose(rows('one'), x.one)}</div>`, how = ['works', 'dose'].map((p, i) => x[p] ? box(['How it works', x.status === 'gone' ? 'Dose when it was in use' : 'Standard dose'][i], f.prose(rows(p), x[p])) : '').join(''), dis = x.disagree ? box('Where the sources disagree', f.prose(rows('disagree'), x.disagree)) : '';
+    const how = ['works', 'dose'].map((p, i) => x[p] ? box(['How it works', x.status === 'gone' ? 'Dose when it was in use' : 'Standard dose'][i], f.prose(rows(p), x[p])) : '').join(''), dis = x.disagree ? box('Where the sources disagree', f.prose(rows('disagree'), x.disagree)) : '';
     const spec = kind === 'drug' ? box('Spec sheet', dl(Object.entries(SPEC).map(([k, label]) => { const r = rows('spec.' + k); return [label, x.spec?.[k] ? link(x.spec[k]) + (r.length ? f.mark([...new Set(r.flatMap(cites).map(c => c.source))]) : '') : ['mac', 'bloodGas', 'gwp'].includes(k) && x.cls !== 'vol' ? undefined : k === 'left' && x.status === 'use' || k === 'replacedBy' && x.status !== 'gone' ? undefined : SEARCHED[ref]?.[k] ? '<span class="mute">Not found</span>' : undefined]; }))) : '';
     const others = kind === 'drug' ? d.DRUGS.filter(o => o.cls === x.cls && o !== x) : [], dates = eventsOf(ref), back = (into[ref] ?? []), F = facts[kind]?.(x) ?? [];
     const side = [kind === 'drug' ? syringe(x.cls, x.name, 'Date', 'Initials') : '', x.picture ? picture(x.picture) : '', F.some(r => r[1]) ? box('Data', dl(F)) : '', spec, X.side?.(kind, x) ?? '', dates.length ? box('On the timeline', dates.slice(0, 8).map(e => `<p><b>${when(e.on)}</b><br>${bare(e.text)}</p>`).join('')) : '',
@@ -151,8 +161,10 @@ ${box('Wander', `<p><a id="random" href="${href(daily(all.filter(e => e.kind !==
 <meta name="description" content="${esc(p.desc ?? '')}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${p.path === '404' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">
-<meta property="og:title" content="${esc(p.title || 'etherscreen.net')}"><meta property="og:description" content="${esc(p.desc ?? '')}"><meta property="og:url" content="${url}"><meta property="og:type" content="${p.crumb ? 'article' : 'website'}"><meta property="og:site_name" content="etherscreen.net"><meta property="og:image" content="${SITE}/${pic}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`}
+<meta property="og:title" content="${esc(p.title || 'etherscreen.net')}"><meta property="og:description" content="${esc(p.desc ?? '')}"><meta property="og:url" content="${url}"><meta property="og:type" content="${p.crumb ? 'article' : 'website'}"><meta property="og:site_name" content="etherscreen.net"><meta property="og:image" content="${SITE}/${pic}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="${esc(p.title || 'etherscreen.net')}, on the green cloth of an ether screen"><meta name="twitter:card" content="summary_large_image">`}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#16302d">
 <link rel="alternate" type="application/atom+xml" title="etherscreen.net" href="/feed.xml">
 <link rel="preload" href="/fonts/archivo-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">

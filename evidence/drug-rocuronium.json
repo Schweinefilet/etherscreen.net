@@ -18,5 +18,7 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labRoc","quote":"ROCURONIUM BROMIDE injection, for intravenous use","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Zemuron","type":"claim","source":"dfZem","quote":"ZEMURON","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: Wierda and colleagues, April 1990","type":"claim","source":"wierdaRoc","quote":"CLINICAL OBSERVATIONS ON THE NEUROMUSCULAR BLOCKING ACTION OF ORG 9426","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25"}
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C32H53N2O4+","type":"claim","source":"pc441290","quote":"MolecularFormula: C32H53N2O4+","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"labRoc","quote":"Rocuronium bromide is a nondepolarizing neuromuscular blocking agent","checked":"2026-12-25"}
 ]

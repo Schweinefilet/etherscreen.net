@@ -18,5 +18,8 @@
   {"part":"spec.firstPatient","text":"Earliest found: six volunteers, reported in February 1991","type":"claim","source":"karhu","quote":"six healthy male volunteers.","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Orion, and Hospira in the United States","type":"claim","source":"dexHist","quote":"Farmos Group Ltd. merged with Orion Pharmaceuticals","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25"},
-  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labDex","quote":"(dexmedetomidine hydrochloride) injection, for intravenous use","checked":"2026-12-25"}
+  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labDex","quote":"(dexmedetomidine hydrochloride) injection, for intravenous use","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C13H16N2","type":"claim","source":"pc5311068","quote":"MolecularFormula: C13H16N2","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labDex","quote":"Dexmedetomidine hydrochloride is a central alpha2-adrenergic agonist","checked":"2026-12-25"},
+  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"labDex","quote":"S-enantiomer of medetomidine","checked":"2026-12-25"}
 ]

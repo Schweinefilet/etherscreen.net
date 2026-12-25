@@ -15,5 +15,7 @@
   {"part":"spec.made","text":"Discovered by William Ramsay, 1898","type":"claim","source":"xenon","quote":"In 1898, Sir William Ramsay who was a Professor of Chemistry at University College London discovered Xenon.","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Given by Stuart Cullen and Gross, 1951","type":"claim","source":"xenon","quote":"Xenon was used as a surgical anesthetic agent for the first time by Stuart C. Cullen and Gross in 1951","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
-  {"part":"spec.gwp","text":"None, it is part of the atmosphere","type":"claim","source":"xenon","quote":"Xenon has no undesirable ecological effects since it is a naturally occurring gas in Earth's atmosphere.","checked":"2026-12-25"}
+  {"part":"spec.gwp","text":"None, it is part of the atmosphere","type":"claim","source":"xenon","quote":"Xenon has no undesirable ecological effects since it is a naturally occurring gas in Earth's atmosphere.","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"Xe","type":"claim","source":"pc23991","quote":"MolecularFormula: Xe","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Xenon is a single atom, so there are no bonds to draw.","type":"claim","source":"pc23991","quote":"SMILES: [Xe]","checked":"2026-12-25"}
 ]

@@ -18,5 +18,7 @@
   {"part":"spec.approvals","text":"United States, April 30, 1984","type":"claim","source":"obNorcuron","quote":"Apr 30, 1984","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Organon (Norcuron)","type":"claim","source":"obNorcuron","quote":"Organon USA Inc","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative","type":"claim","source":"whoEml","quote":"Powder for injection: 10 mg (bromide) in vial.","checked":"2026-12-25"},
-  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labVec","quote":"Vecuronium bromide for injection is for intravenous use only.","checked":"2026-12-25"}
+  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labVec","quote":"Vecuronium bromide for injection is for intravenous use only.","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C34H57N2O4+","type":"claim","source":"pc39765","quote":"MolecularFormula: C34H57N2O4+","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"labVec","quote":"1-methylpiperidinium bromide, diacetate","checked":"2026-12-25"}
 ]

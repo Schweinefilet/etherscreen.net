@@ -18,5 +18,7 @@
   {"part":"spec.approvals","text":"United States, December 20, 1985","type":"claim","source":"obVersed","quote":"Dec 20, 1985","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Hoffmann-La Roche","type":"claim","source":"walserMid","quote":"worked for the pharmaceutical company Hoffmann-La Roche","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Preoperative medication and sedation for short-term procedures","checked":"2026-12-25"},
-  {"part":"spec.route","text":"Intravenous, intramuscular, rectal, nasal and oral","type":"claim","source":"labMid","quote":"Intravenous (i.v.), intramuscular (i.m.), rectal, intranasal or oral","checked":"2026-12-25"}
+  {"part":"spec.route","text":"Intravenous, intramuscular, rectal, nasal and oral","type":"claim","source":"labMid","quote":"Intravenous (i.v.), intramuscular (i.m.), rectal, intranasal or oral","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C18H13ClFN3","type":"claim","source":"pc4192","quote":"MolecularFormula: C18H13ClFN3","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Dissolved as the hydrochloride salt. The base is drawn.","type":"claim","source":"labMid","quote":"to produce the ‘hydrochloride’ of","checked":"2026-12-25"}
 ]

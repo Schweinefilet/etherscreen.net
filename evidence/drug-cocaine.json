@@ -22,5 +22,7 @@
   {"part":"spec.origin","text":"Coca leaves","type":"claim","source":"redmanCoc","quote":"Cocaine is obtained from coca leaves.","checked":"2026-12-25"},
   {"part":"spec.route","text":"Nasal (Goprelto)","type":"claim","source":"gopLabel","quote":"GOPRELTO (cocaine hydrochloride) nasal solution for intranasal use","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Goprelto (cocaine hydrochloride)","type":"claim","source":"gopLabel","quote":"GOPRELTO (cocaine hydrochloride) nasal solution for intranasal use","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"}
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C17H21NO4","type":"claim","source":"pc446220","quote":"MolecularFormula: C17H21NO4","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"gopLabel","quote":"GOPRELTO (cocaine hydrochloride) nasal solution","checked":"2026-12-25"}
 ]

@@ -18,5 +18,6 @@
   {"part":"spec.family","text":"Alkylphenol","type":"claim","source":"glenEssay","quote":"a range of related alkyl phenols","checked":"2026-12-25"},
   {"part":"spec.made","text":"First seen to work, in mice, May 1973","type":"claim","source":"glenEssay","quote":"was first observed in mice.","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Kay and Rolly, Belgium, 1977","type":"claim","source":"glenEssay","quote":"The first study by Kay and Rolly in Belgium in 1977","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25"}
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C12H18O","type":"claim","source":"pc4943","quote":"MolecularFormula: C12H18O","checked":"2026-12-25"}
 ]

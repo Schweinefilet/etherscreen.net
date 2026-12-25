@@ -22,5 +22,7 @@
   {"part":"spec.maker","text":"Astra","type":"claim","source":"reigstadLocal","quote":"Astra kalte produktet Xylocain","checked":"2026-12-25","also":[{"source":"asa","quote":"They sold the rights to Astra AB in Sweden","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"who25","quote":"Medicines, 2025 (including the 24th WHO Model List of Essential Medicines","checked":"2026-12-25","also":[{"source":"who25","quote":"Lidocaine Modify formulation descriptions to better EML & EMLc describe available dosage forms.","checked":"2026-12-25"}]},
   {"part":"spec.route","text":"Injection, topical","type":"claim","source":"who25","quote":"lidocaine Injection ... Topical forms","checked":"2026-12-25"},
-  {"part":"spec.aka","text":"Lignocaine, Xylocain, Xylocaine, LL30","type":"claim","source":"holmdahl","quote":"Xylocain (lidocaine, lignocaine)","checked":"2026-12-25","also":[{"source":"asa","quote":"Lignocaine (Xylocaine) ... Its laboratory name was \"compound LL30\"","checked":"2026-12-25"}]}
+  {"part":"spec.aka","text":"Lignocaine, Xylocain, Xylocaine, LL30","type":"claim","source":"holmdahl","quote":"Xylocain (lidocaine, lignocaine)","checked":"2026-12-25","also":[{"source":"asa","quote":"Lignocaine (Xylocaine) ... Its laboratory name was \"compound LL30\"","checked":"2026-12-25"}]},
+  {"part":"spec.formula","text":"C14H22N2O","type":"claim","source":"pc3676","quote":"MolecularFormula: C14H22N2O","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labLid","quote":"lidocaine hydrochloride","checked":"2026-12-25"}
 ]

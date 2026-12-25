@@ -15,5 +15,7 @@
   {"part":"spec.aka","text":"Ultiva","type":"claim","source":"dcUlt","quote":"administration of ULTIVA","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: 24 surgical patients, reported in November 1993","type":"claim","source":"westRemi","quote":"24 patients undergoing elective inpatient surgery","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Glaxo Wellcome","type":"claim","source":"remi","quote":"the team at Glaxo Wellcome, who had discovered remifentanil","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-25"}
+  {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C20H28N2O5","type":"claim","source":"pc60815","quote":"MolecularFormula: C20H28N2O5","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"dcUlt","quote":"Generic name: remifentanil hydrochloride","checked":"2026-12-25"}
 ]

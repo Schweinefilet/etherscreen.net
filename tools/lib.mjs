@@ -33,7 +33,7 @@ export const ROWS = {
   event: { file: 'events', list: 'EVENTS', target: 250 },
   news:  { file: 'news', list: 'NEWS', target: 0 }
 };
-const EXTRA = { sources: ['SOURCES'], drugs: ['CLASSES', 'STATUS'], figures: ['FIGURES'], world: ['WORLD'], workforce: ['WORKFORCE'], pictures: ['PICTURES'], causes: ['CAUSES'], waveforms: ['WAVEFORMS'], news: ['WANTED'], site: ['SITE_PAGES', 'CHANGES'] };
+const EXTRA = { sources: ['SOURCES'], drugs: ['CLASSES', 'STATUS'], figures: ['FIGURES'], world: ['WORLD'], workforce: ['WORKFORCE'], pictures: ['PICTURES'], causes: ['CAUSES'], waveforms: ['WAVEFORMS'], news: ['WANTED'], site: ['SITE_PAGES', 'CHANGES'], structures: ['STRUCTURES'] };
 
 export function load(root = ROOT) {
   const have = readdirSync(join(root, 'data')).filter(f => f.endsWith('.js')).map(f => f.slice(0, -3));
@@ -41,7 +41,7 @@ export function load(root = ROOT) {
   const names = [...new Set([...Object.values(KINDS), ...Object.values(ROWS)].map(k => k.list).concat(Object.values(EXTRA).flat()))];
   const d = vm.runInNewContext(`${code}\n;({${names.map(n => `${n}: typeof ${n} === 'undefined' ? undefined : ${n}`).join(',')}})`);
   for (const k of [...Object.values(KINDS), ...Object.values(ROWS)]) d[k.list] ??= [];
-  d.PICTURES ??= []; d.CAUSES ??= {}; d.WANTED ??= []; d.WAVEFORMS ??= []; d.SITE_PAGES ??= []; d.CHANGES ??= [];
+  d.PICTURES ??= []; d.CAUSES ??= {}; d.WANTED ??= []; d.WAVEFORMS ??= []; d.SITE_PAGES ??= []; d.CHANGES ??= []; d.STRUCTURES ??= {};
   const searched = join(root, 'evidence', '_searches.json'); d.SEARCHED = existsSync(searched) ? JSON.parse(readFileSync(searched, 'utf8')) : {};
   return d;
 }

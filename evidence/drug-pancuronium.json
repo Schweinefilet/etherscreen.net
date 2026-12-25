@@ -16,5 +16,7 @@
   {"part":"spec.firstPatient","text":"Baird and Reid, pilot study, 1967","type":"claim","source":"bairdPilot","quote":"pancuronium bromide. A pilot study in man. Baird WL, Reid AM.","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Hospira (2019 label)","type":"claim","source":"labPan","quote":"Distributed by Hospira, Inc., Lake Forest, IL 60045 USA","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25"},
-  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labPan","quote":"Pancuronium Bromide Injection, USP is for intravenous use only.","checked":"2026-12-25"}
+  {"part":"spec.route","text":"Intravenous","type":"claim","source":"labPan","quote":"Pancuronium Bromide Injection, USP is for intravenous use only.","checked":"2026-12-25"},
+  {"part":"spec.formula","text":"C35H60N2O4+2","type":"claim","source":"pc441289","quote":"MolecularFormula: C35H60N2O4+2","checked":"2026-12-25"},
+  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"labPan","quote":"Generic name: pancuronium bromide","checked":"2026-12-25"}
 ]

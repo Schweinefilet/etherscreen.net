@@ -2,6 +2,7 @@
 // Checks the data files: links resolve, sources exist, every field an entry needs is there, house rules hold.
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { count } from './tools/structure.mjs';
 import { KINDS, ROWS, ROOT, load, entries, slug, style, linksIn, partsOf } from './tools/lib.mjs';
 
 const d = load(), problems = [], used = new Set(), bad = (where, what) => problems.push(`${where}: ${what}`);
@@ -33,6 +34,14 @@ for (const { kind, x, ref } of all) {
   if (kind !== 'page' || x.sources) cite(ref, x.sources);
 }
 for (const x of d.DRUGS) { if (!d.CLASSES[x.cls]) bad('drug-' + x.id, 'unknown class'); if (!d.STATUS[x.status]) bad('drug-' + x.id, 'unknown status'); if (x.from && !d.DRUGS.some(o => o.id === x.from)) bad('drug-' + x.id, `came from ${x.from}, which has no entry`); }
+// Every drug shows its formula and structure. The atoms in the drawing are counted against the formula, and the formula in the entry has to be that one.
+for (const x of d.DRUGS) {
+  const s = d.STRUCTURES[x.id], w = 'drug-' + x.id;
+  if (!s) { bad(w, 'no structure. Run node tools/structure.mjs get'); continue; }
+  if (s.none) { if (!x.spec?.form) bad(w, 'has no structure and does not say why'); continue; }
+  for (const p of s.parts) { if (count(p) !== p.formula) bad(w, `the drawing has ${count(p)}, the formula is ${p.formula}`); if (!x.spec?.formula?.split(' ').includes(p.formula)) bad(w, `the entry does not give the formula ${p.formula}`); if (!d.SOURCES['pc' + p.cid]) bad(w, `no source for PubChem ${p.cid}`); }
+}
+for (const k of Object.keys(d.STRUCTURES)) if (!d.DRUGS.some(x => x.id === k)) bad('structure ' + k, 'no such drug');
 for (const x of d.PEOPLE) for (const t of [...(x.teachers ?? []), ...(x.students ?? [])]) if (!d.PEOPLE.some(o => o.id === t)) bad('person-' + x.id, `no person called ${t}`);
 for (const x of d.CASES) { if (x.cause && !d.CAUSES[x.cause]) bad('case-' + x.id, 'unknown cause'); }
 for (const x of d.PLACES) if (!(Math.abs(x.lat) <= 90 && Math.abs(x.lon) <= 180)) bad('place-' + x.id, 'no position for the map');
@@ -52,7 +61,7 @@ if (d.SOURCES.gaws16) used.add('gaws16');
 const byUrl = {};
 for (const [k, s] of Object.entries(d.SOURCES)) { if (!used.has(k)) bad('source ' + k, 'nothing cites it'); if (!/^https?:\/\//.test(s[1])) bad('source ' + k, 'bad address'); if (/[\u2013\u2014]/.test(s[0])) bad('source ' + k, 'dash in the label'); if (byUrl[s[1]]) bad('source ' + k, `same address as ${byUrl[s[1]]}`); byUrl[s[1]] = k; }
 for (const p of d.SITE_PAGES) { if (/[\u2013\u2014]/.test(p.html)) bad('page ' + p.id, 'dash used as punctuation'); }
-for (const f of ['build.mjs', 'css/site.css', 'js/site.js', 'js/map.js', 'img/drape.webp', 'js/drape.js', 'js/drape.json', 'favicon.svg']) if (!existsSync(join(ROOT, f))) bad(f, 'missing');
+for (const f of ['build.mjs', 'css/site.css', 'js/site.js', 'js/map.js', 'img/drape.webp', 'js/drape.js', 'js/drape.json', 'favicon.svg', 'apple-touch-icon.png', 'tools/card-cloth.png', 'tools/glyphs.json']) if (!existsSync(join(ROOT, f))) bad(f, 'missing');
 
 if (problems.length) { console.log(problems.join('\n')); console.log(`\n${problems.length} to fix`); process.exit(1); }
 console.log(`All good. ${Object.values(KINDS).filter(K => d[K.list].length).map(K => `${d[K.list].length} ${K.title.toLowerCase()}`).join(', ')}, ${d.EVENTS.length} events, ${d.TERMS.length} terms, ${Object.keys(d.SOURCES).length} sources.`);
