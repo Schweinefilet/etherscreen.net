@@ -34,7 +34,7 @@ const EVENTS = [
   { id: "1942-griffith", on: "1942-01-23", kind: "Drug", text: "[[person-griffith|Griffith and Johnson]] use [[drug-curare|curare]] during an operation in Montreal.", sources: ["casGriffith"] },
   { id: "1943-blade", on: "1943-02-13", kind: "Kit", text: "[[person-macintosh|Robert Macintosh]] publishes his curved [[kit-blade|laryngoscope blade]] in the Lancet.", sources: ["lMacBlade"] },
   { id: "1946-smith", on: "1946-01-10", kind: "First", text: "[[person-smith|Scott Smith]] is given [[drug-curare|curare]] while awake to test whether it dulls the mind.", sources: ["cur"] },
-  { id: "1947-woolley-roe", on: "1947-10-13", kind: "Case", text: "[[case-woolley-roe|Albert Woolley and Cecil Roe]] are paralyzed after spinal anesthetics for minor operations in Chesterfield.", sources: ["roeCourt"] },
+  { id: "1947-woolley-roe", on: "1947-10-13", kind: "Case", text: "[[case-woolley-roe|Albert Woolley and Cecil Roe]] are paralyzed after spinal anesthetics for minor operations in Chesterfield.", sources: ["roeCourt", "asa"] },
   { id: "1951-xenon", on: "1951", kind: "First", text: "Stuart Cullen and a colleague give [[drug-xenon|xenon]] for surgery for the first time.", sources: ["xenon"] },
   { id: "1952-ibsen", on: "1952-08-27", kind: "First", text: "[[person-ibsen|Bjørn Ibsen]] ventilates [[case-ebert|Vivi Ebert]] by hand in Copenhagen.", sources: ["ibs"] },
   { id: "1953-apgar", on: "1953", kind: "Safety", text: "[[person-apgar|Virginia Apgar]] publishes the score for newborns that has her name.", sources: ["apg"] },

@@ -39,7 +39,7 @@ const CASES = [
   happened: "On October 13, 1947, Albert Woolley and Cecil Roe had minor operations at a hospital in Chesterfield. Malcolm Graham gave each of them a spinal anesthetic. The drug was cinchocaine, sold as Nupercaine. It came in glass ampoules. Both men were left paralyzed from the waist down. They sued the hospital and Graham.",
   why: "The ampoules had been kept in phenol, a disinfectant, to sterilize the glass. Graham looked at each one for cracks before he used it. The court accepted that phenol had leaked in through cracks too fine to see. [[person-macintosh|Robert Macintosh]] warned of that danger in a book, but it came out in 1951.",
   changed: "The case reached the Court of Appeal in April 1954. The judges ruled that Graham had not been negligent. In 1947, they said, a competent anesthetist would not have known of the risk. Woolley and Roe lost.\n\nThe ruling set out that doctors are judged by what was known at the time. See also [[case-las-vegas|the Las Vegas vials]], a later case of contaminated drugs.",
-  sources: ["roeCourt", "mmwrVegas"]
+  sources: ["roeCourt", "asa", "mmwrVegas"]
 },
 {
   id: "ebert", name: "Vivi Ebert", year: 1952, where: "Copenhagen, Denmark", cause: "breathing",
@@ -68,10 +68,10 @@ const CASES = [
   people: [],
   notPeople: "Suburban General, Sudbury General, General Hospital, In December",
   one: "Mixed-up pipes at a new emergency wing in Sudbury killed at least nine patients in 1973.",
-  happened: "Sudbury General Hospital opened new emergency rooms in May 1973. The gas lines behind the wall had been swapped, so the oxygen outlet gave [[drug-nitrous|nitrous oxide]]. Patients who were short of oxygen were given a gas with none in it. Later, 23 deaths there looked suspicious. An inquest tied at least nine of them to the gas.",
-  why: "The plans for the gas system were wrong. Nobody tested the gas before patients came in. Some blamed the hospital, but most of the focus was on the contractor and the architect. In the end no specific fault was assigned.",
-  changed: "In 1977 the same fault was found at Suburban General Hospital in Norristown, Pennsylvania. About 300 patients there had been given nitrous oxide by mistake, and as many as five may have died of it.\n\nIn December 1987 two patients died in the same way at a national hospital in Kyushu, Japan. A third patient objected to the mask, and the doctor sniffed the gas and found the mistake. Japan adopted a national standard for hospital gas pipes in 1990. [[case-murphey|Charlene Murphey]] died after a mix-up of drugs.",
-  sources: ["cbcSudbury", "timeNorristown", "apsfJapan", "nprVandy"]
+  happened: "Sudbury General Hospital opened new emergency rooms in May 1973. The gas lines behind the wall had been swapped, so the oxygen outlet gave [[drug-nitrous|nitrous oxide]]. Patients who were short of oxygen were given a gas with none in it. Later, 23 deaths there looked suspicious, and a jury of five sat for at least eight weeks. An inquest tied at least nine of them to the gas.",
+  why: "The plans for the gas system were wrong. Nobody tested the gas before patients came in. A member of the Ontario legislature said in March 1974 that, by the evidence at the inquest, a national code from 1963 would probably have prevented it. The province had not adopted that code. Some blamed the hospital, but most of the focus was on the contractor and the architect. In the end no specific fault was assigned.",
+  changed: "In May 1974 the health minister told the legislature that he would accept what the coroner’s jury and its experts had recommended, as far as it could be done. In 1977 the same fault was found at Suburban General Hospital in Norristown, Pennsylvania. About 300 patients there had been given nitrous oxide by mistake, and as many as five may have died of it.\n\nIn December 1987 two patients died in the same way at a national hospital in Kyushu, Japan. A third patient objected to the mask, and the doctor sniffed the gas and found the mistake. Japan adopted a national standard for hospital gas pipes in 1990. [[case-murphey|Charlene Murphey]] died after a mix-up of drugs.",
+  sources: ["cbcSudbury", "olaMar74", "olaMay74", "timeNorristown", "apsfJapan", "nprVandy"]
 },
 {
   id: "albright", name: "The bupivacaine editorial", year: 1979, where: "Stanford, United States", cause: "toxicity",

@@ -19,7 +19,7 @@
   {"part":"spec.firstPatient","text":"Earliest found: Michael Johnstone, reported in September 1956","type":"claim","source":"johnstone56","quote":"1956 Sep","checked":"2026-12-25","also":[{"source":"johnstone56","quote":"The human cardiovascular response to fluothane anaesthesia","checked":"2026-12-25"}]},
   {"part":"spec.approvals","text":"United States, 1958","type":"claim","source":"giesecke","quote":"The drug was approved by the FDA in 1958","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Imperial Chemical Industries","type":"claim","source":"ulsterClouds","quote":"Halothane was first synthesised in 1951 in the laboratories of ICI by Charles Suckling","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Listed in 1977, removed in 2025","type":"claim","source":"emlHalo","quote":"Removed in 2025 (TRS 1064) for Anaesthetics and therapeutic gases","checked":"2026-12-25"},
+  {"part":"spec.who","text":"Listed in 1977, removed in 2025","type":"claim","source":"emlHalo","quote":"First added in 1977 (TRS 615) for Anaesthetics and therapeutic gases Removed in 2025 (TRS 1064)","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Fluothane","type":"claim","source":"johnstone56","quote":"The human cardiovascular response to fluothane anaesthesia","checked":"2026-12-25"},
   {"part":"spec.mac","text":"0.75%","type":"claim","source":"macTable","quote":"Halothane 2.4 220 50.2 0.75","checked":"2026-12-25"},
   {"part":"spec.left","text":"Liver damage in some patients","type":"claim","source":"who23","quote":"Halothane has also been associated with hepatotoxicity that in some cases can lead to liver failure","checked":"2026-12-25"},

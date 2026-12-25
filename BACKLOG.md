@@ -17,17 +17,17 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | drug | Flumazenil | written drug-flumazenil |  |
 | drug | Physostigmine | written drug-physostigmine |  |
 | drug | Edrophonium | written drug-edrophonium |  |
-| drug | Mivacurium | open | |
-| drug | Cisatracurium | open | |
-| drug | Gallamine | open | |
-| drug | Gantacurium | open | |
+| drug | Mivacurium | written drug-mivacurium |  |
+| drug | Cisatracurium | written drug-cisatracurium |  |
+| drug | Gallamine | written drug-gallamine |  |
+| drug | Gantacurium | written drug-gantacurium |  |
 | drug | Sufentanil | written drug-sufentanil |  |
 | drug | Alfentanil | written drug-alfentanil |  |
-| drug | Carfentanil | open | |
+| drug | Carfentanil | written drug-carfentanil |  |
 | drug | Meperidine | written drug-meperidine |  |
 | drug | Methadone | written drug-methadone |  |
 | drug | Hydromorphone | written drug-hydromorphone |  |
-| drug | Oliceridine | open | |
+| drug | Oliceridine | written drug-oliceridine |  |
 | drug | Methohexital | written drug-methohexital |  |
 | drug | Propanidid | written drug-propanidid |  |
 | drug | Droperidol | written drug-droperidol |  |
@@ -37,70 +37,70 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | drug | Divinyl ether | written drug-divinyl-ether |  |
 | drug | Ethyl chloride | written drug-ethyl-chloride |  |
 | drug | Fluroxene | written drug-fluroxene |  |
-| drug | Tetracaine | open | |
-| drug | Cinchocaine | open | |
-| drug | Chloroprocaine | open | |
-| drug | Mepivacaine | open | |
-| drug | Prilocaine | open | |
-| drug | Articaine | open | |
-| drug | Benzocaine | open | |
-| drug | Etidocaine | open | |
+| drug | Tetracaine | written drug-tetracaine |  |
+| drug | Cinchocaine | written drug-cinchocaine |  |
+| drug | Chloroprocaine | written drug-chloroprocaine |  |
+| drug | Mepivacaine | written drug-mepivacaine |  |
+| drug | Prilocaine | written drug-prilocaine |  |
+| drug | Articaine | written drug-articaine |  |
+| drug | Benzocaine | written drug-benzocaine |  |
+| drug | Etidocaine | written drug-etidocaine |  |
 | drug | Ondansetron | written drug-ondansetron |  |
 | drug | Lipid emulsion | written drug-lipid-emulsion |  |
 | drug | Oxygen | written drug-oxygen |  |
-| person | Hua Tuo | open | |
-| person | Ibn Sina and the sleeping sponge | open | |
-| person | Humphry Davy | open | |
-| person | Henry Hill Hickman | open | |
-| person | Charles Jackson | open | |
-| person | Gardner Colton | open | |
-| person | Fanny Longfellow | open | |
-| person | Joseph Clover | open | |
-| person | Frederic Hewitt | open | |
-| person | Agatha Hodgins | open | |
-| person | Mary Botsford | open | |
-| person | Fidel Pagés | open | |
-| person | Achille Dogliotti | open | |
-| person | Manuel Martínez Curbelo | open | |
-| person | Edward Tuohy | open | |
-| person | Robert Hingson | open | |
-| person | John Lundy | open | |
-| person | Emery Rovenstine | open | |
-| person | Henry Beecher | open | |
-| person | Edgar Pask | open | |
-| person | Cecil Gray | open | |
-| person | William Mushin | open | |
-| person | Mary Walker | open | |
-| person | Gertie Marx | open | |
-| person | John Bonica | open | |
-| person | Peter Safar | open | |
-| person | James Elam | open | |
-| person | Henning Ruben | open | |
-| person | John Severinghaus | open | |
-| person | Jeffrey Cooper | open | |
-| person | Kanwaljeet Anand | open | |
-| person | Lucien Morris | open | |
-| person | Shang Deyan | open | |
-| person | First from Africa | open | |
-| person | Second from Africa | open | |
-| person | First from South Asia | open | |
-| person | Second from South Asia | open | |
-| person | First from Latin America | open | |
-| person | Second from Latin America | open | |
-| person | First from the Middle East | open | |
-| person | Second from the Middle East | open | |
-| person | Torsten Gordh | open | |
-| person | Michael Denborough | open | |
-| kit | The epidural catheter | open | |
-| kit | The Tuohy needle | open | |
-| kit | The surgical checklist | open | |
-| kit | The self-inflating bag | open | |
-| kit | The bougie | open | |
-| kit | The anesthesia record | open | |
-| kit | The wire mask | open | |
-| kit | The nerve stimulator | open | |
-| kit | The video laryngoscope | open | |
-| kit | The brain monitor | open | |
+| person | Hua Tuo | written person-hua-tuo |  |
+| person | Ibn Sina and the sleeping sponge | written person-ibn-sina |  |
+| person | Humphry Davy | written person-davy |  |
+| person | Henry Hill Hickman | written person-hickman |  |
+| person | Charles Jackson | written person-jackson |  |
+| person | Gardner Colton | written person-colton |  |
+| person | Fanny Longfellow | written person-longfellow |  |
+| person | Joseph Clover | written person-clover |  |
+| person | Frederic Hewitt | dropped | Only one museum page on him opened, too little for an entry of its own |
+| person | Agatha Hodgins | written person-hodgins |  |
+| person | Mary Botsford | dropped | The few sources that opened are thin and disagree with each other |
+| person | Fidel Pagés | written person-pages |  |
+| person | Achille Dogliotti | written person-dogliotti |  |
+| person | Manuel Martínez Curbelo | written person-martinez-curbelo |  |
+| person | Edward Tuohy | written person-tuohy |  |
+| person | Robert Hingson | written person-hingson |  |
+| person | John Lundy | written person-lundy |  |
+| person | Emery Rovenstine | dropped | Too few facts on him came from sources that open. He is named with John Bonica |
+| person | Henry Beecher | written person-beecher |  |
+| person | Edgar Pask | written person-pask |  |
+| person | Cecil Gray | written person-gray |  |
+| person | William Mushin | dropped | Only one museum page opened. He is named in the gallamine entry |
+| person | Mary Walker | written person-walker |  |
+| person | Gertie Marx | written person-marx |  |
+| person | John Bonica | written person-bonica |  |
+| person | Peter Safar | written person-safar |  |
+| person | James Elam | dropped | No good source on him would open |
+| person | Henning Ruben | written person-ruben |  |
+| person | John Severinghaus | written person-severinghaus |  |
+| person | Jeffrey Cooper | written person-cooper |  |
+| person | Kanwaljeet Anand | written person-anand |  |
+| person | Lucien Morris | dropped | No good source on him would open |
+| person | Shang Deyan | dropped | Only trade press opened, and it gives no dates for his life |
+| person | First from Africa | written person-oduro |  |
+| person | Second from Africa | written person-eziashi |  |
+| person | First from South Asia | written person-rupa-bai |  |
+| person | Second from South Asia | written person-nabi |  |
+| person | First from Latin America | written person-gutierrez |  |
+| person | Second from Latin America | written person-marin |  |
+| person | First from the Middle East | written person-baraka |  |
+| person | Second from the Middle East | written person-sun |  |
+| person | Torsten Gordh | written person-gordh |  |
+| person | Michael Denborough | written person-denborough |  |
+| kit | The epidural catheter | written kit-epidural-catheter |  |
+| kit | The Tuohy needle | written kit-tuohy-needle |  |
+| kit | The surgical checklist | written kit-checklist |  |
+| kit | The self-inflating bag | written kit-self-inflating-bag |  |
+| kit | The bougie | written kit-bougie |  |
+| kit | The anesthesia record | written kit-record |  |
+| kit | The wire mask | written kit-wire-mask |  |
+| kit | The nerve stimulator | written kit-nerve-stimulator |  |
+| kit | The video laryngoscope | written kit-video-laryngoscope |  |
+| kit | The brain monitor | written kit-brain-monitor |  |
 | case | The National Halothane Study | open | |
 | case | Jeffrey Lawson | open | |
 | case | The British dental anesthetic deaths | open | |
@@ -116,23 +116,23 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | case | The first lipid rescue | open | |
 | case | The Bristol heart surgery inquiry | open | |
 | case | Libby Lee and other cases with a coroner’s record | open | |
-| tech | General anesthesia | open | |
-| tech | Balanced anesthesia | open | |
-| tech | Total intravenous anesthesia | open | |
-| tech | Spinal | open | |
-| tech | Epidural | open | |
-| tech | Combined spinal and epidural | open | |
-| tech | Caudal | open | |
-| tech | Nerve blocks | open | |
-| tech | The Bier block | open | |
-| tech | Ultrasound guidance | open | |
-| tech | Rapid sequence induction and cricoid pressure | open | |
-| tech | Awake intubation | open | |
-| tech | One-lung ventilation | open | |
-| tech | Deliberate hypothermia and bypass | open | |
-| tech | Awake craniotomy | open | |
-| tech | Hypnosis and mesmerism | open | |
-| tech | Acupuncture anesthesia | open | |
+| tech | General anesthesia | written tech-general |  |
+| tech | Balanced anesthesia | written tech-balanced |  |
+| tech | Total intravenous anesthesia | written tech-tiva |  |
+| tech | Spinal | written tech-spinal |  |
+| tech | Epidural | written tech-epidural |  |
+| tech | Combined spinal and epidural | written tech-cse |  |
+| tech | Caudal | written tech-caudal |  |
+| tech | Nerve blocks | written tech-nerve-blocks |  |
+| tech | The Bier block | written tech-bier-block |  |
+| tech | Ultrasound guidance | written tech-ultrasound |  |
+| tech | Rapid sequence induction and cricoid pressure | written tech-rapid-sequence |  |
+| tech | Awake intubation | written tech-awake-intubation |  |
+| tech | One-lung ventilation | written tech-one-lung |  |
+| tech | Deliberate hypothermia and bypass | written tech-hypothermia |  |
+| tech | Awake craniotomy | written tech-awake-craniotomy |  |
+| tech | Hypnosis and mesmerism | written tech-hypnosis |  |
+| tech | Acupuncture anesthesia | written tech-acupuncture |  |
 | idea | How anesthetics work | open | |
 | idea | The Meyer and Overton rule | open | |
 | idea | GABA | open | |

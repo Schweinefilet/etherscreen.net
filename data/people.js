@@ -12,20 +12,20 @@ const PEOPLE = [
 {
   id: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
   one: "Crawford Long gave ether for surgery in 1842 and published his account in 1849.",
-  body: "He was born in Danielsville, Georgia, and studied medicine in Lexington, Kentucky. In 1841 he took over a country practice in Jefferson, Georgia. He and his friend James Venable had both sniffed [[drug-ether|ether]] for fun at parties. On March 30, 1842, he removed a tumor from Venable’s neck while Venable was under ether.\n\n[[person-morton|William Morton]] gave his public demonstration in Boston four years later. Long waited seven years to publish. He died on June 16, 1878, shortly after he had helped to deliver a baby.",
+  body: "He was born in Danielsville, Georgia, and studied medicine in Lexington, Kentucky, and then in Philadelphia. In 1841 he took over a country practice in Jefferson, Georgia. He and his friend James Venable had both sniffed [[drug-ether|ether]] for fun at parties. On March 30, 1842, he removed a tumor from Venable’s neck while Venable was under ether.\n\n[[person-morton|William Morton]] gave his public demonstration in Boston four years later. Long waited seven years to publish. He died on June 16, 1878, shortly after he had helped to deliver a baby.",
   sources: ["siLong", "georgiaLong", "changEther"]
 },
 {
   id: "wells", name: "Horace Wells", life: "1815 to 1848", born: 1815, died: 1848, country: "United States", base: "US",
   one: "Horace Wells was a Hartford dentist who had his own tooth pulled under nitrous oxide in 1844.",
-  body: "The eldest son of a farmer and miller in Vermont, he began to practice in Hartford in 1836. [[person-morton|William Morton]] was his partner for a time. On December 10 that year he went to Gardner Quincy Colton’s public show of [[drug-nitrous|nitrous oxide]]. The next day Colton gave him the gas, and the dentist John Riggs pulled the tooth.\n\nWells then took the gas to Boston, where a student agreed to have a tooth out in front of an audience. The audience called him a fraud and a humbug. Later he experimented with [[drug-chloroform|chloroform]]. He died in New York on January 24, 1848.",
+  body: "The eldest son of a farmer and miller in Vermont, he began to practice in Hartford in 1836. [[person-morton|William Morton]] was his partner for a time. On December 10 that year he went to [[person-colton|Gardner Quincy Colton]]’s public show of [[drug-nitrous|nitrous oxide]]. The next day Colton gave him the gas, and the dentist John Riggs pulled the tooth.\n\nWells then took the gas to Boston, where a student agreed to have a tooth out in front of an audience. The audience called him a fraud and a humbug. Later he experimented with [[drug-chloroform|chloroform]]. He died in New York on January 24, 1848.",
   disagree: "The Smithsonian’s guide to Morton’s papers ends the partnership in the fall of 1843. The Linda Hall Library says the fall of 1844.",
   sources: ["asa", "lhWells", "siMorton"]
 },
 {
   id: "morton", name: "William T. G. Morton", life: "1819 to 1868 or 1869", born: 1819, died: 1869, country: "United States", base: "US",
   one: "William Morton gave ether in public at Massachusetts General Hospital on October 16, 1846.",
-  body: "He was born in Charlton, Massachusetts, on August 9, 1819. His partnership with the dentist [[person-wells|Horace Wells]] lost money and ended. In March 1844 he began to study medicine with the chemist Charles Jackson. The surgeon John Collins Warren invited him to show his discovery at the hospital.\n\nA patent followed on November 12, 1846, with the drug called [[slang|Letheon]]. He and Jackson did not say that the drug was [[drug-ether|ether]], but that soon came out. Two bills in Congress would have paid $200,000 for the discovery, and neither passed.",
+  body: "He was born in Charlton, Massachusetts, on August 9, 1819. His partnership with the dentist [[person-wells|Horace Wells]] lost money and ended. In March 1844 he began to study medicine with the chemist [[person-jackson|Charles Jackson]]. The surgeon John Collins Warren invited him to show his discovery at the hospital.\n\nA patent followed on November 12, 1846, with the drug called [[slang|Letheon]]. He and Jackson did not say that the drug was [[drug-ether|ether]], but that soon came out. Two bills in Congress would have paid $200,000 for the discovery, and neither passed.",
   disagree: "The Smithsonian’s guide to his papers dates his death to July 15, 1869. The Science Museum in London gives 1868.",
   sources: ["changEther", "siMorton", "smgMorton"]
 },
@@ -70,7 +70,7 @@ const PEOPLE = [
 {
   id: "waters", name: "Ralph Waters", life: "1883 to 1979", born: 1883, died: 1979, country: "United States", base: "US",
   one: "Ralph Waters set up a separate department of anesthesiology at the University of Wisconsin in 1927.",
-  body: "His training program in Madison took three years. [[person-apgar|Virginia Apgar]] was one of his trainees. Torsten Gordh was another, and went on to run the first trials of [[drug-lidocaine|lidocaine]] in Stockholm. At least 27 of the department’s former trainees became heads of departments themselves.\n\nWaters gave [[drug-cyclopropane|cyclopropane]] to his first patient in August 1930. On March 8, 1934, he used [[drug-thiopental|thiopental]] to start an anesthetic. In 1947 he tried to bring back [[drug-chloroform|chloroform]] and failed. In 1931 he tried [[drug-divinyl-ether|divinyl ether]] on a few dogs, and the heart of one stopped.",
+  body: "His training program in Madison took three years. [[person-apgar|Virginia Apgar]] was one of his trainees. [[person-gordh|Torsten Gordh]] was another, and went on to run the first trials of [[drug-lidocaine|lidocaine]] in Stockholm. At least 27 of the department’s former trainees became heads of departments themselves.\n\nWaters first gave [[drug-cyclopropane|cyclopropane]] to a patient in August 1930. On March 8, 1934, he used [[drug-thiopental|thiopental]] to start an anesthetic. In 1947 he tried to bring back [[drug-chloroform|chloroform]] and failed. In 1931 he tried [[drug-divinyl-ether|divinyl ether]] on a few dogs, and the heart of one stopped.",
   sources: ["mcgoldrick", "lakar", "gavrusCyclo", "asa", "wawersik", "mazurek"]
 },
 {
@@ -159,5 +159,321 @@ const PEOPLE = [
   one: "Archie Brain invented the laryngeal mask.",
   body: "He was born in Kobe, Japan, to parents who were diplomats. He worked in the Netherlands and the Seychelles before he returned to Britain in 1980. To learn the shape of the throat, he poured plaster over specimens from post mortems. He finished the first [[kit-lma|laryngeal mask]] at his home in London in 1981. He kept the first masks in his car for six weeks before he dared to use one.\n\nThe manufacturer Portex was not interested. A businessman, whom Brain remembers meeting in about 1983, backed him, and the mask went on sale in Britain in 1988. It is now used beside the [[kit-cuff|cuffed tube]].",
   sources: ["brainOral"]
+},
+{
+  id: "hua-tuo", name: "Hua Tuo", life: "140 to 208", born: 140, died: 208, country: "China", base: "CN",
+  one: "Hua Tuo gave patients a powder in wine and cut them open once they felt nothing, according to a history of the Later Han dynasty.",
+  body: "The powder was called mafeisan, and he kept it for illness that needles and medicines could not reach. If the trouble was in the bowel, he cut the bowel, washed it, sewed up the belly and rubbed on an ointment. The chronicle says that the patients were well within a month. He was made to attend the warlord Cao Cao, went home, and kept giving his wife’s illness as a reason to stay away. Cao Cao had him jailed and put to death. Before he died he offered a book to the jailer, who was afraid to take it, and he burned it.\n\nNo record of what was in the powder has been found. In Japan [[person-hanaoka|Hanaoka Seishu]] knew the story when he made [[drug-tsusensan|his own anesthetic]].",
+  disagree: "Some Chinese writers doubt that the powder, or even Hua Tuo, existed. His dates also differ, and one history puts him at about 111 to 207.",
+  sources: ["houhanshu82", "sanguozhi29", "zhaoMafeisan", "jsaHistory", "deHert1846"]
+},
+{
+  id: "ibn-sina", name: "Ibn Sina (Avicenna)", life: "980 to 1037", born: 980, died: 1037, country: "Persia", base: "IR",
+  one: "Ibn Sina wrote recipes for dulling pain before surgery into a textbook that Europe used for centuries.",
+  body: "The book was the Canon of Medicine, and the plants he named include mandrake, henbane and [[drug-morphine|opium]]. It also describes a tube passed through the mouth and an opening made in the windpipe for patients who were struggling to breathe. He warned that opium is dangerous when the bowel is blocked, because it stops the bowel from moving. He listed three ways to relieve pain and preferred the first, which was to remove its cause. His explanation of how opium works was wrong, since he thought that it cooled the nerves.\n\nHe also wrote of a sponge soaked in a herbal potion and held under the nose until the patient was [[tech-general|unconscious]].",
+  disagree: "The sponge has more than one claimant, and a review from Iran gives it to the earlier physician Rhazes.",
+  sources: ["azizCanon", "canonAnalgesics", "canonOpium", "deHert1846", "iranAnesth"]
+},
+{
+  id: "serturner", name: "Friedrich Sertürner", life: "1783 to 1841", born: 1783, died: 1841, country: "Germany", base: "DE",
+  one: "Friedrich Sertürner separated morphine from opium in a pharmacy in Paderborn in 1804, soon after his apprenticeship.",
+  body: "Opium varied in strength, so the same amount could do too little or could poison. The young pharmacist ran 57 experiments and tried what he found on dogs and mice. His paper of 1806 was careless about quantities and got little notice. In 1817 he published again and described a trial of [[drug-morphine|morphine]] on himself and three friends, who had to be made to vomit to save their lives. The French chemist Gay-Lussac read that paper and had it translated.\n\nFrench chemists later disputed that he was first, and in 1831 the academy in Paris decided for him and gave him a prize. His work opened a new class of drugs, the alkaloids, and one of these is [[drug-curare|tubocurarine]].",
+  disagree: "The year has been given as anything from 1803 to 1816.",
+  sources: ["meyerMorphin", "klockSerturner", "bowmanBlock"]
+},
+{
+  id: "pirogov", name: "Nikolay Pirogov", life: "1810 to 1881", born: 1810, died: 1881, country: "Russia", base: "RU",
+  one: "Nikolay Pirogov gave ether to wounded soldiers in the Caucasus in the summer of 1847.",
+  body: "At first the surgeon distrusted [[drug-ether|ether]] and worried about how patients would wake from it. He experimented with it in January 1847 and changed his mind. On February 14 he did his first two operations with it in a military hospital in Saint Petersburg, using a green bottle and a rubber tube. Within a year he had operated on more than 300 patients under ether, some of them on the battlefield. He also gave ether through the rectum, but lost his enthusiasm for it, and the method never spread.\n\nThat December he turned to [[drug-chloroform|chloroform]], which does not burn and needs only a rag and a bottle. He was the first to study deaths and harm from anesthesia in a systematic way, according to historians in Leiden. In the Crimean War he sorted the wounded into four groups by how soon they needed surgery.",
+  sources: ["houghtonWar", "hendriksPirogov20", "hendriksPirogov15", "koutsPirogov"]
+},
+{
+  id: "ore", name: "Pierre-Cyprien Oré", life: "1828 to 1889", born: 1828, died: 1889, country: "France", base: "FR",
+  one: "Pierre-Cyprien Oré put a patient to sleep through a vein in Bordeaux on August 5, 1874, for the removal of a tumor.",
+  body: "A year earlier the same man, a rope maker of 40, had nearly died after breathing [[drug-chloroform|chloroform]]. So Oré, who was professor of physiology, injected chloral hydrate, a sedative, into a vein of the leg. The patient lay for three quarters of an hour like “a corpse that breathes”. Feeling came back at noon, and he then slept until the next morning.\n\nTwo professors in Ghent took up the method, but the Academy of Medicine and the Society of Surgery in Paris did not support it. By 1876 it had been used 65 times, and one patient had died. A later study says that Oré’s amounts were in the toxic range and that this held the method back. [[drug-thiopental|Thiopental]] was first injected to start an anesthetic sixty years later, in 1934.",
+  sources: ["ore1874", "gmnOre", "boyland1876", "hofmannDiss", "asa"]
+},
+{
+  id: "braun", name: "Heinrich Braun", life: "1862 to 1934", born: 1862, died: 1934, country: "Germany", base: "DE",
+  one: "Heinrich Braun found that adding adrenaline to a local anesthetic made it last longer and made it less poisonous.",
+  body: "He was born in Rawicz, now in Poland, lost his parents early and went to boarding school in Dresden at nine. Music nearly became his profession. As a surgeon in Leipzig he built a machine that gave ether, chloroform or a mixture of the two, and showed it in Berlin in 1901. Then he worked on numbing single nerves, first for operations on the jaw. From 1904 he tested [[drug-procaine|procaine]] in patients as a replacement for [[drug-cocaine|cocaine]], which was more poisonous.\n\nHis textbook on local anesthesia came out in 1905 and reached nine more editions by 1951. In 1906 he took over the hospital in Zwickau, and he designed its new buildings himself. The hospital was later named after him.",
+  sources: ["hofmannDiss", "zmBraun"]
+},
+{
+  id: "kuhn", name: "Franz Kuhn", life: "1866 to 1929", born: 1866, died: 1929, country: "Germany", base: "DE",
+  one: "Franz Kuhn put bendable metal tubes through the mouth into the windpipe so that he could ventilate patients during operations.",
+  body: "The son of farmers, he became head surgeon of a new hospital in Kassel in 1899. He took up the idea after a study trip in 1897 to New York and other American cities. Through the tube he could ventilate a patient under [[tech-general|general anesthesia]], and pressure in the lungs stopped them from collapsing when the chest was open. He set out the method in a book in 1911.\n\nThe chest surgeon Ferdinand Sauerbruch was against the tube, and [[tech-nerve-blocks|local and regional anesthesia]] was gaining ground. The value of Kuhn’s work was not seen until forty years later. Until then Germans knew him for the germ-free surgical thread he had developed with a pharmacist.",
+  sources: ["laekhKuhn", "thierKuhn", "hofmannDiss"]
+},
+{
+  id: "rupa-bai", name: "Rupa Bai Furdoonji", life: "Dates not found", country: "India", base: "IN",
+  order: 1868,
+  one: "Rupa Bai Furdoonji gave anesthetics in the hospitals of Hyderabad from 1889 to 1917.",
+  body: "The surgeon Edward Lawrie took over the medical school there in 1885, and with his encouragement five women joined the course. His students learned to give [[drug-chloroform|chloroform]]. In a lecture he told them how she had kept one patient asleep with it for an hour and a half with no help from anyone. She appears in a photograph of the second Hyderabad Chloroform Commission, which Lawrie set up to prove that chloroform was safe as long as someone watched the breathing. In 1909 she was sent to Edinburgh to learn more about anesthetics, and because no diploma in anesthesia existed she took one in physics and chemistry. She retired in about 1920, and what happened to her afterward is not known.\n\nOne of her historians thinks she may have been the first woman anesthetist in the world. [[person-magaw|Alice Magaw]], a nurse in the United States, was the only anesthetist of the Mayo brothers from 1893 to 1900.",
+  sources: ["ijaRupa", "aagbiLeading", "dentHyd", "mayoMagaw"]
+},
+{
+  id: "mahfouz", name: "Naguib Mahfouz", life: "1882 to 1974", born: 1882, died: 1974, country: "Egypt", base: "EG",
+  one: "Naguib Mahfouz introduced spinal anesthesia to Egypt while he was an anesthetist at Kasr el-Aini Hospital in Cairo.",
+  body: "He graduated at the top of his year from the medical school there in 1902, and soon came back to replace an anesthetist who had retired, Amin Naseem. [[tech-spinal|Spinal anesthesia]] was only a few years old. What moved him to change his work was an obstructed labor that ended in death. He had been giving the woman her anesthetic, and he turned to childbirth.\n\nHe persuaded the dean to open a clinic for women, and it did so well that the hospital gave it two wards and released him from anesthesia. As a surgeon he went on using [[drug-chloroform|chloroform]], [[drug-ether|ether]] and spinal injections. In 1929 he became the first Egyptian professor of obstetrics and gynecology. He gave the medical school his collection of specimens, which became a museum with his name.",
+  disagree: "The Royal College of Physicians dates his move to Kasr el-Aini to 1903, and a study of his books puts his years as anesthetist there at 1904 to 1906.",
+  sources: ["rcpMahfouz", "takrouri", "asa"]
+},
+{
+  id: "pages", name: "Fidel Pagés", life: "1886 to 1923", born: 1886, died: 1923, country: "Spain", base: "ES",
+  one: "Fidel Pagés published the first description of epidural anesthesia for operations on the trunk, in 1921.",
+  body: "Born into a wealthy family in Huesca, he became an army surgeon and served in North Africa. In peacetime he was a surgeon at the General Hospital of Madrid, and he founded a Spanish journal of surgery. One day, while giving a [[tech-spinal|spinal anesthetic]], he had the idea of stopping the needle before it pierced the membrane around the spinal fluid. The drug then numbed the nerves outside that membrane, and this is an [[tech-epidural|epidural]]. A first patient had a hernia repaired without discomfort.\n\nHis paper of 1921 appeared in Spanish and few people read it. He was 37 when he died in a car crash on the way home from a family vacation. [[person-dogliotti|Achille Dogliotti]] in Italy later described his own epidural and at first gave him no credit.",
+  sources: ["chinnPages"]
+},
+{
+  id: "gutierrez", name: "Alberto Gutiérrez", life: "1892 to 1945", born: 1892, died: 1945, country: "Argentina", base: "AR",
+  one: "Alberto Gutiérrez saw a hanging drop vanish into his needle in 1933, and made it a sign that an epidural needle was in the right place.",
+  body: "He was the head of surgery at the Spanish Hospital in Buenos Aires. That day he was giving an [[tech-epidural|epidural]] for an operation on varicose veins, with the method of [[person-dogliotti|Achille Dogliotti]], and the needle met strong resistance. He took off the syringe and noticed a drop of [[drug-procaine|procaine]] hanging from the end of the needle. He left the syringe off and pushed on very slowly, and the drop was sucked in. He reported it the same year in two journals in Buenos Aires, and the method spread to other countries.\n\nHe also wrote that the epidural had begun with [[person-pages|Fidel Pagés]], whose work might otherwise have been forgotten. In 1939 he founded the first anesthesia journal in the Spanish language.",
+  sources: ["venturini", "chinnPages"]
+},
+{
+  id: "dogliotti", name: "Achille Dogliotti", life: "1897 to 1966", born: 1897, died: 1966, country: "Italy", base: "IT",
+  one: "Achille Dogliotti described how to find the epidural space by feeling the resistance to the syringe disappear.",
+  body: "In the First World War he volunteered, served as an orderly and then as a medical officer, and won two crosses for bravery. He presented his [[tech-epidural|epidural]] in Italian in 1931 and in English in 1933. He saw it as standing between the spinal method of [[person-bier|August Bier]] and the numbing of single nerves beside the spine. At first he gave no credit to [[person-pages|Fidel Pagés]], who had described an epidural ten years before. Whether he knew of that paper is uncertain, and he gave Pagés credit in 1939.\n\nLater he worked on the heart in Turin. On August 7, 1951, while he was removing a tumor from a man’s chest, the man was close to cardiac arrest and the team put the patient on a machine that moved and oxygenated the blood. The man recovered.",
+  sources: ["chinnPages", "litflDog", "morgoDog"]
+},
+{
+  id: "kaye", name: "Geoffrey Kaye", life: "1903 to 1986", born: 1903, died: 1986, country: "Australia", base: "AU",
+  one: "Geoffrey Kaye built anesthesia equipment, edited the first Australian textbook on the subject and started a museum of the machines.",
+  body: "Born in Melbourne and schooled in England, he turned to anesthesia as a young doctor at the Alfred Hospital in 1927. He traveled to Britain, Germany, Scandinavia and North America to see how others worked. He pressed for a national society of anesthetists, which was founded in 1934, and was its secretary for twelve years.\n\nHe enlisted in 1939 and became the adviser on anesthesia to the Australian troops in the Middle East during the war. He was the only specialist anesthetist in a hospital with up to 1,500 patients. Most were put to sleep with [[drug-ether|ether]], from a [[kit-wire-mask|mask]] or from a simple vaporizer he had designed for the army. He ran the museum until 1955, and in 1957 he resigned his fellowship of the anesthetists’ faculty. The faculty made him an honorary fellow twenty years later.",
+  sources: ["kayeFellow", "kayeTrail"]
+},
+{
+  id: "martinez-curbelo", name: "Manuel Martínez Curbelo", life: "1906 to 1962", born: 1906, died: 1962, country: "Cuba", base: "CU",
+  one: "Manuel Martínez Curbelo left a thin silk tube in a patient’s back in Havana in 1947, so that an epidural could be kept going.",
+  body: "He qualified as a doctor in Havana in 1929. Four years later he published a change to the way the [[tech-nerve-blocks|nerves of the arm]] were numbed, and it made punctured lungs less common. The patient of January 13, 1947 was a woman of 40 with a giant ovarian cyst. The tube for his continuous [[tech-epidural|epidural]] was a catheter made for the ureter, the duct between kidney and bladder.\n\nHe showed the method at the Mayo Clinic in Minnesota and published it in an American journal in 1949. He used it for women in labor too, at a maternity hospital in Havana. In 1955 the new World Federation of Societies of Anesthesiologists elected him a vice president. He died of a brain hemorrhage at 55.",
+  sources: ["vilaCurbelo", "curbelo49", "chinnPages"]
+},
+{
+  id: "gordh", name: "Torsten Gordh", life: "1907 to 2010", born: 1907, died: 2010, country: "Sweden", base: "SE",
+  teachers: ["waters"],
+  one: "Torsten Gordh was the first doctor in Sweden to work full time as an anesthetist.",
+  body: "He wanted to be a surgeon, and as the youngest assistant in Stockholm he spent half a year dripping [[drug-ether|ether]] onto masks. In 1938 a visiting London anesthetist talked with him for several hours, and Gordh changed course. He crashed his 1928 Packard on the way to the meeting. He trained for a year and a half with [[person-waters|Ralph Waters]] in Wisconsin and landed in Gothenburg on April 8, 1940, the day before Germany invaded Norway and Denmark.\n\nAt the new Karolinska Hospital he kept his equipment in a closet. He insisted on an open airway during operations and put up mock signs that said snoring was forbidden. Many surgeons thought him unnecessary until fewer patients died. From 1944 to 1948 he ran the trials in patients of [[drug-lidocaine|lidocaine]]. He lectured to students in his nineties and died in 2010.",
+  sources: ["lakGordh98", "wikiGordh"]
+},
+{
+  id: "marin", name: "Juan Marín Osorio", life: "1907 to 2001", born: 1907, died: 2001, country: "Colombia", base: "CO",
+  one: "Juan Marín Osorio taught himself anesthesia in Bogotá and opened the first school for it in Colombia.",
+  body: "His first patient came in 1932, when a surgeon told him to turn the dial of an [[drug-ether|ether]] mask to the numbers he called out. The patient lived, by pure chance as Marín told it. At a children’s hospital the next year he became an expert with [[drug-chloroform|chloroform]], and in twelve months of work nobody paid him or offered him a coffee. He believed that listening to the heart prevented deaths, and he made a stethoscope for it from a wax disk and a pig’s bladder. A child whose mouth he was clearing bit him, and the infection cost him a fingernail.\n\nHis school opened on March 5, 1947. He also drew an emblem of a sun on the horizon above the twin torches of sleep and death, and the world federation of anesthesiologists took it as its own in 1972.",
+  sources: ["redMarin"]
+},
+{
+  id: "ruben", name: "Henning Ruben", life: "1914 to 2004", born: 1914, died: 2004, country: "Denmark", base: "DK",
+  one: "Henning Ruben invented [[kit-self-inflating-bag|the self-inflating bag]], which a rescuer squeezes to push air into the lungs of someone who is not breathing.",
+  body: "He was a dentist, a tango dancer and a magician before he was a doctor, and he fenced for Denmark. He came from an orthodox Jewish family, and during the Nazi occupation he escaped to Sweden at night on a fishing boat. In 1947 the Swedish illusionists invited him to perform, and on that trip he introduced himself to the anesthetists of Stockholm. A year later he had a post there.\n\nHe tried to copy a valve from an American journal, misread the drawing and ended up with a new one, of which over a million were made. In 1954 a strike of truck drivers left Danish hospitals short of oxygen. Ruben had four bicycle spokes welded together and put them inside an [[tech-general|anesthesia]] bag, which now sprang open after each squeeze. With his valve added it became the [[kit-self-inflating-bag|self-inflating bag]], and it was copied all over the world.",
+  sources: ["zorabRuben"]
+},
+{
+  id: "nabi", name: "Rustam Ali Nabi", life: "1916 to 1993", born: 1916, died: 1993, country: "Pakistan", base: "PK",
+  one: "Rustam Ali Nabi was the first professor of anesthesia in Pakistan.",
+  body: "At twelve he left a small town in Punjab for London with his father, and he studied medicine at St. Bartholomew’s Hospital. The British army called him up in 1942 and sent him to Poona to learn anesthesia. He gave [[tech-general|anesthetics]] as an army doctor in Burma, Malaya and Java until December 1947. India had been divided that year, and he was told to go to Lahore in the new country of Pakistan, instead of a hospital in Amritsar.\n\nThe college created the country’s first chair of anesthesia in 1959 and gave it to him. He taught [[tech-spinal|spinal anesthesia]] to the doctors who followed him, and in 1962 he ran the first diploma examination of the University of Punjab. Colleagues remembered him sitting up all night with a cigarette over one patient’s problem.",
+  sources: ["manzarNabi"]
+},
+{
+  id: "sun", name: "Sadi Sun", life: "Dates not found", country: "Turkey", base: "TR",
+  order: 1922,
+  one: "Sadi Sun was the first doctor in Turkey to make anesthesia his work.",
+  body: "In 1948 the surgeons of Istanbul University bought an anesthesia machine for [[drug-nitrous|nitrous oxide]], oxygen and ether, and Sun, a trainee surgeon, was told to run it. On August 3, 1949 he gave the anesthetic for an operation on the gullet, and for the first time in Turkey the patient breathed through a tube in the windpipe. By the end of that year he had given 169 general anesthetics, some of them with [[drug-thiopental|thiopental]].\n\nA visiting Danish surgeon had him invited to a World Health Organization course in Denmark in 1952. In March 1956 he received the first specialist diploma in the country, for a thesis on [[drug-trichloroethylene|trichloroethylene]]. That year he helped found the Turkish society of anesthesia, and he was its president from 1958 to 1994.",
+  sources: ["akpirSun", "bilkSun", "tjarSun"]
+},
+{
+  id: "vieira", name: "Zairo Vieira", life: "1920 to 2013", born: 1920, died: 2013, country: "Brazil", base: "BR",
+  one: "Zairo Vieira opened the first intensive care unit in the Brazilian capital and trained anesthesiologists there for more than twenty years.",
+  body: "As a young doctor in Rio de Janeiro he bought an anesthesia machine from the United States with a colleague, and neither of them could read the instructions. He took English lessons, won a trip to the United States and in 1948 began his training in Indiana. Back in Brazil he led the national society and created its specialist examination.\n\nIn 1967 he joined the new medical school in Brasília. His intensive care unit had four beds, and his operating rooms had every [[tech-general|anesthetic]] then in use, including [[drug-cyclopropane|cyclopropane]]. His trainees met him at seven each morning, over breakfast, to discuss the day’s patients. The university made him retire at 70, so he moved to the United States and worked until he was 82.",
+  sources: ["magaVieira"]
+},
+{
+  id: "denborough", name: "Michael Denborough", life: "1929 to 2014", born: 1929, died: 2014, country: "Australia", base: "AU",
+  one: "Michael Denborough showed that a deadly reaction to anesthetics, now called malignant hyperthermia, runs in families.",
+  body: "He was born in Rhodesia, now Zimbabwe, trained in Cape Town and Oxford, and moved to Melbourne in 1960. Because he was interested in genetics, his professor there asked him to look into [[case-melbourne|a family]] in which many people had died under anesthesia. Ten relatives of one student had died after being given [[drug-ether|ether]]. He reported the family in a letter to The Lancet in 1960 and in a longer paper two years later. He studied the condition for the rest of his career, from 1974 in Canberra.\n\nHe was also a campaigner against nuclear weapons, and in 1984 he helped found a political party, which won two seats in the Australian senate. In 2003, at 73, he stood outside parliament for 52 days to protest the war in Iraq.",
+  sources: ["emhgDen", "mhausDen", "greensDen"]
+},
+{
+  id: "brandstater", name: "Bernard Brandstater", life: "Dates not found", country: "Lebanon", base: "LB",
+  order: 1929,
+  one: "Bernard Brandstater wrote the first report of babies kept breathing for a long time through a plastic tube in the windpipe.",
+  body: "An Australian, he drove across Europe to Beirut with his wife and two small daughters to take up a teaching post offered in 1956. Two years later anesthesia became a department of its own, and he ran it until 1969.\n\nAt that time a baby who could not breathe for days needed a [[case-ebert|hole cut in the neck]], and in small children that often went wrong. Brandstater left a [[term-intubation|tube in the windpipe]], passed through the voice box, instead. Plastic tubes grow soft in the warmth of the body, and they scar the airway much less often than metal or rubber. Long treatment on a ventilator, a basis of intensive care, then became possible for infants.",
+  sources: ["brandTube", "creaBrand", "aubHistory"]
+},
+{
+  id: "baraka", name: "Anis Baraka", life: "1930 to 2016", born: 1930, died: 2016, country: "Lebanon", base: "LB",
+  one: "Anis Baraka ran the anesthesia department of the American University of Beirut during the civil war in Lebanon.",
+  body: "He was an Egyptian who qualified in Cairo in 1953 and wrote his thesis on muscle relaxants, the drugs that paralyze a patient for surgery. [[person-gray|Cecil Gray]], a leader in the use of these drugs in Britain, read it and invited him to Liverpool in 1963. [[person-brandstater|Bernard Brandstater]] then offered him a job in Beirut.\n\nBaraka was the only head of a department who stayed there during the war. When oxygen and [[drug-nitrous|nitrous oxide]] ran out, he and his staff found they could still give good general anesthesia without them. His photographs of the wounded became teaching slides. He went on giving anesthetics himself as chairman, and said that he went to his office only for official meetings.",
+  disagree: "One notice of his death says he was born in Faiyum and began in Beirut in 1965. Others name Al Minufiyah as his birthplace and 1964 as the year.",
+  sources: ["barakaTwo", "serajBaraka", "barakaThree"]
+},
+{
+  id: "oduro", name: "Kofi Oduro", life: "Dates not found", country: "Ghana", base: "GH",
+  order: 1931,
+  one: "Kofi Oduro was the first Ghanaian to earn a fellowship in anesthesia, a specialist qualification.",
+  body: "He worked as a medical officer at Korle Bu Hospital in Accra, went to Glasgow in 1960 to train and passed the Irish and the English fellowship within two months in 1963. That August he was back at Korle Bu. He gave [[tech-epidural|epidurals]] there with metal needles that were sterilized and used again. He became a full professor in 1976, retired in 1988 and worked on under contract for ten more years.\n\nA history of anesthesia in Ghana says that it evolved around him. Few followed him, and the [[access|shortage]] lasted. In the harsh economy of the 1970s to 1990s almost none of the doctors sent abroad to train came home.",
+  sources: ["ampoGhana", "ghanaRa"]
+},
+{
+  id: "eziashi", name: "Thaddeus Eziashi", life: "Dates not found", country: "Nigeria", base: "NG",
+  order: 1935,
+  one: "Thaddeus Eziashi built a portable anesthesia machine for the wounded of Biafra during the Nigerian civil war.",
+  body: "He was at the start of his career when he made it near the battlefield. The machine used a draw-over [[term-vaporizer|vaporizer]], in which the patient’s own breath pulls air across the liquid anesthetic, so it did not need a supply of oxygen. He and a colleague, P. O. Nwachukwu, were the first two specialists in the anesthesia department of the University of Nigeria in Enugu.\n\nIn 1971 they started a course that trained nurses to give anesthetics, because the country had [[access|far too few people]] who could. The course still runs and takes nurses from other West African countries.",
+  sources: ["unnEziashi"]
+},
+{
+  id: "davy", name: "Humphry Davy", life: "1778 to 1829", born: 1778, died: 1829, country: "England", base: "GB",
+  one: "Humphry Davy breathed nitrous oxide in Bristol and wrote in 1800 that it might be used in surgery.",
+  body: "A woodcarver’s son from Penzance, he was apprenticed to a surgeon there at 17. Three years later he took charge of an institute in Bristol that tried to treat illness with inhaled gases. He tested gases on himself, among them [[drug-nitrous|nitrous oxide]], nitric oxide and carbon monoxide. When a wisdom tooth came through and his gum swelled, he found that nitrous oxide took the pain away for a while. His book was the first to record a measurement of the air left in the lungs after breathing out.\n\nHe later discovered potassium, sodium and four other elements, and invented a safety lamp for coal miners. In 1824 [[person-hickman|Henry Hill Hickman]] sent him a pamphlet on painless surgery, and it attracted no attention in Britain. It was 44 years before [[person-wells|Horace Wells]] had a tooth pulled under the gas.",
+  sources: ["davyRes", "aaDavy", "spriggeDavy", "aaHickman", "asa"]
+},
+{
+  id: "hickman", name: "Henry Hill Hickman", life: "1800 to 1830", born: 1800, died: 1830, country: "England", base: "GB",
+  one: "Henry Hill Hickman operated on animals made unconscious with carbon dioxide, and in 1824 proposed the same for people.",
+  body: "He was the seventh of 13 children of a tenant farmer near Ludlow, and set up practice there in 1821. He put puppies under a glass cover until they stopped breathing, then cut off part of an ear. In other animals he used carbonic acid gas, now called carbon dioxide. He reported that they healed and showed no sign of pain.\n\nHe wrote that a patient could be kept in this state “with perfect safety” for the longest operation. In fact the animals were unconscious from lack of oxygen. He sent his pamphlet to [[person-davy|Humphry Davy]], president of the Royal Society. Britain ignored it, and in France only Napoleon’s surgeon Dominique Jean Larrey took an interest. He died two years after he came home, 16 years before [[drug-ether|ether]] was shown in public in Boston.",
+  sources: ["hickmanLetter", "aaHickman", "pilgrimJackson"]
+},
+{
+  id: "jackson", name: "Charles Jackson", life: "1805 to 1880", born: 1805, died: 1880, country: "United States", base: "US",
+  one: "Charles Jackson, a Boston chemist and geologist, claimed the discovery of ether anesthesia and printed his own history of it in 1861.",
+  body: "[[person-morton|William Morton]], a dentist, had been his student. Jackson said he had told Morton everything about [[drug-ether|ether]], including its use against pain. Morton said Jackson had given him only general information. Jackson was invited to the first operation under ether at Massachusetts General Hospital on October 16, 1846, and refused to go. The French Academy of Sciences split a prize between the two men, Jackson for the discovery and Morton for its use in surgery.\n\nHe made other claims of the same kind. He said that he had explained the telegraph to Samuel Morse aboard a ship in 1832. Others on the ship backed Morse. He was state geologist of Maine, Rhode Island and New Hampshire. He was committed to an asylum in 1873 and died there.",
+  sources: ["landaJackson", "ambJackson", "pilgrimJackson"]
+},
+{
+  id: "colton", name: "Gardner Quincy Colton", life: "1814 to 1898", born: 1814, died: 1898, country: "United States", base: "US",
+  one: "Gardner Quincy Colton toured with nitrous oxide as a stage show and later built a chain of dental offices on it.",
+  body: "The twelfth child in his family, he learned to make chairs before he studied medicine in New York. On December 10, 1844, the dentist [[person-wells|Horace Wells]] came to his show in Hartford. The next day Colton gave Wells [[drug-nitrous|nitrous oxide]] while another dentist pulled one of his teeth.\n\nIn 1849 he went to California, where he looked for gold and treated the miners. In 1863 he established the gas in dentistry. He opened an office at the Cooper Institute in New York and within a few years had a record of 20,000 anesthetics. His association had recorded about 194,000 by 1897. He believed that the gas should be given pure, without oxygen, and in 1868 the surgeon Edmund Andrews recommended adding it.",
+  sources: ["coltonObit", "asa", "n2o"]
+},
+{
+  id: "longfellow", name: "Fanny Longfellow", life: "1817 to 1861", born: 1817, died: 1861, country: "United States", base: "US",
+  one: "Fanny Longfellow inhaled ether for the birth of her daughter in 1847, reportedly the first woman in America to do so.",
+  body: "She was born Frances Appleton in Boston, a merchant’s daughter, and married the poet Henry Wadsworth Longfellow in 1843. On April 7, 1847, the dentist Nathan Cooley Keep gave her [[drug-ether|ether]] in labor. Her husband’s relatives thought it rash. She answered in May that she had never “got through a confinement so comfortably”. By the end of August she had heard of many other women using it. Several had thanked her “for pioneering to such a blessing”.\n\nThe baby, also called Fanny, died the next year. Fanny Longfellow’s dress caught fire at home on July 9, 1861, and she died of the burns the next morning. [[person-simpson|James Young Simpson]] had begun to use ether in childbirth in Edinburgh in January 1847.",
+  disagree: "The Park Service says she was reportedly the first in the western hemisphere, but [[person-long|Crawford Long]]’s daughter wrote that he gave his own wife ether in labor in December 1845.",
+  sources: ["npsFanny", "lhBulletin", "fannyMay", "fannyAug", "embSimpson", "asa"]
+},
+{
+  id: "clover", name: "Joseph Clover", life: "1825 to 1882", born: 1825, died: 1882, country: "England", base: "GB",
+  one: "Joseph Clover followed [[person-snow|John Snow]] as London’s leading anesthetist and built his own inhalers.",
+  body: "Born in Aylsham in Norfolk, he was apprenticed to a surgeon at 16 and qualified in 1847. In 1862 he built an apparatus for [[drug-chloroform|chloroform]] with a silk bag of ready mixed vapor that hung on his back. It worked in his hands but never became popular.\n\nThe next year he led a medical society’s inquiry into chloroform, which advised watching the pulse all the way through. Clover himself watched the breathing as well, and kept the airway open by pushing the jaw forward. He told doctors not to pull the tongue forward, and the surgeon Joseph Lister called that “most mischievous doctrine”. In the late 1860s he helped to bring in [[drug-nitrous|nitrous oxide]]. He is best known for a portable ether inhaler. He died of kidney failure at 57.",
+  sources: ["mckClover", "aaClover", "smgClover"]
+},
+{
+  id: "schleich", name: "Carl Ludwig Schleich", life: "1859 to 1922", born: 1859, died: 1922, country: "Germany", base: "DE",
+  one: "Carl Ludwig Schleich numbed patients for surgery by injecting salt water with a little cocaine, and was sent out of a surgeons’ congress in 1892.",
+  body: "He was born in Stettin, now Szczecin in Poland, and opened a private surgical clinic in Berlin in 1889. There he worked out infiltration anesthesia, in which the [[drug-cocaine|cocaine]] goes straight into the tissue that will be cut. In 1892 he told the German Society of Surgery that general anesthesia, where his method would do, was a crime. The chairman asked who agreed, nobody raised a hand, and he sent Schleich out. The official minutes later replaced the word “crime” with “quite unjustified”.\n\nLeading surgeons rejected local anesthesia, and he never got an academic career. He turned to writing, and his memoirs sold in the millions. [[person-bier|August Bier]] wrote in his obituary that party hatred and favor had blurred the picture of him.",
+  sources: ["ndbSchleich", "goerigSchleich"]
+},
+{
+  id: "hodgins", name: "Agatha Hodgins", life: "1877 to 1945", born: 1877, died: 1945, country: "Canada, then United States", base: "US",
+  one: "Agatha Hodgins, a nurse in Cleveland, opened a school of anesthesia in 1915 and founded the American nurse anesthetists’ association.",
+  body: "Born in Toronto, she trained as a nurse in Boston and graduated in 1900. In 1908 the surgeon George Crile put her in charge of anesthesia for his private patients at Lakeside Hospital. She became known for her work with [[drug-nitrous|nitrous oxide]]. In 1915 she spent several months at the American Ambulance Hospital in Paris, treating the war wounded.\n\nHer school took nurses, doctors and dentists. In 1923 she organized its graduates into a society, and the national association of nurse anesthetists grew out of it. She retired from the school in 1933. Another nurse, [[person-magaw|Alice Magaw]], had given the anesthetics for the Mayo brothers from 1893.",
+  sources: ["echHodgins", "mayoMagaw"]
+},
+{
+  id: "walker", name: "Mary Walker", life: "1888 to 1974", born: 1888, died: 1974, country: "Scotland", base: "GB",
+  one: "Mary Walker showed in 1934 that physostigmine could give strength back for a time to people with myasthenia gravis, a disease of weak muscles.",
+  body: "Born in Wigtown, Scotland, she graduated in medicine in 1913 and served with the army medical corps in Malta. From 1920 she was an assistant doctor at a Poor Law hospital in Greenwich, London. The neurologist Derek Denny-Brown had compared it to [[drug-curare|curare]] poisoning, so she tried [[drug-physostigmine|physostigmine]]. The effect was striking and wore off. She then used [[drug-neostigmine|neostigmine]], and that worked as well.\n\nDenny-Brown spoke against her findings. She never held a post in a teaching hospital. A German doctor may have reported the effect of such drugs before her.",
+  sources: ["scieloWalker", "mccWalker", "jllWalker", "viets"]
+},
+{
+  id: "lundy", name: "John Lundy", life: "1894 to 1973", born: 1894, died: 1973, country: "United States", base: "US",
+  students: ["waters"],
+  one: "John Lundy built the anesthesia section at the Mayo Clinic and brought in [[tech-balanced|balanced anesthesia]], the use of several methods together.",
+  body: "He gave anesthetics for doctors in his home town while he was still a student, and set up practice in Seattle in 1920. William Mayo met him there in 1924 and hired him. He opened an anatomy laboratory where doctors practiced [[tech-nerve-blocks|nerve blocks]]. [[person-waters|Ralph Waters]] came as a pupil in the summer of 1926. [[person-magill|Ivan Magill]] visited in 1930, and the two traded skills: Magill learned to inject barbiturates and Lundy learned to place a breathing tube.\n\nIn 1934 he began a trial of [[drug-thiopental|thiopental]], three months after Waters first gave it. In 1935 he set up a blood bank that Mayo historians call the first in the country. Early on, he wrote, he felt like the last person a patient saw “between the attending physician or surgeon and the undertaker”. He retired from Mayo in 1959.",
+  sources: ["mayoArt", "ellisLundy", "baconLundy", "asa"]
+},
+{
+  id: "beecher", name: "Henry Beecher", life: "1904 to 1976", born: 1904, died: 1976, country: "United States", base: "US",
+  one: "Henry Beecher exposed unethical experiments on patients in 1966, after secret drug research of his own on people who had not agreed to it.",
+  body: "He came from Kansas as Harry Unangst and took a new name when he entered medical school at Harvard. He became head of anesthesia at Massachusetts General Hospital in 1936, and in 1941 took the first endowed chair in the field. With Donald Todd he counted [[mortality|deaths under anesthesia]] in ten hospitals, and found six times as many when patients had received [[drug-curare|curare]].\n\nIn the 1950s the United States Army paid for his studies of LSD. From 1951 he worked with intelligence agencies that wanted a “truth serum” for interrogation. His 1966 paper described 22 studies that put people at risk without proper consent. It did not mention his own. A year earlier he had said in a lecture that work in his laboratory “could have been criticized”.",
+  disagree: "Harvard Magazine says the CIA sponsored the research, while the anesthesiologist George Mashour wrote only that the agency may have paid for or supported it.",
+  sources: ["harvBeecher", "mashBeecher", "millerBeecher", "beecher66", "bt", "miller"]
+},
+{
+  id: "frias", name: "Ernesto Frías", life: "1908 to 1977", born: 1908, died: 1977, country: "Chile", base: "CL",
+  one: "Ernesto Frías started Chile’s first organized anesthesia school after an explosion in his hospital in 1944.",
+  body: "As a teenager he gave [[drug-ether|ether]] in a field while a doctor amputated the leg of a worker pinned by a tree. Two years later, dynamite detonators went off in his right hand and took parts of two fingers, which ended his hope of becoming a surgeon. In 1935 he sailed to New York as a ship’s doctor to learn anesthesia at Bellevue Hospital. The Foregger company of New York built a portable machine to his ideas, the Chilean Midget, with oxygen and [[drug-cyclopropane|cyclopropane]].\n\nIn 1944 a doctor in his hospital died when a cyclopropane cylinder exploded. Two years later Frías became the first president of the Chilean society of anesthesiology. He also led the inquiry into a fatal explosion at a children’s hospital in 1963, and its rules were applied across Chile.",
+  sources: ["alvarezFrias"]
+},
+{
+  id: "tuohy", name: "Edward Tuohy", life: "1908 to 1959", born: 1908, died: 1959, country: "United States", base: "US",
+  one: "Edward Tuohy put a catheter through a needle with a curved tip, and the needle has carried his name since.",
+  body: "He was born in Duluth, Minnesota, and trained at the Mayo Clinic, where he moved from internal medicine to anesthesia. In 1944, as an army captain, he described [[tech-spinal|spinal anesthesia]] kept going through a thin nylon tube left in the back. Until then the needle itself was left in place, and needles broke. In 1945 he described the [[kit-tuohy-needle|needle with the curved tip]], which steers the tube up or down.\n\nThe tip was the design of Ralph Huber, a dentist in Seattle. Tuohy’s paper did not say where it came from, though he never claimed to have invented it. In 1946 [[person-martinez-curbelo|Manuel Martínez Curbelo]] saw the needle on a visit to the Mayo Clinic and took it up for [[tech-epidural|epidurals]].",
+  sources: ["martiniTuohy"]
+},
+{
+  id: "marx", name: "Gertie Marx", life: "1912 to 2004", born: 1912, died: 2004, country: "Germany, then United States", base: "US",
+  teachers: ["hingson"],
+  one: "Gertie Marx spent her career in New York making the case for pain relief in childbirth.",
+  body: "She was a medical student in Frankfurt when she heard Adolf Hitler speak, and she persuaded her Jewish family to leave Germany. She finished medical school in Bern in 1937. In New York a hospital turned her away because it had no living quarters for women. In 1940 she became the first anesthesiology resident at Beth Israel Hospital. [[person-hingson|Robert Hingson]] taught her to give pain relief through a tube at the base of the spine.\n\nSeveral obstetricians and midwives thought that [[tech-epidural|epidurals]] slowed labor and led to more cesarean sections. Marx was convinced that they were safer than sedating the mother, and collected data to show it. She worked at the Albert Einstein College of Medicine for 40 years, and a spinal needle bears her name.",
+  sources: ["sphereMarx"]
+},
+{
+  id: "pask", name: "Edgar Pask", life: "1912 or 1913 to 1966", born: 1912, died: 1966, country: "England", base: "GB",
+  teachers: ["macintosh"],
+  one: "Edgar Pask was anesthetized and put into a pool in wartime to find out which life jackets kept an unconscious man’s face out of the water.",
+  body: "By 1940 he was assistant to [[person-macintosh|Robert Macintosh]] in Oxford. He joined the Royal Air Force in 1941 and went to its research center at Farnborough. To learn how high up a crew could bail out and live, he hung in a parachute harness and breathed gas with less and less oxygen, until he passed out and twitched. The old life jackets often turned an unconscious man face down. For the tests he was under [[drug-ether|ether]] and paralyzed, and a film studio’s pool supplied the waves. He also parachuted into the sea off Shetland to try out a survival suit.\n\nAfter the war he became professor of anesthesia in the north of England, at the University of Durham.",
+  disagree: "The Association of Anaesthetists gives his birth year as 1913 on one page and as 1912 on another.",
+  sources: ["aaPaskWar", "aaPask"]
+},
+{
+  id: "hingson", name: "Robert Hingson", life: "1913 to 1996", born: 1913, died: 1996, country: "United States", base: "US",
+  students: ["marx"],
+  one: "Robert Hingson and Waldo Edwards kept women free of pain through whole labors in 1942 with a needle left in at the base of the spine.",
+  body: "Born in Anniston, Alabama, he studied medicine at Emory University. He worked at the Marine Hospital on Staten Island, which cared for the wives of Coast Guard men. The local anesthetic ran in below the spinal column and could be topped up, and the mothers stayed awake. Some doctors warned of injured nerves and blood vessels. Hingson reported broken needles and blocks that worked on one side only. [[person-tuohy|Edward Tuohy’s]] needle and catheter later replaced the needle left in place, and [[person-marx|Gertie Marx]] came to Staten Island to learn the method.\n\nHe also invented a jet injector that vaccinated crowds of people without needles. From 1958 he ran the Brother’s Brother Foundation, a medical charity.",
+  sources: ["gliwa", "hofmHingson", "ahofHingson", "timeHingson", "martiniTuohy", "sphereMarx"]
+},
+{
+  id: "gray", name: "Cecil Gray", life: "1913 to 2008", born: 1913, died: 2008, country: "England", base: "GB",
+  one: "Cecil Gray and Jack Halton reported curare in more than 1,000 operations in Liverpool in 1946.",
+  body: "Gray joined a monastery as a novice and left after two months to study medicine in Liverpool. He worked as a family doctor, took a diploma in anesthetics in 1941, sold his practice and made anesthesia his career. [[person-griffith|Harold Griffith and Enid Johnson]] had used [[drug-curare|curare]] in Montreal in 1942. Gray and Halton’s report was the first large one in Britain, and many doctors were skeptical of what seemed a poison.\n\nTheir method became known as the Liverpool technique. In 1947 he became head of the university’s new department of anesthetics. There he started the first course in the country that gave junior anesthetists regular days off work to study.",
+  sources: ["rcpGray", "aaGray", "casGriffith"]
+},
+{
+  id: "laerdal", name: "Asmund Laerdal", life: "1913 to 1981", born: 1913, died: 1981, country: "Norway", base: "NO",
+  one: "Asmund Laerdal, a toymaker in Stavanger, made the first Resusci Anne in 1960, the doll on which people learn mouth to mouth breathing.",
+  body: "He started a small printing business in 1940 and made children’s books, calendars and toys. His soft plastic doll Anne was toy of the year. In 1958 Norway’s civil defense asked him for a mask on which people could practice rescue breathing. He wanted to make a whole body, and the anesthesiologist Bjørn Lind told him whom to ask in America. In 1959 he took a model to [[person-safar|Peter Safar]] in Baltimore. The face came from the death mask of a young woman of Paris that was in his in-laws’ home.\n\nA spring was later added to the chest so that people could practice pressing the heart too. His company also made an improved version of [[person-ruben|Henning Ruben’s]] breathing bag.",
+  disagree: "The memorial article gives his birth year as 1913, and the Science Museum in London gives 1916.",
+  sources: ["safarLaerdal", "ntmLaerdal", "smgLaerdal"]
+},
+{
+  id: "bonica", name: "John Bonica", life: "1917 to 1994", born: 1917, died: 1994, country: "Italy, then United States", base: "US",
+  one: "John Bonica, once a professional wrestler, wrote The Management of Pain in 1953 and is often called the founder of pain medicine.",
+  body: "He was born on an Italian island and came to New York with his family in 1928. Wrestling paid his way through college and medical school. In the Second World War he ran anesthesia at an army hospital in Fort Lewis, Washington, and used [[tech-nerve-blocks|nerve blocks]] on wounded soldiers. His wife nearly died under [[drug-ether|ether]] at the birth of their first child, and after that he worked on regional anesthesia for childbirth.\n\nHe led the anesthesiology department at the University of Washington from 1960 to 1978 and set up a clinic where several kinds of specialists treated pain together. He was not the first anesthesiologist to run a pain clinic: [[person-lundy|John Lundy]] and Emery Rovenstine had done it before him with blocks. Some of his ideas may have come from Lundy, through an army surgeon who had trained at the Mayo Clinic.",
+  sources: ["uwBonica", "senBonica"]
+},
+{
+  id: "severinghaus", name: "John Severinghaus", life: "1922 to 2021", born: 1922, died: 2021, country: "United States", base: "US",
+  students: ["eger"],
+  one: "John Severinghaus built the first machine to measure oxygen, carbon dioxide and acidity in one sample of blood.",
+  body: "He was born in Madison, Wisconsin, while his mother was under [[drug-chloroform|chloroform]]. In the Second World War he designed radar, and after the atom bomb was dropped he turned to medicine. As a resident he had [[person-safar|Peter Safar]] try out [[drug-sux|succinylcholine]] on him, and to his surprise he stopped breathing for a time. In 1953 he heard Richard Stow describe an electrode for carbon dioxide that would not hold a steady reading, and he fixed it by adding baking soda. He joined it with Leland Clark’s oxygen electrode, and the result is now in the Smithsonian.\n\nHe had built it for his own lung research and did not see at first what it would mean for patients. [[person-eger|Ted Eger]] came to his laboratory in San Francisco as a fellow in 1960.",
+  sources: ["bicklerSev", "sevSelf", "ucsfSev"]
+},
+{
+  id: "safar", name: "Peter Safar", life: "1924 to 2003", born: 1924, died: 2003, country: "Austria, then United States", base: "US",
+  one: "Peter Safar put together the ABC of resuscitation in the late 1950s: airway, breathing by mouth to mouth, and circulation.",
+  body: "Both his parents were doctors in Vienna. His mother was of Jewish descent, and he played up a skin complaint to stay out of the German army. He came to the United States in 1949. In Baltimore he tested rescue breathing on sedated volunteers paralyzed with [[drug-curare|curare]]. He joined it to chest compression, which others had worked out. [[person-laerdal|Asmund Laerdal]] brought him a model of a training doll in 1959.\n\nIn 1958 he opened an intensive care unit in Baltimore that a colleague called the first of the modern kind. Units for particular illnesses already existed. His memoir tells of the Freedom House ambulances in Pittsburgh, regarded as the first in the country staffed by paramedics. His later research was on cooling patients to protect the brain.",
+  sources: ["safar58", "pittSafar", "metroSafar", "apSafar", "safarLaerdal"]
+},
+{
+  id: "melman", name: "Estela Melman", life: "1939 to 2022", born: 1939, died: 2022, country: "Mexico", base: "MX",
+  one: "Estela Melman was among the first to show that a [[tech-epidural|block at the base of the spine]] works in children, though one journal editor turned her study down.",
+  body: "Rheumatic fever kept her in bed for a long time as a girl, and she decided to become a doctor. She studied in Mexico City and trained in the United States. In 1963 she joined the Hospital Infantil de México, a children’s hospital, and two years later she led its anesthesia service. She replaced its anesthesia technicians with doctors, step by step.\n\nUntil the 1980s children rarely had [[tech-nerve-blocks|regional anesthesia]]. By her account, the editor wrote that it would only ever interest “underdeveloped countries like Mexico”. Others at the journal disagreed, and the block is now used around the world. In 1978 she started what became the first recognized school of pediatric anesthesia in Latin America.",
+  sources: ["spaMelman", "ahmedMelman", "moyaoMelman"]
+},
+{
+  id: "cooper", name: "Jeffrey Cooper", life: "Dates not found", country: "United States", base: "US",
+  order: 1946,
+  one: "Jeffrey Cooper, an engineer, asked anesthesiologists in the 1970s to describe their mistakes and found that people, more often than machines, had failed.",
+  body: "As a student he worked at the chemical company DuPont, where he was, in his words, “infected with an obsession about safety”. He came to Massachusetts General Hospital in 1972. In 1974 he gave a talk called “The Anesthesia Machine: An Accident Waiting to Happen”. A listener suggested that he collect people’s stories of such errors and study them. His team’s 1978 paper drew on 47 interviews and 359 incidents. Breathing circuits came apart, gas flows were changed by accident and syringes were mixed up. Poor equipment design had a part in many of the human errors.\n\nIn 1984 he, [[person-pierce|Ellison Pierce]] and Richard Kitz organized an international meeting on preventable [[mortality|deaths]] and injuries. He later directed a center in Cambridge, Massachusetts, where medical teams train in simulations.",
+  sources: ["cooper78", "cooperStory"]
+},
+{
+  id: "anand", name: "Kanwaljeet Anand", life: "Dates not found", country: "England, then United States", base: "US",
+  order: 1957,
+  one: "Kanwaljeet Anand measured what surgery does to newborn babies given weak anesthesia, and published the results in 1987.",
+  body: "Doctors had denied for over a century that infants feel pain, he later wrote. In Oxford, Anand measured hormones and sugar in the blood of 29 newborns and found that they reacted strongly to surgery. Then he ran a trial on premature babies having a heart vessel tied off. All had [[drug-nitrous|nitrous oxide]] and [[drug-curare|curare]], and half also had [[drug-fentanyl|fentanyl]]. The babies without fentanyl had far larger stress reactions and more complications afterward.\n\nAt Harvard later that year, he and Paul Hickey published a review of pain in newborns. In 2000 the American and Canadian pediatric societies stated that newborns do feel pain and that it should be treated.",
+  sources: ["anand87", "anandThesis", "anand2020", "anandNejm"]
 }
 ];

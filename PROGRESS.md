@@ -4,33 +4,30 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Where it stands, December 25, 2026
 
-M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
+M0 is done and tagged `m0`. M1 waits only for its review: three samples of 40 claims had 5, 5 and 4 wrong, each time all were fixed and relatives were looked for, and a fourth sample is drawn. The entries for drugs, people, kit, techniques and terms (M3 to M5) are over their targets and still need links in, waveforms, family trees and their own reviews. Ideas, the job, countries, fields, hard history, places, documents, myths, culture and pictures are not started. Cases need 15 more and events 128.
 
-`node goal.mjs`, run in parts on December 25 for the commit after the third quote check, after `node build.mjs`:
+`node goal.mjs`, run in four parts at the same time after `node build.mjs`:
 
 ```
-PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 337 sources.
-FAIL   2 Ledger        1 to fix. 1516 claims and 1 voice sentences. 109 quotes wait for the word for word check
-PASS   3 Sources       88 entries, 0 excused
-FAIL   4 Backlog       359 to fix. 342 leads
-FAIL   5 Old faults    15 to fix. 17 of 25 people worked mainly in the United States or Britain
-PASS   6 Addresses     88 pages, 254 old links
-FAIL   7 Links         16 new sources are not asked yet. The other 321 answer, 1 is gone and 1 is archived
-PASS   8 Web of links  371 links between 88 entries
-PASS   9 Browser       264 pages opened at 3 widths, light and dark, 1584 times in all
-PASS  10 Access        33 pages of every type, then the keyboard walk
-PASS  11 Weight        heaviest entry page 117 KB (drugs/ether/index.html)
-PASS  12 Style         10,923 words
+PASS   1 Data          All good. 86 drugs, 74 people, 16 kit, 15 case files, 17 techniques, 72 events, 81 terms, 912 sources.
+PASS   2 Ledger        3420 claims and 2 voice sentences. 4611 quotes matched word for word against the page (59 s)
+PASS   3 Sources       208 entries, 0 excused
+FAIL   4 Backlog       161 to fix. 342 leads. drug 86/75, person 74/60, kit 16/16, case 15/30, tech 17/16, idea 0/14, field 0/11, job 0/9, place 0/20, doc 0/25, myth 0/14
+FAIL   5 Old faults    7 to fix. 37 of 74 people worked mainly in the United States or Britain
+PASS   6 Addresses     208 pages, 254 old links (76 s)
+PASS   7 Links         32258 internal links. Sources: 911 answered, 1 archived
+FAIL   8 Web of links  76 to fix. 796 links between 208 entries
+PASS   9 Browser       386 pages opened at 3 widths, light and dark, 2316 times in all (75 s)
+PASS  10 Access        37 pages of every type, then the keyboard walk
+PASS  11 Weight        heaviest entry page 138 KB (drugs/sugammadex/index.html)
+PASS  12 Style         28,915 words
 PASS  13 Pictures      0 pictures, shown 0 times
 PASS  14 People        17 living or recently dead people in 15 cases
-FAIL  15 Review        1 to fix
+FAIL  15 Review        3 to fix. review-2026-12-25-m1-1798234421058.json: 40 claims, 4 wrong, seed 919453
 PASS  16 Site pages
-GATES 11/16 PASS
 ```
 
-Gate 13 passes only because there are no pictures yet.
-
-`node goal.mjs --selftest` ended with `SELFTEST 16/16 CAUGHT` on the commit that went live.
+12 of 16 pass.
 
 ## Handed over on December 25, 2026
 
@@ -92,6 +89,11 @@ How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/
 - Owner’s decision, December 25, 9:44 AM: drugs may carry a standard dose from a label or a primary paper, and how the drug works. The parts are `works` and `dose` on a drug. A dose sentence needs a grade A source, in the entry tool and in gate 3. Doses anywhere else still fail gate 12. Doses on 39 of 42 drugs: no grade A dose was found for mafutsusan, cyclopropane or trichloroethylene. Mechanisms on 39: none found for trichloroethylene, enflurane or desflurane. The 17 drugs that still carried old text were rewritten from sources in the same batch, so every drug has a ledger.
 - Going live: the owner asked for the site at etherscreen.net on December 25. Branch `live` holds what is public. Cloudflare builds it with `node build.mjs` and serves only `dist/` (`wrangler.jsonc`). Cloudflare watches `live`, so every push to it is a public release. Push there only when the owner asks for one. Move `live` forward only to a commit of `goal` whose build, gates 1, 3, 6, 9, 10, 11, 12, 16 and preview check pass.
 - Family trees has no page until one drug has a sourced parent. The report tables for country, maker and WHO list appear once enough drugs hold the field.
+
+- Third review of M1, December 25: 4 of 40 wrong. Two were hedges or negatives made too wide (vecuronium, hydromorphone). Two were names or years that the stored quote did not hold (Woolley and Roe, halothane in 1977). A script then compared every name and number on the site with its quotes, and those that no quote held with the whole page cited. That left about 90 to read by eye. All but the ones fixed hold. All WHO list lines were compared with the full 2025 list too.
+- Batch of 90 entries: 17 techniques, 49 people, 10 kit, 14 drugs. Links to Fields pages that do not exist yet were taken out and wait in a list outside the repo: put a link to `field-childbirth`, `field-children`, `field-war`, `field-pain`, `field-heart` and `field-intensive-care` into people and techniques when those pages exist.
+- Dropped people: Hewitt, Botsford, Rovenstine, Mushin, Elam, Morris and Shang Deyan, for lack of sources that open. 37 of 74 people are based in the United States or Britain, which is the limit. Add one from elsewhere before the next from either.
+- The Sudbury case now rests on the debates of the Ontario legislature of March and May 1974 as well (grade A).
 
 ## Done
 
@@ -161,13 +163,13 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 
 | Fault | What | Closed by |
 | --- | --- | --- |
-| 1 | Sources hang on the entry | |
-| 2 | Sources read through a summary | |
-| 3 | Weak sources, the ether screen entry | |
+| 1 | Sources hang on the entry | 8c011c8 |
+| 2 | Sources read through a summary | de989e9 |
+| 3 | Weak sources, the ether screen entry | b22590e |
 | 4 | Case files not on records | |
 | 5 | Every page behind a # | b22590e |
-| 6 | No violet or green drugs | |
-| 7 | One survey behind the map | |
+| 6 | No violet or green drugs | 44ab08c |
+| 7 | One survey behind the map | 44ab08c |
 | 8 | Missing fields, narrow history | |
 | 9 | No About, corrections or method | b22590e |
 | 10 | No pictures | |

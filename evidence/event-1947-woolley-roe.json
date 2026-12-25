@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"[[case-woolley-roe|Albert Woolley and Cecil Roe]] are paralyzed after spinal anesthetics for minor operations in Chesterfield.","type":"claim","source":"roeCourt","quote":"minor operations on 13th October, 1947","checked":"2026-12-25"}
+  {"part":"text","text":"[[case-woolley-roe|Albert Woolley and Cecil Roe]] are paralyzed after spinal anesthetics for minor operations in Chesterfield.","type":"claim","source":"roeCourt","quote":"minor operations on 13th October, 1947","checked":"2026-12-25","also":[{"source":"asa","quote":"1947 Patients Albert Woolley & Cecil Roe rendered paraplegic after spinal anaesthesia ... on October 13 at Chesterfield Hospital in England","checked":"2026-12-25"}]}
 ]

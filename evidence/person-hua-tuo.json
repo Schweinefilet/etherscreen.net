@@ -1,0 +1,13 @@
+[
+  {"part":"one","text":"Hua Tuo gave patients a powder in wine and cut them open once they felt nothing, according to a history of the Later Han dynasty.","type":"claim","source":"houhanshu82","quote":"乃令先以酒服麻沸散，旣醉無所覺，因刳破腹背，抽割積聚","checked":"2026-12-25"},
+  {"part":"body","text":"The powder was called mafeisan, and he kept it for illness that needles and medicines could not reach.","type":"claim","source":"sanguozhi29","quote":"若病結積在內，針藥所不能及，當須刳割者，便飲其麻沸散","checked":"2026-12-25"},
+  {"part":"body","text":"If the trouble was in the bowel, he cut the bowel, washed it, sewed up the belly and rubbed on an ointment.","type":"claim","source":"sanguozhi29","quote":"病若在腸中，便斷腸湔洗，縫腹膏摩","checked":"2026-12-25"},
+  {"part":"body","text":"The chronicle says that the patients were well within a month.","type":"claim","source":"sanguozhi29","quote":"一月之間，即平復矣","checked":"2026-12-25"},
+  {"part":"body","text":"He was made to attend the warlord Cao Cao, went home, and kept giving his wife’s illness as a reason to stay away.","type":"claim","source":"sanguozhi29","quote":"後太祖親理，得病篤重，使佗專視","checked":"2026-12-25","also":[{"source":"sanguozhi29","quote":"到家，辭以妻病，數乞期不反","checked":"2026-12-25"}]},
+  {"part":"body","text":"Cao Cao had him jailed and put to death.","type":"claim","source":"sanguozhi29","quote":"於是傳付許獄，考驗首服","checked":"2026-12-25","also":[{"source":"sanguozhi29","quote":"吾悔殺華佗","checked":"2026-12-25"}]},
+  {"part":"body","text":"Before he died he offered a book to the jailer, who was afraid to take it, and he burned it.","type":"claim","source":"sanguozhi29","quote":"佗臨死，出一卷書與獄吏，曰：「此可以活人。」吏畏法不受，佗亦不強，索火燒之","checked":"2026-12-25"},
+  {"part":"body","text":"No record of what was in the powder has been found.","para":true,"type":"claim","source":"zhaoMafeisan","quote":"no written record of ingredients of the original Mafeisan has been found anywhere so far","checked":"2026-12-25"},
+  {"part":"body","text":"In Japan [[person-hanaoka|Hanaoka Seishu]] knew the story when he made [[drug-tsusensan|his own anesthetic]].","type":"claim","source":"jsaHistory","quote":"Hanaoka knew about Hua Tuo’s use of an anesthetic called Mafeisan in the 3rd century in China","checked":"2026-12-25"},
+  {"part":"disagree","text":"Some Chinese writers doubt that the powder, or even Hua Tuo, existed.","type":"claim","source":"zhaoMafeisan","quote":"There has been controversy over the existence of Mafeisan and even Hua Tuo in Chinese literature","checked":"2026-12-25"},
+  {"part":"disagree","text":"His dates also differ, and one history puts him at about 111 to 207.","type":"claim","source":"deHert1846","quote":"The Chinese physician and surgeon Hua Tuo (ca. 111–207 AD)","checked":"2026-12-25"}
+]

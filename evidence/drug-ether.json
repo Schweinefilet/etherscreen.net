@@ -23,7 +23,7 @@
   {"part":"spec.left","text":"Risk of explosion","type":"claim","source":"chirality","quote":"Because of its explosiveness, it has been gradually replaced by more modern anesthetics.","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Ethoxyethane, sulfuric ether","type":"claim","source":"chirality","quote":"Ethoxyethane (diethyl ether)","checked":"2026-12-25","also":[{"source":"asa","quote":"diethyl ether (then called sulfuric ether)","checked":"2026-12-25"}]},
   {"part":"spec.bloodGas","text":"12.1","type":"claim","source":"chirality","quote":"Blood–Gas Partition Coeff. Period of Common Use ... diethyl ether ( 4 ) 34.6 6.8 12.1 1846 to 1960s","checked":"2026-12-25"},
-  {"part":"spec.who","text":"Listed in 1977, removed in 2005","type":"claim","source":"emlEther","quote":"Removed in 2005 (TRS 933) for Anaesthetics and therapeutic gases","checked":"2026-12-25"},
+  {"part":"spec.who","text":"Listed in 1977, removed in 2005","type":"claim","source":"emlEther","quote":"First added in 1977 (TRS 615) for Anaesthetics and therapeutic gases Removed in 2005 (TRS 933)","checked":"2026-12-25"},
   {"part":"spec.mac","text":"1.92%","type":"claim","source":"macTable","quote":"Diethyl ether 12 65 34.6 1.92","checked":"2026-12-25"},
   {"part":"spec.formula","text":"C4H10O","type":"claim","source":"pc3283","quote":"MolecularFormula: C4H10O","checked":"2026-12-25"}
 ]
