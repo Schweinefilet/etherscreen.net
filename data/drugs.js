@@ -77,36 +77,45 @@ const DRUGS = [
   sources: ["asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc"]
 },
 {
-  id: "procaine", name: "Procaine", cls: "loc", year: 1905, yearIs: "first patient", who: "Alfred Einhorn, Heinrich Braun", status: "lim",
-  one: "Novocain. The name outlived the drug.",
-  body: "Einhorn wanted cocaine without the cocaine. Braun gave it to patients the same year. In 1916 a kit of it crossed the Atlantic to the United States aboard a German merchant submarine. [[drug-lidocaine|Lidocaine]] replaced it quickly, and people still ask the dentist for Novocain.",
-  sources: ["wlmNovocain", "wlm"]
+  id: "procaine", name: "Procaine", cls: "loc", year: 1905, yearIs: "first clinical use", who: "Alfred Einhorn, Heinrich Braun", status: "lim",
+  origin: "Germany",
+  one: "Procaine was the local anesthetic sold as Novocain.",
+  body: "In 1898 the chemist Alfred Einhorn began looking for an alternative to [[drug-cocaine|cocaine]]. He developed procaine from benzocaine. The German surgeon Heinrich Braun first used it in patients in 1905.\n\nIn 1908 [[person-bier|August Bier]] used procaine for intravenous regional anesthesia, numbing part of the body through a vein. The technique still bears his name. The effect wore off quickly and the drug was unstable. Procaine remained the leading local anesthetic until [[drug-lidocaine|lidocaine]] went on sale in 1948.",
+  disagree: "The Australian Society of Anaesthetists dates the development of procaine to 1899. The Royal Society of Chemistry puts its discovery in 1904. Astor and Ole Reigstad date the synthesis to 1905.",
+  spec: { family: "Ester local anesthetic", made: "Disputed", origin: "Munich, Germany", firstPatient: "First clinical use by Heinrich Braun, 1905", approvals: "Germany, Procain mibe, January 12, 2004", route: "Injection", aka: "Novocain, Novocaine", replacedBy: "[[drug-lidocaine|Lidocaine]] in most uses" },
+  sources: ["reigstadLocal", "einhornHall", "rscProcaine", "asa", "holmdahl", "einhornUS", "procainDE"]
 },
 {
-  id: "cyclopropane", name: "Cyclopropane", cls: "vol", year: 1930, yearIs: "first patient", who: "Ralph Waters", status: "gone",
-  one: "Fast, smooth and explosive.",
-  body: "Velyien Henderson and George Lucas reported in Toronto in 1929 that it put animals to sleep. [[person-waters|Ralph Waters]] was in the audience, bought ten gallons in the middle of the Depression, and gave it to a patient the next year. It worked beautifully for more than 20 years. It could also blow up. Operating rooms already laid conductive floors and hung grounding chains against that sort of thing, and kept them. [[drug-halothane|Halothane]] ended the argument.",
-  sources: ["wlmCyclo", "wlmFloor"],
-  disagree: "The Wood Library-Museum dates the first surgical use to August 19, 1930. The Australian society says October 1930."
+  id: "cyclopropane", name: "Cyclopropane", cls: "vol", year: 1930, yearIs: "Waters’s first patient", who: "Ralph Waters", status: "gone",
+  one: "Ralph Waters ran out of cyclopropane after treating a few patients in 1930 and had to wait until 1933 for more.",
+  body: "In June 1929 [[person-waters|Waters]] heard Velyien Henderson present a paper on cyclopropane in Montreal. Henderson’s coauthor was George Lucas, a chemist he had hired in 1927. In October 1933 Waters invited the Anaesthetists Travel Club to see a demonstration. [[person-griffith|Harold Griffith]] attended and later introduced the gas in Canada.\n\nPatients went under quickly and woke up quickly. Like [[drug-ether|ether]], cyclopropane caused [[case-explosion|operating room explosions]]. It still saw occasional use in children in the 1980s.",
+  disagree: "The Australian Society of Anaesthetists dates the first patient to October 1930. Delia Gavrus gives August 19. On August 20 Waters sent Henderson records of three patients who had already received the gas.\n\nThe society gives 1881 for August von Freund’s discovery. Gavrus dates his first synthesis to 1882.",
+  spec: { family: "Hydrocarbon", made: "August von Freund, 1882 according to Gavrus", firstPatient: "August 19, 1930, according to Gavrus", route: "Inhaled", left: "Risk of explosion", bloodGas: "0.55" },
+  sources: ["gavrusCyclo", "lucasCyclo", "bokochCyclo", "fireMac", "asa", "chirality"]
 },
 {
-  id: "thiopental", name: "Thiopental", cls: "ind", year: 1934, yearIs: "first patient", who: "Ralph Waters, John Lundy", status: "lim",
-  one: "Ran induction for half a century.",
-  body: "Ernest Volwiler and Donalee Tabern made it at Abbott. The first human dose was on March 8, 1934, and [[person-waters|Waters]] usually gets it. John Lundy at the Mayo Clinic published first, named it and got most of the fame. [[drug-propofol|Propofol]] took its job. Hospira, the last American maker, quit on January 21, 2011. It had planned to make the drug in Italy, and Italy wanted a promise that none would go to executions.",
-  sources: ["wlmThio", "thio", "thioWiki", "dpi"],
-  disagree: "The Australian society gives Waters the first case. The Wood Library-Museum’s thiopental page talks only about Lundy."
+  id: "thiopental", name: "Thiopental", cls: "ind", year: 1934, yearIs: "first clinical use", who: "Ralph Waters, John Lundy", status: "lim",
+  one: "For more than fifty years, thiopental was the leading drug for starting general anesthesia.",
+  body: "On March 8, 1934, [[person-waters|Ralph Waters]] used it at the University of Wisconsin. Three months later John Lundy began a trial at the Mayo Clinic. Abbott Laboratories supplied the drug. Lundy reported his results in 1935. The Wisconsin team published a year later.\n\n[[drug-propofol|Propofol]] largely displaced thiopental because patients recovered faster. In a German survey, the three most common drugs for starting general anesthesia for cesarean sections were propofol, thiopental and [[drug-ketamine|ketamine]].",
+  disagree: "Alistair McKenzie dates the synthesis of thiopental to 1932. The Australian Society of Anaesthetists gives 1934.",
+  spec: { family: "Barbiturate", made: "Volwiler and Tabern, 1932 or 1934", firstPatient: "March 8, 1934, University of Wisconsin", maker: "Abbott Laboratories", who: "Alternative to propofol, 2025", route: "Intravenous", origin: "Sulfur derivative of pentobarbital", replacedBy: "Largely by propofol", aka: "Thiopentone, Pentothal" },
+  sources: ["mayoCentury", "asa", "barbHistory", "chirality", "helmerCS", "mckenzieHistory", "who25", "las"]
 },
 {
-  id: "trichloroethylene", name: "Trichloroethylene", cls: "vol", year: 1940, yearIs: "introduced", who: "Christopher Langton Hewer", status: "gone",
-  one: "A degreaser that spent forty years in the delivery room.",
-  body: "Wartime Britain wanted something cheap that did not explode. Hewer tried this in 1940 and reported 127 cases the next year, and ICI sold it as Trilene. It was poor at unconsciousness and good at pain, so women in labor held the inhaler and dosed themselves. Heat turned it into something toxic, so it could never share a circuit with soda lime. The FDA ended its anesthetic use in 1977. It has a second act: a 2012 study of twins linked exposure to Parkinson’s disease, and the Association of Anaesthetists has been collecting reports among retired members. Nobody has run the formal study.",
-  sources: ["aagbiTri", "aagbiHewer", "wlmTrilene", "wlmDuke"]
+  id: "trichloroethylene", name: "Trichloroethylene", cls: "vol", year: 1935, yearIs: "clinical series published", who: "Cecil Striker and colleagues", status: "gone",
+  one: "Trichloroethylene was an industrial degreaser that also relieved pain in labor.",
+  body: "Cecil Striker and colleagues reported more than 300 uses for pain relief or anesthesia in a 1935 paper. Imperial Chemical Industries made the anesthetic under the name Trilene. During the Second World War British anesthetists favored it because it did not catch fire. Both [[drug-ether|ether]] and [[drug-cyclopropane|cyclopropane]] had caused fires or explosions.\n\nIn 1955 a Trilene inhaler won approval for use by midwives. The certification still stood in 1974. Use in childbirth fell as portable [[drug-nitrous|nitrous oxide]] inhalers became available.",
+  disagree: "The Science Museum Group dates the introduction of Trilene as an anesthetic to 1934. A 1953 review dates its introduction in Britain to 1940. The Association of Anaesthetists credits Christopher Langton Hewer and gives 1941.",
+  spec: { family: "Organohalogen compound", made: "Fischer, 1864", maker: "Imperial Chemical Industries", route: "Inhaled", replacedBy: "Nitrous oxide in childbirth", left: "Slow onset and recovery", aka: "Trilene" },
+  sources: ["watersTri", "smgTri", "strikerTri", "asa", "fireMac", "smgInhaler", "brTri", "aagbiHewer", "chirality", "rscWilkinson"]
 },
 {
-  id: "curare", name: "Tubocurarine", cls: "rel", year: 1942, yearIs: "first patient", who: "Harold Griffith, Enid Johnson", status: "gone",
-  one: "Arrow poison, promoted.",
-  body: "Richard Gill came home from the Ecuadorian Amazon in 1938 with about 25 pounds of curare paste, and Squibb turned it into a standard product. [[person-griffith|Griffith and Johnson]] used it in Montreal on January 23, 1942, during an appendectomy, and surgeons finally got loose muscles without dangerously deep anesthesia. Some people then wondered whether it also put patients to sleep. [[person-smith|Scott Smith]] volunteered to find out.",
-  sources: ["wlmCurare", "casGriffith", "mcgJohnson", "smith"]
+  id: "curare", name: "Tubocurarine", cls: "rel", year: 1935, yearIs: "isolated", who: "Harold King", status: "gone",
+  one: "Harold King isolated tubocurarine in 1935 from a London museum’s sample of curare.",
+  body: "In 1942 [[person-griffith|Harold Griffith and Enid Johnson]] used a curare extract called Intocostrin to relax a patient’s muscles during surgery in Montreal. Johnson gave it during an operation to remove the appendix. The two then used curare regularly at the Homeopathic Hospital.\n\nTubocurarine could cause a fall in blood pressure. In 1967 Baird and Reid reported on a newer muscle relaxant, [[drug-pancuronium|pancuronium]]. It lasted about as long as tubocurarine and caused fewer problems with the circulation.",
+  disagree: "The Canadian Anesthesiologists’ Society credits Griffith and Johnson with the first use of curare during anesthesia. Wilkinson describes seven patients who received curare in London in 1928.",
+  spec: { family: "Curare alkaloid", made: "Isolated in 1935", firstPatient: "Clinical use reported by Ranyard West, 1935", origin: "Curare", left: "Fell out of use as safer muscle relaxants became available", aka: "d-Tubocurarine, dTc" },
+  sources: ["asa", "casGriffith", "gillLetters", "mcgJohnson", "mossTubocurarine", "miller", "deCaux", "bowmanBlock", "oldRelaxants"]
 },
 {
   id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1931, yearIs: "first made", who: "John Aeschlimann, Marc Reinert", status: "use",
@@ -115,11 +124,14 @@ const DRUGS = [
   sources: ["aesch", "proud", "lWalker", "cur", "suzuki"]
 },
 {
-  id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "introduced", who: "Torsten Gordh", status: "use",
-  one: "Made in Stockholm. In every drawer since.",
-  body: "Nils Löfgren and Bengt Lundqvist made it, and Torsten Gordh, Sweden’s first anesthetist and a student of [[person-waters|Ralph Waters]], tried it on patients. It worked faster and lasted longer than [[drug-procaine|procaine]] and caused less trouble. Astra bought the rights in 1943 and called it Xylocaine.",
-  sources: ["wlmLido", "wlm", "lakar", "kiGordh"],
-  disagree: "The Wood Library-Museum has it made in 1942 and introduced in 1944. The Australian society says 1948, which is the year Astra started selling it. Both can be right."
+  id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "clinical trials began", who: "Nils Löfgren, Bengt Lundqvist, Torsten Gordh", status: "use",
+  origin: "Sweden",
+  firm: "Astra",
+  one: "A bitter substance in barley led chemists in Sweden to lidocaine.",
+  body: "The substance was gramine. When Holger Erdtman tasted it, his mouth went numb. After several changes to the molecule, Nils Löfgren and Bengt Lundqvist found a compound that lasted longer than [[drug-procaine|procaine]]. They called it LL30 after their initials.\n\nTorsten Gordh had trained with [[person-waters|Ralph Waters]] in Madison. In 1944 he began three years of trials with medical students and surgical patients. Astra called the drug Xylocain. Sales began in 1948. On November 19 that year, the FDA approved it as Xylocaine.",
+  disagree: "Lee and Schraag date the first synthesis of lidocaine to 1942. The Australian Society of Anaesthetists gives 1943.",
+  spec: { family: "Amide local anesthetic", made: "1942 or 1943", origin: "Stockholm, Sweden", firstPatient: "Clinical trials in 1944", approvals: "Sweden, 1948 and United States, November 19, 1948", maker: "Astra", who: "Listed in 2025", route: "Injection, topical", aka: "Lignocaine, Xylocain, Xylocaine, LL30" },
+  sources: ["reigstadLocal", "lakar", "holmdahl", "fdaXylo", "leeLido", "asa", "who25"]
 },
 {
   id: "xenon", name: "Xenon", cls: "vol", year: 1951, yearIs: "first patient", who: "Stuart Cullen", status: "lim",
