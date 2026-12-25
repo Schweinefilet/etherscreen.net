@@ -160,7 +160,7 @@ ${ld.map(x => `<script type="application/ld+json">${JSON.stringify(x).replace(/<
 <a class="skip" href="#main" id="skip">Skip to content</a>
 <header class="screen">
 <div class="w">
-<a class="name" href="/"><b>etherscreen.net</b><i>The ultimate anesthesiology site. Drugs, people, history, and who still goes without.</i></a>
+<a class="name" href="/"><b>etherscreen.net</b><i>The ultimate anesthesiology site.</i></a>
 <div class="top"><span id="date"></span><span id="tally">${d.DRUGS.length} drugs | ${d.PEOPLE.length} profiles | ${d.CASES.length} cases</span></div>
 </div>
 </header>
