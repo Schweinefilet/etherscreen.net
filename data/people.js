@@ -57,7 +57,7 @@ const PEOPLE = [
   id: "bier", name: "August Bier", life: "1861 to 1949", born: 1861, died: 1949, country: "Germany", base: "DE",
   one: "August Bier gave the first spinal anesthetic with cocaine in Kiel in 1898.",
   body: "He injected [[drug-cocaine|cocaine]] into the back of a man of 34 who needed part of his leg removed, and the man felt no pain. On August 24, 1898, Bier and his assistant, August Hildebrandt, tried the method on each other. The syringe did not fit the needle, so Bier’s own injection failed. Hildebrandt’s worked, and he felt no pain when his shin was hit hard with an iron hammer. Both had severe headaches that lasted almost a week.\n\nIn 1908 he numbed a limb by injecting [[drug-procaine|procaine]] into its veins, and the method still has his name.",
-  disagree: "In 1905 Hildebrandt wrote that the credit belonged to J. Leonard Corning, a neurologist in New York. Bier answered that Corning had done the groundwork without seeing what it was worth.",
+  disagree: "In 1905 Hildebrandt wrote that the credit belonged to J. Leonard Corning, a neurologist in New York. Bier answered that Corning had undoubtedly done the groundwork, but that it had been forgotten.",
   sources: ["lBier", "oehmeBier", "reigstadLocal"]
 },
 {
