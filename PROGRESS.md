@@ -6,21 +6,21 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 M0 is done and tagged `m0`. M1 is under way and far from done. The page build that belongs to M2 already works. M3 to M10 have not been started. No later tag exists, because no later milestone is complete.
 
-`node goal.mjs`, run in parts on December 25 for the commit after the second quote check, after `node build.mjs`:
+`node goal.mjs`, run in parts on December 25 for the commit after the third quote check, after `node build.mjs`:
 
 ```
-PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 333 sources.
-FAIL   2 Ledger        1 to fix. 1506 claims and 1 voice sentences. 227 quotes wait for the word for word check
+PASS   1 Data          All good. 42 drugs, 25 people, 6 kit, 15 case files, 72 events, 15 terms, 337 sources.
+FAIL   2 Ledger        1 to fix. 1516 claims and 1 voice sentences. 109 quotes wait for the word for word check
 PASS   3 Sources       88 entries, 0 excused
 FAIL   4 Backlog       359 to fix. 342 leads
 FAIL   5 Old faults    15 to fix. 17 of 25 people worked mainly in the United States or Britain
 PASS   6 Addresses     88 pages, 254 old links
-FAIL   7 Links         43 new sources are not asked yet. It passed on the owner’s Mac at 7e751b4: 315 answered, 10 archived, 2 gone
-PASS   8 Web of links  366 links between 88 entries
+FAIL   7 Links         16 new sources are not asked yet. The other 321 answer, 1 is gone and 1 is archived
+PASS   8 Web of links  371 links between 88 entries
 PASS   9 Browser       264 pages opened at 3 widths, light and dark, 1584 times in all
 PASS  10 Access        33 pages of every type, then the keyboard walk
-PASS  11 Weight        heaviest entry page 99 KB (drugs/ether/index.html)
-PASS  12 Style         10,789 words
+PASS  11 Weight        heaviest entry page 117 KB (drugs/ether/index.html)
+PASS  12 Style         10,923 words
 PASS  13 Pictures      0 pictures, shown 0 times
 PASS  14 People        17 living or recently dead people in 15 cases
 FAIL  15 Review        1 to fix
@@ -55,6 +55,9 @@ Gate 13 passes only because there are no pictures yet.
 - The line under the site name and the site description are both “The ultimate anesthesiology site.” by the owner’s word. Do not add to it.
 - First run of `tools/online.mjs` on the owner’s Mac, December 25: 1,155 quotes matched, 408 did not, and 10 sources gave no answer. Most misses had three causes. Papers that PubMed Central shows but does not hand out as a file, two-column PDFs read across the columns, and quotes copied through a tool that tidies text. `read.mjs` now reads PDFs in reading order too, opens a page in Chrome when its text only appears there, and uses the Internet Archive for a page that is gone. `verify` gives the closest words on the page for each miss, and takes them over when they are nearly the same, with the same numbers. Read every one of those against its sentence before trusting it.
 - Second run of `tools/online.mjs` (7e751b4), December 25: 129 quotes matched, 69 took the page’s own words, 204 were left, and gate 7 passed. The 69 were read against their sentences and all hold. For the 204, no source that gave trouble is relied on any more. PubMed Central stops our Chrome with a browser check on papers it does not hand out as a file, so nine papers are now cited at Europe PMC, which gives out the PDF. Scilit refuses, so fourteen papers are cited at PubMed. The Murray opinion is cited at HallApproved. Nothing left to check needs the Internet Archive.
+- Third run (41e0da8), December 25: 125 matched, 102 left. Europe PMC (79 quotes) and BioWorld refuse programs, so both are gone from the sources. PubMed’s records without an abstract (21 quotes) failed through a fault in `read.mjs`: it took a short record for an empty page and asked a site that refuses. Fixed. One PubMed Central scan was dropped too. Cutting alone would have emptied Snow, Ibsen, dexmedetomidine, naloxone and Vivi Ebert, so 21 entries were rewritten on PubMed abstracts, three open PubMed Central papers and pages that had already answered the owner’s Mac. 109 quotes and 16 sources wait for one more run. A quote that is matched in one entry now counts in every entry that uses the same source and words.
+- What readers lose by it: the dates April 7, 1853 (now 1853) and 27 of 31 deaths in Copenhagen, Snow’s 5,000 anesthetics, petaline, Hewett and Savage 1964, naloxone in Italy, Dalrymple on Simpson, the phase 1 trials of cipepofol. The one phase 1 paper on cipepofol that PubMed lists was retracted in 2021. Do not cite it.
+- The live cloth in the header draws in software at about one picture a second where there is no graphics card, and slows the whole page. The cloud machine is one such, so `browser.mjs` turns WebGL off there and tests the still picture. The live cloth was opened there by hand at 390 and 1280 pixels and works. For readers without a graphics card, `failIfMajorPerformanceCaveat: true` in `getContext` in `js/drape.js` would keep the still picture. Left to the session that owns the cloth.
 - Facts that changed with better sources, December 25: dantrolene was made by Snyder’s group in 1967, and Keith Ellis worked out how it acts and sent it to Harrison (Anesthesiology, 2017). The old text said that Ellis found it. Halothane was made in 1951, not 1955. MAC became a standard in a 1965 paper, and the 1963 paper gave a method for matching the strength of two drugs. Enflurane is dated by 1972, when it was approved. Cut because no source that programs can open backs it: Macintosh’s talk with Nuffield at the golf club, the pills crushed before dantrolene could be injected, the count of five deaths under rapacuronium, Scott Smith’s sense of smell, Bier’s wine and cigars.
 - The cloud browser can open many sites that the shell there cannot, among them PubMed’s `efetch` address, which gives several abstracts at once. Read new sources there before citing them. It cannot open the Internet Archive.
 - Sources that refuse programs were replaced: the Greener paper on Academia, Plarr’s Lives, FindLaw, CourtListener, Justia, Becker’s, CSIRO, SAGE, Core, DrugBank, Paperity, Otago. Cut with them: Louise Speers and the second mouse study on isoflurane, 156 operations by Hanaoka, Simpson’s view of Greener’s death, Goodman Levy’s cats, the first midazolam report. Not one of these is known to be wrong. We could not check them.

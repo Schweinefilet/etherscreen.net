@@ -44,13 +44,13 @@ const CASES = [
 {
   id: "ebert", name: "Vivi Ebert", year: 1952, where: "Copenhagen, Denmark", cause: "breathing",
   people: [{ name: "Vivi Ebert", status: "historic" }, { name: "Bjørn Ibsen", status: "recent" }],
-  notPeople: "Blegdam Hospital, Smithsonian Magazine",
+  notPeople: "Blegdam Hospital, Smithsonian Magazine, John West",
   one: "Vivi Ebert, 12, was kept alive in 1952 by people who squeezed air into her lungs by hand.",
-  happened: "Polio had paralyzed her arms and legs, and she could no longer breathe or swallow. [[person-ibsen|Bjørn Ibsen]], an anesthesiologist, had a [[kit-cuff|cuffed tube]] put into her windpipe through a cut in the neck. Air was then squeezed into her lungs from a bag. She needed it without a break until January 1953.",
-  why: "The Blegdam Hospital had one iron lung and six machines worn over the chest, far too few. In the first three weeks of the epidemic, 27 of the 31 patients with her form of polio had died, most of them within three days. Ibsen saw from their blood tests that they were not breathing out enough carbon dioxide.",
-  changed: "She lived, and the method was used on the others. About 1,500 students squeezed the bags for 165,000 hours in all. Deaths fell from about 90% to about 25%. Ibsen described the method to British doctors in a paper in 1954.\n\nEbert left the hospital in 1959. She painted with a stick held in her mouth, and she married her driver. She died at 31.",
-  disagree: "A medical history gives the fall in deaths as from about 90% to about 25%. Smithsonian Magazine has it falling from 87% to barely 50% at first.",
-  sources: ["ibs", "cph", "ibsen54"]
+  happened: "Polio had paralyzed all four of her limbs, and she could not breathe or swallow as she should. [[person-ibsen|Bjørn Ibsen]], an anesthesiologist, had a [[kit-cuff|cuffed tube]] put into her windpipe through a cut in the neck. Air was then squeezed into her lungs from a bag. She fought it until Ibsen gave her [[drug-thiopental|thiopental]]. She needed the machine or the bag until January 1953.",
+  why: "The Blegdam Hospital had one iron lung and six machines worn over the chest. Six to 12 patients a day came in who could not breathe well enough. About 80% of the patients with her form of polio died, even in an iron lung. At first the hospital could measure only the carbon dioxide in the blood. Doctors took the high values for a puzzling excess of alkali. Ibsen held that the patients were failing to breathe carbon dioxide out.",
+  changed: "She lived, and the method was used on the others. About 1,500 students squeezed the bags for 165,000 hours in all. By March 1953 only 11% of the patients with her form of polio died. Ibsen described the method to British doctors in a paper in 1954.\n\nEbert left the hospital in 1959. She painted with a stick held in her mouth, and she married her driver. She died at 31.",
+  disagree: "A 2024 history of Ibsen says that deaths fell from 87% to about 40% almost overnight. Smithsonian Magazine has them falling from 87% to barely 50% in the first week. The physiologist John West counts 200 medical students, not 1,500.",
+  sources: ["ibs", "ibsen24", "westPolio", "ibsen54"]
 },
 {
   id: "melbourne", name: "The student in Melbourne", year: 1960, where: "Melbourne, Australia", cause: "inherited",

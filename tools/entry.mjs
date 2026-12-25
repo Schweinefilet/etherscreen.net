@@ -93,7 +93,7 @@ export async function check(p, d, { offline = false } = {}) {
           grades.add(s[2]);
           const n = c.quote.split(/\s+/).length; if (n > 25) bad.push(`${at} quote is ${n} words. 25 is the limit`);
           let page = cached(s[1]);
-          if (!page) try { if (offline) throw new Error('no answer from here'); page = await read(s[1]); } catch (e) { if (offline && /^no answer from/.test(e.message)) { const was = (ledger(ROOT, it.kind, it.id) ?? []).flatMap(cites).find(o => o.source === c.source && o.quote === c.quote && !o.unmatched); if (was) c.checked = was.checked; else { c.unmatched = true; c.checked = today; } continue; } bad.push(`${at} ${c.source} could not be opened: ${e.message}`); continue; }
+          if (!page) try { if (offline) throw new Error('no answer from here'); page = await read(s[1]); } catch (e) { if (offline && /^no answer from/.test(e.message)) { const was = matched(c); if (was) c.checked = was.checked; else { c.unmatched = true; c.checked = today; } continue; } bad.push(`${at} ${c.source} could not be opened: ${e.message}`); continue; }
           if (!holds(page.text, c.quote)) bad.push(`${at} quote is not on the page (${c.source}): "${c.quote.slice(0, 90)}"`);
           c.checked = today;
         }
@@ -152,6 +152,9 @@ function put(d, it) {
   if (i < 0) list.push(x); else list[i] = x;
   writeFileSync(join(ROOT, ledgerFile(it.kind, it.id)), '[\n' + rows.map(r => '  ' + JSON.stringify(r)).join(',\n') + '\n]\n');
 }
+
+// A quote that a program has matched against its page stands for every entry that uses the same source and the same words.
+let seen; const matched = c => (seen ??= new Map(readdirSync(join(ROOT, 'evidence')).filter(f => /^[a-z].*\.json$/.test(f)).flatMap(f => JSON.parse(readFileSync(join(ROOT, 'evidence', f), 'utf8')).flatMap(cites)).filter(o => !o.unmatched).map(o => [o.source + '|' + o.quote, o]))).get(c.source + '|' + c.quote);
 
 export function show(d, ref) {
   const m = ref.match(/^([a-z]+)-(.+)$/), K = KINDS[m[1]] ?? ROWS[m[1]], x = d[K.list].find(x => (x.id ?? slug(x.name ?? '')) === m[2]);

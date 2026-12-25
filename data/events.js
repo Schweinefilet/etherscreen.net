@@ -14,7 +14,7 @@ const EVENTS = [
   { id: "1847-first-reported-ether", on: "1847-07-10", kind: "Death", text: "Alexis Montigny, a blacksmith in Auxerre, France, dies in the first reported death under [[drug-ether|ether]].", sources: ["asa"] },
   { id: "1847-simpson", on: "1847-11-04", kind: "Drug", text: "[[person-simpson|James Young Simpson]] tries [[drug-chloroform|chloroform]] on himself, together with two colleagues.", sources: ["wawersik", "asa"] },
   { id: "1848-greener", on: "1848-01-28", kind: "Death", text: "[[case-greener|Hannah Greener]], aged 15, dies under [[drug-chloroform|chloroform]].", sources: ["wawersik"] },
-  { id: "1853-snow", on: "1853-04-07", kind: "First", text: "[[person-snow|John Snow]] gives [[drug-chloroform|chloroform]] to Queen Victoria.", sources: ["ramsaySnow"] },
+  { id: "1853-snow", on: "1853", kind: "First", text: "[[person-snow|John Snow]] gives [[drug-chloroform|chloroform]] to Queen Victoria.", sources: ["hektSnow", "asa"] },
   { id: "1884-koller", on: "1884-09-15", kind: "Drug", text: "[[person-koller|Carl Koller’s]] paper on [[drug-cocaine|cocaine]] and the eye is read out in Heidelberg.", sources: ["lKoller"] },
   { id: "1894-codman-and-cushing", on: "1894", kind: "Safety", text: "Two medical students in Boston, Ernest Codman and Harvey Cushing, keep the first anesthesia records, on a chart for [[drug-ether|ether]].", sources: ["sundar", "shmCodman"] },
   { id: "1898-bier", on: "1898-08-16", kind: "First", text: "[[person-bier|August Bier]] performs the first operation under spinal anesthesia, with [[drug-cocaine|cocaine]].", sources: ["lBier"] },

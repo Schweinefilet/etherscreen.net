@@ -91,7 +91,8 @@ export async function read(url, fresh = false, look = false) {
   } else {
     const raw = new TextDecoder(/charset=([\w-]+)/i.exec(type)?.[1] || 'utf-8').decode(bytes);
     text = type.includes('text/plain') ? raw : strip(raw);
-    if (r.ok && r.status !== 202 && (look || text.length < 400 || (from.includes('db=pmc') && !/<body[\s>]/.test(raw)))) { text = await show(url); shown = true; }
+    // A PubMed record with no abstract is short, and that is all there is.
+    if (r.ok && r.status !== 202 && (look || (text.length < 400 && !from.includes('db=pubmed')) || (from.includes('db=pmc') && !/<body[\s>]/.test(raw)))) { text = await show(url); shown = true; }
   }
   if (!r.ok || (text.length < 3000 && REFUSAL.test(text))) throw new Error(`${r.status} from ${new URL(from).host}. ${REFUSAL.test(text) ? 'It refuses programs. Use another source.' : ''}`);
   if (text.length < 80) throw new Error('The page came back with no text in it.');

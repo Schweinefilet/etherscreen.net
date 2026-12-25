@@ -1,7 +1,8 @@
 // Opens the built site in a real browser for the scoreboard: layout, accessibility, weight, old links and the keyboard.
 // Needs Chrome, and two test tools that stay out of the repo:
 //   mkdir -p ~/.etherscreen-tools && cd ~/.etherscreen-tools && npm install puppeteer-core axe-core
-// On a machine with no Chrome, add @sparticuz/chromium to that line. ETHERSCREEN_TOOLS names another folder and CHROME another browser.
+// On a machine with no Chrome, add @sparticuz/chromium to that line. It has no graphics card to draw the live cloth in the header with, and takes most of a second for each picture of it,
+// so there the pages are tested with the still picture, as a reader without WebGL sees them. On a Mac or PC with Chrome the live cloth is tested. ETHERSCREEN_TOOLS names another folder and CHROME another browser.
 import { createServer } from 'node:http';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, extname } from 'node:path';
@@ -14,7 +15,7 @@ export async function chrome() {
   if (here) return { executablePath: here, args: process.getuid?.() === 0 ? [...PLAIN, '--no-sandbox'] : PLAIN };
   let pack; try { pack = need('@sparticuz/chromium'); } catch { throw new Error('No Chrome found. Set CHROME to its path.'); }
   pack = pack.default ?? pack;
-  return { executablePath: await pack.executablePath(), args: [...PLAIN, '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage'] };
+  return { executablePath: await pack.executablePath(), args: [...PLAIN, '--no-sandbox', '--disable-gpu', '--disable-3d-apis', '--disable-dev-shm-usage'] };
 }
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain', '.csv': 'text/csv' };
 const LIMIT = 150 * 1024;

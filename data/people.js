@@ -33,14 +33,13 @@ const PEOPLE = [
   id: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, died: 1870, country: "Scotland", base: "GB",
   one: "James Young Simpson was the Edinburgh obstetrician who introduced chloroform in 1847.",
   body: "Born in Bathgate in 1811, he won the chair of midwifery at Edinburgh in 1840 by one vote. In January 1847 he began to use [[drug-ether|ether]] in childbirth. On November 4 he tried [[drug-chloroform|chloroform]] on himself, and that month he gave it to patients. The first death under it, that of [[case-greener|Hannah Greener]], came within three months.\n\nSimpson answered religious objections to painless birth in print. He was made a baronet in 1866.",
-  disagree: "The Embryo Project reports that people objected on religious grounds. Theodore Dalrymple, writing in the BMJ, holds that Simpson made the objections up himself.",
-  sources: ["asa", "embSimpson", "wawersik", "dalrymple"]
+  sources: ["asa", "embSimpson", "wawersik"]
 },
 {
   id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
-  one: "John Snow gave anesthetics for a living and traced how cholera spreads.",
-  body: "Snow came from York and was apprenticed to a surgeon and apothecary in Newcastle. After he saw [[drug-ether|ether]] demonstrated in London, he designed an inhaler that controlled how much the patient breathed. His book on ether came out in 1847. On April 7, 1853, he gave [[drug-chloroform|chloroform]] to Queen Victoria during the birth of Prince Leopold.\n\nDuring a cholera outbreak, a London parish took the handle off the Broad Street water pump after he presented his findings. He recorded more than 5,000 anesthetics in 12 years. He died of a stroke in June 1858, at 45.",
-  sources: ["ramsaySnow", "asa", "hektSnow"]
+  one: "John Snow gave anesthetics in London and showed that cholera spreads through water.",
+  body: "He was the son of a laborer in York. He was apprenticed to a surgeon and apothecary in Newcastle. In December 1846 he saw [[drug-ether|ether]] used in London, days after it first came to England. He made an inhaler of his own in August 1847. His book on ether came out in 1847. He described five stages of anesthesia.\n\nHe gave [[drug-chloroform|chloroform]] to Queen Victoria at the birth of Prince Leopold in 1853, and looked after her again when Princess Beatrice was born in 1857. In 1854 cholera killed about 600 people in Soho. Snow mapped the cases and found that nearly all the deaths were close to one water pump. He persuaded the local authorities to take the handle off the pump. He died of a stroke in June 1858, at 45.",
+  sources: ["hektSnow", "asa"]
 },
 {
   id: "magaw", name: "Alice Magaw", life: "1860 to 1928", born: 1860, died: 1928, country: "United States", base: "US",
@@ -116,8 +115,8 @@ const PEOPLE = [
 {
   id: "ibsen", name: "Bjørn Ibsen", life: "1915 to 2007", born: 1915, died: 2007, country: "Denmark", base: "DK",
   one: "Bjørn Ibsen treated polio patients in Copenhagen in 1952 with a tube in the windpipe and air pushed in by hand.",
-  body: "He was an anesthesiologist, called in when a polio epidemic filled the Blegdam Hospital. In the first three weeks, 27 of the 31 patients whose breathing or swallowing failed had died. Doctors there had read the blood tests as a sign of too much alkali. Ibsen saw that the patients were failing to breathe out carbon dioxide. His first patient was [[case-ebert|Vivi Ebert]], aged 12. He used a [[kit-cuff|cuffed tube]] and a bag, and she lived. About 1,500 students then squeezed bags for the other patients. Deaths fell from about 90% to about 25%.\n\nIn 1954 he published the anesthesiologist’s view of the epidemic.",
-  sources: ["cph", "ibs", "ibsen54"]
+  body: "He trained in anesthesiology at the Massachusetts General Hospital in Boston in 1949. There he learned to breathe for patients with a bag squeezed by hand. In 1952 polio filled the Blegdam Hospital, and its chief physician sent for him. About 80% of the patients who could not breathe or swallow well were dying. Ibsen argued that carbon dioxide was building up in them.\n\nHis first patient was [[case-ebert|Vivi Ebert]], aged 12. He used a [[kit-cuff|cuffed tube]] and a bag, and she lived. About 1,500 students then squeezed bags for the other patients. In December 1953 he opened the first intensive care unit, at another hospital in Copenhagen.",
+  sources: ["ibsen24", "ibs", "berthelsen03"]
 },
 {
   id: "janssen", name: "Paul Janssen", life: "1926 to 2003", born: 1926, died: 2003, country: "Belgium", base: "BE",
@@ -152,8 +151,8 @@ const PEOPLE = [
 {
   id: "glen", name: "John (Iain) Glen", life: "Dates not found", born: 1940, country: "Scotland", base: "GB",
   one: "Iain Glen was the vet who developed propofol at ICI.",
-  body: "He grew up on the island of Arran and qualified as a vet in Glasgow in 1963. He taught veterinary anesthesia from 1965 and joined ICI in 1972. In 1973 he showed that [[drug-propofol|propofol]] worked in animals.\n\nThe first version was dissolved in a castor oil product, as [[drug-althesin|Althesin]] was. When that version failed, a company meeting voted by five to four to carry on. His team turned the drug into an emulsion of soybean oil. Britain approved it in 1986 and the United States in 1989. Glen received a Lasker Award in 2018.",
-  sources: ["las", "glenBio", "jci"]
+  body: "He grew up on the island of Arran and qualified as a vet in Glasgow in 1963. He taught veterinary anesthesia from 1965 and joined ICI in 1972. In 1973 he showed that [[drug-propofol|propofol]] worked in animals.\n\nThe first version was dissolved in a castor oil product, as [[drug-althesin|Althesin]] was. In 1979, with doubts about that version, a company meeting voted by five to four to carry on. His team turned the drug into an emulsion of soybean oil. Britain approved it in 1986 and the United States in 1989. Glen received a Lasker Award in 2018.",
+  sources: ["las", "glenBio", "glenEssay"]
 },
 {
   id: "brain", name: "Archie Brain", life: "Born 1942", born: 1942, country: "Britain, born in Japan", base: "GB",

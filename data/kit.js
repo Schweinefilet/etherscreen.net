@@ -10,7 +10,7 @@ const KIT = [
   id: "cuff", name: "The cuffed tube", year: 1928, yearIs: "published", who: "Arthur Guedel, Ralph Waters",
   one: "The cuffed tube has a balloon that seals the windpipe so that nothing leaks past it.",
   body: "[[person-guedel|Arthur Guedel]] and [[person-waters|Ralph Waters]] described it in 1928. To test the seal, a dog was put to sleep, given the tube and held under water for an hour. No air leaked. A seal like that lets the anesthetist breathe for the patient and use the same gas again.\n\nIn Copenhagen in 1952 a cuffed tube was placed through the neck of [[case-ebert|Vivi Ebert]], who had polio. The [[kit-lma|laryngeal mask]] of the 1980s gave anesthetists a choice that does not enter the windpipe.",
-  sources: ["lWaters", "lGuedel", "cph", "ibs", "brainOral"]
+  sources: ["lWaters", "lGuedel", "ibsen24", "ibs", "brainOral"]
 },
 {
   id: "blade", name: "The Macintosh blade", year: 1943, yearIs: "introduced", who: "Robert Macintosh",

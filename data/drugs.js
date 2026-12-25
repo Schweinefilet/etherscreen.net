@@ -177,11 +177,11 @@ const DRUGS = [
 {
   id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "first patients", who: "Charles Suckling, Michael Johnstone", status: "lim",
   one: "Halothane was the inhaled anesthetic that did not burn.",
-  body: "The chemist Charles Suckling made it in 1951 at Imperial Chemical Industries in Britain. Doctors in Britain began to use it in 1956, and Michael Johnstone published a study of it in patients that September. [[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]], which it competed with, could explode.\n\nLater it was found to damage the liver in some patients, and sometimes the liver failed. The label says to consider another drug for anyone who had unexplained jaundice after it. In 2023 the WHO added [[drug-sevoflurane|sevoflurane]] to its list of essential medicines and marked halothane for removal in 2025. For much of the 1970s and 1980s, [[drug-enflurane|enflurane]] was the most used inhaled anesthetic.",
+  body: "The chemist Charles Suckling made it in 1951 at Imperial Chemical Industries in Britain. The company also made [[drug-trichloroethylene|trichloroethylene]] for anesthetists, under the name Trilene. Doctors in Britain began to use it in 1956, and Michael Johnstone published a study of it in patients that September. [[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]], which it competed with, could explode.\n\nLater it was found to damage the liver in some patients, and sometimes the liver failed. The label says to consider another drug for anyone who had unexplained jaundice after it. In 2023 the WHO added [[drug-sevoflurane|sevoflurane]] to its list of essential medicines and marked halothane for removal in 2025. For much of the 1970s and 1980s, [[drug-enflurane|enflurane]] was the most used inhaled anesthetic.",
   works: "Halothane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-isoflurane|isoflurane]] and [[drug-chloroform|chloroform]].",
   dose: "To keep a patient asleep, 0.5% to 1.5% of the gas breathed.",
   spec: { route: "Inhaled", bloodGas: "2.5", family: "Organohalogen compound", made: "Charles Suckling, 1951", firstPatient: "Earliest found: Michael Johnstone, reported in September 1956", approvals: "United States, 1958", maker: "Imperial Chemical Industries", who: "Listed in 1977, removed in 2025", aka: "Fluothane", mac: "0.75%", left: "Liver damage in some patients" },
-  sources: ["labHal", "ulsterClouds", "suckling57", "natHalo", "johnstone56", "who23", "spEnfl", "chau", "chirality", "giesecke", "emlHalo", "macTable"]
+  sources: ["labHal", "ulsterClouds", "suckling57", "asa", "natHalo", "johnstone56", "who23", "spEnfl", "chau", "chirality", "giesecke", "emlHalo", "macTable"]
 },
 {
   id: "bupivacaine", name: "Bupivacaine", cls: "loc", year: 1957, yearIs: "chemistry published", who: "Bo af Ekenstam", status: "use",
@@ -195,11 +195,11 @@ const DRUGS = [
 {
   id: "methoxyflurane", name: "Methoxyflurane", cls: "vol", year: 1962, yearIs: "approved in the United States", who: "Abbott Laboratories", status: "lim",
   one: "Methoxyflurane is gone from the United States and still used for pain by Australian ambulances.",
-  body: "Abbott Laboratories sold it as Penthrane, a general anesthetic, from the early 1960s. The body breaks it down to fluoride, which damaged kidneys, and the damage grew with the dose. In 2005 the FDA ruled that it had been withdrawn for safety, and cited fatal damage to the kidneys and liver.\n\nIn small amounts it relieves pain. Ambulance crews in Australia have given it for more than 40 years. In the 1960s it was compared with [[drug-nitrous|nitrous oxide]] and [[drug-trichloroethylene|trichloroethylene]] for pain in childbirth.",
+  body: "Abbott Laboratories sold it as Penthrane, a general anesthetic, from the early 1960s. The body breaks it down to fluoride, which damaged kidneys, and the damage grew with the dose. In 2005 the FDA ruled that it had been withdrawn for safety, and cited fatal damage to the kidneys and liver. US regulations list it, like [[drug-rapacuronium|rapacuronium]], among the drugs withdrawn for safety or effectiveness.\n\nIn small amounts it relieves pain. Ambulance crews in Australia have given it for more than 40 years. It was compared with [[drug-nitrous|nitrous oxide]] for pain in childbirth.",
   works: "How it relieves pain is not fully understood.",
   dose: "For injury pain, one 3 ml bottle breathed through the inhaler, and a second if needed. The most is 6 ml in a day and 15 ml in a week.",
   spec: { route: "Inhaled", aka: "Penthrane, Penthrox", left: "Kidney and liver damage, United States", family: "Fluorinated hydrocarbon", firstPatient: "Earliest found: Joseph Artusio and colleagues, 1960", approvals: "United States, 1962", maker: "Abbott Laboratories (Penthrane)", who: "Not on the 2025 list", mac: "0.2%", bloodGas: "13" },
-  sources: ["fr", "porter", "labMet", "jonesMethoxy", "fieldMethoxy", "artusio", "whoEml", "macTable"]
+  sources: ["fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "artusio", "whoEml", "macTable"]
 },
 {
   id: "fentanyl", name: "Fentanyl", cls: "opi", year: 1960, yearIs: "first made", who: "Paul Janssen", status: "use",
@@ -233,17 +233,17 @@ const DRUGS = [
   body: "Baird and Reid published their pilot study in humans in October 1967. Its effect lasted about as long as that of [[drug-curare|tubocurarine]]. Pancuronium raised the pulse and blood pressure. The liver broke down part of the drug.\n\nA single group of atoms distinguishes it from [[drug-vecuronium|vecuronium]]. Vecuronium lacks a methyl group and wears off sooner. It entered practice in the 1980s.",
   works: "Pancuronium blocks the receptors through which nerves tell muscles to contract.",
   dose: "At the start of an operation, 0.04 to 0.1 mg/kg by vein. For placing a breathing tube, 0.06 to 0.1 mg/kg.",
-  spec: { family: "Aminosteroid", approvals: "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003", aka: "Pavulon", made: "Hewett and Savage, 1964", firstPatient: "Baird and Reid, pilot study, 1967", maker: "Hospira (2019 label)", who: "Not on the 2025 list", route: "Intravenous" },
-  sources: ["miller", "bairdPilot", "labPan", "pavulonIE", "nmb", "whoEml"]
+  spec: { family: "Aminosteroid", approvals: "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003", aka: "Pavulon", firstPatient: "Baird and Reid, pilot study, 1967", maker: "Hospira (2019 label)", who: "Not on the 2025 list", route: "Intravenous" },
+  sources: ["miller", "bairdPilot", "labPan", "pavulonIE", "whoEml"]
 },
 {
   id: "naloxone", name: "Naloxone", cls: "oan", year: 1971, yearIs: "approved", who: "Jack Fishman, Mozes Lewenstein", status: "use",
   one: "Naloxone reverses opioids and was approved for overdose in 1971.",
-  body: "Jack Fishman developed it in the early 1960s, when he worked for Mozes Lewenstein at Endo Laboratories. They were looking for a way to relieve the constipation that long use of opioids causes. The company did not ask the FDA for approval until 1971. For years it was used mostly in hospitals and by emergency crews.\n\nThe label for [[drug-fentanyl|fentanyl]] names it as an antidote to an overdose. The label for [[drug-morphine|morphine]] says to keep it within reach. Italy made it easier for the public to get in 1991, during a heroin epidemic. Canada dropped the need for a prescription in March 2016.",
+  body: "Jack Fishman and Mozes Lewenstein made it and patented it in 1961. Harold Blumberg of Endo Laboratories had supplied the idea. Earlier drugs that reversed opioids could slow the breathing themselves. Naloxone was the first that did not. Until 1996 it was given almost only in hospitals. That year a group in Chicago began to hand it out.\n\nThe label for [[drug-fentanyl|fentanyl]] names it as an antidote to an overdose. The label for [[drug-morphine|morphine]] says to keep it within reach. Canada dropped the need for a prescription in March 2016.",
   works: "Naloxone competes with opioids for their receptors in the brain and spinal cord.",
   dose: "For an opioid overdose in an adult, 0.4 to 2 mg by vein to start, repeated every 2 to 3 minutes if needed. For slowed breathing after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.",
-  spec: { family: "Opioid antagonist", approvals: "United States, 1971", maker: "Endo Laboratories", aka: "Narcan", made: "Jack Fishman, early 1960s", who: "Listed in 2025", route: "Into a vein, a muscle or under the skin" },
-  sources: ["camp", "labFen", "labMor", "labNal", "dmNarcan", "whoEml"]
+  spec: { family: "Opioid antagonist", approvals: "United States, 1971", aka: "Narcan", made: "Jack Fishman and Mozes Lewenstein, patented in 1961", who: "Listed in 2025", route: "Into a vein, a muscle or under the skin" },
+  sources: ["naltHist", "britchNal", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml"]
 },
 {
   id: "althesin", name: "Althesin", cls: "ind", year: 1972, yearIs: "introduced", who: "Glaxo", status: "gone",
@@ -281,16 +281,16 @@ const DRUGS = [
   works: "Dantrolene cuts the release of calcium inside muscle cells, so the muscle stops contracting and making heat.",
   dose: "At least 1 mg/kg by vein at once, repeated as needed up to 10 mg/kg in all.",
   spec: { maker: "Norwich Eaton", aka: "Ryanodex", family: "Hydantoin derivative", made: "Snyder and colleagues, 1967", approvals: "United States, 1974, and for malignant hyperthermia in 1979", who: "Not on the 2025 list", route: "Intravenous (Ryanodex)" },
-  sources: ["labDan", "dan", "snyder67", "pollockEllis", "uctHarrison", "fdaBull79", "mhausDen", "mhausReport", "danSynth", "whoEml"]
+  sources: ["labDan", "dan", "snyder67", "pollockEllis", "uctHarrison", "fdaBull79", "mhausDen", "mhausReport", "whoEml"]
 },
 {
-  id: "vecuronium", name: "Vecuronium", cls: "rel", year: 1980, yearIs: "first patients reported", who: "David Savage, Organon", status: "use",
+  id: "vecuronium", name: "Vecuronium", cls: "rel", year: 1980, yearIs: "first patients reported", who: "D. S. Savage, Organon", status: "use",
   one: "Vecuronium is pancuronium with one methyl group removed.",
-  body: "[[drug-pancuronium|Pancuronium]] blocked receptors in the heart and raised the pulse. David Savage made vecuronium by changing one of its rings, and the new drug spared the heart. J. F. Crul and L. D. J. Booij reported its first use in patients in 1980. Eighteen people received it under the name Org NC 45. Their pulse and blood pressure did not change at the doses tested. Repeated doses did not build up.\n\n[[drug-sugammadex|Sugammadex]] can reverse it.",
+  body: "[[drug-pancuronium|Pancuronium]] also blocked signals of the vagus nerve, and it raised the pulse. D. S. Savage and two colleagues found vecuronium among its relatives. In cats it left the vagus nerve alone until the dose was about sixty times what relaxes the muscles. J. F. Crul and L. D. J. Booij reported its first use in patients in 1980. Eighteen people received it under the name Org NC 45. Their pulse and blood pressure did not change at the doses tested. Repeated doses did not build up.\n\n[[drug-sugammadex|Sugammadex]] can reverse it.",
   works: "Vecuronium takes the place of acetylcholine at the receptors where nerve meets muscle, and the muscle does not contract.",
   dose: "To start, 0.08 to 0.1 mg/kg by vein, which allows a breathing tube after 2.5 to 3 minutes. That lasts about 25 to 30 minutes.",
-  spec: { family: "Aminosteroid", firstPatient: "Reported in 1980 by Crul and Booij", aka: "Org NC 45", made: "David Savage", approvals: "United States, April 30, 1984", maker: "Organon (Norcuron)", who: "Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative", route: "Intravenous" },
-  sources: ["miller", "nmb", "crul", "labSug", "labVec", "obNorcuron", "whoEml"]
+  spec: { family: "Aminosteroid", firstPatient: "Reported in 1980 by Crul and Booij", aka: "Org NC 45", made: "D. S. Savage, T. Sleigh and I. Carlyle", approvals: "United States, April 30, 1984", maker: "Organon (Norcuron)", who: "Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative", route: "Intravenous" },
+  sources: ["miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml"]
 },
 {
   id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1981, yearIs: "released", who: "Ross Terrell", status: "use",
@@ -300,25 +300,25 @@ const DRUGS = [
   dose: "To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes. To keep the patient asleep, 1% to 2.5% with nitrous oxide.",
   disagree: "A thesis from the University of Cape Town dates the release to 1981. The current label gives 1979 for the first American approval.",
   spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "1965", firstPatient: "Earliest found: a report published in 1972", approvals: "United States, 1979", maker: "Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539" },
-  sources: ["isoBall", "lEger", "labIso", "chau", "spEnfl", "homiIso", "whoEml", "satuito", "gwpUba"]
+  sources: ["isoBall", "lEger", "labIso", "chau", "spEnfl", "homiIso", "whoEml", "macTable", "gwpUba"]
 },
 {
-  id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported", who: "John Stenlake", status: "use",
+  id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported", who: "J. B. Stenlake", status: "use",
   one: "Atracurium is a muscle relaxant that breaks down by itself in the body.",
-  body: "John Stenlake’s group at the University of Strathclyde worked on it with Wellcome Laboratories. In 1956 the group had identified petaline, a salt that falls apart by itself in a process called Hofmann elimination. Atracurium does the same at the body’s normal acidity.\n\nR. Hughes and D. J. Chapple tested it in cats, dogs and monkeys. A report on anesthetized people followed in 1981. The block wore off quickly by itself, and [[drug-neostigmine|neostigmine]] could reverse it. [[drug-sugammadex|Sugammadex]] does not work on it, because that drug binds only steroid relaxants.",
+  body: "J. B. Stenlake and four colleagues designed it around a reaction that breaks the molecule down. The reaction, called Hofmann elimination, needs no enzyme and runs at the body’s normal acidity. So the block lasts about as long in patients whose kidneys or liver work badly.\n\nR. Hughes and D. J. Chapple tested it in cats, dogs and monkeys. A report on anesthetized people followed in 1981. The block wore off quickly by itself, and [[drug-neostigmine|neostigmine]] could reverse it. [[drug-sugammadex|Sugammadex]] does not work on it, because that drug binds only steroid relaxants.",
   works: "Atracurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: "To start, 0.4 to 0.5 mg/kg by vein for most patients, which allows a breathing tube after 2 to 2.5 minutes. That lasts 20 to 35 minutes.",
-  spec: { family: "Benzylisoquinoline", made: "University of Strathclyde with Wellcome Laboratories", aka: "Tracrium", firstPatient: "Earliest found: a report in February 1981", maker: "Hospira (2021 label)", who: "Listed in 2025", route: "Intravenous" },
-  sources: ["nmb", "labAtr", "hughesAtr", "payne", "neoSug", "obTracrium", "whoEml"]
+  spec: { family: "Benzylisoquinoline", made: "J. B. Stenlake and colleagues", aka: "Tracrium", firstPatient: "Earliest found: a report in February 1981", maker: "Hospira (2021 label)", who: "Listed in 2025", route: "Intravenous" },
+  sources: ["fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "neoSug", "miller", "obTracrium", "whoEml"]
 },
 {
   id: "propofol", name: "Propofol", cls: "ind", year: 1986, yearIs: "approved", who: "John (Iain) Glen", status: "use",
   one: "Propofol is a white emulsion that puts patients to sleep in about 40 seconds.",
-  body: "[[person-glen|Iain Glen]], a vet at the drug company ICI, showed in 1973 that it worked in animals. It barely dissolves in water, so the first version used a castor oil product, as [[drug-althesin|Althesin]] did. That version was dropped, and a meeting at the company voted by five to four to go on.\n\nThe final version is an emulsion of soybean oil, with purified fats from egg. Britain approved it in 1986 and the United States in 1989. It often lowers the blood pressure. Shared vials of it spread hepatitis C at a clinic in [[case-las-vegas|Las Vegas]], and [[case-jackson|Michael Jackson]] died of it in 2009.",
+  body: "[[person-glen|Iain Glen]], a vet at the drug company ICI, showed in 1973 that it worked in animals. It barely dissolves in water, so the first version used a castor oil product, as [[drug-althesin|Althesin]] did. In 1979, with doubts about that version, a meeting at the company voted by five to four to go on.\n\nThe final version is an emulsion of soybean oil, with purified fats from egg. Britain approved it in 1986 and the United States in 1989. It often lowers the blood pressure. Shared vials of it spread hepatitis C at a clinic in [[case-las-vegas|Las Vegas]], and [[case-jackson|Michael Jackson]] died of it in 2009.",
   works: "Propofol strengthens the effect of GABA, the main signal that quiets nerve cells. Another sedative, [[drug-dexmedetomidine|dexmedetomidine]], is used for patients on a ventilator, who can be woken from it easily.",
   dose: "To start anesthesia in a healthy adult under 65, 2 to 2.5 mg/kg by vein. To keep the patient asleep, 100 to 200 mcg/kg each minute.",
   spec: { maker: "ICI", approvals: "Britain, 1986 and United States, 1989", route: "Intravenous", aka: "Diprivan", family: "Alkylphenol", made: "First seen to work, in mice, May 1973", firstPatient: "Kay and Rolly, Belgium, 1977", who: "Listed in 2025" },
-  sources: ["labPro", "las", "jci", "mmwrVegas", "murrayCourt", "labDex", "dex", "glenBio", "glenEssay", "whoEml"]
+  sources: ["labPro", "las", "glenEssay", "mmwrVegas", "murrayCourt", "labDex", "weerink17", "glenBio", "whoEml"]
 },
 {
   id: "sevoflurane", name: "Sevoflurane", cls: "vol", year: 1990, yearIs: "approved in Japan", who: "Bernard Regan", status: "use",
@@ -334,17 +334,17 @@ const DRUGS = [
   one: "Desflurane has been restricted in the European Union since January 1, 2026.",
   body: "The United States approved it in 1992. [[person-eger|Edmond Eger]] worked on early studies of it in people. It dissolves very little in blood, so patients wake quickly. It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own. It should not be used to put children to sleep, unlike [[drug-sevoflurane|sevoflurane]].\n\nA kilogram of it warms the planet as much as 2.5 tonnes of carbon dioxide. A European regulation now allows it only when there is a medical reason.",
   dose: "To keep an adult asleep, 2.5% to 8.5% of the gas breathed.",
-  spec: { approvals: "United States, 1992", bloodGas: "0.424", route: "Inhaled", aka: "Suprane", family: "Halogenated ether", firstPatient: "Earliest found: volunteers, reported in January 1990", maker: "Baxter", who: "Not on the 2025 list", mac: "About 6%", gwp: "2,590", left: "Limited in the European Union because it warms the climate" },
-  sources: ["desg", "labDes", "lEger", "jonesDes", "whoEml", "satuito", "gwpUba"]
+  spec: { approvals: "United States, 1992", bloodGas: "0.424", route: "Inhaled", aka: "Suprane", family: "Halogenated ether", firstPatient: "Earliest found: volunteers, reported in January 1990", maker: "Baxter", who: "Not on the 2025 list", mac: "5.72%", gwp: "2,590", left: "Limited in the European Union because it warms the climate" },
+  sources: ["desg", "labDes", "lEger", "jonesDes", "whoEml", "macTable", "gwpUba"]
 },
 {
   id: "rocuronium", name: "Rocuronium", cls: "rel", year: 1994, yearIs: "approved", who: "Organon", status: "use",
   one: "Rocuronium is a muscle relaxant that the FDA approved on March 17, 1994.",
-  body: "Organon brought it to market as Zemuron. In 1988 William Bowman had shown that weaker steroid relaxants start to work faster. Rocuronium starts almost as quickly as [[drug-sux|succinylcholine]].\n\nA Cochrane review pooled 50 trials with 4,151 people. Succinylcholine gave better conditions for placing a breathing tube. The difference disappeared at a higher dose of rocuronium. Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.",
+  body: "Organon brought it to market as Zemuron. In 1988 William Bowman’s group in Glasgow tested weaker versions of [[drug-pancuronium|pancuronium]] and [[drug-vecuronium|vecuronium]] in cats. The weaker ones started to work faster. In a study of 99 patients and five relaxants, only [[drug-sux|succinylcholine]] was faster than rocuronium.\n\nA Cochrane review pooled 50 trials with 4,151 people. Succinylcholine gave better conditions for placing a breathing tube. The difference disappeared at a higher dose of rocuronium. Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.",
   works: "Rocuronium blocks the receptors that acetylcholine would use to make a muscle contract.",
   dose: "To place a breathing tube, 0.6 mg/kg by vein. That gives about 31 minutes of relaxation, with a range from 15 to 85. For a rapid sequence induction, 0.6 to 1.2 mg/kg.",
   spec: { family: "Aminosteroid", approvals: "United States, March 17, 1994", maker: "Organon", route: "Intravenous", aka: "Zemuron", firstPatient: "Earliest found: Wierda and colleagues, April 1990", who: "Not on the 2025 list" },
-  sources: ["dfZem", "labRoc", "nmb", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml"]
+  sources: ["dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml"]
 },
 {
   id: "remifentanil", name: "Remifentanil", cls: "opi", year: 1996, yearIs: "approved", who: "Glaxo Wellcome", status: "use",
@@ -371,16 +371,16 @@ const DRUGS = [
   works: "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
   dose: "For placing a breathing tube, 1.5 mg/kg in a trial in 1999.",
   spec: { family: "Aminosteroid", approvals: "United States, August 1999", maker: "Organon", left: "Bronchospasm", aka: "Raplon", firstPatient: "Earliest found: Wierda and colleagues, September 1993", who: "Not on the 2025 list" },
-  sources: ["frRapa", "rapaMech", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "bioRaplon", "wierdaRap", "whoEml"]
+  sources: ["frRapa", "rapaMech", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "bartkowski", "wierdaRap", "whoEml"]
 },
 {
   id: "dexmedetomidine", name: "Dexmedetomidine", cls: "oth", year: 1999, yearIs: "approved", who: "Abbott", status: "use",
-  one: "Dexmedetomidine is a sedative from which patients wake easily when spoken to or touched.",
-  body: "The first drug of its type was made in the early 1960s to clear blocked noses. Vets used two others, xylazine and detomidine, to calm animals and ease their pain. Dexmedetomidine is the active half of a third, medetomidine. The FDA approved it for people at the end of 1999.\n\nIt has little effect on breathing, but it lowers the pulse and blood pressure. Patients on it need less of other drugs, among them [[drug-midazolam|midazolam]] and [[drug-isoflurane|isoflurane]].",
-  works: "Dexmedetomidine causes sedation by acting on alpha-2 receptors in the brain. Many of those receptors sit in a part of the brain stem called the locus coeruleus.",
+  one: "Dexmedetomidine is a sedative from which patients wake easily.",
+  body: "It came from Farmos, a company in Finland that later merged with Orion. Six healthy men had received it by 1991. The FDA approved it in 1999. At first it was only for adults in intensive care, for up to 24 hours.\n\nIt has little effect on breathing, but it can slow the heart and lower the blood pressure. In a British trial, patients on a ventilator who got it needed 80% less [[drug-midazolam|midazolam]] and 50% less [[drug-morphine|morphine]]. Healthy volunteers who got it needed less [[drug-isoflurane|isoflurane]].",
+  works: "Dexmedetomidine causes sedation by acting on alpha-2 receptors in the brain. It puts people to sleep through a part of the brain stem called the locus coeruleus.",
   dose: "For adults on a ventilator, 1 mcg/kg by vein over 10 minutes, then 0.2 to 0.7 mcg/kg an hour. For adults having a procedure, the same start, then usually 0.6 mcg/kg an hour.",
-  spec: { family: "Alpha-2 agonist, an imidazole compound", approvals: "United States, 1999", aka: "Precedex", made: "Farmos in Finland, from a drug it patented in 1981", firstPatient: "Earliest found: six volunteers, reported in February 1991", maker: "Orion, and Hospira in the United States", who: "Not on the 2025 list", route: "Intravenous" },
-  sources: ["dex", "labDex", "fdaDex", "dexHist", "karhu", "whoEml"]
+  spec: { family: "Alpha-2 agonist", approvals: "United States, 1999", aka: "Precedex", made: "Farmos in Finland, from a drug it patented in 1981", firstPatient: "Earliest found: six volunteers, reported in February 1991", maker: "Orion, and Hospira in the United States", who: "Not on the 2025 list", route: "Intravenous" },
+  sources: ["weerink17", "dexHist", "karhu", "fdaDex", "vennDex", "khanDex", "labDex", "naltHist", "whoEml"]
 },
 {
   id: "sugammadex", name: "Sugammadex", cls: "rev", year: 2008, yearIs: "approved in Europe", who: "Anton Bom", status: "use",
@@ -415,7 +415,7 @@ const DRUGS = [
   body: "Haisco Pharmaceutical Group of Chengdu, China, developed it. China approved it in 2020. The FDA followed on May 29, 2026, under the name Cypsedo. It is approved in the United States for starting general anesthesia in adults who are having surgery. Like propofol, it acts on the GABA-A receptor in the brain.\n\nA trial published in 2024 compared it with [[drug-propofol|propofol]] in 251 people. General anesthesia was induced in 97.0% of those given cipepofol and 97.6% of those given propofol. Pain at the injection site affected 18% with cipepofol and 77% with propofol. An earlier trial of 129 people, who also received [[drug-rocuronium|rocuronium]] and [[drug-remifentanil|remifentanil]], found 8% and 21%.",
   works: "Cipepofol strengthens the effect of GABA, which quiets nerve cells, as [[drug-propofol|propofol]] does.",
   dose: "To start anesthesia in a trial published in 2023, 0.4 mg/kg by vein.",
-  spec: { family: "Phenol derivative", approvals: "China, 2020 and United States, May 29, 2026", maker: "Haisco Pharmaceutical Group", aka: "Cypsedo, ciprofol, HSK3486", firstPatient: "Phase 1 trials in Australia", who: "Not on the 2025 list", route: "Intravenous" },
-  sources: ["xtalks", "ganCip", "liangCip", "dcCyp", "cipPhase", "whoEml"]
+  spec: { family: "Phenol derivative", approvals: "China, 2020 and United States, May 29, 2026", maker: "Haisco Pharmaceutical Group", aka: "Cypsedo, ciprofol, HSK3486", who: "Not on the 2025 list", route: "By injection, as an emulsion" },
+  sources: ["xtalks", "ganCip", "liangCip", "dcCyp", "whoEml"]
 }
 ];
