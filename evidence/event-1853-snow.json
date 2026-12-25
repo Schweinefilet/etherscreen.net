@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"[[person-snow|John Snow]] gives [[drug-chloroform|chloroform]] to Queen Victoria.","type":"claim","source":"hektSnow","quote":"administration of anesthesia to Queen Victoria during the births of Prince Leopold (1853) and Princess Beatrice (1857)","checked":"2026-12-25","unmatched":true,"also":[{"source":"asa","quote":"Chloroform used on Queen Victoria for birth of 8th child - Prince Leopold.","checked":"2026-12-25"}]}
+  {"part":"text","text":"[[person-snow|John Snow]] gives [[drug-chloroform|chloroform]] to Queen Victoria.","type":"claim","source":"hektSnow","quote":"administration of anesthesia to Queen Victoria during the births of Prince Leopold (1853) and Princess Beatrice (1857)","checked":"2026-12-25","also":[{"source":"asa","quote":"Chloroform used on Queen Victoria for birth of 8th child - Prince Leopold.","checked":"2026-12-25"}]}
 ]

@@ -14,7 +14,7 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"kharasch","quote":"As an IV infusion, the cardiovascular depression","checked":"2026-12-25"},
   {"part":"spec.left","text":"Allergic reactions","type":"claim","source":"hansard","quote":"which has been known for some time to be associated with serious hypersensitivity reactions.","checked":"2026-12-25"},
   {"part":"spec.aka","text":"CT1341","type":"claim","source":"cornetAlth","quote":"Althesin (alphadione, CT 1341) a 'new' induction agent for anesthesia","checked":"2026-12-25"},
-  {"part":"spec.firstPatient","text":"Earliest found: a clinical study reported in January 1971","type":"claim","source":"ct1341","quote":"A preliminary clinical study of CT1341--a steroid anaesthetic agent","checked":"2026-12-25","unmatched":true,"also":[{"source":"ct1341","quote":"1971 Jan","unmatched":true,"checked":"2026-12-25"}]},
+  {"part":"spec.firstPatient","text":"Earliest found: a clinical study reported in January 1971","type":"claim","source":"ct1341","quote":"A preliminary clinical study of CT1341--a steroid anaesthetic agent","checked":"2026-12-25","also":[{"source":"ct1341","quote":"1971 Jan","checked":"2026-12-25"}]},
   {"part":"spec.approvals","text":"Used from 1972 to 1984, never in the United States","type":"claim","source":"kharasch","quote":"From 1972 to 1984 Althesin® was widely used, with the exception of the United States","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25"}
 ]

@@ -16,5 +16,5 @@
   {"part":"spec.maker","text":"Haisco Pharmaceutical Group","type":"claim","source":"xtalks","quote":"Developed by Haisco Pharmaceutical Group","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Cypsedo, ciprofol, HSK3486","type":"claim","source":"dcCyp","quote":"Cypsedo","checked":"2026-12-25","also":[{"source":"liangCip","quote":"Efficacy and safety of ciprofol vs. propofol","checked":"2026-12-25"},{"source":"ganCip","quote":"injection-site pain with HSK3486","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-25"},
-  {"part":"spec.route","text":"By injection, as an emulsion","type":"claim","source":"ganCip","quote":"HSK3486 injectable emulsion (ciprofol)","checked":"2026-12-25","unmatched":true}
+  {"part":"spec.route","text":"By injection, as an emulsion","type":"claim","source":"ganCip","quote":"HSK3486 injectable emulsion (ciprofol)","checked":"2026-12-25"}
 ]

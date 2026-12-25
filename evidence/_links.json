@@ -169,20 +169,10 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "jci": {
-  "url": "https://europepmc.org/articles/PMC6159986?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
- },
  "coch": {
   "url": "https://www.cochrane.org/evidence/CD002788_comparison-two-muscle-relaxants-rocuronium-and-succinylcholine-facilitate-rapid-sequence-induction",
   "checked": "2026-12-25",
   "ok": true
- },
- "nmb": {
-  "url": "https://europepmc.org/articles/PMC1279945?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
  },
  "miller": {
   "url": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
@@ -214,20 +204,10 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "dex": {
-  "url": "https://europepmc.org/articles/PMC1291306?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
- },
  "ropi": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3106379",
   "checked": "2026-12-25",
   "ok": true
- },
- "camp": {
-  "url": "https://europepmc.org/articles/PMC6710079?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
  },
  "xenon": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3626616",
@@ -238,11 +218,6 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10410554",
   "checked": "2026-12-25",
   "ok": true
- },
- "cph": {
-  "url": "https://europepmc.org/articles/PMC1351016?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
  },
  "aoyagi": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
@@ -361,11 +336,6 @@
   "url": "https://hekint.org/2026/05/18/paul-janssen-fentanyl-innovator/",
   "checked": "2026-12-25",
   "ok": true
- },
- "dalrymple": {
-  "url": "https://europepmc.org/articles/PMC2094136?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
  },
  "ibs": {
   "url": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
@@ -1064,11 +1034,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "ramsaySnow": {
-  "url": "https://europepmc.org/articles/PMC1325279?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
- },
  "hektSnow": {
   "url": "https://hekint.org/2025/02/03/john-snow/",
   "checked": "2026-12-25",
@@ -1306,11 +1271,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "satuito": {
-  "url": "https://europepmc.org/articles/PMC4751520?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
- },
  "artusio": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/13794589/",
   "checked": "2026-12-25",
@@ -1372,11 +1332,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "danSynth": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9382853",
-  "checked": "2026-12-25",
-  "ok": true
- },
  "glenEssay": {
   "url": "https://laskerfoundation.org/wp-content/uploads/2021/02/2018cellglenessay.pdf",
   "checked": "2026-12-25",
@@ -1421,11 +1376,6 @@
   "url": "https://www.mdpi.com/1420-3049/31/2/358",
   "checked": "2026-12-25",
   "ok": true
- },
- "cipPhase": {
-  "url": "https://europepmc.org/articles/PMC8748126?pdf=render",
-  "checked": "2026-12-25",
-  "status": 403
  },
  "mcgCurare": {
   "url": "https://www.mcgill.ca/oss/article/medical-history/jungle-operating-room",
@@ -1603,12 +1553,6 @@
   "status": 203,
   "ok": true
  },
- "fieldMethoxy": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1984095",
-  "checked": "2026-12-25",
-  "status": 200,
-  "ok": true
- },
  "merkel63": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/13935000/",
   "checked": "2026-12-25",
@@ -1663,11 +1607,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "bioRaplon": {
-  "url": "https://www.bioworld.com/articles/544662-fda-approves-organon-s-short-acting-neuromuscular-blocker-raplon",
-  "checked": "2026-12-25",
-  "status": 403
- },
  "ulsterClouds": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2773596",
   "checked": "2026-12-25",
@@ -1687,6 +1626,86 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/5844267/",
   "checked": "2026-12-25",
   "status": 203,
+  "ok": true
+ },
+ "ibsen24": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411485",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "westPolio": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16020437/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "berthelsen03": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14616314/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "weerink17": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28105598/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "khanDex": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10655905/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "vennDex": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10594409/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "cadthNal": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32181999/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "naltHist": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353110",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "britchNal": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986509",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "stenlake83": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6688014/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "fisherAtr": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3755306/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bowman88": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2898902/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "kopman99": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9952148/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "durant79": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43368/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "savage80": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6107102/",
+  "checked": "2026-12-25",
+  "ok": true
+ },
+ "bartkowski": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11766254/",
+  "checked": "2026-12-25",
   "ok": true
  }
 }

@@ -19,10 +19,10 @@
   {"part":"spec.aka","text":"Forane","type":"claim","source":"labIso","quote":"FORANE","checked":"2026-12-25"},
   {"part":"spec.family","text":"Halogenated ether","type":"claim","source":"labIso","quote":"1-chloro-2,2,2-trifluoroethyl difluoromethyl ether","checked":"2026-12-25"},
   {"part":"spec.made","text":"1965","type":"claim","source":"isoBall","quote":"was first manufactured in 1965, two years after enflurane","checked":"2026-12-25"},
-  {"part":"spec.firstPatient","text":"Earliest found: a report published in 1972","type":"claim","source":"homiIso","quote":"A new anesthetic agent--Forane. Preliminary observations in man","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.firstPatient","text":"Earliest found: a report published in 1972","type":"claim","source":"homiIso","quote":"A new anesthetic agent--Forane. Preliminary observations in man","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, 1979","type":"claim","source":"labIso","quote":"Initial U.S. Approval: 1979","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Baxter","type":"claim","source":"labIso","quote":"Manufactured for Baxter Healthcare Corporation","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
-  {"part":"spec.mac","text":"1.15%","type":"claim","source":"macTable","quote":"Isoflurane 1.4 97 48.5 1.15","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.mac","text":"1.15%","type":"claim","source":"macTable","quote":"Isoflurane 1.4 97 48.5 1.15","checked":"2026-12-25"},
   {"part":"spec.gwp","text":"539","type":"claim","source":"gwpUba","quote":"HCFE-235da2 (Isoflurane) CHF2-O-CHCl-CF3 350 491 539 539","checked":"2026-12-25"}
 ]

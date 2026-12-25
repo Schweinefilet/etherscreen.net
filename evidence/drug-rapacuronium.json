@@ -12,7 +12,7 @@
   {"part":"works","text":"Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.","type":"claim","source":"rapaPK","quote":"Rapacuronium is an aminosteroidal nondepolarising neuromuscular blocking agent","checked":"2026-12-25"},
   {"part":"dose","text":"For placing a breathing tube, 1.5 mg/kg in a trial in 1999.","type":"claim","source":"flemingRap","quote":"A 1.5-mg/kg dose of rapacuronium effectively facilitates rapid tracheal intubation","checked":"2026-12-25"},
   {"part":"spec.family","text":"Aminosteroid","type":"claim","source":"rapaPK","quote":"Rapacuronium is an aminosteroidal nondepolarising neuromuscular blocking agent","checked":"2026-12-25"},
-  {"part":"spec.approvals","text":"United States, August 1999","type":"claim","source":"bartkowski","quote":"It was approved for the market in the United States in August 1999","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.approvals","text":"United States, August 1999","type":"claim","source":"bartkowski","quote":"It was approved for the market in the United States in August 1999","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Organon","type":"claim","source":"frRapa","quote":"Letter from Deborah Shapse, Medical Director, Organon, Inc., Re: Voluntary Market Withdrawal of RAPLON","checked":"2026-12-25"},
   {"part":"spec.left","text":"Bronchospasm","type":"claim","source":"rapaPK","quote":"Rapacuronium has been withdrawn from sale because of this adverse effect","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Raplon","type":"claim","source":"frRapa","quote":"Rapacuronium bromide, formerly marketed as RAPLON for Injection","checked":"2026-12-25"},

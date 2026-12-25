@@ -16,7 +16,7 @@
   {"part":"spec.firstPatient","text":"Earliest found: volunteers, reported in January 1990","type":"claim","source":"jonesDes","quote":"desflurane possesses these characteristics in healthy young volunteers","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Baxter","type":"claim","source":"labDes","quote":"Manufactured for Baxter Healthcare Corporation","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
-  {"part":"spec.mac","text":"5.72%","type":"claim","source":"macTable","quote":"Desflurane 0.42 18.7 25 5.72","checked":"2026-12-25","unmatched":true},
+  {"part":"spec.mac","text":"5.72%","type":"claim","source":"macTable","quote":"Desflurane 0.42 18.7 25 5.72","checked":"2026-12-25"},
   {"part":"spec.gwp","text":"2,590","type":"claim","source":"gwpUba","quote":"HFE-236ea2 (Desflurane) CHF2-O-CHF-CF3 989 1 790 2 590 2 590","checked":"2026-12-25"},
   {"part":"spec.left","text":"Limited in the European Union because it warms the climate","type":"claim","source":"desg","quote":"unless its use is required on medical grounds","checked":"2026-12-25"}
 ]
