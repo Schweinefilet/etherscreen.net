@@ -19,5 +19,5 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labAtr","quote":"Atracurium besylate should be administered intravenously.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C53H72N2O12+2","type":"claim","source":"pc47319","quote":"MolecularFormula: C53H72N2O12+2","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the besylate salt. The positive ion is drawn.","type":"claim","source":"labAtr","quote":"atracurium besylate injection","checked":"2026-12-26","also":[{"source":"pc47319","quote":"MolecularFormula: C53H72N2O12+2","checked":"2026-12-26"}]},
-  {"part":"spec.form","text":"It is a mixture of ten isomers, so the drawing shows no wedges.","type":"claim","source":"labAtr","quote":"results in only ten, instead of sixteen, possible different isomers","checked":"2026-12-26"}
+  {"part":"spec.form","text":"The molecule’s symmetry limits it to ten possible isomers.","type":"claim","source":"labAtr","quote":"The symmetry of the molecule, however, results in only ten, instead of sixteen, possible different isomers","checked":"2026-12-26"}
 ]

@@ -4,7 +4,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Current handoff, December 26, 2026
 
-Stopped at the two-sample limit. Site seed 364514 had two wrong in 80. In reviews/review-2026-12-26-site-1798269855744.json, fixed command index 34 concerns the atracurium structure. The source gives possible isomers but does not establish all ten in the mixture or explain the drawing. Index 43 in Prisoners and patients attributes an observation by physicians to one man. Both remain open. No third draw.
+Both misses from seed 364514 are fixed. The label supports ten possible isomers. The historical account credits physicians collectively. The owner authorized one new sample after gates 11 and 16.
 
 The full board passed 13 of 16. Gate 5 passed. Gate 11 needs a smaller Davy portrait (page 185 KB, limit 150). Gate 15 needs at most one miss and all misses fixed. Gate 16 reports missing README references to pictures.js and the pre-existing untracked make-waves.mjs. Links checked, 1,427 answered and one archived.
 

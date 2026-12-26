@@ -619,7 +619,8 @@
    "says": false,
    "more": true,
    "exact": true,
-   "note": "The source says only ten isomers are possible and are made in unequal amounts. It says nothing about how the structure drawing is shown, including wedges. It also doesn't say outright that the drug is a mixture of all ten."
+   "note": "The source says only ten isomers are possible and are made in unequal amounts. It says nothing about how the structure drawing is shown, including wedges. It also doesn't say outright that the drug is a mixture of all ten.",
+   "fixed": "Kept the ten possible isomers and removed the claims about the mixture and drawing."
   },
   {
    "ref": "idea-apgar",
@@ -770,7 +771,8 @@
    "says": false,
    "more": true,
    "exact": true,
-   "note": "The source says physicians in general noted that women under the drug answered questions candidly. It doesn't say the person in the claim saw this himself."
+   "note": "The source says physicians in general noted that women under the drug answered questions candidly. It doesn't say the person in the claim saw this himself.",
+   "fixed": "Credited physicians collectively and included the childbirth context in the ledger."
   },
   {
    "ref": "kit-epidural-catheter",
