@@ -1,42 +1,134 @@
 # etherscreen.net
 
-A history and reference site about anesthesiology. Drugs, people, a short list of kit, case files, a timeline, terms and slang, access, and death rates. Work goes on the `main` branch. The public site builds from `live` only on an owner approved release.
+A history and reference site about anesthesiology: drugs, people, kit, case files, a timeline, terms and slang, who has access to anesthesia, and death rates.
 
-It is a static site. `node build.mjs` turns the files in `data/` and `evidence/` into finished pages in the folder dist. There is nothing to install. The dist folder is not kept in git, so run the build after a fresh clone. `node build.mjs --serve` builds and then serves it at http://localhost:8080.
+It is a static site with nothing to install. The texts are in `data/`, and one command turns them into finished pages.
 
-The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the leads in `BACKLOG.md`, and what only the owner can do in `NEEDS-OWNER.md`.
+```
+node build.mjs            makes the site in the folder dist
+node build.mjs --serve    the same, then shows it at http://localhost:8080
+node check.mjs            looks for mistakes in the data
+```
 
-## Where things are
+To rebuild on every save while you edit:
 
-- `data/` holds everything a reader reads. `drugs.js`, `people.js`, `kit.js`, `techniques.js`, `ideas.js`, `cases.js`, `places.js`, `documents.js`, `culture.js`, `myths.js`, `countries.js`, `fields.js`, `job.js`, `hard.js`, `events.js`, `terms.js` and `news.js` are the entries. `causes.js` holds the case categories. `sources.js` holds every link under a short key, with a grade from A to D. `pictures.js` lists the files in `img/` used on entries, with dimensions, alt text, captions, credits, licenses and source pages. `figures.js` holds the numbers in the charts. `workforce.js` holds the numbers behind the map and `world.js` the country outlines, made by `tools/make-map.mjs`. `site.js` holds the pages about the site itself. `old-links.json` maps the old # addresses to the new ones.
-- `evidence/` holds one ledger per entry: each sentence, its source, an exact quote and the date. It is not published.
-- `js/` holds the scripts that run in the reader’s browser, `css/site.css` is the look, `css/drug.css` is what only the drug pages need, `img/drape.webp` is the cloth and the bar in the header, made by `tools/make-drape.sh`, and `fonts/` holds the one font.
-- `tools/` holds the workshop:
-  - `tools/lib.mjs` says what the sections are and holds the style rules
-  - `tools/read.mjs` opens a source and keeps its text, `tools/fulltext.mjs` searches old books, and `tools/entry.mjs` checks, writes and verifies entries
-  - `tools/news.mjs` is the daily news check, and `tools/news-test.mjs` tries to fool it
-  - `tools/links.mjs` asks every source whether it still answers, and `tools/online.mjs` runs that and the quote check in one go on a machine that can open websites
-  - `tools/ENTRY-FORM.md` describes the form for writing entries and `tools/RESEARCH-BRIEF.md` is the brief for a research helper
-  - `tools/views.mjs`, `tools/views-extra.mjs` and `tools/card.mjs` draw the pages and the preview cards. A card is the page’s title on `tools/card-cloth.png`, with letters from `tools/glyphs.json`, made by `tools/make-glyphs.mjs`
-  - `tools/make-icons.py` makes the ground of the cards, `favicon.svg` and the phone icon from the full size render that `tools/make-drape.sh` leaves in its work folder
-  - The optional local script tools/make-waves.mjs (untracked) draws waveforms and writes their data and evidence files.
-  - `tools/structure.mjs` fetches the structure of a drug from PubChem into `data/structures.js` and draws it, and `tools/ring-layout.py` lays sugammadex out as an open ring. `check.mjs` counts the atoms of each drawing against its formula
-  - `tools/make-drape.sh` makes the header’s cloth: `tools/drape-sim.mjs` hangs a sheet from the bar, `tools/drape-render.py` lights it with Blender’s path tracer, and `tools/drape-pack.py` packs the picture and the pose. `js/drape.js` lays the same cloth over the picture as a live one that can be pulled. The picture stays for readers without scripts or WebGL 2, or with reduced motion
-  - `tools/review.mjs` draws random claims for a review and keeps the log in the folder reviews
-  - `tools/browser.mjs` runs the browser checks
-  - `tools/preview.mjs` packs every page into a phone preview for a viewer with no real addresses, and `tools/preview-check.mjs` tries it at 320, 390 and 400 pixels
+```
+node --watch-path=data --watch-path=js --watch-path=css --watch-path=tools build.mjs --serve
+```
+
+Work goes on the branch `main`. The public site builds from `live`, and only the owner decides on a release.
+
+## I want to change …
+
+| What | Where |
+| --- | --- |
+| The text or a fact of an entry | `node tools/entry.mjs edit drug-ether`, or the file in `data/` and then `node tools/entry.mjs sync` |
+| A new entry | Write it as `tools/ENTRY-FORM.md` describes, then `node tools/entry.mjs add file` |
+| A term or a date on the timeline | `data/terms.js`, `data/events.js`, then `node tools/entry.mjs sync` |
+| The label or address of a source | `data/sources.js` |
+| About, corrections, what changed, disclaimer and the other texts on the site itself | `data/site.js` |
+| The menus, the footer, the site name | `tools/pages/shell.mjs` |
+| How a page is put together | `tools/pages/`, one file for each kind of page |
+| Colors, type, spacing | `css/site.css`, and `css/drug.css` for what only the drug pages have |
+| Search, menus on a phone, sorting, link previews | `js/site.js` |
+| The access map, Compare, the front page of the day | `js/map.js`, `js/compare.js`, `js/home.js` |
+| The words around a drug figure | `data/number-text.js` |
+| The numbers in the charts and on the map | `data/figures.js`, `data/workforce.js` |
+| A picture and its caption | `img/` and `data/pictures.js` |
+
+### How a text looks in data/
+
+One sentence on each line, an empty line between paragraphs. The line breaks do not show on the page.
+
+```
+body: `
+  The first sentence, with a link to [[drug-ether|ether]].
+  This one is in the same paragraph.
+
+  This one starts the next.
+`,
+```
+
+A link gives the kind and the id of the entry, then the words to show. Short texts may stay on one line in quotes.
+
+### Why a text needs `sync`
+
+Every sentence has its source and an exact quote in `evidence/`, in one file for each entry. `check.mjs` fails when the two differ. `node tools/entry.mjs sync` copies your new wording over and prints each changed sentence with its quote, so that you can see whether the quote still says it. A sentence without a source stays out until you add one with `edit`. In that form the evidence stands under the sentence:
+
+```
+Used on a patient for the first time in 1964.
+  = ket | the first human anesthetic dose was administered on August 3, 1964
+```
+
+### After a change
+
+1. `node check.mjs` and `node build.mjs`.
+2. `npx prettier@3 --write .` if you changed code or styles. It leaves `data/` alone.
+3. `node goal.mjs` prints the 16 gates before a release. Some open Chrome and take minutes.
+
+## What is in data/
+
+| Files | What they hold |
+| --- | --- |
+| `data/drugs.js`, `data/people.js`, `data/kit.js`, `data/cases.js`, `data/techniques.js`, `data/ideas.js`, `data/fields.js`, `data/job.js`, `data/places.js`, `data/documents.js`, `data/culture.js`, `data/myths.js`, `data/hard.js`, `data/countries.js` | Entries, each with a page of its own |
+| `data/terms.js`, `data/events.js`, `data/news.js` | Rows that share a page |
+| `data/causes.js` | The categories of the case files |
+| `data/sources.js` | Every source under a short key: label, address, grade from A to D |
+| `data/pictures.js` | The files in `img/` with alt text, caption, credit and license |
+| `data/figures.js`, `data/workforce.js` | The numbers in the charts and behind the map |
+| `data/number-text.js` | What the drug pages say in place of the working notes of the import: routes, the wording of a disagreement, and under `values` the figures worded by hand |
+| `data/site.js` | The pages about the site |
+
+Made by a program, so do not edit them by hand:
+
+| File | Made by |
+| --- | --- |
+| `data/numbers.js` | `node tools/numbers.mjs import file` |
+| `data/structures.js` | `node tools/structure.mjs get id number` |
+| `data/world.js` | `tools/make-map.mjs` |
+| `data/news/` | The daily news check |
+| `data/old-links.json` | Kept from the first version of the site, for its old # addresses |
+
+## The rest of the repo
+
+- `evidence/` holds the sources and quotes behind each sentence. It is not published.
+- `js/` runs in the reader’s browser and `fonts/` holds the one font.
+- `reviews/` keeps the logs of the reviews. `docs/log.md` keeps the notes of earlier sessions.
+- `GOAL.md` is the full brief, `PROGRESS.md` says where the work stands, `BACKLOG.md` holds the leads, `NEEDS-OWNER.md` lists what only the owner can do, and `AGENTS.md` has the rules for coding agents.
+
+| Tools | What they do |
+| --- | --- |
+| `tools/pages/` | The page templates. `tools/pages/index.mjs` lists them |
+| `tools/lib.mjs` | Reads the data, names the sections and holds the style rules |
+| `tools/entry.mjs`, `tools/ENTRY-FORM.md` | Changes entries together with their evidence |
+| `tools/read.mjs`, `tools/fulltext.mjs`, `tools/RESEARCH-BRIEF.md` | Opens a source and keeps its text, searches old books, and the brief for a research helper |
+| `tools/links.mjs`, `tools/online.mjs` | Asks every source whether it still answers. The second also checks the quotes and **pushes to `main` by itself** |
+| `tools/numbers.mjs`, `tools/drug-pages-check.mjs` | Imports the drug numbers, and holds the drug pages against an older build |
+| `tools/structure.mjs`, `tools/ring-layout.py` | Fetches and draws the structure of a drug. The second lays sugammadex out as an open ring |
+| `tools/card.mjs`, `tools/card-cloth.png`, `tools/glyphs.json`, `tools/make-glyphs.mjs` | The preview card of each page, its cloth and its letters |
+| `tools/make-drape.sh`, `tools/drape-sim.mjs`, `tools/drape-render.py`, `tools/drape-pack.py` | The cloth in the header: hung, lit with Blender and packed. `js/drape.js` lays a live one over the picture |
+| `tools/make-icons.py` | The ground of the cards and the icons. It still draws the old `favicon.svg` |
+| `tools/news.mjs`, `tools/news-test.mjs` | The daily news check, and a test that tries to fool it |
+| `tools/review.mjs` | Draws random claims for a review and logs the answers |
+| `tools/browser.mjs` | The checks that need Chrome |
+| `tools/preview.mjs`, `tools/preview-check.mjs` | Packs the site into a phone preview, and tries it at three widths |
+| tools/make-waves.mjs | A local script of the owner that draws waveforms. It is not in git |
+
+## Setting up a machine
+
+- Node 22 or newer and git. `pdftotext` (from poppler) for sources that are PDFs.
+- For the checks in a browser: `mkdir -p ~/.etherscreen-tools && cd ~/.etherscreen-tools && npm install puppeteer-core axe-core`. On a machine with no Chrome add `@sparticuz/chromium`. The top of `tools/browser.mjs` says more.
+- The text of each source is kept in the cache folder inside that tools folder, which is not in git. A machine without it reports quotes as “not on this machine”. If a machine cannot reach the web, `--offline` with `check` or `add` keeps a quote with the mark `unmatched`, and `node tools/entry.mjs verify` settles it later.
+
+## Checks
+
+`node goal.mjs` prints the 16 gates of `GOAL.md` section 10, `node goal.mjs --only=9,10` runs some of them, and `node goal.mjs --selftest` shows that each one catches a planted fault. Run `node build.mjs` first, because the gates read its output.
+
+`node tools/drug-pages-check.mjs folder` compares the drug pages with an older copy of the build. `--lists` prints every merged or reworded line and `--shots folder` takes screenshots.
 
 ## Drug numbers
 
-The figures are on `main` and `live`. No anesthesiologist has read them yet. Run `node tools/numbers.mjs import ~/Downloads/drug-numbers-ten.json` with the current file name. This replaces `data/numbers.js` and `evidence/_numbers.json` and adds new addresses to `data/sources.js`. Run `node tools/links.mjs` for new addresses. The importer reports ignored keys. Review any spec sheet differences in `NEEDS-OWNER.md`.
-
-`tools/number-views.mjs` builds the comparisons and static sort orders. `tools/drug-view.mjs` builds the drug pages. `data/number-text.js` holds what those pages say in place of the import’s working notes, one row per route where a figure has several, the wording of each disagreement, and under `values` the figures worded by hand. After an import `check.mjs` asks for that file to be read again. `node tools/drug-pages-check.mjs <older build>` holds the drug pages against an older copy of `dist/`, with `--lists` for every merged or reworded line and `--shots <folder>` for screenshots. The open data files keep the original figures, units and quotations. In numbers, only the studied text may describe what subjects received. Gate 2 checks quotes against the same saved pages as the entry ledgers and reports study doses outside their field.
-
-## Add or change an entry
-
-1. Write it in the form that `tools/ENTRY-FORM.md` describes, in a scratch file.
-2. `node tools/entry.mjs check file` opens every source and looks for each quote. `node tools/entry.mjs add file` does that and then writes the entry and its ledger.
-3. Run `node check.mjs`, `node build.mjs` and `node goal.mjs`.
+`node tools/numbers.mjs import file` replaces `data/numbers.js` and `evidence/_numbers.json` and adds new addresses to `data/sources.js`. It reports the keys it ignores and lists differences from the facts of a drug in `NEEDS-OWNER.md`. Run `node tools/links.mjs` for the new addresses. `check.mjs` then asks for `data/number-text.js` to be read again. The open data files keep the original figures, units and quotations. In numbers, only the studied text may describe what subjects received.
 
 ## The daily news check
 
@@ -49,10 +141,6 @@ The figures are on `main` and `live`. No anesthesiologist has read them yet. Run
 - GitHub reads the clock from the workflow file on `main`. Change that file in both places.
 - It stops at three items in seven days, and while three wait for a yes.
 - `node tools/news.mjs test` tries it on saved pages and on items made to fool it.
-
-## Checks
-
-`node check.mjs` checks the data. `node goal.mjs` prints the 16 gates of `GOAL.md` section 10, and `node goal.mjs --selftest` shows that each gate catches a planted fault. The browser gates need Chrome and two packages kept outside the repo. The top of `tools/browser.mjs` says how to set them up.
 
 ## House rules
 

@@ -34,814 +34,3198 @@ const STATUS = {
 };
 const DRUGS = [
 {
-  id: "tsusensan", name: "Mafutsusan", cls: "old", year: 1804, yearIs: "first patient", who: "Hanaoka Seishu", status: "gone",
+  id: "tsusensan", name: "Mafutsusan", cls: "old", year: 1804, yearIs: "first patient", who: "Hanaoka Seishu",
+  status: "gone",
   one: "[[person-hanaoka|Hanaoka Seishu]] used this oral anesthetic to remove a breast tumor in [[country-japan|Japan]] in 1804.",
-  body: "Hanaoka wanted to remove the tumor and spare the breast. His patient was Kan Aiya. [[person-long|Crawford Long]] tried [[drug-ether|ether]] 38 years later.\n\nHanaoka called the drug Mafutsusan in his case report. Many of his students used the same name in their manuscripts. The name Tsusensan appears on his epitaph.\n\nThe drug took effect slowly. Doctors had trouble controlling the depth of anesthesia.\n\nSee also [[place-shunrinken|Hanaoka’s house]] and [[culture-doctors-wife|The Doctor’s Wife]].",
+  body: `
+    Hanaoka wanted to remove the tumor and spare the breast.
+    His patient was Kan Aiya.
+    [[person-long|Crawford Long]] tried [[drug-ether|ether]] 38 years later.
+
+    Hanaoka called the drug Mafutsusan in his case report.
+    Many of his students used the same name in their manuscripts.
+    The name Tsusensan appears on his epitaph.
+
+    The drug took effect slowly.
+    Doctors had trouble controlling the depth of anesthesia.
+
+    See also [[place-shunrinken|Hanaoka’s house]] and [[culture-doctors-wife|The Doctor’s Wife]].
+  `,
   works: "One of its herbs, a datura, holds scopolamine and atropine, which sedate and blot out memory.",
-  disagree: "Hektoen International credits Hanaoka with the name Tsusensan. Matsuki found no instance of it in documents from the Edo period.",
-  spec: { family: "Herbal general anesthetic", firstPatient: "Kan Aiya, 1804", origin: "Japan", route: "By mouth", replacedBy: "[[drug-ether|Ether]]", left: "Slow onset and poor control of the depth of anesthesia", aka: "Tsusensan", form: "A mixture of six herbs, so no single structure stands for it." },
+  disagree: `
+    Hektoen International credits Hanaoka with the name Tsusensan.
+    Matsuki found no instance of it in documents from the Edo period.
+  `,
+  spec: {
+    family: "Herbal general anesthetic",
+    firstPatient: "Kan Aiya, 1804",
+    origin: "Japan",
+    route: "By mouth",
+    replacedBy: "[[drug-ether|Ether]]",
+    left: "Slow onset and poor control of the depth of anesthesia",
+    aka: "Tsusensan",
+    form: "A mixture of six herbs, so no single structure stands for it."
+  },
   sources: ["jsaHistory", "rscWilkinson", "matsuki1804", "izuo1804", "siLong", "matsukiName", "hektHanaoka"]
 },
 {
-  id: "morphine", name: "Morphine", cls: "opi", year: 1805, yearIs: "letter on the discovery", who: "Friedrich Sertürner", status: "use",
+  id: "morphine", name: "Morphine", cls: "opi", year: 1805, yearIs: "letter on the discovery",
+  who: "Friedrich Sertürner", status: "use",
   one: "[[person-serturner|Friedrich Sertürner]], a German apprentice pharmacist, isolated morphine from opium.",
-  body: "He reported the discovery in letters to a pharmacy journal in 1805 and 1806. The early name, morphium, came from Morpheus, the Greek god of dreams. In 1817 the French chemist Gay-Lussac proposed the name morphine.\n\nThe hypodermic needle and syringe brought morphine into wide use nearly 50 years after its isolation. It became the standard for comparing new opioids for pain after surgery. [[drug-hydromorphone|Hydromorphone]], made from it, came to the United States in 1932 and was wrongly promoted as less addictive. In 1997 a team from Ferrara reported a trial of morphine and [[drug-fentanyl|fentanyl]] for cesarean sections. The patients had spinal anesthesia with [[drug-bupivacaine|bupivacaine]]. The two opioids gave similar pain relief during surgery, but morphine gave better relief afterward.",
-  works: "Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord. [[drug-naloxone|Naloxone]] takes its place on the receptor and undoes it.",
+  body: `
+    He reported the discovery in letters to a pharmacy journal in 1805 and 1806.
+    The early name, morphium, came from Morpheus, the Greek god of dreams.
+    In 1817 the French chemist Gay-Lussac proposed the name morphine.
+
+    The hypodermic needle and syringe brought morphine into wide use nearly 50 years after its isolation.
+    It became the standard for comparing new opioids for pain after surgery.
+    [[drug-hydromorphone|Hydromorphone]], made from it, came to the United States in 1932 and was wrongly promoted as less addictive.
+    In 1997 a team from Ferrara reported a trial of morphine and [[drug-fentanyl|fentanyl]] for cesarean sections.
+    The patients had spinal anesthesia with [[drug-bupivacaine|bupivacaine]].
+    The two opioids gave similar pain relief during surgery, but morphine gave better relief afterward.
+  `,
+  works: `
+    Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord.
+    [[drug-naloxone|Naloxone]] takes its place on the receptor and undoes it.
+  `,
   dose: "For severe pain in an adult, 0.1 to 0.2 mg/kg by vein every four hours as needed.",
-  disagree: "The Australian Society of Anaesthetists dates the isolation to 1804. Hamilton and Baskett give 1805.",
-  spec: { family: "Opioid, an alkaloid from opium", made: "Isolated in 1804 or 1805", origin: "Opium", who: "Listed in 2025", route: "Intravenous, epidural, spinal, nasal or by mouth", aka: "Morphium", firstPatient: "Sertürner tried it on himself and three young volunteers", approvals: "United States, 1941", maker: "Hospira, as distributor of the injection", formula: "C17H19NO3", form: "Given as the sulfate salt. The base is drawn." },
-  sources: ["asa", "morphineLetters", "morphinePast", "reisfield", "sibilla1997", "labMor", "labNal", "who25", "pc5288826"]
+  disagree: `
+    The Australian Society of Anaesthetists dates the isolation to 1804.
+    Hamilton and Baskett give 1805.
+  `,
+  spec: {
+    family: "Opioid, an alkaloid from opium",
+    made: "Isolated in 1804 or 1805",
+    origin: "Opium",
+    who: "Listed in 2025",
+    route: "Intravenous, epidural, spinal, nasal or by mouth",
+    aka: "Morphium",
+    firstPatient: "Sertürner tried it on himself and three young volunteers",
+    approvals: "United States, 1941",
+    maker: "Hospira, as distributor of the injection",
+    formula: "C17H19NO3",
+    form: "Given as the sulfate salt. The base is drawn."
+  },
+  sources: [
+    "asa", "morphineLetters", "morphinePast", "reisfield", "sibilla1997", "labMor", "labNal", "who25",
+    "pc5288826"
+  ]
 },
 {
-  id: "ether", name: "Diethyl ether", cls: "vol", year: 1842, yearIs: "first operation, by Long", who: "Crawford Long", status: "lim",
+  id: "ether", name: "Diethyl ether", cls: "vol", year: 1842, yearIs: "first operation, by Long",
+  who: "Crawford Long", status: "lim",
   picture: "ether",
   one: "James Venable had two growths removed under ether in 1842.",
-  body: "[[person-long|Crawford Long]] took the first from Venable’s neck on March 30 in Jefferson, Georgia. Long removed the second on June 6. He waited until 1849 to publish his account.\n\nBy then [[person-morton|William Morton]] had demonstrated ether at Massachusetts General Hospital. On [[culture-first-operation-with-ether|October 16, 1846]], John Warren operated on another patient’s neck.\n\nEther remained the standard general anesthetic into the 1960s. Newer drugs such as [[drug-halothane|halothane]] caught fire less readily and caused less vomiting after surgery. A 2025 review still reported some use of ether in [[field-poor-world|poorer countries]] because it cost so little. At the Mayo Clinic the nurse [[person-magaw|Alice Magaw]] gave it by the open drop method, in which ether is dropped onto a gauze mask over the face. In Germany [[drug-tribromoethanol|tribromoethanol]] was given first so that less ether was needed. [[drug-divinyl-ether|Divinyl ether]] was designed to combine ether with the double bond of [[drug-ethylene|ethylene]].",
+  body: `
+    [[person-long|Crawford Long]] took the first from Venable’s neck on March 30 in Jefferson, Georgia.
+    Long removed the second on June 6.
+    He waited until 1849 to publish his account.
+
+    By then [[person-morton|William Morton]] had demonstrated ether at Massachusetts General Hospital.
+    On [[culture-first-operation-with-ether|October 16, 1846]], John Warren operated on another patient’s neck.
+
+    Ether remained the standard general anesthetic into the 1960s.
+    Newer drugs such as [[drug-halothane|halothane]] caught fire less readily and caused less vomiting after surgery.
+    A 2025 review still reported some use of ether in [[field-poor-world|poorer countries]] because it cost so little.
+    At the Mayo Clinic the nurse [[person-magaw|Alice Magaw]] gave it by the open drop method, in which ether is dropped onto a gauze mask over the face.
+    In Germany [[drug-tribromoethanol|tribromoethanol]] was given first so that less ether was needed.
+    [[drug-divinyl-ether|Divinyl ether]] was designed to combine ether with the double bond of [[drug-ethylene|ethylene]].
+  `,
   works: "Ether opens a potassium channel called TREK-1, which quiets nerve cells.",
   dose: "In a study in Uganda, patients were put to sleep with [[drug-thiopental|thiopental]], and most were then given 15% ether.",
-  disagree: "Chang and colleagues date the discovery of ether anesthesia to 1846. The Australian Society of Anaesthetists’ timeline lists a dental case as early as January 1842.",
-  spec: { family: "Nonhalogenated ether", made: "Valerius Cordus recorded a synthesis in 1540", firstPatient: "Miss Hobbie, dental extraction attributed to January 1842", route: "Inhaled", replacedBy: "Halothane and other inhaled agents", left: "Risk of explosion", aka: "Ethoxyethane, sulfuric ether", bloodGas: "12.1", who: "Listed in 1977, removed in 2005", mac: "1.92%", formula: "C4H10O" },
-  sources: ["siLong", "asa", "changEther", "chirality", "mayoMagaw", "openDropFilm", "avertin", "mazurek", "chau", "consiglio", "emlEther", "macTable", "pc3283"]
+  disagree: `
+    Chang and colleagues date the discovery of ether anesthesia to 1846.
+    The Australian Society of Anaesthetists’ timeline lists a dental case as early as January 1842.
+  `,
+  spec: {
+    family: "Nonhalogenated ether",
+    made: "Valerius Cordus recorded a synthesis in 1540",
+    firstPatient: "Miss Hobbie, dental extraction attributed to January 1842",
+    route: "Inhaled",
+    replacedBy: "Halothane and other inhaled agents",
+    left: "Risk of explosion",
+    aka: "Ethoxyethane, sulfuric ether",
+    bloodGas: "12.1",
+    who: "Listed in 1977, removed in 2005",
+    mac: "1.92%",
+    formula: "C4H10O"
+  },
+  sources: [
+    "siLong", "asa", "changEther", "chirality", "mayoMagaw", "openDropFilm", "avertin", "mazurek", "chau",
+    "consiglio", "emlEther", "macTable", "pc3283"
+  ]
 },
 {
-  id: "nitrous", name: "Nitrous oxide", cls: "vol", year: 1844, yearIs: "first tooth pulled under it", who: "Horace Wells, John Riggs, Gardner Quincy Colton", status: "use",
+  id: "nitrous", name: "Nitrous oxide", cls: "vol", year: 1844, yearIs: "first tooth pulled under it",
+  who: "Horace Wells, John Riggs, Gardner Quincy Colton", status: "use",
   one: "On December 11, 1844, the [[field-dentistry|dentist]] Horace Wells had a molar pulled under nitrous oxide.",
-  body: "The day before, [[person-wells|Wells]] had seen [[person-colton|Gardner Quincy Colton]] give a public demonstration of the gas in Hartford, Connecticut. One of the participants bruised his legs and seemed untroubled. For the extraction, Colton gave the gas and John Riggs pulled the tooth.\n\n[[drug-ether|Ether]] and [[drug-chloroform|chloroform]] soon overshadowed nitrous oxide. In 1863 Colton popularized it in dentistry. In 1868 the Chicago surgeon Edmund Andrews urged adding [[drug-oxygen|oxygen]] to it for dental work. Dentists still use it to sedate children.\n\nIn 2025 the WHO expressed a preference for cylinders where patients receive care. Leaks from central pipes waste gas and contribute to [[field-climate|greenhouse gas emissions]].\n\nSee also [[culture-william-james|William James and the gas]] and [[culture-gillray-laughing-gas|Gillray’s cartoon]].",
-  works: "How nitrous oxide works is not fully understood. Mice bred without one part of the NMDA receptor, which excites nerve cells, respond to it less. Like [[drug-xenon|xenon]], it also strengthens a potassium channel that quiets nerve cells.",
+  body: `
+    The day before, [[person-wells|Wells]] had seen [[person-colton|Gardner Quincy Colton]] give a public demonstration of the gas in Hartford, Connecticut.
+    One of the participants bruised his legs and seemed untroubled.
+    For the extraction, Colton gave the gas and John Riggs pulled the tooth.
+
+    [[drug-ether|Ether]] and [[drug-chloroform|chloroform]] soon overshadowed nitrous oxide.
+    In 1863 Colton popularized it in dentistry.
+    In 1868 the Chicago surgeon Edmund Andrews urged adding [[drug-oxygen|oxygen]] to it for dental work.
+    Dentists still use it to sedate children.
+
+    In 2025 the WHO expressed a preference for cylinders where patients receive care.
+    Leaks from central pipes waste gas and contribute to [[field-climate|greenhouse gas emissions]].
+
+    See also [[culture-william-james|William James and the gas]] and [[culture-gillray-laughing-gas|Gillray’s cartoon]].
+  `,
+  works: `
+    How nitrous oxide works is not fully understood.
+    Mice bred without one part of the NMDA receptor, which excites nerve cells, respond to it less.
+    Like [[drug-xenon|xenon]], it also strengthens a potassium channel that quiets nerve cells.
+  `,
   dose: "For anesthesia, 35% to 75% of the gas breathed, mixed with oxygen. For pain relief, 30% to 60%.",
-  disagree: "Huang and Johnson date the isolation of nitrous oxide to 1772. The Australian Society of Anaesthetists dates Joseph Priestley’s first preparation to 1773.",
-  spec: { made: "Joseph Priestley, 1772 or 1773", firstPatient: "Dental use documented for Horace Wells, December 11, 1844", who: "Listed in 1977 and since, on the children’s list since 2007", route: "Inhaled", aka: "Laughing gas", mac: "104%", bloodGas: "0.47", approvals: "New Zealand, November 27, 1986 (BOC)", maker: "BOC (New Zealand)", gwp: "273", formula: "N2O" },
+  disagree: `
+    Huang and Johnson date the isolation of nitrous oxide to 1772.
+    The Australian Society of Anaesthetists dates Joseph Priestley’s first preparation to 1773.
+  `,
+  spec: {
+    made: "Joseph Priestley, 1772 or 1773",
+    firstPatient: "Dental use documented for Horace Wells, December 11, 1844",
+    who: "Listed in 1977 and since, on the children’s list since 2007",
+    route: "Inhaled",
+    aka: "Laughing gas",
+    mac: "104%",
+    bloodGas: "0.47",
+    approvals: "New Zealand, November 27, 1986 (BOC)",
+    maker: "BOC (New Zealand)",
+    gwp: "273",
+    formula: "N2O"
+  },
   sources: ["asa", "n2o", "who25", "labNit", "chau", "epaGwp", "pc948"]
 },
 {
-  id: "chloroform", name: "Chloroform", cls: "vol", year: 1847, yearIs: "first use, by Simpson on himself", who: "James Young Simpson", status: "gone",
+  id: "chloroform", name: "Chloroform", cls: "vol", year: 1847, yearIs: "first use, by Simpson on himself",
+  who: "James Young Simpson", status: "gone",
   picture: "chloroform",
   one: "[[person-simpson|James Young Simpson]] tried chloroform on himself on November 4, 1847.",
-  body: "That month the Edinburgh obstetrician began using it to relieve the pain of childbirth. On January 28, 1848, [[case-greener|Hannah Greener]] died under chloroform during an operation on a toenail. She was fifteen.\n\nDoctors disagreed about the deaths. Some blamed the effect on breathing alone. Others suspected a direct effect on the heart. British commissions investigated from 1864 to 1910 without settling the question. In 1911 Alfred Goodman Levy showed in animals that chloroform could disrupt the heart’s rhythm.\n\n[[person-waters|Ralph Waters]] tried unsuccessfully to bring chloroform back in 1947.",
+  body: `
+    That month the Edinburgh obstetrician began using it to relieve the pain of childbirth.
+    On January 28, 1848, [[case-greener|Hannah Greener]] died under chloroform during an operation on a toenail.
+    She was fifteen.
+
+    Doctors disagreed about the deaths.
+    Some blamed the effect on breathing alone.
+    Others suspected a direct effect on the heart.
+    British commissions investigated from 1864 to 1910 without settling the question.
+    In 1911 Alfred Goodman Levy showed in animals that chloroform could disrupt the heart’s rhythm.
+
+    [[person-waters|Ralph Waters]] tried unsuccessfully to bring chloroform back in 1947.
+  `,
   works: "Chloroform opens a potassium channel called TREK-1, which quiets nerve cells.",
   dose: "In 1858 [[person-snow|John Snow]] advised 4% or 5% of vapor in the air breathed.",
-  spec: { family: "Organohalogen compound", made: "1831, Samuel Guthrie in the United States and Eugène Soubeiran in France", maker: "Duncan and Flockhart of Edinburgh supplied Simpson", route: "Inhaled", left: "Safer alternatives became available", aka: "Trichloromethane", firstPatient: "James Young Simpson himself, November 4, 1847", who: "Not on the 2025 list", mac: "0.77%", bloodGas: "8", formula: "CHCl3" },
-  sources: ["wawersik", "asa", "chau", "snowBristol", "chirality", "atsdrChloroform", "whoEml", "macTable", "pc6212"]
+  spec: {
+    family: "Organohalogen compound",
+    made: "1831, Samuel Guthrie in the United States and Eugène Soubeiran in France",
+    maker: "Duncan and Flockhart of Edinburgh supplied Simpson",
+    route: "Inhaled",
+    left: "Safer alternatives became available",
+    aka: "Trichloromethane",
+    firstPatient: "James Young Simpson himself, November 4, 1847",
+    who: "Not on the 2025 list",
+    mac: "0.77%",
+    bloodGas: "8",
+    formula: "CHCl3"
+  },
+  sources: [
+    "wawersik", "asa", "chau", "snowBristol", "chirality", "atsdrChloroform", "whoEml", "macTable", "pc6212"
+  ]
 },
 {
-  id: "cocaine", name: "Cocaine", cls: "loc", year: 1884, yearIs: "first eye surgery", who: "Carl Koller", status: "lim",
+  id: "cocaine", name: "Cocaine", cls: "loc", year: 1884, yearIs: "first eye surgery", who: "Carl Koller",
+  status: "lim",
   one: "Carl Koller used cocaine to numb the eye for glaucoma surgery in Vienna in 1884.",
-  body: "[[person-koller|Koller]] had tested it on a frog’s eye and on his own. The operation took place on September 11. The patient reported no pain. In 1898 [[person-bier|August Bier]] used cocaine for spinal anesthesia.\n\n[[drug-procaine|Procaine]] later overtook cocaine as a [[field-regional|local anesthetic]]. In nasal surgery, cocaine both numbs the lining of the nose and narrows nearby blood vessels. The surgeon sees more clearly through a scope because there is less bleeding. The FDA approved a nasal solution called Goprelto on December 14, 2017. The label lists cocaine as a Schedule II controlled substance.\n\nSee also [[culture-sherlock-holmes|Sherlock Holmes]].",
+  body: `
+    [[person-koller|Koller]] had tested it on a frog’s eye and on his own.
+    The operation took place on September 11.
+    The patient reported no pain.
+    In 1898 [[person-bier|August Bier]] used cocaine for spinal anesthesia.
+
+    [[drug-procaine|Procaine]] later overtook cocaine as a [[field-regional|local anesthetic]].
+    In nasal surgery, cocaine both numbs the lining of the nose and narrows nearby blood vessels.
+    The surgeon sees more clearly through a scope because there is less bleeding.
+    The FDA approved a nasal solution called Goprelto on December 14, 2017.
+    The label lists cocaine as a Schedule II controlled substance.
+
+    See also [[culture-sherlock-holmes|Sherlock Holmes]].
+  `,
   works: "Cocaine blocks the sodium channels of nerves, so they cannot pass on their signals.",
-  dose: "For nasal procedures in adults, a doctor places two soaked pads in each side of the nose. The most for one procedure is 160 mg or 3 mg/kg.",
-  disagree: "The Australian Society of Anaesthetists dates Richard Willstätter’s synthesis to 1898. Drake and Scott date his first total synthesis to 1901.",
-  spec: { family: "Ester local anesthetic", made: "Total synthesis, Richard Willstätter, 1901 according to Drake and Scott", firstPatient: "Koller’s first glaucoma patient, September 11, 1884", approvals: "United States, Goprelto, December 14, 2017", maker: "Genus Lifesciences (Goprelto)", origin: "Coca leaves", route: "Nasal (Goprelto)", aka: "Goprelto (cocaine hydrochloride)", who: "Not on the 2025 list", formula: "C17H21NO4", form: "Given as the hydrochloride salt. The base is drawn.", left: "Procaine overtook it as a local anesthetic" },
-  sources: ["asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc", "whoEml", "pc446220"]
+  dose: `
+    For nasal procedures in adults, a doctor places two soaked pads in each side of the nose.
+    The most for one procedure is 160 mg or 3 mg/kg.
+  `,
+  disagree: `
+    The Australian Society of Anaesthetists dates Richard Willstätter’s synthesis to 1898.
+    Drake and Scott date his first total synthesis to 1901.
+  `,
+  spec: {
+    family: "Ester local anesthetic",
+    made: "Total synthesis, Richard Willstätter, 1901 according to Drake and Scott",
+    firstPatient: "Koller’s first glaucoma patient, September 11, 1884",
+    approvals: "United States, Goprelto, December 14, 2017",
+    maker: "Genus Lifesciences (Goprelto)",
+    origin: "Coca leaves",
+    route: "Nasal (Goprelto)",
+    aka: "Goprelto (cocaine hydrochloride)",
+    who: "Not on the 2025 list",
+    formula: "C17H21NO4",
+    form: "Given as the hydrochloride salt. The base is drawn.",
+    left: "Procaine overtook it as a local anesthetic"
+  },
+  sources: [
+    "asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc", "whoEml", "pc446220"
+  ]
 },
 {
-  id: "procaine", name: "Procaine", cls: "loc", year: 1905, yearIs: "first clinical use", who: "Alfred Einhorn, Heinrich Braun", status: "lim",
+  id: "procaine", name: "Procaine", cls: "loc", year: 1905, yearIs: "first clinical use",
+  who: "Alfred Einhorn, Heinrich Braun", status: "lim",
   origin: "Germany",
   from: "cocaine",
   one: "Procaine was the local anesthetic sold as Novocain.",
-  body: "In 1898 the chemist Alfred Einhorn began looking for an alternative to [[drug-cocaine|cocaine]]. He developed procaine from [[drug-benzocaine|benzocaine]]. The German surgeon [[person-braun|Heinrich Braun]] first used it in patients in 1905.\n\nIn 1908 [[person-bier|August Bier]] used procaine for intravenous regional anesthesia, numbing part of the body [[tech-bier-block|through a vein]]. The technique still bears his name. The effect wore off quickly and the drug was unstable. Procaine remained the leading local anesthetic until [[drug-lidocaine|lidocaine]] went on sale in 1948.\n\nSee also [[myth-allergy-to-local-anesthetic|allergy to local anesthetics]].",
+  body: `
+    In 1898 the chemist Alfred Einhorn began looking for an alternative to [[drug-cocaine|cocaine]].
+    He developed procaine from [[drug-benzocaine|benzocaine]].
+    The German surgeon [[person-braun|Heinrich Braun]] first used it in patients in 1905.
+
+    In 1908 [[person-bier|August Bier]] used procaine for intravenous regional anesthesia, numbing part of the body [[tech-bier-block|through a vein]].
+    The technique still bears his name.
+    The effect wore off quickly and the drug was unstable.
+    Procaine remained the leading local anesthetic until [[drug-lidocaine|lidocaine]] went on sale in 1948.
+
+    See also [[myth-allergy-to-local-anesthetic|allergy to local anesthetics]].
+  `,
   works: "Procaine stops nerves from starting and passing on their signals.",
-  dose: "For numbing a small area, 350 to 600 mg was considered a safe total for a single dose. The usual total in one treatment was not to go over 1,000 mg.",
-  disagree: "A dissertation from Hamburg puts Braun’s first trials in patients in 1904. The Australian Society of Anaesthetists dates the development of procaine to 1899. The Royal Society of Chemistry puts its discovery in 1904. Astor and Ole Reigstad date the synthesis to 1905.",
-  spec: { family: "Ester local anesthetic, from the study of cocaine", made: "Disputed. Given as 1899, 1904 and 1905", firstPatient: "First clinical use by Heinrich Braun, 1905", route: "Injected", aka: "Novocain, Novocaine", replacedBy: "[[drug-lidocaine|Lidocaine]] in most uses", maker: "Hospira (2007 label)", who: "Not on the 2025 list", formula: "C13H20N2O2", form: "Given as the hydrochloride salt. The base is drawn.", left: "Short effect, and unstable" },
-  sources: ["reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss", "holmdahl", "biscop00", "procainDE", "whoEml", "pc4914"]
+  dose: `
+    For numbing a small area, 350 to 600 mg was considered a safe total for a single dose.
+    The usual total in one treatment was not to go over 1,000 mg.
+  `,
+  disagree: `
+    A dissertation from Hamburg puts Braun’s first trials in patients in 1904.
+    The Australian Society of Anaesthetists dates the development of procaine to 1899.
+    The Royal Society of Chemistry puts its discovery in 1904.
+    Astor and Ole Reigstad date the synthesis to 1905.
+  `,
+  spec: {
+    family: "Ester local anesthetic, from the study of cocaine",
+    made: "Disputed. Given as 1899, 1904 and 1905",
+    firstPatient: "First clinical use by Heinrich Braun, 1905",
+    route: "Injected",
+    aka: "Novocain, Novocaine",
+    replacedBy: "[[drug-lidocaine|Lidocaine]] in most uses",
+    maker: "Hospira (2007 label)",
+    who: "Not on the 2025 list",
+    formula: "C13H20N2O2",
+    form: "Given as the hydrochloride salt. The base is drawn.",
+    left: "Short effect, and unstable"
+  },
+  sources: [
+    "reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss", "holmdahl", "biscop00",
+    "procainDE", "whoEml", "pc4914"
+  ]
 },
 {
-  id: "cyclopropane", name: "Cyclopropane", cls: "vol", year: 1930, yearIs: "first patient", who: "Ralph Waters", status: "gone",
+  id: "cyclopropane", name: "Cyclopropane", cls: "vol", year: 1930, yearIs: "first patient",
+  who: "Ralph Waters", status: "gone",
   one: "Ralph Waters ran out of cyclopropane after treating a few patients in 1930 and had to wait until 1933 for more.",
-  body: "In June 1929 [[person-waters|Waters]] heard Velyien Henderson present a paper on cyclopropane in Montreal. Henderson’s coauthor was George Lucas, a chemist he had hired in 1927. In October 1933 Waters invited the Anaesthetists Travel Club to see a demonstration. [[person-griffith|Harold Griffith]] attended and later introduced the gas in Canada.\n\nBoth onset and recovery were rapid. Like [[drug-ether|ether]], cyclopropane caused [[case-explosion|operating room explosions]]. It took over from [[drug-ethylene|ethylene]], which could also explode and had to be given at very high strength. It still saw occasional use in children in the 1980s.",
+  body: `
+    In June 1929 [[person-waters|Waters]] heard Velyien Henderson present a paper on cyclopropane in Montreal.
+    Henderson’s coauthor was George Lucas, a chemist he had hired in 1927.
+    In October 1933 Waters invited the Anaesthetists Travel Club to see a demonstration.
+    [[person-griffith|Harold Griffith]] attended and later introduced the gas in Canada.
+
+    Both onset and recovery were rapid.
+    Like [[drug-ether|ether]], cyclopropane caused [[case-explosion|operating room explosions]].
+    It took over from [[drug-ethylene|ethylene]], which could also explode and had to be given at very high strength.
+    It still saw occasional use in children in the 1980s.
+  `,
   works: "Cyclopropane strengthens a potassium channel called TREK-1, which quiets nerve cells.",
-  disagree: "The Australian Society of Anaesthetists dates the first patient to October 1930. Delia Gavrus gives August 19. On August 20 Waters sent Henderson records of three patients who had already received the gas.\n\nThe society gives 1881 for August von Freund’s discovery. Gavrus dates his first synthesis to 1882.",
-  spec: { family: "Hydrocarbon", made: "August von Freund, 1882 according to Gavrus", firstPatient: "August 19, 1930, according to Gavrus", route: "Inhaled", left: "Risk of explosion", bloodGas: "0.55", who: "Not on the 2025 list", mac: "9.2%", formula: "C3H6" },
-  sources: ["gavrusCyclo", "lucasCyclo", "bokochCyclo", "fireMac", "asa", "chau", "chirality", "whoEml", "macTable", "pc6351"]
+  disagree: `
+    The Australian Society of Anaesthetists dates the first patient to October 1930.
+    Delia Gavrus gives August 19.
+    On August 20 Waters sent Henderson records of three patients who had already received the gas.
+
+    The society gives 1881 for August von Freund’s discovery.
+    Gavrus dates his first synthesis to 1882.
+  `,
+  spec: {
+    family: "Hydrocarbon",
+    made: "August von Freund, 1882 according to Gavrus",
+    firstPatient: "August 19, 1930, according to Gavrus",
+    route: "Inhaled",
+    left: "Risk of explosion",
+    bloodGas: "0.55",
+    who: "Not on the 2025 list",
+    mac: "9.2%",
+    formula: "C3H6"
+  },
+  sources: [
+    "gavrusCyclo", "lucasCyclo", "bokochCyclo", "fireMac", "asa", "chau", "chirality", "whoEml", "macTable",
+    "pc6351"
+  ]
 },
 {
-  id: "thiopental", name: "Thiopental", cls: "ind", year: 1934, yearIs: "first clinical use", who: "Ralph Waters, John Lundy", status: "lim",
+  id: "thiopental", name: "Thiopental", cls: "ind", year: 1934, yearIs: "first clinical use",
+  who: "Ralph Waters, John Lundy", status: "lim",
   one: "For more than fifty years, thiopental was the leading drug for starting general anesthesia.",
-  body: "On March 8, 1934, [[person-waters|Ralph Waters]] used it at the University of Wisconsin. Three months later [[person-lundy|John Lundy]] began a trial at the Mayo Clinic. Abbott Laboratories supplied the drug. Lundy reported his results in 1935. The Wisconsin team published a year later.\n\nBefore thiopental some patients in Germany had [[drug-tribromoethanol|tribromoethanol]] through a tube in the rectum. A relative of thiopental made in 1956, [[drug-methohexital|methohexital]], was stronger and patients recovered sooner. [[drug-propofol|Propofol]] largely displaced thiopental because patients recovered faster. In a German survey published in 2026, the three most common drugs for starting general anesthesia for cesarean sections were propofol, thiopental and [[drug-ketamine|ketamine]].\n\nSee also [[person-ore|Pierre-Cyprien Oré]] and [[myth-pearl-harbor|the Pearl Harbor myth]].",
+  body: `
+    On March 8, 1934, [[person-waters|Ralph Waters]] used it at the University of Wisconsin.
+    Three months later [[person-lundy|John Lundy]] began a trial at the Mayo Clinic.
+    Abbott Laboratories supplied the drug.
+    Lundy reported his results in 1935.
+    The Wisconsin team published a year later.
+
+    Before thiopental some patients in Germany had [[drug-tribromoethanol|tribromoethanol]] through a tube in the rectum.
+    A relative of thiopental made in 1956, [[drug-methohexital|methohexital]], was stronger and patients recovered sooner.
+    [[drug-propofol|Propofol]] largely displaced thiopental because patients recovered faster.
+    In a German survey published in 2026, the three most common drugs for starting general anesthesia for cesarean sections were propofol, thiopental and [[drug-ketamine|ketamine]].
+
+    See also [[person-ore|Pierre-Cyprien Oré]] and [[myth-pearl-harbor|the Pearl Harbor myth]].
+  `,
   works: "Barbiturates change how nerve cells signal to each other, mostly where GABA is the messenger.",
   dose: "To start anesthesia in an adult, 4 to 6 mg/kg by vein.",
-  disagree: "Alistair McKenzie dates the synthesis of thiopental to 1932. The Australian Society of Anaesthetists gives 1934.",
-  spec: { family: "Barbiturate, a sulfur derivative of pentobarbital", made: "Volwiler and Tabern, 1932 or 1934", firstPatient: "March 8, 1934, University of Wisconsin", maker: "Abbott Laboratories", who: "Named on the 2025 list as an alternative to propofol", route: "Intravenous", replacedBy: "Largely by propofol", aka: "Thiopentone, Pentothal", approvals: "Britain, current product, February 21, 2017", formula: "C11H18N2O2S", form: "Given as the sodium salt. The drawing shows thiopental without sodium. It is a mixture of two mirror image forms, so the drawing shows no wedges.", left: "Patients recover faster from propofol" },
-  sources: ["mayoCentury", "asa", "barbHistory", "avertin", "chirality", "helmerCS", "labThi", "mckenzieHistory", "who25", "las", "pc3000715", "mitra"]
+  disagree: `
+    Alistair McKenzie dates the synthesis of thiopental to 1932.
+    The Australian Society of Anaesthetists gives 1934.
+  `,
+  spec: {
+    family: "Barbiturate, a sulfur derivative of pentobarbital",
+    made: "Volwiler and Tabern, 1932 or 1934",
+    firstPatient: "March 8, 1934, University of Wisconsin",
+    maker: "Abbott Laboratories",
+    who: "Named on the 2025 list as an alternative to propofol",
+    route: "Intravenous",
+    replacedBy: "Largely by propofol",
+    aka: "Thiopentone, Pentothal",
+    approvals: "Britain, current product, February 21, 2017",
+    formula: "C11H18N2O2S",
+    form: `
+      Given as the sodium salt.
+      The drawing shows thiopental without sodium.
+      It is a mixture of two mirror image forms, so the drawing shows no wedges.
+    `,
+    left: "Patients recover faster from propofol"
+  },
+  sources: [
+    "mayoCentury", "asa", "barbHistory", "avertin", "chirality", "helmerCS", "labThi", "mckenzieHistory",
+    "who25", "las", "pc3000715", "mitra"
+  ]
 },
 {
-  id: "trichloroethylene", name: "Trichloroethylene", cls: "vol", year: 1935, yearIs: "first patients reported", who: "Cecil Striker and colleagues", status: "gone",
+  id: "trichloroethylene", name: "Trichloroethylene", cls: "vol", year: 1935,
+  yearIs: "first patients reported", who: "Cecil Striker and colleagues", status: "gone",
   one: "Trichloroethylene was an industrial degreaser that also relieved pain in labor.",
-  body: "Cecil Striker and colleagues reported more than 300 uses for pain relief or anesthesia in a 1935 paper. Imperial Chemical Industries made the anesthetic under the name Trilene. During the Second World War British anesthetists favored it because it did not catch fire. Both [[drug-ether|ether]] and [[drug-cyclopropane|cyclopropane]] had caused fires or explosions.\n\nIn 1955 a Trilene inhaler won approval for use by midwives. The certification still stood in 1974. Use in childbirth fell as portable [[drug-nitrous|nitrous oxide]] inhalers became available.",
-  disagree: "The Science Museum Group dates the introduction of Trilene as an anesthetic to 1934. A 1953 review dates its introduction in Britain to 1940. The Association of Anaesthetists credits Christopher Langton Hewer and gives 1941.",
-  spec: { family: "Organohalogen compound", made: "Fischer, 1864", maker: "Imperial Chemical Industries", route: "Inhaled", replacedBy: "Nitrous oxide in childbirth", left: "Slow onset and recovery", aka: "Trilene", firstPatient: "Earliest found: more than 300 uses reported by Striker in 1935", who: "Not on the 2025 list", formula: "C2HCl3" },
-  sources: ["watersTri", "smgTri", "strikerTri", "asa", "fireMac", "smgInhaler", "brTri", "aagbiHewer", "chirality", "rscWilkinson", "whoEml", "pc6575"]
+  body: `
+    Cecil Striker and colleagues reported more than 300 uses for pain relief or anesthesia in a 1935 paper.
+    Imperial Chemical Industries made the anesthetic under the name Trilene.
+    During the Second World War British anesthetists favored it because it did not catch fire.
+    Both [[drug-ether|ether]] and [[drug-cyclopropane|cyclopropane]] had caused fires or explosions.
+
+    In 1955 a Trilene inhaler won approval for use by midwives.
+    The certification still stood in 1974.
+    Use in childbirth fell as portable [[drug-nitrous|nitrous oxide]] inhalers became available.
+  `,
+  disagree: `
+    The Science Museum Group dates the introduction of Trilene as an anesthetic to 1934.
+    A 1953 review dates its introduction in Britain to 1940.
+    The Association of Anaesthetists credits Christopher Langton Hewer and gives 1941.
+  `,
+  spec: {
+    family: "Organohalogen compound",
+    made: "Fischer, 1864",
+    maker: "Imperial Chemical Industries",
+    route: "Inhaled",
+    replacedBy: "Nitrous oxide in childbirth",
+    left: "Slow onset and recovery",
+    aka: "Trilene",
+    firstPatient: "Earliest found: more than 300 uses reported by Striker in 1935",
+    who: "Not on the 2025 list",
+    formula: "C2HCl3"
+  },
+  sources: [
+    "watersTri", "smgTri", "strikerTri", "asa", "fireMac", "smgInhaler", "brTri", "aagbiHewer", "chirality",
+    "rscWilkinson", "whoEml", "pc6575"
+  ]
 },
 {
-  id: "curare", name: "Tubocurarine", cls: "rel", year: 1935, yearIs: "first clinical use reported", who: "Harold King", status: "gone",
+  id: "curare", name: "Tubocurarine", cls: "rel", year: 1935, yearIs: "first clinical use reported",
+  who: "Harold King", status: "gone",
   one: "Harold King isolated tubocurarine in 1935 from a London museum’s sample of curare.",
-  body: "In 1942 [[person-griffith|Harold Griffith and Enid Johnson]] used a curare extract called Intocostrin to relax a patient’s muscles during surgery in Montreal. McGill University says that Johnson gave it, during an operation to remove the appendix. The two then used curare regularly at the Homeopathic Hospital. [[drug-edrophonium|Edrophonium]], sold as Tensilon, was described as a new drug to reverse it in 1952.\n\nTubocurarine could cause a fall in blood pressure. In 1967 Baird and Reid reported on a newer muscle relaxant, [[drug-pancuronium|pancuronium]]. It lasted about as long as tubocurarine and caused fewer problems with the circulation.\n\nSee also [[drug-gallamine|gallamine]] and [[doc-beecher-todd|Beecher and Todd’s study of deaths]].",
-  works: "Tubocurarine blocks the receptors through which nerves tell muscles to contract. It does not dull the mind, as [[person-smith|Scott Smith]] showed when he was paralyzed with it while awake.",
+  body: `
+    In 1942 [[person-griffith|Harold Griffith and Enid Johnson]] used a curare extract called Intocostrin to relax a patient’s muscles during surgery in Montreal.
+    McGill University says that Johnson gave it, during an operation to remove the appendix.
+    The two then used curare regularly at the Homeopathic Hospital.
+    [[drug-edrophonium|Edrophonium]], sold as Tensilon, was described as a new drug to reverse it in 1952.
+
+    Tubocurarine could cause a fall in blood pressure.
+    In 1967 Baird and Reid reported on a newer muscle relaxant, [[drug-pancuronium|pancuronium]].
+    It lasted about as long as tubocurarine and caused fewer problems with the circulation.
+
+    See also [[drug-gallamine|gallamine]] and [[doc-beecher-todd|Beecher and Todd’s study of deaths]].
+  `,
+  works: `
+    Tubocurarine blocks the receptors through which nerves tell muscles to contract.
+    It does not dull the mind, as [[person-smith|Scott Smith]] showed when he was paralyzed with it while awake.
+  `,
   dose: "In a study published in 1981, surgical patients received 0.25 to 0.75 mg/kg.",
-  disagree: "The Canadian Anesthesiologists’ Society credits Griffith and Johnson with the first use of curare during anesthesia. The society also says that Griffith gave the drug himself. David Wilkinson describes seven patients to whom F. P. de Caux gave curare in London in 1928.",
-  spec: { family: "Curare alkaloid", made: "Isolated from curare in 1935", firstPatient: "Clinical use reported by Ranyard West, 1935", left: "Fell out of use as safer muscle relaxants became available", aka: "d-Tubocurarine, dTc", maker: "Squibb (Intocostrin)", who: "Listed in 1977, removed in 1982", replacedBy: "Relaxants modeled on it", formula: "C37H41N2O6+", form: "Given as the chloride salt. The positive ion is drawn." },
-  sources: ["asa", "casGriffith", "gillLetters", "mcgJohnson", "hunter52", "mossTubocurarine", "miller", "curareStruct", "cur", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo", "pc6000"]
+  disagree: `
+    The Canadian Anesthesiologists’ Society credits Griffith and Johnson with the first use of curare during anesthesia.
+    The society also says that Griffith gave the drug himself.
+    David Wilkinson describes seven patients to whom F. P. de Caux gave curare in London in 1928.
+  `,
+  spec: {
+    family: "Curare alkaloid",
+    made: "Isolated from curare in 1935",
+    firstPatient: "Clinical use reported by Ranyard West, 1935",
+    left: "Fell out of use as safer muscle relaxants became available",
+    aka: "d-Tubocurarine, dTc",
+    maker: "Squibb (Intocostrin)",
+    who: "Listed in 1977, removed in 1982",
+    replacedBy: "Relaxants modeled on it",
+    formula: "C37H41N2O6+",
+    form: "Given as the chloride salt. The positive ion is drawn."
+  },
+  sources: [
+    "asa", "casGriffith", "gillLetters", "mcgJohnson", "hunter52", "mossTubocurarine", "miller",
+    "curareStruct", "cur", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo", "pc6000"
+  ]
 },
 {
-  id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1932, yearIs: "first patient reported", who: "John Aeschlimann, Marc Reinert", status: "use",
+  id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1932, yearIs: "first patient reported",
+  who: "John Aeschlimann, Marc Reinert", status: "use",
   from: "physostigmine",
   one: "Neostigmine undoes muscle relaxants at the end of an operation.",
-  body: "John Aeschlimann and Marc Reinert made 45 relatives of physostigmine, and number 32 became neostigmine. [[drug-physostigmine|Physostigmine]] comes from a seed once known as the ordeal bean of Old Calabar. In 1934 [[person-walker|Mary Walker]] reported that injections of physostigmine helped a patient with myasthenia gravis for a short time. Her mentor Philip Hamill said that Prostigmin, a brand of neostigmine, did the same.\n\nIn the 1940s it was seldom given to reverse [[drug-curare|tubocurarine]]. A 2024 review found that [[drug-sugammadex|sugammadex]] works better. A study published in 1982 found [[drug-edrophonium|edrophonium]] much quicker.\n\nSee also [[kit-nerve-stimulator|the nerve stimulator]].",
-  works: "Neostigmine blocks the enzymes that break down acetylcholine, the messenger between nerve and muscle. The extra acetylcholine also slows the heart, so a second drug such as [[drug-atropine|atropine]] or [[drug-glycopyrrolate|glycopyrrolate]] is given with it.",
-  dose: "To reverse a muscle relaxant, 0.03 to 0.07 mg/kg by vein. The most in total is 0.07 mg/kg or 5 mg, whichever is less.",
-  spec: { family: "Cholinesterase inhibitor", route: "Intravenous", aka: "Prostigmin, Bloxiverz", made: "John Aeschlimann and Marc Reinert, published in 1931", firstPatient: "Earliest found: a patient with myasthenia gravis, reported by Lazar Remen in 1932", approvals: "United States, 1939", maker: "Roche (Prostigmin)", who: "Listed in 2025", formula: "C12H19N2O2+", form: "Given as the methylsulfate salt. The positive ion is drawn." },
+  body: `
+    John Aeschlimann and Marc Reinert made 45 relatives of physostigmine, and number 32 became neostigmine.
+    [[drug-physostigmine|Physostigmine]] comes from a seed once known as the ordeal bean of Old Calabar.
+    In 1934 [[person-walker|Mary Walker]] reported that injections of physostigmine helped a patient with myasthenia gravis for a short time.
+    Her mentor Philip Hamill said that Prostigmin, a brand of neostigmine, did the same.
+
+    In the 1940s it was seldom given to reverse [[drug-curare|tubocurarine]].
+    A 2024 review found that [[drug-sugammadex|sugammadex]] works better.
+    A study published in 1982 found [[drug-edrophonium|edrophonium]] much quicker.
+
+    See also [[kit-nerve-stimulator|the nerve stimulator]].
+  `,
+  works: `
+    Neostigmine blocks the enzymes that break down acetylcholine, the messenger between nerve and muscle.
+    The extra acetylcholine also slows the heart, so a second drug such as [[drug-atropine|atropine]] or [[drug-glycopyrrolate|glycopyrrolate]] is given with it.
+  `,
+  dose: `
+    To reverse a muscle relaxant, 0.03 to 0.07 mg/kg by vein.
+    The most in total is 0.07 mg/kg or 5 mg, whichever is less.
+  `,
+  spec: {
+    family: "Cholinesterase inhibitor",
+    route: "Intravenous",
+    aka: "Prostigmin, Bloxiverz",
+    made: "John Aeschlimann and Marc Reinert, published in 1931",
+    firstPatient: "Earliest found: a patient with myasthenia gravis, reported by Lazar Remen in 1932",
+    approvals: "United States, 1939",
+    maker: "Roche (Prostigmin)",
+    who: "Listed in 2025",
+    formula: "C12H19N2O2+",
+    form: "Given as the methylsulfate salt. The positive ion is drawn."
+  },
   sources: ["labNeo", "viets", "proud", "neoRev", "neoSug", "cronnelly82", "litflWalker", "whoEml", "pc4456"]
 },
 {
-  id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "first clinical trials", who: "Nils Löfgren, Bengt Lundqvist, Torsten Gordh", status: "use",
+  id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "first clinical trials",
+  who: "Nils Löfgren, Bengt Lundqvist, Torsten Gordh", status: "use",
   origin: "Sweden",
   firm: "Astra",
   one: "A bitter substance in barley led chemists in Sweden to lidocaine.",
-  body: "The substance was gramine. When Holger Erdtman tasted it, his mouth went numb. After several changes to the molecule, Nils Löfgren and Bengt Lundqvist found a compound that lasted longer than [[drug-procaine|procaine]]. They called it LL30 after their initials.\n\n[[person-gordh|Torsten Gordh]] had trained with [[person-waters|Ralph Waters]] in Madison. In 1944 he began trials with medical students and surgical patients. Astra called the drug Xylocain. Sales began in 1948. On November 19 that year, the FDA approved it as Xylocaine.",
-  works: "Lidocaine keeps charged particles from crossing the wall of the nerve cell, so no signal starts. [[drug-suzetrigine|Suzetrigine]], a pain tablet, blocks one kind of sodium channel in the nerves that carry pain.",
-  dose: "Without epinephrine, the most for a healthy adult is 4.5 mg/kg, and in general no more than 300 mg in all. With epinephrine, the most for a healthy adult is 7 mg/kg, and in general no more than 500 mg in all.",
-  disagree: "Lee and Schraag date the first synthesis of lidocaine to 1942. The Australian Society of Anaesthetists gives 1943. Holmdahl writes that the substance with a weak numbing effect was isogramine, not gramine. Astor and Reigstad write that the trials ran for three years from 1944, and a Swedish medical journal says that they ran to 1948.",
-  spec: { family: "Amide local anesthetic", made: "Stockholm, 1942 or 1943", firstPatient: "Clinical trials in 1944", approvals: "Sweden, 1948 and United States, November 19, 1948", maker: "Astra", who: "Listed in 2025", route: "Injected or topical", aka: "Lignocaine, Xylocain, Xylocaine, LL30", formula: "C14H22N2O", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["reigstadLocal", "lakar", "holmdahl", "fdaXylo", "labLid", "labSuz", "fdaJour", "leeLido", "asa", "lakGordh98", "who25", "pc3676"]
+  body: `
+    The substance was gramine.
+    When Holger Erdtman tasted it, his mouth went numb.
+    After several changes to the molecule, Nils Löfgren and Bengt Lundqvist found a compound that lasted longer than [[drug-procaine|procaine]].
+    They called it LL30 after their initials.
+
+    [[person-gordh|Torsten Gordh]] had trained with [[person-waters|Ralph Waters]] in Madison.
+    In 1944 he began trials with medical students and surgical patients.
+    Astra called the drug Xylocain.
+    Sales began in 1948.
+    On November 19 that year, the FDA approved it as Xylocaine.
+  `,
+  works: `
+    Lidocaine keeps charged particles from crossing the wall of the nerve cell, so no signal starts.
+    [[drug-suzetrigine|Suzetrigine]], a pain tablet, blocks one kind of sodium channel in the nerves that carry pain.
+  `,
+  dose: `
+    Without epinephrine, the most for a healthy adult is 4.5 mg/kg, and in general no more than 300 mg in all.
+    With epinephrine, the most for a healthy adult is 7 mg/kg, and in general no more than 500 mg in all.
+  `,
+  disagree: `
+    Lee and Schraag date the first synthesis of lidocaine to 1942.
+    The Australian Society of Anaesthetists gives 1943.
+    Holmdahl writes that the substance with a weak numbing effect was isogramine, not gramine.
+    Astor and Reigstad write that the trials ran for three years from 1944, and a Swedish medical journal says that they ran to 1948.
+  `,
+  spec: {
+    family: "Amide local anesthetic",
+    made: "Stockholm, 1942 or 1943",
+    firstPatient: "Clinical trials in 1944",
+    approvals: "Sweden, 1948 and United States, November 19, 1948",
+    maker: "Astra",
+    who: "Listed in 2025",
+    route: "Injected or topical",
+    aka: "Lignocaine, Xylocain, Xylocaine, LL30",
+    formula: "C14H22N2O",
+    form: "Given as the hydrochloride salt. The base is drawn."
+  },
+  sources: [
+    "reigstadLocal", "lakar", "holmdahl", "fdaXylo", "labLid", "labSuz", "fdaJour", "leeLido", "asa",
+    "lakGordh98", "who25", "pc3676"
+  ]
 },
 {
-  id: "xenon", name: "Xenon", cls: "vol", year: 1951, yearIs: "first patient", who: "Stuart Cullen", status: "lim",
+  id: "xenon", name: "Xenon", cls: "vol", year: 1951, yearIs: "first patient", who: "Stuart Cullen",
+  status: "lim",
   one: "Xenon is a noble gas that was first given to a surgical patient in 1951.",
-  body: "Stuart Cullen ran anesthesia at the University of Iowa. In 1949 [[drug-ether|ether]] exploded in an operating room there, set off by wool pants, and Cullen began to study inert gases such as xenon as anesthetics. Xenon [[idea-uptake|leaves the blood]] quickly and has little effect on the heart and blood vessels.\n\nIt is distilled from liquid air, and it is scarce and expensive. Russia approved it for anesthesia in 2000 and Germany in 2005. In a trial at six centers, patients recovered faster after xenon than after [[drug-isoflurane|isoflurane]] with [[drug-nitrous|nitrous oxide]].",
+  body: `
+    Stuart Cullen ran anesthesia at the University of Iowa.
+    In 1949 [[drug-ether|ether]] exploded in an operating room there, set off by wool pants, and Cullen began to study inert gases such as xenon as anesthetics.
+    Xenon [[idea-uptake|leaves the blood]] quickly and has little effect on the heart and blood vessels.
+
+    It is distilled from liquid air, and it is scarce and expensive.
+    Russia approved it for anesthesia in 2000 and Germany in 2005.
+    In a trial at six centers, patients recovered faster after xenon than after [[drug-isoflurane|isoflurane]] with [[drug-nitrous|nitrous oxide]].
+  `,
   works: "Xenon blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: "In a trial at six centers, the patients given xenon breathed about 60% of it in oxygen.",
-  spec: { family: "Noble gas", approvals: "Russia, 2000 and Germany, 2005", bloodGas: "0.115", route: "Inhaled", made: "Discovered by William Ramsay, 1898", firstPatient: "Given by Stuart Cullen and Gross, 1951", who: "Not on the 2025 list", gwp: "None, it is part of the atmosphere", formula: "Xe", form: "Xenon is a single atom, so there are no bonds to draw.", left: "Scarce and expensive" },
+  spec: {
+    family: "Noble gas",
+    approvals: "Russia, 2000 and Germany, 2005",
+    bloodGas: "0.115",
+    route: "Inhaled",
+    made: "Discovered by William Ramsay, 1898",
+    firstPatient: "Given by Stuart Cullen and Gross, 1951",
+    who: "Not on the 2025 list",
+    gwp: "None, it is part of the atmosphere",
+    formula: "Xe",
+    form: "Xenon is a single atom, so there are no bonds to draw.",
+    left: "Scarce and expensive"
+  },
   sources: ["xenon", "cullen51", "iowaHist", "rossaint", "chau", "whoEml", "pc23991"]
 },
 {
-  id: "sux", name: "Succinylcholine", cls: "rel", year: 1951, yearIs: "first clinical trials", who: "Daniel Bovet, Stephen Thesleff and others", status: "use",
+  id: "sux", name: "Succinylcholine", cls: "rel", year: 1951, yearIs: "first clinical trials",
+  who: "Daniel Bovet, Stephen Thesleff and others", status: "use",
   one: "Injected into a vein, the muscle relaxant succinylcholine starts within a minute and lasts about five.",
-  body: "Reid Hunt tested it on animals in 1906, but he had already given them curare, so he did not see that it paralyzed. Daniel Bovet observed the paralysis in 1949, and he won a Nobel Prize in 1957. In 1951 doctors in Austria and Sweden reported early trials in patients. It reached the United States in 1952.\n\nIt can raise the potassium in the blood enough to stop the heart, and it can set off malignant hyperthermia, which [[drug-dantrolene|dantrolene]] treats. In about one patient in 2,500 the enzyme that breaks it down is faulty, and the paralysis lasts far longer. Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it. [[drug-rapacuronium|Rapacuronium]] was meant to do the same job, but it was [[case-rapacuronium|withdrawn]] in 2001.",
-  works: "Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle, and no new signal gets through while enough of it stays there. An enzyme in the blood breaks it down.",
+  body: `
+    Reid Hunt tested it on animals in 1906, but he had already given them curare, so he did not see that it paralyzed.
+    Daniel Bovet observed the paralysis in 1949, and he won a Nobel Prize in 1957.
+    In 1951 doctors in Austria and Sweden reported early trials in patients.
+    It reached the United States in 1952.
+
+    It can raise the potassium in the blood enough to stop the heart, and it can set off malignant hyperthermia, which [[drug-dantrolene|dantrolene]] treats.
+    In about one patient in 2,500 the enzyme that breaks it down is faulty, and the paralysis lasts far longer.
+    Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it.
+    [[drug-rapacuronium|Rapacuronium]] was meant to do the same job, but it was [[case-rapacuronium|withdrawn]] in 2001.
+  `,
+  works: `
+    Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle, and no new signal gets through while enough of it stays there.
+    An enzyme in the blood breaks it down.
+  `,
   dose: "For placing a breathing tube in an adult, an average of 0.6 mg/kg by vein.",
-  spec: { family: "Depolarizing muscle relaxant", route: "Intravenous", aka: "Suxamethonium, Quelicin", made: "Reid Hunt and René Taveau, 1906", firstPatient: "Early trials reported from Austria and Sweden, 1951", approvals: "United States, 1952", maker: "Hospira, as distributor of Quelicin", who: "Listed in 2025", formula: "C14H30N2O4+2", form: "Given as the chloride salt. The positive ion is drawn." },
+  spec: {
+    family: "Depolarizing muscle relaxant",
+    route: "Intravenous",
+    aka: "Suxamethonium, Quelicin",
+    made: "Reid Hunt and René Taveau, 1906",
+    firstPatient: "Early trials reported from Austria and Sweden, 1951",
+    approvals: "United States, 1952",
+    maker: "Hospira, as distributor of Quelicin",
+    who: "Listed in 2025",
+    formula: "C14H30N2O4+2",
+    form: "Given as the chloride salt. The positive ion is drawn."
+  },
   sources: ["labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "asa", "whoEml", "pc5314"]
 },
 {
-  id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "first patients", who: "Charles Suckling, Michael Johnstone", status: "lim",
+  id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "first patients",
+  who: "Charles Suckling, Michael Johnstone", status: "lim",
   one: "Halothane was an inhaled anesthetic that did not burn.",
-  body: "The chemist Charles Suckling made it in 1951 at Imperial Chemical Industries in Britain. The company also made [[drug-trichloroethylene|trichloroethylene]] for anesthetists, under the name Trilene. Doctors in Britain began to use it in 1956, and Michael Johnstone published a study of it that September. [[drug-fluroxene|Fluroxene]], the first inhaled anesthetic with fluorine in it, had reached a patient three years earlier. [[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]] could explode.\n\nLater it was found to [[case-halothane-study|damage the liver]] in some patients, and sometimes the liver failed. The label says to consider another drug for anyone who had unexplained jaundice after it. For much of the 1970s and 1980s, [[drug-enflurane|enflurane]] was the most used inhaled anesthetic. In 2023 the WHO added [[drug-sevoflurane|sevoflurane]] to its list of essential medicines and marked halothane for removal in 2025.",
-  works: "Halothane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-isoflurane|isoflurane]] and [[drug-chloroform|chloroform]].",
+  body: `
+    The chemist Charles Suckling made it in 1951 at Imperial Chemical Industries in Britain.
+    The company also made [[drug-trichloroethylene|trichloroethylene]] for anesthetists, under the name Trilene.
+    Doctors in Britain began to use it in 1956, and Michael Johnstone published a study of it that September.
+    [[drug-fluroxene|Fluroxene]], the first inhaled anesthetic with fluorine in it, had reached a patient three years earlier.
+    [[drug-ether|Ether]] and [[drug-cyclopropane|cyclopropane]] could explode.
+
+    Later it was found to [[case-halothane-study|damage the liver]] in some patients, and sometimes the liver failed.
+    The label says to consider another drug for anyone who had unexplained jaundice after it.
+    For much of the 1970s and 1980s, [[drug-enflurane|enflurane]] was the most used inhaled anesthetic.
+    In 2023 the WHO added [[drug-sevoflurane|sevoflurane]] to its list of essential medicines and marked halothane for removal in 2025.
+  `,
+  works: `
+    Halothane opens a potassium channel called TREK-1, which quiets nerve cells.
+    It appears to share a site of action with [[drug-isoflurane|isoflurane]] and [[drug-chloroform|chloroform]].
+  `,
   dose: "To keep a patient asleep, 0.5% to 1.5% of the gas breathed.",
   disagree: "The Royal Society of Chemistry Historical Group dates the first preparation of halothane to January 1953.",
-  spec: { route: "Inhaled", bloodGas: "2.5", family: "Organohalogen compound", made: "Charles Suckling, 1951", firstPatient: "Trials by Michael Johnstone in Manchester, first use in people reported in January 1956", approvals: "United States, 1958", maker: "Imperial Chemical Industries", who: "Listed in 1977, removed in 2025", aka: "Fluothane", mac: "0.75%", left: "Liver damage in some patients", formula: "C2HBrClF3", form: "The molecule has two mirror image forms, and the drawing does not say which one is shown." },
-  sources: ["labHal", "ulsterClouds", "asa", "suckling57", "natHalo", "johnstone56", "fiserova", "fireMac", "who23", "spEnfl", "chau", "rscWilkinson", "chirality", "giesecke", "emlHalo", "macTable", "pc3562", "mitra"]
+  spec: {
+    route: "Inhaled",
+    bloodGas: "2.5",
+    family: "Organohalogen compound",
+    made: "Charles Suckling, 1951",
+    firstPatient: "Trials by Michael Johnstone in Manchester, first use in people reported in January 1956",
+    approvals: "United States, 1958",
+    maker: "Imperial Chemical Industries",
+    who: "Listed in 1977, removed in 2025",
+    aka: "Fluothane",
+    mac: "0.75%",
+    left: "Liver damage in some patients",
+    formula: "C2HBrClF3",
+    form: "The molecule has two mirror image forms, and the drawing does not say which one is shown."
+  },
+  sources: [
+    "labHal", "ulsterClouds", "asa", "suckling57", "natHalo", "johnstone56", "fiserova", "fireMac", "who23",
+    "spEnfl", "chau", "rscWilkinson", "chirality", "giesecke", "emlHalo", "macTable", "pc3562", "mitra"
+  ]
 },
 {
-  id: "bupivacaine", name: "Bupivacaine", cls: "loc", year: 1957, yearIs: "chemistry published", who: "Bo af Ekenstam", status: "use",
+  id: "bupivacaine", name: "Bupivacaine", cls: "loc", year: 1957, yearIs: "chemistry published",
+  who: "Bo af Ekenstam", status: "use",
   from: "mepivacaine",
   one: "Bupivacaine is a long-acting [[field-regional|local anesthetic]] from the Swedish firm Bofors.",
-  body: "Bo af Ekenstam was a chemist there, and he published the chemistry in 1957. He took the substance to his own dentist and asked to have it used for a root canal. The drug company Astra took it over.\n\nIn the bloodstream it can stop the heart, as [[case-albright|an editorial in 1979]] warned. In 1998 [[doc-weinberg-lipid|Guy Weinberg]]’s group showed in rats that a [[drug-lipid-emulsion|fat emulsion]] could prevent the collapse or make resuscitation work better. In 2006 doctors reported the first use of it to treat a patient poisoned by local anesthetics. [[drug-ropivacaine|Ropivacaine]], a close relative, seems to be less toxic to the heart.",
+  body: `
+    Bo af Ekenstam was a chemist there, and he published the chemistry in 1957.
+    He took the substance to his own dentist and asked to have it used for a root canal.
+    The drug company Astra took it over.
+
+    In the bloodstream it can stop the heart, as [[case-albright|an editorial in 1979]] warned.
+    In 1998 [[doc-weinberg-lipid|Guy Weinberg]]’s group showed in rats that a [[drug-lipid-emulsion|fat emulsion]] could prevent the collapse or make resuscitation work better.
+    In 2006 doctors reported the first use of it to treat a patient poisoned by local anesthetics.
+    [[drug-ropivacaine|Ropivacaine]], a close relative, seems to be less toxic to the heart.
+  `,
   works: "Bupivacaine stops nerves from starting and passing on their signals.",
-  dose: "For an epidural in the lower back of an adult, 50 to 100 mg as the 0.5% solution. The most in a day for an adult is 400 mg. The 0.75% solution is not recommended in childbirth.",
-  spec: { approvals: "United States, 1972", aka: "Marcaine", family: "Amide local anesthetic", made: "Bo af Ekenstam, 1957", firstPatient: "Ekenstam himself, under the skin and then at the dentist", maker: "Bofors, then Astra", who: "Listed in 2025", route: "Infiltration, nerve block, caudal, epidural or behind the eye", formula: "C18H28N2O", form: "Given as the hydrochloride salt. The base is drawn. It is an even mixture of two mirror image forms, so the drawing shows no wedges." },
-  sources: ["flaten", "patBofors", "mitra", "csaBupi", "lipid", "ropi", "labBup", "bupHist", "asa", "whoEml", "pc2474"]
+  dose: `
+    For an epidural in the lower back of an adult, 50 to 100 mg as the 0.5% solution.
+    The most in a day for an adult is 400 mg.
+    The 0.75% solution is not recommended in childbirth.
+  `,
+  spec: {
+    approvals: "United States, 1972",
+    aka: "Marcaine",
+    family: "Amide local anesthetic",
+    made: "Bo af Ekenstam, 1957",
+    firstPatient: "Ekenstam himself, under the skin and then at the dentist",
+    maker: "Bofors, then Astra",
+    who: "Listed in 2025",
+    route: "Infiltration, nerve block, caudal, epidural or behind the eye",
+    formula: "C18H28N2O",
+    form: `
+      Given as the hydrochloride salt.
+      The base is drawn.
+      It is an even mixture of two mirror image forms, so the drawing shows no wedges.
+    `
+  },
+  sources: [
+    "flaten", "patBofors", "mitra", "csaBupi", "lipid", "ropi", "labBup", "bupHist", "asa", "whoEml", "pc2474"
+  ]
 },
 {
-  id: "methoxyflurane", name: "Methoxyflurane", cls: "vol", year: 1960, yearIs: "first patients reported", who: "Abbott Laboratories", status: "lim",
+  id: "methoxyflurane", name: "Methoxyflurane", cls: "vol", year: 1960, yearIs: "first patients reported",
+  who: "Abbott Laboratories", status: "lim",
   one: "Methoxyflurane is gone from the [[country-united-states|United States]] and still used for pain by Australian ambulances.",
-  body: "Abbott Laboratories sold it as Penthrane, a general anesthetic, from the early 1960s. The body breaks it down to fluoride, which damaged kidneys, and the damage grew with the dose. In 2005 the FDA ruled that it had been withdrawn for safety, and cited fatal damage to the kidneys and liver. US regulations list it, like [[drug-rapacuronium|rapacuronium]], among the drugs withdrawn for safety or effectiveness.\n\nIn small amounts it relieves pain. Ambulance crews in Australia have given it for more than 40 years. It was compared with [[drug-nitrous|nitrous oxide]] for pain in childbirth.",
+  body: `
+    Abbott Laboratories sold it as Penthrane, a general anesthetic, from the early 1960s.
+    The body breaks it down to fluoride, which damaged kidneys, and the damage grew with the dose.
+    In 2005 the FDA ruled that it had been withdrawn for safety, and cited fatal damage to the kidneys and liver.
+    US regulations list it, like [[drug-rapacuronium|rapacuronium]], among the drugs withdrawn for safety or effectiveness.
+
+    In small amounts it relieves pain.
+    Ambulance crews in Australia have given it for more than 40 years.
+    It was compared with [[drug-nitrous|nitrous oxide]] for pain in childbirth.
+  `,
   works: "How it relieves pain is not fully understood.",
-  dose: "For injury pain from the age of six, one 3 mL bottle breathed through the inhaler, and a second if needed. The most is 6 mL in a day and 15 mL in a week.",
-  spec: { route: "Inhaled", aka: "Penthrane, Penthrox", left: "Kidney and liver damage, United States", family: "Halogenated ether", firstPatient: "Earliest found: neurosurgical patients, reported in May 1960", approvals: "United States, 1962", maker: "Abbott Laboratories (Penthrane)", who: "Not on the 2025 list", mac: "0.2%", bloodGas: "13", formula: "C3H4Cl2F2O" },
-  sources: ["fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "poznakMeth", "whoEml", "macTable", "pc4116"]
+  dose: `
+    For injury pain from the age of six, one 3 mL bottle breathed through the inhaler, and a second if needed.
+    The most is 6 mL in a day and 15 mL in a week.
+  `,
+  spec: {
+    route: "Inhaled",
+    aka: "Penthrane, Penthrox",
+    left: "Kidney and liver damage, United States",
+    family: "Halogenated ether",
+    firstPatient: "Earliest found: neurosurgical patients, reported in May 1960",
+    approvals: "United States, 1962",
+    maker: "Abbott Laboratories (Penthrane)",
+    who: "Not on the 2025 list",
+    mac: "0.2%",
+    bloodGas: "13",
+    formula: "C3H4Cl2F2O"
+  },
+  sources: [
+    "fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "poznakMeth", "whoEml", "macTable", "pc4116"
+  ]
 },
 {
-  id: "fentanyl", name: "Fentanyl", cls: "opi", year: 1960, yearIs: "first made", who: "Paul Janssen", status: "use",
+  id: "fentanyl", name: "Fentanyl", cls: "opi", year: 1960, yearIs: "first made", who: "Paul Janssen",
+  status: "use",
   one: "Fentanyl is an opioid about a hundred times as strong as morphine by weight.",
-  body: "[[person-janssen|Paul Janssen]] made it in 1960. The search that led to fentanyl had begun with [[drug-meperidine|meperidine]]. He expected a stronger and more selective drug to be safer than [[drug-morphine|morphine]]. Robert Dripps, who headed anesthesiology at the University of Pennsylvania, opposed its approval, because it was strong and could be abused. The FDA approved it in 1968 as one of two drugs in a mixture called Innovar. Janssen Pharmaceutica later made [[drug-sufentanil|sufentanil]] in 1974 and [[drug-alfentanil|alfentanil]] in 1976.\n\nOne small dose by vein usually relieves pain for 30 to 60 minutes. It slows breathing. [[drug-naloxone|Naloxone]] reverses it. Illicit fentanyl began to appear on American streets in 2013.",
+  body: `
+    [[person-janssen|Paul Janssen]] made it in 1960.
+    The search that led to fentanyl had begun with [[drug-meperidine|meperidine]].
+    He expected a stronger and more selective drug to be safer than [[drug-morphine|morphine]].
+    Robert Dripps, who headed anesthesiology at the University of Pennsylvania, opposed its approval, because it was strong and could be abused.
+    The FDA approved it in 1968 as one of two drugs in a mixture called Innovar.
+    Janssen Pharmaceutica later made [[drug-sufentanil|sufentanil]] in 1974 and [[drug-alfentanil|alfentanil]] in 1976.
+
+    One small dose by vein usually relieves pain for 30 to 60 minutes.
+    It slows breathing.
+    [[drug-naloxone|Naloxone]] reverses it.
+    Illicit fentanyl began to appear on American streets in 2013.
+  `,
   works: "Fentanyl acts on opioid receptors to relieve pain and sedate.",
-  dose: "Before surgery in adults, 50 to 100 mcg into a muscle, 30 to 60 minutes ahead. During minor but painful surgery, 2 mcg/kg in all.",
-  spec: { family: "Opioid, a 4-anilidopiperidine", approvals: "United States, 1968, as Innovar", aka: "Sublimaze", made: "Paul Janssen, 1960", maker: "Hospira, as distributor of a generic injection", who: "Listed in 2025", route: "Intravenous or intramuscular", formula: "C22H28N2O", form: "Given as the citrate salt. The base is drawn." },
+  dose: `
+    Before surgery in adults, 50 to 100 mcg into a muscle, 30 to 60 minutes ahead.
+    During minor but painful surgery, 2 mcg/kg in all.
+  `,
+  spec: {
+    family: "Opioid, a 4-anilidopiperidine",
+    approvals: "United States, 1968, as Innovar",
+    aka: "Sublimaze",
+    made: "Paul Janssen, 1960",
+    maker: "Hospira, as distributor of a generic injection",
+    who: "Listed in 2025",
+    route: "Intravenous or intramuscular",
+    formula: "C22H28N2O",
+    form: "Given as the citrate salt. The base is drawn."
+  },
   sources: ["labFen", "comer", "fentSeries", "hektJanssen", "asa", "labSubli", "whoEml", "pc3345"]
 },
 {
-  id: "ketamine", name: "Ketamine", cls: "ind", year: 1964, yearIs: "first patient", who: "Calvin Stevens, Edward Domino, Guenter Corssen", status: "use",
+  id: "ketamine", name: "Ketamine", cls: "ind", year: 1964, yearIs: "first patient",
+  who: "Calvin Stevens, Edward Domino, Guenter Corssen", status: "use",
   one: "Ketamine puts patients to sleep, relieves pain and raises the blood pressure.",
-  body: "It replaced a related drug, phencyclidine, which could leave patients delirious for a long time. The chemist Calvin Stevens made ketamine for Parke-Davis in 1962. The first person received it on August 3, 1964. Edward Domino’s wife suggested the word dissociative for the state it causes. The United States approved it in 1970.\n\nIt became a common anesthetic on battlefields. [[drug-propofol|Propofol]] lowers the blood pressure, [[drug-etomidate|etomidate]] hardly changes it, and ketamine raises it. Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].",
+  body: `
+    It replaced a related drug, phencyclidine, which could leave patients delirious for a long time.
+    The chemist Calvin Stevens made ketamine for Parke-Davis in 1962.
+    The first person received it on August 3, 1964.
+    Edward Domino’s wife suggested the word dissociative for the state it causes.
+    The United States approved it in 1970.
+
+    It became a common anesthetic on battlefields.
+    [[drug-propofol|Propofol]] lowers the blood pressure, [[drug-etomidate|etomidate]] hardly changes it, and ketamine raises it.
+    Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].
+  `,
   works: "Ketamine blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: "To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute. Into a muscle, 6.5 to 13 mg/kg.",
-  spec: { approvals: "United States, 1970", maker: "Parke-Davis", route: "Intravenous or intramuscular", aka: "Ketalar", family: "Arylcycloalkylamine", made: "Calvin Stevens, 1962", firstPatient: "August 3, 1964, University of Michigan", who: "Listed in 2025", formula: "C13H16ClNO", form: "Given as the hydrochloride salt. The base is drawn. It is a mixture of two mirror image forms, so the drawing shows no wedges." },
+  spec: {
+    approvals: "United States, 1970",
+    maker: "Parke-Davis",
+    route: "Intravenous or intramuscular",
+    aka: "Ketalar",
+    family: "Arylcycloalkylamine",
+    made: "Calvin Stevens, 1962",
+    firstPatient: "August 3, 1964, University of Michigan",
+    who: "Listed in 2025",
+    formula: "C13H16ClNO",
+    form: `
+      Given as the hydrochloride salt.
+      The base is drawn.
+      It is a mixture of two mirror image forms, so the drawing shows no wedges.
+    `
+  },
   sources: ["labKet", "ket", "labPro", "labEto", "deepAna", "chau", "whoEml", "pc3821"]
 },
 {
-  id: "enflurane", name: "Enflurane", cls: "vol", year: 1972, yearIs: "available in the US", who: "Ross Terrell", status: "unknown",
+  id: "enflurane", name: "Enflurane", cls: "vol", year: 1972, yearIs: "available in the US",
+  who: "Ross Terrell", status: "unknown",
   one: "Enflurane was the most widely used inhaled anesthetic for much of the 1970s and 1980s.",
-  body: "Ross Terrell made it in 1963, and it became available in the [[country-united-states|United States]] in 1972. It has the same atoms as [[drug-isoflurane|isoflurane]] in a different arrangement. It belongs to the same chemical group as [[drug-halothane|halothane]].\n\nAt high concentrations it changes the electrical activity of the brain in a way that resembles epilepsy. A 1984 paper reported grand mal seizures during ear surgery. The Canadian product monograph said not to use it in people with convulsive disorders. Doctors now rarely use it because of that reputation. After it came out, the maker of [[drug-fluroxene|fluroxene]] stopped production.",
+  body: `
+    Ross Terrell made it in 1963, and it became available in the [[country-united-states|United States]] in 1972.
+    It has the same atoms as [[drug-isoflurane|isoflurane]] in a different arrangement.
+    It belongs to the same chemical group as [[drug-halothane|halothane]].
+
+    At high concentrations it changes the electrical activity of the brain in a way that resembles epilepsy.
+    A 1984 paper reported grand mal seizures during ear surgery.
+    The Canadian product monograph said not to use it in people with convulsive disorders.
+    Doctors now rarely use it because of that reputation.
+    After it came out, the maker of [[drug-fluroxene|fluroxene]] stopped production.
+  `,
   dose: "To start anesthesia, 2.0% to 4.5% in the inhaled gas. To maintain it, 0.5% to 3.0%.",
-  spec: { family: "Halogenated ether", made: "Ross Terrell, 1963", route: "Inhaled", left: "Seizure activity on the brain trace", approvals: "United States, available by 1972. Approval date not found", maker: "AbbVie (Canada, 2012)", who: "Not on the 2025 list", mac: "1.68%", bloodGas: "1.91", gwp: "654", formula: "C3H2ClF5O", form: "The molecule has two mirror image forms, and the drawing does not say which one is shown." },
-  sources: ["spEnfl", "chirality", "enfl", "dewolf", "labEnf", "fiserova", "whoEml", "macTable", "gwpUba", "pc3226", "mitra"]
+  spec: {
+    family: "Halogenated ether",
+    made: "Ross Terrell, 1963",
+    route: "Inhaled",
+    left: "Seizure activity on the brain trace",
+    approvals: "United States, available by 1972. Approval date not found",
+    maker: "AbbVie (Canada, 2012)",
+    who: "Not on the 2025 list",
+    mac: "1.68%",
+    bloodGas: "1.91",
+    gwp: "654",
+    formula: "C3H2ClF5O",
+    form: "The molecule has two mirror image forms, and the drawing does not say which one is shown."
+  },
+  sources: [
+    "spEnfl", "chirality", "enfl", "dewolf", "labEnf", "fiserova", "whoEml", "macTable", "gwpUba", "pc3226",
+    "mitra"
+  ]
 },
 {
-  id: "pancuronium", name: "Pancuronium", cls: "rel", year: 1967, yearIs: "first clinical report", who: "W. L. Baird and A. M. Reid", status: "unknown",
+  id: "pancuronium", name: "Pancuronium", cls: "rel", year: 1967, yearIs: "first clinical report",
+  who: "W. L. Baird and A. M. Reid", status: "unknown",
   one: "Pancuronium is a synthetic steroid that relaxes skeletal muscle.",
-  body: "Baird and Reid published their pilot study in humans in October 1967. Its effect lasted about as long as that of [[drug-curare|tubocurarine]]. Pancuronium raised the pulse and blood pressure. The liver broke down part of the drug.\n\nA single group of atoms distinguishes it from [[drug-vecuronium|vecuronium]]. Vecuronium lacks a methyl group and wears off sooner. It entered practice in the 1980s.",
+  body: `
+    Baird and Reid published their pilot study in humans in October 1967.
+    Its effect lasted about as long as that of [[drug-curare|tubocurarine]].
+    Pancuronium raised the pulse and blood pressure.
+    The liver broke down part of the drug.
+
+    A single group of atoms distinguishes it from [[drug-vecuronium|vecuronium]].
+    Vecuronium lacks a methyl group and wears off sooner.
+    It entered practice in the 1980s.
+  `,
   works: "Pancuronium blocks the receptors through which nerves tell muscles to contract.",
-  dose: "At the start of an operation in adults, 0.04 to 0.1 mg/kg by vein. For placing a breathing tube, 0.06 to 0.1 mg/kg.",
-  spec: { family: "Aminosteroid", approvals: "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003", aka: "Pavulon", firstPatient: "Baird and Reid, pilot study, 1967", maker: "Hospira, as distributor (2019 label)", who: "Not on the 2025 list", route: "Intravenous", formula: "C35H60N2O4+2", form: "Given as the bromide salt. The positive ion is drawn." },
+  dose: `
+    At the start of an operation in adults, 0.04 to 0.1 mg/kg by vein.
+    For placing a breathing tube, 0.06 to 0.1 mg/kg.
+  `,
+  spec: {
+    family: "Aminosteroid",
+    approvals: "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003",
+    aka: "Pavulon",
+    firstPatient: "Baird and Reid, pilot study, 1967",
+    maker: "Hospira, as distributor (2019 label)",
+    who: "Not on the 2025 list",
+    route: "Intravenous",
+    formula: "C35H60N2O4+2",
+    form: "Given as the bromide salt. The positive ion is drawn."
+  },
   sources: ["miller", "bairdPilot", "labPan", "pavulonIE", "whoEml", "pc441289"]
 },
 {
-  id: "naloxone", name: "Naloxone", cls: "oan", year: 1971, yearIs: "approved in the US", who: "Jack Fishman, Mozes Lewenstein", status: "use",
+  id: "naloxone", name: "Naloxone", cls: "oan", year: 1971, yearIs: "approved in the US",
+  who: "Jack Fishman, Mozes Lewenstein", status: "use",
   one: "Naloxone reverses opioids and was approved for overdose in 1971.",
-  body: "Jack Fishman and Mozes Lewenstein made it and patented it in 1961. Harold Blumberg of Endo Laboratories had supplied the idea. Earlier drugs that reversed opioids could slow the breathing themselves. Naloxone was the first that did not. Until 1996 it was given almost only in hospitals. That year a group in Chicago began to hand it out.\n\nThe label for [[drug-fentanyl|fentanyl]] names it as an antidote to an overdose. The label for [[drug-morphine|morphine]] says to keep it within reach. Canada dropped the need for a prescription in March 2016.",
+  body: `
+    Jack Fishman and Mozes Lewenstein made it and patented it in 1961.
+    Harold Blumberg of Endo Laboratories had supplied the idea.
+    Earlier drugs that reversed opioids could slow the breathing themselves.
+    Naloxone was the first that did not.
+    Until 1996 it was given almost only in hospitals.
+    That year a group in Chicago began to hand it out.
+
+    The label for [[drug-fentanyl|fentanyl]] names it as an antidote to an overdose.
+    The label for [[drug-morphine|morphine]] says to keep it within reach.
+    Canada dropped the need for a prescription in March 2016.
+  `,
   works: "Naloxone competes with opioids for their receptors in the brain and spinal cord.",
-  dose: "For an opioid overdose in an adult, 0.4 to 2 mg by vein to start, repeated every 2 to 3 minutes if needed. For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.",
-  spec: { family: "Opioid antagonist", approvals: "United States, 1971", aka: "Narcan", made: "Jack Fishman and Mozes Lewenstein, patented in 1961", who: "Listed in 2025", route: "Intravenous, intramuscular or subcutaneous", formula: "C19H21NO4", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["naltHist", "britchNal", "asa", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml", "pc5284596"]
+  dose: `
+    For an opioid overdose in an adult, 0.4 to 2 mg by vein to start, repeated every 2 to 3 minutes if needed.
+    For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.
+  `,
+  spec: {
+    family: "Opioid antagonist",
+    approvals: "United States, 1971",
+    aka: "Narcan",
+    made: "Jack Fishman and Mozes Lewenstein, patented in 1961",
+    who: "Listed in 2025",
+    route: "Intravenous, intramuscular or subcutaneous",
+    formula: "C19H21NO4",
+    form: "Given as the hydrochloride salt. The base is drawn."
+  },
+  sources: [
+    "naltHist", "britchNal", "asa", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml",
+    "pc5284596"
+  ]
 },
 {
-  id: "althesin", name: "Althesin", cls: "ind", year: 1971, yearIs: "first patients reported", who: "Glaxo", status: "gone",
-  leftYear: "1984",
+  id: "althesin", name: "Althesin", cls: "ind", year: 1971, yearIs: "first patients reported", who: "Glaxo",
+  status: "gone",
+  leftYear: 1984,
   one: "Glaxo withdrew Althesin worldwide in 1984 after reports of allergic reactions.",
-  body: "Althesin was a mixture of two steroids, alphaxalone and alphadolone. It was dissolved in Cremophor EL, a castor oil product. It went on sale in Britain in 1972. British regulators received 491 reports of suspected reactions. Reactions were more common and more severe when patients had it a second time.\n\nIn January 1984, after Italy suspended it, a British committee looked again and advised no action. Glaxo withdrew it at the end of February. The first version of [[drug-propofol|propofol]] was dissolved in a castor oil product too, and [[person-glen|Iain Glen’s]] team had to replace it. [[drug-propanidid|Propanidid]], another drug to start anesthesia, used the same solvent and had the same trouble.",
+  body: `
+    Althesin was a mixture of two steroids, alphaxalone and alphadolone.
+    It was dissolved in Cremophor EL, a castor oil product.
+    It went on sale in Britain in 1972.
+    British regulators received 491 reports of suspected reactions.
+    Reactions were more common and more severe when patients had it a second time.
+
+    In January 1984, after Italy suspended it, a British committee looked again and advised no action.
+    Glaxo withdrew it at the end of February.
+    The first version of [[drug-propofol|propofol]] was dissolved in a castor oil product too, and [[person-glen|Iain Glen’s]] team had to replace it.
+    [[drug-propanidid|Propanidid]], another drug to start anesthesia, used the same solvent and had the same trouble.
+  `,
   works: "Its steroids act on the GABA receptor, which quiets nerve cells.",
   dose: "In a study of 100 patients published in 1977, 52 microliters/kg worked like 3 mg/kg of [[drug-thiopental|thiopental]].",
-  spec: { family: "Steroid anesthetics", route: "Intravenous", left: "Allergic reactions", aka: "CT1341", firstPatient: "Earliest found: a clinical study reported in January 1971", approvals: "Used from 1972 to 1984, never in the United States", who: "Not on the 2025 list", form: "Althesin was a mixture of two steroids. Both are drawn, alphaxalone first.", formula: "Alphaxalone C21H32O3 and alphadolone acetate C23H34O5", maker: "Glaxo" },
-  sources: ["hansard", "kharasch", "las", "baldo23", "orguc", "cornetAlth", "ct1341", "whoEml", "pc104845", "pc24733"]
+  spec: {
+    family: "Steroid anesthetics",
+    route: "Intravenous",
+    left: "Allergic reactions",
+    aka: "CT1341",
+    firstPatient: "Earliest found: a clinical study reported in January 1971",
+    approvals: "Used from 1972 to 1984, never in the United States",
+    who: "Not on the 2025 list",
+    form: "Althesin was a mixture of two steroids. Both are drawn, alphaxalone first.",
+    formula: "Alphaxalone C21H32O3 and alphadolone acetate C23H34O5",
+    maker: "Glaxo"
+  },
+  sources: [
+    "hansard", "kharasch", "las", "baldo23", "orguc", "cornetAlth", "ct1341", "whoEml", "pc104845", "pc24733"
+  ]
 },
 {
-  id: "etomidate", name: "Etomidate", cls: "ind", year: 1972, yearIs: "introduced", who: "Janssen Pharmaceutica", status: "use",
+  id: "etomidate", name: "Etomidate", cls: "ind", year: 1972, yearIs: "introduced",
+  who: "Janssen Pharmaceutica", status: "use",
   one: "Etomidate puts patients to sleep with little effect on the heart and blood vessels.",
-  body: "[[person-janssen|Paul Janssen’s]] company was looking for drugs against fungus when it found etomidate. It reached patients in 1972. It works within a minute and lasts three to five.\n\nIt also stops the adrenal glands from making steroid hormones, and that lasts much longer than the sleep. In 1983 Ledingham and Watt reported that more intensive care patients died when they were sedated with long infusions of it than with benzodiazepines. Doctors stopped giving it as a long infusion. [[drug-ketamine|Ketamine]] is different again, because it raises the blood pressure. As drugs such as etomidate and propofol arrived, barbiturates such as [[drug-methohexital|methohexital]] were used less in anesthesia.",
-  works: "Etomidate acts on the GABA receptor, which quiets nerve cells. It stops an enzyme in the adrenal glands called 11β-hydroxylase.",
-  dose: "To start anesthesia in patients over the age of ten, 0.3 mg/kg by vein over 30 to 60 seconds. For them the range is 0.2 to 0.6 mg/kg.",
-  spec: { maker: "Janssen", route: "Intravenous", family: "Imidazole derivative", made: "Janssen, 1964", firstPatient: "In use in Europe from 1972", approvals: "United States, September 7, 1982", who: "Not on the 2025 list", aka: "Amidate, Hypnomidate", formula: "C14H16N2O2", form: "A single mirror image form, shown by the wedge." },
+  body: `
+    [[person-janssen|Paul Janssen’s]] company was looking for drugs against fungus when it found etomidate.
+    It reached patients in 1972.
+    It works within a minute and lasts three to five.
+
+    It also stops the adrenal glands from making steroid hormones, and that lasts much longer than the sleep.
+    In 1983 Ledingham and Watt reported that more intensive care patients died when they were sedated with long infusions of it than with benzodiazepines.
+    Doctors stopped giving it as a long infusion.
+    [[drug-ketamine|Ketamine]] is different again, because it raises the blood pressure.
+    As drugs such as etomidate and propofol arrived, barbiturates such as [[drug-methohexital|methohexital]] were used less in anesthesia.
+  `,
+  works: `
+    Etomidate acts on the GABA receptor, which quiets nerve cells.
+    It stops an enzyme in the adrenal glands called 11β-hydroxylase.
+  `,
+  dose: `
+    To start anesthesia in patients over the age of ten, 0.3 mg/kg by vein over 30 to 60 seconds.
+    For them the range is 0.2 to 0.6 mg/kg.
+  `,
+  spec: {
+    maker: "Janssen",
+    route: "Intravenous",
+    family: "Imidazole derivative",
+    made: "Janssen, 1964",
+    firstPatient: "In use in Europe from 1972",
+    approvals: "United States, September 7, 1982",
+    who: "Not on the 2025 list",
+    aka: "Amidate, Hypnomidate",
+    formula: "C14H16N2O2",
+    form: "A single mirror image form, shown by the wedge."
+  },
   sources: ["labEto", "etom", "labKet", "barbHistory", "valkEto", "obAmidate", "whoEml", "pc667484", "mitra"]
 },
 {
-  id: "midazolam", name: "Midazolam", cls: "ben", year: 1973, yearIs: "first made", who: "Armin Walser, Hoffmann-La Roche", status: "use",
+  id: "midazolam", name: "Midazolam", cls: "ben", year: 1973, yearIs: "first made",
+  who: "Armin Walser, Hoffmann-La Roche", status: "use",
   from: "diazepam",
   one: "Midazolam is a sedative that leaves patients with little memory of a procedure.",
-  body: "Armin Walser, a Swiss chemist at Hoffmann-La Roche, wanted an injectable replacement for Valium. He says that his group found it in 1973. It was made to dissolve in water. The FDA approved it in 1985.\n\nDeaths were reported in the first years, and in 1989 a California anesthesiologist urged smaller doses for older patients. [[drug-remimazolam|Remimazolam]] is a newer relative that wears off faster. A nurse looking for it in 2017 took [[drug-vecuronium|vecuronium]] by mistake, and [[case-murphey|Charlene Murphey]] died.\n\nSee also [[hard-executions|drugs and executions]].",
-  works: "Midazolam strengthens GABA, the main signal that quiets nerve cells. For patients on a ventilator there is also [[drug-dexmedetomidine|dexmedetomidine]], which sedates in another way.",
+  body: `
+    Armin Walser, a Swiss chemist at Hoffmann-La Roche, wanted an injectable replacement for Valium.
+    He says that his group found it in 1973.
+    It was made to dissolve in water.
+    The FDA approved it in 1985.
+
+    Deaths were reported in the first years, and in 1989 a California anesthesiologist urged smaller doses for older patients.
+    [[drug-remimazolam|Remimazolam]] is a newer relative that wears off faster.
+    A nurse looking for it in 2017 took [[drug-vecuronium|vecuronium]] by mistake, and [[case-murphey|Charlene Murphey]] died.
+
+    See also [[hard-executions|drugs and executions]].
+  `,
+  works: `
+    Midazolam strengthens GABA, the main signal that quiets nerve cells.
+    For patients on a ventilator there is also [[drug-dexmedetomidine|dexmedetomidine]], which sedates in another way.
+  `,
   dose: "Before surgery in low-risk adults under 60, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
   disagree: "The Anesthesia Patient Safety Foundation gives 1985 for the approval. KJZZ gives 1984.",
-  spec: { family: "Benzodiazepine", aka: "Versed", made: "Armin Walser’s team, Hoffmann-La Roche, 1973", approvals: "United States, December 20, 1985", maker: "Hoffmann-La Roche", who: "Listed in 2025", route: "Intravenous, intramuscular, rectal, nasal or by mouth", formula: "C18H13ClFN3", form: "Dissolved as the hydrochloride salt. The base is drawn." },
-  sources: ["labMid", "kjzz", "apsfMid", "remi", "nprVandy", "gabaRev", "labDex", "walserMid", "obVersed", "whoEml", "pc4192"]
+  spec: {
+    family: "Benzodiazepine",
+    aka: "Versed",
+    made: "Armin Walser’s team, Hoffmann-La Roche, 1973",
+    approvals: "United States, December 20, 1985",
+    maker: "Hoffmann-La Roche",
+    who: "Listed in 2025",
+    route: "Intravenous, intramuscular, rectal, nasal or by mouth",
+    formula: "C18H13ClFN3",
+    form: "Dissolved as the hydrochloride salt. The base is drawn."
+  },
+  sources: [
+    "labMid", "kjzz", "apsfMid", "remi", "nprVandy", "gabaRev", "labDex", "walserMid", "obVersed", "whoEml",
+    "pc4192"
+  ]
 },
 {
-  id: "dantrolene", name: "Dantrolene", cls: "oth", year: 1979, yearIs: "approved for malignant hyperthermia", who: "Keith Ellis, Gaisford Harrison", status: "use",
+  id: "dantrolene", name: "Dantrolene", cls: "oth", year: 1979, yearIs: "approved for malignant hyperthermia",
+  who: "Keith Ellis, Gaisford Harrison", status: "use",
   one: "Dantrolene treats [[slang|malignant hyperthermia]].",
-  body: "H. R. Snyder and three colleagues made it in 1967, as a new kind of muscle relaxant. Keith Ellis worked out how it acts. He read about pigs with stiff muscles and sent the drug to [[person-harrison|Gaisford Harrison]] in Cape Town to try. Harrison showed that it treated the condition in pigs.\n\nThe FDA approved it for people with the condition in 1979. Deaths fell from 70% or 80% of cases in the 1970s to below 10%. The condition was first described in [[case-melbourne|a student in Melbourne]].",
+  body: `
+    H. R. Snyder and three colleagues made it in 1967, as a new kind of muscle relaxant.
+    Keith Ellis worked out how it acts.
+    He read about pigs with stiff muscles and sent the drug to [[person-harrison|Gaisford Harrison]] in Cape Town to try.
+    Harrison showed that it treated the condition in pigs.
+
+    The FDA approved it for people with the condition in 1979.
+    Deaths fell from 70% or 80% of cases in the 1970s to below 10%.
+    The condition was first described in [[case-melbourne|a student in Melbourne]].
+  `,
   works: "Dantrolene cuts the release of calcium inside muscle cells, so the muscle stops contracting and making heat.",
   dose: "At least 1 mg/kg by vein at once, repeated as needed up to 10 mg/kg in all.",
-  spec: { maker: "Norwich Eaton", aka: "Ryanodex", family: "Hydantoin derivative", made: "Snyder and colleagues, 1967", approvals: "United States, 1974, and for malignant hyperthermia in 1979", who: "Not on the 2025 list", route: "Intravenous (Ryanodex)", formula: "C14H10N4O5", form: "Given as the sodium salt. The drawing shows dantrolene without sodium." },
-  sources: ["dan", "labDan", "snyder67", "pollockEllis", "uctHarrison", "fdaBull79", "mhausDen", "lDen", "mhReview", "mhausReport", "whoEml", "pc6914273"],
+  spec: {
+    maker: "Norwich Eaton",
+    aka: "Ryanodex",
+    family: "Hydantoin derivative",
+    made: "Snyder and colleagues, 1967",
+    approvals: "United States, 1974, and for malignant hyperthermia in 1979",
+    who: "Not on the 2025 list",
+    route: "Intravenous (Ryanodex)",
+    formula: "C14H10N4O5",
+    form: "Given as the sodium salt. The drawing shows dantrolene without sodium."
+  },
+  sources: [
+    "dan", "labDan", "snyder67", "pollockEllis", "uctHarrison", "fdaBull79", "mhausDen", "lDen", "mhReview",
+    "mhausReport", "whoEml", "pc6914273"
+  ],
   disagree: "A 2015 review puts deaths from malignant hyperthermia lower, at under 5% in 2006."
 },
 {
-  id: "vecuronium", name: "Vecuronium", cls: "rel", year: 1980, yearIs: "first patients reported", who: "D. S. Savage, Organon", status: "use",
+  id: "vecuronium", name: "Vecuronium", cls: "rel", year: 1980, yearIs: "first patients reported",
+  who: "D. S. Savage, Organon", status: "use",
   from: "pancuronium",
   one: "Vecuronium is pancuronium with one methyl group removed.",
-  body: "[[drug-pancuronium|Pancuronium]] also blocked signals of the vagus nerve, and it raised the pulse. D. S. Savage and two colleagues found vecuronium among its relatives. In cats it left the vagus nerve alone until the dose was about sixty times what relaxes the muscles. J. F. Crul and L. D. J. Booij reported its first use in patients in 1980. Eighteen people received it under the name Org NC 45. At the doses tested, no fast pulse and no change in blood pressure was seen. Repeated doses did not build up.\n\n[[drug-sugammadex|Sugammadex]] can reverse it.",
+  body: `
+    [[drug-pancuronium|Pancuronium]] also blocked signals of the vagus nerve, and it raised the pulse.
+    D. S. Savage and two colleagues found vecuronium among its relatives.
+    In cats it left the vagus nerve alone until the dose was about sixty times what relaxes the muscles.
+    J. F. Crul and L. D. J. Booij reported its first use in patients in 1980.
+    Eighteen people received it under the name Org NC 45.
+    At the doses tested, no fast pulse and no change in blood pressure was seen.
+    Repeated doses did not build up.
+
+    [[drug-sugammadex|Sugammadex]] can reverse it.
+  `,
   works: "Vecuronium takes the place of acetylcholine at the receptors where nerve meets muscle, and the muscle does not contract.",
-  dose: "To start, 0.08 to 0.1 mg/kg by vein, which allows a breathing tube after 2.5 to 3 minutes. Under [[tech-balanced|balanced anesthesia]], that lasts about 25 to 30 minutes.",
-  spec: { family: "Aminosteroid", firstPatient: "Reported in 1980 by Crul and Booij", aka: "Org NC 45", made: "D. S. Savage, T. Sleigh and I. Carlyle", approvals: "United States, April 30, 1984", maker: "Organon (Norcuron)", who: "Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative", route: "Intravenous", formula: "C34H57N2O4+", form: "Given as the bromide salt. The positive ion is drawn." },
+  dose: `
+    To start, 0.08 to 0.1 mg/kg by vein, which allows a breathing tube after 2.5 to 3 minutes.
+    Under [[tech-balanced|balanced anesthesia]], that lasts about 25 to 30 minutes.
+  `,
+  spec: {
+    family: "Aminosteroid",
+    firstPatient: "Reported in 1980 by Crul and Booij",
+    aka: "Org NC 45",
+    made: "D. S. Savage, T. Sleigh and I. Carlyle",
+    approvals: "United States, April 30, 1984",
+    maker: "Organon (Norcuron)",
+    who: "Listed in 2025, with [[drug-atracurium|atracurium]] as an alternative",
+    route: "Intravenous",
+    formula: "C34H57N2O4+",
+    form: "Given as the bromide salt. The positive ion is drawn."
+  },
   sources: ["miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765"]
 },
 {
-  id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1971, yearIs: "first clinical report", who: "Ross Terrell", status: "use",
+  id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1971, yearIs: "first clinical report",
+  who: "Ross Terrell", status: "use",
   from: "enflurane",
   one: "Isoflurane was held back for years by a cancer report that turned out to be wrong.",
-  body: "It was first made in 1965, two years after [[drug-enflurane|enflurane]]. It did no harm to organs in tests, and its makers planned to release it in 1975. Shortly before that, Thomas Corbett reported liver tumors in mice that had been given it. More studies showed that the cause was a contaminant in the food of the mice, polybrominated biphenyls. The drug was released in 1981.\n\n[[person-eger|Edmond Eger]] worked on early studies of it in people. Its smell limits how fast a patient can be put to sleep with it, unlike [[drug-sevoflurane|sevoflurane]].",
-  works: "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-halothane|halothane]]. [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.",
-  dose: "To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes. To keep the patient asleep, 1% to 2.5% with nitrous oxide.",
-  disagree: "A thesis from the University of Cape Town dates the release to 1981. The current label gives 1979 for the first American approval.",
-  spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "1965", firstPatient: "Earliest found: a report published in May 1971", approvals: "United States, 1979", maker: "Made for Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539", formula: "C3H2ClF5O", form: "The molecule has two mirror image forms, and the drawing does not say which one is shown." },
-  sources: ["isoBall", "lEger", "labIso", "labSev", "chau", "spEnfl", "dobkinFor", "whoEml", "macTable", "gwpUba", "pc3763", "mitra"]
+  body: `
+    It was first made in 1965, two years after [[drug-enflurane|enflurane]].
+    It did no harm to organs in tests, and its makers planned to release it in 1975.
+    Shortly before that, Thomas Corbett reported liver tumors in mice that had been given it.
+    More studies showed that the cause was a contaminant in the food of the mice, polybrominated biphenyls.
+    The drug was released in 1981.
+
+    [[person-eger|Edmond Eger]] worked on early studies of it in people.
+    Its smell limits how fast a patient can be put to sleep with it, unlike [[drug-sevoflurane|sevoflurane]].
+  `,
+  works: `
+    Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells.
+    It appears to share a site of action with [[drug-halothane|halothane]].
+    [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.
+  `,
+  dose: `
+    To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes.
+    To keep the patient asleep, 1% to 2.5% with nitrous oxide.
+  `,
+  disagree: `
+    A thesis from the University of Cape Town dates the release to 1981.
+    The current label gives 1979 for the first American approval.
+  `,
+  spec: {
+    bloodGas: "1.43",
+    route: "Inhaled",
+    aka: "Forane",
+    family: "Halogenated ether",
+    made: "1965",
+    firstPatient: "Earliest found: a report published in May 1971",
+    approvals: "United States, 1979",
+    maker: "Made for Baxter",
+    who: "Listed in 2025",
+    mac: "1.15%",
+    gwp: "539",
+    formula: "C3H2ClF5O",
+    form: "The molecule has two mirror image forms, and the drawing does not say which one is shown."
+  },
+  sources: [
+    "isoBall", "lEger", "labIso", "labSev", "chau", "spEnfl", "dobkinFor", "whoEml", "macTable", "gwpUba",
+    "pc3763", "mitra"
+  ]
 },
 {
-  id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported", who: "J. B. Stenlake", status: "use",
+  id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported",
+  who: "J. B. Stenlake", status: "use",
   one: "Atracurium is a muscle relaxant that breaks down by itself in the body.",
-  body: "J. B. Stenlake and four colleagues designed it around a reaction that breaks the molecule down. The reaction, called Hofmann elimination, needs no enzyme and runs at the body’s normal acidity. So the block lasts about as long in patients whose kidneys or liver work badly.\n\nR. Hughes and D. J. Chapple tested it in cats, dogs and monkeys. A report on anesthetized people came out in 1981. The block wore off quickly by itself, and [[drug-neostigmine|neostigmine]] could reverse it. [[drug-sugammadex|Sugammadex]] does not work on it, because that drug binds only steroid relaxants.",
+  body: `
+    J. B. Stenlake and four colleagues designed it around a reaction that breaks the molecule down.
+    The reaction, called Hofmann elimination, needs no enzyme and runs at the body’s normal acidity.
+    So the block lasts about as long in patients whose kidneys or liver work badly.
+
+    R. Hughes and D. J. Chapple tested it in cats, dogs and monkeys.
+    A report on anesthetized people came out in 1981.
+    The block wore off quickly by itself, and [[drug-neostigmine|neostigmine]] could reverse it.
+    [[drug-sugammadex|Sugammadex]] does not work on it, because that drug binds only steroid relaxants.
+  `,
   works: "Atracurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
-  dose: "To start, 0.4 to 0.5 mg/kg by vein for most adults, which allows a breathing tube after 2 to 2.5 minutes. Under [[tech-balanced|balanced anesthesia]], that generally lasts 20 to 35 minutes.",
-  spec: { family: "Benzylisoquinoline", made: "J. B. Stenlake and colleagues", aka: "Tracrium", firstPatient: "Earliest found: a report in January 1981", maker: "Gland Pharma, for Hospira (2021 label)", who: "Listed in 2025", route: "Intravenous", formula: "C53H72N2O12+2", form: "Given as the besylate salt. The positive ion is drawn. The molecule’s symmetry limits it to ten possible isomers." },
-  sources: ["fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "payneAtr", "neoSug", "miller", "obTracrium", "whoEml", "pc47319"]
+  dose: `
+    To start, 0.4 to 0.5 mg/kg by vein for most adults, which allows a breathing tube after 2 to 2.5 minutes.
+    Under [[tech-balanced|balanced anesthesia]], that generally lasts 20 to 35 minutes.
+  `,
+  spec: {
+    family: "Benzylisoquinoline",
+    made: "J. B. Stenlake and colleagues",
+    aka: "Tracrium",
+    firstPatient: "Earliest found: a report in January 1981",
+    maker: "Gland Pharma, for Hospira (2021 label)",
+    who: "Listed in 2025",
+    route: "Intravenous",
+    formula: "C53H72N2O12+2",
+    form: `
+      Given as the besylate salt.
+      The positive ion is drawn.
+      The molecule’s symmetry limits it to ten possible isomers.
+    `
+  },
+  sources: [
+    "fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "payneAtr", "neoSug", "miller", "obTracrium",
+    "whoEml", "pc47319"
+  ]
 },
 {
-  id: "propofol", name: "Propofol", cls: "ind", year: 1977, yearIs: "first patients", who: "Iain Glen", status: "use",
+  id: "propofol", name: "Propofol", cls: "ind", year: 1977, yearIs: "first patients", who: "Iain Glen",
+  status: "use",
   one: "Propofol is a white emulsion that usually puts patients to sleep [[myth-counting-backward|within 40 seconds]].",
-  body: "[[person-glen|Iain Glen]], a vet at the drug company ICI, showed in 1973 that it worked in [[field-animals|animals]]. It barely dissolves in water, so the first version used a castor oil product, as [[drug-althesin|Althesin]] did. Cremophor EL, the solvent in both propofol’s first formulation and [[drug-propanidid|propanidid]], caused allergic reactions in some patients who received propanidid. In 1979, with doubts about that version, a meeting at the company voted by five to four to go on.\n\nThe final version is an emulsion of soybean oil, with [[myth-egg-allergy-propofol|purified fats from egg]]. Britain approved it in 1986 and the United States in 1989. It often lowers the blood pressure. Sedation with it in intensive care has been linked, in adults and children, to [[case-propofol-infusion|propofol infusion syndrome]], a failure of several organs that has caused deaths. Long, high-dose infusions are a major risk. The CDC linked hepatitis C at a clinic in [[case-las-vegas|Las Vegas]] to shared vials of it and reused syringes, and [[case-jackson|Michael Jackson]] died of it in 2009.",
-  works: "Propofol is thought to strengthen the effect of GABA, the main signal that quiets nerve cells. Another sedative, [[drug-dexmedetomidine|dexmedetomidine]], is used for patients on a ventilator, who can be woken from it easily.",
-  dose: "To start anesthesia in a healthy adult under 65, 2 to 2.5 mg/kg by vein. In an older, weakened or seriously ill adult, 1 to 1.5 mg/kg. In a healthy child of 3 to 16, 2.5 to 3.5 mg/kg.\n\nTo keep an adult asleep during general surgery, 100 to 200 mcg/kg per minute with nitrous oxide. In an older, weakened or seriously ill adult, 50 to 100 mcg/kg per minute. In a healthy child between 2 months and 16 years, 125 to 300 mcg/kg per minute.\n\nTo keep most healthy adults under 65 sedated during a procedure, 25 to 75 mcg/kg per minute. Most older, weakened or seriously ill adults need 80% of the usual dose. To keep an adult sedated on a ventilator in intensive care, usually 5 to 50 mcg/kg per minute, and no more than 4 mg/kg per hour unless the benefit outweighs the risk. The label does not recommend it for sedating children, whether for a procedure or in intensive care.",
-  spec: { maker: "ICI", approvals: "Britain, 1986 and United States, 1989", route: "Intravenous", aka: "Diprivan", family: "Phenol derivative", made: "Chosen from ICI’s collection, and first seen to work in mice in May 1973", firstPatient: "Kay and Rolly, Belgium, 1977", who: "Listed in 2025", formula: "C12H18O" },
-  sources: ["labPro", "las", "kharasch", "orguc", "glenEssay", "mmwrVegas", "murrayCourt", "cdcTable", "gabaRev", "labDex", "weerink17", "whoEml", "pc4943"]
+  body: `
+    [[person-glen|Iain Glen]], a vet at the drug company ICI, showed in 1973 that it worked in [[field-animals|animals]].
+    It barely dissolves in water, so the first version used a castor oil product, as [[drug-althesin|Althesin]] did.
+    Cremophor EL, the solvent in both propofol’s first formulation and [[drug-propanidid|propanidid]], caused allergic reactions in some patients who received propanidid.
+    In 1979, with doubts about that version, a meeting at the company voted by five to four to go on.
+
+    The final version is an emulsion of soybean oil, with [[myth-egg-allergy-propofol|purified fats from egg]].
+    Britain approved it in 1986 and the United States in 1989.
+    It often lowers the blood pressure.
+    Sedation with it in intensive care has been linked, in adults and children, to [[case-propofol-infusion|propofol infusion syndrome]], a failure of several organs that has caused deaths.
+    Long, high-dose infusions are a major risk.
+    The CDC linked hepatitis C at a clinic in [[case-las-vegas|Las Vegas]] to shared vials of it and reused syringes, and [[case-jackson|Michael Jackson]] died of it in 2009.
+  `,
+  works: `
+    Propofol is thought to strengthen the effect of GABA, the main signal that quiets nerve cells.
+    Another sedative, [[drug-dexmedetomidine|dexmedetomidine]], is used for patients on a ventilator, who can be woken from it easily.
+  `,
+  dose: `
+    To start anesthesia in a healthy adult under 65, 2 to 2.5 mg/kg by vein.
+    In an older, weakened or seriously ill adult, 1 to 1.5 mg/kg.
+    In a healthy child of 3 to 16, 2.5 to 3.5 mg/kg.
+
+    To keep an adult asleep during general surgery, 100 to 200 mcg/kg per minute with nitrous oxide.
+    In an older, weakened or seriously ill adult, 50 to 100 mcg/kg per minute.
+    In a healthy child between 2 months and 16 years, 125 to 300 mcg/kg per minute.
+
+    To keep most healthy adults under 65 sedated during a procedure, 25 to 75 mcg/kg per minute.
+    Most older, weakened or seriously ill adults need 80% of the usual dose.
+    To keep an adult sedated on a ventilator in intensive care, usually 5 to 50 mcg/kg per minute, and no more than 4 mg/kg per hour unless the benefit outweighs the risk.
+    The label does not recommend it for sedating children, whether for a procedure or in intensive care.
+  `,
+  spec: {
+    maker: "ICI",
+    approvals: "Britain, 1986 and United States, 1989",
+    route: "Intravenous",
+    aka: "Diprivan",
+    family: "Phenol derivative",
+    made: "Chosen from ICI’s collection, and first seen to work in mice in May 1973",
+    firstPatient: "Kay and Rolly, Belgium, 1977",
+    who: "Listed in 2025",
+    formula: "C12H18O"
+  },
+  sources: [
+    "labPro", "las", "kharasch", "orguc", "glenEssay", "mmwrVegas", "murrayCourt", "cdcTable", "gabaRev",
+    "labDex", "weerink17", "whoEml", "pc4943"
+  ]
 },
 {
-  id: "sevoflurane", name: "Sevoflurane", cls: "vol", year: 1981, yearIs: "first volunteers reported", who: "Bernard Regan", status: "use",
+  id: "sevoflurane", name: "Sevoflurane", cls: "vol", year: 1981, yearIs: "first volunteers reported",
+  who: "Bernard Regan", status: "use",
   one: "Sevoflurane is mild enough to the airway for children to breathe it to sleep.",
-  body: "Japan approved it first, on January 23, 1990. The United States followed in June 1995. It has no sharp smell, and [[drug-isoflurane|isoflurane]] has a mild one.\n\nIt leaves the blood quickly, so patients wake soon after it is turned off. In 2023 the WHO added it to the lists of essential medicines for adults and for children. The committee noted that it [[field-climate|warms the climate]] less than [[drug-halothane|halothane]] and isoflurane. [[person-eger|Edmond Eger]] worked on early studies of it in people.\n\nSee also [[myth-children-and-one-anesthetic|children and one anesthetic]].",
+  body: `
+    Japan approved it first, on January 23, 1990.
+    The United States followed in June 1995.
+    It has no sharp smell, and [[drug-isoflurane|isoflurane]] has a mild one.
+
+    It leaves the blood quickly, so patients wake soon after it is turned off.
+    In 2023 the WHO added it to the lists of essential medicines for adults and for children.
+    The committee noted that it [[field-climate|warms the climate]] less than [[drug-halothane|halothane]] and isoflurane.
+    [[person-eger|Edmond Eger]] worked on early studies of it in people.
+
+    See also [[myth-children-and-one-anesthetic|children and one anesthetic]].
+  `,
   works: "Drugs of this kind strengthen GABA, which quiets nerve cells, block NMDA receptors, which excite them, or do both.",
-  dose: "To keep a patient asleep, 0.5% to 3% of the gas breathed. Its [[slang|MAC]] at the age of 40 is 2.1% in oxygen.",
-  spec: { approvals: "Japan, 1990 and United States, 1995", mac: "2.1% at age 40", bloodGas: "0.63 to 0.69", route: "Inhaled", aka: "Ultane", family: "Halogenated ether", made: "Early 1970s", firstPatient: "Earliest found: six volunteers, reported in February 1981", maker: "AbbVie, under license from Maruishi", who: "Listed in 2025", gwp: "195", formula: "C4H3F7O" },
-  sources: ["labSev", "whoSevo", "labIso", "who23", "lEger", "gabaRev", "chau", "sevoRev", "holaday", "whoEml", "gwpUba", "pc5206"]
+  dose: `
+    To keep a patient asleep, 0.5% to 3% of the gas breathed.
+    Its [[slang|MAC]] at the age of 40 is 2.1% in oxygen.
+  `,
+  spec: {
+    approvals: "Japan, 1990 and United States, 1995",
+    mac: "2.1% at age 40",
+    bloodGas: "0.63 to 0.69",
+    route: "Inhaled",
+    aka: "Ultane",
+    family: "Halogenated ether",
+    made: "Early 1970s",
+    firstPatient: "Earliest found: six volunteers, reported in February 1981",
+    maker: "AbbVie, under license from Maruishi",
+    who: "Listed in 2025",
+    gwp: "195",
+    formula: "C4H3F7O"
+  },
+  sources: [
+    "labSev", "whoSevo", "labIso", "who23", "lEger", "gabaRev", "chau", "sevoRev", "holaday", "whoEml",
+    "gwpUba", "pc5206"
+  ]
 },
 {
-  id: "desflurane", name: "Desflurane", cls: "vol", year: 1990, yearIs: "first volunteers reported", who: "Edmond Eger and others", status: "lim",
+  id: "desflurane", name: "Desflurane", cls: "vol", year: 1990, yearIs: "first volunteers reported",
+  who: "Edmond Eger and others", status: "lim",
   from: "isoflurane",
   one: "Desflurane has been restricted in the European Union since January 1, 2026.",
-  body: "The United States approved it in 1992. [[person-eger|Edmond Eger]] worked on early studies of it in people. It [[idea-uptake|dissolves very little in blood]], so patients wake quickly. It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own. The US label rules out [[term-induction|induction]] in children because of the frequency of serious airway problems, while [[drug-sevoflurane|sevoflurane]] is suitable for it.\n\nA kilogram of it warms the planet as much as 2.5 tonnes of carbon dioxide. A European regulation now allows it only when there is a medical reason.\n\nSee also [[myth-redheads|the myth about redheads]].",
+  body: `
+    The United States approved it in 1992.
+    [[person-eger|Edmond Eger]] worked on early studies of it in people.
+    It [[idea-uptake|dissolves very little in blood]], so patients wake quickly.
+    It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own.
+    The US label rules out [[term-induction|induction]] in children because of the frequency of serious airway problems, while [[drug-sevoflurane|sevoflurane]] is suitable for it.
+
+    A kilogram of it warms the planet as much as 2.5 tonnes of carbon dioxide.
+    A European regulation now allows it only when there is a medical reason.
+
+    See also [[myth-redheads|the myth about redheads]].
+  `,
   dose: "To keep an adult asleep, 2.5% to 8.5% of the gas breathed.",
-  spec: { approvals: "United States, 1992", bloodGas: "0.424", route: "Inhaled", aka: "Suprane", family: "Halogenated ether, isoflurane with fluorine in place of chlorine", firstPatient: "Earliest found: volunteers, reported in January 1990", maker: "Made for Baxter", who: "Not on the 2025 list", mac: "5.72%", gwp: "2,590", left: "Limited in the European Union because it warms the climate", formula: "C3H2F6O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
-  sources: ["desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113", "targHalo"]
+  spec: {
+    approvals: "United States, 1992",
+    bloodGas: "0.424",
+    route: "Inhaled",
+    aka: "Suprane",
+    family: "Halogenated ether, isoflurane with fluorine in place of chlorine",
+    firstPatient: "Earliest found: volunteers, reported in January 1990",
+    maker: "Made for Baxter",
+    who: "Not on the 2025 list",
+    mac: "5.72%",
+    gwp: "2,590",
+    left: "Limited in the European Union because it warms the climate",
+    formula: "C3H2F6O",
+    form: "A mixture of two mirror image forms, so the drawing shows no wedges."
+  },
+  sources: [
+    "desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113", "targHalo"
+  ]
 },
 {
-  id: "rocuronium", name: "Rocuronium", cls: "rel", year: 1990, yearIs: "first patients reported", who: "Organon", status: "use",
+  id: "rocuronium", name: "Rocuronium", cls: "rel", year: 1990, yearIs: "first patients reported",
+  who: "Organon", status: "use",
   from: "vecuronium",
   one: "Rocuronium is a muscle relaxant that the FDA approved on March 17, 1994.",
-  body: "Organon got the approval, under the name Zemuron. In 1988 W. C. Bowman’s group in Glasgow reported on weaker versions of [[drug-pancuronium|pancuronium]] and [[drug-vecuronium|vecuronium]] in cats. The weaker ones started to work faster. In a study of 99 patients and five relaxants, only [[drug-sux|succinylcholine]] was faster than rocuronium.\n\nA Cochrane review pooled 50 trials with 4,151 people. Succinylcholine gave better conditions for placing a breathing tube. The difference disappeared at a higher dose of rocuronium. Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.",
+  body: `
+    Organon got the approval, under the name Zemuron.
+    In 1988 W. C. Bowman’s group in Glasgow reported on weaker versions of [[drug-pancuronium|pancuronium]] and [[drug-vecuronium|vecuronium]] in cats.
+    The weaker ones started to work faster.
+    In a study of 99 patients and five relaxants, only [[drug-sux|succinylcholine]] was faster than rocuronium.
+
+    A Cochrane review pooled 50 trials with 4,151 people.
+    Succinylcholine gave better conditions for placing a breathing tube.
+    The difference disappeared at a higher dose of rocuronium.
+    Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.
+  `,
   works: "Rocuronium blocks the receptors that acetylcholine would use to make a muscle contract.",
-  dose: "To place a breathing tube, 0.6 mg/kg by vein. Under an opioid and nitrous oxide, that gives about 31 minutes of relaxation, with a range from 15 to 85. For a rapid sequence induction, 0.6 to 1.2 mg/kg.",
-  spec: { family: "Aminosteroid, a relative of vecuronium", approvals: "United States, March 17, 1994", maker: "Organon", route: "Intravenous", aka: "Zemuron", firstPatient: "Earliest found: Wierda and colleagues, April 1990", who: "Not on the 2025 list", formula: "C32H53N2O4+", form: "Given as the bromide salt. The positive ion is drawn." },
-  sources: ["dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml", "pc441290", "tianRoc"]
+  dose: `
+    To place a breathing tube, 0.6 mg/kg by vein.
+    Under an opioid and nitrous oxide, that gives about 31 minutes of relaxation, with a range from 15 to 85.
+    For a rapid sequence induction, 0.6 to 1.2 mg/kg.
+  `,
+  spec: {
+    family: "Aminosteroid, a relative of vecuronium",
+    approvals: "United States, March 17, 1994",
+    maker: "Organon",
+    route: "Intravenous",
+    aka: "Zemuron",
+    firstPatient: "Earliest found: Wierda and colleagues, April 1990",
+    who: "Not on the 2025 list",
+    formula: "C32H53N2O4+",
+    form: "Given as the bromide salt. The positive ion is drawn."
+  },
+  sources: [
+    "dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml", "pc441290",
+    "tianRoc"
+  ]
 },
 {
-  id: "remifentanil", name: "Remifentanil", cls: "opi", year: 1993, yearIs: "first patients reported", who: "Glaxo Wellcome", status: "use",
+  id: "remifentanil", name: "Remifentanil", cls: "opi", year: 1993, yearIs: "first patients reported",
+  who: "Glaxo Wellcome", status: "use",
   from: "fentanyl",
   one: "Remifentanil is an opioid whose pain relief fades within 5 to 10 minutes of stopping it.",
-  body: "A team at Glaxo Wellcome discovered it, and the FDA approved it in 1996. Enzymes in the blood and tissues break it down. Other opioids depend on an organ to remove them. After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.\n\nThe pain relief [[idea-half-time|ends as fast]] as the drug does, so the label calls for another painkiller before it is stopped. Postoperative nausea and vomiting were more common with remifentanil than with [[drug-fentanyl|fentanyl]] in a gynecologic study, but the reverse was true in children having eye surgery. The same team went on to start the work that led to [[drug-remimazolam|remimazolam]]. It belongs to the same chemical family as fentanyl, [[drug-sufentanil|sufentanil]] and [[drug-alfentanil|alfentanil]].",
+  body: `
+    A team at Glaxo Wellcome discovered it, and the FDA approved it in 1996.
+    Enzymes in the blood and tissues break it down.
+    Other opioids depend on an organ to remove them.
+    After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.
+
+    The pain relief [[idea-half-time|ends as fast]] as the drug does, so the label calls for another painkiller before it is stopped.
+    Postoperative nausea and vomiting were more common with remifentanil than with [[drug-fentanyl|fentanyl]] in a gynecologic study, but the reverse was true in children having eye surgery.
+    The same team went on to start the work that led to [[drug-remimazolam|remimazolam]].
+    It belongs to the same chemical family as fentanyl, [[drug-sufentanil|sufentanil]] and [[drug-alfentanil|alfentanil]].
+  `,
   works: "Remifentanil switches on opioid receptors, which dulls pain and slows breathing.",
-  dose: "To start anesthesia in adults, 0.5 to 1 mcg/kg per minute by infusion, with another anesthetic. The rate is lowered once the breathing tube is in.",
-  spec: { family: "Opioid, a 4-anilidopiperidine", approvals: "United States, 1996", aka: "Ultiva", firstPatient: "Earliest found: ten volunteers and 24 surgical patients, in two reports of November 1993", maker: "Glaxo Wellcome", who: "Not on the 2025 list", formula: "C20H28N2O5", form: "Given as the hydrochloride salt. The base is drawn." },
+  dose: `
+    To start anesthesia in adults, 0.5 to 1 mcg/kg per minute by infusion, with another anesthetic.
+    The rate is lowered once the breathing tube is in.
+  `,
+  spec: {
+    family: "Opioid, a 4-anilidopiperidine",
+    approvals: "United States, 1996",
+    aka: "Ultiva",
+    firstPatient: "Earliest found: ten volunteers and 24 surgical patients, in two reports of November 1993",
+    maker: "Glaxo Wellcome",
+    who: "Not on the 2025 list",
+    formula: "C20H28N2O5",
+    form: "Given as the hydrochloride salt. The base is drawn."
+  },
   sources: ["dcUlt", "remi", "remif", "fentSeries", "westRemi", "eganRemi", "whoEml", "pc60815"]
 },
 {
-  id: "ropivacaine", name: "Ropivacaine", cls: "loc", year: 1989, yearIs: "first volunteers reported", who: "Bo af Ekenstam", status: "use",
+  id: "ropivacaine", name: "Ropivacaine", cls: "loc", year: 1989, yearIs: "first volunteers reported",
+  who: "Bo af Ekenstam", status: "use",
   from: "bupivacaine",
   one: "Ropivacaine is a local anesthetic that seems to be less toxic to the heart than bupivacaine.",
-  body: "Bo af Ekenstam made it at Bofors in Sweden along with [[drug-bupivacaine|bupivacaine]]. Astra took the other two drugs of the family but did not want this one. A Norwegian firm, Apothekernes Laboratorium, got the rights in the early 1980s. It asked for the name propivacaine, and the WHO chose ropivacaine.\n\nThe discovery that bupivacaine could [[case-albright|poison the heart]] spurred its development. It is one of two mirror-image forms of the molecule, where bupivacaine is a mixture of both. It also weakens the muscles less. The United States approved it in 1996. In 2006 doctors in Dresden reported that a woman of 84 recovered from an accidental overdose of it after they gave her [[drug-lipid-emulsion|lipid emulsion]].",
+  body: `
+    Bo af Ekenstam made it at Bofors in Sweden along with [[drug-bupivacaine|bupivacaine]].
+    Astra took the other two drugs of the family but did not want this one.
+    A Norwegian firm, Apothekernes Laboratorium, got the rights in the early 1980s.
+    It asked for the name propivacaine, and the WHO chose ropivacaine.
+
+    The discovery that bupivacaine could [[case-albright|poison the heart]] spurred its development.
+    It is one of two mirror-image forms of the molecule, where bupivacaine is a mixture of both.
+    It also weakens the muscles less.
+    The United States approved it in 1996.
+    In 2006 doctors in Dresden reported that a woman of 84 recovered from an accidental overdose of it after they gave her [[drug-lipid-emulsion|lipid emulsion]].
+  `,
   works: "Ropivacaine keeps sodium out of nerve cells, so they cannot pass on their signals.",
   dose: "For surgery in adults with an epidural in the lower back, 75 to 150 mg as the 0.5% solution.",
-  spec: { approvals: "United States, 1996", aka: "Naropin", family: "Amide local anesthetic", made: "1957", firstPatient: "Earliest found: 12 volunteers, reported in November 1989", maker: "AstraZeneca (Naropin)", who: "Not on the 2025 list", route: "Epidural, nerve block or infiltration", formula: "C17H26N2O", form: "Given as the hydrochloride salt. The base is drawn. It is a single mirror image form, shown by the wedge." },
-  sources: ["ropi", "flaten", "asa", "csaBupi", "dmNar", "litz06", "ropiSynth", "scottRopi", "whoEml", "pc175805"]
+  spec: {
+    approvals: "United States, 1996",
+    aka: "Naropin",
+    family: "Amide local anesthetic",
+    made: "1957",
+    firstPatient: "Earliest found: 12 volunteers, reported in November 1989",
+    maker: "AstraZeneca (Naropin)",
+    who: "Not on the 2025 list",
+    route: "Epidural, nerve block or infiltration",
+    formula: "C17H26N2O",
+    form: `
+      Given as the hydrochloride salt.
+      The base is drawn.
+      It is a single mirror image form, shown by the wedge.
+    `
+  },
+  sources: [
+    "ropi", "flaten", "asa", "csaBupi", "dmNar", "litz06", "ropiSynth", "scottRopi", "whoEml", "pc175805"
+  ]
 },
 {
-  id: "rapacuronium", name: "Rapacuronium", cls: "rel", year: 1993, yearIs: "first patients reported", who: "Organon", status: "gone",
+  id: "rapacuronium", name: "Rapacuronium", cls: "rel", year: 1993, yearIs: "first patients reported",
+  who: "Organon", status: "gone",
   from: "pancuronium",
   one: "Rapacuronium was [[case-rapacuronium|withdrawn]] in 2001 after patients died of spasm of the airways.",
-  body: "It was sold in the United States as Raplon. It was proposed as a replacement for [[drug-sux|succinylcholine]] when a breathing tube has to go in quickly. Some patients had bronchospasm, in which the muscle around the airways tightens, and some of them died. The company said in a letter dated March 27, 2001, that it was taking back every batch. In 2012 the FDA announced that it was withdrawing the approval.\n\nA group at Columbia University looked for the cause. In 2003 they reported that the drug binds one type of receptor in the airways, M2, more tightly than another, M3. They proposed that this makes the nerves release more acetylcholine, which tightens the airway muscle. US regulations list the drug, like [[drug-methoxyflurane|methoxyflurane]], among those withdrawn for reasons of safety or effectiveness.",
+  body: `
+    It was sold in the United States as Raplon.
+    It was proposed as a replacement for [[drug-sux|succinylcholine]] when a breathing tube has to go in quickly.
+    Some patients had bronchospasm, in which the muscle around the airways tightens, and some of them died.
+    The company said in a letter dated March 27, 2001, that it was taking back every batch.
+    In 2012 the FDA announced that it was withdrawing the approval.
+
+    A group at Columbia University looked for the cause.
+    In 2003 they reported that the drug binds one type of receptor in the airways, M2, more tightly than another, M3.
+    They proposed that this makes the nerves release more acetylcholine, which tightens the airway muscle.
+    US regulations list the drug, like [[drug-methoxyflurane|methoxyflurane]], among those withdrawn for reasons of safety or effectiveness.
+  `,
   works: "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
   dose: "For placing a breathing tube, 1.5 mg/kg in a trial published in 1999.",
-  spec: { family: "Aminosteroid, similar to pancuronium", approvals: "United States, August 1999", maker: "Organon", left: "Bronchospasm", aka: "Raplon", firstPatient: "Earliest found: Wierda and colleagues, September 1993", who: "Not on the 2025 list", formula: "C37H61N2O4+", form: "Given as the bromide salt. The positive ion is drawn.", route: "Injected" },
-  sources: ["frRapa", "rapaMech", "bartkowski", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "delboyRapa", "wierdaRap", "whoEml", "pc5311399"],
+  spec: {
+    family: "Aminosteroid, similar to pancuronium",
+    approvals: "United States, August 1999",
+    maker: "Organon",
+    left: "Bronchospasm",
+    aka: "Raplon",
+    firstPatient: "Earliest found: Wierda and colleagues, September 1993",
+    who: "Not on the 2025 list",
+    formula: "C37H61N2O4+",
+    form: "Given as the bromide salt. The positive ion is drawn.",
+    route: "Injected"
+  },
+  sources: [
+    "frRapa", "rapaMech", "bartkowski", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "delboyRapa",
+    "wierdaRap", "whoEml", "pc5311399"
+  ],
   leftYear: 2001
 },
 {
-  id: "dexmedetomidine", name: "Dexmedetomidine", cls: "oth", year: 1989, yearIs: "first volunteers reported", who: "Abbott", status: "use",
+  id: "dexmedetomidine", name: "Dexmedetomidine", cls: "oth", year: 1989, yearIs: "first volunteers reported",
+  who: "Abbott", status: "use",
   one: "Dexmedetomidine is a sedative from which patients can easily be woken.",
-  body: "It came from Farmos, a company in Finland that later merged with Orion. A study published in 1989 gave it to five healthy men. The FDA approved it in 1999. At first it was only for adults in intensive care, for up to 24 hours.\n\nIt has little effect on breathing, but it can slow the heart and lower the blood pressure. In a British trial, patients on a ventilator who got it needed 80% less [[drug-midazolam|midazolam]] and 50% less [[drug-morphine|morphine]]. Healthy volunteers who got it needed less [[drug-isoflurane|isoflurane]].\n\nSee also [[tech-awake-craniotomy|awake brain surgery]] and [[myth-anesthesia-and-the-old-brain|anesthesia and the old brain]].",
-  works: "Dexmedetomidine causes sedation by acting on alpha-2 receptors in the brain. It puts people to sleep through a part of the brain stem called the locus coeruleus.",
-  dose: "For adults on a ventilator, 1 mcg/kg by vein over 10 minutes, then 0.2 to 0.7 mcg/kg per hour. For adults having a procedure, usually the same start, then 0.6 mcg/kg per hour. Over 65, the start for a procedure is 0.5 mcg/kg over 10 minutes.",
-  spec: { family: "Alpha-2 agonist", approvals: "United States, 1999", aka: "Precedex", made: "Farmos in Finland, from a drug it patented in 1981", firstPatient: "Earliest found: five volunteers, reported in July 1989", maker: "Orion, and Hospira in the United States", who: "Not on the 2025 list", route: "Intravenous", formula: "C13H16N2", form: "Given as the hydrochloride salt. The base is drawn. It is a single mirror image form, shown by the wedge." },
-  sources: ["weerink17", "dexHist", "kallioDex", "fdaDex", "vennDex", "khanDex", "labDex", "naltHist", "whoEml", "pc5311068"]
+  body: `
+    It came from Farmos, a company in Finland that later merged with Orion.
+    A study published in 1989 gave it to five healthy men.
+    The FDA approved it in 1999.
+    At first it was only for adults in intensive care, for up to 24 hours.
+
+    It has little effect on breathing, but it can slow the heart and lower the blood pressure.
+    In a British trial, patients on a ventilator who got it needed 80% less [[drug-midazolam|midazolam]] and 50% less [[drug-morphine|morphine]].
+    Healthy volunteers who got it needed less [[drug-isoflurane|isoflurane]].
+
+    See also [[tech-awake-craniotomy|awake brain surgery]] and [[myth-anesthesia-and-the-old-brain|anesthesia and the old brain]].
+  `,
+  works: `
+    Dexmedetomidine causes sedation by acting on alpha-2 receptors in the brain.
+    It puts people to sleep through a part of the brain stem called the locus coeruleus.
+  `,
+  dose: `
+    For adults on a ventilator, 1 mcg/kg by vein over 10 minutes, then 0.2 to 0.7 mcg/kg per hour.
+    For adults having a procedure, usually the same start, then 0.6 mcg/kg per hour.
+    Over 65, the start for a procedure is 0.5 mcg/kg over 10 minutes.
+  `,
+  spec: {
+    family: "Alpha-2 agonist",
+    approvals: "United States, 1999",
+    aka: "Precedex",
+    made: "Farmos in Finland, from a drug it patented in 1981",
+    firstPatient: "Earliest found: five volunteers, reported in July 1989",
+    maker: "Orion, and Hospira in the United States",
+    who: "Not on the 2025 list",
+    route: "Intravenous",
+    formula: "C13H16N2",
+    form: `
+      Given as the hydrochloride salt.
+      The base is drawn.
+      It is a single mirror image form, shown by the wedge.
+    `
+  },
+  sources: [
+    "weerink17", "dexHist", "kallioDex", "fdaDex", "vennDex", "khanDex", "labDex", "naltHist", "whoEml",
+    "pc5311068"
+  ]
 },
 {
-  id: "sugammadex", name: "Sugammadex", cls: "rev", year: 2005, yearIs: "first volunteers reported", who: "Anton Bom", status: "use",
+  id: "sugammadex", name: "Sugammadex", cls: "rev", year: 2005, yearIs: "first volunteers reported",
+  who: "Anton Bom", status: "use",
   one: "Sugammadex reverses rocuronium by wrapping around the molecule.",
-  body: "Soon after [[drug-rocuronium|rocuronium]] went on sale, questions arose about whether it also acted on smooth muscle. Anton Bom, at Organon in Scotland, thought that ring-shaped sugar molecules called cyclodextrins would bind to it. The first batch of sugammadex was made in March 1999. The European Union approved it in 2008.\n\nThe FDA turned it down that year over allergic reactions, and again in 2013 and 2015 over how the follow-up studies were run. Approval came on December 16, 2015.\n\nSee also [[kit-nerve-stimulator|the nerve stimulator]].",
-  works: "A sugammadex molecule surrounds a molecule of rocuronium or [[drug-vecuronium|vecuronium]], and the relaxant can no longer reach the muscle. It does not work on [[drug-atracurium|atracurium]] and its relatives.",
-  dose: "When the muscles have begun to recover, 2 mg/kg by vein. For a deeper block, 4 mg/kg. To reverse a large dose of rocuronium just after it was given, 16 mg/kg.",
-  spec: { family: "Modified gamma cyclodextrin, a ring of eight sugar units", made: "March 1999, first batch", firstPatient: "Volunteers, published in 2005", approvals: "European Union, 2008 and United States, December 16, 2015", maker: "Organon, later Merck", aka: "Bridion, Org 25969", who: "Not on the 2025 list", route: "Intravenous", formula: "C72H112O48S8", form: "Supplied as a sodium salt. The drawing shows sugammadex without sodium." },
+  body: `
+    Soon after [[drug-rocuronium|rocuronium]] went on sale, questions arose about whether it also acted on smooth muscle.
+    Anton Bom, at Organon in Scotland, thought that ring-shaped sugar molecules called cyclodextrins would bind to it.
+    The first batch of sugammadex was made in March 1999.
+    The European Union approved it in 2008.
+
+    The FDA turned it down that year over allergic reactions, and again in 2013 and 2015 over how the follow-up studies were run.
+    Approval came on December 16, 2015.
+
+    See also [[kit-nerve-stimulator|the nerve stimulator]].
+  `,
+  works: `
+    A sugammadex molecule surrounds a molecule of rocuronium or [[drug-vecuronium|vecuronium]], and the relaxant can no longer reach the muscle.
+    It does not work on [[drug-atracurium|atracurium]] and its relatives.
+  `,
+  dose: `
+    When the muscles have begun to recover, 2 mg/kg by vein.
+    For a deeper block, 4 mg/kg.
+    To reverse a large dose of rocuronium just after it was given, 16 mg/kg.
+  `,
+  spec: {
+    family: "Modified gamma cyclodextrin, a ring of eight sugar units",
+    made: "March 1999, first batch",
+    firstPatient: "Volunteers, published in 2005",
+    approvals: "European Union, 2008 and United States, December 16, 2015",
+    maker: "Organon, later Merck",
+    aka: "Bridion, Org 25969",
+    who: "Not on the 2025 list",
+    route: "Intravenous",
+    formula: "C72H112O48S8",
+    form: "Supplied as a sodium salt. The drawing shows sugammadex without sodium."
+  },
   sources: ["neoSug", "labSug", "apsfSug", "welliver09", "whoEml", "pc6918585"]
 },
 {
-  id: "remimazolam", name: "Remimazolam", cls: "ben", year: 2008, yearIs: "first volunteers", who: "Glaxo Wellcome, Paion", status: "use",
+  id: "remimazolam", name: "Remimazolam", cls: "ben", year: 2008, yearIs: "first volunteers",
+  who: "Glaxo Wellcome, Paion", status: "use",
   from: "midazolam",
   one: "The FDA approved remimazolam in July 2020 for sedation in adults during short procedures.",
-  body: "The team at Glaxo Wellcome that discovered [[drug-remifentanil|remifentanil]] began the work in the late 1990s. They wanted a sedative with a short and predictable effect. The company shelved the project for strategic reasons. Smaller firms took it up, and the German company Paion bought one of them, CeNeS, in 2008.\n\nIt behaves like [[drug-midazolam|midazolam]], but patients recover sooner. Japan and [[country-south-korea|South Korea]] approved it for general anesthesia.",
-  works: "Remimazolam binds to the benzodiazepine site on GABA-A receptors in the brain. Enzymes in the tissues break it down, and [[drug-flumazenil|flumazenil]] can reverse it.",
-  dose: "To start sedation in most adults, 5 mg by vein over one minute. To maintain sedation in most adults, 2.5 mg over 15 seconds when needed, at least 2 minutes after the last dose. For adults with serious illness, 2.5 to 5 mg to start, then 1.25 to 2.5 mg.",
-  spec: { family: "Ester benzodiazepine", approvals: "United States, July 2, 2020", aka: "Byfavo, CNS 7056", made: "Glaxo Wellcome, late 1990s", firstPatient: "Healthy volunteers, 2008", maker: "Paion, and Acacia Pharma in the United States", who: "Not on the 2025 list", route: "Intravenous", formula: "C21H19BrN4O2", form: "Given as the besylate salt. The base is drawn. It is a single mirror image form, shown by the wedge." },
+  body: `
+    The team at Glaxo Wellcome that discovered [[drug-remifentanil|remifentanil]] began the work in the late 1990s.
+    They wanted a sedative with a short and predictable effect.
+    The company shelved the project for strategic reasons.
+    Smaller firms took it up, and the German company Paion bought one of them, CeNeS, in 2008.
+
+    It behaves like [[drug-midazolam|midazolam]], but patients recover sooner.
+    Japan and [[country-south-korea|South Korea]] approved it for general anesthesia.
+  `,
+  works: `
+    Remimazolam binds to the benzodiazepine site on GABA-A receptors in the brain.
+    Enzymes in the tissues break it down, and [[drug-flumazenil|flumazenil]] can reverse it.
+  `,
+  dose: `
+    To start sedation in most adults, 5 mg by vein over one minute.
+    To maintain sedation in most adults, 2.5 mg over 15 seconds when needed, at least 2 minutes after the last dose.
+    For adults with serious illness, 2.5 to 5 mg to start, then 1.25 to 2.5 mg.
+  `,
+  spec: {
+    family: "Ester benzodiazepine",
+    approvals: "United States, July 2, 2020",
+    aka: "Byfavo, CNS 7056",
+    made: "Glaxo Wellcome, late 1990s",
+    firstPatient: "Healthy volunteers, 2008",
+    maker: "Paion, and Acacia Pharma in the United States",
+    who: "Not on the 2025 list",
+    route: "Intravenous",
+    formula: "C21H19BrN4O2",
+    form: `
+      Given as the besylate salt.
+      The base is drawn.
+      It is a single mirror image form, shown by the wedge.
+    `
+  },
   sources: ["fdaBya", "remi", "labBya", "dcBya", "whoEml", "pc9867812"]
 },
 {
-  id: "suzetrigine", name: "Suzetrigine", cls: "oth", year: 2025, yearIs: "approved in the US", who: "Vertex", status: "use",
+  id: "suzetrigine", name: "Suzetrigine", cls: "oth", year: 2025, yearIs: "approved in the US", who: "Vertex",
+  status: "use",
   one: "Suzetrigine is a painkiller that blocks a sodium channel in nerves outside the brain.",
-  body: "The FDA approved it on January 30, 2025, for moderate to severe acute pain in adults. It was the first drug of its class. Vertex makes it, and it comes as a tablet.\n\nIt was tested after two operations, a tummy tuck and the removal of bunions. In both trials it worked better than a placebo. The most common side effects were itching and muscle spasms. It is not an opioid, as [[drug-morphine|morphine]] and [[drug-fentanyl|fentanyl]] are.",
+  body: `
+    The FDA approved it on January 30, 2025, for moderate to severe acute pain in adults.
+    It was the first drug of its class.
+    Vertex makes it, and it comes as a tablet.
+
+    It was tested after two operations, a tummy tuck and the removal of bunions.
+    In both trials it worked better than a placebo.
+    The most common side effects were itching and muscle spasms.
+    It is not an opioid, as [[drug-morphine|morphine]] and [[drug-fentanyl|fentanyl]] are.
+  `,
   works: "Suzetrigine blocks one sodium channel, NaV1.8, that nerves use to send pain signals.",
-  dose: "For adults, 100 mg by mouth at first, then 50 mg every 12 hours. For this kind of pain it has not been studied for longer than 14 days.",
-  spec: { approvals: "United States, January 30, 2025", maker: "Vertex", route: "By mouth", aka: "Journavx", family: "Sodium channel blocker", made: "Vertex, 2021", who: "Not on the 2025 list", formula: "C21H20F5N3O4", form: "A single isomer with four fixed centers, shown by the wedges." },
+  dose: `
+    For adults, 100 mg by mouth at first, then 50 mg every 12 hours.
+    For this kind of pain it has not been studied for longer than 14 days.
+  `,
+  spec: {
+    approvals: "United States, January 30, 2025",
+    maker: "Vertex",
+    route: "By mouth",
+    aka: "Journavx",
+    family: "Sodium channel blocker",
+    made: "Vertex, 2021",
+    who: "Not on the 2025 list",
+    formula: "C21H20F5N3O4",
+    form: "A single isomer with four fixed centers, shown by the wedges."
+  },
   sources: ["labSuz", "fdaJour", "suzSynth", "whoEml", "pc156445116"]
 },
 {
-  id: "cipepofol", name: "Cipepofol", cls: "ind", year: 2020, yearIs: "approved in China", who: "Haisco", status: "use",
+  id: "cipepofol", name: "Cipepofol", cls: "ind", year: 2020, yearIs: "approved in China", who: "Haisco",
+  status: "use",
   from: "propofol",
   one: "Cipepofol is a relative of propofol that hurts less at the injection site.",
-  body: "Haisco Pharmaceutical Group of Chengdu, [[country-china|China]], developed it. China approved it in 2020. The FDA followed on May 29, 2026, under the name Cypsedo. It is approved in the United States for starting general anesthesia in adults who are having surgery. Like propofol, it acts on the [[idea-gaba|GABA-A receptor]].\n\nA trial published in 2024 compared it with [[drug-propofol|propofol]] in 251 people. General anesthesia was induced in 97.0% of those given cipepofol and 97.6% of those given propofol. Pain at the injection site affected 18% with cipepofol and 77% with propofol. An earlier trial of 129 people, who also received [[drug-rocuronium|rocuronium]] and [[drug-remifentanil|remifentanil]], found 8% and 21%.",
+  body: `
+    Haisco Pharmaceutical Group of Chengdu, [[country-china|China]], developed it.
+    China approved it in 2020.
+    The FDA followed on May 29, 2026, under the name Cypsedo.
+    It is approved in the United States for starting general anesthesia in adults who are having surgery.
+    Like propofol, it acts on the [[idea-gaba|GABA-A receptor]].
+
+    A trial published in 2024 compared it with [[drug-propofol|propofol]] in 251 people.
+    General anesthesia was induced in 97.0% of those given cipepofol and 97.6% of those given propofol.
+    Pain at the injection site affected 18% with cipepofol and 77% with propofol.
+    An earlier trial of 129 people, who also received [[drug-rocuronium|rocuronium]] and [[drug-remifentanil|remifentanil]], found 8% and 21%.
+  `,
   works: "Cipepofol strengthens the effect of GABA, which quiets nerve cells, as [[drug-propofol|propofol]] does.",
-  dose: "The label’s doses are for adults with a body mass index of 40 or less. To start anesthesia under the age of 65 in someone healthy or mildly ill, 0.4 mg/kg by vein over 30 seconds. At 65 or over, or in someone seriously ill, 0.3 mg/kg over 30 to 60 seconds.",
-  spec: { family: "Phenol derivative", approvals: "China, 2020 and United States, May 29, 2026", maker: "Haisco Pharmaceutical Group", aka: "Cypsedo, ciprofol, HSK3486", who: "Not on the 2025 list", route: "Injected, as an emulsion", formula: "C14H20O", form: "A single mirror image form, shown by the wedge." },
-  sources: ["liangCip", "ganCip", "hu26", "fdaNovel26", "cypLetter", "labCyp", "gabaRev", "whoEml", "pc86301664"]
+  dose: `
+    The label’s doses are for adults with a body mass index of 40 or less.
+    To start anesthesia under the age of 65 in someone healthy or mildly ill, 0.4 mg/kg by vein over 30 seconds.
+    At 65 or over, or in someone seriously ill, 0.3 mg/kg over 30 to 60 seconds.
+  `,
+  spec: {
+    family: "Phenol derivative",
+    approvals: "China, 2020 and United States, May 29, 2026",
+    maker: "Haisco Pharmaceutical Group",
+    aka: "Cypsedo, ciprofol, HSK3486",
+    who: "Not on the 2025 list",
+    route: "Injected, as an emulsion",
+    formula: "C14H20O",
+    form: "A single mirror image form, shown by the wedge."
+  },
+  sources: [
+    "liangCip", "ganCip", "hu26", "fdaNovel26", "cypLetter", "labCyp", "gabaRev", "whoEml", "pc86301664"
+  ]
 },
 {
-  id: "sufentanil", name: "Sufentanil", cls: "opi", year: 1976, yearIs: "first patients reported", who: "Janssen Pharmaceutica", status: "use",
+  id: "sufentanil", name: "Sufentanil", cls: "opi", year: 1976, yearIs: "first patients reported",
+  who: "Janssen Pharmaceutica", status: "use",
   from: "fentanyl",
   one: "Sufentanil is a relative of fentanyl that can be as much as ten times as strong.",
-  body: "Chemists at [[person-janssen|Janssen Pharmaceutica]] made it in 1974 by changing the [[drug-fentanyl|fentanyl]] molecule. In rats it was about 4,500 times as strong as [[drug-morphine|morphine]]. By 1977 healthy volunteers had received it while their brain waves were recorded.\n\nIn 1982 doctors reported using it as the main anesthetic in 40 patients having heart surgery. They found the heart and circulation stable on the whole, though 16 patients had high blood pressure when the breastbone was opened. The United States approved it in 1984. Its main side effects are a rigid trunk and slow breathing that can last. It is also given by epidural during labor, mixed with [[drug-bupivacaine|bupivacaine]].",
+  body: `
+    Chemists at [[person-janssen|Janssen Pharmaceutica]] made it in 1974 by changing the [[drug-fentanyl|fentanyl]] molecule.
+    In rats it was about 4,500 times as strong as [[drug-morphine|morphine]].
+    By 1977 healthy volunteers had received it while their brain waves were recorded.
+
+    In 1982 doctors reported using it as the main anesthetic in 40 patients having heart surgery.
+    They found the heart and circulation stable on the whole, though 16 patients had high blood pressure when the breastbone was opened.
+    The United States approved it in 1984.
+    Its main side effects are a rigid trunk and slow breathing that can last.
+    It is also given by epidural during labor, mixed with [[drug-bupivacaine|bupivacaine]].
+  `,
   works: "Sufentanil switches on the mu opioid receptor, which dulls pain and slows breathing.",
-  dose: "Alongside other anesthetics for an adult’s operation of one to two hours, 1 to 2 mcg/kg in all by vein. As the main anesthetic with pure oxygen, 8 to 30 mcg/kg. By epidural in labor, 10 to 15 mcg with bupivacaine.",
-  spec: { family: "Opioid, a 4-anilidopiperidine", made: "Janssen Pharmaceutica, 1974", firstPatient: "Earliest found: 22 patients having X-rays of the arteries, reported in August 1976", approvals: "United States, 1984", route: "Intravenous or epidural", aka: "R 30 730", who: "Not on the 2025 list", formula: "C22H30N2O2S", form: "It is given as the citrate salt. The drug itself is drawn, without the citrate." },
-  sources: ["fentSeries", "labSuf", "asa", "nieSuf", "kugler77", "sebelSuf", "rosowSuf", "kalendaSuf", "whoEml", "pc41693"]
+  dose: `
+    Alongside other anesthetics for an adult’s operation of one to two hours, 1 to 2 mcg/kg in all by vein.
+    As the main anesthetic with pure oxygen, 8 to 30 mcg/kg.
+    By epidural in labor, 10 to 15 mcg with bupivacaine.
+  `,
+  spec: {
+    family: "Opioid, a 4-anilidopiperidine",
+    made: "Janssen Pharmaceutica, 1974",
+    firstPatient: "Earliest found: 22 patients having X-rays of the arteries, reported in August 1976",
+    approvals: "United States, 1984",
+    route: "Intravenous or epidural",
+    aka: "R 30 730",
+    who: "Not on the 2025 list",
+    formula: "C22H30N2O2S",
+    form: "It is given as the citrate salt. The drug itself is drawn, without the citrate."
+  },
+  sources: [
+    "fentSeries", "labSuf", "asa", "nieSuf", "kugler77", "sebelSuf", "rosowSuf", "kalendaSuf", "whoEml",
+    "pc41693"
+  ]
 },
 {
-  id: "alfentanil", name: "Alfentanil", cls: "opi", year: 1980, yearIs: "first patients reported", who: "Janssen Pharmaceutica", status: "use",
+  id: "alfentanil", name: "Alfentanil", cls: "opi", year: 1980, yearIs: "first patients reported",
+  who: "Janssen Pharmaceutica", status: "use",
   from: "fentanyl",
   one: "Alfentanil is a relative of fentanyl that is weaker, starts fast and [[idea-half-time|wears off within minutes]].",
-  body: "[[person-janssen|Janssen Pharmaceutica]] made it from [[drug-fentanyl|fentanyl]] in 1976, two years after [[drug-sufentanil|sufentanil]]. In October 1980 Kay and Pleuvry reported tests on five volunteers. Two months later Kay described 22 patients who had it for minor surgery. Fifteen of them woke within a minute. Many moved, stopped breathing for a time, or had nausea and vomiting.\n\nIn 1981 doctors reported trying it as the main anesthetic in 15 heart bypass patients. Patients were unconscious in about 75 seconds, but 27% of them had rigid muscles. The United States approved it in 1986.",
+  body: `
+    [[person-janssen|Janssen Pharmaceutica]] made it from [[drug-fentanyl|fentanyl]] in 1976, two years after [[drug-sufentanil|sufentanil]].
+    In October 1980 Kay and Pleuvry reported tests on five volunteers.
+    Two months later Kay described 22 patients who had it for minor surgery.
+    Fifteen of them woke within a minute.
+    Many moved, stopped breathing for a time, or had nausea and vomiting.
+
+    In 1981 doctors reported trying it as the main anesthetic in 15 heart bypass patients.
+    Patients were unconscious in about 75 seconds, but 27% of them had rigid muscles.
+    The United States approved it in 1986.
+  `,
   works: "Alfentanil switches on opioid receptors to relieve pain and sedate.",
-  dose: "For pain relief during general anesthesia in a patient who is still breathing, 8 to 20 mcg/kg by vein to start. To start anesthesia, 130 to 245 mcg/kg over three minutes.",
-  spec: { family: "Opioid, a 4-anilidopiperidine", made: "Janssen Pharmaceutica, 1976", firstPatient: "Earliest found: five volunteers, reported in October 1980", approvals: "United States, 1986", route: "Intravenous", aka: "R39209", who: "Not on the 2025 list", formula: "C21H32N6O3", form: "It is given as the hydrochloride salt. The drug itself is drawn." },
+  dose: `
+    For pain relief during general anesthesia in a patient who is still breathing, 8 to 20 mcg/kg by vein to start.
+    To start anesthesia, 130 to 245 mcg/kg over three minutes.
+  `,
+  spec: {
+    family: "Opioid, a 4-anilidopiperidine",
+    made: "Janssen Pharmaceutica, 1976",
+    firstPatient: "Earliest found: five volunteers, reported in October 1980",
+    approvals: "United States, 1986",
+    route: "Intravenous",
+    aka: "R39209",
+    who: "Not on the 2025 list",
+    formula: "C21H32N6O3",
+    form: "It is given as the hydrochloride salt. The drug itself is drawn."
+  },
   sources: ["kayVol", "asa", "leeuwen", "kayAlf", "langeAlf", "labAlf", "fentSeries", "whoEml", "pc51263"]
 },
 {
-  id: "meperidine", name: "Meperidine", cls: "opi", year: 1939, yearIs: "first clinical report", who: "Otto Eisleb, Otto Schaumann", status: "lim",
+  id: "meperidine", name: "Meperidine", cls: "opi", year: 1939, yearIs: "first clinical report",
+  who: "Otto Eisleb, Otto Schaumann", status: "lim",
   one: "Two German scientists looking for a drug to relax muscle spasms found the opioid meperidine by accident.",
-  body: "Otto Eisleb was a chemist at Hoechst and Otto Schaumann a pharmacologist. [[drug-morphine|Morphine]] makes a mouse hold its tail stiffly along its back, and so did their new compound. They published in 1939, and Bayer sold it as Dolantin. The United States approved it in 1942 and knew it as Demerol. The London company Burroughs Wellcome, which sold it as pethidine, advertised that it had little tendency to form a habit. Addiction was soon seen, and Congress brought it under the narcotic laws.\n\n[[person-janssen|Paul Janssen]] began with this family of drugs in the search that led to [[drug-fentanyl|fentanyl]]. The body turns meperidine into normeperidine, which can build up and cause seizures. Many countries withdrew it for that reason.",
+  body: `
+    Otto Eisleb was a chemist at Hoechst and Otto Schaumann a pharmacologist.
+    [[drug-morphine|Morphine]] makes a mouse hold its tail stiffly along its back, and so did their new compound.
+    They published in 1939, and Bayer sold it as Dolantin.
+    The United States approved it in 1942 and knew it as Demerol.
+    The London company Burroughs Wellcome, which sold it as pethidine, advertised that it had little tendency to form a habit.
+    Addiction was soon seen, and Congress brought it under the narcotic laws.
+
+    [[person-janssen|Paul Janssen]] began with this family of drugs in the search that led to [[drug-fentanyl|fentanyl]].
+    The body turns meperidine into normeperidine, which can build up and cause seizures.
+    Many countries withdrew it for that reason.
+  `,
   works: "Meperidine switches on opioid receptors, much as morphine does.",
   dose: "Before an operation in adults, 50 to 150 mg into a muscle or under the skin, 30 to 90 minutes ahead.",
-  spec: { family: "Opioid, a phenylpiperidine", made: "Otto Eisleb and Otto Schaumann, Germany, 1932", approvals: "United States, 1942", maker: "Bayer, as Dolantin", route: "Intravenous, intramuscular or subcutaneous", left: "A breakdown product, normeperidine, can cause seizures", aka: "Pethidine, Demerol, Dolantin", who: "Not on the 2025 list, after being taken off it", formula: "C15H21NO2", form: "It is given as the hydrochloride salt. The drug itself is drawn." },
+  spec: {
+    family: "Opioid, a phenylpiperidine",
+    made: "Otto Eisleb and Otto Schaumann, Germany, 1932",
+    approvals: "United States, 1942",
+    maker: "Bayer, as Dolantin",
+    route: "Intravenous, intramuscular or subcutaneous",
+    left: "A breakdown product, normeperidine, can cause seizures",
+    aka: "Pethidine, Demerol, Dolantin",
+    who: "Not on the 2025 list, after being taken off it",
+    formula: "C15H21NO2",
+    form: "It is given as the hydrochloride salt. The drug itself is drawn."
+  },
   sources: ["mather", "labMep", "fentSeries", "mepDecline", "whoEml", "pc4058"]
 },
 {
-  id: "methadone", name: "Methadone", cls: "opi", year: 1942, yearIs: "first clinical trials", who: "Max Bockmühl, Gustav Ehrhart", status: "use",
+  id: "methadone", name: "Methadone", cls: "opi", year: 1942, yearIs: "first clinical trials",
+  who: "Max Bockmühl, Gustav Ehrhart", status: "use",
   one: "Methadone is a long-acting opioid that German chemists made in 1939.",
-  body: "Max Bockmühl and Gustav Ehrhart at Hoechst found it in the years after their firm discovered [[drug-meperidine|meperidine]]. It was tested on patients in the autumn of 1942, and the German army received samples. After the war, American officials took the company’s research, and Eli Lilly began selling the drug in 1947. Lilly’s name for it, Dolophine, comes from the Latin words for pain and end. The story that it honored Adolf Hitler is unfounded.\n\nIn 1986 Gourlay’s team reported a trial that gave it during surgery and compared it with [[drug-morphine|morphine]]. Once pain was under control, the methadone patients went about 21 hours on average before needing more, against 6 with morphine. Serious disturbances of heart rhythm have occurred in patients treated with it. In a later trial of spine surgery, patients given it needed about half as much [[drug-hydromorphone|hydromorphone]] the next day.",
-  works: "Methadone switches on the mu opioid receptor. It may also block the NMDA receptor, the target of [[drug-ketamine|ketamine]].",
-  dose: "In a trial of spinal fusion surgery, 0.2 mg/kg by vein at the start of the operation. For severe pain in adults who are not used to opioids, 2.5 to 10 mg by vein every 8 to 12 hours to start.",
-  spec: { family: "Opioid, a diphenylmethane", made: "Hoechst, Germany, 1939", firstPatient: "Clinical tests in autumn 1942", maker: "Eli Lilly, from 1947", route: "Intravenous, also during surgery, or by mouth", aka: "Dolophine, Amidon, Polamidon", who: "Listed in 2025, on the complementary list, for cancer pain and opioid use disorder", formula: "C21H27NO", form: "It is given as a mixture of two mirror image forms, and the R form is about 50 times as strong as the S. The drawing does not separate them." },
-  sources: ["indro", "khaMtd", "inhnEhrhart", "gourlay86", "labMtd", "murphyMtd", "labKet", "murphyAln", "whoEml", "pc4095", "sharmaMtd"]
+  body: `
+    Max Bockmühl and Gustav Ehrhart at Hoechst found it in the years after their firm discovered [[drug-meperidine|meperidine]].
+    It was tested on patients in the autumn of 1942, and the German army received samples.
+    After the war, American officials took the company’s research, and Eli Lilly began selling the drug in 1947.
+    Lilly’s name for it, Dolophine, comes from the Latin words for pain and end.
+    The story that it honored Adolf Hitler is unfounded.
+
+    In 1986 Gourlay’s team reported a trial that gave it during surgery and compared it with [[drug-morphine|morphine]].
+    Once pain was under control, the methadone patients went about 21 hours on average before needing more, against 6 with morphine.
+    Serious disturbances of heart rhythm have occurred in patients treated with it.
+    In a later trial of spine surgery, patients given it needed about half as much [[drug-hydromorphone|hydromorphone]] the next day.
+  `,
+  works: `
+    Methadone switches on the mu opioid receptor.
+    It may also block the NMDA receptor, the target of [[drug-ketamine|ketamine]].
+  `,
+  dose: `
+    In a trial of spinal fusion surgery, 0.2 mg/kg by vein at the start of the operation.
+    For severe pain in adults who are not used to opioids, 2.5 to 10 mg by vein every 8 to 12 hours to start.
+  `,
+  spec: {
+    family: "Opioid, a diphenylmethane",
+    made: "Hoechst, Germany, 1939",
+    firstPatient: "Clinical tests in autumn 1942",
+    maker: "Eli Lilly, from 1947",
+    route: "Intravenous, also during surgery, or by mouth",
+    aka: "Dolophine, Amidon, Polamidon",
+    who: "Listed in 2025, on the complementary list, for cancer pain and opioid use disorder",
+    formula: "C21H27NO",
+    form: "It is given as a mixture of two mirror image forms, and the R form is about 50 times as strong as the S. The drawing does not separate them."
+  },
+  sources: [
+    "indro", "khaMtd", "inhnEhrhart", "gourlay86", "labMtd", "murphyMtd", "labKet", "murphyAln", "whoEml",
+    "pc4095", "sharmaMtd"
+  ]
 },
 {
-  id: "hydromorphone", name: "Hydromorphone", cls: "opi", year: 1932, yearIs: "introduced in the US", who: "Knoll", status: "use",
+  id: "hydromorphone", name: "Hydromorphone", cls: "opi", year: 1932, yearIs: "introduced in the US",
+  who: "Knoll", status: "use",
   from: "morphine",
   one: "Hydromorphone, made from morphine, was promoted in the 1930s as stronger and less addictive.",
-  body: "It was made and first used in [[country-germany|Germany]] after the First World War. A doctor named Alvarez at the Mayo Clinic promoted it in the United States, where it arrived in 1932. An Alabama newspaper called it five times as strong as [[drug-morphine|morphine]] and “as harmless as water.” It was even praised for a short time as a possible cure for morphine addiction. From 1929 to 1939 a national committee studied morphine and drugs like it. None of them, hydromorphone included, turned out to have few side effects and little risk of addiction.\n\nIts label now opens with a warning about addiction and overdose. A 2011 review of eight studies found a small advantage over morphine for pain relief that disappeared when the authors left out one study. In a trial of spine surgery, patients who had [[drug-methadone|methadone]] at the start needed about half as much hydromorphone the next day.",
+  body: `
+    It was made and first used in [[country-germany|Germany]] after the First World War.
+    A doctor named Alvarez at the Mayo Clinic promoted it in the United States, where it arrived in 1932.
+    An Alabama newspaper called it five times as strong as [[drug-morphine|morphine]] and “as harmless as water.”
+    It was even praised for a short time as a possible cure for morphine addiction.
+    From 1929 to 1939 a national committee studied morphine and drugs like it.
+    None of them, hydromorphone included, turned out to have few side effects and little risk of addiction.
+
+    Its label now opens with a warning about addiction and overdose.
+    A 2011 review of eight studies found a small advantage over morphine for pain relief that disappeared when the authors left out one study.
+    In a trial of spine surgery, patients who had [[drug-methadone|methadone]] at the start needed about half as much hydromorphone the next day.
+  `,
   works: "Hydromorphone switches on opioid receptors, mainly the mu receptor.",
   dose: "For severe pain, 0.2 to 1 mg by vein every 2 to 3 hours, each dose over at least 2 to 3 minutes.",
-  spec: { family: "Opioid, made from morphine", made: "Germany, after the First World War", approvals: "The label gives January 1984 for the United States, though it was in use there from 1932", maker: "Knoll, as Dilaudid", route: "Intravenous, intramuscular or subcutaneous", aka: "Dilaudid, dihydromorphinone", who: "Named on the 2025 list as an alternative to morphine", formula: "C17H19NO3", form: "It is given as the hydrochloride salt. The drug itself is drawn, as a single mirror image form." },
+  spec: {
+    family: "Opioid, made from morphine",
+    made: "Germany, after the First World War",
+    approvals: "The label gives January 1984 for the United States, though it was in use there from 1932",
+    maker: "Knoll, as Dilaudid",
+    route: "Intravenous, intramuscular or subcutaneous",
+    aka: "Dilaudid, dihydromorphinone",
+    who: "Named on the 2025 list as an alternative to morphine",
+    formula: "C17H19NO3",
+    form: "It is given as the hydrochloride salt. The drug itself is drawn, as a single mirror image form."
+  },
   sources: ["reisfield", "labHyd", "felden", "murphyMtd", "labDil", "whoEml", "pc5284570"]
 },
 {
-  id: "methohexital", name: "Methohexital", cls: "ind", year: 1957, yearIs: "first clinical report", who: "S. M. Chernish, V. K. Stoelting", status: "use",
+  id: "methohexital", name: "Methohexital", cls: "ind", year: 1957, yearIs: "first clinical report",
+  who: "S. M. Chernish, V. K. Stoelting", status: "use",
   from: "thiopental",
   one: "Methohexital is a fast barbiturate that still puts patients to sleep for electroconvulsive therapy.",
-  body: "S. M. Chernish’s group at Lilly in Indianapolis developed it in 1956. Stoelting published a preliminary report the next year, when the drug was only a number, 25398. In clinical trials it was stronger than [[drug-thiopental|thiopental]] and patients recovered sooner.\n\nIn [[country-united-kingdom|Britain]] it led to a long court case. The [[field-dentistry|dentist]] Stanley Drummond-Jackson gave his patients repeated injections of it, and in 1969 the BMJ printed an article condemning the method. He sued for libel at his own expense, and the case was settled after 38 days.\n\nAs newer drugs such as [[drug-etomidate|etomidate]] and [[drug-propofol|propofol]] arrived, barbiturates were used less in anesthesia. It kept a place in electroconvulsive therapy, where seizures last longer with it than with propofol.",
+  body: `
+    S. M. Chernish’s group at Lilly in Indianapolis developed it in 1956.
+    Stoelting published a preliminary report the next year, when the drug was only a number, 25398.
+    In clinical trials it was stronger than [[drug-thiopental|thiopental]] and patients recovered sooner.
+
+    In [[country-united-kingdom|Britain]] it led to a long court case.
+    The [[field-dentistry|dentist]] Stanley Drummond-Jackson gave his patients repeated injections of it, and in 1969 the BMJ printed an article condemning the method.
+    He sued for libel at his own expense, and the case was settled after 38 days.
+
+    As newer drugs such as [[drug-etomidate|etomidate]] and [[drug-propofol|propofol]] arrived, barbiturates were used less in anesthesia.
+    It kept a place in electroconvulsive therapy, where seizures last longer with it than with propofol.
+  `,
   works: "Methohexital is a barbiturate, and one dose wears off as the drug moves to other parts of the body.",
   dose: "To start anesthesia in adults, 1 to 1.5 mg/kg by vein, which lasts 5 to 7 minutes.",
-  spec: { family: "Barbiturate", made: "Lilly Research Laboratories, Indianapolis, 1956", firstPatient: "Earliest found: a report of May 1957", maker: "Lilly Research Laboratories", route: "Intravenous in adults, rectal or intramuscular in children", replacedBy: "Partly by newer drugs such as etomidate and propofol", aka: "Methohexitone, Brevital, Brietal", who: "Not on the 2025 list", formula: "C14H18N2O3", form: "It is given as the sodium salt, a mixture of mirror image forms. The drug itself is drawn, and the drawing does not separate them." },
-  sources: ["labBrev", "huopEct", "barbHistory", "stoelt57", "pcNames9034", "drumJack", "ect26", "asa", "whoEml", "pc9034"]
+  spec: {
+    family: "Barbiturate",
+    made: "Lilly Research Laboratories, Indianapolis, 1956",
+    firstPatient: "Earliest found: a report of May 1957",
+    maker: "Lilly Research Laboratories",
+    route: "Intravenous in adults, rectal or intramuscular in children",
+    replacedBy: "Partly by newer drugs such as etomidate and propofol",
+    aka: "Methohexitone, Brevital, Brietal",
+    who: "Not on the 2025 list",
+    formula: "C14H18N2O3",
+    form: `
+      It is given as the sodium salt, a mixture of mirror image forms.
+      The drug itself is drawn, and the drawing does not separate them.
+    `
+  },
+  sources: [
+    "labBrev", "huopEct", "barbHistory", "stoelt57", "pcNames9034", "drumJack", "ect26", "asa", "whoEml",
+    "pc9034"
+  ]
 },
 {
-  id: "propanidid", name: "Propanidid", cls: "ind", year: 1964, yearIs: "first patients", who: "J. W. Dundee, R. S. J. Clarke, Bayer", status: "lim",
+  id: "propanidid", name: "Propanidid", cls: "ind", year: 1964, yearIs: "first patients",
+  who: "J. W. Dundee, R. S. J. Clarke, Bayer", status: "lim",
   one: "Propanidid is a short-acting anesthetic whose first solvent caused severe allergic reactions.",
-  body: "Bayer developed it, and Dundee and Clarke in Belfast were among the first to use it, in 1964. Bayer sold it as Epontol, first in West Germany in 1965. Enzymes in the blood break it down at once, so patients woke quickly.\n\nIt was dissolved in Cremophor, the same solvent as [[drug-althesin|Althesin]]. Some patients had allergic reactions that ranged from a rash to fatal shock, and doctors later traced them to the solvent. Propanidid was withdrawn in the 1970s and never sold in the United States. [[drug-propofol|Propofol]] began in the same solvent, was given a new one and survived. Mexico did the same with propanidid and has used it for about 20 years.",
+  body: `
+    Bayer developed it, and Dundee and Clarke in Belfast were among the first to use it, in 1964.
+    Bayer sold it as Epontol, first in West Germany in 1965.
+    Enzymes in the blood break it down at once, so patients woke quickly.
+
+    It was dissolved in Cremophor, the same solvent as [[drug-althesin|Althesin]].
+    Some patients had allergic reactions that ranged from a rash to fatal shock, and doctors later traced them to the solvent.
+    Propanidid was withdrawn in the 1970s and never sold in the United States.
+    [[drug-propofol|Propofol]] began in the same solvent, was given a new one and survived.
+    Mexico did the same with propanidid and has used it for about 20 years.
+  `,
   works: "Propanidid strengthens the GABA-A receptor, which quiets nerve cells.",
   dose: "In a 1975 study of cesarean births, 7 mg/kg to start anesthesia.",
-  spec: { family: "Eugenol derivative", made: "Farbenfabriken Bayer AG, 1950s", firstPatient: "1964", approvals: "Approval dates not found. Introduced in West Germany in 1965, Italy in 1967 and Japan in 1970. Never marketed in the United States.", maker: "Bayer", route: "Intravenous", replacedBy: "Propofol and etomidate", left: "Severe allergic reactions to its solvent", aka: "Epontol, Fabontal", who: "Not on the 2025 list", formula: "C18H27NO5" },
+  spec: {
+    family: "Eugenol derivative",
+    made: "Farbenfabriken Bayer AG, 1950s",
+    firstPatient: "1964",
+    approvals: `
+      Approval dates not found.
+      Introduced in West Germany in 1965, Italy in 1967 and Japan in 1970.
+      Never marketed in the United States.
+    `,
+    maker: "Bayer",
+    route: "Intravenous",
+    replacedBy: "Propofol and etomidate",
+    left: "Severe allergic reactions to its solvent",
+    aka: "Epontol, Fabontal",
+    who: "Not on the 2025 list",
+    formula: "C18H27NO5"
+  },
   sources: ["orguc", "asa", "baldo23", "kharasch", "gabaRev", "mahom75", "whoEml", "pc15004"]
 },
 {
-  id: "tribromoethanol", name: "Tribromoethanol", cls: "ind", year: 1926, yearIs: "first adult patient", who: "Richard Willstätter, Walther Duisberg, Butzengeiger", status: "gone",
+  id: "tribromoethanol", name: "Tribromoethanol", cls: "ind", year: 1926, yearIs: "first adult patient",
+  who: "Richard Willstätter, Walther Duisberg, Butzengeiger", status: "gone",
   one: "Tribromoethanol, sold as Avertin, was given through a tube in the rectum so that patients fell asleep calmly.",
-  body: "The German chemists Richard Willstätter and Walther Duisberg made it in 1923. A children’s doctor, Albert Eckstein, tried it against whooping cough and noticed that it made babies sleep. The surgeon Butzengeiger gave it to the first adult on March 27, 1926. The surgeon Ferdinand Sauerbruch reported that his patients fell asleep calmly and woke without vomiting or headache.\n\nOnce given, the dose could not be corrected. One of them had a severe burn of the rectum, and there were many deaths at the clinics that tested it. Butzengeiger and the pharmacologist Walther Straub advised giving it only as a base, with other anesthetics such as [[drug-ether|ether]] on top. Hexobarbital, introduced in 1933, pushed it aside as an injected anesthetic, a year before [[drug-thiopental|thiopental]] reached patients. It was still used to prepare children and anxious adults for anesthesia into the 1970s. Vets still use it to anesthetize rodents.",
+  body: `
+    The German chemists Richard Willstätter and Walther Duisberg made it in 1923.
+    A children’s doctor, Albert Eckstein, tried it against whooping cough and noticed that it made babies sleep.
+    The surgeon Butzengeiger gave it to the first adult on March 27, 1926.
+    The surgeon Ferdinand Sauerbruch reported that his patients fell asleep calmly and woke without vomiting or headache.
+
+    Once given, the dose could not be corrected.
+    One of them had a severe burn of the rectum, and there were many deaths at the clinics that tested it.
+    Butzengeiger and the pharmacologist Walther Straub advised giving it only as a base, with other anesthetics such as [[drug-ether|ether]] on top.
+    Hexobarbital, introduced in 1933, pushed it aside as an injected anesthetic, a year before [[drug-thiopental|thiopental]] reached patients.
+    It was still used to prepare children and anxious adults for anesthesia into the 1970s.
+    Vets still use it to anesthetize rodents.
+  `,
   works: "In mice, drugs that block the GABA-A receptor cut its effect short, so that receptor is probably involved.",
-  spec: { family: "Alcohol with three bromine atoms", made: "Richard Willstätter and Walther Duisberg, Germany, 1923", firstPatient: "First adult March 27, 1926, after tests on babies with whooping cough", route: "Rectal", replacedBy: "Hexobarbital, as an injected anesthetic", left: "Hard to control, with deaths and side effects", aka: "Avertin", who: "Not on the 2025 list", formula: "C2H3Br3O" },
+  spec: {
+    family: "Alcohol with three bromine atoms",
+    made: "Richard Willstätter and Walther Duisberg, Germany, 1923",
+    firstPatient: "First adult March 27, 1926, after tests on babies with whooping cough",
+    route: "Rectal",
+    replacedBy: "Hexobarbital, as an injected anesthetic",
+    left: "Hard to control, with deaths and side effects",
+    aka: "Avertin",
+    who: "Not on the 2025 list",
+    formula: "C2H3Br3O"
+  },
   sources: ["asa", "avertin", "liTbe", "pc6400", "whoEml"]
 },
 {
-  id: "droperidol", name: "Droperidol", cls: "eme", year: 1961, yearIs: "made", who: "Janssen Pharmaceutica", status: "use",
+  id: "droperidol", name: "Droperidol", cls: "eme", year: 1961, yearIs: "made", who: "Janssen Pharmaceutica",
+  status: "use",
   one: "Droperidol calms patients and prevents vomiting, and its sales fell 90% within a year of a warning in December 2001.",
-  body: "[[person-janssen|Paul Janssen]]’s company discovered it in 1961. [[drug-chlorpromazine|Chlorpromazine]] was used in surgery before it, and made patients indifferent without putting them to sleep. Combined with [[drug-fentanyl|fentanyl]] and [[drug-nitrous|nitrous oxide]], droperidol was used for neuroleptanalgesia, a method that left patients detached and free of pain. The United States approved the mixture, Innovar, in 1968. Patients were often drowsy and restless afterward, and in 1999 reviewers wrote that the method might be nearly extinct.\n\nDroperidol stayed on as a drug against vomiting. In a 1992 trial [[drug-ondansetron|ondansetron]] prevented more vomiting. In December 2001 the FDA put a boxed warning on droperidol, after reports of deaths linked to a disturbed heart rhythm. Sales fell by 90% within a year. A 2007 review of the FDA’s files found 65 separate cases, only two of them possibly caused by the doses used in the United States. After years of shortage it became widely available there again in 2019.",
+  body: `
+    [[person-janssen|Paul Janssen]]’s company discovered it in 1961.
+    [[drug-chlorpromazine|Chlorpromazine]] was used in surgery before it, and made patients indifferent without putting them to sleep.
+    Combined with [[drug-fentanyl|fentanyl]] and [[drug-nitrous|nitrous oxide]], droperidol was used for neuroleptanalgesia, a method that left patients detached and free of pain.
+    The United States approved the mixture, Innovar, in 1968.
+    Patients were often drowsy and restless afterward, and in 1999 reviewers wrote that the method might be nearly extinct.
+
+    Droperidol stayed on as a drug against vomiting.
+    In a 1992 trial [[drug-ondansetron|ondansetron]] prevented more vomiting.
+    In December 2001 the FDA put a boxed warning on droperidol, after reports of deaths linked to a disturbed heart rhythm.
+    Sales fell by 90% within a year.
+    A 2007 review of the FDA’s files found 65 separate cases, only two of them possibly caused by the doses used in the United States.
+    After years of shortage it became widely available there again in 2019.
+  `,
   works: "Droperidol blocks dopamine receptors, including those in the brain that set off vomiting.",
-  dose: "Against nausea and vomiting in adults, at most 2.5 mg to start, into a muscle or slowly by vein. Another 1.25 mg may follow if needed.",
-  spec: { family: "Butyrophenone", made: "Janssen Pharmaceutica, Belgium, 1961", approvals: "United States, 1968 with fentanyl. On the market from 1970", maker: "Janssen Pharmaceutica", route: "Intravenous or intramuscular", who: "Not on the 2025 list", formula: "C22H22FN3O2" },
-  sources: ["edDrop", "labDrop", "hektJanssen", "asa", "banFifty", "opioidHist", "bissNla", "alon92", "apsfDrop", "jackDrop", "amisul", "whoEml", "pc3168"]
+  dose: `
+    Against nausea and vomiting in adults, at most 2.5 mg to start, into a muscle or slowly by vein.
+    Another 1.25 mg may follow if needed.
+  `,
+  spec: {
+    family: "Butyrophenone",
+    made: "Janssen Pharmaceutica, Belgium, 1961",
+    approvals: "United States, 1968 with fentanyl. On the market from 1970",
+    maker: "Janssen Pharmaceutica",
+    route: "Intravenous or intramuscular",
+    who: "Not on the 2025 list",
+    formula: "C22H22FN3O2"
+  },
+  sources: [
+    "edDrop", "labDrop", "hektJanssen", "asa", "banFifty", "opioidHist", "bissNla", "alon92", "apsfDrop",
+    "jackDrop", "amisul", "whoEml", "pc3168"
+  ]
 },
 {
-  id: "chlorpromazine", name: "Chlorpromazine", cls: "oth", year: 1952, yearIs: "first patients reported", who: "Paul Charpentier, Henri Laborit", status: "use",
+  id: "chlorpromazine", name: "Chlorpromazine", cls: "oth", year: 1952, yearIs: "first patients reported",
+  who: "Paul Charpentier, Henri Laborit", status: "use",
   one: "Chlorpromazine was tested to strengthen anesthesia and became a psychiatric drug used around the world.",
-  body: "Henri Laborit, a surgeon in the French Navy, wanted a drug that would ease patients’ fear and strengthen the anesthetic. He asked the drug company Rhône-Poulenc for one like promethazine, an allergy drug. Paul Charpentier had made chlorpromazine there, and Laborit received a supply in 1951. He added it to surgical anesthetics as part of a “lytic cocktail,” which lowered body temperature and was meant to prevent shock. In February 1952 he reported that patients lost interest in their surroundings without losing consciousness.\n\nLaborit suggested it for psychiatry, and a month later doctors at a Paris military hospital reported the first patient. Within three years psychiatrists around the world were using it. Its label still lists fear before surgery, and also vomiting, which [[drug-droperidol|droperidol]] and [[drug-ondansetron|ondansetron]] treat too.",
+  body: `
+    Henri Laborit, a surgeon in the French Navy, wanted a drug that would ease patients’ fear and strengthen the anesthetic.
+    He asked the drug company Rhône-Poulenc for one like promethazine, an allergy drug.
+    Paul Charpentier had made chlorpromazine there, and Laborit received a supply in 1951.
+    He added it to surgical anesthetics as part of a “lytic cocktail,” which lowered body temperature and was meant to prevent shock.
+    In February 1952 he reported that patients lost interest in their surroundings without losing consciousness.
+
+    Laborit suggested it for psychiatry, and a month later doctors at a Paris military hospital reported the first patient.
+    Within three years psychiatrists around the world were using it.
+    Its label still lists fear before surgery, and also vomiting, which [[drug-droperidol|droperidol]] and [[drug-ondansetron|ondansetron]] treat too.
+  `,
   works: "Chlorpromazine blocks dopamine receptors, though its label says exactly how it helps is unknown.",
   dose: "For fear before surgery in adults, 12.5 to 25 mg into a muscle, one to two hours ahead.",
-  disagree: "The same author dates the synthesis to December 11, 1950 in one paper and December 11, 1951 in another. A third review gives 1950, which fits better with Laborit having the drug in 1951.",
-  spec: { family: "Phenothiazine", made: "Paul Charpentier, Rhône-Poulenc, France, December 1950", firstPatient: "Earliest found: Henri Laborit’s surgical patients, reported in February 1952", maker: "Rhône-Poulenc", route: "Intravenous or intramuscular, in surgery", aka: "Largactil, 4560 RP", who: "Named on the 2025 list as an alternative to haloperidol", formula: "C17H19ClN2S", form: "It is given as the hydrochloride salt. The drug itself is drawn." },
+  disagree: `
+    The same author dates the synthesis to December 11, 1950 in one paper and December 11, 1951 in another.
+    A third review gives 1950, which fits better with Laborit having the drug in 1951.
+  `,
+  spec: {
+    family: "Phenothiazine",
+    made: "Paul Charpentier, Rhône-Poulenc, France, December 1950",
+    firstPatient: "Earliest found: Henri Laborit’s surgical patients, reported in February 1952",
+    maker: "Rhône-Poulenc",
+    route: "Intravenous or intramuscular, in surgery",
+    aka: "Largactil, 4560 RP",
+    who: "Named on the 2025 list as an alternative to haloperidol",
+    formula: "C17H19ClN2S",
+    form: "It is given as the hydrochloride salt. The drug itself is drawn."
+  },
   sources: ["banSer", "banFifty", "labCpz", "labDrop", "labOnd", "cpzRev", "whoEml", "pc2726"]
 },
 {
-  id: "ondansetron", name: "Ondansetron", cls: "eme", year: 1991, yearIs: "approved in the US", who: "Glaxo", status: "use",
+  id: "ondansetron", name: "Ondansetron", cls: "eme", year: 1991, yearIs: "approved in the US", who: "Glaxo",
+  status: "use",
   one: "Ondansetron, given to prevent vomiting after surgery, began as a possible treatment for migraine.",
-  body: "Glaxo developed it in 1984. It aimed the drug at migraine, then at depression, schizophrenia and anxiety. Meanwhile a new cancer drug, cisplatin, was making patients vomit badly. Animal tests showed that drugs of this kind could stop it. A rival company, Beecham, patented that use, so Glaxo had to pay it royalties.\n\nThe United States approved ondansetron in 1991. That June doctors in Amsterdam reported on 84 patients who had gynecologic surgery. In the first hour after recovery from anesthesia, 12% of those given ondansetron vomited, against 40% of those given a placebo. A Zurich trial the next year found less vomiting than with [[drug-droperidol|droperidol]]. Before the patent ran out, it sold for a billion dollars a year. Like droperidol and [[drug-methadone|methadone]], it can disturb the rhythm of the heart. Before it there were older drugs such as [[drug-chlorpromazine|chlorpromazine]].",
+  body: `
+    Glaxo developed it in 1984.
+    It aimed the drug at migraine, then at depression, schizophrenia and anxiety.
+    Meanwhile a new cancer drug, cisplatin, was making patients vomit badly.
+    Animal tests showed that drugs of this kind could stop it.
+    A rival company, Beecham, patented that use, so Glaxo had to pay it royalties.
+
+    The United States approved ondansetron in 1991.
+    That June doctors in Amsterdam reported on 84 patients who had gynecologic surgery.
+    In the first hour after recovery from anesthesia, 12% of those given ondansetron vomited, against 40% of those given a placebo.
+    A Zurich trial the next year found less vomiting than with [[drug-droperidol|droperidol]].
+    Before the patent ran out, it sold for a billion dollars a year.
+    Like droperidol and [[drug-methadone|methadone]], it can disturb the rhythm of the heart.
+    Before it there were older drugs such as [[drug-chlorpromazine|chlorpromazine]].
+  `,
   works: "Ondansetron blocks one type of serotonin receptor, 5-HT3, on the nerves that signal nausea.",
-  dose: "To prevent vomiting after surgery in adults, 4 mg by vein over at least 30 seconds, just before anesthesia. An adult who had nothing to prevent it and is sick within two hours of surgery can have that dose then.",
-  spec: { family: "Serotonin receptor blocker", made: "Glaxo, 1984", approvals: "United States, 1991", maker: "Glaxo", route: "Intravenous or intramuscular, around surgery", aka: "Zofran, GR38032F", who: "Listed in 2025", formula: "C18H19N3O", form: "It is given as the hydrochloride salt, a mixture of two mirror image forms. The drug itself is drawn, and the drawing does not separate them." },
-  sources: ["sangerEm", "labOnd", "asa", "leeser91", "alon92", "apsfDrop", "labMtd", "labCpz", "labZof", "whoEml", "pc4595"]
+  dose: `
+    To prevent vomiting after surgery in adults, 4 mg by vein over at least 30 seconds, just before anesthesia.
+    An adult who had nothing to prevent it and is sick within two hours of surgery can have that dose then.
+  `,
+  spec: {
+    family: "Serotonin receptor blocker",
+    made: "Glaxo, 1984",
+    approvals: "United States, 1991",
+    maker: "Glaxo",
+    route: "Intravenous or intramuscular, around surgery",
+    aka: "Zofran, GR38032F",
+    who: "Listed in 2025",
+    formula: "C18H19N3O",
+    form: `
+      It is given as the hydrochloride salt, a mixture of two mirror image forms.
+      The drug itself is drawn, and the drawing does not separate them.
+    `
+  },
+  sources: [
+    "sangerEm", "labOnd", "asa", "leeser91", "alon92", "apsfDrop", "labMtd", "labCpz", "labZof", "whoEml",
+    "pc4595"
+  ]
 },
 {
-  id: "ethylene", name: "Ethylene", cls: "vol", year: 1923, yearIs: "first patients", who: "Arno Luckhardt, J. B. Carter, W. Easson Brown, Isabella Herb", status: "gone",
+  id: "ethylene", name: "Ethylene", cls: "vol", year: 1923, yearIs: "first patients",
+  who: "Arno Luckhardt, J. B. Carter, W. Easson Brown, Isabella Herb", status: "gone",
   one: "Ethylene is a plant hormone and a gas that became a general anesthetic in 1923.",
-  body: "Carnations in a Chicago greenhouse seemed to fall asleep in it, and that led Arno Luckhardt and J. B. Carter to test it. They tried it on [[field-animals|animals]], then on themselves and others. In Toronto W. Easson Brown was at work on the same gas without knowing of them. On March 10, 1923, Brown tested it on a former classmate, Frederick Banting, who had just become famous for insulin. The next day [[person-herb|Isabella Herb]] saw the Chicago team’s demonstration, and three days after that she gave it to four patients.\n\nIt could cause [[case-explosion|fires and explosions]] in the operating room. Herb worked with Chicago’s electric company to prevent the sparks. It also had to be given at very high strength, and [[drug-cyclopropane|cyclopropane]] replaced it.",
-  spec: { family: "Hydrocarbon", firstPatient: "Frederick Banting in Toronto, March 10, 1923, as a test, and four patients of Isabella Herb in Chicago days later", route: "Inhaled", replacedBy: "[[drug-cyclopropane|Cyclopropane]]", left: "Risk of explosion and the high strength it needed", who: "Not on the 2025 list", formula: "C2H4" },
+  body: `
+    Carnations in a Chicago greenhouse seemed to fall asleep in it, and that led Arno Luckhardt and J. B. Carter to test it.
+    They tried it on [[field-animals|animals]], then on themselves and others.
+    In Toronto W. Easson Brown was at work on the same gas without knowing of them.
+    On March 10, 1923, Brown tested it on a former classmate, Frederick Banting, who had just become famous for insulin.
+    The next day [[person-herb|Isabella Herb]] saw the Chicago team’s demonstration, and three days after that she gave it to four patients.
+
+    It could cause [[case-explosion|fires and explosions]] in the operating room.
+    Herb worked with Chicago’s electric company to prevent the sparks.
+    It also had to be given at very high strength, and [[drug-cyclopropane|cyclopropane]] replaced it.
+  `,
+  spec: {
+    family: "Hydrocarbon",
+    firstPatient: "Frederick Banting in Toronto, March 10, 1923, as a test, and four patients of Isabella Herb in Chicago days later",
+    route: "Inhaled",
+    replacedBy: "[[drug-cyclopropane|Cyclopropane]]",
+    left: "Risk of explosion and the high strength it needed",
+    who: "Not on the 2025 list",
+    formula: "C2H4"
+  },
   sources: ["asa", "strickland", "gavrusCyclo", "fireMac", "chirality", "whoEml", "pc6325"]
 },
 {
-  id: "divinyl-ether", name: "Divinyl ether", cls: "vol", year: 1932, yearIs: "first patient", who: "Chauncey Leake, Mei-Yu Chen", status: "gone",
+  id: "divinyl-ether", name: "Divinyl ether", cls: "vol", year: 1932, yearIs: "first patient",
+  who: "Chauncey Leake, Mei-Yu Chen", status: "gone",
   from: "ether",
   one: "Divinyl ether was planned on paper as a cross between ether and ethylene.",
-  body: "Chauncey Leake had worked on [[drug-ether|ether]] and [[drug-ethylene|ethylene]] in Wisconsin, and wanted to join the strengths of both in one molecule. He got impure samples from Princeton, tested them on mice with Mei-Yu Chen, and published in 1930. In November 1931 he called it “a damn good anesthetic” in a letter to [[person-waters|Ralph Waters]]. Waters tried it on a few dogs, and the heart of one stopped. Both men blamed impurities.\n\nBy Leake’s account Mary Botsford in San Francisco gave it to the first patient, for a hysterectomy in January 1932. Sold as Vinethene, it suited only short operations, because longer use was toxic. Doctors worried about the liver, it spoiled in storage, and it could catch fire. In 1966 doctors published a review of 4,196 childbirth cases in which it was used.",
-  disagree: "The University of Alberta says Samuel Gelfan and Irving Bell were the first to give it to a person, in 1932. Leake said that Mary Botsford was the first to use it in an operation.",
-  spec: { family: "Nonhalogenated ether with two double bonds", made: "Known from 1887, and studied as an anesthetic by Leake and Chen in 1930", firstPatient: "A hysterectomy patient in San Francisco, January 1932, according to Leake", route: "Inhaled", left: "Fire, fear of liver damage and poor storage", aka: "Vinethene, Vinesthene, divinyl oxide", who: "Not on the 2025 list", formula: "C4H6O" },
+  body: `
+    Chauncey Leake had worked on [[drug-ether|ether]] and [[drug-ethylene|ethylene]] in Wisconsin, and wanted to join the strengths of both in one molecule.
+    He got impure samples from Princeton, tested them on mice with Mei-Yu Chen, and published in 1930.
+    In November 1931 he called it “a damn good anesthetic” in a letter to [[person-waters|Ralph Waters]].
+    Waters tried it on a few dogs, and the heart of one stopped.
+    Both men blamed impurities.
+
+    By Leake’s account Mary Botsford in San Francisco gave it to the first patient, for a hysterectomy in January 1932.
+    Sold as Vinethene, it suited only short operations, because longer use was toxic.
+    Doctors worried about the liver, it spoiled in storage, and it could catch fire.
+    In 1966 doctors published a review of 4,196 childbirth cases in which it was used.
+  `,
+  disagree: `
+    The University of Alberta says Samuel Gelfan and Irving Bell were the first to give it to a person, in 1932.
+    Leake said that Mary Botsford was the first to use it in an operation.
+  `,
+  spec: {
+    family: "Nonhalogenated ether with two double bonds",
+    made: "Known from 1887, and studied as an anesthetic by Leake and Chen in 1930",
+    firstPatient: "A hysterectomy patient in San Francisco, January 1932, according to Leake",
+    route: "Inhaled",
+    left: "Fire, fear of liver damage and poor storage",
+    aka: "Vinethene, Vinesthene, divinyl oxide",
+    who: "Not on the 2025 list",
+    formula: "C4H6O"
+  },
   sources: ["mazurek", "asa", "gavrusCyclo", "oleary66", "gelfBell", "pc8024", "whoEml"]
 },
 {
-  id: "ethyl-chloride", name: "Ethyl chloride", cls: "vol", year: 1851, yearIs: "used by John Snow", who: "Pierre Flourens, John Snow, Carlson", status: "lim",
+  id: "ethyl-chloride", name: "Ethyl chloride", cls: "vol", year: 1851, yearIs: "used by John Snow",
+  who: "Pierre Flourens, John Snow, Carlson", status: "lim",
   one: "Ethyl chloride once put patients to sleep when sprayed on a mask, and is now a spray that numbs the skin.",
-  body: "Pierre Flourens in France described its anesthetic effect in 1847. [[person-snow|John Snow]] gave it in 1851, but it fell out of favor. It came back by accident. In June 1895 a dentist in Gothenburg named Carlson sprayed it to numb a tooth, and two patients went fully to sleep. Lotheissen of Innsbruck then collected 2,500 cases with one death.\n\nIn Britain W. J. McCardie of Birmingham made it popular. By 1903 it was often used in place of [[drug-nitrous|nitrous oxide]], [[drug-ether|ether]] and [[drug-chloroform|chloroform]]. It was toxic if given for long, and by the 1900s anesthetists thought it better for starting an anesthetic than for keeping one going. Children went to sleep with it until about 1950. Today it cools the skin, especially after sports injuries.",
+  body: `
+    Pierre Flourens in France described its anesthetic effect in 1847.
+    [[person-snow|John Snow]] gave it in 1851, but it fell out of favor.
+    It came back by accident.
+    In June 1895 a dentist in Gothenburg named Carlson sprayed it to numb a tooth, and two patients went fully to sleep.
+    Lotheissen of Innsbruck then collected 2,500 cases with one death.
+
+    In Britain W. J. McCardie of Birmingham made it popular.
+    By 1903 it was often used in place of [[drug-nitrous|nitrous oxide]], [[drug-ether|ether]] and [[drug-chloroform|chloroform]].
+    It was toxic if given for long, and by the 1900s anesthetists thought it better for starting an anesthetic than for keeping one going.
+    Children went to sleep with it until about 1950.
+    Today it cools the skin, especially after sports injuries.
+  `,
   works: "On the skin it evaporates and chills the area until it is numb.",
-  spec: { family: "Organohalogen compound", firstPatient: "Used by John Snow in 1851, then by Carlson in June 1895", maker: "Duncan, Flockhart and Company, Britain", route: "Inhaled, or sprayed on the skin", left: "Toxic if given for long", aka: "Chloroethane", who: "Not on the 2025 list", formula: "C2H5Cl" },
+  spec: {
+    family: "Organohalogen compound",
+    firstPatient: "Used by John Snow in 1851, then by Carlson in June 1895",
+    maker: "Duncan, Flockhart and Company, Britain",
+    route: "Inhaled, or sprayed on the skin",
+    left: "Toxic if given for long",
+    aka: "Chloroethane",
+    who: "Not on the 2025 list",
+    formula: "C2H5Cl"
+  },
   sources: ["smgEc", "asa", "ec1903", "ecThesis", "ec1902", "gavrusCyclo", "rcpsgEc", "pc6337", "whoEml"]
 },
 {
-  id: "fluroxene", name: "Fluroxene", cls: "vol", year: 1953, yearIs: "first patient", who: "Julius Shukys, John Krantz, M. Sadove", status: "gone",
+  id: "fluroxene", name: "Fluroxene", cls: "vol", year: 1953, yearIs: "first patient",
+  who: "Julius Shukys, John Krantz, M. Sadove", status: "gone",
   one: "Fluroxene was the first inhaled anesthetic that contained fluorine, three years before halothane reached patients.",
-  body: "John Krantz, a pharmacologist in Maryland, asked for an anesthetic with fluorine in it that would be harder to set on fire. Julius Shukys made it in 1951. Two years later Krantz gave it to a doctor, M. Sadove, who was the first person to have it. It could still burn, though not easily, and the United States approved it in 1956.\n\nDoctors thought it very safe. In 22 years only four patients were reported harmed, and all four had taken other drugs. It was poisonous to mice, dogs, cats and rabbits. A 1977 review said it would never have passed the safety tests of that time. [[drug-halothane|Halothane]] had come in 1956, and after [[drug-enflurane|enflurane]] arrived too, the maker stopped making fluroxene in 1975.",
+  body: `
+    John Krantz, a pharmacologist in Maryland, asked for an anesthetic with fluorine in it that would be harder to set on fire.
+    Julius Shukys made it in 1951.
+    Two years later Krantz gave it to a doctor, M. Sadove, who was the first person to have it.
+    It could still burn, though not easily, and the United States approved it in 1956.
+
+    Doctors thought it very safe.
+    In 22 years only four patients were reported harmed, and all four had taken other drugs.
+    It was poisonous to mice, dogs, cats and rabbits.
+    A 1977 review said it would never have passed the safety tests of that time.
+    [[drug-halothane|Halothane]] had come in 1956, and after [[drug-enflurane|enflurane]] arrived too, the maker stopped making fluroxene in 1975.
+  `,
   disagree: "One review dates its introduction to 1953, and an Australian timeline lists it under 1961.",
-  spec: { family: "Halogenated ether", made: "Julius Shukys, 1951", firstPatient: "M. Sadove, a doctor, in 1953", approvals: "United States, 1956", route: "Inhaled", replacedBy: "[[drug-enflurane|Enflurane]]", left: "The maker stopped in 1975", aka: "Fluoromar, trifluoroethyl vinyl ether", who: "Not on the 2025 list", formula: "C4H5F3O" },
+  spec: {
+    family: "Halogenated ether",
+    made: "Julius Shukys, 1951",
+    firstPatient: "M. Sadove, a doctor, in 1953",
+    approvals: "United States, 1956",
+    route: "Inhaled",
+    replacedBy: "[[drug-enflurane|Enflurane]]",
+    left: "The maker stopped in 1975",
+    aka: "Fluoromar, trifluoroethyl vinyl ether",
+    who: "Not on the 2025 list",
+    formula: "C4H5F3O"
+  },
   sources: ["fiserova", "asa", "whoEml", "pc9844"],
   leftYear: 1975
 },
 {
-  id: "lipid-emulsion", name: "Lipid emulsion", cls: "oth", year: 2006, yearIs: "first patient treated for local anesthetic poisoning", who: "Arvid Wretlind, Guy Weinberg, Meg Rosenblatt", status: "use",
+  id: "lipid-emulsion", name: "Lipid emulsion", cls: "oth", year: 2006,
+  yearIs: "first patient treated for local anesthetic poisoning",
+  who: "Arvid Wretlind, Guy Weinberg, Meg Rosenblatt", status: "use",
   one: "Lipid emulsion is liquid fat for feeding by vein that also rescues people poisoned by local anesthetics.",
-  body: "Arvid Wretlind and O. Schuberth introduced it in 1961, as Intralipid, and it became the main fat for feeding patients by vein. In 1998 Guy Weinberg’s team in Chicago reported on something they had noticed by chance. Rats given the emulsion needed far more [[drug-bupivacaine|bupivacaine]] to stop their hearts.\n\nThe first patient, in New York, was reported in July 2006. His heart had stopped after a nerve block, and about 20 minutes of resuscitation had failed. Soon after the emulsion went in his heart was working again, and he recovered fully. A month later doctors in Dresden described an 84-year-old woman saved in the same way after an accidental overdose of [[drug-ropivacaine|ropivacaine]]. The American Society of Regional Anesthesia and Pain Medicine covers it in its advice on this poisoning.",
-  works: "The fat in the blood is thought to soak up the local anesthetic and pull it out of the tissue it is poisoning. It also seems to make the heart beat more strongly.",
+  body: `
+    Arvid Wretlind and O. Schuberth introduced it in 1961, as Intralipid, and it became the main fat for feeding patients by vein.
+    In 1998 Guy Weinberg’s team in Chicago reported on something they had noticed by chance.
+    Rats given the emulsion needed far more [[drug-bupivacaine|bupivacaine]] to stop their hearts.
+
+    The first patient, in New York, was reported in July 2006.
+    His heart had stopped after a nerve block, and about 20 minutes of resuscitation had failed.
+    Soon after the emulsion went in his heart was working again, and he recovered fully.
+    A month later doctors in Dresden described an 84-year-old woman saved in the same way after an accidental overdose of [[drug-ropivacaine|ropivacaine]].
+    The American Society of Regional Anesthesia and Pain Medicine covers it in its advice on this poisoning.
+  `,
+  works: `
+    The fat in the blood is thought to soak up the local anesthetic and pull it out of the tissue it is poisoning.
+    It also seems to make the heart beat more strongly.
+  `,
   dose: "For local anesthetic poisoning, 1.5 mL/kg of a 20% emulsion by vein, then 0.25 mL/kg per minute.",
-  spec: { made: "Arvid Wretlind and O. Schuberth, 1961", firstPatient: "For local anesthetic poisoning, a man in New York, reported in July 2006", approvals: "United States, 1975, for feeding by vein", route: "Intravenous", aka: "Intralipid", form: "It is a mixture of tiny drops of soybean oil in water, held together by egg yolk phospholipids, with glycerin added. A mixture has no single formula to draw." },
+  spec: {
+    made: "Arvid Wretlind and O. Schuberth, 1961",
+    firstPatient: "For local anesthetic poisoning, a man in New York, reported in July 2006",
+    approvals: "United States, 1975, for feeding by vein",
+    route: "Intravenous",
+    aka: "Intralipid",
+    form: `
+      It is a mixture of tiny drops of soybean oil in water, held together by egg yolk phospholipids, with glycerin added.
+      A mixture has no single formula to draw.
+    `
+  },
   sources: ["labLip", "lipid", "ivle17", "weinb98", "rosenb06", "litz06", "asra17", "lastCase", "roths10"]
 },
 {
-  id: "epinephrine", name: "Epinephrine", cls: "vas", year: 1900, yearIs: "first crystallized", who: "Jokichi Takamine, Keizo Uenaka", status: "use",
+  id: "epinephrine", name: "Epinephrine", cls: "vas", year: 1900, yearIs: "first crystallized",
+  who: "Jokichi Takamine, Keizo Uenaka", status: "use",
   one: "Epinephrine, also called adrenaline, treats anaphylaxis, a severe allergic reaction.",
-  body: "In the 1890s George Oliver tested extracts of animal glands, and one from the adrenal gland raised a dog’s blood pressure. Jokichi Takamine crystallized the hormone in the summer of 1900, with Keizo Uenaka as his assistant. His product was later found to contain [[drug-norepinephrine|norepinephrine]] too. In 1902 the German surgeon [[person-braun|Heinrich Braun]] added it to [[drug-cocaine|cocaine]] to slow the absorption of the local anesthetic.\n\nGeorge Crile reported in 1903 that it raised the blood pressure of animals in every degree of shock, but only briefly. In 1911 Alfred Goodman Levy linked deaths under light [[drug-chloroform|chloroform]] to ventricular fibrillation, a chaotic heart rhythm, in experiments on cats and dogs and warned that epinephrine could make it worse. The label still lists [[drug-halothane|halothane]] among the drugs that make abnormal rhythms more common.",
-  works: "Epinephrine acts on alpha and beta receptors, the sites where adrenaline-like messengers bind. It speeds the heart and narrows blood vessels away from the heart. [[drug-vasopressin|Vasopressin]] narrows them through a different receptor.",
-  dose: "For anaphylaxis in adults, 0.3 to 0.5 mg into the muscle or under the skin of the outer thigh, every 5 to 10 minutes as needed. For low blood pressure in septic shock in adults, 0.05 to 2 mcg/kg per minute by vein, adjusted to the blood pressure.",
+  body: `
+    In the 1890s George Oliver tested extracts of animal glands, and one from the adrenal gland raised a dog’s blood pressure.
+    Jokichi Takamine crystallized the hormone in the summer of 1900, with Keizo Uenaka as his assistant.
+    His product was later found to contain [[drug-norepinephrine|norepinephrine]] too.
+    In 1902 the German surgeon [[person-braun|Heinrich Braun]] added it to [[drug-cocaine|cocaine]] to slow the absorption of the local anesthetic.
+
+    George Crile reported in 1903 that it raised the blood pressure of animals in every degree of shock, but only briefly.
+    In 1911 Alfred Goodman Levy linked deaths under light [[drug-chloroform|chloroform]] to ventricular fibrillation, a chaotic heart rhythm, in experiments on cats and dogs and warned that epinephrine could make it worse.
+    The label still lists [[drug-halothane|halothane]] among the drugs that make abnormal rhythms more common.
+  `,
+  works: `
+    Epinephrine acts on alpha and beta receptors, the sites where adrenaline-like messengers bind.
+    It speeds the heart and narrows blood vessels away from the heart.
+    [[drug-vasopressin|Vasopressin]] narrows them through a different receptor.
+  `,
+  dose: `
+    For anaphylaxis in adults, 0.3 to 0.5 mg into the muscle or under the skin of the outer thigh, every 5 to 10 minutes as needed.
+    For low blood pressure in septic shock in adults, 0.05 to 2 mcg/kg per minute by vein, adjusted to the blood pressure.
+  `,
   disagree: "The Australian Society of Anaesthetists’ timeline gives 1901 for the isolation.",
-  spec: { family: "Catecholamine", made: "Jokichi Takamine, 1900", approvals: "United States, 1939", maker: "Parke-Davis (Adrenalin)", route: "Intravenous, intramuscular or subcutaneous", aka: "Adrenaline, Adrenalin", who: "Listed in 2025", formula: "C9H13NO3", form: "It is a single mirror image form, shown by the wedge." },
+  spec: {
+    family: "Catecholamine",
+    made: "Jokichi Takamine, 1900",
+    approvals: "United States, 1939",
+    maker: "Parke-Davis (Adrenalin)",
+    route: "Intravenous, intramuscular or subcutaneous",
+    aka: "Adrenaline, Adrenalin",
+    who: "Listed in 2025",
+    formula: "C9H13NO3",
+    form: "It is a single mirror image form, shown by the wedge."
+  },
   sources: ["labEpi", "mightyPen", "takamine", "asa", "crileReview", "labVaso", "whoEml", "pc5816"]
 },
 {
-  id: "norepinephrine", name: "Norepinephrine", cls: "vas", year: 1950, yearIs: "approved in the US", who: "Ulf von Euler", status: "use",
+  id: "norepinephrine", name: "Norepinephrine", cls: "vas", year: 1950, yearIs: "approved in the US",
+  who: "Ulf von Euler", status: "use",
   one: "Norepinephrine narrows blood vessels to bring a low blood pressure back up.",
-  body: "The Swedish physiologist Ulf von Euler found in the 1940s that it carries signals between nerves. Stolz had synthesized it in 1904. It differs from [[drug-epinephrine|epinephrine]] by one missing methyl group, a carbon with three hydrogens. The United States approved it in July 1950 under the brand name Levophed.\n\nLeakage from a vein can kill nearby tissue, and doctors have reported gangrene of the limbs in patients who received prolonged or high infusions. In 1989 the journal Chest printed an article titled “Is Levophed lethal?” A 2010 trial in 1,679 patients in shock found no significant difference in deaths between norepinephrine and dopamine, but fewer abnormal heart rhythms with norepinephrine. In a 2015 trial during spinal anesthesia for cesarean delivery, mothers given it had a faster heart rate than those given [[drug-phenylephrine|phenylephrine]]. In adults whose shock comes from widened blood vessels, [[drug-vasopressin|vasopressin]] may be added when it is not enough.",
+  body: `
+    The Swedish physiologist Ulf von Euler found in the 1940s that it carries signals between nerves.
+    Stolz had synthesized it in 1904.
+    It differs from [[drug-epinephrine|epinephrine]] by one missing methyl group, a carbon with three hydrogens.
+    The United States approved it in July 1950 under the brand name Levophed.
+
+    Leakage from a vein can kill nearby tissue, and doctors have reported gangrene of the limbs in patients who received prolonged or high infusions.
+    In 1989 the journal Chest printed an article titled “Is Levophed lethal?”
+    A 2010 trial in 1,679 patients in shock found no significant difference in deaths between norepinephrine and dopamine, but fewer abnormal heart rhythms with norepinephrine.
+    In a 2015 trial during spinal anesthesia for cesarean delivery, mothers given it had a faster heart rate than those given [[drug-phenylephrine|phenylephrine]].
+    In adults whose shock comes from widened blood vessels, [[drug-vasopressin|vasopressin]] may be added when it is not enough.
+  `,
   works: "Norepinephrine acts on alpha receptors to narrow blood vessels and on beta receptors to make the heart beat harder.",
   dose: "For low blood pressure in adults, 8 to 12 mcg per minute by vein at first, then adjusted to the response.",
   disagree: "The Nobel Prize site dates von Euler’s discovery to 1947, and the Australian Society of Anaesthetists’ timeline to 1946.",
-  spec: { family: "Catecholamine", made: "Stolz, 1904", approvals: "United States, 1950", maker: "Hospira (Levophed)", route: "Intravenous", aka: "Noradrenaline, levarterenol, Levophed", who: "Not on the 2025 list", formula: "C8H11NO3", form: "Given as the bitartrate salt. The base is drawn." },
-  sources: ["labNorepi", "asa", "eulerFacts", "eulerLecture", "fdaLevophed", "levoLethal", "soap2", "nganKee15", "labVaso", "whoEml", "pc439260"]
+  spec: {
+    family: "Catecholamine",
+    made: "Stolz, 1904",
+    approvals: "United States, 1950",
+    maker: "Hospira (Levophed)",
+    route: "Intravenous",
+    aka: "Noradrenaline, levarterenol, Levophed",
+    who: "Not on the 2025 list",
+    formula: "C8H11NO3",
+    form: "Given as the bitartrate salt. The base is drawn."
+  },
+  sources: [
+    "labNorepi", "asa", "eulerFacts", "eulerLecture", "fdaLevophed", "levoLethal", "soap2", "nganKee15",
+    "labVaso", "whoEml", "pc439260"
+  ]
 },
 {
-  id: "phenylephrine", name: "Phenylephrine", cls: "vas", year: 1933, yearIs: "US patent on its chemical family", who: "Helmut Legerlotz", status: "use",
+  id: "phenylephrine", name: "Phenylephrine", cls: "vas", year: 1933,
+  yearIs: "US patent on its chemical family", who: "Helmut Legerlotz", status: "use",
   one: "Anesthesiologists use phenylephrine when anesthesia relaxes the blood vessels and the blood pressure falls.",
-  body: "Helmut Legerlotz of Berlin worked out a way to make its chemical family, and a US patent went to Frederick Stearns & Company of Detroit in 1933. In 1951 W. Kreul and O. S. Orth wrote about treating the low blood pressure of spinal anesthesia with it, under the name Neosynephrin.\n\nThe injection was sold in the United States for decades without formal review. The FDA first approved an injection of it in December 2012, on evidence drawn from published studies. It replaced [[drug-ephedrine|ephedrine]] in cesarean delivery after reports that ephedrine could upset the acid balance of the fetus. Phenylephrine can slow the mother’s heart, and [[drug-norepinephrine|norepinephrine]] has been tested against it.",
+  body: `
+    Helmut Legerlotz of Berlin worked out a way to make its chemical family, and a US patent went to Frederick Stearns & Company of Detroit in 1933.
+    In 1951 W. Kreul and O. S. Orth wrote about treating the low blood pressure of spinal anesthesia with it, under the name Neosynephrin.
+
+    The injection was sold in the United States for decades without formal review.
+    The FDA first approved an injection of it in December 2012, on evidence drawn from published studies.
+    It replaced [[drug-ephedrine|ephedrine]] in cesarean delivery after reports that ephedrine could upset the acid balance of the fetus.
+    Phenylephrine can slow the mother’s heart, and [[drug-norepinephrine|norepinephrine]] has been tested against it.
+  `,
   works: "Phenylephrine turns on alpha-1 receptors, which narrow blood vessels.",
-  dose: "For low blood pressure during anesthesia in adults, 50 to 250 mcg by vein as a single injection. As a drip, 0.5 to 1.4 mcg/kg per minute, adjusted to the blood pressure, and never more than 200 mcg per minute.",
-  spec: { family: "Synthetic sympathomimetic", approvals: "United States, 2012", maker: "Hikma (FDA application 203826)", route: "Intravenous", aka: "Neosynephrine", who: "Not on the 2025 list", formula: "C9H13NO2", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["labPhenyl", "patPhenyl", "kreulOrth", "fdaPhenylMed", "fdaPhenyl", "fdaPhenylSum", "csPressors", "nganKee15", "neosynNz", "whoEml", "pc6041"]
+  dose: `
+    For low blood pressure during anesthesia in adults, 50 to 250 mcg by vein as a single injection.
+    As a drip, 0.5 to 1.4 mcg/kg per minute, adjusted to the blood pressure, and never more than 200 mcg per minute.
+  `,
+  spec: {
+    family: "Synthetic sympathomimetic",
+    approvals: "United States, 2012",
+    maker: "Hikma (FDA application 203826)",
+    route: "Intravenous",
+    aka: "Neosynephrine",
+    who: "Not on the 2025 list",
+    formula: "C9H13NO2",
+    form: "Given as the hydrochloride salt. The base is drawn."
+  },
+  sources: [
+    "labPhenyl", "patPhenyl", "kreulOrth", "fdaPhenylMed", "fdaPhenyl", "fdaPhenylSum", "csPressors",
+    "nganKee15", "neosynNz", "whoEml", "pc6041"
+  ]
 },
 {
-  id: "ephedrine", name: "Ephedrine", cls: "vas", year: 1887, yearIs: "first isolated", who: "Nagai Nagayoshi, Ko Kuei Chen, Carl Schmidt", status: "use",
+  id: "ephedrine", name: "Ephedrine", cls: "vas", year: 1887, yearIs: "first isolated",
+  who: "Nagai Nagayoshi, Ko Kuei Chen, Carl Schmidt", status: "use",
   one: "The Chinese herb ma huang is the source of ephedrine, which raises blood pressure during anesthesia.",
-  body: "The Japanese pharmacologist Nagai Nagayoshi isolated it in 1887, but he and a colleague judged it highly toxic. Ko Kuei Chen learned from his uncle that ma huang could relieve asthma. In 1924 he and Carl Schmidt reported that ephedrine acted much like [[drug-epinephrine|epinephrine]], lasted longer and could be swallowed. Eli Lilly hired Chen to develop it as an asthma drug.\n\nFor years it was the usual drug for low blood pressure in cesarean delivery, because it keeps up blood flow to the uterus. Reports of an acid imbalance in the fetus moved practice to [[drug-phenylephrine|phenylephrine]]. The WHO still lists ephedrine for spinal anesthesia during delivery. In 2016 the FDA approved it for low blood pressure during anesthesia, after decades of use without approval.",
-  works: "Ephedrine acts on alpha and beta receptors and also makes nerves release [[drug-norepinephrine|norepinephrine]]. Repeated doses can lose their effect, which is called tachyphylaxis.",
+  body: `
+    The Japanese pharmacologist Nagai Nagayoshi isolated it in 1887, but he and a colleague judged it highly toxic.
+    Ko Kuei Chen learned from his uncle that ma huang could relieve asthma.
+    In 1924 he and Carl Schmidt reported that ephedrine acted much like [[drug-epinephrine|epinephrine]], lasted longer and could be swallowed.
+    Eli Lilly hired Chen to develop it as an asthma drug.
+
+    For years it was the usual drug for low blood pressure in cesarean delivery, because it keeps up blood flow to the uterus.
+    Reports of an acid imbalance in the fetus moved practice to [[drug-phenylephrine|phenylephrine]].
+    The WHO still lists ephedrine for spinal anesthesia during delivery.
+    In 2016 the FDA approved it for low blood pressure during anesthesia, after decades of use without approval.
+  `,
+  works: `
+    Ephedrine acts on alpha and beta receptors and also makes nerves release [[drug-norepinephrine|norepinephrine]].
+    Repeated doses can lose their effect, which is called tachyphylaxis.
+  `,
   dose: "For low blood pressure during anesthesia, 5 to 10 mg by vein at first, with more as needed up to 50 mg in total.",
-  spec: { family: "Plant alkaloid", made: "Nagai Nagayoshi, 1887", approvals: "United States, 2016, for low blood pressure under anesthesia", route: "Intravenous", who: "Listed in 2025", formula: "C10H15NO", form: "Given as the sulfate or hydrochloride salt. The base is drawn." },
+  spec: {
+    family: "Plant alkaloid",
+    made: "Nagai Nagayoshi, 1887",
+    approvals: "United States, 2016, for low blood pressure under anesthesia",
+    route: "Intravenous",
+    who: "Listed in 2025",
+    formula: "C10H15NO",
+    form: "Given as the sulfate or hydrochloride salt. The base is drawn."
+  },
   sources: ["chenBio", "labEphed", "hkuEphed", "csPressors", "whoEml", "fdaEphedSum", "pc9294"]
 },
 {
-  id: "vasopressin", name: "Vasopressin", cls: "vas", year: 1928, yearIs: "isolated and first sold", who: "George Oliver, Edward Schafer, Vincent du Vigneaud", status: "use",
+  id: "vasopressin", name: "Vasopressin", cls: "vas", year: 1928, yearIs: "isolated and first sold",
+  who: "George Oliver, Edward Schafer, Vincent du Vigneaud", status: "use",
   one: "Vasopressin is a pituitary hormone given to adults in shock from widened blood vessels when fluids and other drugs do not raise the blood pressure enough.",
-  body: "Oliver and Schafer found its effect in 1895 in an extract of the back part of the pituitary gland, which sits under the brain. It was isolated and put on sale in the United States in 1928. In the early 1950s Vincent du Vigneaud worked out its structure and synthesized it, and he won the 1955 Nobel Prize.\n\nUntil the 1990s it was used for diabetes insipidus, in which the kidneys lose too much water, and for bleeding in the gut. In 1997 Landry and colleagues studied whether a shortage of the hormone helps cause the low blood pressure of septic shock. Under general anesthesia, patients who take ACE inhibitors, a kind of blood pressure pill, may not respond to [[drug-norepinephrine|norepinephrine]] or [[drug-ephedrine|ephedrine]], and vasopressin can work. No company sought US approval until 2012, and the price rose 5,400% between 2010 and 2020.",
-  works: "Vasopressin narrows blood vessels through V1 receptors in their muscle. Through V2 receptors it makes the kidneys hold on to water.",
-  dose: "For shock after heart surgery in adults, 0.03 to 0.1 units per minute by vein. For septic shock, 0.01 to 0.07 units per minute by vein.",
-  spec: { family: "Peptide hormone", made: "Synthesized by Vincent du Vigneaud, 1950s", approvals: "United States, 2014", maker: "Par, as packager of Vasostrict", route: "Intravenous", aka: "Antidiuretic hormone, Vasostrict", who: "Not on the 2025 list", formula: "C46H65N15O12S2" },
+  body: `
+    Oliver and Schafer found its effect in 1895 in an extract of the back part of the pituitary gland, which sits under the brain.
+    It was isolated and put on sale in the United States in 1928.
+    In the early 1950s Vincent du Vigneaud worked out its structure and synthesized it, and he won the 1955 Nobel Prize.
+
+    Until the 1990s it was used for diabetes insipidus, in which the kidneys lose too much water, and for bleeding in the gut.
+    In 1997 Landry and colleagues studied whether a shortage of the hormone helps cause the low blood pressure of septic shock.
+    Under general anesthesia, patients who take ACE inhibitors, a kind of blood pressure pill, may not respond to [[drug-norepinephrine|norepinephrine]] or [[drug-ephedrine|ephedrine]], and vasopressin can work.
+    No company sought US approval until 2012, and the price rose 5,400% between 2010 and 2020.
+  `,
+  works: `
+    Vasopressin narrows blood vessels through V1 receptors in their muscle.
+    Through V2 receptors it makes the kidneys hold on to water.
+  `,
+  dose: `
+    For shock after heart surgery in adults, 0.03 to 0.1 units per minute by vein.
+    For septic shock, 0.01 to 0.07 units per minute by vein.
+  `,
+  spec: {
+    family: "Peptide hormone",
+    made: "Synthesized by Vincent du Vigneaud, 1950s",
+    approvals: "United States, 2014",
+    maker: "Par, as packager of Vasostrict",
+    route: "Intravenous",
+    aka: "Antidiuretic hormone, Vasostrict",
+    who: "Not on the 2025 list",
+    formula: "C46H65N15O12S2"
+  },
   sources: ["labVaso", "vasoRev", "vasoPrice", "landry97", "whoEml", "pc644077"]
 },
 {
-  id: "atropine", name: "Atropine", cls: "ach", year: 1831, yearIs: "first made as pure crystals", who: "Heinrich Mein", status: "use",
+  id: "atropine", name: "Atropine", cls: "ach", year: 1831, yearIs: "first made as pure crystals",
+  who: "Heinrich Mein", status: "use",
   one: "Belladonna, or deadly nightshade, contains atropine, which speeds a slow heart and dries saliva.",
-  body: "The German apothecary Heinrich Mein obtained atropine as pure crystals in 1831. The nightshade it came from is named for Atropos, the Greek Fate who cut the thread of life. In 1867 Albert von Bezold found that it stops the vagus nerve and [[drug-chloroform|chloroform]] from slowing the heart.\n\nIn 1882 Morat described the experience he and Dastre had with an anesthetic combined with [[drug-morphine|morphine]] and atropine injected under the skin. A review in 1883 explained the theory: atropine would remove the main danger by blocking the vagus. In 1962 A. T. Holt argued in The Lancet against giving it to every patient before surgery. Atropine enters the brain and can cause confusion and hallucinations, which [[drug-glycopyrrolate|glycopyrrolate]] does less often.",
+  body: `
+    The German apothecary Heinrich Mein obtained atropine as pure crystals in 1831.
+    The nightshade it came from is named for Atropos, the Greek Fate who cut the thread of life.
+    In 1867 Albert von Bezold found that it stops the vagus nerve and [[drug-chloroform|chloroform]] from slowing the heart.
+
+    In 1882 Morat described the experience he and Dastre had with an anesthetic combined with [[drug-morphine|morphine]] and atropine injected under the skin.
+    A review in 1883 explained the theory: atropine would remove the main danger by blocking the vagus.
+    In 1962 A. T. Holt argued in The Lancet against giving it to every patient before surgery.
+    Atropine enters the brain and can cause confusion and hallucinations, which [[drug-glycopyrrolate|glycopyrrolate]] does less often.
+  `,
   works: "Atropine blocks muscarinic receptors, where the messenger acetylcholine slows the heart and starts saliva.",
-  dose: "To dry saliva or treat a slow heart in adults, 0.5 to 1 mg by vein, repeated every 1 to 2 hours. For an adult in cardiac arrest with a very slow rhythm, 1 mg every 3 to 5 minutes, up to 3 mg in total.",
+  dose: `
+    To dry saliva or treat a slow heart in adults, 0.5 to 1 mg by vein, repeated every 1 to 2 hours.
+    For an adult in cardiac arrest with a very slow rhythm, 1 mg every 3 to 5 minutes, up to 3 mg in total.
+  `,
   disagree: "The Australian Society of Anaesthetists’ timeline also credits Louis Nicolas Vauquelin with isolating atropine in 1809, though without saying it was pure.",
-  spec: { family: "Belladonna alkaloid", made: "Heinrich Mein, pure crystals in 1831", approvals: "United States, 1960", route: "Intravenous", who: "Listed in 2025", formula: "C17H23NO3", form: "Given as the sulfate salt, an equal mixture of two mirror image forms. The base is drawn." },
+  spec: {
+    family: "Belladonna alkaloid",
+    made: "Heinrich Mein, pure crystals in 1831",
+    approvals: "United States, 1960",
+    route: "Intravenous",
+    who: "Listed in 2025",
+    formula: "C17H23NO3",
+    form: "Given as the sulfate salt, an equal mixture of two mirror image forms. The base is drawn."
+  },
   sources: ["labAtro", "asa", "aubert83", "holt62", "atroDelir", "labGlyco", "whoEml", "pc174174"]
 },
 {
-  id: "glycopyrrolate", name: "Glycopyrrolate", cls: "ach", year: 1961, yearIs: "approved in the US", who: "Carl Lunsford", status: "use",
+  id: "glycopyrrolate", name: "Glycopyrrolate", cls: "ach", year: 1961, yearIs: "approved in the US",
+  who: "Carl Lunsford", status: "use",
   one: "Glycopyrrolate dries the mouth and airway before anesthesia and keeps the heart from slowing.",
-  body: "Carl Lunsford invented it for the A. H. Robins Company of Richmond, Virginia, and the patent was filed in 1959. The patent presented it and its relatives as drugs to slow the gut. Robinul tablets were approved in the United States in August 1961.\n\nRamamurthy and colleagues published a preliminary report in 1971 on using it in place of [[drug-atropine|atropine]]. In 1972 Ramamurthy’s group reported on it alongside [[drug-neostigmine|neostigmine]], which reverses muscle relaxants but slows the heart. The two drugs are now commonly given together, and a review published in 2017 noted repeated shortages of glycopyrrolate. The molecule carries a permanent electric charge and enters the brain less easily than atropine or [[drug-scopolamine|scopolamine]].",
+  body: `
+    Carl Lunsford invented it for the A. H. Robins Company of Richmond, Virginia, and the patent was filed in 1959.
+    The patent presented it and its relatives as drugs to slow the gut.
+    Robinul tablets were approved in the United States in August 1961.
+
+    Ramamurthy and colleagues published a preliminary report in 1971 on using it in place of [[drug-atropine|atropine]].
+    In 1972 Ramamurthy’s group reported on it alongside [[drug-neostigmine|neostigmine]], which reverses muscle relaxants but slows the heart.
+    The two drugs are now commonly given together, and a review published in 2017 noted repeated shortages of glycopyrrolate.
+    The molecule carries a permanent electric charge and enters the brain less easily than atropine or [[drug-scopolamine|scopolamine]].
+  `,
   works: "Glycopyrrolate blocks the messenger acetylcholine in the glands, the heart and smooth muscle.",
-  dose: "Before anesthesia in adults, 0.004 mg/kg into a muscle, 30 to 60 minutes ahead. For a slow heart during surgery in adults, 0.1 mg by vein, repeated every 2 to 3 minutes as needed. With neostigmine, 0.2 mg for each 1 mg of neostigmine.",
-  spec: { family: "Synthetic quaternary ammonium anticholinergic", made: "Carl Lunsford, patent filed 1959", approvals: "United States, tablets in 1961 and injection in 1975", maker: "A. H. Robins (Robinul)", route: "Intravenous or intramuscular", aka: "Robinul", formula: "C19H28NO3+", form: "Given as the bromide salt. The positive ion is drawn." },
-  sources: ["labGlyco", "patGlyco", "fdaRobinul", "ramamurthy71", "ramamurthy72", "neoSug", "howardGly", "hpraRobinul", "pc3494"]
+  dose: `
+    Before anesthesia in adults, 0.004 mg/kg into a muscle, 30 to 60 minutes ahead.
+    For a slow heart during surgery in adults, 0.1 mg by vein, repeated every 2 to 3 minutes as needed.
+    With neostigmine, 0.2 mg for each 1 mg of neostigmine.
+  `,
+  spec: {
+    family: "Synthetic quaternary ammonium anticholinergic",
+    made: "Carl Lunsford, patent filed 1959",
+    approvals: "United States, tablets in 1961 and injection in 1975",
+    maker: "A. H. Robins (Robinul)",
+    route: "Intravenous or intramuscular",
+    aka: "Robinul",
+    formula: "C19H28NO3+",
+    form: "Given as the bromide salt. The positive ion is drawn."
+  },
+  sources: [
+    "labGlyco", "patGlyco", "fdaRobinul", "ramamurthy71", "ramamurthy72", "neoSug", "howardGly",
+    "hpraRobinul", "pc3494"
+  ]
 },
 {
-  id: "scopolamine", name: "Scopolamine", cls: "ach", year: 1900, yearIs: "first patients, or 1899", who: "Albert Ladenburg, Dr. Schneiderlin", status: "use",
+  id: "scopolamine", name: "Scopolamine", cls: "ach", year: 1900, yearIs: "first patients, or 1899",
+  who: "Albert Ladenburg, Dr. Schneiderlin", status: "use",
   one: "A skin patch of scopolamine is used to prevent nausea and vomiting after surgery.",
-  body: "Albert Ladenburg isolated it in Germany in 1881 from a plant of the nightshade family. The herbs in [[drug-tsusensan|tsusensan]], the Japanese surgical anesthetic, also contained it. A German doctor named Schneiderlin combined scopolamine with [[drug-morphine|morphine]] for operations on mentally ill patients.\n\nIn 1906 Bernhardt Kronig and Karl Gauss used the same pair of drugs in childbirth and called it twilight sleep. Women forgot the birth but still felt pain, and Gauss tied them to padded beds with leather straps. Demand fell in the United States from 1915, after doctors left the injections to untrained nurses, who made many errors. Bertha Van Hoosen, a Chicago gynecologist, reported in 1915 on 5,000 cases under the mixture and 27 deaths. In 1997 two London doctors described patients who woke abnormally from anesthesia after being given it beforehand, and [[drug-physostigmine|physostigmine]] quickly brought them back to normal. The label of injected [[drug-lorazepam|lorazepam]] says that adding scopolamine brings no benefit.\n\nSee also [[myth-you-will-tell-your-secrets|telling secrets under anesthesia]].",
+  body: `
+    Albert Ladenburg isolated it in Germany in 1881 from a plant of the nightshade family.
+    The herbs in [[drug-tsusensan|tsusensan]], the Japanese surgical anesthetic, also contained it.
+    A German doctor named Schneiderlin combined scopolamine with [[drug-morphine|morphine]] for operations on mentally ill patients.
+
+    In 1906 Bernhardt Kronig and Karl Gauss used the same pair of drugs in childbirth and called it twilight sleep.
+    Women forgot the birth but still felt pain, and Gauss tied them to padded beds with leather straps.
+    Demand fell in the United States from 1915, after doctors left the injections to untrained nurses, who made many errors.
+    Bertha Van Hoosen, a Chicago gynecologist, reported in 1915 on 5,000 cases under the mixture and 27 deaths.
+    In 1997 two London doctors described patients who woke abnormally from anesthesia after being given it beforehand, and [[drug-physostigmine|physostigmine]] quickly brought them back to normal.
+    The label of injected [[drug-lorazepam|lorazepam]] says that adding scopolamine brings no benefit.
+
+    See also [[myth-you-will-tell-your-secrets|telling secrets under anesthesia]].
+  `,
   works: "Scopolamine blocks acetylcholine at muscarinic receptors.",
-  dose: "To prevent nausea and vomiting after surgery other than cesarean section in adults, one patch the evening before, taken off 24 hours after surgery. The patch gives about 1 mg over 3 days.",
+  dose: `
+    To prevent nausea and vomiting after surgery other than cesarean section in adults, one patch the evening before, taken off 24 hours after surgery.
+    The patch gives about 1 mg over 3 days.
+  `,
   disagree: "Van Hoosen dates Schneiderlin’s use to 1900, and the Australian Society of Anaesthetists’ timeline to 1899.",
-  spec: { family: "Belladonna alkaloid", made: "Albert Ladenburg, 1881", firstPatient: "Earliest found: Schneiderlin’s patients, 1899 or 1900", approvals: "United States, patch in 1979", maker: "Baxter (Transderm Scop)", route: "Skin patch", aka: "Hyoscine, Transderm Scop", who: "Listed in 2025, as hyoscine hydrobromide", formula: "C17H21NO4", form: "The patch holds the base, which is drawn. It is a single mirror image form, shown by the wedges." },
+  spec: {
+    family: "Belladonna alkaloid",
+    made: "Albert Ladenburg, 1881",
+    firstPatient: "Earliest found: Schneiderlin’s patients, 1899 or 1900",
+    approvals: "United States, patch in 1979",
+    maker: "Baxter (Transderm Scop)",
+    route: "Skin patch",
+    aka: "Hyoscine, Transderm Scop",
+    who: "Listed in 2025, as hyoscine hydrobromide",
+    formula: "C17H21NO4",
+    form: "The patch holds the base, which is drawn. It is a single mirror image form, shown by the wedges."
+  },
   sources: ["labScop", "asa", "vanHoosen", "twilight", "martin97", "labLoraz", "whoEml", "pc3000322"]
 },
 {
-  id: "diazepam", name: "Diazepam", cls: "ben", year: 1963, yearIs: "entered medical practice", who: "Leo Sternbach", status: "use",
+  id: "diazepam", name: "Diazepam", cls: "ben", year: 1963, yearIs: "entered medical practice",
+  who: "Leo Sternbach", status: "use",
   one: "Diazepam, sold as Valium, calms patients before surgery.",
-  body: "Leo Sternbach, a chemist at Hoffmann-La Roche in New Jersey, recalled that he was told to stop work on this group of drugs and kept going unofficially. It entered practice in 1963, and it was the most prescribed medicine in the United States from 1969 to 1982.\n\nStovner and Endresen wrote about it in intravenous anesthesia in The Lancet in 1965. Diazepam does not dissolve in water, and the solvents used to inject it probably irritated veins. In a study published in 1978, 87% of surgical patients given it undiluted felt pain at the injection. [[drug-lorazepam|Lorazepam]] was much gentler on the veins in the same study. In a study published in 1981, a version in a fat emulsion caused pain and vein inflammation less often. [[drug-midazolam|Midazolam]] is a later relative that dissolves in water.",
+  body: `
+    Leo Sternbach, a chemist at Hoffmann-La Roche in New Jersey, recalled that he was told to stop work on this group of drugs and kept going unofficially.
+    It entered practice in 1963, and it was the most prescribed medicine in the United States from 1969 to 1982.
+
+    Stovner and Endresen wrote about it in intravenous anesthesia in The Lancet in 1965.
+    Diazepam does not dissolve in water, and the solvents used to inject it probably irritated veins.
+    In a study published in 1978, 87% of surgical patients given it undiluted felt pain at the injection.
+    [[drug-lorazepam|Lorazepam]] was much gentler on the veins in the same study.
+    In a study published in 1981, a version in a fat emulsion caused pain and vein inflammation less often.
+    [[drug-midazolam|Midazolam]] is a later relative that dissolves in water.
+  `,
   works: "Diazepam acts at GABA-A receptors, which quiet nerve cells.",
-  dose: "Before surgery in adults, 10 mg, preferably into a muscle. Before an electric shock to reset the heart rhythm in adults, 5 to 15 mg by vein, within 5 to 10 minutes of the procedure.",
-  spec: { family: "Benzodiazepine", made: "Leo Sternbach, 1959", approvals: "United States, injection in 1966", maker: "Roche (Valium)", route: "Intravenous or intramuscular", aka: "Valium", who: "Listed in 2025", formula: "C16H13ClN2O" },
-  sources: ["labDiaz", "rscValium", "sternbachOral", "stovner65", "selander81", "graham78", "kjzz", "labMid", "asa", "fdaValium", "whoEml", "pc3016"]
+  dose: `
+    Before surgery in adults, 10 mg, preferably into a muscle.
+    Before an electric shock to reset the heart rhythm in adults, 5 to 15 mg by vein, within 5 to 10 minutes of the procedure.
+  `,
+  spec: {
+    family: "Benzodiazepine",
+    made: "Leo Sternbach, 1959",
+    approvals: "United States, injection in 1966",
+    maker: "Roche (Valium)",
+    route: "Intravenous or intramuscular",
+    aka: "Valium",
+    who: "Listed in 2025",
+    formula: "C16H13ClN2O"
+  },
+  sources: [
+    "labDiaz", "rscValium", "sternbachOral", "stovner65", "selander81", "graham78", "kjzz", "labMid", "asa",
+    "fdaValium", "whoEml", "pc3016"
+  ]
 },
 {
-  id: "lorazepam", name: "Lorazepam", cls: "ben", year: 1977, yearIs: "approved in the US", who: "Stanley Bell", status: "use",
+  id: "lorazepam", name: "Lorazepam", cls: "ben", year: 1977, yearIs: "approved in the US",
+  who: "Stanley Bell", status: "use",
   one: "Before surgery lorazepam can ease anxiety and make events around the operation hard to remember.",
-  body: "Stanley Bell described how to make it in a patent assigned to the American Home Products Corporation. D. V. Heisterkamp and P. J. Cohen reported in 1975 on 69 patients given it, another drug or a placebo before regional anesthesia, which numbs one part of the body. Larger doses of lorazepam weakened memory for what happened afterward, and [[drug-diazepam|diazepam]] did not.\n\nThe FDA approved Ativan tablets for anxiety in 1977 and the injection in 1980. A 1978 study found that it irritated veins very little, while undiluted diazepam usually hurt. The label of the injection says that adding [[drug-scopolamine|scopolamine]] brings no benefit and may cause more sedation, hallucinations and irrational behavior. [[drug-flumazenil|Flumazenil]] can reverse its effects.",
+  body: `
+    Stanley Bell described how to make it in a patent assigned to the American Home Products Corporation.
+    D. V. Heisterkamp and P. J. Cohen reported in 1975 on 69 patients given it, another drug or a placebo before regional anesthesia, which numbs one part of the body.
+    Larger doses of lorazepam weakened memory for what happened afterward, and [[drug-diazepam|diazepam]] did not.
+
+    The FDA approved Ativan tablets for anxiety in 1977 and the injection in 1980.
+    A 1978 study found that it irritated veins very little, while undiluted diazepam usually hurt.
+    The label of the injection says that adding [[drug-scopolamine|scopolamine]] brings no benefit and may cause more sedation, hallucinations and irrational behavior.
+    [[drug-flumazenil|Flumazenil]] can reverse its effects.
+  `,
   works: "Lorazepam makes GABA, a messenger that quiets nerve cells, bind more tightly to its receptor.",
-  dose: "Before surgery in adults, 0.05 mg/kg into a muscle, up to 4 mg. By vein, 2 mg or 0.044 mg/kg to start, whichever is smaller.",
-  spec: { family: "Benzodiazepine", made: "Stanley Bell, 1963 patent filing", approvals: "United States, tablets in 1977 and injection in 1980", maker: "Hikma, as packager of Ativan injection", route: "Intravenous or intramuscular", aka: "Ativan", who: "Listed in 2025", formula: "C15H10Cl2N2O2", form: "The molecule has two mirror image forms, and the drawing does not separate them." },
+  dose: `
+    Before surgery in adults, 0.05 mg/kg into a muscle, up to 4 mg.
+    By vein, 2 mg or 0.044 mg/kg to start, whichever is smaller.
+  `,
+  spec: {
+    family: "Benzodiazepine",
+    made: "Stanley Bell, 1963 patent filing",
+    approvals: "United States, tablets in 1977 and injection in 1980",
+    maker: "Hikma, as packager of Ativan injection",
+    route: "Intravenous or intramuscular",
+    aka: "Ativan",
+    who: "Listed in 2025",
+    formula: "C15H10Cl2N2O2",
+    form: "The molecule has two mirror image forms, and the drawing does not separate them."
+  },
   sources: ["labLoraz", "patLoraz", "heister75", "fdaLoraz", "graham78", "labFlum", "whoEml", "pc3958"]
 },
 {
-  id: "flumazenil", name: "Flumazenil", cls: "ban", year: 1987, yearIs: "first sold", who: "Walter Hunkeler", status: "use",
+  id: "flumazenil", name: "Flumazenil", cls: "ban", year: 1987, yearIs: "first sold", who: "Walter Hunkeler",
+  status: "use",
   one: "Flumazenil reverses the sedation caused by benzodiazepines, the drug family that includes [[drug-diazepam|diazepam]] and [[drug-midazolam|midazolam]].",
-  body: "Walter Hunkeler and his colleagues at Hoffmann-La Roche in Basel found the first antidote while looking for something else. In September 1979 they sedated a rat with diazepam and injected a related compound, and the rat got up and walked off before the injection was finished. They made flumazenil itself that October.\n\nIt went on sale in Switzerland and France in 1987 as Anexate, and the United States approved it in December 1991. Its US label warns that its use has been linked to seizures. In studies of sedation, 3 to 9% of patients became sleepy again after waking. It does not reverse opioids such as [[drug-fentanyl|fentanyl]].",
+  body: `
+    Walter Hunkeler and his colleagues at Hoffmann-La Roche in Basel found the first antidote while looking for something else.
+    In September 1979 they sedated a rat with diazepam and injected a related compound, and the rat got up and walked off before the injection was finished.
+    They made flumazenil itself that October.
+
+    It went on sale in Switzerland and France in 1987 as Anexate, and the United States approved it in December 1991.
+    Its US label warns that its use has been linked to seizures.
+    In studies of sedation, 3 to 9% of patients became sleepy again after waking.
+    It does not reverse opioids such as [[drug-fentanyl|fentanyl]].
+  `,
   works: "Flumazenil occupies the place on the receptor where benzodiazepines bind and keeps them off.",
-  dose: "After general anesthesia in adults, 0.2 mg by vein over 15 seconds. If the patient is not awake enough, the same dose can be repeated at 60-second intervals, up to 1 mg in total.",
-  spec: { family: "Imidazobenzodiazepine", made: "Hunkeler’s group at Roche, October 1979", approvals: "United States, 1991", maker: "Roche (Anexate, Romazicon)", route: "Intravenous", aka: "Anexate, Romazicon", who: "Not on the 2025 list", formula: "C15H14FN3O3" },
+  dose: `
+    After general anesthesia in adults, 0.2 mg by vein over 15 seconds.
+    If the patient is not awake enough, the same dose can be repeated at 60-second intervals, up to 1 mg in total.
+  `,
+  spec: {
+    family: "Imidazobenzodiazepine",
+    made: "Hunkeler’s group at Roche, October 1979",
+    approvals: "United States, 1991",
+    maker: "Roche (Anexate, Romazicon)",
+    route: "Intravenous",
+    aka: "Anexate, Romazicon",
+    who: "Not on the 2025 list",
+    formula: "C15H14FN3O3"
+  },
   sources: ["labFlum", "labDiaz", "hunkeler93", "fdaRomazicon", "whoEml", "pc3373"]
 },
 {
-  id: "physostigmine", name: "Physostigmine", cls: "rev", year: 1864, yearIs: "first used against atropine poisoning", who: "Niemetschek, Kleinwächter", status: "lim",
+  id: "physostigmine", name: "Physostigmine", cls: "rev", year: 1864,
+  yearIs: "first used against atropine poisoning", who: "Niemetschek, Kleinwächter", status: "lim",
   one: "Calabar beans contain physostigmine, an antidote to [[drug-atropine|atropine]] and [[drug-scopolamine|scopolamine]].",
-  body: "The beans were used in trials by ordeal in Old Calabar, and missionaries who came in 1846 put the deaths at about 120 a year. Robert Christison ate part of one in 1855 to study its effects. In Prague in 1864 an eye doctor named Kleinwächter was treating a young man poisoned by atropine. His colleague Niemetschek suggested an extract of the bean, and the patient improved dramatically.\n\nIn 1900 Jacob Pal of Vienna showed in a dog that physostigmine reverses [[drug-curare|curare]]. [[drug-neostigmine|Neostigmine]] was later made as one of 45 relatives of physostigmine. A 1997 paper recommended it for patients who wake abnormally from anesthesia because of drugs that block acetylcholine. The US injection was sold without approval, and a 2025 paper said its maker had recently stopped production.",
+  body: `
+    The beans were used in trials by ordeal in Old Calabar, and missionaries who came in 1846 put the deaths at about 120 a year.
+    Robert Christison ate part of one in 1855 to study its effects.
+    In Prague in 1864 an eye doctor named Kleinwächter was treating a young man poisoned by atropine.
+    His colleague Niemetschek suggested an extract of the bean, and the patient improved dramatically.
+
+    In 1900 Jacob Pal of Vienna showed in a dog that physostigmine reverses [[drug-curare|curare]].
+    [[drug-neostigmine|Neostigmine]] was later made as one of 45 relatives of physostigmine.
+    A 1997 paper recommended it for patients who wake abnormally from anesthesia because of drugs that block acetylcholine.
+    The US injection was sold without approval, and a 2025 paper said its maker had recently stopped production.
+  `,
   works: "Physostigmine blocks the enzyme that breaks down acetylcholine, a messenger between nerve cells, so more of it builds up.",
-  dose: "After anesthesia in adults, 0.5 to 1 mg into a muscle or by vein. By vein it is given no faster than 1 mg per minute.",
-  spec: { family: "Cholinesterase inhibitor from the Calabar bean", firstPatient: "Earliest found: Kleinwächter’s patient in Prague, 1864", approvals: "Not approved in the United States (2022 label)", maker: "Akorn (US injection)", route: "Intravenous or intramuscular", aka: "Eserine", who: "Not on the 2025 list", formula: "C15H21N3O2", form: "Given as the salicylate salt. The base is drawn.", left: "The US injection was never approved, and its maker recently stopped production" },
+  dose: `
+    After anesthesia in adults, 0.5 to 1 mg into a muscle or by vein.
+    By vein it is given no faster than 1 mg per minute.
+  `,
+  spec: {
+    family: "Cholinesterase inhibitor from the Calabar bean",
+    firstPatient: "Earliest found: Kleinwächter’s patient in Prague, 1864",
+    approvals: "Not approved in the United States (2022 label)",
+    maker: "Akorn (US injection)",
+    route: "Intravenous or intramuscular",
+    aka: "Eserine",
+    who: "Not on the 2025 list",
+    formula: "C15H21N3O2",
+    form: "Given as the salicylate salt. The base is drawn.",
+    left: "The US injection was never approved, and its maker recently stopped production"
+  },
   sources: ["labPhys", "martin97", "proud", "pal1900", "asa", "viets", "berg25", "whoEml", "pc5983"]
 },
 {
-  id: "edrophonium", name: "Edrophonium", cls: "rev", year: 1951, yearIs: "approved in the US", who: "A. R. Hunter", status: "lim",
+  id: "edrophonium", name: "Edrophonium", cls: "rev", year: 1951, yearIs: "approved in the US",
+  who: "A. R. Hunter", status: "lim",
   one: "Edrophonium starts to reverse muscle relaxants such as [[drug-curare|tubocurarine]] within a minute.",
-  body: "The United States approved it in May 1951 as Tensilon. The next year A. R. Hunter described it in the British Journal of Anaesthesia as a new drug against curare. Doctors also used it to test for myasthenia gravis, a disease that weakens the muscles.\n\nA 1982 study during [[drug-halothane|halothane]] anesthesia found that it reached its peak far sooner than [[drug-neostigmine|neostigmine]] and lasted about as long. It also needed less [[drug-atropine|atropine]] to keep the heart from slowing. It does not reverse the block from [[drug-sux|succinylcholine]]. A 2026 paper from Vienna says that the FDA discontinued the myasthenia test in 2018 over safety and false positive results, and that the drug is hard to get in many countries.",
+  body: `
+    The United States approved it in May 1951 as Tensilon.
+    The next year A. R. Hunter described it in the British Journal of Anaesthesia as a new drug against curare.
+    Doctors also used it to test for myasthenia gravis, a disease that weakens the muscles.
+
+    A 1982 study during [[drug-halothane|halothane]] anesthesia found that it reached its peak far sooner than [[drug-neostigmine|neostigmine]] and lasted about as long.
+    It also needed less [[drug-atropine|atropine]] to keep the heart from slowing.
+    It does not reverse the block from [[drug-sux|succinylcholine]].
+    A 2026 paper from Vienna says that the FDA discontinued the myasthenia test in 2018 over safety and false positive results, and that the drug is hard to get in many countries.
+  `,
   works: "Edrophonium blocks the enzyme that breaks down acetylcholine, the messenger from nerve to muscle.",
   dose: "To reverse a muscle relaxant in adults, 10 mg by vein over 30 to 45 seconds, repeated as needed up to 40 mg.",
-  spec: { family: "Cholinesterase inhibitor", approvals: "United States, 1951", route: "Intravenous or intramuscular", aka: "Tensilon, Enlon", who: "Not on the 2025 list", formula: "C10H16NO+", form: "Given as the chloride salt. The positive ion is drawn.", left: "Its test for myasthenia gravis was discontinued in 2018 over safety and false results" },
-  sources: ["labEnlon", "fdaTensilon", "hunter52", "viennaEdro", "cronnelly82", "fdaEnlon", "whoEml", "pc3202"]
+  spec: {
+    family: "Cholinesterase inhibitor",
+    approvals: "United States, 1951",
+    route: "Intravenous or intramuscular",
+    aka: "Tensilon, Enlon",
+    who: "Not on the 2025 list",
+    formula: "C10H16NO+",
+    form: "Given as the chloride salt. The positive ion is drawn.",
+    left: "Its test for myasthenia gravis was discontinued in 2018 over safety and false results"
+  },
+  sources: [
+    "labEnlon", "fdaTensilon", "hunter52", "viennaEdro", "cronnelly82", "fdaEnlon", "whoEml", "pc3202"
+  ]
 },
 {
-  id: "oxygen", name: "Oxygen", cls: "oth", year: 1868, yearIs: "recommended with nitrous oxide", who: "Carl Wilhelm Scheele, Joseph Priestley, Edmund Andrews", status: "use",
+  id: "oxygen", name: "Oxygen", cls: "oth", year: 1868, yearIs: "recommended with nitrous oxide",
+  who: "Carl Wilhelm Scheele, Joseph Priestley, Edmund Andrews", status: "use",
   one: "Patients under general anesthesia breathe oxygen as part of the gas supply.",
-  body: "Carl Wilhelm Scheele isolated the gas in 1772 and Joseph Priestley in 1774. Reports in 1781 described the use of oxygen to revive newborns in Paris, where the obstetrician François Chaussier had built a machine to make the gas. In 1868 the Chicago surgeon Edmund Andrews urged adding it to [[drug-nitrous|nitrous oxide]] for dental work, while [[person-colton|Gardner Quincy Colton]] believed that only pure nitrous oxide would do.\n\nOxygen was costly to make and hard to give without a break, which held back its use as a treatment. John Scott Haldane, who studied breathing, pioneered it early in the 1900s. By the mid 1950s doctors knew that oxygen was blinding premature babies, and they cut back on it. In 1973 [[case-sudbury|crossed gas lines]] at a hospital in Sudbury, Ontario, killed at least nine people.",
+  body: `
+    Carl Wilhelm Scheele isolated the gas in 1772 and Joseph Priestley in 1774.
+    Reports in 1781 described the use of oxygen to revive newborns in Paris, where the obstetrician François Chaussier had built a machine to make the gas.
+    In 1868 the Chicago surgeon Edmund Andrews urged adding it to [[drug-nitrous|nitrous oxide]] for dental work, while [[person-colton|Gardner Quincy Colton]] believed that only pure nitrous oxide would do.
+
+    Oxygen was costly to make and hard to give without a break, which held back its use as a treatment.
+    John Scott Haldane, who studied breathing, pioneered it early in the 1900s.
+    By the mid 1950s doctors knew that oxygen was blinding premature babies, and they cut back on it.
+    In 1973 [[case-sudbury|crossed gas lines]] at a hospital in Sudbury, Ontario, killed at least nine people.
+  `,
   works: "Every tissue needs a steady supply of oxygen to make energy in its cells.",
-  dose: "During general anesthesia about 30% oxygen is usually enough, and it can be raised to 100%. In a gas mixture it is kept at 21% or more.",
-  spec: { family: "Medical gas", made: "Carl Wilhelm Scheele, 1772, and Joseph Priestley, 1774", route: "Inhaled", who: "Listed in 2025", formula: "O2" },
+  dose: `
+    During general anesthesia about 30% oxygen is usually enough, and it can be raised to 100%.
+    In a gas mixture it is kept at 21% or more.
+  `,
+  spec: {
+    family: "Medical gas",
+    made: "Carl Wilhelm Scheele, 1772, and Joseph Priestley, 1774",
+    route: "Inhaled",
+    who: "Listed in 2025",
+    formula: "O2"
+  },
   sources: ["spcOxygen", "stratling02", "asa", "sternbachVaron", "reedy04", "cbcSudbury", "whoEml", "pc977"]
 },
 {
-  id: "mivacurium", name: "Mivacurium", cls: "rel", year: 1988, yearIs: "first patients reported", who: "John Savarese and colleagues", status: "use",
+  id: "mivacurium", name: "Mivacurium", cls: "rel", year: 1988, yearIs: "first patients reported",
+  who: "John Savarese and colleagues", status: "use",
   one: "Mivacurium is a short-acting muscle relaxant that an enzyme in the blood breaks down.",
-  body: "Chemists at Burroughs Wellcome developed it with doctors at the Massachusetts General Hospital. Its paralysis lasts about 2 to 2.5 times as long as that of [[drug-sux|succinylcholine]], which the same enzyme breaks down. In an early study of 97 patients, some had a red face for a few minutes as histamine rose in the blood.\n\nAbout one person in 2,500 inherits two copies of a gene for a weak form of the enzyme, and is extremely sensitive to the drug. A French center measured the paralysis in patients sent to it for a long block. It lasted 301 minutes on average after mivacurium and 90 minutes after succinylcholine.\n\nThe FDA approved the drug in January 1992. Abbott stopped selling it in 2006, and the FDA found that safety was not the reason. A related relaxant, [[drug-cisatracurium|cisatracurium]], does not need the enzyme.\n\nSee also [[drug-gantacurium|gantacurium]].",
+  body: `
+    Chemists at Burroughs Wellcome developed it with doctors at the Massachusetts General Hospital.
+    Its paralysis lasts about 2 to 2.5 times as long as that of [[drug-sux|succinylcholine]], which the same enzyme breaks down.
+    In an early study of 97 patients, some had a red face for a few minutes as histamine rose in the blood.
+
+    About one person in 2,500 inherits two copies of a gene for a weak form of the enzyme, and is extremely sensitive to the drug.
+    A French center measured the paralysis in patients sent to it for a long block.
+    It lasted 301 minutes on average after mivacurium and 90 minutes after succinylcholine.
+
+    The FDA approved the drug in January 1992.
+    Abbott stopped selling it in 2006, and the FDA found that safety was not the reason.
+    A related relaxant, [[drug-cisatracurium|cisatracurium]], does not need the enzyme.
+
+    See also [[drug-gantacurium|gantacurium]].
+  `,
   works: "Mivacurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: "For healthy adults, 0.07 to 0.25 mg/kg by vein. The block then lasts about 13 to 23 minutes.",
-  spec: { family: "Benzylisoquinoline", made: "Burroughs Wellcome and the Massachusetts General Hospital", firstPatient: "Earliest found: 72 patients, reported in May 1988", approvals: "United States, January 22, 1992", maker: "Aspen (United Kingdom)", route: "Intravenous", aka: "Mivacron, BW B1090U", who: "Not on the 2025 list", formula: "C58H80N2O14+2", form: "Given as the chloride salt. The positive ion is drawn. It is a mixture of three stereoisomers, forms that differ only in how their atoms point in space." },
-  sources: ["miva88", "mivaUk", "mivaHist", "miva89", "mivaLab", "mivaLong", "mivaFr", "cisLab", "savMiva", "mivaFda", "whoEml", "pc5281042"]
+  spec: {
+    family: "Benzylisoquinoline",
+    made: "Burroughs Wellcome and the Massachusetts General Hospital",
+    firstPatient: "Earliest found: 72 patients, reported in May 1988",
+    approvals: "United States, January 22, 1992",
+    maker: "Aspen (United Kingdom)",
+    route: "Intravenous",
+    aka: "Mivacron, BW B1090U",
+    who: "Not on the 2025 list",
+    formula: "C58H80N2O14+2",
+    form: `
+      Given as the chloride salt.
+      The positive ion is drawn.
+      It is a mixture of three stereoisomers, forms that differ only in how their atoms point in space.
+    `
+  },
+  sources: [
+    "miva88", "mivaUk", "mivaHist", "miva89", "mivaLab", "mivaLong", "mivaFr", "cisLab", "savMiva", "mivaFda",
+    "whoEml", "pc5281042"
+  ]
 },
 {
-  id: "cisatracurium", name: "Cisatracurium", cls: "rel", year: 1995, yearIs: "first patients reported", who: "Mary Jackson, James Wisowaty", status: "use",
+  id: "cisatracurium", name: "Cisatracurium", cls: "rel", year: 1995, yearIs: "first patients reported",
+  who: "Mary Jackson, James Wisowaty", status: "use",
   from: "atracurium",
   one: "Cisatracurium is one of the ten molecules in the relaxant [[drug-atracurium|atracurium]], sold on its own.",
-  body: "Mary Jackson and James Wisowaty made it at Burroughs Wellcome in 1989. The company tested six of the ten molecules in anesthetized cats. At large doses, all but cisatracurium affected the heart and blood vessels. It makes up about 15% of atracurium. It is three to four times as potent, and it does not release histamine.\n\nA report on 99 surgical patients came out in May 1995, and the FDA approved the drug that December.\n\nIt is too slow for [[tech-rapid-sequence|rapid sequence intubation]], in which the breathing tube must go in fast. In intensive care, a French trial of 340 patients with severe lung failure, published in 2010, found better survival at 90 days once the figures were adjusted. A larger trial of 1,006 patients, published in 2019, was stopped early and found no significant difference in deaths at 90 days.\n\nSee also [[drug-gantacurium|gantacurium]].",
-  works: "It competes with acetylcholine for the receptors on muscle. Most of it falls apart by itself at the body’s acidity and temperature, without the liver or kidneys.",
+  body: `
+    Mary Jackson and James Wisowaty made it at Burroughs Wellcome in 1989.
+    The company tested six of the ten molecules in anesthetized cats.
+    At large doses, all but cisatracurium affected the heart and blood vessels.
+    It makes up about 15% of atracurium.
+    It is three to four times as potent, and it does not release histamine.
+
+    A report on 99 surgical patients came out in May 1995, and the FDA approved the drug that December.
+
+    It is too slow for [[tech-rapid-sequence|rapid sequence intubation]], in which the breathing tube must go in fast.
+    In intensive care, a French trial of 340 patients with severe lung failure, published in 2010, found better survival at 90 days once the figures were adjusted.
+    A larger trial of 1,006 patients, published in 2019, was stopped early and found no significant difference in deaths at 90 days.
+
+    See also [[drug-gantacurium|gantacurium]].
+  `,
+  works: `
+    It competes with acetylcholine for the receptors on muscle.
+    Most of it falls apart by itself at the body’s acidity and temperature, without the liver or kidneys.
+  `,
   dose: "For a breathing tube in adults, 0.15 to 0.2 mg/kg by vein.",
-  spec: { family: "Benzylisoquinoline, one isomer of atracurium", made: "Mary Jackson and James Wisowaty, Burroughs Wellcome, 1989", firstPatient: "Earliest found: 68 children, reported in January 1995", approvals: "United States, December 15, 1995", maker: "AbbVie (Nimbex)", route: "Intravenous", aka: "Nimbex, 51W89", who: "Not on the 2025 list, which has atracurium", formula: "C53H72N2O12+2", form: "Given as the besylate salt. The positive ion is drawn. It is a single isomer, shown by the wedges." },
-  sources: ["cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial", "meretojaCis", "whoEml", "pc62887"]
+  spec: {
+    family: "Benzylisoquinoline, one isomer of atracurium",
+    made: "Mary Jackson and James Wisowaty, Burroughs Wellcome, 1989",
+    firstPatient: "Earliest found: 68 children, reported in January 1995",
+    approvals: "United States, December 15, 1995",
+    maker: "AbbVie (Nimbex)",
+    route: "Intravenous",
+    aka: "Nimbex, 51W89",
+    who: "Not on the 2025 list, which has atracurium",
+    formula: "C53H72N2O12+2",
+    form: "Given as the besylate salt. The positive ion is drawn. It is a single isomer, shown by the wedges."
+  },
+  sources: [
+    "cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial", "meretojaCis",
+    "whoEml", "pc62887"
+  ]
 },
 {
-  id: "gallamine", name: "Gallamine", cls: "rel", year: 1949, yearIs: "first clinical use", who: "Daniel Bovet", status: "gone",
+  id: "gallamine", name: "Gallamine", cls: "rel", year: 1949, yearIs: "first clinical use",
+  who: "Daniel Bovet", status: "gone",
   one: "Gallamine was the first synthetic nondepolarizing muscle relaxant used in patients.",
-  body: "Daniel Bovet and two colleagues described it in 1947. William Mushin and colleagues at the Welsh National School of Medicine gave it to patients in 1949. Bovet’s search for [[drug-curare|curare]] substitutes also led to [[drug-sux|succinylcholine]], and he won the Nobel Prize in 1957.\n\nThe drug makes the heart beat faster, by blocking the vagus, the nerve that slows the heart, and by making nerves in the heart release norepinephrine. It stays in the body more than five times as long when the kidneys have failed. A patient with failed kidneys could not breathe well after surgery with gallamine, in a report from 1950. Doctors no longer use it. The FDA lists its American brand, Flaxedil, as discontinued.",
-  works: "Gallamine blocks acetylcholine at the receptors on muscle without setting them off. Three positively charged nitrogen atoms explain its effect on the vagus nerve.",
-  spec: { made: "Daniel Bovet, with Depierre and de Lestrange, 1947", firstPatient: "1949, Welsh National School of Medicine", maker: "Davis and Geck (United States)", route: "Injected", left: "Discontinued in the United States, date not given", aka: "Flaxedil, gallamine triethiodide", who: "Not on the 2025 list", formula: "C24H45N3O3", form: "It was given as the triethiodide salt. The base is drawn." },
-  sources: ["asa", "flaxFirst", "bovetLecture", "miller", "bovetBio", "oldRelaxants", "flaxFda", "whoEml", "pc67425"]
+  body: `
+    Daniel Bovet and two colleagues described it in 1947.
+    William Mushin and colleagues at the Welsh National School of Medicine gave it to patients in 1949.
+    Bovet’s search for [[drug-curare|curare]] substitutes also led to [[drug-sux|succinylcholine]], and he won the Nobel Prize in 1957.
+
+    The drug makes the heart beat faster, by blocking the vagus, the nerve that slows the heart, and by making nerves in the heart release norepinephrine.
+    It stays in the body more than five times as long when the kidneys have failed.
+    A patient with failed kidneys could not breathe well after surgery with gallamine, in a report from 1950.
+    Doctors no longer use it.
+    The FDA lists its American brand, Flaxedil, as discontinued.
+  `,
+  works: `
+    Gallamine blocks acetylcholine at the receptors on muscle without setting them off.
+    Three positively charged nitrogen atoms explain its effect on the vagus nerve.
+  `,
+  spec: {
+    made: "Daniel Bovet, with Depierre and de Lestrange, 1947",
+    firstPatient: "1949, Welsh National School of Medicine",
+    maker: "Davis and Geck (United States)",
+    route: "Injected",
+    left: "Discontinued in the United States, date not given",
+    aka: "Flaxedil, gallamine triethiodide",
+    who: "Not on the 2025 list",
+    formula: "C24H45N3O3",
+    form: "It was given as the triethiodide salt. The base is drawn."
+  },
+  sources: [
+    "asa", "flaxFirst", "bovetLecture", "miller", "bovetBio", "oldRelaxants", "flaxFda", "whoEml", "pc67425"
+  ]
 },
 {
-  id: "gantacurium", name: "Gantacurium", cls: "rel", year: 2004, yearIs: "first volunteers reported", who: "John Savarese", status: "unknown",
+  id: "gantacurium", name: "Gantacurium", cls: "rel", year: 2004, yearIs: "first volunteers reported",
+  who: "John Savarese", status: "unknown",
   one: "Gantacurium is an experimental relaxant that a common amino acid switches off within minutes.",
-  body: "Researchers wanted a drug as fast and short as [[drug-sux|succinylcholine]] that works without first setting off the muscle. Gantacurium was the first of a new chemical family, the chlorofumarates. In 2004 M. R. Belmont and colleagues reported a test in 31 volunteers. It acted fast and wore off very quickly. At higher doses it also had brief effects on the heart and blood vessels, which pointed to a release of histamine.\n\nThe amino acid cysteine takes the place of a chlorine atom in the molecule. In monkeys, extra cysteine ended the block within two to three minutes. In 2018 the same laboratory described a related compound, meant to keep the short action without the histamine. A review that year still asked whether gantacurium might replace succinylcholine. [[drug-mivacurium|Mivacurium]], a short-acting relaxant from the same lead researcher, did reach patients.",
+  body: `
+    Researchers wanted a drug as fast and short as [[drug-sux|succinylcholine]] that works without first setting off the muscle.
+    Gantacurium was the first of a new chemical family, the chlorofumarates.
+    In 2004 M. R. Belmont and colleagues reported a test in 31 volunteers.
+    It acted fast and wore off very quickly.
+    At higher doses it also had brief effects on the heart and blood vessels, which pointed to a release of histamine.
+
+    The amino acid cysteine takes the place of a chlorine atom in the molecule.
+    In monkeys, extra cysteine ended the block within two to three minutes.
+    In 2018 the same laboratory described a related compound, meant to keep the short action without the histamine.
+    A review that year still asked whether gantacurium might replace succinylcholine.
+    [[drug-mivacurium|Mivacurium]], a short-acting relaxant from the same lead researcher, did reach patients.
+  `,
   works: "It keeps acetylcholine from acting on the muscle, without setting the muscle off.",
-  spec: { family: "Chlorofumarate", firstPatient: "Volunteers, reported in April 2004", aka: "GW280430A, AV430A", who: "Not on the 2025 list", formula: "C53H69ClN2O14+2", form: "The positive ion is drawn. It is a single isomer." },
-  sources: ["gantaMonkey", "gantaRev", "gantaVol", "gantaCys", "gantaNext", "mivaHist", "mivaFr", "whoEml", "pc10102486"]
+  spec: {
+    family: "Chlorofumarate",
+    firstPatient: "Volunteers, reported in April 2004",
+    aka: "GW280430A, AV430A",
+    who: "Not on the 2025 list",
+    formula: "C53H69ClN2O14+2",
+    form: "The positive ion is drawn. It is a single isomer."
+  },
+  sources: [
+    "gantaMonkey", "gantaRev", "gantaVol", "gantaCys", "gantaNext", "mivaHist", "mivaFr", "whoEml",
+    "pc10102486"
+  ]
 },
 {
-  id: "carfentanil", name: "Carfentanil", cls: "opi", year: 1986, yearIs: "first veterinary use", who: "Wildlife Laboratories", status: "gone",
+  id: "carfentanil", name: "Carfentanil", cls: "opi", year: 1986, yearIs: "first veterinary use",
+  who: "Wildlife Laboratories", status: "gone",
   from: "fentanyl",
   one: "Carfentanil is an opioid for large animals and was never meant for people.",
-  body: "Veterinarians have used this relative of [[drug-fentanyl|fentanyl]] since 1986, mainly to make big animals lie still. It is too strong for people, and it has no approved use as a medicine for them.\n\nIn 2002 Russian forces used a chemical aerosol to free hostages in a [[case-moscow|Moscow theater]]. British chemists later examined clothing from two survivors and urine from a third. They found traces of carfentanil and [[drug-remifentanil|remifentanil]]. Their paper blames 125 deaths on the aerosol together with poor medical care.\n\nThe drug later turned up in the illegal supply and was tied to hundreds of deaths and poisonings, notably in North America. In February 2017 China announced controls on it from March 1. That December the WHO backed its expert committee, which had asked for the strictest international control. Veterinary groups feared that it would be harder to get for large animals. In 2018 the FDA withdrew approval of the American product, Wildnil, at its maker’s request.",
+  body: `
+    Veterinarians have used this relative of [[drug-fentanyl|fentanyl]] since 1986, mainly to make big animals lie still.
+    It is too strong for people, and it has no approved use as a medicine for them.
+
+    In 2002 Russian forces used a chemical aerosol to free hostages in a [[case-moscow|Moscow theater]].
+    British chemists later examined clothing from two survivors and urine from a third.
+    They found traces of carfentanil and [[drug-remifentanil|remifentanil]].
+    Their paper blames 125 deaths on the aerosol together with poor medical care.
+
+    The drug later turned up in the illegal supply and was tied to hundreds of deaths and poisonings, notably in North America.
+    In February 2017 China announced controls on it from March 1.
+    That December the WHO backed its expert committee, which had asked for the strictest international control.
+    Veterinary groups feared that it would be harder to get for large animals.
+    In 2018 the FDA withdrew approval of the American product, Wildnil, at its maker’s request.
+  `,
   works: "Carfentanil binds tightly to mu opioid receptors, and less tightly to two related kinds.",
-  spec: { family: "Opioid, a relative of fentanyl", approvals: "United States, for animals only. Withdrawn April 9, 2018", maker: "Wildlife Laboratories (United States)", left: "No longer made or sold. US approval ended April 9, 2018", aka: "Wildnil", who: "Not on the 2025 list", formula: "C24H30N2O3", form: "It was sold as the citrate salt. The base is drawn.", route: "Injected, in animals only" },
+  spec: {
+    family: "Opioid, a relative of fentanyl",
+    approvals: "United States, for animals only. Withdrawn April 9, 2018",
+    maker: "Wildlife Laboratories (United States)",
+    left: "No longer made or sold. US approval ended April 9, 2018",
+    aka: "Wildnil",
+    who: "Not on the 2025 list",
+    formula: "C24H30N2O3",
+    form: "It was sold as the citrate salt. The base is drawn.",
+    route: "Injected, in animals only"
+  },
   sources: ["whoCarf", "trs1009", "fentSeries", "riches", "deaChina", "wildnil", "whoEml", "pc62156"],
   leftYear: 2018
 },
 {
-  id: "oliceridine", name: "Oliceridine", cls: "opi", year: 2014, yearIs: "first volunteers reported", who: "Xiao-Tao Chen and colleagues", status: "lim",
+  id: "oliceridine", name: "Oliceridine", cls: "opi", year: 2014, yearIs: "first volunteers reported",
+  who: "Xiao-Tao Chen and colleagues", status: "lim",
   one: "Oliceridine is an opioid designed to relieve pain with fewer side effects than [[drug-morphine|morphine]].",
-  body: "An opioid can set off two kinds of signal inside a cell, one through G proteins and one through a protein called beta-arrestin. Mice that lacked beta-arrestin 2 got more pain relief from morphine and fewer side effects. Chemists at Trevena in Pennsylvania therefore looked for a drug that favors the G protein signal. The first study in people appeared in 2014.\n\nIn a later trial, a combined score of breathing trouble did not differ significantly between oliceridine and morphine. In October 2018 a committee that advises the FDA voted eight to seven against approval. In November the agency turned the drug down and asked for more data on its effect on the heart’s rhythm. It approved the drug in August 2020. Trevena stopped selling it at the end of 2024 for business and financial reasons. China approved it in April 2023. Doctors there have compared it with [[drug-sufentanil|sufentanil]].\n\nSee also [[field-pain|pain medicine]].",
+  body: `
+    An opioid can set off two kinds of signal inside a cell, one through G proteins and one through a protein called beta-arrestin.
+    Mice that lacked beta-arrestin 2 got more pain relief from morphine and fewer side effects.
+    Chemists at Trevena in Pennsylvania therefore looked for a drug that favors the G protein signal.
+    The first study in people appeared in 2014.
+
+    In a later trial, a combined score of breathing trouble did not differ significantly between oliceridine and morphine.
+    In October 2018 a committee that advises the FDA voted eight to seven against approval.
+    In November the agency turned the drug down and asked for more data on its effect on the heart’s rhythm.
+    It approved the drug in August 2020.
+    Trevena stopped selling it at the end of 2024 for business and financial reasons.
+    China approved it in April 2023.
+    Doctors there have compared it with [[drug-sufentanil|sufentanil]].
+
+    See also [[field-pain|pain medicine]].
+  `,
   works: "Oliceridine turns on the mu opioid receptor and favors one of its two signals, the one through G proteins.",
-  dose: "For severe short-term pain in adults, 1.5 mg by vein to start. Patients who press a button for more get 0.35 mg each time, at least 6 minutes apart. The limit is 27 mg a day, because more may disturb the heart’s rhythm.",
-  spec: { made: "Trevena, King of Prussia, Pennsylvania", firstPatient: "Volunteers, reported in January 2014", approvals: "United States, August 7, 2020 and China, April 2023", maker: "Trevena (United States, until 2024)", route: "Intravenous", left: "Business and financial reasons, December 31, 2024 (United States)", aka: "Olinvyk, TRV130", who: "Not on the 2025 list", formula: "C22H30N2O2S", form: "Given as the fumarate salt. The base is drawn. It is a single mirror image form, shown by the wedge." },
-  sources: ["oliMade", "oliRev", "oliFirst", "azevedoBias", "trevCrl", "oliFda", "oliSec", "oliChina", "oliLab", "whoEml", "pc66553195"]
+  dose: `
+    For severe short-term pain in adults, 1.5 mg by vein to start.
+    Patients who press a button for more get 0.35 mg each time, at least 6 minutes apart.
+    The limit is 27 mg a day, because more may disturb the heart’s rhythm.
+  `,
+  spec: {
+    made: "Trevena, King of Prussia, Pennsylvania",
+    firstPatient: "Volunteers, reported in January 2014",
+    approvals: "United States, August 7, 2020 and China, April 2023",
+    maker: "Trevena (United States, until 2024)",
+    route: "Intravenous",
+    left: "Business and financial reasons, December 31, 2024 (United States)",
+    aka: "Olinvyk, TRV130",
+    who: "Not on the 2025 list",
+    formula: "C22H30N2O2S",
+    form: `
+      Given as the fumarate salt.
+      The base is drawn.
+      It is a single mirror image form, shown by the wedge.
+    `
+  },
+  sources: [
+    "oliMade", "oliRev", "oliFirst", "azevedoBias", "trevCrl", "oliFda", "oliSec", "oliChina", "oliLab",
+    "whoEml", "pc66553195"
+  ]
 },
 {
-  id: "tetracaine", name: "Tetracaine", cls: "loc", year: 1933, yearIs: "first clinical use", who: "Otto Eisleb", status: "use",
+  id: "tetracaine", name: "Tetracaine", cls: "loc", year: 1933, yearIs: "first clinical use",
+  who: "Otto Eisleb", status: "use",
   from: "procaine",
   one: "In 1928 the German chemist Otto Eisleb made tetracaine, a relative of [[drug-procaine|procaine]] that is used for spinal anesthesia of two to three hours.",
-  body: "Doctors first used it in 1933. The American patent of 1932 says that it numbs strongly without irritating. Eisleb later made [[drug-meperidine|meperidine]] with the pharmacologist Otto Schaumann.\n\nTetracaine became a drug for [[tech-spinal|spinal anesthesia]], an injection into the fluid around the spinal nerves. In 1992 two doctors used it on the surface of the eye for cataract surgery. The WHO lists it as eye drops.\n\nA trial published in 1997 compared spinal tetracaine with and without [[drug-phenylephrine|phenylephrine]]. Pain or odd feelings in the legs or buttocks followed in 10 patients who got both drugs and in one who got tetracaine without it.",
-  works: "Tetracaine steadies the membrane of a nerve cell, so that the nerve’s signal neither starts nor travels. Enzymes in the blood break it down.",
-  dose: "For spinal anesthesia of the perineum and legs, 10 mg. For anesthesia up to the lower edge of the ribs, 15 to 20 mg, but more than 15 mg is rarely needed.",
-  spec: { family: "Ester local anesthetic", made: "Otto Eisleb, 1928", firstPatient: "1933, by Kless", maker: "BPI Labs (2020 label)", route: "Spinal, or as eye drops", aka: "Amethocaine", who: "Listed in 2025, as eye drops", formula: "C15H24N2O2", form: "Given as the hydrochloride salt. The base is drawn." },
+  body: `
+    Doctors first used it in 1933.
+    The American patent of 1932 says that it numbs strongly without irritating.
+    Eisleb later made [[drug-meperidine|meperidine]] with the pharmacologist Otto Schaumann.
+
+    Tetracaine became a drug for [[tech-spinal|spinal anesthesia]], an injection into the fluid around the spinal nerves.
+    In 1992 two doctors used it on the surface of the eye for cataract surgery.
+    The WHO lists it as eye drops.
+
+    A trial published in 1997 compared spinal tetracaine with and without [[drug-phenylephrine|phenylephrine]].
+    Pain or odd feelings in the legs or buttocks followed in 10 patients who got both drugs and in one who got tetracaine without it.
+  `,
+  works: `
+    Tetracaine steadies the membrane of a nerve cell, so that the nerve’s signal neither starts nor travels.
+    Enzymes in the blood break it down.
+  `,
+  dose: `
+    For spinal anesthesia of the perineum and legs, 10 mg.
+    For anesthesia up to the lower edge of the ribs, 15 to 20 mg, but more than 15 mg is rarely needed.
+  `,
+  spec: {
+    family: "Ester local anesthetic",
+    made: "Otto Eisleb, 1928",
+    firstPatient: "1933, by Kless",
+    maker: "BPI Labs (2020 label)",
+    route: "Spinal, or as eye drops",
+    aka: "Amethocaine",
+    who: "Listed in 2025, as eye drops",
+    formula: "C15H24N2O2",
+    form: "Given as the hydrochloride salt. The base is drawn."
+  },
   sources: ["asa", "mather", "tetraLab", "tetraPat", "whoEml", "tetraTns", "pc5411"]
 },
 {
-  id: "cinchocaine", name: "Cinchocaine", cls: "loc", year: 1929, yearIs: "first clinical use", who: "Karl Miescher", status: "lim",
+  id: "cinchocaine", name: "Cinchocaine", cls: "loc", year: 1929, yearIs: "first clinical use",
+  who: "Karl Miescher", status: "lim",
   one: "Cinchocaine, also called dibucaine, is a local anesthetic that is used in a blood test for an abnormal enzyme.",
-  body: "Karl Miescher made it for the Swiss company Ciba, which sold it as Nupercaine. It reached patients in 1929 and was the first synthetic local anesthetic of the amide type on the market. The amide type also includes [[drug-lidocaine|lidocaine]].\n\nIn 1947 it was the drug in the spinal injections of [[case-woolley-roe|Albert Woolley and Cecil Roe]], who were both left paralyzed. The trial judge found that phenol had seeped into the glass ampoules and done the damage.\n\nWerner Kalow’s group in Toronto introduced the blood test in 1957. It finds people with an abnormal form of the blood enzyme, in whom [[drug-sux|succinylcholine]] can last far too long. In people with two copies of the faulty gene, the paralysis lasts four to eight hours. The FDA lists an injection called Heavy Solution Nupercaine as discontinued, and dibucaine is now used as an ointment for hemorrhoids and small burns.\n\nSee also [[drug-tetracaine|tetracaine]].",
+  body: `
+    Karl Miescher made it for the Swiss company Ciba, which sold it as Nupercaine.
+    It reached patients in 1929 and was the first synthetic local anesthetic of the amide type on the market.
+    The amide type also includes [[drug-lidocaine|lidocaine]].
+
+    In 1947 it was the drug in the spinal injections of [[case-woolley-roe|Albert Woolley and Cecil Roe]], who were both left paralyzed.
+    The trial judge found that phenol had seeped into the glass ampoules and done the damage.
+
+    Werner Kalow’s group in Toronto introduced the blood test in 1957.
+    It finds people with an abnormal form of the blood enzyme, in whom [[drug-sux|succinylcholine]] can last far too long.
+    In people with two copies of the faulty gene, the paralysis lasts four to eight hours.
+    The FDA lists an injection called Heavy Solution Nupercaine as discontinued, and dibucaine is now used as an ointment for hemorrhoids and small burns.
+
+    See also [[drug-tetracaine|tetracaine]].
+  `,
   works: "Cinchocaine keeps a nerve from sending its signal along.",
-  disagree: "One history says that Miescher made it in 1911, and another says 1925. He applied for a German patent in May 1926.",
-  spec: { family: "Amide local anesthetic", made: "Karl Miescher, Ciba, Basel", firstPatient: "1929", maker: "Ciba, later Novartis (Nupercaine)", route: "Once spinal, now on the skin", aka: "Dibucaine, Nupercaine", who: "Not on the 2025 list", formula: "C20H29N3O2", form: "The injection held the hydrochloride salt. The base is drawn.", left: "The spinal injection was discontinued in the United States" },
-  sources: ["dibuTox", "miller", "dibuPat", "asa", "roeCourt", "dibuMono", "labLid", "dibuFda", "bupHist", "whoEml", "pc3025"]
+  disagree: `
+    One history says that Miescher made it in 1911, and another says 1925.
+    He applied for a German patent in May 1926.
+  `,
+  spec: {
+    family: "Amide local anesthetic",
+    made: "Karl Miescher, Ciba, Basel",
+    firstPatient: "1929",
+    maker: "Ciba, later Novartis (Nupercaine)",
+    route: "Once spinal, now on the skin",
+    aka: "Dibucaine, Nupercaine",
+    who: "Not on the 2025 list",
+    formula: "C20H29N3O2",
+    form: "The injection held the hydrochloride salt. The base is drawn.",
+    left: "The spinal injection was discontinued in the United States"
+  },
+  sources: [
+    "dibuTox", "miller", "dibuPat", "asa", "roeCourt", "dibuMono", "labLid", "dibuFda", "bupHist", "whoEml",
+    "pc3025"
+  ]
 },
 {
-  id: "chloroprocaine", name: "Chloroprocaine", cls: "loc", year: 1952, yearIs: "first clinical report", who: "F. F. Foldes, P. G. McNall", status: "use",
+  id: "chloroprocaine", name: "Chloroprocaine", cls: "loc", year: 1952, yearIs: "first clinical report",
+  who: "F. F. Foldes, P. G. McNall", status: "use",
   from: "procaine",
   one: "Chloroprocaine is a short-acting local anesthetic that an enzyme in the blood quickly destroys.",
-  body: "F. F. Foldes and P. G. McNall described it in 1952. Its molecule is [[drug-procaine|procaine]] with one chlorine atom in place of a hydrogen. A preservative, sodium bisulfite, was added after 1956.\n\nAround 1980 doctors reported nerve damage in several women who had an epidural during labor. A large dose meant for the [[tech-epidural|epidural space]] outside the spinal sac had apparently entered the fluid inside it by accident. Doctors then gave up the drug for spinal anesthesia. Whether the drug or the preservative did the harm was still not settled in a review from 2014.\n\nIt came back in this century for short operations, because spinal [[drug-lidocaine|lidocaine]] often left patients with nerve symptoms for a while. In 2005 a hospital in Seattle reported its first ten months of use. The FDA approved a version made for spinal use in 2017.",
+  body: `
+    F. F. Foldes and P. G. McNall described it in 1952.
+    Its molecule is [[drug-procaine|procaine]] with one chlorine atom in place of a hydrogen.
+    A preservative, sodium bisulfite, was added after 1956.
+
+    Around 1980 doctors reported nerve damage in several women who had an epidural during labor.
+    A large dose meant for the [[tech-epidural|epidural space]] outside the spinal sac had apparently entered the fluid inside it by accident.
+    Doctors then gave up the drug for spinal anesthesia.
+    Whether the drug or the preservative did the harm was still not settled in a review from 2014.
+
+    It came back in this century for short operations, because spinal [[drug-lidocaine|lidocaine]] often left patients with nerve symptoms for a while.
+    In 2005 a hospital in Seattle reported its first ten months of use.
+    The FDA approved a version made for spinal use in 2017.
+  `,
   works: "Chloroprocaine keeps a nerve from starting its signal or passing it on.",
-  dose: "For spinal anesthesia in an adult of average height and weight, 50 mg of the spinal version. For an epidural in the lower back of an average adult, the usual total is 15 to 25 mL of a 2 or 3% solution. In adults, without [[drug-epinephrine|epinephrine]], the limit is 11 mg/kg and no more than 800 mg.",
-  spec: { family: "Ester local anesthetic", firstPatient: "Earliest found: a report in May 1952", approvals: "United States, March 11, 1955, and a spinal version on September 26, 2017", maker: "Fresenius Kabi (Nesacaine)", route: "Nerve block, infiltration or spinal", aka: "Nesacaine, Clorotekal", who: "Not on the 2025 list", formula: "C13H19ClN2O2", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["chloroRev", "chloroLab", "chloro52", "pc8612", "pc4914", "chloroTox", "chloroNeuro", "chloroSeattle", "cloroFda", "cloroLab", "chloroFda", "whoEml"]
+  dose: `
+    For spinal anesthesia in an adult of average height and weight, 50 mg of the spinal version.
+    For an epidural in the lower back of an average adult, the usual total is 15 to 25 mL of a 2 or 3% solution.
+    In adults, without [[drug-epinephrine|epinephrine]], the limit is 11 mg/kg and no more than 800 mg.
+  `,
+  spec: {
+    family: "Ester local anesthetic",
+    firstPatient: "Earliest found: a report in May 1952",
+    approvals: "United States, March 11, 1955, and a spinal version on September 26, 2017",
+    maker: "Fresenius Kabi (Nesacaine)",
+    route: "Nerve block, infiltration or spinal",
+    aka: "Nesacaine, Clorotekal",
+    who: "Not on the 2025 list",
+    formula: "C13H19ClN2O2",
+    form: "Given as the hydrochloride salt. The base is drawn."
+  },
+  sources: [
+    "chloroRev", "chloroLab", "chloro52", "pc8612", "pc4914", "chloroTox", "chloroNeuro", "chloroSeattle",
+    "cloroFda", "cloroLab", "chloroFda", "whoEml"
+  ]
 },
 {
-  id: "mepivacaine", name: "Mepivacaine", cls: "loc", year: 1957, yearIs: "first clinical use", who: "Bo af Ekenstam, Börje Egnér", status: "use",
+  id: "mepivacaine", name: "Mepivacaine", cls: "loc", year: 1957, yearIs: "first clinical use",
+  who: "Bo af Ekenstam, Börje Egnér", status: "use",
   from: "lidocaine",
   one: "Bo af Ekenstam and Börje Egnér made mepivacaine in Sweden in 1957, and patients got it the same year.",
-  body: "Ekenstam also made its close relative [[drug-bupivacaine|bupivacaine]]. Astra took over both, but neither was ever more successful than its own [[drug-lidocaine|lidocaine]]. The FDA approved it in 1960. It suits dentistry because it numbs within about two minutes.\n\nSome babies died after their mothers got mepivacaine during birth, in a block beside the cervix or of a nerve in the pelvis. The label warns of slow heartbeat, weak breathing and seizures in the baby.\n\nAn American label says that it is not intended for [[tech-spinal|spinal anesthesia]], but doctors have also used it for that. A review of 14 trials found that patients moved again sooner and left earlier than after bupivacaine.\n\nSee also [[drug-etidocaine|etidocaine]].",
+  body: `
+    Ekenstam also made its close relative [[drug-bupivacaine|bupivacaine]].
+    Astra took over both, but neither was ever more successful than its own [[drug-lidocaine|lidocaine]].
+    The FDA approved it in 1960.
+    It suits dentistry because it numbs within about two minutes.
+
+    Some babies died after their mothers got mepivacaine during birth, in a block beside the cervix or of a nerve in the pelvis.
+    The label warns of slow heartbeat, weak breathing and seizures in the baby.
+
+    An American label says that it is not intended for [[tech-spinal|spinal anesthesia]], but doctors have also used it for that.
+    A review of 14 trials found that patients moved again sooner and left earlier than after bupivacaine.
+
+    See also [[drug-etidocaine|etidocaine]].
+  `,
   works: "Mepivacaine keeps a nerve from starting its signal or passing it on.",
-  dose: "For a block of the nerves in the neck, to the arm or between the ribs in an adult, 5 to 40 mL of a 1% solution. A healthy adult of normal size who is not sedated should usually get no more than 400 mg in one procedure.",
-  spec: { family: "Amide local anesthetic, related to lidocaine", made: "Bo af Ekenstam and Börje Egnér, Sweden, 1957", firstPatient: "1957, by Dhunér", approvals: "United States, May 17, 1960", maker: "Hospira (Carbocaine)", route: "Nerve block or epidural", aka: "Carbocaine, Polocaine", who: "Not on the 2025 list", formula: "C15H22N2O", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["asa", "flaten", "mepiFda", "reigstadLocal", "mepiLab", "mepiTns", "mepiSpinal", "fregert79", "whoEml", "pc4062"]
+  dose: `
+    For a block of the nerves in the neck, to the arm or between the ribs in an adult, 5 to 40 mL of a 1% solution.
+    A healthy adult of normal size who is not sedated should usually get no more than 400 mg in one procedure.
+  `,
+  spec: {
+    family: "Amide local anesthetic, related to lidocaine",
+    made: "Bo af Ekenstam and Börje Egnér, Sweden, 1957",
+    firstPatient: "1957, by Dhunér",
+    approvals: "United States, May 17, 1960",
+    maker: "Hospira (Carbocaine)",
+    route: "Nerve block or epidural",
+    aka: "Carbocaine, Polocaine",
+    who: "Not on the 2025 list",
+    formula: "C15H22N2O",
+    form: "Given as the hydrochloride salt. The base is drawn."
+  },
+  sources: [
+    "asa", "flaten", "mepiFda", "reigstadLocal", "mepiLab", "mepiTns", "mepiSpinal", "fregert79", "whoEml",
+    "pc4062"
+  ]
 },
 {
-  id: "prilocaine", name: "Prilocaine", cls: "loc", year: 1960, yearIs: "first clinical use", who: "Nils Löfgren, C. Tegner", status: "use",
+  id: "prilocaine", name: "Prilocaine", cls: "loc", year: 1960, yearIs: "first clinical use",
+  who: "Nils Löfgren, C. Tegner", status: "use",
   from: "lidocaine",
   one: "Nils Löfgren, who had helped make [[drug-lidocaine|lidocaine]], also helped develop prilocaine, which can turn a patient’s blood brown.",
-  body: "Löfgren and C. Tegner made it in 1959, and patients got it the next year. Astra sold it for dentistry and for [[tech-bier-block|numbing a whole arm]] through a vein. In 1985 a cream of prilocaine and lidocaine, called EMLA, was reported to numb the skin of volunteers. An Italian hospital has used prilocaine for [[tech-spinal|spinal anesthesia]] in 3,291 day patients.\n\nThe body turns prilocaine into a substance called ortho-toluidine. That substance changes hemoglobin, which carries oxygen in the blood, into a form that cannot hold oxygen. Doctors described the trouble, called methemoglobinemia, in a paper from 1965. Three women in Wisconsin got it from the same oral surgeon’s injections in 1993. A review in 2009 advised against prilocaine for babies under six months and for pregnant women.",
+  body: `
+    Löfgren and C. Tegner made it in 1959, and patients got it the next year.
+    Astra sold it for dentistry and for [[tech-bier-block|numbing a whole arm]] through a vein.
+    In 1985 a cream of prilocaine and lidocaine, called EMLA, was reported to numb the skin of volunteers.
+    An Italian hospital has used prilocaine for [[tech-spinal|spinal anesthesia]] in 3,291 day patients.
+
+    The body turns prilocaine into a substance called ortho-toluidine.
+    That substance changes hemoglobin, which carries oxygen in the blood, into a form that cannot hold oxygen.
+    Doctors described the trouble, called methemoglobinemia, in a paper from 1965.
+    Three women in Wisconsin got it from the same oral surgeon’s injections in 1993.
+    A review in 2009 advised against prilocaine for babies under six months and for pregnant women.
+  `,
   works: "Prilocaine steadies the membrane of a nerve cell and stops the flow of ions that carries the nerve’s signal.",
-  dose: "In dentistry, 1 to 2 mL of a 4% solution is usually enough. Healthy adults of 150 pounds or more should get no more than 600 mg at once.",
-  spec: { family: "Amide local anesthetic, related to lidocaine", made: "Nils Löfgren and C. Tegner, 1959", firstPatient: "1960, by Wielding", approvals: "United States, November 18, 1965", maker: "Novocol, for Dentsply (2018 label)", route: "Nerve block, or on the skin in a cream", aka: "Citanest, propitocaine, L-67", who: "Not on the 2025 list", formula: "C13H20N2O", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["reigstadLocal", "lakar", "priloCdc", "asa", "emla85", "priloSpinal", "priloLab", "priloMeth", "guayMeth", "fregert79", "priloFda", "lundPropito", "whoEml", "pc4906"]
+  dose: `
+    In dentistry, 1 to 2 mL of a 4% solution is usually enough.
+    Healthy adults of 150 pounds or more should get no more than 600 mg at once.
+  `,
+  spec: {
+    family: "Amide local anesthetic, related to lidocaine",
+    made: "Nils Löfgren and C. Tegner, 1959",
+    firstPatient: "1960, by Wielding",
+    approvals: "United States, November 18, 1965",
+    maker: "Novocol, for Dentsply (2018 label)",
+    route: "Nerve block, or on the skin in a cream",
+    aka: "Citanest, propitocaine, L-67",
+    who: "Not on the 2025 list",
+    formula: "C13H20N2O",
+    form: "Given as the hydrochloride salt. The base is drawn."
+  },
+  sources: [
+    "reigstadLocal", "lakar", "priloCdc", "asa", "emla85", "priloSpinal", "priloLab", "priloMeth", "guayMeth",
+    "fregert79", "priloFda", "lundPropito", "whoEml", "pc4906"
+  ]
 },
 {
-  id: "articaine", name: "Articaine", cls: "loc", year: 1976, yearIs: "introduced in Germany", who: "Not found", status: "use",
+  id: "articaine", name: "Articaine", cls: "loc", year: 1976, yearIs: "introduced in Germany",
+  who: "Not found", status: "use",
   one: "Dentists in much of the world inject articaine, a German drug from 1969.",
-  body: "It reached German patients in 1976, then the rest of Europe and [[country-canada|Canada]]. The American dentist S. F. Malamed calls it the first and only local anesthetic designed for dentistry. Its core is a ring called thiophene, which holds a sulfur atom. An enzyme in the blood breaks it down to an inactive substance.\n\nTrials in 1,325 people compared it with [[drug-lidocaine|lidocaine]] and found it safe and effective. The FDA approved it in April 2000.\n\nSome patients have been left with a numb or tingling lip or tongue that lasts. Studies have suggested that this is more common after dentistry’s two 4% solutions, articaine and [[drug-prilocaine|prilocaine]], a Toronto dental researcher wrote in 2006.",
+  body: `
+    It reached German patients in 1976, then the rest of Europe and [[country-canada|Canada]].
+    The American dentist S. F. Malamed calls it the first and only local anesthetic designed for dentistry.
+    Its core is a ring called thiophene, which holds a sulfur atom.
+    An enzyme in the blood breaks it down to an inactive substance.
+
+    Trials in 1,325 people compared it with [[drug-lidocaine|lidocaine]] and found it safe and effective.
+    The FDA approved it in April 2000.
+
+    Some patients have been left with a numb or tingling lip or tongue that lasts.
+    Studies have suggested that this is more common after dentistry’s two 4% solutions, articaine and [[drug-prilocaine|prilocaine]], a Toronto dental researcher wrote in 2006.
+  `,
   works: "Articaine keeps a nerve from starting its signal or passing it on.",
-  dose: "The dental solution is 4%, with [[drug-epinephrine|epinephrine]]. For numbing the gum around a tooth in an adult, 0.5 to 2.5 mL, and for a nerve block, 0.5 to 3.4 mL. For a healthy adult the limit is 7 mg/kg.",
-  spec: { family: "Amide local anesthetic with a thiophene ring", made: "Germany, 1969", firstPatient: "In use from 1976, Germany", approvals: "United States, April 3, 2000", maker: "Novocol, for Septodont (Septocaine)", route: "Injected in the mouth", aka: "Carticaine, Septocaine", who: "Not on the 2025 list", formula: "C13H20N2O3S", form: "Given as the hydrochloride salt. The base is drawn. It is an even mixture of two mirror image forms, so the drawing shows no wedges." },
+  dose: `
+    The dental solution is 4%, with [[drug-epinephrine|epinephrine]].
+    For numbing the gum around a tooth in an adult, 0.5 to 2.5 mL, and for a nerve block, 0.5 to 3.4 mL.
+    For a healthy adult the limit is 7 mg/kg.
+  `,
+  spec: {
+    family: "Amide local anesthetic with a thiophene ring",
+    made: "Germany, 1969",
+    firstPatient: "In use from 1976, Germany",
+    approvals: "United States, April 3, 2000",
+    maker: "Novocol, for Septodont (Septocaine)",
+    route: "Injected in the mouth",
+    aka: "Carticaine, Septocaine",
+    who: "Not on the 2025 list",
+    formula: "C13H20N2O3S",
+    form: `
+      Given as the hydrochloride salt.
+      The base is drawn.
+      It is an even mixture of two mirror image forms, so the drawing shows no wedges.
+    `
+  },
   sources: ["artiForty", "artiTrial", "artiLab", "pc32170", "artiFda", "artiHaas", "carti74", "whoEml"]
 },
 {
-  id: "benzocaine", name: "Benzocaine", cls: "loc", year: 1900, yearIs: "first patients, date approximate", who: "Eduard Ritsert", status: "use",
+  id: "benzocaine", name: "Benzocaine", cls: "loc", year: 1900, yearIs: "first patients, date approximate",
+  who: "Eduard Ritsert", status: "use",
   one: "Benzocaine hardly dissolves in water, so it is not injected but numbs from the surface, in sprays, lozenges and creams.",
-  body: "Eduard Ritsert, a German pharmacist, found that it numbs in 1890. The company Hoechst would not sell it, because it did not dissolve in water. About ten years later he gave it to the physician Carl von Noorden, who tried it on patients. Doctors began to use it as a treatment in 1902, under the name Anaesthesin. Alfred Einhorn then built on it to make [[drug-procaine|procaine]], which does dissolve.\n\nBenzocaine can change hemoglobin so that the blood no longer carries oxygen well, and the blood may turn the color of chocolate. The same trouble is known from [[drug-prilocaine|prilocaine]]. At the Mayo Clinic it struck 19 patients in 28,478 heart scans through the throat, and all recovered. In 2018 the FDA estimated more than 400 cases since 1971 and warned against benzocaine for teething in children under two.",
+  body: `
+    Eduard Ritsert, a German pharmacist, found that it numbs in 1890.
+    The company Hoechst would not sell it, because it did not dissolve in water.
+    About ten years later he gave it to the physician Carl von Noorden, who tried it on patients.
+    Doctors began to use it as a treatment in 1902, under the name Anaesthesin.
+    Alfred Einhorn then built on it to make [[drug-procaine|procaine]], which does dissolve.
+
+    Benzocaine can change hemoglobin so that the blood no longer carries oxygen well, and the blood may turn the color of chocolate.
+    The same trouble is known from [[drug-prilocaine|prilocaine]].
+    At the Mayo Clinic it struck 19 patients in 28,478 heart scans through the throat, and all recovered.
+    In 2018 the FDA estimated more than 400 cases since 1971 and warned against benzocaine for teething in children under two.
+  `,
   works: "Benzocaine blocks sodium channels, pores in the wall of a nerve cell that it needs to send a signal.",
   disagree: "One history says that Ritsert made it in 1888, and a paper from 1902 says 1890.",
-  spec: { family: "Ester local anesthetic", made: "Eduard Ritsert, 1888 or 1890", firstPatient: "About 1900, by Carl von Noorden", route: "On the surface of the mouth and throat", aka: "Anaesthesin, Anesthesin", who: "Not on the 2025 list", formula: "C9H11NO2" },
-  sources: ["rscProcaine", "noorden", "ritsertDb", "ritsertPz", "guayMeth", "priloCdc", "benzoTee", "benzoFda18", "benzoChannel", "whoEml", "pc2337"]
+  spec: {
+    family: "Ester local anesthetic",
+    made: "Eduard Ritsert, 1888 or 1890",
+    firstPatient: "About 1900, by Carl von Noorden",
+    route: "On the surface of the mouth and throat",
+    aka: "Anaesthesin, Anesthesin",
+    who: "Not on the 2025 list",
+    formula: "C9H11NO2"
+  },
+  sources: [
+    "rscProcaine", "noorden", "ritsertDb", "ritsertPz", "guayMeth", "priloCdc", "benzoTee", "benzoFda18",
+    "benzoChannel", "whoEml", "pc2337"
+  ]
 },
 {
-  id: "etidocaine", name: "Etidocaine", cls: "loc", year: 1974, yearIs: "first clinical report found", who: "B. H. Takman, Peere Lund", status: "gone",
+  id: "etidocaine", name: "Etidocaine", cls: "loc", year: 1974, yearIs: "first clinical report found",
+  who: "B. H. Takman, Peere Lund", status: "gone",
   one: "In a study of epidurals, etidocaine paralyzed the legs longer than it kept them numb.",
-  body: "B. H. Takman made it in the United States in 1971, and Peere Lund first used it in patients. Lund’s group published an evaluation in 1974. Three years later the group reported on 81 women who got it as an [[tech-epidural|epidural]], an injection outside the spinal sac, for cesarean birth. Every one of them had fully relaxed muscles. The FDA had approved the drug in August 1976.\n\nIn a study of 30 volunteers, all who got etidocaine were fully paralyzed in the legs. After epidurals for major gynecologic surgery, pain came back sooner than with [[drug-bupivacaine|bupivacaine]]. When impacted wisdom teeth came out, patients bled more than with [[drug-lidocaine|lidocaine]], which was given with more [[drug-epinephrine|epinephrine]]. In 1979 [[case-albright|George Albright]] named etidocaine together with bupivacaine in his warning about sudden cardiac arrest. A history from 2024 says that it is no longer used. The FDA lists it as discontinued and says that safety was not the reason.",
+  body: `
+    B. H. Takman made it in the United States in 1971, and Peere Lund first used it in patients.
+    Lund’s group published an evaluation in 1974.
+    Three years later the group reported on 81 women who got it as an [[tech-epidural|epidural]], an injection outside the spinal sac, for cesarean birth.
+    Every one of them had fully relaxed muscles.
+    The FDA had approved the drug in August 1976.
+
+    In a study of 30 volunteers, all who got etidocaine were fully paralyzed in the legs.
+    After epidurals for major gynecologic surgery, pain came back sooner than with [[drug-bupivacaine|bupivacaine]].
+    When impacted wisdom teeth came out, patients bled more than with [[drug-lidocaine|lidocaine]], which was given with more [[drug-epinephrine|epinephrine]].
+    In 1979 [[case-albright|George Albright]] named etidocaine together with bupivacaine in his warning about sudden cardiac arrest.
+    A history from 2024 says that it is no longer used.
+    The FDA lists it as discontinued and says that safety was not the reason.
+  `,
   works: "Etidocaine is an amide local anesthetic, and it blocks the nerves that move muscles completely.",
-  spec: { family: "Amide local anesthetic", made: "B. H. Takman, United States, 1971", firstPatient: "By Peere Lund, date not given", approvals: "United States, August 30, 1976", maker: "AstraZeneca (Duranest)", route: "Injected, including epidural", left: "Discontinued in the United States, date not given", aka: "Duranest", who: "Not on the 2025 list", formula: "C17H28N2O", form: "It was given as the hydrochloride salt. The base is drawn." },
-  sources: ["etidoMotor", "asa", "etido74", "etidoCs", "etidoFda", "etidoPain", "etidoBlood", "csaBupi", "bupHist", "whoEml", "pc37497"]
+  spec: {
+    family: "Amide local anesthetic",
+    made: "B. H. Takman, United States, 1971",
+    firstPatient: "By Peere Lund, date not given",
+    approvals: "United States, August 30, 1976",
+    maker: "AstraZeneca (Duranest)",
+    route: "Injected, including epidural",
+    left: "Discontinued in the United States, date not given",
+    aka: "Duranest",
+    who: "Not on the 2025 list",
+    formula: "C17H28N2O",
+    form: "It was given as the hydrochloride salt. The base is drawn."
+  },
+  sources: [
+    "etidoMotor", "asa", "etido74", "etidoCs", "etidoFda", "etidoPain", "etidoBlood", "csaBupi", "bupHist",
+    "whoEml", "pc37497"
+  ]
 }
 ];

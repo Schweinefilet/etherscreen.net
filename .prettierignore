@@ -1,0 +1,15 @@
+# Written by hand, by tools/entry.mjs or by an import, in their own layout
+data/
+evidence/
+reviews/
+*.md
+
+# The live cloth of the header, and the tools that make its picture
+js/drape.js
+js/drape.json
+tools/drape-sim.mjs
+tools/glyphs.json
+
+# Local
+dist/
+tools/make-waves.mjs

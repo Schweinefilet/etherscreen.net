@@ -1,5 +1,7 @@
 # The entry form
 
+To change an entry that is there, `node tools/entry.mjs edit drug-ether` opens it in this form and writes it when you close the file. The rest of this page is for new entries.
+
 One text file can hold any number of entries. `node tools/entry.mjs check file` reads every source named in it, looks for each quote on the page word for word, and lists what is wrong. `node tools/entry.mjs add file` does the same and then writes `data/` and `evidence/`.
 
 ```

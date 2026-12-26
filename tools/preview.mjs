@@ -7,31 +7,65 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, readdirSy
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..'), dist = join(root, 'dist'), out = resolve(process.argv[2] ?? join(root, 'preview'));
+const root = join(dirname(fileURLToPath(import.meta.url)), '..'),
+  dist = join(root, 'dist'),
+  out = resolve(process.argv[2] ?? join(root, 'preview'));
 execFileSync(process.execPath, [join(root, 'build.mjs')], { cwd: root, stdio: 'inherit' });
 rmSync(join(out, 'pages'), { recursive: true, force: true });
 for (const d of ['pages', 'img', 'js', 'css']) mkdirSync(join(out, d), { recursive: true });
-const read = f => readFileSync(join(dist, f), 'utf8'), need = (m, what) => { if (!m) throw Error(`preview: ${what}`); return m; };
+const read = f => readFileSync(join(dist, f), 'utf8'),
+  need = (m, what) => {
+    if (!m) throw Error(`preview: ${what}`);
+    return m;
+  };
 
 /* Every page, by address */
-const files = readdirSync(dist, { recursive: true }).map(f => f.split('\\').join('/')).filter(f => f.endsWith('index.html') || f === '404.html').sort(), parts = {}, names = {};
+const files = readdirSync(dist, { recursive: true })
+    .map(f => f.split('\\').join('/'))
+    .filter(f => f.endsWith('index.html') || f === '404.html')
+    .sort(),
+  parts = {},
+  names = {};
 for (const f of files) {
-  const html = read(f), url = f === '404.html' ? '/404/' : '/' + f.replace(/index\.html$/, ''), name = url.split('/').filter(Boolean).join('-') || 'home';
+  const html = read(f),
+    url = f === '404.html' ? '/404/' : '/' + f.replace(/index\.html$/, ''),
+    name = url.split('/').filter(Boolean).join('-') || 'home';
   if (names[name]) throw Error(`preview: ${url} and ${names[name][0]} would share the name ${name}`);
   const section = url.split('/').filter(Boolean).length > 1 ? url.split('/')[1] : url === '/' ? 'home' : 'lists';
   names[name] = [url, section];
-  (parts[section] ??= []).push([url, need(html.match(/<title>(.*?)<\/title>/s), `no title in ${f}`)[1], [...html.matchAll(/<script src="(\/js\/(?!site\.js|drape\.js)[^"]+)"/g)].map(m => m[1]), need(html.match(/<main id="main">([\s\S]*)<\/main>/), `no main in ${f}`)[1]]);
+  (parts[section] ??= []).push([
+    url,
+    need(html.match(/<title>(.*?)<\/title>/s), `no title in ${f}`)[1],
+    [...html.matchAll(/<script src="(\/js\/(?!site\.js|drape\.js)[^"]+)"/g)].map(m => m[1]),
+    need(html.match(/<main id="main">([\s\S]*)<\/main>/), `no main in ${f}`)[1]
+  ]);
 }
-for (const [s, rows] of Object.entries(parts)) writeFileSync(join(out, 'pages', s + '.json'), '[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n]\n');
+for (const [s, rows] of Object.entries(parts))
+  writeFileSync(join(out, 'pages', s + '.json'), '[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n]\n');
 
 /* The site's scripts, each in a function that is handed the frame's stand-ins for location, history and fetch */
-const site = read('js/site.js'), cut = site.indexOf('/* Tables that sort and filter */');
-need(cut > 0, 'js/site.js no longer has its tables part'); need(site.trimEnd().endsWith('}'), 'js/site.js no longer ends in a block');
+// site.js is read from the repo and not from dist/, because the build takes out the comment that marks where it is cut
+const site = readFileSync(join(root, 'js/site.js'), 'utf8'),
+  cut = site.indexOf('/* Tables that sort and filter */');
+need(cut > 0, 'js/site.js no longer has its tables part');
+need(site.trimEnd().endsWith('}'), 'js/site.js no longer ends in a block');
 const wrap = (name, code) => `scripts[${JSON.stringify(name)}] = (location, history, fetch) => {\n${code}\n};\n`;
-let js = 'const scripts = {};\n' + wrap('site', site.slice(0, cut) + '}') + wrap('tables', "{ const $$ = s => document.querySelectorAll(s);\n" + site.slice(cut));
+let js =
+  'const scripts = {};\n' +
+  wrap('site', site.slice(0, cut) + '}') +
+  wrap('tables', '{ const $$ = s => document.querySelectorAll(s);\n' + site.slice(cut));
 js += wrap('drape', read('js/drape.js'));
-for (const s of new Set(Object.values(parts).flat().flatMap(r => r[2]))) js += wrap(s, read(s.slice(1)));
-writeFileSync(join(out, 'js/preview.js'), js + `const NAMES = ${JSON.stringify(names)};\n` + String.raw`
+for (const s of new Set(
+  Object.values(parts)
+    .flat()
+    .flatMap(r => r[2])
+))
+  js += wrap(s, read(s.slice(1)));
+writeFileSync(
+  join(out, 'js/preview.js'),
+  js +
+    `const NAMES = ${JSON.stringify(names)};\n` +
+    String.raw`
 const urls = Object.fromEntries(Object.entries(NAMES).map(([n, [u]]) => [u, n])), main = document.querySelector('#main'), nav = document.querySelector('nav[aria-label=Main]');
 const cache = {}, grab = f => cache[f] ??= fetch(f).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).catch(e => { delete cache[f]; throw e; });
 const nameOf = (path, query) => { const n = urls[path]; return n && [n, ...[...new URLSearchParams(query)].map(p => p.join('-'))].join('--'); };
@@ -71,15 +105,31 @@ document.addEventListener('click', e => {
   else if (/^https?:/.test(h)) { a.target = '_blank'; a.rel = 'noopener'; }
 });
 addEventListener('hashchange', show); show();
-`);
-for (const f of ['compare', 'drape', 'home', 'previews', 'search', 'world']) copyFileSync(join(dist, `js/${f}.json`), join(out, `js/${f}.json`));
-copyFileSync(join(dist, 'img/drape.webp'), join(out, 'img/drape.webp')); copyFileSync(join(dist, 'favicon.svg'), join(out, 'favicon.svg'));
+`
+);
+for (const f of ['compare', 'drape', 'home', 'previews', 'search', 'world'])
+  copyFileSync(join(dist, `js/${f}.json`), join(out, `js/${f}.json`));
+copyFileSync(join(dist, 'img/drape.webp'), join(out, 'img/drape.webp'));
+copyFileSync(join(dist, 'favicon.svg'), join(out, 'favicon.svg'));
 const font = readFileSync(join(dist, 'fonts/archivo-800.woff2')).toString('base64');
-writeFileSync(join(out, 'css/site.css'), need(read('css/site.css').includes('/fonts/archivo-800.woff2') && read('css/site.css'), 'the font moved').replace('/fonts/archivo-800.woff2', `data:font/woff2;base64,${font}`).replaceAll(':target', '.is-target') + read('css/drug.css') + '\n#preview-note{position:fixed;inset:auto 8px 8px;z-index:9;margin:0;padding:8px 10px;background:#123;color:#fff}\nmain h1:focus{outline:0}\n');
+writeFileSync(
+  join(out, 'css/site.css'),
+  need(read('css/site.css').includes('/fonts/archivo-800.woff2') && read('css/site.css'), 'the font moved')
+    .replace('/fonts/archivo-800.woff2', `data:font/woff2;base64,${font}`)
+    .replaceAll(':target', '.is-target') +
+    read('css/drug.css') +
+    '\n#preview-note{position:fixed;inset:auto 8px 8px;z-index:9;margin:0;padding:8px 10px;background:#123;color:#fff}\nmain h1:focus{outline:0}\n'
+);
 
 /* The one page: the home page's frame around whatever is asked for */
-const home = read('index.html'), body = need(home.match(/<body>([\s\S]*?)<script src="\/js\/site\.js"/), 'the frame moved')[1].replace(/<main id="main">[\s\S]*<\/main>/, '<main id="main"><p>Loading.</p></main>');
-writeFileSync(join(out, 'index.html'), `<!DOCTYPE html>
+const home = read('index.html'),
+  body = need(home.match(/<body>([\s\S]*?)<script src="\/js\/site\.js"/), 'the frame moved')[1].replace(
+    /<main id="main">[\s\S]*<\/main>/,
+    '<main id="main"><p>Loading.</p></main>'
+  );
+writeFileSync(
+  join(out, 'index.html'),
+  `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -93,5 +143,6 @@ writeFileSync(join(out, 'index.html'), `<!DOCTYPE html>
 <body>${body}<script src="js/preview.js"></script>
 </body>
 </html>
-`);
+`
+);
 console.log(`${out} has ${files.length} pages in ${Object.keys(parts).length} files.`);

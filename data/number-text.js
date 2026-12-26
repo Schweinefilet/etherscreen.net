@@ -1,6 +1,6 @@
 // What the drug pages say in place of the import's working notes. numbers.js and its ledger stay as imported.
 // Keys are drug.field. An empty text means the import's text is about its own process and is left off the page.
-// values has the figures that the page words by hand. The other figures go through tidy() in tools/drug-view.mjs.
+// values has the figures that the page words by hand. The other figures go through tidy() in tools/pages/figures.mjs.
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {

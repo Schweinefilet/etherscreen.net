@@ -1,63 +1,341 @@
 /* The page of a drug: one column of sections under the facts, a summary strip and full width tables */
-.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);gap:12px}
-.lead .syr b{font-size:20px;padding:5px 10px}.lead .syr span{padding:3px 10px}
-.lead .body .one p{margin:0 0 6px}
-.lead .molecule{float:none;width:auto;margin:0;display:flex;align-items:center;gap:10px}
-.lead .molecule svg{flex:0 1 auto;max-width:52%;max-height:150px}
-.lead .molecule figcaption{flex:1 1 0;text-align:left;margin:0}
-.lead .molecule.wide{display:block}.lead .molecule.wide svg{max-width:100%}.lead .molecule.pair svg{max-width:49%}
-.drug .box{margin-bottom:10px}.drug>.box:last-child,.story>:last-child,.glance>div>:last-child,.kin>div>:last-child{margin-bottom:0}
-.drug .in{padding:7px 9px}
-.drug p{margin:0 0 5px}
-.kin p{margin:0 0 2px}
-.drug h3{font-size:14px;margin:0 0 3px}
-.drug .fn{line-height:0}.drug .fn a{display:inline}
-.facts{display:block;columns:2;column-gap:20px}
-.facts div{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:2px 0;break-inside:avoid}
-.drug summary{cursor:pointer;min-height:24px;padding:2px 0}
-.drug details dl{grid-template-columns:150px 1fr;padding:4px 0 6px;font-size:13px}
-.under{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:4px}
-.under details[open]{flex:1 0 100%}
-.under .more{margin:0 0 0 auto}
-.glance{display:flex;flex-wrap:wrap;gap:8px 0}
-.glance:not(.solo)>div{padding-right:20px}.glance:not(.solo) h3{margin:0 -20px 5px 0;padding-bottom:3px;border-bottom:1px solid var(--line)}
-.glance>div{flex:1 1 140px}
-.glance>.dose{flex:2 1 280px}
-.glance p{margin:0 0 3px}
-.texts{display:flex;gap:10px}
-.texts .box{flex:1 1 220px;display:flex;flex-direction:column}
-.texts .in{flex:1}
-.figs{table-layout:fixed;overflow-wrap:anywhere}
-.figs th:first-child{width:23%}.figs th:nth-child(2){width:45%}
-.figs th,.figs td{padding:3px 8px}.figs td:first-child{font-weight:bold}.figs td:first-child span{font-weight:normal}
-.figs thead th{background:light-dark(#bfd5cf,#28504a)}
-.figs .group th{width:auto;border-top:1px solid var(--mute);background:light-dark(#dae8e3,#1d3a35)}
-.figs td:nth-child(3){color:var(--mute);font-size:13px}
-.kin{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 24px}
-.kin ul.d li{padding:0;break-inside:avoid;font-size:13px;align-items:center}.kin a{display:inline-block;padding:3px 0;min-height:24px}
-.drug .notes,.drug .srcs .links{font-size:13px}
-.drug .notes li{margin:0;line-height:1.35}
-.story p{font-size:15px;line-height:1.5;margin:0 0 9px}
-.story h3{font-size:15px}
-.story .date{font-size:14px;line-height:1.4;margin:0 0 5px}
-.story figure img{max-height:260px;width:auto}
-@media(min-width:701px){.glance.solo .dose{display:flex;gap:4px 14px;align-items:baseline}.solo p,.solo h3{margin:0}.solo h3,.solo .mute{flex:none}
-.story,.drug .notes,.drug .srcs .links{columns:2;column-gap:28px}.story .date,.story figure,.drug .srcs li{break-inside:avoid}.story h3{break-after:avoid}
-.kin{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
-@media(min-width:1000px){.kin{grid-template-columns:minmax(0,5fr) minmax(0,6fr) minmax(0,2.4fr)}.kin.no{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.kin ul{columns:2;column-gap:16px}}
-@media(min-width:701px){.drug .srcs li a:not(.back){display:inline;padding:0}}
-@media(max-width:700px){.drug summary{min-height:44px;padding:11px 0}.drug .notes li{line-height:24px}.under .more{padding:8px 0}
-.lead{grid-template-columns:minmax(0,1fr);gap:0}
-.facts{columns:1}.texts{display:block}
-.glance{flex-direction:column;gap:6px}.glance>div,.glance>.dose{flex:none}
-.drug details dl{grid-template-columns:96px 1fr}
-.figs,.figs tbody{display:block}.figs thead{display:none}
-.figs tr{display:grid;padding:3px 0;border-bottom:1px solid var(--line)}
-.figs td,.figs .group th{display:block;border:0;padding:0}
-.figs .group{padding:0}.figs .group th{padding:3px 6px}
-.figs td:nth-child(n+2){padding-left:5.6em}
-.figs td:empty{display:none}
-.figs td:nth-child(n+2)::before{float:left;width:5.4em;margin-left:-5.6em;color:var(--mute);font-size:13px}
-.figs.numbers td:nth-child(2)::before{content:"Value"}
-.figs.organs td:nth-child(2)::before{content:"Effect"}
-.figs td:nth-child(3)::before{content:"Studied in"}}
+.lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
+  gap: 12px;
+}
+.lead .syr b {
+  font-size: 20px;
+  padding: 5px 10px;
+}
+.lead .syr span {
+  padding: 3px 10px;
+}
+.lead .body .one p {
+  margin: 0 0 6px;
+}
+.lead .molecule {
+  float: none;
+  width: auto;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lead .molecule svg {
+  flex: 0 1 auto;
+  max-width: 52%;
+  max-height: 150px;
+}
+.lead .molecule figcaption {
+  flex: 1 1 0;
+  text-align: left;
+  margin: 0;
+}
+.lead .molecule.wide {
+  display: block;
+}
+.lead .molecule.wide svg {
+  max-width: 100%;
+}
+.lead .molecule.pair svg {
+  max-width: 49%;
+}
+.drug .box {
+  margin-bottom: 10px;
+}
+.drug > .box:last-child,
+.story > :last-child,
+.glance > div > :last-child,
+.kin > div > :last-child {
+  margin-bottom: 0;
+}
+.drug .in {
+  padding: 7px 9px;
+}
+.drug p {
+  margin: 0 0 5px;
+}
+.kin p {
+  margin: 0 0 2px;
+}
+.drug h3 {
+  font-size: 14px;
+  margin: 0 0 3px;
+}
+.drug .fn {
+  line-height: 0;
+}
+.drug .fn a {
+  display: inline;
+}
+.facts {
+  display: block;
+  columns: 2;
+  column-gap: 20px;
+}
+.facts div {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 8px;
+  padding: 2px 0;
+  break-inside: avoid;
+}
+.drug summary {
+  cursor: pointer;
+  min-height: 24px;
+  padding: 2px 0;
+}
+.drug details dl {
+  grid-template-columns: 150px 1fr;
+  padding: 4px 0 6px;
+  font-size: 13px;
+}
+.under {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin-top: 4px;
+}
+.under details[open] {
+  flex: 1 0 100%;
+}
+.under .more {
+  margin: 0 0 0 auto;
+}
+.glance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 0;
+}
+.glance:not(.solo) > div {
+  padding-right: 20px;
+}
+.glance:not(.solo) h3 {
+  margin: 0 -20px 5px 0;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--line);
+}
+.glance > div {
+  flex: 1 1 140px;
+}
+.glance > .dose {
+  flex: 2 1 280px;
+}
+.glance p {
+  margin: 0 0 3px;
+}
+.texts {
+  display: flex;
+  gap: 10px;
+}
+.texts .box {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+}
+.texts .in {
+  flex: 1;
+}
+.figs {
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+}
+.figs th:first-child {
+  width: 23%;
+}
+.figs th:nth-child(2) {
+  width: 45%;
+}
+.figs th,
+.figs td {
+  padding: 3px 8px;
+}
+.figs td:first-child {
+  font-weight: bold;
+}
+.figs td:first-child span {
+  font-weight: normal;
+}
+.figs thead th {
+  background: light-dark(#bfd5cf, #28504a);
+}
+.figs .group th {
+  width: auto;
+  border-top: 1px solid var(--mute);
+  background: light-dark(#dae8e3, #1d3a35);
+}
+.figs td:nth-child(3) {
+  color: var(--mute);
+  font-size: 13px;
+}
+.kin {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px 24px;
+}
+.kin ul.d li {
+  padding: 0;
+  break-inside: avoid;
+  font-size: 13px;
+  align-items: center;
+}
+.kin a {
+  display: inline-block;
+  padding: 3px 0;
+  min-height: 24px;
+}
+.drug .notes,
+.drug .srcs .links {
+  font-size: 13px;
+}
+.drug .notes li {
+  margin: 0;
+  line-height: 1.35;
+}
+.story p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 9px;
+}
+.story h3 {
+  font-size: 15px;
+}
+.story .date {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0 0 5px;
+}
+.story figure img {
+  max-height: 260px;
+  width: auto;
+}
+@media (min-width: 701px) {
+  .glance.solo .dose {
+    display: flex;
+    gap: 4px 14px;
+    align-items: baseline;
+  }
+  .solo p,
+  .solo h3 {
+    margin: 0;
+  }
+  .solo h3,
+  .solo .mute {
+    flex: none;
+  }
+  .story,
+  .drug .notes,
+  .drug .srcs .links {
+    columns: 2;
+    column-gap: 28px;
+  }
+  .story .date,
+  .story figure,
+  .drug .srcs li {
+    break-inside: avoid;
+  }
+  .story h3 {
+    break-after: avoid;
+  }
+  .kin {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+@media (min-width: 1000px) {
+  .kin {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) minmax(0, 2.4fr);
+  }
+  .kin.no {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .kin ul {
+    columns: 2;
+    column-gap: 16px;
+  }
+}
+@media (min-width: 701px) {
+  .drug .srcs li a:not(.back) {
+    display: inline;
+    padding: 0;
+  }
+}
+@media (max-width: 700px) {
+  .drug summary {
+    min-height: 44px;
+    padding: 11px 0;
+  }
+  .drug .notes li {
+    line-height: 24px;
+  }
+  .under .more {
+    padding: 8px 0;
+  }
+  .lead {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .facts {
+    columns: 1;
+  }
+  .texts {
+    display: block;
+  }
+  .glance {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .glance > div,
+  .glance > .dose {
+    flex: none;
+  }
+  .drug details dl {
+    grid-template-columns: 96px 1fr;
+  }
+  .figs,
+  .figs tbody {
+    display: block;
+  }
+  .figs thead {
+    display: none;
+  }
+  .figs tr {
+    display: grid;
+    padding: 3px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .figs td,
+  .figs .group th {
+    display: block;
+    border: 0;
+    padding: 0;
+  }
+  .figs .group {
+    padding: 0;
+  }
+  .figs .group th {
+    padding: 3px 6px;
+  }
+  .figs td:nth-child(n + 2) {
+    padding-left: 5.6em;
+  }
+  .figs td:empty {
+    display: none;
+  }
+  .figs td:nth-child(n + 2)::before {
+    float: left;
+    width: 5.4em;
+    margin-left: -5.6em;
+    color: var(--mute);
+    font-size: 13px;
+  }
+  .figs.numbers td:nth-child(2)::before {
+    content: 'Value';
+  }
+  .figs.organs td:nth-child(2)::before {
+    content: 'Effect';
+  }
+  .figs td:nth-child(3)::before {
+    content: 'Studied in';
+  }
+}

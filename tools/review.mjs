@@ -8,24 +8,94 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 
 import { join } from 'node:path';
 import { ROOT, load, entries, ROWS, ledger, cites, bare } from './lib.mjs';
 
-const [cmd, scope, ...rest] = process.argv.slice(2), dir = join(ROOT, 'reviews'); mkdirSync(dir, { recursive: true });
-const read = f => JSON.parse(readFileSync(f, 'utf8')), logs = () => readdirSync(dir).filter(f => /^review-.*\.json$/.test(f)).map(f => read(join(dir, f)));
-const random = seed => () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const [cmd, scope, ...rest] = process.argv.slice(2),
+  dir = join(ROOT, 'reviews');
+mkdirSync(dir, { recursive: true });
+const read = f => JSON.parse(readFileSync(f, 'utf8')),
+  logs = () =>
+    readdirSync(dir)
+      .filter(f => /^review-.*\.json$/.test(f))
+      .map(f => read(join(dir, f)));
+const random = seed => () => {
+  seed = (seed + 0x6d2b79f5) | 0;
+  let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+};
 if (cmd === 'draw') {
-  const n = +rest[0], seed = +(rest[1] ?? Math.floor(Math.random() * 1e6)), d = load(), rnd = random(seed), before = new Set(logs().flatMap(l => l.rows.map(r => r.ref)));
-  const refs = [...entries(d).map(e => [e.kind, e.x.id]), ...Object.keys(ROWS).flatMap(k => d[ROWS[k].list].map(x => [k, x.id]))], pool = [];
-  for (const [k, id] of refs) for (const r of ledger(ROOT, k, id) ?? []) if (r.type === 'claim' && r.part !== 'spec.formula') for (let i = before.has(`${k}-${id}`) ? 1 : 3; i--;) pool.push([`${k}-${id}`, r]);
-  const rows = [], seen = new Set();
-  while (rows.length < n && pool.length) { const [ref, r] = pool.splice(Math.floor(rnd() * pool.length), 1)[0], key = ref + r.part + r.text; if (seen.has(key)) continue; seen.add(key); rows.push({ row: rows.length + 1, ref, part: r.part, text: r.text, reads: bare(r.text), sources: cites(r).map(c => ({ key: c.source, address: d.SOURCES[c.source][1], quote: c.quote })) }); }
-  writeFileSync(join(dir, `draw-${scope}.json`), JSON.stringify({ scope, seed, drawn: new Date().toISOString(), rows }, null, 1) + '\n');
+  const n = +rest[0],
+    seed = +(rest[1] ?? Math.floor(Math.random() * 1e6)),
+    d = load(),
+    rnd = random(seed),
+    before = new Set(logs().flatMap(l => l.rows.map(r => r.ref)));
+  const refs = [
+      ...entries(d).map(e => [e.kind, e.x.id]),
+      ...Object.keys(ROWS).flatMap(k => d[ROWS[k].list].map(x => [k, x.id]))
+    ],
+    pool = [];
+  for (const [k, id] of refs)
+    for (const r of ledger(ROOT, k, id) ?? [])
+      if (r.type === 'claim' && r.part !== 'spec.formula')
+        for (let i = before.has(`${k}-${id}`) ? 1 : 3; i--;) pool.push([`${k}-${id}`, r]);
+  const rows = [],
+    seen = new Set();
+  while (rows.length < n && pool.length) {
+    const [ref, r] = pool.splice(Math.floor(rnd() * pool.length), 1)[0],
+      key = ref + r.part + r.text;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    rows.push({
+      row: rows.length + 1,
+      ref,
+      part: r.part,
+      text: r.text,
+      reads: bare(r.text),
+      sources: cites(r).map(c => ({ key: c.source, address: d.SOURCES[c.source][1], quote: c.quote }))
+    });
+  }
+  writeFileSync(
+    join(dir, `draw-${scope}.json`),
+    JSON.stringify({ scope, seed, drawn: new Date().toISOString(), rows }, null, 1) + '\n'
+  );
   console.log(`${rows.length} claims drawn with seed ${seed} into reviews/draw-${scope}.json`);
 } else if (cmd === 'log') {
-  const draw = read(join(dir, `draw-${scope}.json`)), given = Object.fromEntries(read(rest[0]).map(a => [a.row, a])), bad = [];
-  const rows = draw.rows.map(r => { const a = given[r.row]; if (!a || ['says', 'more', 'exact'].some(k => typeof a[k] !== 'boolean')) { bad.push(r.row); return r; } return { ref: r.ref, part: r.part, text: r.text, sources: r.sources, says: a.says, more: a.more, exact: a.exact, ...(a.note && { note: a.note }) }; });
-  if (bad.length) { console.log(`No full answer for rows ${bad.join(', ')}`); process.exit(1); }
+  const draw = read(join(dir, `draw-${scope}.json`)),
+    given = Object.fromEntries(read(rest[0]).map(a => [a.row, a])),
+    bad = [];
+  const rows = draw.rows.map(r => {
+    const a = given[r.row];
+    if (!a || ['says', 'more', 'exact'].some(k => typeof a[k] !== 'boolean')) {
+      bad.push(r.row);
+      return r;
+    }
+    return {
+      ref: r.ref,
+      part: r.part,
+      text: r.text,
+      sources: r.sources,
+      says: a.says,
+      more: a.more,
+      exact: a.exact,
+      ...(a.note && { note: a.note })
+    };
+  });
+  if (bad.length) {
+    console.log(`No full answer for rows ${bad.join(', ')}`);
+    process.exit(1);
+  }
   const f = `review-${new Date().toISOString().slice(0, 10)}-${scope}${existsSync(join(dir, `review-${new Date().toISOString().slice(0, 10)}-${scope}.json`)) ? '-' + Date.now() : ''}.json`;
-  writeFileSync(join(dir, f), JSON.stringify({ when: new Date().toISOString(), scope, seed: draw.seed, rows }, null, 1) + '\n');
-  const miss = rows.map((r, i) => [i, r]).filter(([, r]) => !r.says || r.more || !r.exact); console.log(`reviews/${f}: ${rows.length} claims, ${miss.length} wrong`); for (const [i, r] of miss) console.log(`  row ${i}: ${r.ref} "${bare(r.text)}" ${r.note ?? ''}`);
+  writeFileSync(
+    join(dir, f),
+    JSON.stringify({ when: new Date().toISOString(), scope, seed: draw.seed, rows }, null, 1) + '\n'
+  );
+  const miss = rows.map((r, i) => [i, r]).filter(([, r]) => !r.says || r.more || !r.exact);
+  console.log(`reviews/${f}: ${rows.length} claims, ${miss.length} wrong`);
+  for (const [i, r] of miss) console.log(`  row ${i}: ${r.ref} "${bare(r.text)}" ${r.note ?? ''}`);
 } else if (cmd === 'fixed') {
-  const f = join(ROOT, scope), log = read(f), [i, ...what] = rest; log.rows[+i].fixed = what.join(' '); writeFileSync(f, JSON.stringify(log, null, 1) + '\n'); console.log('Noted.');
+  const f = join(ROOT, scope),
+    log = read(f),
+    [i, ...what] = rest;
+  log.rows[+i].fixed = what.join(' ');
+  writeFileSync(f, JSON.stringify(log, null, 1) + '\n');
+  console.log('Noted.');
 } else console.log('draw, log or fixed. See the top of this file.');
