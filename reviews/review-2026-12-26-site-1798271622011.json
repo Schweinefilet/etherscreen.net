@@ -1,0 +1,1449 @@
+{
+ "when": "2026-12-26T07:53:42.011Z",
+ "scope": "site",
+ "seed": 582030,
+ "rows": [
+  {
+   "ref": "drug-methadone",
+   "part": "body",
+   "text": "Max Bockmühl and Gustav Ehrhart at Hoechst found it in the years after their firm discovered [[drug-meperidine|meperidine]].",
+   "sources": [
+    {
+     "key": "inhnEhrhart",
+     "address": "https://inhn.org/inhn-projects/ebooks/default-title-5/default-title",
+     "quote": "Gustav Ehrhart (1894-1971) a German chemist working at Hoechst laboratories"
+    },
+    {
+     "key": "indro",
+     "address": "https://indro-online.de/?p=2524",
+     "quote": "In the course of ongoing research on synthetic opioids the Hoechst scientists Bockmühl and Ehrhart discovered"
+    },
+    {
+     "key": "indro",
+     "address": "https://indro-online.de/?p=2524",
+     "quote": "in 1937 when the Hoechst chemists Eisleb and Schaumann discovered Pethidin/pethidine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-etidocaine",
+   "part": "spec.firstPatient",
+   "text": "By Peere Lund, date not given",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "It was first used clinically by Peere C Lund"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-vecuronium",
+   "part": "body",
+   "text": "Repeated doses did not build up.",
+   "sources": [
+    {
+     "key": "crul",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6107106/",
+     "quote": "No cumulative effects were noticed over several consecutive doses of Org NC 45"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-lidocaine",
+   "part": "body",
+   "text": "Astra called the drug Xylocain.",
+   "sources": [
+    {
+     "key": "reigstadLocal",
+     "address": "https://tidsskriftet.no/2021/11/i-tidligere-tider/lokalbedovelsens-historie-fra-kokablader-til-effektiv-analgesi",
+     "quote": "Astra kalte produktet Xylocain"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-poor-world",
+   "part": "body",
+   "text": "In a survey of 27 government hospitals in Malawi, 24 had nobody but clinical officers to give an anesthetic.",
+   "sources": [
+    {
+     "key": "malawi14",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4559113",
+     "quote": "Twenty-seven government hospitals were surveyed"
+    },
+    {
+     "key": "malawi14",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4559113",
+     "quote": "ACOs were the only provider of anaesthetic services at 24 (88.9%) of the hospitals"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "hard-newborns-without-pain-relief",
+   "part": "body",
+   "text": "Some believed that a newborn’s nerves were too immature to carry pain, though not all doctors agreed.",
+   "sources": [
+    {
+     "key": "friesen",
+     "address": "https://ronlitman.substack.com/p/remembering-the-classics-does-the",
+     "quote": "it was believed by some that neonates did not feel pain because their nervous system was immature at birth"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1847-simpson-ether",
+   "part": "text",
+   "text": "[[person-simpson|James Young Simpson]] brings [[drug-ether|ether]] into obstetrics in Edinburgh.",
+   "sources": [
+    {
+     "key": "embSimpson",
+     "address": "https://embryo.asu.edu/pages/james-young-simpson-1811-1870",
+     "quote": "On 19 January 1847, Simpson introduced ether anesthesia into obstetrics"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Simpson used it for similar purposes on January 19, 1847 in Edinburgh"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-mivacurium",
+   "part": "spec.who",
+   "text": "Not on the 2025 list",
+   "sources": [
+    {
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-tetracaine",
+   "part": "dose",
+   "text": "For spinal anesthesia of the perineum and legs, 10 mg.",
+   "sources": [
+    {
+     "key": "tetraLab",
+     "address": "https://www.drugs.com/pro/tetracaine.html",
+     "quote": "Perineum and lower extremities 1.0 (= 10 mg)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-guedel",
+   "part": "body",
+   "text": "In the First World War he was an Army doctor in France, in charge of anesthesia at six hospitals.",
+   "sources": [
+    {
+     "key": "lGuedel",
+     "address": "https://litfl.com/arthur-ernest-guedel/",
+     "quote": "Served as an Army medical officer with the American Expeditionary Forces in France."
+    },
+    {
+     "key": "ucsfGuedel",
+     "address": "https://broughttolight.ucsf.edu/2015/06/05/who-was-dr-arthur-guedel/",
+     "quote": "weekly rounds of the six hospitals for which he was responsible."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "job-nurse-anesthetists",
+   "part": "body",
+   "text": "They recruited nurses, from the Civil War on.",
+   "sources": [
+    {
+     "key": "koch15",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/25695581/",
+     "quote": "American surgeons recruited nurses to practice anesthesia during the Civil War and in the latter half of the 19th century"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-vieira",
+   "part": "body",
+   "text": "As a young doctor in Rio de Janeiro he bought an anesthesia machine from the United States with a colleague, but the instructions were in English, which neither of them had mastered.",
+   "sources": [
+    {
+     "key": "magaVieira",
+     "address": "https://scielo.br/j/rba/a/zXpx5b5sRYXfvkLWvDnY77b/?lang=en",
+     "quote": "joined a colleague to import an anesthesia machine from the U.S"
+    },
+    {
+     "key": "magaVieira",
+     "address": "https://scielo.br/j/rba/a/zXpx5b5sRYXfvkLWvDnY77b/?lang=en",
+     "quote": "all operating instructions were written in English, a language that they did not master"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-eger",
+   "part": "body",
+   "text": "In 1965 he and two colleagues proposed one measure for all of them, [[slang|MAC]], the minimum alveolar concentration.",
+   "sources": [
+    {
+     "key": "mac65",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/5844267/",
+     "quote": "Minimum alveolar anesthetic concentration: a standard of anesthetic potency"
+    },
+    {
+     "key": "lEger",
+     "address": "https://litfl.com/edmond-i-eger-ii/",
+     "quote": "the concept of minimum alveolar concentration (MAC)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-morphine",
+   "part": "spec.made",
+   "text": "Isolated in 1804 or 1805",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1804 Morphine isolated from opium"
+    },
+    {
+     "key": "morphinePast",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10764185/",
+     "quote": "Morphine was isolated from opium by Friedrich Serturner in 1805."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "idea-mechanism",
+   "part": "body",
+   "text": "Halothane and enflurane still worked almost as well.",
+   "sources": [
+    {
+     "key": "jurd03",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12475885/",
+     "quote": "while only slightly decreased with the volatile anesthetics enflurane and halothane"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "term-malignant-hyperthermia",
+   "part": "text",
+   "text": "Michael Denborough described it in 1960, after [[case-melbourne|a student]] told doctors that ten of his relatives had died under anesthesia.",
+   "sources": [
+    {
+     "key": "lDen",
+     "address": "https://litfl.com/michael-denborough/",
+     "quote": "Lancet 1960; 276(7140): 45"
+    },
+    {
+     "key": "lDen",
+     "address": "https://litfl.com/michael-denborough/",
+     "quote": "The patient was terrified as 10 of his family members had died during following general anaesthesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-shunrinken",
+   "part": "body",
+   "text": "He named the house for the scent of the woods.",
+   "sources": [
+    {
+     "key": "kotler",
+     "address": "https://69th.anesth-meeting.org/assets/docs/pdf/seishu.pdf",
+     "quote": "Seishu named the lodge \"Shunrinken\" for the aroma of the woods"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-childbirth",
+   "part": "body",
+   "text": "In 1979 an editorial warned that [[drug-bupivacaine|bupivacaine]], a common choice for regional anesthesia, [[case-albright|could stop the heart]].",
+   "sources": [
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "he chose to publish the manuscript not as an original article, but as an editorial instead"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-sugammadex",
+   "part": "spec.firstPatient",
+   "text": "Volunteers, published in 2005",
+   "sources": [
+    {
+     "key": "apsfSug",
+     "address": "https://www.apsf.org/article/the-development-and-regulatory-history-of-sugammadex-in-the-united-states/",
+     "quote": "The first human study was performed in healthy volunteers and published in 2005."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-fluroxene",
+   "part": "spec.replacedBy",
+   "text": "[[drug-enflurane|Enflurane]]",
+   "sources": [
+    {
+     "key": "fiserova",
+     "address": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1475355/",
+     "quote": "In 1975, after enflurane had appeared on the market, the manufacture of fluroxene was discontinued."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-gantacurium",
+   "part": "body",
+   "text": "At higher doses it also had brief effects on the heart and blood vessels, which pointed to a release of histamine.",
+   "sources": [
+    {
+     "key": "gantaVol",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15087609/",
+     "quote": "Transient cardiovascular side effects were observed at doses beginning at 3 x ED95 and above and were suggestive of histamine release"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1846-william-scott-in",
+   "part": "text",
+   "text": "William Scott had operated with ether in Dumfries two days earlier, as he reported in 1872.",
+   "sources": [
+    {
+     "key": "hekRobinson",
+     "address": "https://hekint.org/2025/01/06/james-robinson-first-anaesthetic-in-england/",
+     "quote": "William Scott and James McLauchlan performed an unspecified operation"
+    },
+    {
+     "key": "hekRobinson",
+     "address": "https://hekint.org/2025/01/06/james-robinson-first-anaesthetic-in-england/",
+     "quote": "but Scott only briefly published this in 1872"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-sidcup",
+   "part": "body",
+   "text": "Frognal House became apartments in 1999.",
+   "sources": [
+    {
+     "key": "sid3",
+     "address": "https://ezitis.myzen.co.uk/queenmarysidcup.html",
+     "quote": "Frognal House became a apartment block for senior citizens capable of 'independent living' in 1999."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "doc-anand-fentanyl",
+   "part": "body",
+   "text": "[[person-anand|Kanwaljeet Anand]] and his colleagues in Oxford studied 16 babies having a heart vessel tied off.",
+   "sources": [
+    {
+     "key": "anand87",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2879174/",
+     "quote": "Department of Paediatrics, John Radcliffe Hospital, Oxford."
+    },
+    {
+     "key": "anand87",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2879174/",
+     "quote": "preterm babies undergoing ligation of a patent ductus arteriosus"
+    },
+    {
+     "key": "anand87",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2879174/",
+     "quote": "with (n = 8) or without (n = 8) the addition of fentanyl"
+    },
+    {
+     "key": "anandThesis",
+     "address": "https://ora.ox.ac.uk/objects/uuid:4457039a-fe91-47d1-9fe2-d8b778991428",
+     "quote": "Kanwaljeet Singh Anand"
+    },
+    {
+     "key": "anand87",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2879174/",
+     "quote": "Anand KJ(1), Sippell WG, Aynsley-Green A."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-remimazolam",
+   "part": "spec.firstPatient",
+   "text": "Healthy volunteers, 2008",
+   "sources": [
+    {
+     "key": "remi",
+     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
+     "quote": "An investigational new drug application was filed with the U.S. Food and Drug Administration in 2008, and the first phase I study in healthy volunteers"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "term-pressor",
+   "part": "text",
+   "text": "[[drug-phenylephrine|Phenylephrine]], [[drug-ephedrine|ephedrine]] and [[drug-norepinephrine|norepinephrine]] are the usual ones after a spinal in childbirth.",
+   "sources": [
+    {
+     "key": "tBabul26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12906283",
+     "quote": "phenylephrine, norepinephrine, and ephedrine are the most commonly utilized vasopressors for this purpose"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "doc-bier-spinal",
+   "part": "one",
+   "text": "August Bier’s German paper on spinal anesthesia with cocaine described six patients and two tests on doctors.",
+   "sources": [
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "Prof. :Dr. August Bier."
+    },
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "16. August 1898 spritzte ich"
+    },
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "6. Ein siebzehnjiihriges Dienstm~dchen"
+    },
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "suche am eigenen KSrper"
+    },
+    {
+     "key": "bierZen",
+     "address": "https://zenodo.org/records/1428422",
+     "quote": "Published April 1, 1899"
+    },
+    {
+     "key": "bierZen",
+     "address": "https://zenodo.org/records/1428422",
+     "quote": "Versuche über Cocainisirung des Rückenmarkes"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1859-schleich-born",
+   "part": "text",
+   "text": "[[person-schleich|Carl Ludwig Schleich]] is born in Stettin.",
+   "sources": [
+    {
+     "key": "ndbSchleich",
+     "address": "https://www.deutsche-biographie.de/sfz48722.html",
+     "quote": "Schleich , Carl Ludwig Chirurg, Schriftsteller, * 19.7.1859 Stettin"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "kit-video-laryngoscope",
+   "part": "body",
+   "text": "In an early study of 728 patients, about half of the failures came despite a clear view, possibly because steering a tube by a screen was new to the doctors.",
+   "sources": [
+    {
+     "key": "glide05",
+     "address": "https://faculty.washington.edu/jodavies/Glidescope%20Articles/Cooper-Glidescope2005CJA.pdf",
+     "quote": "a total of 728 consecutive patients"
+    },
+    {
+     "key": "glide05",
+     "address": "https://faculty.washington.edu/jodavies/Glidescope%20Articles/Cooper-Glidescope2005CJA.pdf",
+     "quote": "14/26 failures occurred despite a C/L grade 1 view"
+    },
+    {
+     "key": "glide05",
+     "address": "https://faculty.washington.edu/jodavies/Glidescope%20Articles/Cooper-Glidescope2005CJA.pdf",
+     "quote": "It is possible that this results from the unfamiliar technique of manipulating the ETT while viewing the events on the monitor"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-cipepofol",
+   "part": "body",
+   "text": "General anesthesia was induced in 97.0% of those given cipepofol and 97.6% of those given propofol.",
+   "sources": [
+    {
+     "key": "ganCip",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/38150544/",
+     "quote": "General anesthesia was successfully induced in 97.0% versus 97.6% of participants with HSK3486 and propofol, respectively."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-phenylephrine",
+   "part": "spec.form",
+   "text": "Given as the hydrochloride salt. The base is drawn.",
+   "sources": [
+    {
+     "key": "labPhenyl",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71b8fb8a-e13a-246f-f7b4-aa912b9ccd54",
+     "quote": "phenylephrine in the form of hydrochloride salt."
+    },
+    {
+     "key": "pc6041",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/6041",
+     "quote": "MolecularFormula: C9H13NO2"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-kaye-museum",
+   "part": "body",
+   "text": "London has [[place-museum-of-anaesthesia|a museum of the same kind]].",
+   "sources": [
+    {
+     "key": "aaHer",
+     "address": "https://anaesthetists.org/Home/Heritage-centre",
+     "quote": "The accredited Museum of Anaesthesia tells the remarkable story of anaesthesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-morphine",
+   "part": "spec.route",
+   "text": "Oral, intravenous, epidural, spinal and nasal",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "produced in oral form as morphine acetate"
+    },
+    {
+     "key": "morphinePast",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10764185/",
+     "quote": "patient-controlled intravenous, epidural and intranasal analgesia"
+    },
+    {
+     "key": "sibilla1997",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15321310/",
+     "quote": "comparison of intrathecal morphine and fentanyl alone or in combination"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-etidocaine",
+   "part": "spec.route",
+   "text": "Injection, among others epidural",
+   "sources": [
+    {
+     "key": "etidoFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=017751",
+     "quote": "INJECTABLE;INJECTION"
+    },
+    {
+     "key": "etidoCs",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/861113/",
+     "quote": "extradural anaesthesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-copenhagen-ward",
+   "part": "happened",
+   "text": "None of them caught polio while on duty there.",
+   "sources": [
+    {
+     "key": "ibs",
+     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
+     "quote": "not a single bag-squeezer would catch polio while on duty at Blegdam"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-india",
+   "part": "disagree",
+   "text": "One history gives two years for the first diploma course in anesthesia in Bombay, now Mumbai, 1946 and 1952.",
+   "sources": [
+    {
+     "key": "wfsaIndia",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-journey-of-anaesthesia-in-India.pdf",
+     "quote": "The Diploma in Anaesthesia (DA) was launched in 1946 in Mumbai"
+    },
+    {
+     "key": "wfsaIndia",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-journey-of-anaesthesia-in-India.pdf",
+     "quote": "1952 DA Programme Begins Diploma in Anaesthesia started at University of Bombay"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-walker",
+   "part": "body",
+   "text": "Born in Wigtown, Scotland, she graduated in medicine in 1913 and served with the army medical corps in Malta.",
+   "sources": [
+    {
+     "key": "scieloWalker",
+     "address": "https://scielo.br/j/anp/a/tvsSmHLhT3TJy3JwSwNVCkF/?lang=en",
+     "quote": "Mary Broadfoot Walker was born in Croft-an-Righ, Wigtown, Scotland"
+    },
+    {
+     "key": "scieloWalker",
+     "address": "https://scielo.br/j/anp/a/tvsSmHLhT3TJy3JwSwNVCkF/?lang=en",
+     "quote": "she joined the Royal Army Medical Corps and served at the 63 rd General Hospital in Malta"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "culture-gross-and-agnew-clinics",
+   "part": "body",
+   "text": "It was shown in a model army hospital instead.",
+   "sources": [
+    {
+     "key": "pmaG",
+     "address": "https://philamuseum.org/collection/object/299524",
+     "quote": "The painting appeared instead in a model US army field hospital exhibit"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-epinephrine",
+   "part": "spec.maker",
+   "text": "Parke-Davis (Adrenalin)",
+   "sources": [
+    {
+     "key": "mightyPen",
+     "address": "https://www.sciencehistory.org/distillations/magazine/a-mighty-pen.",
+     "quote": "Takamine sold these patents to Parke-Davis, which trademarked the product as Adrenalin."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "term-local-anesthetic-toxicity",
+   "part": "text",
+   "text": "Poisoning by a local anesthetic such as [[drug-bupivacaine|bupivacaine]], when too much is given or it goes into a blood vessel.",
+   "sources": [
+    {
+     "key": "tKaraoglu26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13602573",
+     "quote": "arising from inadvertent intravascular injection, excessive dosing, or impaired drug metabolism"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1963-santiago-explosion",
+   "part": "text",
+   "text": "[[drug-cyclopropane|Cyclopropane]] explodes at a children’s hospital in Santiago and kills four doctors. [[person-frias|Ernesto Frías]] leads the inquiry.",
+   "sources": [
+    {
+     "key": "alvarezFrias",
+     "address": "https://revistachilenadeanestesia.cl/PII/revchilanestv48n05.02.pdf",
+     "quote": "trágico accidente ocurrido en el pabellón del Hospital de niños Manuel Arriarán el 6 de mayo de 1963"
+    },
+    {
+     "key": "alvarezFrias",
+     "address": "https://revistachilenadeanestesia.cl/PII/revchilanestv48n05.02.pdf",
+     "quote": "en el que murieron los doctores Ana María Juricic Villalón (anestesiólogo), Jaime Palominos Zúñiga, Mario Torres Kay (anestesiólogo) y Enrique Zabalaga"
+    },
+    {
+     "key": "alvarezFrias",
+     "address": "https://revistachilenadeanestesia.cl/PII/revchilanestv48n05.02.pdf",
+     "quote": "a raíz de una explosión asociada al uso de ciclopropano. Presidió la comisión que luego de investigar la tragedia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-zion",
+   "part": "changed",
+   "text": "A state committee reported in October 1987, and its work led to new hospital rules.",
+   "sources": [
+    {
+     "key": "bell03",
+     "address": "https://einsteinmed.edu/uploadedFiles/EJBM/20Bell36.pdf",
+     "quote": "in October of 1987 we published our final report"
+    },
+    {
+     "key": "bell03",
+     "address": "https://einsteinmed.edu/uploadedFiles/EJBM/20Bell36.pdf",
+     "quote": "led to the enactment of “The 405 Regulations”"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-althesin",
+   "part": "spec.form",
+   "text": "Althesin was a mixture of two steroids. Both are drawn, alfaxalone first.",
+   "sources": [
+    {
+     "key": "kharasch",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4438265",
+     "quote": "a mixture of alphaxalone"
+    },
+    {
+     "key": "kharasch",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4438265",
+     "quote": "and alphadolone acetate"
+    },
+    {
+     "key": "pc104845",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/104845",
+     "quote": "MolecularFormula: C21H32O3"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-norway",
+   "part": "body",
+   "text": "In early April Frans Christian Faye gave it to a woman in childbirth.",
+   "sources": [
+    {
+     "key": "stromskag",
+     "address": "https://tidsskriftet.no/2002/03/merkesteiner-i-norsk-medisin/anestesien-kommer-til-norge",
+     "quote": "Allerede i begynnelsen av april i 1847 valgte Faye å ta i bruk denne teknikken"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-rapacuronium",
+   "part": "disagree",
+   "text": "The trial, published in 1999, had found about as many adverse effects with one drug as with the other.",
+   "sources": [
+    {
+     "key": "flemingRap",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10551582/",
+     "quote": "The overall incidence of adverse effects was similar with both drugs."
+    },
+    {
+     "key": "flemingRap",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10551582/",
+     "quote": "Anesthesiology. 1999 Nov"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-trichloroethylene",
+   "part": "body",
+   "text": "The certification still stood in 1974.",
+   "sources": [
+    {
+     "key": "smgInhaler",
+     "address": "https://collection.sciencemuseumgroup.org.uk/objects/co76115/trilene-inhaler-london-england-1961-1970-inhaler",
+     "quote": "The inhaler was still certified for use in 1974."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-lidocaine",
+   "part": "body",
+   "text": "The substance was gramine.",
+   "sources": [
+    {
+     "key": "holmdahl",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9932112/",
+     "quote": "in some chlorofylldefective mutants of barley, isolated gramine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-morphine",
+   "part": "spec.approvals",
+   "text": "United States, 1941",
+   "sources": [
+    {
+     "key": "labMor",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/202515s037lbl.pdf",
+     "quote": "Initial U.S. Approval: 1941"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-propofol",
+   "part": "body",
+   "text": "[[drug-propanidid|Propanidid]] in the same castor oil solvent had already caused allergic reactions.",
+   "sources": [
+    {
+     "key": "orguc",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016615",
+     "quote": "other drugs initially formulated in Cremophor El, such as propofol, were reformulated and reintroduced safely into clinical practice"
+    },
+    {
+     "key": "orguc",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016615",
+     "quote": "It was later shown that it was Cremophor El, its diluent, that elevated histamine levels in dogs and caused hypersensitivity reactions in some patients"
+    },
+    {
+     "key": "orguc",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016615",
+     "quote": "After reports of anaphylaxis, propanidid was withdrawn from clinical use in the 1970s"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "The cited source names the diluent only as Cremophor El and never says it is castor oil. It also does not date the propanidid reactions as earlier than the propofol formulation, so 'already' is not shown.",
+   "fixed": "Named the solvent, attributed the reactions to it and removed the unsupported timing comparison. Moved the sentence beside the original formulation."
+  },
+  {
+   "ref": "field-poor-world",
+   "part": "body",
+   "text": "A school for nurse anesthetists opened in Accra in 2009, and 71 percent of its early graduates who answered a survey worked in a hospital with no doctor trained in anesthesia.",
+   "sources": [
+    {
+     "key": "kybeleGhana",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390021",
+     "quote": "establish the third nurse anesthesia training school (NATS) in Ghana. The school, based at Ridge Regional Hospital (RRH) in Accra, opened in October 2009"
+    },
+    {
+     "key": "kybeleGhana",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390021",
+     "quote": "a voluntary survey conducted among the first four classes of graduates (2011–2014)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "term-shivering",
+   "part": "text",
+   "text": "Shaking after an operation, often because the body has cooled down.",
+   "sources": [
+    {
+     "key": "tRuenhunsa26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749280",
+     "quote": "it occurs when core body temperature drops below the thermoregulatory set point governed by the hypothalamus"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-war",
+   "part": "body",
+   "text": "The American army needed nurse anesthetists for Vietnam and set up its own training for them.",
+   "sources": [
+    {
+     "key": "twuNurse",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1957573/",
+     "quote": "came about in response to the demand for nurse anesthetists to serve in Vietnam"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-pancuronium",
+   "part": "body",
+   "text": "Pancuronium raised the pulse and blood pressure.",
+   "sources": [
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "The resulting increases in heart rate and blood pressure"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-sufentanil",
+   "part": "body",
+   "text": "It is also given by epidural during labor, mixed with [[drug-bupivacaine|bupivacaine]].",
+   "sources": [
+    {
+     "key": "labSuf",
+     "address": "https://www.drugs.com/pro/sufentanil.html",
+     "quote": "Initiate epidural injection for labor and delivery at 10 to 15 mcg of sufentanil administered with 10 mL bupivacaine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-rocuronium",
+   "part": "body",
+   "text": "Organon got the approval, under the name Zemuron.",
+   "sources": [
+    {
+     "key": "dfZem",
+     "address": "https://drugfuture.com/fda/zemuron.html",
+     "quote": "ORGANON USA INC"
+    },
+    {
+     "key": "dfZem",
+     "address": "https://drugfuture.com/fda/zemuron.html",
+     "quote": "ZEMURON"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "idea-mac",
+   "part": "body",
+   "text": "Their 1965 paper called it a standard of anesthetic potency.",
+   "sources": [
+    {
+     "key": "mac65",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/5844267/",
+     "quote": "Minimum alveolar anesthetic concentration: a standard of anesthetic potency."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-mivacurium",
+   "part": "body",
+   "text": "In an early study of 97 patients, some had a red face for a few minutes as histamine rose in the blood.",
+   "sources": [
+    {
+     "key": "miva89",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2564261/",
+     "quote": "in 97 consenting ASA physical status I-II patients"
+    },
+    {
+     "key": "miva89",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2564261/",
+     "quote": "usually accompanied by facial erythema lasting 2-5 min and were correlated with increases in plasma histamine level"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-althesin",
+   "part": "body",
+   "text": "Althesin was a mixture of two steroids, alphaxalone and alphadolone.",
+   "sources": [
+    {
+     "key": "kharasch",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4438265",
+     "quote": "a mixture of alphaxalone (3α-hydroxy-5α-pregnane-11,20-dione) and alphadolone acetate"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-gantacurium",
+   "part": "body",
+   "text": "A review that year still asked whether gantacurium might replace succinylcholine.",
+   "sources": [
+    {
+     "key": "gantaRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5988786",
+     "quote": "This raises the question whether gantacurium might replace succinylcholine in the future"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "myth-anesthesia-and-the-old-brain",
+   "part": "body",
+   "text": "Memory was the exception, and got worse faster only after general anesthesia.",
+   "sources": [
+    {
+     "key": "mayoRa",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6943821",
+     "quote": "an accelerated decline in memory was observed after GA (−0.065, P<.001) but not RA"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-articaine",
+   "part": "spec.firstPatient",
+   "text": "In use from 1976, Germany",
+   "sources": [
+    {
+     "key": "artiTrial",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11217590/",
+     "quote": "introduced clinically in Germany in 1976"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-desflurane",
+   "part": "one",
+   "text": "Desflurane has been restricted in the European Union since January 1, 2026.",
+   "sources": [
+    {
+     "key": "desg",
+     "address": "https://www.anaesthesia.ie/sustainability/desflurance-guidance/",
+     "quote": "The use of the inhalational anaesthetic desflurane will be prohibited from 1 January 2026"
+    },
+    {
+     "key": "desg",
+     "address": "https://www.anaesthesia.ie/sustainability/desflurance-guidance/",
+     "quote": "unless its use is required on medical grounds"
+    },
+    {
+     "key": "desg",
+     "address": "https://www.anaesthesia.ie/sustainability/desflurance-guidance/",
+     "quote": "Regulation (EU) 2024/573 on fluorinated greenhouse gases"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1934-walker-letter",
+   "part": "text",
+   "text": "[[person-walker|Mary Walker]] publishes a letter in The Lancet on treating myasthenia gravis with [[drug-physostigmine|physostigmine]].",
+   "sources": [
+    {
+     "key": "litflWalker",
+     "address": "https://litfl.com/mary-broadfoot-walker/",
+     "quote": "Treatment of myasthenia gravis with physostigmine ‘ in the Lancet on June 2, 1934"
+    },
+    {
+     "key": "litflWalker",
+     "address": "https://litfl.com/mary-broadfoot-walker/",
+     "quote": "Mary"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-atropine",
+   "part": "body",
+   "text": "The German apothecary Heinrich Mein obtained atropine as pure crystals in 1831.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1831 Atropine first isolated in pure crystalline form"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "German apothecary by the name of Heinrich Friedrich Georg Mein"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "tech-one-lung",
+   "part": "body",
+   "text": "The physiologist Henry Head had made a tube with two channels in London in 1889, to study the lungs of dogs.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1889 Double-lumen endobronchial tube invented (see previous entry & 1939) Dr Henry Head (physiologist & neurologist) to study differential lung function in dogs"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-ketamine",
+   "part": "body",
+   "text": "Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].",
+   "sources": [
+    {
+     "key": "deepAna",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7481118/",
+     "quote": "Ketamine hydrochloride was the obvious final choice"
+    },
+    {
+     "key": "deepAna",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7481118/",
+     "quote": "12 boys and their soccer coach who had become trapped several kilometres inside a flooded cave in Thailand"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "job-at-the-head-of-the-table",
+   "part": "body",
+   "text": "Researchers have sat in operating rooms to see what the work consists of.",
+   "sources": [
+    {
+     "key": "slagle02",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11981153/",
+     "quote": "a trained observer sat in the operating room and categorized in real-time the anesthetist's activities into 38 task categories"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-cocaine",
+   "part": "spec.aka",
+   "text": "Goprelto (cocaine hydrochloride)",
+   "sources": [
+    {
+     "key": "gopLabel",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/209963s005lbl.pdf",
+     "quote": "GOPRELTO (cocaine hydrochloride) nasal solution for intranasal use"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-japan",
+   "part": "body",
+   "text": "Japan was closed to most of the world, and learned of [[drug-ether|ether]] in 1850 through the Dutch.",
+   "sources": [
+    {
+     "key": "jsaHistory",
+     "address": "https://anesth.or.jp/users/english/about_jsa/history",
+     "quote": "knowledge of ether came to Japan in 1850 through contact with the Netherlands"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-fentanyl",
+   "part": "spec.approvals",
+   "text": "United States, 1968, as Innovar",
+   "sources": [
+    {
+     "key": "hektJanssen",
+     "address": "https://hekint.org/2026/05/18/paul-janssen-fentanyl-innovator/",
+     "quote": "resulted in the FDA's approval of Innovar (1968)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-davy",
+   "part": "body",
+   "text": "He later discovered potassium, sodium and four other elements, and invented a safety lamp for coal miners.",
+   "sources": [
+    {
+     "key": "aaDavy",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Humphry-Davy-1778-1829",
+     "quote": "In 1816, Davy invented the coal miners’ safety lamp and, as an electro-chemist, he discovered the elements potassium, sodium, magnesium, calcium, strontium and barium."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-thiopental",
+   "part": "spec.maker",
+   "text": "Abbott Laboratories",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1934 Thiopentone (sodium thiopental)"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Ernest H Volwiler & Donalee L Tabern of Abbott Laboratories"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "synthesized (Pentothal)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1967-heart-transplant",
+   "part": "text",
+   "text": "Christiaan Barnard’s team performs the first successful human heart transplant at [[place-groote-schuur|Groote Schuur Hospital]] in Cape Town.",
+   "sources": [
+    {
+     "key": "ct6",
+     "address": "https://www.heartofcapetown.co.za",
+     "quote": "the world’s first successful human heart transplant, led by Professor Christiaan Neethling Barnard"
+    },
+    {
+     "key": "ct6",
+     "address": "https://www.heartofcapetown.co.za",
+     "quote": "at Groote Schuur Hospital on the 3rd December 1967"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-vasopressin",
+   "part": "spec.family",
+   "text": "Peptide hormone",
+   "sources": [
+    {
+     "key": "labVaso",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1147beb-743e-4c62-8927-91192447f8b8",
+     "quote": "Vasopressin is a polypeptide hormone."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "doc-cooper-mishaps",
+   "part": "body",
+   "text": "Equipment failure alone made up 14 percent, but poor design played a part in many human errors.",
+   "sources": [
+    {
+     "key": "cooper78",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/727541/",
+     "quote": "Overt equipment failures constituted only 14 per cent"
+    },
+    {
+     "key": "cooper78",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/727541/",
+     "quote": "equipment design was indictable in many categories of human error"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-india",
+   "part": "body",
+   "text": "The Indian Society of Anaesthesiologists was founded on December 30, 1947.",
+   "sources": [
+    {
+     "key": "wfsaIndia",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-journey-of-anaesthesia-in-India.pdf",
+     "quote": "The Indian Society of Anaesthesiologists (ISA) was oﬃcially established on 30 December 1947"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-laerdal",
+   "part": "body",
+   "text": "The face came from the death mask of a young woman of Paris that was in his in-laws’ home.",
+   "sources": [
+    {
+     "key": "safarLaerdal",
+     "address": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/C039B1E4C4DCE5472562E28735B4AA1D/S1049023X00043569a.pdf/in-memoriam-asmund-s-laerdal.pdf",
+     "quote": "death mask of a Parisian girl"
+    },
+    {
+     "key": "safarLaerdal",
+     "address": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/C039B1E4C4DCE5472562E28735B4AA1D/S1049023X00043569a.pdf/in-memoriam-asmund-s-laerdal.pdf",
+     "quote": "was in the home of his in-laws"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-norway",
+   "part": "body",
+   "text": "In a survey that year 39 percent said that an anesthesiologist was present when they gave an anesthetic, and in 2018 it was 90 percent.",
+   "sources": [
+    {
+     "key": "leonardsen23",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/37788178/",
+     "quote": "the presence of an anesthesiologist when performing anesthesia had significantly increased during that time (39% in 1979 vs 90% in 2018)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-remimazolam",
+   "part": "spec.made",
+   "text": "Glaxo Wellcome, late 1990s",
+   "sources": [
+    {
+     "key": "remi",
+     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
+     "quote": "In the late 1990’s, the team at Glaxo Wellcome, who had discovered remifentanil"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-shunrinken",
+   "part": "body",
+   "text": "The main hall was moved to the town of Kokawa in the early 20th century.",
+   "sources": [
+    {
+     "key": "kotler",
+     "address": "https://69th.anesth-meeting.org/assets/docs/pdf/seishu.pdf",
+     "quote": "the main hall was relocated to the old Kokawa Town in the Taisho Era"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  }
+ ]
+}

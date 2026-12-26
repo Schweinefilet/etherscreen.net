@@ -4,6 +4,8 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Current handoff, December 26, 2026
 
+All 16 gates passed on main. Fresh Sonnet sample 582030 found one miss in 80. The reader opened the saved source texts in four batches of 20. Fixed the propofol sentence and logged the correction at index 48 in reviews/review-2026-12-26-site-1798271622011.json. No review answers changed. The full board checked 538 pages at three widths in both themes. The heaviest entry was 142 KB. The ledger matched 9,060 quotations and reported five unavailable locally. The local waveform script is still untracked. No release to live.
+
 Seed 767926 was unusable for scoring. The independent reader confirmed it reversed the meaning of more for all 80 rows. The log preserves those answers, including 77 flags. Its actual overstatement notes were for draw rows 13, 62 and 71. Fixed the judgments about fitness, the wartime interval and the duration of teaching. Tightened 11 other rows and citations. No credit taken for this sample. Subsequent readers get explicit boolean definitions and must open every source through the local reader.
 
 The full board passed 15 of 16. Only gate 15 failed. Fresh Sonnet review 783749 found two wrong in 80. Fixed both in reviews/review-2026-12-26-site-1798270494709.json. Long now describes ether frolics without calling them parties. Ibn Sina gives the historical explanation without judging it. The gate counts the original two misses. The owner then authorized further independent draws until gate 15 passes.
