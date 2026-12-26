@@ -8,6 +8,20 @@ M1, sample seven drawn with seed 667808. Read the latest log below before using 
 
 Next, log the independent review of draw-m1.json. Resolve every miss and look for similar slips. With at most one wrong, tag M1. Then check the existing M2 work before its own review. Only the goal branch is authorized.
 
+## Release, December 25, 2026, 11:13 PM Eastern
+
+The owner asked for the site as it stands to go public. `live` moved from 51e9248 to 1ff795c, a plain step forward on `goal`. Gates 1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14 and 16 and the preview check passed on it in the cloud (gate 2 could not match quotes there, since the saved pages are on the Mac). All 537 addresses in the public sitemap were opened afterward and answered. The commit just before the release brought the About and What changed pages up to date.
+
+Left by the owner for the next session on his Mac:
+
+1. Pictures (gate 5, old fault 10).
+2. Reviews (gate 15). M3 had 6 wrong in 40 and M4 had 2. Those are fixed. Both need a new sample. The three rereads of the newest pages (batches 11 to 13) were cut off.
+3. Waveforms, text for the access and death rates pages, and halothane in a family tree.
+
+Also open: gate 7 wants `node tools/links.mjs` run again on the Mac for five new PubMed sources (tianRoc, delboyRapa, targHalo, fregert79, biscop00). Their PubMed records were opened in the cloud and exist. The name of the nurse in the Murphey case stood in a note in reviews/ and was taken out. Keep it out of review notes too.
+
+This release does not cover later commits. Push to `live` again only when the owner asks.
+
 ## Historical snapshot, December 25, 2026
 
 M0 is done and tagged `m0`. M1 waits only for its review: the first four samples of 40 claims had 5, 5, 4 and 6 wrong. Each time all were fixed and relatives were looked for. After the fourth, every sentence not yet read by a reviewer was read against the words round its quote, and all faults found were fixed. A fifth sample had 3 wrong, all fixed, so M1 is still open and needs a sixth. Drugs, people, kit, cases, techniques, ideas, places, culture and terms are over their targets. They still need links in, waveforms, family trees and their own reviews. The job, countries, fields, hard history, documents, myths and pictures are not in yet, and events need 128 more.
