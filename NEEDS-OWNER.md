@@ -9,13 +9,16 @@ Filled in as the work goes. Nothing here blocks anything.
 
 ## Drug numbers, December 26, 2026
 
-Keep the numbers branch out of main and live until an anesthesiologist has read it. The first file has these open questions. Check the source excerpts in evidence/_numbers.json.
+Keep the 54 drugs on `numbers` until an anesthesiologist has read them. Do not merge or publish them on `main` or `live`. The corrected file resolves all 14 findings from the first import.
 
-- Three quotes exceed the ledger limit of 25 words. Propofol lungs has 28, succinylcholine clearance 27 and sevoflurane onset 26.
-- The ketamine kidney quote crosses a label page break. The rocuronium volume table puts the unit after the values in the extracted text. Neither passage matches as supplied.
-- Six sugammadex quotes fail the exact check at punctuation. Check half-life, volume, protein binding, metabolism, elimination and target. The half-life quote covers normal function only. The figure also lists three times for renal impairment.
-- Two ketamine notes and the fentanyl duration unit include an amount outside studied. Put the study conditions in studied in the next file. The original quotes for ketamine onset and fentanyl duration also contain study amounts. The downloads preserve the quotes and unit.
-- The bupivacaine full text refused the reader. Its two primary quotes for clearance and volume and its second half-life quote need checking. Clearance and volume give both enantiomers but sort on R(+) only. The liver row reads like advice. Review it before publication.
-- Check the propofol protein binding comparison. The quote gives a free fraction in blood. The table uses the complement as percent bound. Check the succinylcholine onset row and midazolam onset row too. Their quotes cover only one of the two times in each value.
-- The etomidate half-life and pKa sources differ. The succinylcholine half-life sources also differ. The pages show those differences. The file gives only a PubMed number for Hoshi. Record 8122251 matches the quoted passage.
-- Sevoflurane MAC and blood gas agree with the existing spec sheet. Its half-life row is for fluoride and stays out of the ranking.
+The file has 980 quotes. During preparation, a script matched 24 word for word against text fetched to the machine. Readers checked 94 against PubMed abstracts. The shell could not reach the drug labels behind the remaining 862. Those quotes were unverified in that review.
+
+Of the 980 quotes, 21 cross cells in printed tables. An exact match depends on how the PDF reader extracts each table. At least one occurs for each of rocuronium, dantrolene, mivacurium, cisatracurium, remimazolam, cipepofol, ondansetron and sevoflurane.
+
+The second source for etomidate pKa matches the paper except for a subscript lost in plain text.
+
+<!-- numbers:start -->
+## Check these spec sheets before release
+
+- nitrous mac. Spec sheet 104%. Imported 1.04 atmospheres absolute, that is about 104 percent atmospheres absolute.
+<!-- numbers:end -->

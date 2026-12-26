@@ -218,3 +218,11 @@ summary{min-height:44px}
 .versus td{white-space:pre-line}
 @media(max-width:600px){.drug-figures td{padding:4px 0}.drug-figures td::before{display:block;float:none;width:auto;margin:0}}
 @media(min-width:601px){.drug-figures{table-layout:fixed}.drug-figures th:first-child{width:15%}.drug-figures th:nth-child(2){width:26%}}
+/* Share column labels across the long drug table. */
+@media(max-width:600px){
+.drug-figures td:nth-child(1)::before{content:"Drug"}
+.drug-figures td:nth-child(2)::before{content:"Half-life"}
+.drug-figures td:nth-child(3)::before{content:"Clearance"}
+.drug-figures td:nth-child(4)::before{content:"Volume of distribution"}
+.drug-figures td:nth-child(5)::before{content:"Protein binding"}
+}

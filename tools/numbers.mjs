@@ -6,7 +6,7 @@ import { ROOT, load, style } from './lib.mjs';
 
 export const list = x => x == null ? [] : [x].flat();
 export const missing = v => !v || ['not found', 'does not apply'].includes(v.value);
-export const citations = v => missing(v) ? [] : [v, ...list(v.also), ...list(v.disagree), ...list(v.note).filter(t => t.source || t.quote)];
+export const citations = v => [...(missing(v) ? [] : [v]), ...list(v.also), ...list(v.disagree), ...list(v.note).filter(t => t.source || t.quote)];
 export const rows = x => ['fields', 'organs'].flatMap(group =>
   Object.entries(x[group]).map(([key, v]) => ({group, key, v})));
 export const columns = {half_life:'Half-life', clearance:'Clearance', volume_of_distribution:'Volume of distribution', protein_binding:'Protein binding'};
@@ -34,14 +34,14 @@ export function problems({NUMBERS: n, DRUGS, SOURCES}) {
       const fail = msg => bad.push(x.id + '.' + key + ': ' + msg);
       if (!v || !(present(v.value) || Number.isFinite(v.value))) { fail('missing value'); continue; }
       if (group === 'organs' && !['organ','drug','pregnancy'].includes(v.direction)) fail('missing organ direction');
-      if (missing(v)) { if (!list(v.note).length) fail('missing search note'); continue; }
-      if (!present(v.unit)) fail('missing unit');
-      if (!present(v.studied)) fail('missing study group');
-      if (['onset','duration'].includes(key) && !present(v.route || x.route)) fail('missing route');
       for (const a of citations(v)) {
         if (!present(a.source) || !Object.hasOwn(SOURCES,a.source)) fail('missing or unknown source ' + a.source);
         if (!present(a.quote)) fail('missing quote');
       }
+      if (missing(v)) { if (!list(v.note).length) fail('missing search note'); continue; }
+      if (!present(v.unit)) fail('missing unit');
+      if (!present(v.studied)) fail('missing study group');
+      if (['onset','duration'].includes(key) && !present(v.route || x.route)) fail('missing route');
       const c = v.compare;
       if (c) {
         if (!['yes','no','within class'].includes(c.comparable)) fail('unknown comparison');

@@ -2,7 +2,15 @@
 
 The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
-## Drug numbers, December 26, 2026
+## Drug numbers, corrected file, December 26, 2026
+
+Keep these figures on `numbers` until an anesthesiologist has read them. No release. The corrected import from ~/Downloads/drug-numbers-54.json replaces the ten drug sample. It added 90 sources. Removed the three unused keys dayton83, greenblatt84 and pfizerRoc. The build has 543 pages and 1,536 sources. The importer ignored file.note, file.organ_note, file.corrections, units.note, units.columns, drug.formula, drug.subclass and drug.note.
+
+All 980 quotes survived the import and JSON export unchanged. The original review counts are in NEEDS-OWNER.md. A separate check against this Mac’s cache matched 236 and lacked the text for 744. These counts overlap the original review. The ledger now checks the supporting source for lidocaine pKa even though the value says “not found”. The importer flagged nitrous MAC because the imported text includes both atmospheres and percent.
+
+The first board found five older cipepofol excerpts that crossed cells in Table 1 of the FDA label. Split them into exact passages without changing the entry. The four sorted tables exceeded 150 KB. Moved repeated mobile labels into CSS and checked the table with scripts off at 320 and 1280 pixels. Skipped tools/online.mjs because it pushes to main. Ran tools/links.mjs on numbers only. 1,535 sources answered and one had an archived copy. All 16 gates passed. The heaviest page was 148 KB.
+
+## Drug numbers, first sample, December 26, 2026
 
 Work on numbers only. Keep this branch out of main and live until an anesthesiologist has read the figures. Started from b795d11 and fast forwarded numbers to include the link checks in 323cc43. No release.
 

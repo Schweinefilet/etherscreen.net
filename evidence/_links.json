@@ -7279,18 +7279,8 @@
   "checked": "2026-12-26",
   "ok": true
  },
- "dayton83": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/6884418/",
-  "checked": "2026-12-26",
-  "ok": true
- },
  "dmMid": {
   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=737361a0-8db1-4d3c-ba5e-44df3f49fa22",
-  "checked": "2026-12-26",
-  "ok": true
- },
- "greenblatt84": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/6742481/",
   "checked": "2026-12-26",
   "ok": true
  },
@@ -7319,11 +7309,6 @@
   "checked": "2026-12-26",
   "ok": true
  },
- "pfizerRoc": {
-  "url": "https://www.pfizermedical.com/rocuronium-bromide-injection/clinical-pharmacology",
-  "checked": "2026-12-26",
-  "ok": true
- },
  "strum87": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/3605675/",
   "checked": "2026-12-26",
@@ -7338,6 +7323,546 @@
  "strichartz90": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/2375517/",
   "checked": "2026-12-26",
+  "ok": true
+ },
+ "labMor2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/020631s003lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labDura": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/018565s024lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dmLid": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=25370b0f-0ac6-4a03-abe6-d73d65192180&type=display",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labLidDex": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/019830s027lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labNal2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215457s000lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labZim": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/212854s000lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labDan2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/205579s011lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labIso2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/017624s042lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dmN2O": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eebd56c1-4ab3-409b-9767-e54dc42f2fce",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "hornbein82": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7201254/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "yasuda91": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1994760/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "koblin82": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7198880/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "landon92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1637609/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "jevtovic98": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9546794/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "calzia99": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10078685/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "schuh75": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1190419/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "eger84": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6391530/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "dmAtr": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de1c2dcd-295b-47ce-b7a1-a8be59939a54",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "ward83": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6687550/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "ward83hep": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6689126/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "ward87": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3606914/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "foldes83": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6134540/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labRem": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020630s031s033lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labRop": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020533s038lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labDex2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021038Orig1s055lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "ebert00": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10910487/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labRmz": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/212295s003lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labSuz2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219209s009lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labSuf2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019050s045lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "bovill84": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6238552/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "bian26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988433/",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labAlf2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019353s029lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labMtd2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021624s018lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labHyd2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019034s048lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "coda97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9200172/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labBre": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/011559s057lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "bally92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1503284/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "girard96": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8738188/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "bjork88": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17171861/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labInap": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f4fa5e60-5f70-46d7-8e29-dfcf8b783f2c",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "fischler86": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3963455/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "dmCpz": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=251ee159-bcf1-01f6-e063-6394a90aa414&type=display",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "yeung93": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8157044/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labZof2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020007s050lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labZof10": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/020007s040,020403s018lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "pritchard92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1531044/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labIntra": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/017643s083,018449s050s051,019942s021,020248s027s028lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dix11": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21263316/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "soliman24": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39165828/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labEpi2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/204640Orig1s022lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dejgaard89": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2687065/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labNor": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/007513s038lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labPhe": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/204300lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labBio": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/212909s000lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labEph": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/208289s006lblrpl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labEph24": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/213407s009lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labVas": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/204485Orig1s020lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labAtr2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214652s005lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "kanto81": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7324829/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "kamimori90": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2076724/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "virtanen82": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7124303/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "kentala89": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2813282/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labGly": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017558s066lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labSco": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/017874s053lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "putcha89": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2762223/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "dmDzp": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e7dd743-a87b-4ab3-b6ae-f116cd0c8b0f",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labVal": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/013263s095lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "klotz75": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1127104/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "labAtv": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/18140s046lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labRom": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/020073s016lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dmOxy": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6f291a-2180-4cb2-ba19-98a91920d4bb",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labMiv": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/020098s018lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labNbx": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/20551Orig1s026lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dmTtc": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2b3349c1-bd02-4442-9bf0-40a654bb8a80&type=display",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labTtcOph": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/208135s000lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labNes": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/009435s035s036lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labClo": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/208791s000lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labMep2": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/012250s040lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dmMepDent": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f2f9e40-e437-4124-97b7-df67dbafd154",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "burm97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8989005/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "dmEmla": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=833cd52c-6470-49c4-937f-1393971f4db9",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dmOraqix": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b501d239-923b-48b2-82ed-6c5c253a67e2&type=display",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "labArt": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020971s042lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "vree97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9055188/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "dmBenz": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fbce9a5-00dc-4a4a-8709-ab752bdf2f59",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "dmCet": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=89f262a4-a41b-41d7-806b-61b9b89542f0",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "wang94": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8195785/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "fentanyl-citrate-inj-fda-12-2023": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/016619s054lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "kerkkamp-1990-reg-anesth": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2073486/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "kopacz-2000-anesth-analg": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10702451/",
+  "checked": "2026-12-26",
+  "status": 203,
   "ok": true
  }
 }

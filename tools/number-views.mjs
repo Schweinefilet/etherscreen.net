@@ -1,4 +1,4 @@
-import { list, missing, columns, dose, unitDose, conflict as specConflict } from './numbers.mjs';
+import { list, citations, missing, columns, dose, unitDose, conflict as specConflict } from './numbers.mjs';
 
 const warning = '<p>Figures come from different studies. Reference only.</p>';
 const label = k => ({mac:'MAC', blood_gas:'Blood gas partition', pka:'pKa', ...columns})[k] ?? (k[0].toUpperCase() + k.slice(1)).replaceAll('_',' ');
@@ -25,7 +25,10 @@ export function numberBoxes(x, spec, f, {box, dl, esc}) {
   if (!x) return '';
   const describe = ([k,v]) => {
     const route = ['onset','duration'].includes(k) ? esc(routeFor(x,v)) + '<br>' : '';
-    if (missing(v)) return [esc(label(k)), '<span class="mute">Not found. ' + esc(notes(v)) + '</span>'];
+    if (missing(v)) {
+      const keys = [...new Set(citations(v).map(a => a.source))];
+      return [esc(label(k)), '<span class="mute">Not found. ' + esc(notes(v)) + '</span>' + (keys.length ? f.mark(keys) : '')];
+    }
     const study = [v.studied, unitDose(v.unit) && v.unit].filter(Boolean).join(', ');
     const other = ['mac','blood_gas'].includes(k) && specConflict(x,spec,k)
       ? '<br>Spec sheet differs. ' + esc(k === 'mac' ? spec.mac : spec.bloodGas) : '';
@@ -91,6 +94,6 @@ export function numberPages({d,esc,page,table}) {
     const body = ordered.map(x => ['<b><a href="/drugs/' + x.id + '/#numbers">' + esc(x.name) + '</a></b><br>' + esc(x.class),...fields.map(k => cell(x.fields[k]))]);
     return {path:path(key),title:key === 'name' ? 'Drug numbers' : 'Drug numbers by ' + title.toLowerCase(),section:'Drugs',active:'numbers',
       desc:'Drug half-life, clearance, volume of distribution and protein binding. Sorted by ' + title.toLowerCase() + '.',
-      body:page('Drug numbers',warning + '<p>Sort by ' + sort + '</p>' + basis + table(Object.values(orders),body,'stack drug-figures'))};
+      body:page('Drug numbers',warning + '<p>Sort by ' + sort + '</p>' + basis + table(Object.values(orders),body,'stack drug-figures',false))};
   });
 }

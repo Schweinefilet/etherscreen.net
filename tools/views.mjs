@@ -9,7 +9,7 @@ export const MONTHS = 'January February March April May June July August Septemb
 export const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const box = (title, html, cls = '', id = '') => `<section class="box ${cls}"${id ? ` id="${id}"` : ''}><h2>${title}</h2><div class="in">${html}</div></section>`;
 export const page = (title, html) => `<section class="box"><h1 tabindex="-1">${title}</h1><div class="in">${html}</div></section>`;
-export const table = (heads, rows, cls = 'stack') => `<table class="${cls}"><thead><tr>${heads.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => `<td data-l="${heads[i]}">${c ?? ''}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+export const table = (heads, rows, cls = 'stack', repeatLabels = true) => `<table class="${cls}"><thead><tr>${heads.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => `<td${repeatLabels ? ` data-l="${heads[i]}"` : ''}>${c ?? ''}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 export const bars = (rows, max = Math.max(...rows.map(r => r[1])), unit = '') => rows.map(([name, v]) => `<div class="row"><span>${name}</span><div><i style="width:${(v / max * 100).toFixed(1)}%"></i></div><b>${v}${unit}</b></div>`).join('');
 export const when = on => { const [y, m, d] = on.split('-').map(Number); return d ? `${MONTHS[m - 1]} ${d}, ${y}` : m ? `${MONTHS[m - 1]} ${y}` : String(y); };
 const day = Math.floor(Date.now() / 864e5), daily = l => l[day % l.length];
