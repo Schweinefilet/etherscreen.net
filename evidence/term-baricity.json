@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"The weight of a spinal anesthetic compared with the fluid around the spinal cord.","type":"claim","source":"tWagner26","quote":"The relationship between the density of the CSF and local anesthetic, at body temperature, is also known as the medication’s baricity.","checked":"2026-12-25"},
+  {"part":"text","text":"The density of a spinal anesthetic relative to that of the fluid around the spinal cord, both at body temperature.","type":"claim","source":"tWagner26","quote":"The relationship between the density of the CSF and local anesthetic, at body temperature, is also known as the medication’s baricity.","checked":"2026-12-26"},
   {"part":"text","text":"A heavy solution of [[drug-bupivacaine|bupivacaine]] sinks, so a sitting patient goes numb lower down.","type":"claim","source":"tKarami26","quote":"In the sitting position, hyperbaric bupivacaine pools in the most dependent portions of the dural sac","checked":"2026-12-25"}
 ]

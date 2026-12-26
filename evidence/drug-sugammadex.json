@@ -20,5 +20,5 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-25"},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labSug","quote":"(sugammadex) Injection, for intravenous use","checked":"2026-12-25"},
   {"part":"spec.formula","text":"C72H112O48S8","type":"claim","source":"pc6918585","quote":"MolecularFormula: C72H112O48S8","checked":"2026-12-25"},
-  {"part":"spec.form","text":"Given as a sodium salt. The acid is drawn, laid out as an open ring of eight sugars.","type":"claim","source":"labSug","quote":"γ-cyclodextrin sodium salt","checked":"2026-12-25","also":[{"source":"labSug","quote":"is a modified gamma cyclodextrin","checked":"2026-12-25"}]}
+  {"part":"spec.form","text":"Supplied as a sodium salt. The drawing shows sugammadex without sodium.","type":"claim","source":"labSug","quote":"γ-cyclodextrin sodium salt","checked":"2026-12-26","also":[{"source":"labSug","quote":"is a modified gamma cyclodextrin","checked":"2026-12-26"},{"source":"pc6918585","quote":"MolecularFormula: C72H112O48S8","checked":"2026-12-26"},{"source":"pc6918585","quote":"Title: Sugammadex","checked":"2026-12-26"}]}
 ]

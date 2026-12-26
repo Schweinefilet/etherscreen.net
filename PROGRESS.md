@@ -209,3 +209,7 @@ Full scoreboard 12/16 after the ASA pass, failures 4, 5, 8 and 15. Seed 667808 h
 ### Review eight, M1
 
 Seed 184945 had ten misses, all corrected. A fresh reader has sample nine, seed 422814. Rechecked 26 document bylines and reviewed related recovery, memory, awareness and nausea endpoints. Fixed six other entries. Added catalog records for the Letheon circular and Bier's paper. Reread the seven screen sources, tightened the account and dated Herb’s article to March 3, 1917 from the issue. Gate 2 matched 6,148 quotations and gates 3, 7, 12 and 14 passed. The browser build occasionally loses a file during a check, then shows all 488 on inspection. Run a fresh build before repeating. Last full run 12/16. Review nine is next.
+
+### Review nine, M1
+
+Seed 422814 had ten misses. Corrected the definitions of scavenging and baricity, removed an inference about a mask, corrected adverse event wording and strengthened support for molecular drawings. Two independent passes covered the 23 places and all 72 events. Fixed ownership and location statements, publication and announcement dates and the comparison group in the Beecher and Todd study, including on the related pages. No change to the threshold. Next is sample ten, seed 649597. Last full run 12/16, gates 4, 5, 8 and 15 open.

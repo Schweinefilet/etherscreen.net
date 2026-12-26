@@ -6,5 +6,5 @@
   {"part":"body","text":"[[case-ebert|Vivi Ebert]], aged 12, was the first patient he treated with a tube in the windpipe and a bag squeezed by hand.","type":"claim","source":"ibs","quote":"A 12-year-old victim, Vivi Ebert","checked":"2026-12-25","also":[{"source":"ibsen24","quote":"A rubber-cuffed tracheostomy tube was inserted into Vivi","checked":"2026-12-25"}]},
   {"part":"body","text":"About 1,500 students took turns squeezing the bags.","type":"claim","source":"ibsen24","quote":"approximately 1,500 students had provided manual ventilation for a total of 165,000 hours","checked":"2026-12-25"},
   {"part":"body","text":"The hospital was torn down in the 1970s.","para":true,"type":"claim","source":"lexB","quote":"Det blev nedrevet i 1970'erne for at give plads for Panum Instituttet","checked":"2026-12-25"},
-  {"part":"body","text":"The Panum Institute stands there now.","type":"claim","source":"lexB","quote":"for at give plads for Panum Instituttet","checked":"2026-12-25"}
+  {"part":"body","text":"The demolition made room for the Panum Institute.","type":"claim","source":"lexB","quote":"Det blev nedrevet i 1970'erne for at give plads for Panum Instituttet","checked":"2026-12-26"}
 ]

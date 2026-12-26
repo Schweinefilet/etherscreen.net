@@ -18,5 +18,5 @@
   {"part":"spec.route","text":"Intravenous, intramuscular","type":"claim","source":"labGlyco","quote":"for intravenous or intramuscular use","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Robinul","type":"claim","source":"howardGly","quote":"Glycopyrrolate (Robinul)","checked":"2026-12-25"},
   {"part":"spec.formula","text":"C19H28NO3+","type":"claim","source":"pc3494","quote":"MolecularFormula: C19H28NO3+","checked":"2026-12-25"},
-  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"labGlyco","quote":"3 [(cyclopentylhydroxyphenylacetyl)oxy]-1,1-dimethyl pyrrolidinium bromide.","checked":"2026-12-25"}
+  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"labGlyco","quote":"3 [(cyclopentylhydroxyphenylacetyl)oxy]-1,1-dimethyl pyrrolidinium bromide.","checked":"2026-12-26","also":[{"source":"pc3494","quote":"MolecularFormula: C19H28NO3+","checked":"2026-12-26"}]}
 ]

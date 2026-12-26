@@ -37,7 +37,7 @@ const PLACES = [
   open: "Museum, open to visitors",
   checked: "2026-12-25",
   one: "This museum in Jefferson, Georgia, tells the life of Crawford Long, who used ether for surgery in 1842.",
-  body: "James Venable had asked [[person-long|Long]] to take a cyst from his neck. Three witnesses reported that Venable felt no pain in the operation of March 30, 1842. The drug was [[drug-ether|ether]].\n\nVisitors can see things that belonged to Long, papers about his life and early anesthesia equipment. A store building of 1858 holds a doctor’s office and an apothecary shop, made to look as they would have in the 1840s. The museum has belonged to the City of Jefferson since 2007. It reopened in January 2010 after 18 months of repairs.",
+  body: "James Venable had asked [[person-long|Long]] to take a cyst from his neck. Three witnesses reported that Venable felt no pain in the operation of March 30, 1842. The drug was [[drug-ether|ether]].\n\nVisitors can see things that belonged to Long, papers about his life and early anesthesia equipment. A store building of 1858 holds a doctor’s office and an apothecary shop, made to look as they would have in the 1840s. The City of Jefferson took ownership of the museum on September 30, 2007. It reopened in January 2010 after 18 months of repairs.",
   sources: ["long1", "siLong", "long2"]
 },
 {
@@ -57,7 +57,7 @@ const PLACES = [
   open: "Cemetery, outdoors",
   checked: "2026-12-25",
   one: "Horace Wells and his wife, Elizabeth, lie at Cedar Hill Cemetery under a monument of 1909.",
-  body: "[[person-wells|Wells]] died in New York in 1848. He and Elizabeth were first buried in Hartford’s Old North Cemetery, and they were moved here in 1908. Their son, Charles, put up the monument in 1909. Louis Potter and Montague Flagg designed it.\n\nThe front reads “There shall be no pain”. Morning glories on the left go with the words “I awaken to glory”. Poppies on the right go with “I sleep to awaken”. Thieves took the two end pieces in the early 1980s. The sculptor Anatole Mikhailov made new ones, and the work was finished in 2004. The city has [[place-wells-hartford|more memorials to Wells]].",
+  body: "[[person-wells|Wells]] died in New York in 1848. He and Elizabeth were first buried in Hartford’s Old North Cemetery, and they were moved here in 1908. His son Charles put up the monument in 1909. Louis Potter and Montague Flagg designed it.\n\nThe front reads “There shall be no pain”. Morning glories on the left go with the words “I awaken to glory”. Poppies on the right go with “I sleep to awaken”. Thieves took the two end pieces in the early 1980s. The sculptor Anatole Mikhailov made new ones, and the work was finished in 2004. The city has [[place-wells-hartford|more memorials to Wells]].",
   sources: ["ced2", "ced1", "lhWells", "hstage"]
 },
 {
@@ -98,7 +98,7 @@ const PLACES = [
   open: "Demolished, university building on the site",
   checked: "2026-12-25",
   one: "At Blegdam Hospital in Copenhagen, students kept polio patients breathing by hand in 1952.",
-  body: "The city built it in 1879 for infectious diseases, with the wards in separate pavilions. It became known around the world for the way it treated patients in the polio epidemic of 1952. The chief physician, Dr. Lassen, called in the anesthetist [[person-ibsen|Bjørn Ibsen]]. [[case-ebert|Vivi Ebert]], aged 12, was the first patient he treated with a tube in the windpipe and a bag squeezed by hand. About 1,500 students took turns squeezing the bags.\n\nThe hospital was torn down in the 1970s. The Panum Institute stands there now.",
+  body: "The city built it in 1879 for infectious diseases, with the wards in separate pavilions. It became known around the world for the way it treated patients in the polio epidemic of 1952. The chief physician, Dr. Lassen, called in the anesthetist [[person-ibsen|Bjørn Ibsen]]. [[case-ebert|Vivi Ebert]], aged 12, was the first patient he treated with a tube in the windpipe and a bag squeezed by hand. About 1,500 students took turns squeezing the bags.\n\nThe hospital was torn down in the 1970s. The demolition made room for the Panum Institute.",
   sources: ["ibsen24", "lexB", "ibs"]
 },
 {
@@ -128,7 +128,7 @@ const PLACES = [
   open: "Plaque on the street front, the house is not a museum",
   checked: "2026-12-25",
   one: "James Young Simpson lived at 52 Queen Street and tried chloroform there in 1847.",
-  body: "[[person-simpson|Simpson]] had the house from 1845 until his death in 1870. He tested drugs on himself with two assistants, George Keith and James Matthews Duncan. When they breathed in [[drug-chloroform|chloroform]], they soon fell to the floor. The house has the highest grade of protection in Scotland, category A. It was much rebuilt inside, but the old stair is still there.\n\nA plaque on the house recalls the discovery. The Church of Scotland’s social care service uses the building to help people with drug problems.",
+  body: "[[person-simpson|Simpson]] had the house from 1845 until his death in 1870. He tested drugs on himself with two assistants, George Keith and James Matthews Duncan. When they breathed in [[drug-chloroform|chloroform]], they soon fell to the floor. The house was listed in category A in 1966. It was much rebuilt inside, but the old stair is still there.\n\nA plaque on the house recalls the discovery. The Church of Scotland’s social care service uses the building to help people with drug problems.",
   disagree: "The official listing dates the house to about 1790. The Gazetteer for Scotland says about 1786.",
   sources: ["hesQ", "rcpe", "wawersik", "simpov", "simpcan"]
 },
@@ -159,7 +159,7 @@ const PLACES = [
   open: "Working hospital on the site, little left of the old one",
   checked: "2026-12-25",
   one: "Ivan Magill began to work with breathing tubes at this hospital for wounded faces.",
-  body: "The hospital opened in 1917 in the grounds of Frognal House, under the surgeon Harold Gillies. It was built of wooden huts in five months. [[person-magill|Magill]] came in early 1919. Gillies asked him to keep the anesthetic gas out of the way of the surgeon. Magill took up rubber tubes for [[term-intubation|intubation]].\n\nThe Queen’s Hospital closed in 1929, and the buildings later reopened as a general hospital. Its name is now Queen Mary’s Hospital. A survey in 2008 found only a few bricks of the old hospital. Frognal House itself is now apartments.",
+  body: "The hospital opened in 1917 in the grounds of Frognal House, under the surgeon Harold Gillies. It was built of wooden huts in five months. [[person-magill|Magill]] came in early 1919. Gillies asked him to keep the anesthetic gas out of the way of the surgeon. Magill took up rubber tubes for [[term-intubation|intubation]].\n\nThe Queen’s Hospital closed in 1929, and the buildings later reopened as a general hospital. Its name is now Queen Mary’s Hospital. An account from October 2008 mentions just a few bricks of the old hospital. Frognal House became apartments in 1999.",
   sources: ["mclachlan", "sid4", "sid3", "sid1"]
 },
 {

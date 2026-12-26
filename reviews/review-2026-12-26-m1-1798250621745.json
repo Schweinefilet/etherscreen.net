@@ -1,0 +1,747 @@
+{
+ "when": "2026-12-26T02:03:41.745Z",
+ "scope": "m1",
+ "seed": 422814,
+ "rows": [
+  {
+   "ref": "term-scavenging",
+   "part": "text",
+   "text": "Piping waste anesthetic gas out of the room so that the staff do not breathe it.",
+   "sources": [
+    {
+     "key": "tOstvar26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13802722",
+     "quote": "healthcare workers may still experience measurable occupational exposure, especially during the use of masks, prolonged procedures or in settings where scavenging systems are absent"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The review links scavenging with lower exposure but does not describe piping gas out of the room.",
+   "fixed": "Removed unverified piping detail and distinguished comparisons across studies from the effects of scavenging."
+  },
+  {
+   "ref": "drug-ropivacaine",
+   "part": "works",
+   "text": "Ropivacaine keeps sodium out of nerve cells, so they cannot pass on their signals.",
+   "sources": [
+    {
+     "key": "ropi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3106379",
+     "quote": "Ropivacaine causes reversible inhibition of sodium ion influx"
+    },
+    {
+     "key": "dmNar",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23d2d448-a744-4877-9f2d-7e57c198da89",
+     "quote": "Local anesthetics block the generation and the conduction of nerve impulses"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The review connects inhibited sodium influx to blocked conduction. The label confirms the latter."
+  },
+  {
+   "ref": "doc-anand-fentanyl",
+   "part": "body",
+   "text": "All received nitrous oxide and a muscle relaxant, and chance decided which half also got [[drug-fentanyl|fentanyl]].",
+   "sources": [
+    {
+     "key": "anand87",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2879174/",
+     "quote": "In a randomised controlled trial"
+    },
+    {
+     "key": "anand87",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2879174/",
+     "quote": "were given nitrous oxide and d-tubocurarine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The abstract describes random allocation and equal groups with a common background anesthetic."
+  },
+  {
+   "ref": "drug-desflurane",
+   "part": "body",
+   "text": "It should not be used to put children to sleep, unlike [[drug-sevoflurane|sevoflurane]].",
+   "sources": [
+    {
+     "key": "labDes",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020118s027lbl.pdf",
+     "quote": "SUPRANE is contraindicated as an inhalation agent for the induction of anesthesia in pediatric patients"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The label contraindicates pediatric induction with desflurane. It mentions sevoflurane induction in a trial without establishing its regulatory or safety status. Cite its label separately.",
+   "fixed": "Stated the label restriction alone and the reason it gives."
+  },
+  {
+   "ref": "place-sidcup",
+   "part": "body",
+   "text": "Frognal House itself is now apartments.",
+   "sources": [
+    {
+     "key": "sid3",
+     "address": "https://ezitis.myzen.co.uk/queenmarysidcup.html",
+     "quote": "Frognal House became a apartment block"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The history dates conversion to apartments to 1999 and describes the house as a retirement complex."
+  },
+  {
+   "ref": "drug-atropine",
+   "part": "body",
+   "text": "In 1867 Albert von Bezold found that it stops the vagus nerve and [[drug-chloroform|chloroform]] from slowing the heart.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1867 Atropine first noted to prevent the bradycardic effects of vagal stimulation (and chloroform)"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Dr Albert von Bezold at the University of Jena"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The 1867 timeline entry gives the investigator and both causes of heart slowing."
+  },
+  {
+   "ref": "drug-enflurane",
+   "part": "spec.mac",
+   "text": "1.68%",
+   "sources": [
+    {
+     "key": "macTable",
+     "address": "https://www.westernu.edu/mediafiles/veterinary/vet-anesthesia-analgesia/pharmacology-inhalant-anesthetics.pdf",
+     "quote": "Enflurane 1.9 98 56.5 1.68"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The heading identifies the final column as human MAC in percent. The value matches."
+  },
+  {
+   "ref": "person-magaw",
+   "part": "body",
+   "text": "Her method was [[drug-ether|ether]], dripped onto an open mask.",
+   "sources": [
+    {
+     "key": "mayoMagaw",
+     "address": "https://newsnetwork.mayoclinic.org/discussion/celebrating-nurse-anesthetist-education-alice-magaw-1860-1928-mother-of-anesthesia",
+     "quote": "detail the technical aspects of administering open drop ether anesthesia."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "Mayo specifies open drop ether but does not identify a mask in this account.",
+   "fixed": "Retained only open drop ether, including in the related Pearl Harbor passage."
+  },
+  {
+   "ref": "person-gutierrez",
+   "part": "one",
+   "text": "Alberto Gutiérrez saw a hanging drop vanish into his needle in 1933, and made it a sign that an epidural needle was in the right place.",
+   "sources": [
+    {
+     "key": "venturini",
+     "address": "https://files.sld.cu/anestesiologia/files/2012/03/anestesia-sudamerica.pdf",
+     "quote": "Pocos instantes después la gota fue absorbida"
+    },
+    {
+     "key": "chinnPages",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840793",
+     "quote": "Alberto Gutiérrez, pioneer of hanging drop technique in 1933"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The Spanish history describes the disappearing drop and its significance. The second history dates the technique to 1933."
+  },
+  {
+   "ref": "event-1845-wells-demonstrates-it",
+   "part": "text",
+   "text": "The patient groans and the audience calls Wells a humbug.",
+   "sources": [
+    {
+     "key": "lhWells",
+     "address": "https://www.lindahall.org/about/news/scientist-of-the-day/horace-wells/",
+     "quote": "after a few minutes the student began to groan"
+    },
+    {
+     "key": "lhWells",
+     "address": "https://www.lindahall.org/about/news/scientist-of-the-day/horace-wells/",
+     "quote": "They denounced him as a fraud and a “humbug,”"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The account describes the student groaning and the crowd using that epithet despite his subsequent testimony."
+  },
+  {
+   "ref": "tech-caudal",
+   "part": "one",
+   "text": "A caudal is an epidural given through an opening in the bone at the bottom of the spine.",
+   "sources": [
+    {
+     "key": "caudalKids",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12811509",
+     "quote": "injection into the caudal epidural space through the sacral hiatus"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The definition gives the caudal epidural space and sacral hiatus, rendered in ordinary language."
+  },
+  {
+   "ref": "drug-ethylene",
+   "part": "body",
+   "text": "They tried it on animals, then on themselves and others.",
+   "sources": [
+    {
+     "key": "strickland",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Isabella-Coler-Herb-M.D._-An-Early-Leader-in-Anesthesiology.pdf",
+     "quote": "demonstrated initially on laboratory animals by Luckhardt and Carter"
+    },
+    {
+     "key": "strickland",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Isabella-Coler-Herb-M.D._-An-Early-Leader-in-Anesthesiology.pdf",
+     "quote": "They next experimented on themselves and others."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The source places animal tests before the researchers tested themselves and others."
+  },
+  {
+   "ref": "case-albright",
+   "part": "one",
+   "text": "A 1979 editorial warned that bupivacaine could stop the heart.",
+   "sources": [
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "he chose to publish the manuscript not as an original article, but as an editorial instead"
+    },
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "administration of highly lipid soluble local anesthetics resulted in almost immediate cardiovascular collapse"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The account identifies the editorial, year and cardiac arrest warning for both agents."
+  },
+  {
+   "ref": "tech-balanced",
+   "part": "body",
+   "text": "His nurse anesthetist, [[person-hodgins|Agatha Hodgins]], wrote it up in 1914 as a mix of an opioid beforehand, [[drug-nitrous|nitrous oxide]] with oxygen, and a local anesthetic.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "in a chapter by their nurse anaesthetist, Agatha Hodgins, in 1914"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "\"Balance\" came from the combined use of narcotic premedication, O 2/N2O and local anaesthetic infiltration"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The timeline identifies the chapter author, year, premedication and anesthetic components."
+  },
+  {
+   "ref": "culture-stamps",
+   "part": "body",
+   "text": "Other countries followed.",
+   "sources": [
+    {
+     "key": "baus2",
+     "address": "https://www.baus.org.uk/museum/1451/william_morton_transkei",
+     "quote": "This stamp was issued by the Republic of Transkei, in South Africa on 12 October 1984."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "This source establishes just one later stamp issuer. Cite the broader survey already used for India and Palau below.",
+   "fixed": "Cited the survey for India and Palau."
+  },
+  {
+   "ref": "culture-gillray-laughing-gas",
+   "part": "disagree",
+   "text": "The Wellcome Collection cites a scholar who identified the lecturer as Thomas Young.",
+   "sources": [
+    {
+     "key": "welG",
+     "address": "https://wellcomecollection.org/works/watu9tbc",
+     "quote": "The lecturer, identified by M.D. George as Thomas Young"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The catalogue explicitly attributes the competing identification to M.D. George."
+  },
+  {
+   "ref": "culture-ether-monument-words",
+   "part": "body",
+   "text": "One side says that it is there “to commemorate the discovery that the inhalation of ether causes insensibility to pain”.",
+   "sources": [
+    {
+     "key": "nlmMon",
+     "address": "https://digirepo.nlm.nih.gov/pdf/nlm:nlmuid-101208021-bk",
+     "quote": "To commemorate the discovery that the inhalation of ether causes insensibility to pain."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The first of the four transcribed inscriptions contains these words."
+  },
+  {
+   "ref": "case-melbourne",
+   "part": "disagree",
+   "text": "Life in the Fast Lane dates the report to The Lancet of 1960.",
+   "sources": [
+    {
+     "key": "lDen",
+     "address": "https://litfl.com/michael-denborough/",
+     "quote": "Lancet 1960; 276(7140): 45"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The publication list dates the Lancet report to 1960. The claim concerns publication."
+  },
+  {
+   "ref": "drug-sugammadex",
+   "part": "spec.form",
+   "text": "Given as a sodium salt. The acid is drawn, laid out as an open ring of eight sugars.",
+   "sources": [
+    {
+     "key": "labSug",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022225Orig1s012lbl.pdf",
+     "quote": "γ-cyclodextrin sodium salt"
+    },
+    {
+     "key": "labSug",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022225Orig1s012lbl.pdf",
+     "quote": "is a modified gamma cyclodextrin"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The label supports the sodium salt and modified gamma cyclodextrin. It does not describe the free acid drawing or an open ring of eight sugars. Distinguish the site drawing from the chemical structure.",
+   "fixed": "The label backs the salt. The PubChem formula backs the drawing without sodium."
+  },
+  {
+   "ref": "drug-ethylene",
+   "part": "spec.left",
+   "text": "Risk of explosion and the high strength it needed",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Its use was short-lived because it had to be used in a very high concentration and was explosive"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The timeline gives both explosiveness and the high concentration required as reasons for brief use."
+  },
+  {
+   "ref": "person-koller",
+   "part": "body",
+   "text": "He was a young doctor in Vienna, and he and Sigmund Freud tested [[drug-cocaine|cocaine]] on themselves.",
+   "sources": [
+    {
+     "key": "aaoKoller",
+     "address": "https://www.aao.org/biographies-detail/carl-koller-md",
+     "quote": "Experimenting on themselves, Koller and Freud studied a new wonder drug named cocaine."
+    },
+    {
+     "key": "aaoKoller",
+     "address": "https://www.aao.org/biographies-detail/carl-koller-md",
+     "quote": "a young Sigmund Freud (1856-1939)"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The biography places the friendship in medical school and confirms self-experimentation. It does not establish qualification at the time of those experiments. The quoted youth reference is to Freud.",
+   "fixed": "Dated the friendship to medical school and removed the unsupported qualification."
+  },
+  {
+   "ref": "drug-norepinephrine",
+   "part": "body",
+   "text": "If the drug leaks out of the vein it can kill the tissue around it, and long or heavy use has caused gangrene of the limbs.",
+   "sources": [
+    {
+     "key": "labNorepi",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a780de58-8e50-4e61-ade8-0b6224708231",
+     "quote": "Extravasation of Norepinephrine in Sodium Chloride Injection may cause necrosis and sloughing of surrounding tissue."
+    },
+    {
+     "key": "labNorepi",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a780de58-8e50-4e61-ade8-0b6224708231",
+     "quote": "Gangrene of the extremities has occurred in patients with occlusive or thrombotic vascular disease or who received prolonged or high dose infusions."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "Leakage and tissue injury are supported. The warning reports gangrene in patients who received prolonged or high infusions. Saying treatment caused it strengthens the wording.",
+   "fixed": "Reported occurrence without implying causation."
+  },
+  {
+   "ref": "idea-uptake",
+   "part": "body",
+   "text": "In the second gas effect, plenty of [[drug-nitrous|nitrous oxide]] also speeds up another gas given with it.",
+   "sources": [
+    {
+     "key": "taheri99",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10475324/",
+     "quote": "also increased more rapidly when desflurane was given with 65% rather than 5% N2O, confirming the existence of the second gas effect"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The trial describes a faster rise of the companion gas ratio and identifies the second gas effect."
+  },
+  {
+   "ref": "drug-bupivacaine",
+   "part": "spec.firstPatient",
+   "text": "Ekenstam himself, under the skin and then at the dentist",
+   "sources": [
+    {
+     "key": "flaten",
+     "address": "https://tidsskriftet.no/node/61798/pdf",
+     "quote": "Han testet det på seg selv, satte «kvadler» subkutant"
+    },
+    {
+     "key": "flaten",
+     "address": "https://tidsskriftet.no/node/61798/pdf",
+     "quote": "Han skulle rotfylle en tann"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The Norwegian account describes the self-test and specifically identifies the first dental patient as the inventor."
+  },
+  {
+   "ref": "drug-articaine",
+   "part": "body",
+   "text": "The FDA approved it in April 2000.",
+   "sources": [
+    {
+     "key": "artiFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020971",
+     "quote": "04/03/2000 ORIG-1 Approval"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The original approval action is dated April 3, 2000."
+  },
+  {
+   "ref": "place-cedar-hill",
+   "part": "body",
+   "text": "Their son, Charles, put up the monument in 1909.",
+   "sources": [
+    {
+     "key": "ced1",
+     "address": "https://cedarhillfoundation.org/notable-monument/wells-monument/",
+     "quote": "Charles T. Wells erected this monument in honor of his father, Horace Wells, in 1909."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The cemetery confirms construction in 1909 and identifies the father. It does not identify the mother. Change their son to his son.",
+   "fixed": "Identified Charles only as Horace Wells’s son."
+  },
+  {
+   "ref": "doc-bigelow-insensibility",
+   "part": "body",
+   "text": "He called the substance a “prepared vapor”, and it soon became known that it was [[drug-ether|ether]].",
+   "sources": [
+    {
+     "key": "bigelowWest",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10424980",
+     "quote": "A small two-necked glass globe contains the prepared vapor"
+    },
+    {
+     "key": "siMorton",
+     "address": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0118.pdf",
+     "quote": "the anesthetic agent was sulfuric ether although it soon became apparent"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The article uses the quoted phrase and the museum describes the identity becoming apparent soon afterward."
+  },
+  {
+   "ref": "drug-lorazepam",
+   "part": "body",
+   "text": "[[drug-flumazenil|Flumazenil]] can reverse its effects.",
+   "sources": [
+    {
+     "key": "labFlum",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8175c1eb-80af-48f1-813c-c8f0e736d894",
+     "quote": "antagonizes the actions of benzodiazepines on the central nervous system."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The pharmacology section confirms antagonism of the drug class. Naming lorazepam again would clarify the pronoun after scopolamine."
+  },
+  {
+   "ref": "drug-midazolam",
+   "part": "body",
+   "text": "Armin Walser, a Swiss chemist at Hoffmann-La Roche, wanted a version of Valium that could be injected.",
+   "sources": [
+    {
+     "key": "kjzz",
+     "address": "https://kjzz.org/content/510975/man-who-created-midazolam-not-happy-its-used-death-row",
+     "quote": "Armin Walser is a Swiss chemist who worked for the pharmaceutical company Hoffmann-La Roche throughout his long career."
+    },
+    {
+     "key": "kjzz",
+     "address": "https://kjzz.org/content/510975/man-who-created-midazolam-not-happy-its-used-death-row",
+     "quote": "It all started as he searched for an injectable replacement for valium."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The interview describes seeking an injectable replacement for Valium. A version of Valium implies a formulation of the same drug.",
+   "fixed": "Changed version to replacement as stated in the interview."
+  },
+  {
+   "ref": "term-baricity",
+   "part": "text",
+   "text": "The weight of a spinal anesthetic compared with the fluid around the spinal cord.",
+   "sources": [
+    {
+     "key": "tWagner26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956671",
+     "quote": "The relationship between the density of the CSF and local anesthetic, at body temperature, is also known as the medication’s baricity."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The definition compares densities at body temperature. Weight alone depends on volume and does not define baricity.",
+   "fixed": "The definition now compares densities at body temperature."
+  },
+  {
+   "ref": "doc-holmes-letter",
+   "part": "body",
+   "text": "“Every body wants to have a hand in a great discovery”, it begins.",
+   "sources": [
+    {
+     "key": "warrenLetheon",
+     "address": "https://archive.org/stream/61840210R.nlm.nih.gov/61840210R_djvu.txt",
+     "quote": "Every body wants to have a hand in a great discovery."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The words open the first sentence after the date and salutation."
+  },
+  {
+   "ref": "drug-dantrolene",
+   "part": "spec.maker",
+   "text": "Norwich Eaton",
+   "sources": [
+    {
+     "key": "mhausReport",
+     "address": "https://www.mhaus.org/index.cfm/_api/render/file/?fileID=7F237697-F3E2-49A2-97629E4F5DC2652A&fileEXT=.pdf",
+     "quote": "introduction in 1979 of dantrolene sodium for injection by Norwich Eaton Pharmaceuticals, Inc"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The report names Norwich Eaton Pharmaceuticals as the firm introducing the injectable product."
+  },
+  {
+   "ref": "drug-desflurane",
+   "part": "spec.bloodGas",
+   "text": "0.424",
+   "sources": [
+    {
+     "key": "labDes",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020118s027lbl.pdf",
+     "quote": "Blood/Gas 0.424"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The label gives this precise blood to gas coefficient at 37 degrees Celsius."
+  },
+  {
+   "ref": "drug-trichloroethylene",
+   "part": "spec.firstPatient",
+   "text": "Earliest found: more than 300 uses reported by Striker in 1935",
+   "sources": [
+    {
+     "key": "strikerTri",
+     "address": "https://api.crossref.org/works/10.1213/00000539-193511000-00023",
+     "quote": "Clinical Experiences with the Use of Trichlorethylene in the Production of Over 300 Analgesias and Anesthesias"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The publication metadata gives the lead author, year and count in the title. Earliest found appropriately limits priority."
+  },
+  {
+   "ref": "case-beecher-paper",
+   "part": "changed",
+   "text": "The National Institutes of Health made new rules for the research it paid for, with proof of consent and review by outside panels.",
+   "sources": [
+    {
+     "key": "statBeecher",
+     "address": "https://www.statnews.com/2016/06/16/bioethics-lsd-henry-knowles-beecher/",
+     "quote": "The rules explicitly required researchers to document that they had obtained informed consent from people taking part in clinical research."
+    },
+    {
+     "key": "statBeecher",
+     "address": "https://www.statnews.com/2016/06/16/bioethics-lsd-henry-knowles-beecher/",
+     "quote": "The rules also created panels for outside review of research protocols"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The account identifies NIH funding, consent documentation and outside protocol review."
+  },
+  {
+   "ref": "person-hingson",
+   "part": "body",
+   "text": "Some doctors warned of injured nerves and blood vessels.",
+   "sources": [
+    {
+     "key": "timeHingson",
+     "address": "https://time.com/archive/6604799/medicine-new-anesthetic-for-childbirth",
+     "quote": "Some doctors object that this type of anesthesia is more likely to injure nerves and blood vessels"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The article attributes the concern about both forms of injury to some doctors."
+  },
+  {
+   "ref": "doc-sellick-cricoid",
+   "part": "body",
+   "text": "A trial of 3,472 patients, published in 2019, compared it with a pretended version.",
+   "sources": [
+    {
+     "key": "iris19",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30347104/",
+     "quote": "Of 3472 patients randomized"
+    },
+    {
+     "key": "iris19",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30347104/",
+     "quote": "Patients were assigned to a cricoid pressure (Sellick group) or a sham procedure group."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The journal citation is January 2019 and the abstract confirms the randomized count and sham arm."
+  },
+  {
+   "ref": "drug-methohexital",
+   "part": "works",
+   "text": "Methohexital is a barbiturate, and one dose wears off as the drug spreads from the brain to the rest of the body.",
+   "sources": [
+    {
+     "key": "labBrev",
+     "address": "https://www.drugs.com/pro/brevital-sodium.html",
+     "quote": "Methohexital sodium is a rapid, ultrashort-acting barbiturate anesthetic."
+    },
+    {
+     "key": "labBrev",
+     "address": "https://www.drugs.com/pro/brevital-sodium.html",
+     "quote": "With single doses, the rate of redistribution determines duration of pharmacologic effect."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The label states the drug class and identifies redistribution as determining single dose duration."
+  },
+  {
+   "ref": "person-hingson",
+   "part": "body",
+   "text": "He worked at the Marine Hospital on Staten Island, which cared for the wives of Coast Guard men.",
+   "sources": [
+    {
+     "key": "gliwa",
+     "address": "https://hshm.yale.edu/sites/default/files/files/2011-gliwa.pdf",
+     "quote": "at the U.S. Marine Hospital in Staten Island, New York"
+    },
+    {
+     "key": "gliwa",
+     "address": "https://hshm.yale.edu/sites/default/files/files/2011-gliwa.pdf",
+     "quote": "where they cared for the young wives of Coast Guard personnel"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The history places the work at the Staten Island hospital and identifies the Coast Guard families."
+  },
+  {
+   "ref": "person-brandstater",
+   "part": "one",
+   "text": "Bernard Brandstater wrote the first report of babies kept breathing for a long time through a plastic tube in the windpipe.",
+   "sources": [
+    {
+     "key": "brandTube",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/14719429/",
+     "quote": "The first account of prolonged per-laryngeal intubation of infants using polyvinyl chloride tubes was written by Dr Bernard Brandstater"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The abstract expressly credits the first prolonged infant intubation account using PVC tubes."
+  }
+ ]
+}

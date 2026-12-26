@@ -95,7 +95,7 @@ const DOCUMENTS = [
   id: "beecher-todd", name: "A Study of the Deaths Associated with Anesthesia and Surgery", year: 1954, who: "H. K. Beecher and D. P. Todd",
   link: "https://pubmed.ncbi.nlm.nih.gov/13159140/",
   one: "Beecher and Todd’s study counted deaths among 599,548 anesthetics in ten American hospitals.",
-  body: "[[person-beecher|Beecher]] and Todd reviewed 7,977 deaths from 1948 to 1952 and assigned each a main cause. They found one death from anesthesia for every 1,560 patients. In 1952, they said, anesthesia killed 2.4 times as many people as polio. They called for it to be seen as a major public health problem.\n\nThe death rate they reported was six times as high in patients who had been given [[drug-curare|curare]]. In 1955 J. Abajian and 15 other authors published a critique in the same journal.",
+  body: "[[person-beecher|Beecher]] and Todd reviewed 7,977 deaths from 1948 to 1952 and assigned each a main cause. They found one death from anesthesia for every 1,560 patients. In 1952, they said, anesthesia killed 2.4 times as many people as polio. They called for it to be seen as a major public health problem.\n\nThe death rate among patients given [[drug-curare|tubocurarine]] was six times that among patients given no muscle relaxant. In 1955 J. Abajian and 15 other authors published a critique in the same journal.",
   sources: ["bt", "miller", "abajian55"]
 },
 {

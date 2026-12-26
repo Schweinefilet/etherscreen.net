@@ -61,7 +61,7 @@ const CULTURE = [
   id: "stamps", name: "Stamps for anesthesia", year: 1940,
   type: "Stamps",
   one: "The first American stamp for a pioneer of anesthesia showed Crawford Long in 1940.",
-  body: "The stamp cost 2 cents and was printed in rose carmine. It went on sale on April 8 in Jefferson, Georgia, where [[person-long|Long]] had given [[drug-ether|ether]] in 1842. It belonged to a series of famous Americans chosen by the public.\n\nOther countries followed. Transkei, in southern Africa, put [[person-morton|William Morton]] on a stamp in 1984 and [[person-simpson|James Young Simpson]] on one in 1992. India’s post office marked 150 years of anesthesia with a picture of Morton. Palau showed Long giving ether on a handkerchief.",
+  body: "The stamp cost 2 cents and was printed in rose carmine. It went on sale on April 8 in Jefferson, Georgia, where [[person-long|Long]] had given [[drug-ether|ether]] in 1842. It belonged to a series of famous Americans chosen by the public.\n\nIndia and Palau also issued tributes to pioneers of anesthesia. Transkei, in southern Africa, put [[person-morton|William Morton]] on a stamp in 1984 and [[person-simpson|James Young Simpson]] on one in 1992. India’s post office marked 150 years of anesthesia with a picture of Morton. Palau showed Long giving ether on a handkerchief.",
   sources: ["lindaL", "baus", "stpmc", "baus2"]
 },
 {
