@@ -50,7 +50,7 @@ const MYTHS = [
 },
 {
   id: "chewing-gum", name: "Chewing gum means your surgery is off",
-  one: "Studies of gum before surgery found little or no extra fluid in the stomach, and their authors would not cancel an operation for it.",
+  one: "Studies of chewing gum before surgery found either no change in stomach fluid or a small increase.",
   body: "Patients are told to stop eating before an anesthetic, for a reason given under [[term-npo|NPO]], and some turn up chewing. In 1994 doctors in Georgia tested sugarless gum in 77 patients and measured what was in the stomach. They found no difference between those who chewed and those who did not. A later review put several studies together and found slightly more fluid after gum, too little to matter in healthy patients in the authors’ view.\n\nThis is about gum and not about food, and the hospital decides. Food in the stomach can come up while a patient is unconscious, which is why some patients get [[tech-rapid-sequence|a rapid sequence induction]].",
   sources: ["ouanes15", "dubin94", "tMittal23"]
 },

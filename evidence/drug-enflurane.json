@@ -19,7 +19,7 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-26"},
   {"part":"spec.mac","text":"1.68%","type":"claim","source":"macTable","quote":"Enflurane 1.9 98 56.5 1.68","checked":"2026-12-26"},
   {"part":"spec.bloodGas","text":"1.91","type":"claim","source":"labEnf","quote":"The blood/gas coefficient is 1.91 at","checked":"2026-12-26"},
-  {"part":"spec.gwp","text":"654","type":"claim","source":"gwpUba","quote":"HCFE-235ca2 (Enflurane) CHF2-O-CF2-CHFCl 583 654 654","checked":"2026-12-26"},
+  {"part":"spec.gwp","text":"654 over 100 years","type":"claim","source":"gwpUba","quote":"HCFE-235ca2 (Enflurane) CHF2-O-CF2-CHFCl 583 654 654","checked":"2026-12-26","also":[{"source":"gwpUba","quote":"related to a period of 100 years","checked":"2026-12-26"}]},
   {"part":"spec.formula","text":"C3H2ClF5O","type":"claim","source":"pc3226","quote":"MolecularFormula: C3H2ClF5O","checked":"2026-12-26"},
   {"part":"spec.form","text":"The molecule has two mirror image forms, and the drawing does not say which one is shown.","type":"claim","source":"mitra","quote":"Each of the inhalational anaesthetics halothane, isoflurane and enflurane contains an optically active carbon atom","checked":"2026-12-26","also":[{"source":"pc3226","quote":"MolecularFormula: C3H2ClF5O","checked":"2026-12-26"}]}
 ]
