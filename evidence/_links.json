@@ -1,4 +1,14 @@
 {
+ "cse23": {
+  "url": "https://www.binasss.sa.cr/bibliotecas/bhm/jun23/57.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "needlePatent": {
+  "url": "https://patents.google.com/patent/US4401124A/en",
+  "checked": "2026-12-26",
+  "ok": true
+ },
  "asa": {
   "url": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
   "checked": "2026-12-25",
@@ -1270,11 +1280,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "artusio": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/13794589/",
-  "checked": "2026-12-25",
-  "ok": true
- },
  "holaday": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/6781380/",
   "checked": "2026-12-25",
@@ -1539,12 +1544,6 @@
  "cornetAlth": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/900959/",
   "checked": "2026-12-25",
-  "ok": true
- },
- "homiIso": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/4260598/",
-  "checked": "2026-12-25",
-  "status": 203,
   "ok": true
  },
  "merkel63": {
@@ -5531,6 +5530,202 @@
  "kallioDex": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/2568211/",
   "checked": "2026-12-25",
+  "ok": true
+ },
+ "bier99": {
+  "url": "https://zenodo.org/records/1428422/files/article.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "patent4848": {
+  "url": "https://patents.google.com/patent/US4848A/en",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "haridasLetheon": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34120708/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "payneAtr": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7459185/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "meretojaCis": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7880708/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "poznakMeth": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14434597/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "savMiva": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2967039/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "kalendaSuf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7967/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "laurentPro": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20778906/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "dobkinFor": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/5578584/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "eganRemi": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7902032/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "inhnEhrhart": {
+  "url": "https://inhn.org/inhn-projects/ebooks/default-title-5/default-title",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "bigelowWest": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10424980",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "buffalo46": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7897152",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "letheonCircular": {
+  "url": "https://archive.org/stream/66950130R.nlm.nih.gov/66950130R_djvu.txt",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "long1849": {
+  "url": "https://archive.org/stream/southmed1849medi/southmed1849medi_djvu.txt",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "warrenLetheon": {
+  "url": "https://archive.org/stream/61840210R.nlm.nih.gov/61840210R_djvu.txt",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "stocktonLetheon": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6659946",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "simpson47": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074708",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "haridasSimpson": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40138476/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "snow47": {
+  "url": "https://archive.org/stream/b33098402_0001/b33098402_0001_djvu.txt",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "snow58": {
+  "url": "https://archive.org/stream/onchloroformothe1858snow/onchloroformothe1858snow_djvu.txt",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "kollerLancet": {
+  "url": "https://zenodo.org/records/1587966/files/article.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "kollerRecord": {
+  "url": "https://zenodo.org/records/1587966",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "meyer99": {
+  "url": "https://zenodo.org/records/2139638",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "abajian55": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17859561/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "sellick61": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13749923/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "iris19": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30347104/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "harvard86": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3735628/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "apsfHarvard": {
+  "url": "https://www.apsf.org/article/from-the-literature-standards-for-patient-monitoring-during-anesthesia-at-harvard-medical-school/",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "pandya21": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32665466/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "pagesReprint": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1792403/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "prioreschi03": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12888306/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "juvin00": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10861170/",
+  "checked": "2026-12-26",
+  "status": 203,
   "ok": true
  }
 }

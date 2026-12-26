@@ -2,6 +2,8 @@
 // Shape: key: [what the reader sees, address, grade]
 // Grades: A a primary paper, court, coroner, regulator or archive. B a scholarly history, review, museum or society. C journalism. D encyclopedias, blogs and forums.
 const SOURCES = {
+  cse23: ["Roofthooft, Rawal and Van de Velde, Current status of the combined spinal-epidural technique in obstetrics and surgery, 2023", "https://www.binasss.sa.cr/bibliotecas/bhm/jun23/57.pdf", "B"],
+  needlePatent: ["Guess, Dietz and Hottinger, Reflection enhancement of a biopsy needle, US patent 4,401,124", "https://patents.google.com/patent/US4401124A/en", "A"],
   asa: ["Australian Society of Anaesthetists, history timeline (PDF)", "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf", "B"],
   casGriffith: ["Canadian Anesthesiologists’ Society, Harold Griffith", "https://www.cas.ca/en/about-cas/history/important-contributors/contributors/dr-harold-randall-griffith,-md,-cm,-oc", "B"],
   mcgJohnson: ["McGill, Enid Johnson and Kay Belton", "https://healthenews.mcgill.ca/mothers-of-anaesthesia-dr-enid-johnson-and-dr-kay-belton/", "B"],

@@ -191,3 +191,7 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 | 10 | No pictures | |
 
 Recovery, turn 1. Saved 26 documents and review six. Dated the sponge entry by the linked Juvin and Desmonts paper (2000). M1 still open.
+
+## December 26 recovery, M1
+
+Saved the interrupted batch in 266ec31. Review six (seed 468139) had two misses in 40. Both fixed. Roofthooft and colleagues support Brownridge's report in 1981 without placing it in England. US 4,401,124 was filed in 1981 and granted in 1983. The first full run passed 7/16. Fixed the sponge quote length, checked 36 new sources, varied the Meyer opening, documented documents.js and kept the section label wide enough beside long document titles. Gates 2, 7, 9, 12 and 16 all passed on rerun, including 2,928 page loads. That leaves 4, 5, 8 and 15. The old summary above predates the documents. Two readers checked 223 ASA-only claims against the cached timeline. Apply their findings (/tmp/asa-a.txt and /tmp/asa-b.txt) before sample seven. No release.

@@ -88,7 +88,7 @@ const DOCUMENTS = [
   id: "meyer-narcosis", name: "Zur Theorie der Alkoholnarkose", year: 1899, who: "Hans Horst Meyer",
   link: "https://zenodo.org/records/2139638",
   one: "Hans Horst Meyer’s German paper linked the strength of anesthetics to how well they dissolve in fat.",
-  body: "The title means “on the theory of alcohol narcosis”, and this is the first of a series. The subtitle asks which property of the anesthetics causes their effect. Charles Ernest Overton backed the idea in 1901, and it is now called the [[idea-meyer-overton|Meyer and Overton rule]].\n\nIt suggested that all these drugs [[idea-mechanism|work in the same way]]. Later work found the rule only approximate.",
+  body: "Meyer called this first report “On the theory of alcohol narcosis”. The subtitle asks which property of the anesthetics causes their effect. Charles Ernest Overton backed the idea in 1901, and it is now called the [[idea-meyer-overton|Meyer and Overton rule]].\n\nIt suggested that all these drugs [[idea-mechanism|work in the same way]]. Later work found the rule only approximate.",
   sources: ["meyer99", "asa", "chau"]
 },
 {
@@ -181,7 +181,7 @@ const DOCUMENTS = [
   link: "https://pubmed.ncbi.nlm.nih.gov/10861170/",
   one: "Medieval books of surgery and medicine gave recipes for a sponge that was meant to put a patient to sleep before an operation.",
   body: "Such sponges belong to the 11th to 17th centuries and went under the Latin name spongia somnifera. One is in a work on surgery by Theodoric, who lived in Italy in the later 13th century and gave a “Dominus Hugo” as his source. [[person-snow|John Snow]] printed it in English in his book of 1858 on [[drug-chloroform|chloroform]].",
-  disagree: "Plinio Prioreschi reviewed the writings in 2003 and found evidence that the sponge did not work and none that medieval patients had general anesthesia. Two French anesthesiologists, writing in 2000, called it a technique that had been recommended everywhere and then suddenly dropped.",
+  disagree: "Plinio Prioreschi reviewed the writings in 2003 and found evidence that the sponge did not work and none that medieval patients had general anesthesia. In 2000 Juvin and Desmonts described a technique that had been recommended everywhere and then suddenly dropped.",
   sources: ["juvin00", "snow58", "prioreschi03"]
 }
 ];
