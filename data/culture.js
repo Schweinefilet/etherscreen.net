@@ -4,7 +4,7 @@ const CULTURE = [
   id: "first-operation-with-ether", name: "The First Operation with Ether", year: 1893,
   type: "Painting",
   one: "Robert Cutler Hinckley worked from 1882 to 1893 on a painting of the ether operation of 1846.",
-  body: "It shows [[person-morton|William Morton]] giving [[drug-ether|ether]] while the surgeon John Collins Warren operates on a man’s neck. The canvas is 96 inches high and 115 inches wide. There is still a dispute about the people he put in the room. Four of the men he painted were very probably absent. He left out Samuel Parkman and George Hayward, two surgeons who very probably were in the room.\n\nThe painting hangs in the library of UMass Chan Medical School in Massachusetts. It comes from the Boston Medical Library. A newer mural of the same scene is in the [[place-ether-dome|Ether Dome]].",
+  body: "It shows [[person-morton|William Morton]] giving [[drug-ether|ether]] while the surgeon John Collins Warren operates on a patient’s neck. The canvas is 96 inches high and 115 inches wide. There is still a dispute about the people he put in the room. Four of the men he painted were very probably absent. He left out Samuel Parkman and George Hayward, two surgeons who very probably were in the room.\n\nThe painting hangs in the library of UMass Chan Medical School in Massachusetts. It comes from the Boston Medical Library. A newer mural of the same scene is in the [[place-ether-dome|Ether Dome]].",
   sources: ["umassL", "rusdome"]
 },
 {

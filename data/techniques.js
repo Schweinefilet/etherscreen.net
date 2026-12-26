@@ -101,7 +101,7 @@ const TECHNIQUES = [
 },
 {
   id: "acupuncture", name: "Acupuncture anesthesia", year: 1958, who: "A hospital in Shanghai",
-  one: "Surgeons in China in the 1960s and 1970s operated on patients who had acupuncture in place of an anesthetic.",
+  one: "Surgeons in China in the 1960s and 1970s operated on patients who had acupuncture with an anesthetic or in place of one.",
   body: "The first report came from the Shanghai First People’s Hospital. On August 30, 1958 its throat doctors took out a patient’s tonsils with one needle in each hand and no drug. The method flourished in the years that followed. When President Nixon visited China in 1972, members of his party watched operations, among them removal of the thyroid, done with acupuncture. Interest and research then grew around the world.\n\nIt was slowly given up, in part because it could not give complete anesthesia. The muscles stayed tense, and patients reacted when tissue was pulled. The needles were later used beside [[tech-general|anesthetic drugs]], to get by with less of the drugs. Between 1992 and 2022 China published the most papers on it, and the United States was the most connected to other countries’ work. A century before, [[tech-hypnosis|mesmerism]] in India had promised surgery without drugs in the same way.",
   sources: ["acuMed", "acuTrends", "esdaile46"]
 }

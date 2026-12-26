@@ -67,7 +67,7 @@ const DOCUMENTS = [
   id: "hickman-letter", name: "A Letter on Suspended Animation", year: 1824, who: "Henry Hill Hickman",
   link: "https://gutenberg.org/cache/epub/58071/pg58071-images.html",
   one: "Hickman’s pamphlet proposed that patients could safely be kept unconscious during an operation.",
-  body: "[[person-hickman|Henry Hill Hickman]], a doctor in Shifnal, wrote it as a letter to T. A. Knight of Downton Castle and dated it August 14, 1824. It describes tests on dogs and mice that had stopped responding in closed vessels or in carbonic acid gas, now called carbon dioxide. Mice that lost a foot under carbonic acid gas had healed by the third day, he reported, with no sign that they had felt pain.\n\nHickman would not advise a patient to risk it, but said that he would try it himself. The animals were in fact unconscious because they were short of oxygen. He sent the pamphlet to [[person-davy|Humphry Davy]], and it drew no attention in Britain.",
+  body: "[[person-hickman|Henry Hill Hickman]], a doctor in Shifnal, wrote it as a letter to T. A. Knight of Downton Castle and dated it August 14, 1824. It describes tests on dogs and mice that had stopped responding in closed vessels or in carbonic acid gas, now called carbon dioxide. Mice that lost a foot under carbonic acid gas had healed by the third day, he reported, with no sign that they had felt pain.\n\nHickman would not advise a patient to risk it, but said that he would take it himself if he needed a long or severe operation. The animals were in fact unconscious because they were short of oxygen. He sent the pamphlet to [[person-davy|Humphry Davy]], and it drew no attention in Britain.",
   sources: ["hickmanLetter", "aaHickman"]
 },
 {
