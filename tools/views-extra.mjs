@@ -4,7 +4,7 @@ import { rows, list, dose } from './numbers.mjs';
 import { KINDS, ROWS, bare, slug, partsOf, words, linksIn } from './lib.mjs';
 
 export function setup(c) {
-  const { d, all, byRef, link, a, dl, box, page, table, bars, when, esc, short, eventsOf, MONTHS } = c;
+  const { d, all, byRef, href, link, a, dl, box, page, table, bars, when, esc, short, eventsOf, MONTHS } = c;
   const YEAR = 365 * 864e5;
 
   /* Countries */
@@ -131,7 +131,7 @@ export function setup(c) {
       ...d.EVENTS.map(e => [`/timeline/#${e.id}`, when(e.on), 'Timeline', bare(e.text), '', keys(e.text)]),
       ...news.map(n => [`/news/#${n.id}`, n.title, 'News', short(n.text, 120), String(n.date.slice(-4)), keys(n.text)])
     ];
-    f['js/previews.json'] = Object.fromEntries([...all.filter(e => e.kind !== 'page').map(({ x, ref }) => [ref, bare(x.one)]), ...d.TERMS.map(t => ['term-' + t.id, short(t.text, 180)])]);
+    f['js/previews.json'] = Object.fromEntries([...all.filter(e => e.kind !== 'page').map(({ x, ref }) => [href(ref), bare(x.one)]), ...d.TERMS.map(t => [href('term-' + t.id), short(t.text, 180)])]);
     f['js/compare.json'] = compareIndex();
     f['js/world.json'] = { width: d.WORLD.width, height: d.WORLD.height, places: Object.fromEntries(places.map(p => [p.code, { name: p.name, id: p.value !== undefined ? p.id : undefined, shape: p.shape, dot: p.dot, doctors: p.doctors, rate: p.rate, others: p.others, rate2016: p.rate2016, survey: p.survey, from: p.from }])) };
     f['js/home.json'] = { today: inFull.map(e => [e.on, link(e.text)]), drug: d.DRUGS.map(x => dayCard('drug', x)), person: d.PEOPLE.map(x => dayCard('person', x)), case: d.CASES.map(x => dayCard('case', x)), term: d.TERMS.map(x => dayCard('term', x)), all: all.filter(e => e.kind !== 'page').map(e => c.href(e.ref)) };

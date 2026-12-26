@@ -2,6 +2,16 @@
 
 The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
+## Drug page layout, December 26, 2026
+
+On the branch `drug-layout`. The owner said not to merge or release it until he says so. All 86 drug pages share one template, `tools/drug-view.mjs`. The order is name and facts, a Summary strip, how it works, dose, disagreements, numbers, organs, history, related and sources. A drug with no numbers has its history right after the summary. The owner dropped the bar of section links and named the strip Summary.
+
+The import and its ledger did not change. `data/number-text.js` holds the reader’s wording of 276 working notes and the Studied in column. A figure’s route is read from its own words, which misled for five figures. Their routes are set by hand under `routes`. Read that list again after an import. `tools/drug-pages-check.mjs` compares the pages with an older build and measures them.
+
+- The drug pages have their own stylesheet, `css/drug.css`, so the other pages do not carry it. The build strips comments and indents from both stylesheets. Preview cards are looked up by the address of the link.
+- At the owner’s ask the about page says who made the site in one line, and the lines on how entries were written and on the charts are gone.
+- The gates stand at 16 of 16. The branch `drug-layout` waits for the owner’s word before it is merged or released.
+
 ## Drug numbers, corrected file, December 26, 2026
 
 Keep these figures on `numbers` until an anesthesiologist has read them. No release. The corrected import from ~/Downloads/drug-numbers-54.json replaces the ten drug sample. It added 90 sources. Removed the three unused keys dayton83, greenblatt84 and pfizerRoc. The build has 543 pages and 1,536 sources. The importer ignored file.note, file.organ_note, file.corrections, units.note, units.columns, drug.formula, drug.subclass and drug.note.

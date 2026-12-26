@@ -1,51 +1,9 @@
-import { list, citations, missing, columns, dose, unitDose, conflict as specConflict } from './numbers.mjs';
+import { list, missing, columns, dose } from './numbers.mjs';
+import { figure } from './drug-view.mjs';
 
 const warning = '<p>Figures come from different studies. Reference only.</p>';
-const label = k => ({mac:'MAC', blood_gas:'Blood gas partition', pka:'pKa', ...columns})[k] ?? (k[0].toUpperCase() + k.slice(1)).replaceAll('_',' ');
-const figure = v => {
-  const value = String(v.value), unit = v.unit;
-  if (!unit || unit === '-' || unitDose(unit) || (value.includes(unit) && !/\d$/.test(value))) return value;
-  if (/^(?:half-life|pKa)$/.test(unit) || /^(?:terminal |elimination )?half-life |^blood\/gas|^blood-brain/.test(unit) || value.includes(unit.split(',')[0]))
-    return value + ' (' + unit + ')';
-  return value + ' ' + unit;
-};
-function routeFor(x,v) {
-  if (v.route) return v.route;
-  const text = [v.value,v.unit,v.studied,v.quote].join(' ');
-  if (/dental injection/i.test(text)) return 'Dental injection';
-  const routes = [];
-  if (/intravenous|by vein|\bIV\b/i.test(text)) routes.push('Intravenous');
-  if (/intramuscular|by muscle|\bIM\b/i.test(text)) routes.push('Intramuscular');
-  return routes.join(' or ') || x.route;
-}
 const notes = v => list(v.note).map(a => typeof a === 'string' ? a : a.text ?? a.note ?? a.value).filter(t => t && !dose(t)).join(' ');
 const conflict = a => 'Sources disagree. ' + (a.value != null ? figure(a) + '. ' : '') + (notes(a) || (dose(a.quote) ? 'See the source.' : a.quote));
-const directions = {organ:'What the drug does',drug:'What organ failure does to the drug',pregnancy:'Pregnancy and the placenta'};
-export function numberBoxes(x, spec, f, {box, dl, esc}) {
-  if (!x) return '';
-  const describe = ([k,v]) => {
-    const route = ['onset','duration'].includes(k) ? esc(routeFor(x,v)) + '<br>' : '';
-    if (missing(v)) {
-      const keys = [...new Set(citations(v).map(a => a.source))];
-      return [esc(label(k)), '<span class="mute">Not found. ' + esc(notes(v)) + '</span>' + (keys.length ? f.mark(keys) : '')];
-    }
-    const study = [v.studied, unitDose(v.unit) && v.unit].filter(Boolean).join(', ');
-    const other = ['mac','blood_gas'].includes(k) && specConflict(x,spec,k)
-      ? '<br>Spec sheet differs. ' + esc(k === 'mac' ? spec.mac : spec.bloodGas) : '';
-    const marks = f.mark([...new Set([v.source,...list(v.also).map(a => a.source),...list(v.note).map(t => t.source).filter(Boolean)])]);
-    return [esc(label(k)), route + esc(figure(v)) + marks + other + '<br><span class="mute">Studied in ' + esc(study) + '</span>'
-      + list(v.disagree).map(a => '<br>' + esc(conflict(a)) + f.mark([a.source])).join('')
-      + (notes(v) ? '<br>' + esc(notes(v)) : '')];
-  };
-  const show = o => Object.entries(o).filter(([,v]) => v.value !== 'does not apply');
-  const organs = Object.entries(directions).map(([dir,title]) => {
-    const items = show(x.organs).filter(([,v]) => v.direction === dir);
-    return items.length ? '<h3>' + title + '</h3>' + dl(items.map(describe)) : '';
-  }).join('');
-  return box('Numbers','<p>' + esc(x.plain) + '</p>' + warning + dl(show(x.fields).map(describe)) + '<p class="more"><a href="/numbers/">All drug numbers</a></p>', 'figures','numbers')
-    + (organs ? box('Organs',organs,'figures') : '');
-}
-
 const fields = Object.keys(columns);
 const mode = v => Number.isFinite(v?.compare?.n) && !missing(v) ? v.compare.comparable : 'no';
 function summary(v) {

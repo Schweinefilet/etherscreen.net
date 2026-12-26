@@ -69,7 +69,7 @@ q.parentNode.addEventListener('focusout', e => { if (e.relatedTarget && !q.paren
 /* Preview cards: the one-liner of the entry a link leads to. Mouse and keyboard only, so a tap still just follows the link. */
 const card = document.createElement('div'); card.className = 'peek'; card.hidden = true; card.setAttribute('aria-hidden', 'true'); document.body.append(card);
 let timer; const peek = a => { clearTimeout(timer); timer = setTimeout(async () => {
-  const t = (await get('/js/previews.json'))[a.dataset.r]; if (!t || !a.matches(':hover,:focus-visible')) return;
+  const t = (await get('/js/previews.json'))[a.getAttribute('href')]; if (!t || !a.matches(':hover,:focus-visible')) return;
   card.textContent = t; card.hidden = false; const r = a.getBoundingClientRect(), W = document.documentElement.clientWidth;
   card.style.left = Math.max(6, Math.min(r.left, W - card.offsetWidth - 6)) + scrollX + 'px'; card.style.top = (r.bottom + card.offsetHeight + 10 > innerHeight ? r.top - card.offsetHeight - 6 : r.bottom + 6) + scrollY + 'px';
 }, 250); };

@@ -10,7 +10,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 
 - `data/` holds everything a reader reads. `drugs.js`, `people.js`, `kit.js`, `techniques.js`, `ideas.js`, `cases.js`, `places.js`, `documents.js`, `culture.js`, `myths.js`, `countries.js`, `fields.js`, `job.js`, `hard.js`, `events.js`, `terms.js` and `news.js` are the entries. `causes.js` holds the case categories. `sources.js` holds every link under a short key, with a grade from A to D. `pictures.js` lists the files in `img/` used on entries, with dimensions, alt text, captions, credits, licenses and source pages. `figures.js` holds the numbers in the charts. `workforce.js` holds the numbers behind the map and `world.js` the country outlines, made by `tools/make-map.mjs`. `site.js` holds the pages about the site itself. `old-links.json` maps the old # addresses to the new ones.
 - `evidence/` holds one ledger per entry: each sentence, its source, an exact quote and the date. It is not published.
-- `js/` holds the scripts that run in the reader’s browser, `css/site.css` is the look, `img/drape.webp` is the cloth and the bar in the header, made by `tools/make-drape.sh`, and `fonts/` holds the one font.
+- `js/` holds the scripts that run in the reader’s browser, `css/site.css` is the look, `css/drug.css` is what only the drug pages need, `img/drape.webp` is the cloth and the bar in the header, made by `tools/make-drape.sh`, and `fonts/` holds the one font.
 - `tools/` holds the workshop:
   - `tools/lib.mjs` says what the sections are and holds the style rules
   - `tools/read.mjs` opens a source and keeps its text, `tools/fulltext.mjs` searches old books, and `tools/entry.mjs` checks, writes and verifies entries
@@ -30,7 +30,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 
 Keep this work on `numbers` until an anesthesiologist has read it. Run `node tools/numbers.mjs import ~/Downloads/drug-numbers-ten.json` with the current file name. This replaces `data/numbers.js` and `evidence/_numbers.json` and adds new addresses to `data/sources.js`. Run `node tools/links.mjs` for new addresses. The importer reports ignored keys. Review any spec sheet differences in `NEEDS-OWNER.md`.
 
-`tools/number-views.mjs` builds the drug boxes, comparisons and static sort orders. The open data files keep the original figures, units and quotations. In numbers, only the studied text may describe what subjects received. Gate 2 checks quotes against the same saved pages as the entry ledgers and reports study doses outside their field.
+`tools/number-views.mjs` builds the comparisons and static sort orders. `tools/drug-view.mjs` builds the drug pages. `data/number-text.js` holds what those pages say in place of the import’s working notes, one row per route where a figure has several, and the wording of each disagreement. After an import `check.mjs` asks for that file to be read again. `node tools/drug-pages-check.mjs <older build>` holds the drug pages against an older copy of `dist/`, with `--lists` for every merged or reworded line and `--shots <folder>` for screenshots. The open data files keep the original figures, units and quotations. In numbers, only the studied text may describe what subjects received. Gate 2 checks quotes against the same saved pages as the entry ledgers and reports study doses outside their field.
 
 ## Add or change an entry
 

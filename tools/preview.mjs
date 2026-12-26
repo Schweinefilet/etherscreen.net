@@ -75,7 +75,7 @@ addEventListener('hashchange', show); show();
 for (const f of ['compare', 'drape', 'home', 'previews', 'search', 'world']) copyFileSync(join(dist, `js/${f}.json`), join(out, `js/${f}.json`));
 copyFileSync(join(dist, 'img/drape.webp'), join(out, 'img/drape.webp')); copyFileSync(join(dist, 'favicon.svg'), join(out, 'favicon.svg'));
 const font = readFileSync(join(dist, 'fonts/archivo-800.woff2')).toString('base64');
-writeFileSync(join(out, 'css/site.css'), need(read('css/site.css').includes('/fonts/archivo-800.woff2') && read('css/site.css'), 'the font moved').replace('/fonts/archivo-800.woff2', `data:font/woff2;base64,${font}`).replaceAll(':target', '.is-target') + '\n#preview-note{position:fixed;inset:auto 8px 8px;z-index:9;margin:0;padding:8px 10px;background:#123;color:#fff}\nmain h1:focus{outline:0}\n');
+writeFileSync(join(out, 'css/site.css'), need(read('css/site.css').includes('/fonts/archivo-800.woff2') && read('css/site.css'), 'the font moved').replace('/fonts/archivo-800.woff2', `data:font/woff2;base64,${font}`).replaceAll(':target', '.is-target') + read('css/drug.css') + '\n#preview-note{position:fixed;inset:auto 8px 8px;z-index:9;margin:0;padding:8px 10px;background:#123;color:#fff}\nmain h1:focus{outline:0}\n');
 
 /* The one page: the home page's frame around whatever is asked for */
 const home = read('index.html'), body = need(home.match(/<body>([\s\S]*?)<script src="\/js\/site\.js"/), 'the frame moved')[1].replace(/<main id="main">[\s\S]*<\/main>/, '<main id="main"><p>Loading.</p></main>');

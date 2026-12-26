@@ -27,6 +27,7 @@ try {
     if (pic) { out(pic, card(p.cardTitle || p.title || 'etherscreen.net', p.section ?? '')); map.push(p.path); }
   }
   for (const f of ['css', 'fonts', 'favicon.svg', 'apple-touch-icon.png', 'img']) if (existsSync(join(ROOT, f))) cpSync(join(ROOT, f), join(stage, f), { recursive: true });
+  for (const f of ['site.css', 'drug.css']) out('css/' + f, readFileSync(join(ROOT, 'css', f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').trim());
   const slim = readFileSync(join(ROOT, 'js/drape.js'), 'utf8').replace(/^\s*\/\/.*\n|^\s*\/\*.*\*\/\s*\n/gm, '').replace(/ +\/\/ [^\n`]*$/gm, '').replace(/^\s+/gm, '');
   out('js/drape.js', slim); // comments and indents stay here
   for (const f of ['site.js', 'map.js', 'compare.js', 'home.js', 'drape.json']) if (existsSync(join(ROOT, 'js', f))) cpSync(join(ROOT, 'js', f), join(stage, 'js', f));

@@ -33,7 +33,7 @@ export const ROWS = {
   event: { file: 'events', list: 'EVENTS', target: 250 },
   news:  { file: 'news', list: 'NEWS', target: 0 }
 };
-const EXTRA = { numbers: ['NUMBERS'], sources: ['SOURCES'], drugs: ['CLASSES', 'STATUS'], figures: ['FIGURES'], world: ['WORLD'], workforce: ['WORKFORCE'], pictures: ['PICTURES'], causes: ['CAUSES'], waveforms: ['WAVEFORMS'], news: ['WANTED'], site: ['SITE_PAGES', 'CHANGES'], structures: ['STRUCTURES'] };
+const EXTRA = { numbers: ['NUMBERS'], 'number-text': ['NUMBER_TEXT'], sources: ['SOURCES'], drugs: ['CLASSES', 'STATUS'], figures: ['FIGURES'], world: ['WORLD'], workforce: ['WORKFORCE'], pictures: ['PICTURES'], causes: ['CAUSES'], waveforms: ['WAVEFORMS'], news: ['WANTED'], site: ['SITE_PAGES', 'CHANGES'], structures: ['STRUCTURES'] };
 
 // News that the daily check adds. One file per item, with its source, so that two items never touch the same lines. See tools/news.mjs.
 export const autoNews = (root = ROOT) => { const at = join(root, 'data', 'news'); return existsSync(at) ? readdirSync(at).filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(readFileSync(join(at, f), 'utf8'))) : []; };

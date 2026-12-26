@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
 import { cached, holds } from './read.mjs';
@@ -21,6 +22,22 @@ export function conflict(x, spec, key) {
   return !numbers(old) || numbers(old) !== numbers(v.value);
 }
 
+// Changes when an import changes any text that data/number-text.js rewrites.
+export const fingerprint = n => createHash('sha256').update(JSON.stringify(n.drugs.map(x => [x.id, rows(x).map(({key,v}) => [key, v.value, v.studied, v.note, v.disagree])]))).digest('hex').slice(0,12);
+// data/number-text.js has to cover the import it was written for.
+export function textProblems({NUMBERS: n, NUMBER_TEXT: t, SOURCES}) {
+  const bad = [], all = new Map(n.drugs.flatMap(x => rows(x).map(({key,v}) => [x.id + '.' + key, v])));
+  if (t.fingerprint !== fingerprint(n)) bad.push('the import changed. Read data/number-text.js against it, then set the fingerprint to ' + fingerprint(n));
+  for (const part of ['notes','studied','rows','routes','other']) for (const k of Object.keys(t[part])) if (!all.has(k)) bad.push(part + ': no such figure ' + k);
+  for (const [k,v] of all) {
+    if (v.note && v.value !== 'does not apply' && t.notes[k] === undefined) bad.push(k + ': its note has no reader text');
+    if (v.disagree && !t.other[k] && !t.rows[k]?.some(r => r.sources)) bad.push(k + ': its disagreement has no reader text');
+    if (v.value === 'not found' && !t.notes[k]) bad.push(k + ': no reason for the missing figure');
+  }
+  for (const part of ['notes','other']) for (const [k,s] of Object.entries(t[part])) if (dose(s.replace(/\b(?:mL|L)\/(?:kg|min)\b/g,'volume'))) bad.push(k + ': ' + dose(s));
+  for (const [k,l] of Object.entries(t.rows)) for (const r of l) for (const s of r.sources ?? []) if (!Object.hasOwn(SOURCES,s)) bad.push(k + ': unknown source ' + s);
+  return bad;
+}
 
 export function problems({NUMBERS: n, DRUGS, SOURCES}) {
   const bad = [], seen = new Set();

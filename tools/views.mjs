@@ -1,6 +1,5 @@
 // Every page of the site as HTML. build.mjs calls this and writes the files.
-import { numberBoxes } from './number-views.mjs';
-import { missing } from './numbers.mjs';
+import * as drugs from './drug-view.mjs';
 import { KINDS, entries, bare, slug, linksIn, partsOf, cites, sentences } from './lib.mjs';
 import * as extra from './views-extra.mjs';
 import { svg, pretty } from './structure.mjs';
@@ -22,7 +21,7 @@ export function setup(d, { links, ledger, SITE }) {
   const all = entries(d), byRef = Object.fromEntries(all.map(e => [e.ref, e])), terms = Object.fromEntries(d.TERMS.map(t => ['term-' + t.id, t]));
   const PAGES = { home: '', slang: 'terms' };
   const href = ref => { const e = byRef[ref]; if (e) return `/${KINDS[e.kind].path ? KINDS[e.kind].path + '/' : ''}${e.x.id}/`; if (terms[ref]) return `/terms/#${terms[ref].id}`; const p = PAGES[ref] ?? ref; return p ? `/${p}/` : '/'; };
-  const link = t => t.replace(/&(?!\w+;)/g, '&amp;').replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (_, r, w) => `<a href="${href(r)}"${byRef[r] || terms[r] ? ` data-r="${r}"` : ''}>${w}</a>`);
+  const link = t => t.replace(/&(?!\w+;)/g, '&amp;').replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (_, r, w) => `<a href="${href(r)}"${byRef[r] || terms[r] ? ' data-r' : ''}>${w}</a>`);
   const S = d.SOURCES;
   const sourceLink = k => `<a href="${esc(S[k][1])}">${esc(S[k][0])}</a>${links[k]?.archive ? ` <a class="arc" href="${esc(links[k].archive)}">archived copy</a>` : ''}`;
 
@@ -42,7 +41,7 @@ export function setup(d, { links, ledger, SITE }) {
       });
       return html + (open ? '</p>' : '');
     };
-    const list = () => order.length ? `<ol class="notes">${order.map((k, i) => `<li id="s${i + 1}">${uses[k].map((id, j) => `<a class="back" href="#${id}" aria-label="Back to the text, place ${j + 1}">${uses[k].length > 1 ? (j > 25 ? String.fromCharCode(96 + Math.floor(j / 26)) : '') + String.fromCharCode(97 + j % 26) : '↑'}</a>`).join(' ')} ${sourceLink(k)}</li>`).join('')}</ol>` : '';
+    const list = first => order.length ? `<ol class="notes">${order.map((k, i) => `<li id="s${i + 1}">${(first ? uses[k].slice(0, 1) : uses[k]).map((id, j) => `<a class="back" href="#${id}" aria-label="Back to the text${first ? '' : `, place ${j + 1}`}">${!first && uses[k].length > 1 ? (j > 25 ? String.fromCharCode(96 + Math.floor(j / 26)) : '') + String.fromCharCode(97 + j % 26) : '↑'}</a>`).join(' ')} ${sourceLink(k)}</li>`).join('')}</ol>` : '';
     // Sources of an entry whose older text has no numbered notes yet
     const rest = keys => { const l = (keys ?? []).filter(k => !order.includes(k)); return l.length ? `<ul class="links">${l.map(k => `<li>${sourceLink(k)}</li>`).join('')}</ul>` : ''; };
     return { prose, mark, list, rest };
@@ -53,7 +52,7 @@ export function setup(d, { links, ledger, SITE }) {
   const striped = c => d.CLASSES[c][1].startsWith('repeating') ? ' striped' : '';
   const classTag = c => `<span class="lab${striped(c)}" style="background:${d.CLASSES[c][1]}">${d.CLASSES[c][0]}</span>`;
   const syringe = (cls, name, l, r) => `<div class="syr${striped(cls)}" style="background:${d.CLASSES[cls][1]}"><b>${name}</b><span><i>${l}</i><i>${r}</i></span></div>`;
-  const a = (ref, label) => `<a href="${href(ref)}" data-r="${ref}">${label ?? byRef[ref]?.x.name ?? terms[ref]?.name}</a>`;
+  const a = (ref, label) => `<a href="${href(ref)}" data-r>${label ?? byRef[ref]?.x.name ?? terms[ref]?.name}</a>`;
   const dl = rows => `<dl>${rows.filter(r => r[1] !== undefined && r[1] !== '').map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>`;
   const short = (t, n = 155) => { t = bare(t).replace(/\s+/g, ' '); if (t.length <= n) return t; t = t.slice(0, n); return t.slice(0, t.lastIndexOf(' ')).replace(/[,.:]$/, '') + ' …'; };
 
@@ -69,7 +68,6 @@ export function setup(d, { links, ledger, SITE }) {
   const X = extra.setup(ctx);
 
   const facts = {
-    drug: (x, f) => [['Class', classTag(x.cls)], ['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], ['Who', x.who], ['Status', statusTag(x.status)], ['Older relative', x.from ? a('drug-' + x.from) : undefined]],
     person: x => [['Life', x.life], ['Country', x.country], ['Teachers', x.teachers?.map(t => a('person-' + t)).join(', ')], ['Students', d.PEOPLE.filter(p => p.teachers?.includes(x.id)).map(p => a('person-' + p.id)).join(', ')]],
     kit: x => [['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], ['Who', x.who]],
     case: x => [['Year', x.year], ['Where', x.where], ['Cause', d.CAUSES[x.cause]], ['Field', x.field && byRef['field-' + x.field] ? a('field-' + x.field) : undefined]],
@@ -83,25 +81,31 @@ export function setup(d, { links, ledger, SITE }) {
   // The formula and the skeletal structure, small and inside the entry. The drawing comes from data/structures.js.
   function molecule(x, rows, f) {
     const s = d.STRUCTURES[x.id]; if (!s) return '';
-    const noted = p => x.spec?.[p] ? f.mark([...new Set(rows('spec.' + p).flatMap(cites).map(c => c.source))]) : '', pics = (s.parts ?? []).map(p => svg(p, (s.parts.length > 1 ? p.title : x.name).toLowerCase())), wide = pics.some(p => +p.match(/width="(\d+)"/)[1] > 310);
+    const noted = p => x.spec?.[p] ? f.mark([...new Set(rows('spec.' + p).flatMap(cites).map(c => c.source))]) : '', pics = (s.parts ?? []).map(p => svg(p, (s.parts.length > 1 ? p.title : x.name).toLowerCase())), wide = pics.length > 1 || pics.some(p => +p.match(/width="(\d+)"/)[1] > 310);
     const formula = (s.parts ?? []).map(p => p.formula).reduce((t, m) => t.replace(m, pretty(m)), x.spec?.formula ?? '');
-    return `<figure class="molecule${wide ? ' wide' : ''}">${pics.join('')}<figcaption>${formula ? `<b>${formula}</b>${noted('formula')}` : ''}${x.spec?.form ? ` ${link(x.spec.form)}${noted('form')}` : ''}</figcaption></figure>`;
+    return `<figure class="molecule${wide ? ' wide' : ''}${pics.length > 1 ? ' pair' : ''}">${pics.join('')}<figcaption>${formula ? `<b>${formula}</b>${noted('formula')}` : ''}${x.spec?.form ? ` ${link(x.spec.form)}${noted('form')}` : ''}</figcaption></figure>`;
+  }
+
+  const drugPage = drugs.setup({ d, SPEC, SEARCHED, box, page, link, a, esc, bare, when, byRef, KINDS, statusTag, classTag, syringe, picture, molecule, eventsOf, into, X });
+
+  // Every other entry: the text on the left, the facts and links on the right
+  function columns(kind, x, { K, ref, f, rows, prev, next }) {
+    const one = `<div class="one">${f.prose(rows('one'), x.one)}</div>`;
+    const text = K.parts.map(p => (K.parts.length > 1 ? `<h2>${{ happened: 'What happened', why: 'Why', changed: 'What changed' }[p]}</h2>` : '') + f.prose(rows(p), x[p])).join('');
+    const dis = x.disagree ? box('Where the sources disagree', f.prose(rows('disagree'), x.disagree)) : '';
+    const dates = eventsOf(ref), back = (into[ref] ?? []), F = facts[kind]?.(x) ?? [];
+    const side = [x.picture ? picture(x.picture) : '', F.some(r => r[1]) ? box('Data', dl(F)) : '', X.side?.(kind, x) ?? '', dates.length ? box('On the timeline', dates.slice(0, 8).map(e => `<p><b>${when(e.on)}</b><br>${bare(e.text)}</p>`).join('')) : '',
+      back.length ? box('What links here', `<ul class="d">${back.slice(0, 14).map(b => `<li>${a(b)}<span>${KINDS[byRef[b].kind].title}</span></li>`).join('')}</ul>${back.length > 14 ? `<p class="mute">And ${back.length - 14} more.</p>` : ''}`) : '',
+      kind === 'person' ? `<p class="more"><a href="/compare/?a=${ref}">Compare with another</a></p>` : ''].join('');
+    const left = `${page(x.name, `<div class="body">${one}${text}</div>${X.after?.(kind, x) ?? ''}<div class="pn"><span>${prev ? `Previous: ${a(`${kind}-${prev.id}`)}` : ''}</span><span>${next ? `Next: ${a(`${kind}-${next.id}`)}` : ''}</span></div>`)}${dis}`;
+    return `<div class="cols"><div>${left}${f.list() ? box('Sources', f.list() + f.rest(x.sources), 'srcs') : x.sources?.length ? box('Sources', `<ul class="links">${x.sources.map(k => `<li>${sourceLink(k)}</li>`).join('')}</ul>`) : ''}</div><div>${side}</div></div>`;
   }
 
   function entryPage(kind, x) {
     const K = KINDS[kind], ref = `${kind}-${x.id}`, L = ledger(kind, x.id) ?? [], f = notes(), rows = p => L.filter(r => r.part === p), list = d[K.list], i = list.indexOf(x), prev = list[i - 1], next = list[i + 1];
-    const one = `<div class="one">${f.prose(rows('one'), x.one)}</div>${kind === 'drug' ? molecule(x, rows, f) : ''}`;
-    const text = K.parts.map(p => (K.parts.length > 1 ? `<h2>${{ happened: 'What happened', why: 'Why', changed: 'What changed' }[p]}</h2>` : '') + f.prose(rows(p), x[p])).join('');
-    const how = ['works', 'dose'].map((p, i) => x[p] ? box(['How it works', x.status === 'gone' ? 'Dose when it was in use' : 'Standard dose'][i], f.prose(rows(p), x[p]) + (p === 'dose' ? '<p class="mute">No anesthesiologist has <a href="/method/#checks">reviewed</a> this section.</p>' : '')) : '').join(''), dis = x.disagree ? box('Where the sources disagree', f.prose(rows('disagree'), x.disagree)) : '';
-    const numbers = kind === 'drug' && d.NUMBERS.drugs.find(a => a.id === x.id);
-    const spec = kind === 'drug' ? box('Spec sheet', dl(Object.entries(SPEC).filter(([k]) => !numbers || !['mac','bloodGas'].includes(k) || missing(numbers.fields[k === 'mac' ? 'mac' : 'blood_gas'])).map(([k, label]) => { const r = rows('spec.' + k); return [label, x.spec?.[k] ? link(x.spec[k]) + (r.length ? f.mark([...new Set(r.flatMap(cites).map(c => c.source))]) : '') : ['mac', 'bloodGas', 'gwp'].includes(k) && x.cls !== 'vol' ? undefined : k === 'left' && x.status === 'use' || k === 'replacedBy' && x.status !== 'gone' ? undefined : SEARCHED[ref]?.[k] ? '<span class="mute">Not found</span>' : undefined]; }))) : '';
-    const others = kind === 'drug' ? d.DRUGS.filter(o => o.cls === x.cls && o !== x) : [], dates = eventsOf(ref), back = (into[ref] ?? []), F = facts[kind]?.(x) ?? [];
-    const side = [kind === 'drug' ? syringe(x.cls, x.name, 'Date', 'Initials') : '', x.picture ? picture(x.picture) : '', F.some(r => r[1]) ? box('Data', dl(F)) : '', spec, numberBoxes(numbers, x.spec, f, {box,dl,esc}), X.side?.(kind, x) ?? '', dates.length ? box('On the timeline', dates.slice(0, 8).map(e => `<p><b>${when(e.on)}</b><br>${bare(e.text)}</p>`).join('')) : '',
-      back.length ? box('What links here', `<ul class="d">${back.slice(0, 14).map(b => `<li>${a(b)}<span>${KINDS[byRef[b].kind].title}</span></li>`).join('')}</ul>${back.length > 14 ? `<p class="mute">And ${back.length - 14} more.</p>` : ''}`) : '',
-      others.length ? box('Same class', `<ul class="d">${others.slice(0, 14).map(o => `<li>${a('drug-' + o.id)}<span>${o.year}</span></li>`).join('')}</ul>`) : '', kind === 'drug' || kind === 'person' ? `<p class="more"><a href="/compare/?a=${ref}">Compare with another</a></p>` : ''].join('');
-    const body = `<div class="cols"><div>${page(x.name, `<div class="body">${one}${text}</div>${X.after?.(kind, x) ?? ''}<div class="pn"><span>${prev ? `Previous: ${a(`${kind}-${prev.id}`)}` : ''}</span><span>${next ? `Next: ${a(`${kind}-${next.id}`)}` : ''}</span></div>`)}${how}${dis}@@NOTES@@</div><div>${side}</div></div>`;
+    const body = kind === 'drug' ? drugPage(x, { f, rows, prev, next }) : columns(kind, x, { K, ref, f, rows, prev, next });
     const kindName = K.title;
-    return { path: `${K.path}/${x.id}`, title: x.name, section: kindName, desc: short(x.one.length > 60 ? x.one : x.one + ' ' + x[K.parts[0]]), body: body.replace('@@NOTES@@', () => f.list() ? box('Sources', f.list() + f.rest(x.sources), 'srcs') : x.sources?.length ? box('Sources', `<ul class="links">${x.sources.map(k => `<li>${sourceLink(k)}</li>`).join('')}</ul>`) : ''), ld: [{ '@context': 'https://schema.org', ...(TYPES[kind]?.(x) ?? { '@type': 'Article', headline: x.name }), description: short(x.one), url: `${SITE}/${K.path}/${x.id}/` }], crumb: [K.path, kindName], active: K.path };
+    return { path: `${K.path}/${x.id}`, title: x.name, section: kindName, desc: short(x.one.length > 60 ? x.one : x.one + ' ' + x[K.parts[0]]), body, ...(kind === 'drug' && { css: 'drug.css' }), ld: [{ '@context': 'https://schema.org', ...(TYPES[kind]?.(x) ?? { '@type': 'Article', headline: x.name }), description: short(x.one), url: `${SITE}/${K.path}/${x.id}/` }], crumb: [K.path, kindName], active: K.path };
   }
 
   const opt = l => l.map(([v, t]) => `<option value="${esc(v)}">${t}</option>`).join('');
@@ -170,7 +174,7 @@ ${p.path === '404' ? '<meta name="robots" content="noindex">' : `<link rel="cano
 <meta name="theme-color" content="#16302d">
 <link rel="alternate" type="application/atom+xml" title="etherscreen.net" href="/feed.xml">
 <link rel="preload" href="/fonts/archivo-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/site.css">${p.css ? `<link rel="stylesheet" href="/css/${p.css}">` : ''}
 ${ld.map(x => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`).join('')}
 </head>
 <body>

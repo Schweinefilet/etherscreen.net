@@ -1,6 +1,6 @@
 // Run: node check.mjs
 // Checks the data files: links resolve, sources exist, every field an entry needs is there, house rules hold.
-import { problems as numberProblems, rows, citations } from './tools/numbers.mjs';
+import { problems as numberProblems, textProblems, rows, citations } from './tools/numbers.mjs';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { count } from './tools/structure.mjs';
@@ -58,14 +58,14 @@ for (const [c, w] of Object.entries(d.WORKFORCE)) {
   if (w.fromSource) used.add(w.fromSource);
 }
 for (const c of [...d.FIGURES.compare, ...d.FIGURES.compareHome]) if (d.WORKFORCE[c]?.rate === undefined) bad('figures', `no rate for ${c}`);
-problems.push(...numberProblems(d));
+problems.push(...numberProblems(d), ...textProblems(d).map(t => 'number-text: ' + t));
 for (const x of d.NUMBERS.drugs) for (const {v} of rows(x)) for (const a of citations(v)) used.add(a.source);
 cite('Drug numbers bibliography', d.NUMBERS.sources);
 if (d.SOURCES.gaws16) used.add('gaws16');
 const byUrl = {};
 for (const [k, s] of Object.entries(d.SOURCES)) { if (!used.has(k)) bad('source ' + k, 'nothing cites it'); if (!/^https?:\/\//.test(s[1])) bad('source ' + k, 'bad address'); if (/[\u2013\u2014]/.test(s[0])) bad('source ' + k, 'dash in the label'); if (byUrl[s[1]]) bad('source ' + k, `same address as ${byUrl[s[1]]}`); byUrl[s[1]] = k; }
 for (const p of d.SITE_PAGES) { if (/[\u2013\u2014]/.test(p.html)) bad('page ' + p.id, 'dash used as punctuation'); }
-for (const f of ['build.mjs', 'css/site.css', 'js/site.js', 'js/map.js', 'img/drape.webp', 'js/drape.js', 'js/drape.json', 'favicon.svg', 'apple-touch-icon.png', 'tools/card-cloth.png', 'tools/glyphs.json']) if (!existsSync(join(ROOT, f))) bad(f, 'missing');
+for (const f of ['build.mjs', 'css/site.css', 'css/drug.css', 'js/site.js', 'js/map.js', 'img/drape.webp', 'js/drape.js', 'js/drape.json', 'favicon.svg', 'apple-touch-icon.png', 'tools/card-cloth.png', 'tools/glyphs.json']) if (!existsSync(join(ROOT, f))) bad(f, 'missing');
 
 if (problems.length) { console.log(problems.join('\n')); console.log(`\n${problems.length} to fix`); process.exit(1); }
 console.log(`All good. ${Object.values(KINDS).filter(K => d[K.list].length).map(K => `${d[K.list].length} ${K.title.toLowerCase()}`).join(', ')}, ${d.EVENTS.length} events, ${d.TERMS.length} terms, ${Object.keys(d.SOURCES).length} sources.`);

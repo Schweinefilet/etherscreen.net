@@ -3,9 +3,8 @@ const SITE_PAGES = [
 { id: 'about', title: 'About', desc: 'What this site is and how it is put together.',
   html: `<p>etherscreen.net is a reference site about anesthesiology: the drugs, the people, the techniques and the cases that changed the work. It is named after <a href="/kit/screen/">the drape at the head of the operating table</a>.</p>
 <p>It has {entries} entries and {sources} sources. It is selective. A subject gets an entry when it changed how patients are cared for, or explains something that did.</p>
-<p>Keith Duong makes this site. Claude and Codex have helped research and write the entries. {noted} have numbered notes, and a record is kept of the passage behind each note. No anesthesiologist has reviewed the site yet.</p>
+<p>Made by Keith Duong, student at UMass Amherst. No anesthesiologist has reviewed the site yet.</p>
 <p>{dosed} of the {drugs} drug pages give a standard dose so far.</p>
-<p>Code draws the maps and charts.</p>
 <p>The site sets no cookies, runs no analytics and loads nothing from other servers.</p>
 <p>To report a mistake, write to <a href="mailto:corrections@etherscreen.net">corrections@etherscreen.net</a>.</p>
 <p>See <a href="/method/">how entries are made</a>, <a href="/corrections/">corrections</a> and the <a href="/disclaimer/">disclaimer</a>.</p>` },
@@ -16,7 +15,7 @@ const SITE_PAGES = [
 <h2>Grades</h2>
 <p>A is a primary paper, a court, a coroner, a regulator or an archive. B is a scholarly history, a review, a museum or a professional society. C is journalism. D is an encyclopedia, a blog or a forum. An entry needs at least one A or B. The <a href="/sources/">list of sources</a> is sorted this way.</p>
 <h2>Disagreements</h2>
-<p>When good sources contradict each other the entry says so in a box of its own. “Not found” in a spec sheet means that we looked and came up empty. A row that is missing has not been looked up, or does not apply to that drug.</p>
+<p>When good sources contradict each other the entry says so in a box of its own. “Not found” on a drug page means that we looked and came up empty. A row that is missing has not been looked up, or does not apply to that drug.</p>
 <h2>What is left out</h2>
 <p>Doses are the standard ones in drug labels and published papers, and each has its source. Pages that touch on misuse, suicide or executions give history, policy and outcomes, and no methods or amounts. Living people, and people who died in the last 25 years, appear only for what is on the public record.</p>
 <h2 id="checks">Checks</h2>
