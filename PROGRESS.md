@@ -5,7 +5,7 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 ## Now, December 26, 2026
 
 - The site has 543 pages, and all 16 gates passed at the last run.
-- `live` is released together with this batch, at the owner’s ask on December 26, 2026.
+- `live` is at 85b1a60, released at the owner’s ask on December 26, 2026. It holds the eight changes below. All 542 public addresses answered afterward, each the same as the build.
 
 **Eight changes to how the site reads**, at the owner’s ask, with a switch for Auto, Light and Dark in the footer.
 
