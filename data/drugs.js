@@ -53,7 +53,7 @@ const DRUGS = [
   sources: ["asa", "morphineLetters", "morphinePast", "sibilla1997", "reisfield", "labMor", "labNal", "who25", "pc5288826"]
 },
 {
-  id: "ether", name: "Diethyl ether", cls: "vol", year: 1842, yearIs: "Long’s operation on Venable", who: "Crawford Long", status: "lim",
+  id: "ether", picture: "ether", name: "Diethyl ether", cls: "vol", year: 1842, yearIs: "Long’s operation on Venable", who: "Crawford Long", status: "lim",
   one: "James Venable had two growths removed under ether in 1842.",
   body: "[[person-long|Crawford Long]] took the first from Venable’s neck on March 30 in Jefferson, Georgia. Long removed the second on June 6. He waited until 1849 to publish his account.\n\nBy then [[person-morton|William Morton]] had demonstrated ether at Massachusetts General Hospital. On [[culture-first-operation-with-ether|October 16, 1846]], John Warren operated on another patient’s neck.\n\nEther remained the standard general anesthetic into the 1960s. Newer drugs such as [[drug-halothane|halothane]] caught fire less readily and caused less vomiting after surgery. A 2025 review still reported some use of ether in [[field-poor-world|poorer countries]] because it cost so little. At the Mayo Clinic the nurse [[person-magaw|Alice Magaw]] gave it by the open drop method, in which ether is dropped onto a gauze mask over the face. In Germany [[drug-tribromoethanol|tribromoethanol]] was given first so that less ether was needed. [[drug-divinyl-ether|Divinyl ether]] was designed to combine ether with the double bond of [[drug-ethylene|ethylene]].",
   works: "Ether opens a potassium channel called TREK-1, which quiets nerve cells.",
@@ -73,7 +73,7 @@ const DRUGS = [
   sources: ["asa", "n2o", "who25", "labNit", "chau", "epaGwp", "pc948"]
 },
 {
-  id: "chloroform", name: "Chloroform", cls: "vol", year: 1847, yearIs: "Simpson’s trial", who: "James Young Simpson", status: "gone",
+  id: "chloroform", picture: "chloroform", name: "Chloroform", cls: "vol", year: 1847, yearIs: "Simpson’s trial", who: "James Young Simpson", status: "gone",
   one: "[[person-simpson|James Young Simpson]] tried chloroform on himself on November 4, 1847.",
   body: "That month the Edinburgh obstetrician began using it to relieve the pain of childbirth. On January 28, 1848, [[case-greener|Hannah Greener]] died under chloroform during an operation on a toenail. She was fifteen.\n\nDoctors disagreed about the deaths. Some blamed the effect on breathing alone. Others suspected a direct effect on the heart. British commissions investigated from 1864 to 1910 without settling the question. In 1911 Alfred Goodman Levy showed in animals that chloroform could disrupt the heart’s rhythm.\n\n[[person-waters|Ralph Waters]] tried unsuccessfully to bring chloroform back in 1947.",
   works: "Chloroform opens a potassium channel called TREK-1, which quiets nerve cells.",

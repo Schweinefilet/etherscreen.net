@@ -1,0 +1,122 @@
+const PICTURES = [
+  {
+    "id": "ether",
+    "file": "ether.jpg",
+    "creator": "Kenneth C. Zirkel",
+    "date": "December 18, 2024",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg",
+    "alt": "Curved tiers of seats descend to a floor beneath a skylight.",
+    "caption": "The Ether Dome at Massachusetts General Hospital in Boston.",
+    "w": 720,
+    "h": 480
+  },
+  {
+    "id": "long",
+    "file": "long.jpg",
+    "creator": "Joseph Jacobs",
+    "date": "1919",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Crawford_Long,_1877.jpg",
+    "alt": "Long sits in a high chair with one arm resting on a table.",
+    "caption": "Crawford Long in 1877.",
+    "w": 569,
+    "h": 711
+  },
+  {
+    "id": "wells",
+    "file": "wells.jpg",
+    "creator": "Henry Bryan Hall",
+    "date": "before 1848",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Wells_Horace.jpg",
+    "alt": "Wells wears a high collar and a dark neckcloth.",
+    "caption": "Horace Wells, from page 26 of The Discovery of Modern Anæsthesia.",
+    "w": 665,
+    "h": 840
+  },
+  {
+    "id": "morton",
+    "file": "morton.jpg",
+    "creator": "Unknown artist",
+    "date": "date unknown",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:WTG_Morton.jpg",
+    "alt": "A portrait of Morton with a sweeping signature below his coat.",
+    "caption": "William Thomas Green Morton.",
+    "w": 627,
+    "h": 840
+  },
+  {
+    "id": "chloroform",
+    "file": "chloroform.jpg",
+    "creator": "Unknown artist",
+    "date": "1856",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Snow.jpg",
+    "alt": "Snow sits beside a table in a light waistcoat and dark coat.",
+    "caption": "John Snow. This print appeared in 1887.",
+    "w": 572,
+    "h": 840
+  },
+  {
+    "id": "snow",
+    "file": "snow.jpg",
+    "creator": "Thomas Jones Barker",
+    "date": "1847",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Barker--John_Snow--1847.jpg",
+    "alt": "Light falls across one side of Snow’s face against a dark background.",
+    "caption": "Detail of Barker’s portrait of John Snow.",
+    "w": 466,
+    "h": 632
+  },
+  {
+    "id": "davy",
+    "file": "davy.jpg",
+    "creator": "Thomas Phillips",
+    "date": "1821",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Humphry_Davy,_Bt_by_Thomas_Phillips.jpg",
+    "alt": "Davy rests one hand against his chin, the other on papers beside a quill.",
+    "caption": "Sir Humphry Davy in oils.",
+    "w": 646,
+    "h": 840
+  },
+  {
+    "id": "pirogov",
+    "file": "pirogov.jpg",
+    "creator": "Ilya Repin",
+    "date": "1881",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_Portrait_of_the_Surgeon_Nikolay_Pirogov_1881.jpg",
+    "alt": "Pirogov’s white beard stands out against his black coat.",
+    "caption": "Repin’s portrait of the surgeon Nikolay Pirogov.",
+    "w": 684,
+    "h": 840
+  },
+  {
+    "id": "simpson",
+    "file": "simpson.jpg",
+    "creator": "Unidentified photographer",
+    "date": "1897",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Simpson_James_Young_signature_picture.jpg",
+    "alt": "Simpson sits with one hand tucked into his jacket. His signature appears below.",
+    "caption": "The frontispiece of Sir James Young Simpson and Chloroform.",
+    "w": 414,
+    "h": 562
+  },
+  {
+    "id": "ibn-sina",
+    "file": "ibn-sina.jpg",
+    "creator": "Unknown copyist",
+    "date": "1597 or 1598",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Avicenna_canon_1597.jpg",
+    "alt": "A pointed panel of gold and blue crowns a page of script with notes in the margin.",
+    "caption": "The opening of a manuscript of Ibn Sina’s Canon at Yale.",
+    "w": 592,
+    "h": 840
+  }
+];

@@ -55,7 +55,7 @@ export function setup(d, { links, ledger, SITE }) {
   const dl = rows => `<dl>${rows.filter(r => r[1] !== undefined && r[1] !== '').map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>`;
   const short = (t, n = 155) => { t = bare(t).replace(/\s+/g, ' '); if (t.length <= n) return t; t = t.slice(0, n); return t.slice(0, t.lastIndexOf(' ')).replace(/[,.:]$/, '') + ' …'; };
 
-  const picture = (id, cls = '') => { const p = d.PICTURES.find(p => p.id === id); return p ? `<figure class="${cls}"><img src="/img/${p.file}" alt="${esc(p.alt)}" width="${p.w}" height="${p.h}" loading="lazy"><figcaption>${link(p.caption)} <span class="mute">${esc(p.creator)}, ${esc(p.date)}. <a href="${esc(p.page)}">${esc(p.license)}</a>.</span></figcaption></figure>` : ''; };
+  const picture = (id, cls = '') => { const p = d.PICTURES.find(p => p.id === id); return p ? `<figure class="${cls}"><img src="/img/${p.file}" alt="${esc(p.alt)}" width="${p.w}" height="${p.h}" loading="lazy"><figcaption>${link(p.caption)} <span class="mute">${esc(p.creator)}, ${esc(p.date)}. <a href="${esc(p.page)}">${esc(p.license)}</a>.${p.license === "CC BY-SA 4.0" ? ' Resized under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.' : ""}</span></figcaption></figure>` : ''; };
 
   // What links here, from every text on the site
   const into = {}; for (const e of all) for (const l of new Set(partsOf(e.kind, e.x).flatMap(p => linksIn(p[1])))) if (l !== e.ref) (into[l] ??= []).push(e.ref);

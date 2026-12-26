@@ -10,33 +10,33 @@ const PEOPLE = [
   sources: ["jsaHistory", "kotler", "rscWilkinson", "izuo1804", "siLong"]
 },
 {
-  id: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
+  id: "long", picture: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
   one: "Crawford Long gave ether for surgery in 1842 and published his account in 1849.",
   body: "He was born in Danielsville, Georgia, and studied medicine in Lexington, Kentucky, and then in Philadelphia. In 1841 he took over a country practice in Jefferson, Georgia. He and James Venable had both breathed [[drug-ether|ether]] for fun, at parties called ether frolics. On March 30, 1842, he removed a tumor from Venable’s neck while Venable was under ether.\n\n[[person-morton|William Morton]] gave his public demonstration in Boston four years later. Long waited seven years to publish. He died on June 16, 1878, shortly after he had helped to deliver a baby.\n\nSee also [[hard-long-enslaved-patients|the enslaved patients of Crawford Long]].",
   sources: ["siLong", "georgiaLong", "changEther"]
 },
 {
-  id: "wells", name: "Horace Wells", life: "1815 to 1848", born: 1815, died: 1848, country: "United States", base: "US",
+  id: "wells", picture: "wells", name: "Horace Wells", life: "1815 to 1848", born: 1815, died: 1848, country: "United States", base: "US",
   one: "Horace Wells was a Hartford dentist who had his own tooth pulled under nitrous oxide in 1844.",
   body: "The eldest son of a farmer and miller in Vermont, he began to practice in Hartford in 1836. [[person-morton|William Morton]] was his partner for a time. On December 10, 1844, he went to [[person-colton|Gardner Quincy Colton]]’s public show of [[drug-nitrous|nitrous oxide]]. The next day Colton gave him the gas, and the dentist John Riggs pulled the tooth.\n\nWells then took the gas to Boston, where a student agreed to have a tooth out in front of an audience. The audience called him a fraud and a humbug. Later he experimented with [[drug-chloroform|chloroform]]. He died in New York on January 24, 1848.\n\nSee also [[culture-ether-dome-play|the play Ether Dome]].",
   disagree: "The Smithsonian’s guide to Morton’s papers ends the partnership in the fall of 1843. The Linda Hall Library says the fall of 1844.",
   sources: ["asa", "lhWells", "siMorton"]
 },
 {
-  id: "morton", name: "William T. G. Morton", life: "1819 to 1868 or 1869", born: 1819, died: 1869, country: "United States", base: "US",
+  id: "morton", picture: "morton", name: "William T. G. Morton", life: "1819 to 1868 or 1869", born: 1819, died: 1869, country: "United States", base: "US",
   one: "William Morton gave ether in public at Massachusetts General Hospital on [[culture-world-anaesthesia-day|October 16, 1846]].",
   body: "He was born in Charlton, Massachusetts, on August 9, 1819. His partnership with the dentist [[person-wells|Horace Wells]] lost money and ended. In March 1844 he began to study medicine with the chemist [[person-jackson|Charles Jackson]]. The surgeon John Collins Warren invited him to show his discovery at the hospital.\n\nA patent for him and Jackson followed on November 12, 1846, and its text names sulphuric [[drug-ether|ether]]. His advertisement of December 9, 1846, is the earliest known use of the name [[term-letheon|Letheon]]. Two bills in Congress would have paid $200,000 for the discovery, and neither passed.\n\nSee also [[place-morton-grave|his grave]], [[doc-letheon-circular|his circular]] and [[culture-great-moment|the film The Great Moment]].",
   disagree: "The Smithsonian’s guide to his papers dates his death to July 15, 1869. The Science Museum in London gives 1868.",
   sources: ["changEther", "siMorton", "patent4848", "haridasLetheon", "smgMorton"]
 },
 {
-  id: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, died: 1870, country: "Scotland", base: "GB",
+  id: "simpson", picture: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, died: 1870, country: "Scotland", base: "GB",
   one: "James Young Simpson was the Edinburgh obstetrician who introduced chloroform in 1847.",
   body: "Born in Bathgate in 1811, he won the chair of midwifery at Edinburgh in 1840 by one vote. In January 1847 he began to use [[drug-ether|ether]] in childbirth. On November 4 he tried [[drug-chloroform|chloroform]] on himself, and that month he gave it to a patient. The first death under it, that of [[case-greener|Hannah Greener]], came within three months.\n\nSimpson answered religious objections to painless birth with his own reading of the Hebrew Bible. He was made a baronet in 1866.\n\nSee also [[place-simpson-house|his house]] and [[doc-simpson-chloroform|his pamphlet]].",
   sources: ["asa", "embSimpson", "wawersik"]
 },
 {
-  id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
+  id: "snow", picture: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
   one: "John Snow gave anesthetics in London and showed that cholera spreads through water.",
   body: "He was the son of a laborer in York. He was apprenticed to a surgeon and apothecary in Newcastle. In December 1846 he saw [[drug-ether|ether]] used in London, days after it first came to [[country-united-kingdom|England]]. He made an inhaler of his own in August 1847. [[doc-snow-ether|His book]] on ether came out in 1847. He described five stages of anesthesia.\n\nHe gave [[drug-chloroform|chloroform]] to [[myth-queen-victoria-church|Queen Victoria]] at the birth of Prince Leopold in 1853, and gave her an anesthetic again when Princess Beatrice was born in 1857. In 1854 cholera killed about 600 people in Soho. Snow mapped the cases and found that nearly all the deaths were close to one water pump. He persuaded the local authorities to take the handle off the pump. He died of a stroke in June 1858, at 45. He also gave [[drug-ethyl-chloride|ethyl chloride]] in 1851.\n\nSee also [[place-snow-grave|his grave]] and [[doc-snow-chloroform|his last book]].",
   sources: ["hektSnow", "asa", "ec1903"]
@@ -168,7 +168,7 @@ const PEOPLE = [
   sources: ["houhanshu82", "sanguozhi29", "zhaoMafeisan", "jsaHistory", "deHert1846"]
 },
 {
-  id: "ibn-sina", name: "Ibn Sina (Avicenna)", life: "980 to 1037", born: 980, died: 1037, country: "Persia", base: "IR",
+  id: "ibn-sina", picture: "ibn-sina", name: "Ibn Sina (Avicenna)", life: "980 to 1037", born: 980, died: 1037, country: "Persia", base: "IR",
   one: "Ibn Sina wrote recipes for dulling pain before surgery into a textbook that Europe used for centuries.",
   body: "The book was the Canon of Medicine, and the plants he named include mandrake, henbane and [[drug-morphine|opium]]. It also describes a tube passed through the mouth and an opening made in the windpipe for patients who were struggling to breathe. He warned that opium is dangerous when the bowel is blocked, because it stops the bowel from moving. He listed three ways to relieve pain and preferred the first, which was to remove its cause. His explanation of how opium works was wrong, since he thought that it cooled the nerves.\n\nHe also wrote that Arabic physicians held a [[doc-sleeping-sponge|sponge]] soaked in a herbal potion under the nose to make a patient [[tech-general|unconscious]].\n\nSee also [[country-iran|Iran]].",
   disagree: "The sponge has more than one claimant, and a review from Iran gives it to the earlier physician Rhazes.",
@@ -182,7 +182,7 @@ const PEOPLE = [
   sources: ["meyerMorphin", "klockSerturner", "bowmanBlock"]
 },
 {
-  id: "pirogov", name: "Nikolay Pirogov", life: "1810 to 1881", born: 1810, died: 1881, country: "Russia", base: "RU",
+  id: "pirogov", picture: "pirogov", name: "Nikolay Pirogov", life: "1810 to 1881", born: 1810, died: 1881, country: "Russia", base: "RU",
   one: "Nikolay Pirogov gave ether at war, with the Russian army in the Caucasus in the summer of 1847.",
   body: "At first the surgeon distrusted [[drug-ether|ether]] and worried about how patients would wake from it. He experimented with it in January 1847 and changed his mind. On February 14 he did his first two operations with it in a military hospital in Saint Petersburg, using a green bottle and a rubber tube. Within a year he had operated on more than 300 patients under ether, some of them [[field-war|on the battlefield]]. He also gave ether through the rectum, but lost his enthusiasm for it, and the method never spread.\n\nThat December he turned to [[drug-chloroform|chloroform]], which does not burn and needs only a rag and a bottle. He was the first to study deaths and harm from anesthesia in a systematic way, according to historians in Leiden. In the Crimean War he sorted the wounded into four groups: the hopeless, those who needed surgery at once, those who could wait, and the slightly wounded.",
   sources: ["houghtonWar", "hendriksPirogov20", "hendriksPirogov15", "koutsPirogov"]
@@ -322,7 +322,7 @@ const PEOPLE = [
   sources: ["unnEziashi", "safeVap"]
 },
 {
-  id: "davy", name: "Humphry Davy", life: "1778 to 1829", born: 1778, died: 1829, country: "England", base: "GB",
+  id: "davy", picture: "davy", name: "Humphry Davy", life: "1778 to 1829", born: 1778, died: 1829, country: "England", base: "GB",
   one: "Humphry Davy breathed nitrous oxide in Bristol and wrote in 1800 that it might be used in surgery.",
   body: "A woodcarver’s son from Penzance, he was apprenticed to a surgeon there at 17. Three years later he took charge of an institute in Bristol that tried to treat illness with inhaled gases. He tested gases on himself, among them [[drug-nitrous|nitrous oxide]], nitric oxide and carbon monoxide. When a wisdom tooth came through and his gum swelled, he found that nitrous oxide eased the pain for a few minutes. His book was the first to record a measurement of the air left in the lungs after breathing out.\n\nHe later discovered potassium, sodium and four other elements, and invented a safety lamp for coal miners. In 1824 [[person-hickman|Henry Hill Hickman]] sent him a pamphlet on painless surgery, and it attracted no attention in Britain. It was 44 years before [[person-wells|Horace Wells]] had a tooth pulled under the gas.\n\nSee also [[doc-davy-researches|his book]] and [[culture-william-james|William James and the gas]].",
   sources: ["davyRes", "aaDavy", "spriggeDavy", "aaHickman", "asa"]
