@@ -1152,5 +1152,6 @@ const SOURCES = {
   gordonSa: ["Gordon and James, A brief history of anaesthesia in South Africa, Journal of the Colleges of Medicine of South Africa, 2023", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12376209", "B"],
   nurseSa: ["The development and evaluation of a nurse anaesthesia model for practice in South Africa, International Journal of Nursing Sciences, 2022", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9305006", "B"],
   guluUganda: ["Anaesthetic practices at Gulu Regional Referral Hospital in Northern Uganda, Human Resources for Health, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995501", "A"],
-  kybeleGhana: ["Evolution of a Nurse Anesthesia Training School in Ghana, Frontiers in Public Health, 2017", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390021", "B"]
+  kybeleGhana: ["Evolution of a Nurse Anesthesia Training School in Ghana, Frontiers in Public Health, 2017", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390021", "B"],
+  safeVap: ["Boumphrey and Marshall, Understanding vaporizers, Continuing Education in Anaesthesia, Critical Care & Pain, 2011 (PDF)", "https://e-safe-anaesthesia.org/e_library/05/Understanding_vaporizers.pdf", "B"]
 };

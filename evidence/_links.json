@@ -5811,5 +5811,10 @@
   "checked": "2026-12-26",
   "status": 200,
   "ok": true
+ },
+ "safeVap": {
+  "url": "https://e-safe-anaesthesia.org/e_library/05/Understanding_vaporizers.pdf",
+  "checked": "2026-12-26",
+  "ok": true
  }
 }
