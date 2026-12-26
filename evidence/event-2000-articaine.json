@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"The FDA approves [[drug-articaine|articaine]], a local anesthetic for dentistry sold as Septocaine.","type":"claim","source":"artiFda","quote":"04/03/2000 ORIG-1 Approval","checked":"2026-12-26","also":[{"source":"artiFda","quote":"SEPTOCAINE ARTICAINE HYDROCHLORIDE","checked":"2026-12-26"}]}
+  {"part":"text","text":"The FDA approves [[drug-articaine|articaine]], a local anesthetic for dentistry sold as Septocaine.","type":"claim","source":"artiFda","quote":"04/03/2000 ORIG-1 Approval","checked":"2026-12-26","also":[{"source":"artiFda","quote":"SEPTOCAINE ARTICAINE HYDROCHLORIDE","checked":"2026-12-26"},{"source":"artiLab","quote":"indicated for local, infiltrative, or conductive anesthesia in both simple and complex dental procedures","checked":"2026-12-26"}]}
 ]

@@ -221,22 +221,22 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | doc | Haynes 2009 on the checklist | written doc-haynes-checklist |  |
 | doc | Hyoscine or the sleeping sponge recipes | written doc-sleeping-sponge |  |
 | doc | Pagés 1921 | written doc-pages-metameric |  |
-| myth | Pearl Harbor | open | |
-| myth | Redheads | open | |
-| myth | Counting backward | open | |
-| myth | They give you gas | open | |
-| myth | Truth serum | open | |
-| myth | It is sleep | open | |
-| myth | The anesthesiologist leaves | open | |
-| myth | The epidural and back pain | open | |
-| myth | Chewing gum or eating before surgery | open | |
-| myth | Queen Victoria silenced the church | open | |
-| myth | You will tell your secrets | open | |
-| myth | Allergy to local anesthetic | open | |
-| myth | Shellfish or egg allergy and propofol | open | |
-| myth | Anesthesia damages the old brain | open | |
-| myth | Children and one anesthetic | open | |
-| myth | Anesthesiologists are not doctors | open | |
+| myth | Pearl Harbor | done | |
+| myth | Redheads | done | |
+| myth | Counting backward | done | |
+| myth | They give you gas | done | |
+| myth | Truth serum | done | |
+| myth | It is sleep | done | |
+| myth | The anesthesiologist leaves | done | |
+| myth | The epidural and back pain | done | |
+| myth | Chewing gum or eating before surgery | done | |
+| myth | Queen Victoria silenced the church | done | |
+| myth | You will tell your secrets | done | |
+| myth | Allergy to local anesthetic | done | |
+| myth | Shellfish or egg allergy and propofol | done | |
+| myth | Anesthesia damages the old brain | done | |
+| myth | Children and one anesthetic | done | |
+| myth | Anesthesiologists are not doctors | done | |
 | culture | Hinckley’s painting The First Operation with Ether | written culture-first-operation-with-ether |  |
 | culture | The Southworth and Hawes daguerreotype | written culture-ether-daguerreotypes |  |
 | culture | The Gross Clinic and the Agnew Clinic | written culture-gross-and-agnew-clinics |  |

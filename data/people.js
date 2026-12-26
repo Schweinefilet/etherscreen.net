@@ -183,7 +183,7 @@ const PEOPLE = [
 },
 {
   id: "pirogov", name: "Nikolay Pirogov", life: "1810 to 1881", born: 1810, died: 1881, country: "Russia", base: "RU",
-  one: "Nikolay Pirogov gave ether to wounded soldiers in the Caucasus in the summer of 1847.",
+  one: "Nikolay Pirogov gave ether at war, with the Russian army in the Caucasus in the summer of 1847.",
   body: "At first the surgeon distrusted [[drug-ether|ether]] and worried about how patients would wake from it. He experimented with it in January 1847 and changed his mind. On February 14 he did his first two operations with it in a military hospital in Saint Petersburg, using a green bottle and a rubber tube. Within a year he had operated on more than 300 patients under ether, some of them on the battlefield. He also gave ether through the rectum, but lost his enthusiasm for it, and the method never spread.\n\nThat December he turned to [[drug-chloroform|chloroform]], which does not burn and needs only a rag and a bottle. He was the first to study deaths and harm from anesthesia in a systematic way, according to historians in Leiden. In the Crimean War he sorted the wounded into four groups: the hopeless, those who needed surgery at once, those who could wait, and the slightly wounded.",
   sources: ["houghtonWar", "hendriksPirogov20", "hendriksPirogov15", "koutsPirogov"]
 },

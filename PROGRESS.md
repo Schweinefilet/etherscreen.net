@@ -241,3 +241,9 @@ Points that rest on thin support, for the list of least trusted pages:
 ### Review ten, M1
 
 Seed 756164 had four misses, all fixed: a route with no source for surgery, a sign in anatomy stated as certain, a film's release given as the year it was made, and a title a man held only later. Then every spec row on route, first patient, maker, origin and reason for leaving was read again for the same slips, and every film date. Nine entries changed. Three inhaled agents no longer say that they are sold as an even mixture, which the page only implied.
+
+### Review eleven, M1
+
+Seed 120658 had two misses, both the same slip: an event that says what a drug is, citing an approval page that does not. All approval events were read again. Six got a second quote. The claims the reader called close to the line were tightened too. One more sample is needed.
+
+16 myths added, all on the backlog. Two rest on hospital and teaching pages because no study was found: telling secrets, and why patients count backward.

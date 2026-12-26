@@ -2792,11 +2792,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "tPeyton23": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10447219",
-  "checked": "2026-12-25",
-  "ok": true
- },
  "tBlum24": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10856567",
   "checked": "2026-12-25",
@@ -3129,11 +3124,6 @@
  },
  "tNguyen26": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852415",
-  "checked": "2026-12-25",
-  "ok": true
- },
- "tGohar26": {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853496",
   "checked": "2026-12-25",
   "ok": true
  },
@@ -6129,12 +6119,6 @@
   "status": 203,
   "ok": true
  },
- "franco07": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/17695948/",
-  "checked": "2026-12-26",
-  "status": 203,
-  "ok": true
- },
  "aaHistory": {
   "url": "https://anaesthetists.org/Home/About-us/Our-history",
   "checked": "2026-12-26",
@@ -6142,6 +6126,123 @@
  },
  "downstateHist": {
   "url": "https://www.downstate.edu/education-training/fellowship-residency-programs/anesthesiology/history.html",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "farr80": {
+  "url": "https://general-anaesthesia.com/obstetric-opposition.html",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mckenzie16": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27378711/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "ciaTruth": {
+  "url": "https://cia.gov/resources/csi/static/Truth-Drugs-in-Interrogation.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "sciamTruth": {
+  "url": "https://www.scientificamerican.com/article/what-is-truth-serum/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "townsend63": {
+  "url": "https://www.law.cornell.edu/supremecourt/text/372/293",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "howell02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12183305/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "macarthur90": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2143425/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "asserhoj16": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26675952/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "propAllergy21": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34309659/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "laAllergy": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7837570",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "dubin94": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8087909/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "ouanes15": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25442242/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "przybylo": {
+  "url": "https://news.wttw.com/sites/default/files/article/file-attachments/CountingBackwards_PGIX-XIII.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "brown10": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3162622",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "nprBrown": {
+  "url": "https://www.npr.org/2011/04/25/135516582/you-wont-feel-a-thing-your-brain-on-anesthesia",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "asaPresence": {
+  "url": "https://www.asahq.org/standards-and-practice-parameters/standards-for-basic-anesthetic-monitoring",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "patientKnow": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693408",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "piedmontSay": {
+  "url": "https://www.piedmont.org/blog/six-things-to-know-before-going-under-anesthesia",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "nysoraMyth": {
+  "url": "https://nysora.com/patient-information/myths-and-misconceptions/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mayoRa": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6943821",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "velkers21": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33025584/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "gas19": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30782342/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mask18": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29672337/",
   "checked": "2026-12-26",
   "ok": true
  }

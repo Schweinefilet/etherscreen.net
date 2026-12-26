@@ -1,0 +1,10 @@
+[
+  {"part":"one","text":"Fewer than 1 in 100 patients in studies of suspected allergy to a local anesthetic turned out to have an immediate one.","type":"claim","source":"laAllergy","quote":"confirming the reported prevalence of LA allergy in large series to be <1% (0.97%)","checked":"2026-12-26"},
+  {"part":"body","text":"That figure comes from 23 studies with 2,978 patients, of whom 29 had an allergy of the immediate kind.","type":"claim","source":"laAllergy","quote":"assessed 23 series of cases that included 2978 patients and revealed 29 patients with type 1 hypersensitivity reaction","checked":"2026-12-26"},
+  {"part":"body","text":"Most bad reactions have other causes.","type":"claim","source":"laAllergy","quote":"the vast majority of the ADRs are nonimmunologic reactions","checked":"2026-12-26"},
+  {"part":"body","text":"One is fear, with panic or a faint.","type":"claim","source":"laAllergy","quote":"anxiety (needle phobia, panic attacks, vasovagal syncope)","checked":"2026-12-26"},
+  {"part":"body","text":"Another is [[drug-epinephrine|epinephrine]], which is often added to the injection.","type":"claim","source":"laAllergy","quote":"the pharmacological effect of added vasopressors (eg adrenaline)","checked":"2026-12-26"},
+  {"part":"body","text":"A third is too much of the drug, or drug that goes into a blood vessel by accident, which can lead to [[term-local-anesthetic-toxicity|local anesthetic toxicity]].","type":"claim","source":"laAllergy","quote":"toxicity, intravascular administration of LA, overdosage of LA","checked":"2026-12-26"},
+  {"part":"body","text":"True allergy does happen, and it can be severe.","para":true,"type":"claim","source":"laAllergy","quote":"type I reactions are exceedingly rare and can cause anaphylaxis","checked":"2026-12-26"},
+  {"part":"body","text":"An allergy clinic can sort it out with skin tests and small trial doses.","type":"claim","source":"laAllergy","quote":"SCPT of increasing doses up to a therapeutic dosage after a negative SPT","checked":"2026-12-26"}
+]

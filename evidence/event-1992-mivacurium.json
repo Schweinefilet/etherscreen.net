@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"The FDA approves [[drug-mivacurium|mivacurium]], a muscle relaxant sold as Mivacron.","type":"claim","source":"mivaFr","quote":"FDA approved the NDA for MIVACRON on January 22, 1992","checked":"2026-12-26","also":[{"source":"mivaFr","quote":"MIVACRON (mivacurium chloride) injection","checked":"2026-12-26"}]}
+  {"part":"text","text":"The FDA approves [[drug-mivacurium|mivacurium]], a muscle relaxant sold as Mivacron.","type":"claim","source":"mivaFr","quote":"FDA approved the NDA for MIVACRON on January 22, 1992","checked":"2026-12-26","also":[{"source":"mivaFr","quote":"MIVACRON (mivacurium chloride) injection","checked":"2026-12-26"},{"source":"mivaLab","quote":"Drug class: Neuromuscular blocking agents","checked":"2026-12-26"}]}
 ]
