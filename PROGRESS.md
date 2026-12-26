@@ -4,13 +4,13 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Current handoff, December 26, 2026
 
-M1, sample seven drawn with seed 667808. Read the latest log below before using older counts. The sixth review fixes are in 93f5653. Checked the ASA timeline around 223 claims. Where the source gives only initials, a workplace, an animal study or the year of a report, the revised entries keep those limits. Added the missing years to quotes. On mobile the document links now wrap beside their section labels. The 26 documents are already in data/documents.js. Do not add docs.txt again.
+M1, sample seven drawn with seed 667808. Read the latest log below before using older counts. The sixth review fixes are in 51580f9. Checked the ASA timeline around 223 claims. Where the source gives only initials, a workplace, an animal study or the year of a report, the revised entries keep those limits. Added the missing years to quotes. On mobile the document links now wrap beside their section labels. The 26 documents are already in data/documents.js. Do not add docs.txt again.
 
 Next, log the independent review of draw-m1.json. Resolve every miss and look for similar slips. With at most one wrong, tag M1. Then check the existing M2 work before its own review. Only the goal branch is authorized.
 
 ## Release, December 25, 2026, 11:13 PM Eastern
 
-The owner asked for the site as it stands to go public. `live` moved from 51e9248 to 1ff795c, a plain step forward on `goal`. Gates 1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14 and 16 and the preview check passed on it in the cloud (gate 2 could not match quotes there, since the saved pages are on the Mac). All 537 addresses in the public sitemap were opened afterward and answered. The commit just before the release brought the About and What changed pages up to date.
+The owner asked for the site as it stands to go public. `live` moved from 584cc4d to 2e4d322, a plain step forward on `goal`. Gates 1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14 and 16 and the preview check passed on it in the cloud (gate 2 could not match quotes there, since the saved pages are on the Mac). All 537 addresses in the public sitemap were opened afterward and answered. The commit just before the release brought the About and What changed pages up to date.
 
 Left by the owner for the next session on his Mac:
 
@@ -51,7 +51,7 @@ PASS  16 Site pages
 
 ## Handed over on December 25, 2026
 
-The owner gave the work to the next agent. `live` was moved to 51e9248 at 12:43 PM Eastern on his word, and the public site was opened afterward: the cloth and the corrected pages show. Anything after that commit is on `goal` only.
+The owner gave the work to the next agent. `live` was moved to 584cc4d at 12:43 PM Eastern on his word, and the public site was opened afterward: the cloth and the corrected pages show. Anything after that commit is on `goal` only.
 
 The owner’s decisions so far, which win over GOAL.md:
 
@@ -78,15 +78,15 @@ How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/
 
 ## M1 repair log
 
-- December 25, turn 1. Started on the fetched tip 37e31f6. PubMed 20693870 returned its abstract with access to the private tools cache. All 18 existing screen quotes matched here.
+- December 25, turn 1. Started on the fetched tip d29491e. PubMed 20693870 returned its abstract with access to the private tools cache. All 18 existing screen quotes matched here.
 - Safety pass before integrating the first six drugs. Removed weapon details from the Moscow case and timeline. Both now rest on the judgment. Pancuronium now covers the early trial and drug history. Retired the unused citations to the composition study and execution article. No entry was removed. An Irish license withdrawal alone cannot establish global status. Use the new Not confirmed status where current use is unclear.
 - Case lists now round trip as JSON through the entry tool. Coordination of care is the first cause. Finish the categories as records are read. Site pages now say checks are in progress. The first browser run saw only 189 files after a 265 page build. Rebuilding restored all 265. Check the file count before reading a result.
-- `b22590e` added the build and site pages. Gate 6 passed on all 254 old links. No milestone review yet.
+- `dced840` added the build and site pages. Gate 6 passed on all 254 old links. No milestone review yet.
 
 - First drug batch. Repaired tsusensan, morphine, ether, nitrous, chloroform and cocaine. Read the helper quotes in their original context and verified with the entry tool. The name in Hanaoka’s case report was Mafutsusan. Keep the id tsusensan. Use that name and the JSA source when repairing his profile and event. The Hektoen student essay now has grade D. Ether still has limited use. Long’s date is his own case. The Australian timeline describes an earlier dental case. The FDA record for Goprelto dates to 2017. No universal claim about approval of all nasal products.
 - Score after this batch was 7/16. Gate 10 now walks the ether footnotes. The complete run opened 265 pages 1,590 times. Gate 2 has 170 missing ledgers and 209 quotes matched. A second short build produced 207 files. The next run restored 265. Investigate concurrent builds and verify actual pages before reporting success.
 
-- Second drug batch (`2eeb102`: procaine, cyclopropane, thiopental, trichloroethylene, tubocurarine, lidocaine), reviewed on December 25 in the cloud. Every sentence was read against its stored quote. Five sources were opened again and agreed (McGill, the Canadian society, the Science Museum, the Norwegian history, the Association of Anaesthetists). Others could not be opened from there (PubMed, the Royal Society of Chemistry, Érudit, the end of the Mayo page and of the Australian timeline). Changed: the two accounts of who gave the curare in Montreal are now both told, a German license date for procaine was cut because it is not the date the drug arrived, “origin” no longer mixes places with plants, and the German survey has its year.
+- Second drug batch (`acd72de`: procaine, cyclopropane, thiopental, trichloroethylene, tubocurarine, lidocaine), reviewed on December 25 in the cloud. Every sentence was read against its stored quote. Five sources were opened again and agreed (McGill, the Canadian society, the Science Museum, the Norwegian history, the Association of Anaesthetists). Others could not be opened from there (PubMed, the Royal Society of Chemistry, Érudit, the end of the Mayo page and of the Australian timeline). Changed: the two accounts of who gave the curare in Montreal are now both told, a German license date for procaine was cut because it is not the date the drug arrived, “origin” no longer mixes places with plants, and the German survey has its year.
 - One-liners and closing jokes on drugs, people, kit, cases, terms and events are now plain facts taken from the entries’ own text. They have the entry’s sources but no claim-level quotes until each entry is repaired.
 - Rapacuronium and cipepofol rewritten with ledgers, on grade A papers and the US regulation. That closed gate 3. Their quotes are marked `unmatched` because this machine cannot open websites. Run `node tools/entry.mjs verify` on one that can.
 - The owner follows on a private preview. After each batch: `node tools/preview.mjs folder`, `node tools/preview-check.mjs folder`, then publish the folder to the same private page.
@@ -98,8 +98,8 @@ How cards and icons work. `tools/make-icons.py` needs the work folder of `tools/
 - Spec sheets, December 25, at the owner’s request: 169 empty fields were filled, each with a source. 345 of 396 fields now hold a value. 17 were searched for and not found, and `evidence/_searches.json` says where. The other 34 have not been looked up or do not apply, such as a WHO listing for mafutsusan, and their rows are left out of the page. “Earliest found” in First patient means the earliest report we came across, not a claim that it was the first. The Orange Book dates for etomidate, midazolam and vecuronium come from a copy of the FDA data (grade C). Replace them with the FDA page when it can be opened. The MAC values for old inhaled drugs come from a veterinary school table of human values (grade C).
 - The line under the site name and the site description are both “The ultimate anesthesiology site.” by the owner’s word. Do not add to it.
 - First run of `tools/online.mjs` on the owner’s Mac, December 25: 1,155 quotes matched, 408 did not, and 10 sources gave no answer. Most misses had three causes. Papers that PubMed Central shows but does not hand out as a file, two-column PDFs read across the columns, and quotes copied through a tool that tidies text. `read.mjs` now reads PDFs in reading order too, opens a page in Chrome when its text only appears there, and uses the Internet Archive for a page that is gone. `verify` gives the closest words on the page for each miss, and takes them over when they are nearly the same, with the same numbers. Read every one of those against its sentence before trusting it.
-- Second run of `tools/online.mjs` (7e751b4), December 25: 129 quotes matched, 69 took the page’s own words, 204 were left, and gate 7 passed. The 69 were read against their sentences and all hold. For the 204, no source that gave trouble is relied on any more. PubMed Central stops our Chrome with a browser check on papers it does not hand out as a file, so nine papers are now cited at Europe PMC, which gives out the PDF. Scilit refuses, so fourteen papers are cited at PubMed. The Murray opinion is cited at HallApproved. Nothing left to check needs the Internet Archive.
-- Third run (41e0da8), December 25: 125 matched, 102 left. Europe PMC (75 quotes) and BioWorld (2) refuse programs, so both are gone from the sources. PubMed’s records without an abstract (23 quotes) failed through a fault in `read.mjs`: it took a short record for an empty page and asked a site that refuses. Fixed. One PubMed Central scan was dropped too. Cutting alone would have emptied Snow, Ibsen, dexmedetomidine, naloxone and Vivi Ebert, so 21 entries were rewritten on PubMed abstracts, three open PubMed Central papers and pages that had already answered the owner’s Mac. 109 quotes and 16 sources wait for the next run of `tools/online.mjs`, together with whatever the next gate adds. A quote that is matched in one entry now counts in every entry that uses the same source and words.
+- Second run of `tools/online.mjs` (c43d9ff), December 25: 129 quotes matched, 69 took the page’s own words, 204 were left, and gate 7 passed. The 69 were read against their sentences and all hold. For the 204, no source that gave trouble is relied on any more. PubMed Central stops our Chrome with a browser check on papers it does not hand out as a file, so nine papers are now cited at Europe PMC, which gives out the PDF. Scilit refuses, so fourteen papers are cited at PubMed. The Murray opinion is cited at HallApproved. Nothing left to check needs the Internet Archive.
+- Third run (5d17d3c), December 25: 125 matched, 102 left. Europe PMC (75 quotes) and BioWorld (2) refuse programs, so both are gone from the sources. PubMed’s records without an abstract (23 quotes) failed through a fault in `read.mjs`: it took a short record for an empty page and asked a site that refuses. Fixed. One PubMed Central scan was dropped too. Cutting alone would have emptied Snow, Ibsen, dexmedetomidine, naloxone and Vivi Ebert, so 21 entries were rewritten on PubMed abstracts, three open PubMed Central papers and pages that had already answered the owner’s Mac. 109 quotes and 16 sources wait for the next run of `tools/online.mjs`, together with whatever the next gate adds. A quote that is matched in one entry now counts in every entry that uses the same source and words.
 - What readers lose by it: the dates April 7, 1853 (now 1853) and 27 of 31 deaths in Copenhagen, Snow’s 5,000 anesthetics, petaline, Hewett and Savage 1964, naloxone in Italy, Dalrymple on Simpson, the phase 1 trials of cipepofol. The phase 1 paper on cipepofol that our PubMed search found was retracted in 2021. Do not cite it.
 - The live cloth in the header draws in software at about one picture a second where there is no graphics card, and slows the whole page. The cloud machine is one such, so `browser.mjs` turns WebGL off there and tests the still picture. The live cloth was opened there by hand at 390 and 1280 pixels and works. For readers without a graphics card, `failIfMajorPerformanceCaveat: true` in `getContext` in `js/drape.js` would keep the still picture. Left to the session that owns the cloth.
 - Facts that changed with better sources, December 25: dantrolene was made by Snyder’s group in 1967, and Keith Ellis worked out how it acts and sent it to Harrison (Anesthesiology, 2017). The old text said that Ellis found it. Halothane was made in 1951, not 1955. MAC became a standard in a 1965 paper, and the 1963 paper gave a method for matching the strength of two drugs. Enflurane is dated by 1972, when it was approved. Cut because no source that programs can open backs it: Macintosh’s talk with Nuffield at the golf club, the pills crushed before dantrolene could be injected, the count of five deaths under rapacuronium, Scott Smith’s sense of smell, Bier’s wine and cigars.
@@ -199,22 +199,22 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 
 | Fault | What | Closed by |
 | --- | --- | --- |
-| 1 | Sources hang on the entry | 8c011c8 |
-| 2 | Sources read through a summary | de989e9 |
-| 3 | Weak sources, the ether screen entry | b22590e |
-| 4 | Case files not on records | 088a266 |
-| 5 | Every page behind a # | b22590e |
-| 6 | No violet or green drugs | 44ab08c |
-| 7 | One survey behind the map | 44ab08c |
-| 8 | Missing fields, narrow history | e38212e |
-| 9 | No About, corrections or method | b22590e |
+| 1 | Sources hang on the entry | b607232 |
+| 2 | Sources read through a summary | 468e563 |
+| 3 | Weak sources, the ether screen entry | dced840 |
+| 4 | Case files not on records | 0344271 |
+| 5 | Every page behind a # | dced840 |
+| 6 | No violet or green drugs | 27bd8f4 |
+| 7 | One survey behind the map | 27bd8f4 |
+| 8 | Missing fields, narrow history | 087a8a5 |
+| 9 | No About, corrections or method | dced840 |
 | 10 | No pictures | |
 
 Recovery, turn 1. Saved 26 documents and review six. Dated the sponge entry by the linked Juvin and Desmonts paper (2000). M1 still open.
 
 ## December 26 recovery, M1
 
-Saved the interrupted batch in 266ec31. Review six (seed 468139) had two misses in 40. Both fixed. Roofthooft and colleagues support Brownridge's report in 1981 without placing it in England. US 4,401,124 was filed in 1981 and granted in 1983. The first full run passed 7/16. Fixed the sponge quote length, checked 36 new sources, varied the Meyer opening, documented documents.js and kept the section label wide enough beside long document titles. Gates 2, 7, 9, 12 and 16 all passed on rerun, including 2,928 page loads. That leaves 4, 5, 8 and 15. The old summary above predates the documents. Two readers checked 223 ASA-only claims against the cached timeline. Apply their findings (/tmp/asa-a.txt and /tmp/asa-b.txt) before sample seven. No release.
+Saved the interrupted batch in e7aa160. Review six (seed 468139) had two misses in 40. Both fixed. Roofthooft and colleagues support Brownridge's report in 1981 without placing it in England. US 4,401,124 was filed in 1981 and granted in 1983. The first full run passed 7/16. Fixed the sponge quote length, checked 36 new sources, varied the Meyer opening, documented documents.js and kept the section label wide enough beside long document titles. Gates 2, 7, 9, 12 and 16 all passed on rerun, including 2,928 page loads. That leaves 4, 5, 8 and 15. The old summary above predates the documents. Two readers checked 223 ASA-only claims against the cached timeline. Apply their findings (/tmp/asa-a.txt and /tmp/asa-b.txt) before sample seven. No release.
 
 ### Review seven, M1
 
@@ -234,7 +234,7 @@ Dates in review file names are UTC. The local date is December 25.
 
 - Every claim on the site was read once against its source, in ten batches, with one written standard. Three helpers read at a time and each edit was looked over before it went in. All 86 drugs, 74 people, 16 kit, 30 cases, 17 techniques, 15 ideas, 23 places, 26 documents, 19 culture entries, the first 16 countries, the 231 events, the terms and the news are done. The 14 countries added last were written straight from their sources and get their own reading.
 - Batches 4 to 10 changed about 560 sentences or quotes. The common faults: a sentence that says a little more than its page, a quote that is true but does not show the point, a figure without its group or year.
-- The cuts between 266ec31 and 99719a9 were compared one by one. Each true fact was put back with a source where one was found, among them how scavenging works. Not put back, because no page was found: Gebauer’s full name, Max Sadove’s first name, “American” for the eye surgeons who tried tetracaine, Lillehei’s link from child to adult.
+- The cuts between e7aa160 and 0dc2a25 were compared one by one. Each true fact was put back with a source where one was found, among them how scavenging works. Not put back, because no page was found: Gebauer’s full name, Max Sadove’s first name, “American” for the eye surgeons who tried tetracaine, Lillehei’s link from child to adult.
 - 159 events and 30 country pages added. `event` stands at 231 of 250.
 - M2: search now lists only pages that exist, with the section pages in it. The data page lists every download. The feed and the return links are repaired.
 - `goal.mjs` reads its own built copy. The live preview rebuilds `dist` while the gates run, and files went missing under them. `--copy` prints where the copy is. No gate got easier.
