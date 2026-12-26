@@ -6,7 +6,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 M1, sample seven drawn with seed 667808. Read the latest log below before using older counts. The sixth review fixes are in 51580f9. Checked the ASA timeline around 223 claims. Where the source gives only initials, a workplace, an animal study or the year of a report, the revised entries keep those limits. Added the missing years to quotes. On mobile the document links now wrap beside their section labels. The 26 documents are already in data/documents.js. Do not add docs.txt again.
 
-Next, log the independent review of draw-m1.json. Resolve every miss and look for similar slips. With at most one wrong, tag M1. Then check the existing M2 work before its own review. Only the goal branch is authorized.
+Next, log the independent review of draw-m1.json. Resolve every miss and look for similar slips. With at most one wrong, tag M1. Then check the existing M2 work before its own review. Work goes on `main`. The branch `goal` was joined into it on December 26, 2026.
 
 ## Release, December 25, 2026, 11:13 PM Eastern
 
@@ -274,3 +274,8 @@ Seed 377600 had one miss in 40, a condition left out of Hickman’s letter. Fixe
 - Not tried yet, because the key is not there: a real answer from Claude.
 - Left out: the FDA list of shortages, because its records have no page of their own to link to, and Newswise, whose rules bar programs from its feed.
 - On the home page Drug of the day now stands above Formulary status and Today in anesthesia history.
+
+## December 26, 2026, two branches
+
+- At the owner’s ask `goal` was joined into `main`, which is now where the work goes, and `live` stays the public site. Older notes here that say `goal` mean `main`.
+- At the owner’s ask the history was rewritten so that every commit is the owner’s. No file changed. The commit ids in these notes are the new ones, and the tags m0, m1 and m2 sit on the same steps as before.

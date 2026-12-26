@@ -2,7 +2,7 @@
 //   node tools/news.mjs find <folder>      reads the feeds and keeps the pages that may be news, in found.json
 //   node tools/news.mjs write <folder>     asks Claude for one item at most, checks it, has a second Claude check it, in draft.json
 //   node tools/news.mjs publish <folder>   checks it all again, then opens it for the owner's yes or puts it on the site
-//   node tools/news.mjs sync               brings what is on live into goal
+//   node tools/news.mjs sync               brings what is on live into main
 //   node tools/news.mjs undo <id>          takes an item off the site. It is never proposed again
 //   node tools/news.mjs test               tries the checks on saved pages and on bad items made to fool them
 // Claude sees the saved pages and nothing else. It has no tools, no files and no keys to the repository, and what it writes counts for nothing until the checks pass.
@@ -268,13 +268,13 @@ function publish(dir) {
 }
 
 function sync() {
-  git('fetch', '-q', 'origin', 'live', 'goal');
-  if (!git('rev-list', '--count', 'origin/goal..origin/live').match(/[1-9]/)) return console.log('goal has everything that is on live');
+  git('fetch', '-q', 'origin', 'live', 'main');
+  if (!git('rev-list', '--count', 'origin/main..origin/live').match(/[1-9]/)) return console.log('main has everything that is on live');
   try {
-    git('checkout', '-q', '-B', 'news-sync', 'origin/goal');
-    git(...owner(), 'merge', '-q', '--no-edit', '-m', 'Bring the news on the site into goal', 'origin/live');
-    git('push', '-q', 'origin', 'HEAD:refs/heads/goal'); console.log('Brought live into goal');
-  } catch (e) { try { git('merge', '--abort'); } catch {} issue('The news on the site could not be brought into goal', `Merge \`live\` into \`goal\` by hand before the next release.\n\n${String(e.message).slice(0, 500)}`); }
+    git('checkout', '-q', '-B', 'news-sync', 'origin/main');
+    git(...owner(), 'merge', '-q', '--no-edit', '-m', 'Bring the news on the site into main', 'origin/live');
+    git('push', '-q', 'origin', 'HEAD:refs/heads/main'); console.log('Brought live into main');
+  } catch (e) { try { git('merge', '--abort'); } catch {} issue('The news on the site could not be brought into main', `Merge \`live\` into \`main\` by hand before the next release.\n\n${String(e.message).slice(0, 500)}`); }
 }
 function undo(id) {
   if (!/^[a-z0-9-]+$/.test(id ?? '') || !existsSync(join(ROOT, 'data', 'news', `${id}.json`))) throw new Error('There is no such item in data/news');

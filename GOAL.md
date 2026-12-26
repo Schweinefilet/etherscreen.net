@@ -178,7 +178,7 @@ The home page is the front door. Keep news, today in history, the drug, person, 
 
 ## 8. The order of work
 
-Work on a branch called `goal` and leave `main` alone. The owner merges. Commit small. Push after each milestone and tag it `m0`, `m1` and so on. Open no pull request.
+Work on `main`, the owner’s decision of December 26, 2026. `live` is the public site and moves only when the owner asks. Commit small. Push after each milestone and tag it `m0`, `m1` and so on. Open no pull request.
 
 - **M0. Foundations.** Read everything. Write `PROGRESS.md`, `BACKLOG.md`, `NEEDS-OWNER.md` and `goal.mjs`, the scoreboard in section 10. Prove the scoreboard catches faults.
 - **M1. Repair.** Build the evidence ledger for every entry that exists now. Fix what turns out wrong. Raise weak sources. Move case files onto records. Rework the ether screen entry until it is the best page on the site.
@@ -266,7 +266,7 @@ At M10, also run the reader tests. Take each of the five readers in section 1 an
 
 ## 13. Done
 
-Done means all of these are visible in one final turn: `node goal.mjs` ending in `GATES 16/16 PASS`, `node goal.mjs --selftest` catching all 16, `git status` clean with `goal` pushed, and a short report that lists what was built, what was dropped and why, the ten pages you are proudest of, the ten you trust least, and what is waiting in `NEEDS-OWNER.md`.
+Done means all of these are visible in one final turn: `node goal.mjs` ending in `GATES 16/16 PASS`, `node goal.mjs --selftest` catching all 16, `git status` clean with `main` pushed, and a short report that lists what was built, what was dropped and why, the ten pages you are proudest of, the ten you trust least, and what is waiting in `NEEDS-OWNER.md`.
 
 After that, stop. Do not go looking for more.
 
@@ -282,7 +282,7 @@ THE GOAL IS MET only when one turn shows all of this as real command output, not
 1. `node goal.mjs` prints all 16 gates from GOAL.md section 10 and ends with "GATES 16/16 PASS", exit code 0.
 2. `node goal.mjs --selftest` plants one fault per gate and shows all 16 caught.
 3. The last review log in reviews/ covers at least 80 randomly sampled claims, checked by a fresh agent against the sources themselves, with none left wrong.
-4. `git status` is clean and the branch `goal` is pushed, with tags m0 to m10.
+4. `git status` is clean and the branch `main` is pushed, with tags m0 to m10.
 5. A final report: what was built, what was dropped and why, the ten strongest pages, the ten least trusted, and what waits in NEEDS-OWNER.md.
 
 WORK IN ORDER, M0 to M10 as in section 8. Repair what exists before adding anything. Commit in small batches, keep the site working at every milestone, and keep PROGRESS.md good enough that a new session could take over from it alone. At the end of each turn, state the milestone, the latest gate count and the next step.

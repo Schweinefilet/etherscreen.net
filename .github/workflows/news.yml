@@ -112,7 +112,7 @@ jobs:
           ITEM: ${{ inputs.undo }}
           GH_TOKEN: ${{ github.token }}
 
-  # After a yes, or a release, goal gets what is on the site.
+  # After a yes, or a release, main gets what is on the site.
   sync:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest

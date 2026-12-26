@@ -1,6 +1,6 @@
 # etherscreen.net
 
-A history and reference site about anesthesiology. Drugs, people, a short list of kit, case files, a timeline, terms and slang, access, and death rates. Work goes on the `goal` branch. The public site builds from `live` only on an owner approved release.
+A history and reference site about anesthesiology. Drugs, people, a short list of kit, case files, a timeline, terms and slang, access, and death rates. Work goes on the `main` branch. The public site builds from `live` only on an owner approved release.
 
 It is a static site. `node build.mjs` turns the files in `data/` and `evidence/` into finished pages in the folder dist. There is nothing to install. The dist folder is not kept in git, so run the build after a fresh clone. `node build.mjs --serve` builds and then serves it at http://localhost:8080.
 
@@ -38,7 +38,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 - For two weeks from the first item, and until the owner has said yes to one, every item is a pull request to `live`. Merge puts it on the site. Close turns it down for good.
 - After that it publishes by itself. Anything with a person, a death, the law or misuse in it still waits.
 - Each item is its own file in `data/news/` with its ledger in `evidence/`. `node tools/news.mjs undo <name>` takes one off, and so does Run workflow with the name in the undo box.
-- It then merges `live` into `goal`. So fetch before you push, and never write its items into `data/news.js`.
+- It then merges `live` into `main`. So fetch before you push, and never write its items into `data/news.js`.
 - GitHub reads the clock from the workflow file on `main`. Change that file in both places.
 - It stops at three items in seven days, and while three wait for a yes.
 - `node tools/news.mjs test` tries it on saved pages and on items made to fool it.

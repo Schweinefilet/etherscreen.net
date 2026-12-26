@@ -97,7 +97,7 @@ const b=JSON.parse(fs.readFileSync(0,'utf8'));if(path==='pulls'){if(s.refuse){co
       // What is not committed yet is tried too.
       for (const l of execFileSync('git', ['status', '--porcelain', '-uall'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter(Boolean)) { const f = l.slice(3); if (existsSync(join(ROOT, f))) { mkdirSync(join(at, f, '..'), { recursive: true }); writeFileSync(join(at, f), readFileSync(join(ROOT, f))); } }
       run(at, 'git', 'add', '-A'); if (run(at, 'git', 'status', '--porcelain')) run(at, 'git', 'commit', '-q', '-m', 'as it is'); run(at, 'git', 'checkout', '-q', '-B', 'live');
-      rmSync(remote, { recursive: true, force: true }); run(box, 'git', 'init', '-q', '--bare', remote); run(at, 'git', 'remote', 'set-url', 'origin', remote); run(at, 'git', 'push', '-q', 'origin', 'live', 'live:goal'); return at;
+      rmSync(remote, { recursive: true, force: true }); run(box, 'git', 'init', '-q', '--bare', remote); run(at, 'git', 'remote', 'set-url', 'origin', remote); run(at, 'git', 'push', '-q', 'origin', 'live', 'live:main'); return at;
     };
     const go = (at, ...a) => { const r = spawnSync(process.execPath, ['tools/news.mjs', ...a], { cwd: at, encoding: 'utf8', env: { ...process.env, PATH: `${bin}:${process.env.PATH}`, GITHUB_REPOSITORY: 'me/site', GITHUB_REPOSITORY_OWNER: 'me', GITHUB_REPOSITORY_OWNER_ID: '7' } }); return { code: r.status, out: r.stdout + r.stderr }; };
     const files = (at, item, more = {}) => { const w = join(box, 'work'); mkdirSync(w, { recursive: true }); writeFileSync(join(w, 'found.json'), JSON.stringify({ pages, notes: [], stale: [], ...more })); const verdict = { waits: false, lines: ['title', ...item.sentences.map((_, i) => `sentence ${i + 1}`)].map(l => line(l)) }; writeFileSync(join(w, 'draft.json'), JSON.stringify({ item, verdict })); return w; };
@@ -116,15 +116,15 @@ const b=JSON.parse(fs.readFileSync(0,'utf8'));if(path==='pulls'){if(s.refuse){co
     say(r.code === 0 && show().issues[0]?.labels[0] === 'news' && /compare\/live\.\.\.news\//.test(show().issues[0].body), 'with pull requests switched off it opens an issue with a link instead');
     c = start('four'); was = head('live'); set({ pulls: [past] }); r = go(c, 'publish', files(c, good.trial)); const id = run(remote, 'git', 'ls-tree', '--name-only', 'live', 'data/news/').match(/data\/news\/(.+)\.json/)?.[1];
     say(r.code === 0 && head('live') !== was && id && !show().pulls[1], `after the trial it publishes by itself${r.code ? `\n${r.out}` : ''}`);
-    say(run(remote, 'git', 'merge-base', '--is-ancestor', 'live', 'goal') === '', 'and brings it into goal');
-    say(mine(whose('live')) && mine(whose('goal')), 'a commit it publishes by itself carries only the owner’s name');
+    say(run(remote, 'git', 'merge-base', '--is-ancestor', 'live', 'main') === '', 'and brings it into main');
+    say(mine(whose('live')) && mine(whose('main')), 'a commit it publishes by itself carries only the owner’s name');
     const home = existsSync(join(c, 'dist/index.html')) ? readFileSync(join(c, 'dist/index.html'), 'utf8') : ''; say(home.includes(good.trial.title) && home.includes('/drugs/remimazolam/'), 'the item is on the home page, with a link to the drug');
     run(c, 'git', 'checkout', '-q', '-B', 'live', 'origin/live'); r = go(c, 'undo', id); say(r.code === 0 && !run(remote, 'git', 'ls-tree', '--name-only', 'live', 'data/news/').includes(id) && run(remote, 'git', 'log', '-1', '--format=%B', 'live').includes('News-source: '), `undo takes it off again${r.code ? `\n${r.out}` : ''}`);
     c = start('five'); was = head('live'); set({ pulls: [past] }); r = go(c, 'publish', files(c, { ...good.alert, waits: true }));
     say(r.code === 0 && head('live') === was && show().pulls.length === 2, 'after the trial a sensitive item still waits');
     c = start('six'); set({ pulls: [past] }); r = go(c, 'publish', files(c, BAD[0][2])); say(r.code === 1 && /does not pass/.test(r.out) && head('live') === run(c, 'git', 'rev-parse', 'origin/live'), 'a bad item that got this far stops here');
-    c = start('seven'); set({}); run(c, 'git', 'checkout', '-q', '-B', 'x', 'live'); writeFileSync(join(c, 'README.md'), 'one'); run(c, 'git', 'commit', '-qam', 'a'); run(c, 'git', 'push', '-q', 'origin', 'x:live'); run(c, 'git', 'reset', '-q', '--hard', 'HEAD~1'); writeFileSync(join(c, 'README.md'), 'two'); run(c, 'git', 'commit', '-qam', 'b'); run(c, 'git', 'push', '-q', 'origin', 'x:goal'); r = go(c, 'sync');
-    say(show().issues.some(i => /could not be brought into goal/.test(i.title)), 'when live and goal clash it asks for help');
+    c = start('seven'); set({}); run(c, 'git', 'checkout', '-q', '-B', 'x', 'live'); writeFileSync(join(c, 'README.md'), 'one'); run(c, 'git', 'commit', '-qam', 'a'); run(c, 'git', 'push', '-q', 'origin', 'x:live'); run(c, 'git', 'reset', '-q', '--hard', 'HEAD~1'); writeFileSync(join(c, 'README.md'), 'two'); run(c, 'git', 'commit', '-qam', 'b'); run(c, 'git', 'push', '-q', 'origin', 'x:main'); r = go(c, 'sync');
+    say(show().issues.some(i => /could not be brought into main/.test(i.title)), 'when live and main clash it asks for help');
 
     // The writing, with answers made up in place of Claude’s.
     const w = files(c, good.trial), asked = []; const quiet = console.log; console.log = () => {};
