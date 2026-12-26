@@ -5,7 +5,7 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 ## Now, December 26, 2026
 
 - The site has 543 pages, and all 16 gates passed at the last run.
-- `live` is at 6c21aa3, the release of the uniform layout. `main` is ahead of it with the clean-up below, which changes nothing a reader sees.
+- `live` is at 6109cd7, released at the owner’s ask on December 26, 2026. It holds the clean-up below, which changes nothing a reader sees. All 542 public addresses answered afterward.
 
 **The repo was cleaned up for editing by hand**, at the owner’s ask.
 
