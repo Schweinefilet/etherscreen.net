@@ -1,0 +1,667 @@
+{
+ "scope": "m2",
+ "seed": 917907,
+ "drawn": "2026-12-26T02:59:08.571Z",
+ "rows": [
+  {
+   "row": 1,
+   "ref": "drug-ephedrine",
+   "part": "spec.route",
+   "text": "Intravenous",
+   "reads": "Intravenous",
+   "sources": [
+    {
+     "key": "labEphed",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecd9746-25c7-4bd4-9503-eb97e7db5aa5",
+     "quote": "EPHEDRINE SULFATE Injection, for intravenous use"
+    }
+   ]
+  },
+  {
+   "row": 2,
+   "ref": "drug-althesin",
+   "part": "body",
+   "text": "British regulators received 491 reports of suspected reactions.",
+   "reads": "British regulators received 491 reports of suspected reactions.",
+   "sources": [
+    {
+     "key": "hansard",
+     "address": "https://api.parliament.uk/historic-hansard/written_answers/1984/jun/12/althesin",
+     "quote": "Between 1972, when it was first marketed in the United Kingdom, and its withdrawal in 1984 the CSM received 491 reports"
+    }
+   ]
+  },
+  {
+   "row": 3,
+   "ref": "drug-bupivacaine",
+   "part": "one",
+   "text": "Bupivacaine is a long-acting local anesthetic from the Swedish firm Bofors.",
+   "reads": "Bupivacaine is a long-acting local anesthetic from the Swedish firm Bofors.",
+   "sources": [
+    {
+     "key": "flaten",
+     "address": "https://tidsskriftet.no/node/61798/pdf",
+     "quote": "Den kreative Bo af Ekenstam var kjemiker på AB Bofors Nobelkrut der han utviklet"
+    },
+    {
+     "key": "patBofors",
+     "address": "https://patents.google.com/patent/US2799679A/en",
+     "quote": "Aktiebolaget Bofors, Bofors, Sweden, a corporation of Sweden"
+    },
+    {
+     "key": "mitra",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3249860",
+     "quote": "Racemic bupivacaine is a potent local anaesthetic widely used for long lasting regional anaesthesia."
+    }
+   ]
+  },
+  {
+   "row": 4,
+   "ref": "myth-they-give-you-gas",
+   "part": "body",
+   "text": "[[drug-thiopental|Thiopental]], given by vein, was first used in 1934.",
+   "reads": "Thiopental, given by vein, was first used in 1934.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1934 Thiopentone ... first used for induction of general anaesthesia on March 8"
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "ref": "term-mac-awake",
+   "part": "text",
+   "text": "The amount of gas at which half of patients answer when spoken to.",
+   "reads": "The amount of gas at which half of patients answer when spoken to.",
+   "sources": [
+    {
+     "key": "tAjayan22",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9357483",
+     "quote": "it was defined as the anesthetic concentration needed to suppress a voluntary response to verbal command in 50% of"
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "ref": "drug-methohexital",
+   "part": "body",
+   "text": "He sued for libel at his own expense, and the case was settled after 38 days.",
+   "reads": "He sued for libel at his own expense, and the case was settled after 38 days.",
+   "sources": [
+    {
+     "key": "drumJack",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/21323038/",
+     "quote": "At his personal expense, Drummond-Jackson brought a libel action against the BMJ"
+    },
+    {
+     "key": "drumJack",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/21323038/",
+     "quote": "the case was settled after 38 days"
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "ref": "drug-morphine",
+   "part": "spec.maker",
+   "text": "Hospira, as distributor of the injection",
+   "reads": "Hospira, as distributor of the injection",
+   "sources": [
+    {
+     "key": "labMor",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/202515s037lbl.pdf",
+     "quote": "Distributed by Hospira, Inc., Lake Forest, IL 60045 USA"
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "ref": "person-schleich",
+   "part": "body",
+   "text": "[[person-bier|August Bier]] wrote in his obituary that party hatred and favor had blurred the picture of him.",
+   "reads": "August Bier wrote in his obituary that party hatred and favor had blurred the picture of him.",
+   "sources": [
+    {
+     "key": "goerigSchleich",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2022/0708-2022/AI_07-08-2022_Sonderbeitrag_Goerig.pdf",
+     "quote": "skizzierte ihn August Bier treffend als „von der Parteien Hass und Gunst verwirrt"
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "ref": "drug-etomidate",
+   "part": "body",
+   "text": "It reached patients in 1972.",
+   "reads": "It reached patients in 1972.",
+   "sources": [
+    {
+     "key": "etom",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3108152",
+     "quote": "Etomidate was introduced into clinical practice in 1972"
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "ref": "case-albright",
+   "part": "changed",
+   "text": "A treatment came later, when a fat emulsion proved to protect animals and was first used in a patient in 2006.",
+   "reads": "A treatment came later, when a fat emulsion proved to protect animals and was first used in a patient in 2006.",
+   "sources": [
+    {
+     "key": "killoran",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867467",
+     "quote": "associated with local anesthetic occurred in 2006"
+    },
+    {
+     "key": "killoran",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867467",
+     "quote": "lipids were found to have a protective effect."
+    },
+    {
+     "key": "killoran",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867467",
+     "quote": "The first clinical use of intralipid as a rescue treatment for refractory cardiotoxicity"
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "ref": "drug-ondansetron",
+   "part": "body",
+   "text": "In the first hour after recovery from anesthesia, 12 percent of those given ondansetron vomited, against 40 percent of those given a placebo.",
+   "reads": "In the first hour after recovery from anesthesia, 12 percent of those given ondansetron vomited, against 40 percent of those given a placebo.",
+   "sources": [
+    {
+     "key": "leeser91",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1827966/",
+     "quote": "During the first hour after recovery from anesthesia"
+    },
+    {
+     "key": "leeser91",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1827966/",
+     "quote": "the frequencies of nausea and vomiting were 52% and 40%, respectively, in patients given placebos. In the ondansetron group ... 17% and 12%"
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "ref": "drug-tribromoethanol",
+   "part": "body",
+   "text": "Hexobarbital, introduced in 1933, pushed it aside as an injected anesthetic, a year before [[drug-thiopental|thiopental]] reached patients.",
+   "reads": "Hexobarbital, introduced in 1933, pushed it aside as an injected anesthetic, a year before thiopental reached patients.",
+   "sources": [
+    {
+     "key": "avertin",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+     "quote": "Als Injektionsnarkose war Avertin ohnehin schon durch das 1933 eingeführte Hexobarbital verdrängt worden"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1934 Thiopentone (Pentothal / \"Truth Serum\") first used for induction"
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "ref": "case-ebert",
+   "part": "changed",
+   "text": "Ibsen described the method in the Proceedings of the Royal Society of Medicine in 1954.",
+   "reads": "Ibsen described the method in the Proceedings of the Royal Society of Medicine in 1954.",
+   "sources": [
+    {
+     "key": "ibsen54",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1918820",
+     "quote": "Proceedings of the Royal Society of Medicine"
+    },
+    {
+     "key": "ibsen54",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1918820",
+     "quote": "The Anæsthetist's Viewpoint on the Treatment of Respiratory Complications in Poliomyelitis During the Epidemic in Copenhagen, 1952"
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "ref": "drug-dexmedetomidine",
+   "part": "one",
+   "text": "Dexmedetomidine is a sedative from which patients can easily be woken.",
+   "reads": "Dexmedetomidine is a sedative from which patients can easily be woken.",
+   "sources": [
+    {
+     "key": "weerink17",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/28105598/",
+     "quote": "with the unique aspect that patients remain easily rousable and cooperative"
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "ref": "drug-flumazenil",
+   "part": "body",
+   "text": "In September 1979 they sedated a rat with diazepam and injected a related compound, and the rat got up and walked off before the injection was finished.",
+   "reads": "In September 1979 they sedated a rat with diazepam and injected a related compound, and the rat got up and walked off before the injection was finished.",
+   "sources": [
+    {
+     "key": "hunkeler93",
+     "address": "https://chimia.ch/chimia/article/download/1993_141/1552/12207",
+     "quote": "In early September 1979 a rat was sedated"
+    },
+    {
+     "key": "hunkeler93",
+     "address": "https://chimia.ch/chimia/article/download/1993_141/1552/12207",
+     "quote": "Even before the injection was finished the rat got up and walked off"
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "ref": "event-1986-kaye-dies",
+   "part": "text",
+   "text": "[[person-kaye|Geoffrey Kaye]] dies at 83.",
+   "reads": "Geoffrey Kaye dies at 83.",
+   "sources": [
+    {
+     "key": "kayeFellow",
+     "address": "https://www.geoffreykayemuseum.org.au/fellows/home/geoffrey-kaye/",
+     "quote": "Date of Birth: 9 April 1903 Date of Death: 28 October 1986"
+    },
+    {
+     "key": "kayeFellow",
+     "address": "https://www.geoffreykayemuseum.org.au/fellows/home/geoffrey-kaye/",
+     "quote": "Geoffrey Kaye"
+    }
+   ]
+  },
+  {
+   "row": 17,
+   "ref": "place-ether-dome",
+   "part": "body",
+   "text": "The architect Charles Bulfinch put the room under a dome at the top of the hospital.",
+   "reads": "The architect Charles Bulfinch put the room under a dome at the top of the hospital.",
+   "sources": [
+    {
+     "key": "rusdome",
+     "address": "https://www.russellmuseum.org/?p=384",
+     "quote": "Under a dome at the top of the building, Charles Bulfinch placed"
+    }
+   ]
+  },
+  {
+   "row": 18,
+   "ref": "case-albright",
+   "part": "changed",
+   "text": "At a meeting that October Albright presented 49 cardiac arrests, with 21 deaths.",
+   "reads": "At a meeting that October Albright presented 49 cardiac arrests, with 21 deaths.",
+   "sources": [
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "Dr. Albright presented 49 cases of cardiac arrest after bupivacaine administration"
+    },
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "with 16 of the 21 associated deaths having occurred in obstetric patients who had received the drug epidurally"
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "ref": "idea-triad",
+   "part": "body",
+   "text": "Splitting the work also carries a risk: a patient can be paralyzed and [[idea-awareness|awake]].",
+   "reads": "Splitting the work also carries a risk: a patient can be paralyzed and awake.",
+   "sources": [
+    {
+     "key": "nap5a",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/25204236/",
+     "quote": "overwhelmingly cases of unintended awareness during neuromuscular blockade"
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "ref": "term-npo",
+   "part": "text",
+   "text": "Short for the Latin nil per os, nothing by mouth.",
+   "reads": "Short for the Latin nil per os, nothing by mouth.",
+   "sources": [
+    {
+     "key": "tCorovic26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876453",
+     "quote": "keeping patients NPO (“nil per os”) after midnight"
+    },
+    {
+     "key": "uvaNpo",
+     "address": "https://blog.radiology.virginia.edu/npo-definition/",
+     "quote": "NPO means “nothing by mouth,” from the Latin nil per os"
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "ref": "drug-chlorpromazine",
+   "part": "spec.family",
+   "text": "Phenothiazine",
+   "reads": "Phenothiazine",
+   "sources": [
+    {
+     "key": "labCpz",
+     "address": "https://www.drugs.com/pro/chlorpromazine.html",
+     "quote": "-phenothiazine monohydrochloride"
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "ref": "tech-rapid-sequence",
+   "part": "body",
+   "text": "Curtis Mendelson, an American doctor, described 66 such cases among 44,016 births between 1932 and 1945.",
+   "reads": "Curtis Mendelson, an American doctor, described 66 such cases among 44,016 births between 1932 and 1945.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "reported in the American Journal of Obstetrics & Gynaecology 66 cases occurring in a total of 44,016 deliveries which occurred between 1932 and 1945"
+    }
+   ]
+  },
+  {
+   "row": 23,
+   "ref": "drug-ether",
+   "part": "disagree",
+   "text": "Chang and colleagues date the discovery of ether anesthesia to 1846.",
+   "reads": "Chang and colleagues date the discovery of ether anesthesia to 1846.",
+   "sources": [
+    {
+     "key": "changEther",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608178",
+     "quote": "The discovery of ether for the use as an anesthetic was in 1846"
+    }
+   ]
+  },
+  {
+   "row": 24,
+   "ref": "person-jackson",
+   "part": "body",
+   "text": "Jackson was invited to the operation under ether at Massachusetts General Hospital on October 16, 1846, and refused to go.",
+   "reads": "Jackson was invited to the operation under ether at Massachusetts General Hospital on October 16, 1846, and refused to go.",
+   "sources": [
+    {
+     "key": "ambJackson",
+     "address": "https://en.wikisource.org/wiki/American_Medical_Biographies/Jackson,_Charles_Thomas",
+     "quote": "Massachusetts General Hospital, October 16, 1846. It is to be noted that Jackson refused to be present on this occasion, although invited by the surgeon"
+    }
+   ]
+  },
+  {
+   "row": 25,
+   "ref": "culture-coma",
+   "part": "body",
+   "text": "In the film the trail leads to the chief anesthesiologist and a trade in organs for transplant.",
+   "reads": "In the film the trail leads to the chief anesthesiologist and a trade in organs for transplant.",
+   "sources": [
+    {
+     "key": "tcmC",
+     "address": "https://www.tcm.com/articles/18758/coma",
+     "quote": "implicates the hospital's chief anesthesiologist (Richard Widmark) in a black market organ transplant operation"
+    }
+   ]
+  },
+  {
+   "row": 26,
+   "ref": "drug-methadone",
+   "part": "spec.family",
+   "text": "Opioid, a diphenylmethane",
+   "reads": "Opioid, a diphenylmethane",
+   "sources": [
+    {
+     "key": "indro",
+     "address": "https://indro-online.de/?p=2524",
+     "quote": "discovered a number of basically substituted diphenylmethanes acting both analgesically and spasmolytically."
+    }
+   ]
+  },
+  {
+   "row": 27,
+   "ref": "drug-remimazolam",
+   "part": "dose",
+   "text": "To keep it going, 2.5 mg over 15 seconds when needed.",
+   "reads": "To keep it going, 2.5 mg over 15 seconds when needed.",
+   "sources": [
+    {
+     "key": "labBya",
+     "address": "https://www.drugs.com/pro/Byfavo.html",
+     "quote": "Administer 2.5 mg intravenously over 15 seconds."
+    }
+   ]
+  },
+  {
+   "row": 28,
+   "ref": "doc-cooper-mishaps",
+   "part": "body",
+   "text": "Breathing tubes came apart, gas flows were changed by accident and syringes were mixed up.",
+   "reads": "Breathing tubes came apart, gas flows were changed by accident and syringes were mixed up.",
+   "sources": [
+    {
+     "key": "cooper78",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/727541/",
+     "quote": "breathing-circuit disconnections, inadvertent changes in gas flow, and drug-syringe errors being frequent problems"
+    }
+   ]
+  },
+  {
+   "row": 29,
+   "ref": "country-colombia",
+   "part": "body",
+   "text": "For a time doctors stopped giving anesthetics, and the work fell mostly to nuns, and sometimes to people from outside medicine, such as a hospital’s electrician.",
+   "reads": "For a time doctors stopped giving anesthetics, and the work fell mostly to nuns, and sometimes to people from outside medicine, such as a hospital’s electrician.",
+   "sources": [
+    {
+     "key": "wfsaColombia",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf",
+     "quote": "was no longer administered by physicians"
+    },
+    {
+     "key": "wfsaColombia",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf",
+     "quote": "empirically trained personnel, most often nuns and not infrequently"
+    },
+    {
+     "key": "wfsaColombia",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf",
+     "quote": "technicians from outside of medicine (for example, the hospital"
+    }
+   ]
+  },
+  {
+   "row": 30,
+   "ref": "kit-lma",
+   "part": "disagree",
+   "text": "Life in the Fast Lane places the first use at the William Harvey Hospital in Ashford.",
+   "reads": "Life in the Fast Lane places the first use at the William Harvey Hospital in Ashford.",
+   "sources": [
+    {
+     "key": "lBrain",
+     "address": "https://litfl.com/archie-brain/",
+     "quote": "Prototype LMA first used on patient in William Harvey Hospital in Ashford, UK."
+    }
+   ]
+  },
+  {
+   "row": 31,
+   "ref": "kit-brain-monitor",
+   "part": "body",
+   "text": "Guidance by brain waves did not reduce confusion in one, and light anesthesia did not reduce deaths in the other.",
+   "reads": "Guidance by brain waves did not reduce confusion in one, and light anesthesia did not reduce deaths in the other.",
+   "sources": [
+    {
+     "key": "engages",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30721296/",
+     "quote": "157 of 604 patients (26.0%) in the guided group and 140 of 609 patients (23.0%) in the usual care group"
+    },
+    {
+     "key": "balanced",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/31645286/",
+     "quote": "light general anaesthesia was not associated with lower 1-year mortality than deep general anaesthesia"
+    }
+   ]
+  },
+  {
+   "row": 32,
+   "ref": "person-gordh",
+   "part": "body",
+   "text": "He insisted on an open airway during operations and put up mock signs that said snoring was forbidden.",
+   "reads": "He insisted on an open airway during operations and put up mock signs that said snoring was forbidden.",
+   "sources": [
+    {
+     "key": "lakGordh98",
+     "address": "https://lakartidningen.se/digitala-arkivet/digitala-arkivet-1998/torsten-gordh-anestesiologins-maestro-om-narkos-een-aldrig-sinande-kalla-till-s/",
+     "quote": "Att garantera fri luftväg under operationen var något nytt"
+    },
+    {
+     "key": "lakGordh98",
+     "address": "https://lakartidningen.se/digitala-arkivet/digitala-arkivet-1998/torsten-gordh-anestesiologins-maestro-om-narkos-een-aldrig-sinande-kalla-till-s/",
+     "quote": "satte han upp fiktiva plakat: »Snarkning förbjuden»"
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "ref": "drug-rapacuronium",
+   "part": "spec.who",
+   "text": "Not on the 2025 list",
+   "reads": "Not on the 2025 list",
+   "sources": [
+    {
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS"
+    }
+   ]
+  },
+  {
+   "row": 34,
+   "ref": "doc-snow-chloroform",
+   "part": "one",
+   "text": "Snow’s last book gathered what he knew of chloroform, and examined 50 deaths under it case by case.",
+   "reads": "Snow’s last book gathered what he knew of chloroform, and examined 50 deaths under it case by case.",
+   "sources": [
+    {
+     "key": "snow58",
+     "address": "https://archive.org/stream/onchloroformothe1858snow/onchloroformothe1858snow_djvu.txt",
+     "quote": "The completion of the work was his last act and deed."
+    },
+    {
+     "key": "snow58",
+     "address": "https://archive.org/stream/onchloroformothe1858snow/onchloroformothe1858snow_djvu.txt",
+     "quote": "Out of the fifty cases of death from chloroform, related above"
+    }
+   ]
+  },
+  {
+   "row": 35,
+   "ref": "person-dogliotti",
+   "part": "body",
+   "text": "Later he worked on the heart in Turin.",
+   "reads": "Later he worked on the heart in Turin.",
+   "sources": [
+    {
+     "key": "litflDog",
+     "address": "https://litfl.com/achille-mario-dogliotti/",
+     "quote": "Founded the Blalock Cardiac Surgery Centre, Turin"
+    }
+   ]
+  },
+  {
+   "row": 36,
+   "ref": "country-pakistan",
+   "part": "body",
+   "text": "[[person-nabi|Rustam Ali Nabi]], who had given anesthetics as an army doctor in Burma, Malaya and Java, began to work in Lahore after independence.",
+   "reads": "Rustam Ali Nabi, who had given anesthetics as an army doctor in Burma, Malaya and Java, began to work in Lahore after independence.",
+   "sources": [
+    {
+     "key": "manzarNabi",
+     "address": "https://apicareonline.com/index.php/APIC/article/download/1917/2793",
+     "quote": "in Burma, Malaya and Java as an anesthetist, till December 1947"
+    },
+    {
+     "key": "manzarNabi",
+     "address": "https://apicareonline.com/index.php/APIC/article/download/1917/2793",
+     "quote": "proceed straight to King Edward Medical College (KEMC) Lahore"
+    }
+   ]
+  },
+  {
+   "row": 37,
+   "ref": "drug-sux",
+   "part": "works",
+   "text": "An enzyme in the blood breaks it down.",
+   "reads": "An enzyme in the blood breaks it down.",
+   "sources": [
+    {
+     "key": "labSux",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4621",
+     "quote": "Succinylcholine is rapidly hydrolyzed by plasma cholinesterase to succinylmonocholine"
+    }
+   ]
+  },
+  {
+   "row": 38,
+   "ref": "event-1819-morton-born",
+   "part": "text",
+   "text": "[[person-morton|William Morton]] is born in Charlton, Massachusetts.",
+   "reads": "William Morton is born in Charlton, Massachusetts.",
+   "sources": [
+    {
+     "key": "siMorton",
+     "address": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0118.pdf",
+     "quote": "William Thomas Green Morton was born on August 9, 1819 in Charlton"
+    }
+   ]
+  },
+  {
+   "row": 39,
+   "ref": "drug-pancuronium",
+   "part": "spec.approvals",
+   "text": "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003",
+   "reads": "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003",
+   "sources": [
+    {
+     "key": "pavulonIE",
+     "address": "https://www.hpra.ie/find-a-medicine/for-human-use/withdrawn-medicines/details/-8658",
+     "quote": "PAVULON Licence status Withdrawn: 30/04/2003 Active substances PANCURONIUM BROMIDE"
+    },
+    {
+     "key": "pavulonIE",
+     "address": "https://www.hpra.ie/find-a-medicine/for-human-use/withdrawn-medicines/details/-8658",
+     "quote": "Licence issued 01/04/1999"
+    }
+   ]
+  },
+  {
+   "row": 40,
+   "ref": "doc-cooper-mishaps",
+   "part": "one",
+   "text": "Preventable Anesthesia Mishaps, a paper of December 1978, found human error behind most of the incidents it studied.",
+   "reads": "Preventable Anesthesia Mishaps, a paper of December 1978, found human error behind most of the incidents it studied.",
+   "sources": [
+    {
+     "key": "cooper78",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/727541/",
+     "quote": "Anesthesiology. 1978 Dec"
+    },
+    {
+     "key": "cooper78",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/727541/",
+     "quote": "Most of the preventable incidents involved human error (82 per cent)"
+    }
+   ]
+  }
+ ]
+}

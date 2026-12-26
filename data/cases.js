@@ -44,7 +44,7 @@ const CASES = [
 {
   id: "ebert", name: "Vivi Ebert", year: 1952, where: "Copenhagen, Denmark", cause: "breathing",
   people: [{ name: "Vivi Ebert", status: "historic" }, { name: "Bjørn Ibsen", status: "recent" }],
-  notPeople: "Blegdam Hospital, Smithsonian Magazine, John West",
+  notPeople: "Blegdam Hospital, Smithsonian Magazine, John West, Royal Society",
   one: "Vivi Ebert, 12, was kept alive in 1952 by people who squeezed air into her lungs by hand.",
   happened: "Polio had paralyzed all four of her limbs, and she could not breathe or swallow as she should. [[person-ibsen|Bjørn Ibsen]], an anesthesiologist, had a [[kit-cuff|cuffed tube]] put into her windpipe through a cut in the neck. Air was then squeezed into her lungs from a bag. She fought it until Ibsen gave her [[drug-thiopental|thiopental]]. Her chart says that she needed continuous mechanical ventilation until January 1953.",
   why: "The Blegdam Hospital had one iron lung and six machines worn over the chest. Six to 12 patients a day came in who could not breathe well enough. About 80% of the patients with her form of polio died, even in an iron lung. At first the only routine measurement was the carbon dioxide in the blood. Doctors took the high values for a puzzling excess of alkali. Ibsen held that the patients were failing to breathe carbon dioxide out.",
@@ -77,7 +77,7 @@ const CASES = [
 {
   id: "albright", name: "The bupivacaine editorial", year: 1979, where: "Stanford, United States", cause: "toxicity",
   people: [{ name: "George Albright", status: "recent" }, { name: "Sol Shnider", status: "historic" }],
-  notPeople: "San Francisco",
+  notPeople: "San Francisco, United States",
   one: "A 1979 editorial warned that bupivacaine could stop the heart.",
   happened: "[[drug-bupivacaine|Bupivacaine]] went on sale in 1965 and soon became a favorite for regional anesthesia. In the 1970s reports appeared of patients whose circulation collapsed after they were given it. In 1979 George Albright, an assistant professor at Stanford, sent the journal Anesthesiology a paper on five such cases. Reviewers called them anecdotes and advised against publication. The editor ran the paper as an editorial. Albright called it “Cardiac arrest following regional anesthesia with etidocaine or bupivacaine”.",
   why: "Albright thought that it took less bupivacaine or etidocaine, a related drug, to harm the heart than it took of similar drugs. Many anesthesiologists blamed lack of oxygen or poor resuscitation. In January 1984 Sol Shnider’s group in San Francisco reported dangerous heart rhythms in sheep after bupivacaine and none after [[drug-lidocaine|lidocaine]].",
@@ -301,7 +301,7 @@ const CASES = [
 },
 {
   id: "bristol", name: "The Bristol heart inquiry", year: 1995, where: "Bristol, England", cause: "coordination",
-  people: [{ name: "Stephen Bolsin", status: "living" }, { name: "Al Aynsley-Green", status: "living" }],
+  people: [{ name: "Stephen Bolsin", status: "living" }, { name: "John Roylance", status: "living" }, { name: "Al Aynsley-Green", status: "living" }],
   notPeople: "Bristol Royal Infirmary, House of Commons, National Patient Safety Agency",
   one: "More babies died after heart surgery in Bristol than at similar hospitals, and an anesthesiologist gathered the figures.",
   happened: "People raised concerns about children’s heart surgery in the city as early as 1986 or 1987. Stephen Bolsin, an anesthesiologist at the Bristol Royal Infirmary, first wrote to John Roylance, who ran the health district, in 1990. In July 1992 he and a colleague began to tabulate the results of 233 children. He showed his figures to more and more colleagues, and was told to check them and to talk to those whose work worried him. The surgery was formally stopped only in 1995, and some operations were done even after that.",
