@@ -247,3 +247,7 @@ Seed 756164 had four misses, all fixed: a route with no source for surgery, a si
 Seed 120658 had two misses, both the same slip: an event that says what a drug is, citing an approval page that does not. All approval events were read again. Six got a second quote. The claims the reader called close to the line were tightened too. One more sample is needed.
 
 16 myths added, all on the backlog. Two rest on hospital and teaching pages because no study was found: telling secrets, and why patients count backward.
+
+### Review twelve, M1 passed
+
+Seed 377600 had one miss in 40, a condition left out of Hickman’s letter. Fixed. M1 is within its limit and is tagged `m1`.
