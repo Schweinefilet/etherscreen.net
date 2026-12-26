@@ -7,7 +7,7 @@ const PLACES = [
   open: "When the hospital is not using the room",
   checked: "2026-12-25",
   one: "The Ether Dome is the old operating room in Boston where ether was shown in public in 1846.",
-  body: "The architect Charles Bulfinch put the room under a dome at the top of the hospital. Surgeons worked there from 1821 until 1867. [[person-morton|William Morton]] gave [[drug-ether|ether]] to a patient at the hospital on October 16, 1846. Later the room was at different times a dormitory for nurses, a dining hall and a storage area. It became a National Historic Landmark in 1965.\n\nThe hospital still uses it for meetings and lectures. The steel tiers of seats date from about 1930. A mural of the ether operation was painted there in 2000 and 2001 by Warren and Lucia Prosperi. In 1823 the city gave the hospital an Egyptian mummy, which the trustees took as an ornament for the operating room.",
+  body: "The architect Charles Bulfinch put the room under a dome at the top of the hospital. Surgeons worked there from 1821 until 1867. [[person-morton|William Morton]] gave [[drug-ether|ether]] to a patient at the hospital on October 16, 1846. Later the room was at different times a dormitory for nurses, a dining hall and a storage area. It became a National Historic Landmark in 1965.\n\nThe hospital still uses it for meetings and lectures. The steel tiers of seats date from about 1930. A mural of the ether operation was painted there in 2000 and 2001 by Warren and Lucia Prosperi. In 1823 Boston was given an Egyptian mummy, and the city passed it on to the hospital, whose trustees took it as an ornament for the operating room.",
   sources: ["npsEtherT", "rusdome", "changEther", "mghlib"]
 },
 {
@@ -67,7 +67,7 @@ const PLACES = [
   open: "Outdoors on a public street",
   checked: "2026-12-25",
   one: "A copy of a water pump in Soho marks the cholera outbreak that John Snow mapped in 1854.",
-  body: "[[person-snow|Snow]] earned his living by giving anesthetics, among them [[drug-chloroform|chloroform]] for Queen Victoria. He found that nearly all the deaths in Soho were close to one pump. He persuaded the local authorities to take its handle off.\n\nThe first pump is gone. A copy without a handle was unveiled on July 20, 1992, some distance from the old spot. In 2018 it was moved to the place where the real pump had stood. It is next to a pub named after Snow.",
+  body: "[[person-snow|Snow]] also gave anesthetics in many London hospitals, and gave [[drug-chloroform|chloroform]] to Queen Victoria. He found that nearly all the deaths in Soho were close to one pump. He persuaded the local authorities to take its handle off.\n\nThe first pump is gone. A copy without a handle was unveiled on July 20, 1992, some distance from the old spot. In 2018 it was moved to the place where the real pump had stood. It is next to a pub named after Snow.",
   sources: ["snowucla", "hektSnow", "asa", "snowhim"]
 },
 {
@@ -89,7 +89,7 @@ const PLACES = [
   checked: "2026-12-25",
   one: "Shunrinken was the home, clinic and school of the surgeon Hanaoka Seishu.",
   body: "[[person-hanaoka|Hanaoka]] removed a breast tumor under general anesthesia in 1804. His patients drank [[drug-tsusensan|a mixture of herbs]]. He named the house for the scent of the woods. When he built it is not known, but the years between 1804 and 1816 are usually given.\n\nThe main hall was moved to the town of Kokawa in the early 20th century. In 1997 it came back to Hirayama. The main hall and the warehouse are the ones Hanaoka used, and the other buildings are reconstructions. Visitors find figures, audio guides and films about his operations and his lessons. A museum in the same park shows records of his work.",
-  sources: ["visitw", "kotler", "jsaHistory", "rscWilkinson"]
+  sources: ["kotler", "jsaHistory", "rscWilkinson"]
 },
 {
   id: "blegdam-hospital", name: "Blegdam Hospital", where: "Blegdamsvej, Copenhagen, Denmark",
@@ -98,7 +98,7 @@ const PLACES = [
   open: "Demolished, university building on the site",
   checked: "2026-12-25",
   one: "At Blegdam Hospital in Copenhagen, students kept polio patients breathing by hand in 1952.",
-  body: "The city built it in 1879 for infectious diseases, with the wards in separate pavilions. It became known around the world for the way it treated patients in the polio epidemic of 1952. The chief physician, Dr. Lassen, called in the anesthetist [[person-ibsen|Bjørn Ibsen]]. [[case-ebert|Vivi Ebert]], aged 12, was the first patient he treated with a tube in the windpipe and a bag squeezed by hand. About 1,500 students took turns squeezing the bags.\n\nThe hospital was torn down in the 1970s. The demolition made room for the Panum Institute.",
+  body: "The city built it in 1879 for infectious diseases, with the wards in separate pavilions. It became known around the world for the way it treated patients in the polio epidemic of 1952. The chief physician, Dr. Lassen, called in the anesthetist [[person-ibsen|Bjørn Ibsen]]. [[case-ebert|Vivi Ebert]], aged 12, was the polio patient on whom he showed the method, with a tube in the windpipe and a bag squeezed by hand. About 1,500 students took turns squeezing the bags.\n\nThe hospital was torn down in the 1970s. The demolition made room for the Panum Institute.",
   sources: ["ibsen24", "lexB", "ibs"]
 },
 {
@@ -118,7 +118,7 @@ const PLACES = [
   open: "Museum, contact it first",
   checked: "2026-12-25",
   one: "Geoffrey Kaye founded this museum of anesthesia in Melbourne in 1935.",
-  body: "[[person-kaye|Kaye]] used the collection to teach students at the University of Melbourne from 1946. In 1951 he set aside space for it in a part of his home, with a library. A 2023 assessment names the Australian and New Zealand College of Anaesthetists as the owner of the museum and its collection. It is kept in Ulimaroa, a historic house at the head office of the college.\n\nThe museum counts more than 9,000 objects, instruments, photographs and records. In 2023 about 2% of the collection was on display, on the ground floor. It was long called the Geoffrey Kaye Museum of Anaesthetic History. London has [[place-museum-of-anaesthesia|a museum of the same kind]].",
+  body: "[[person-kaye|Kaye]] used the collection to teach students at the University of Melbourne from 1946. In 1951 he set aside space for it in a part of his home, with a library. A 2023 assessment names the Australian and New Zealand College of Anaesthetists as the owner of the museum and its collection. It is kept in Ulimaroa, a historic house at the head office of the college.\n\nThe museum counts more than 9,000 objects, instruments, photographs and records. In 2023 about 2% of the collection was on display, on the ground floor. The 2023 assessment calls it the Geoffrey Kaye Museum of Anaesthetic History. London has [[place-museum-of-anaesthesia|a museum of the same kind]].",
   sources: ["gk2", "gk1", "aaHer"]
 },
 {
@@ -130,7 +130,7 @@ const PLACES = [
   one: "James Young Simpson lived at 52 Queen Street and tried chloroform there in 1847.",
   body: "[[person-simpson|Simpson]] had the house from 1845 until his death in 1870. He tested drugs on himself with two assistants, George Keith and James Matthews Duncan. When they breathed in [[drug-chloroform|chloroform]], they soon fell to the floor. The house was listed in category A in 1966. It was much rebuilt inside, but the old stair is still there.\n\nA plaque on the house recalls the discovery. The Church of Scotland’s social care service uses the building to help people with drug problems.",
   disagree: "The official listing dates the house to about 1790. The Gazetteer for Scotland says about 1786.",
-  sources: ["hesQ", "rcpe", "wawersik", "simpov", "simpcan"]
+  sources: ["hesQ", "rcpe", "wawersik", "simpcan", "simpov"]
 },
 {
   id: "old-operating-theatre", name: "The Old Operating Theatre", where: "St Thomas Street, Southwark, London, England",
@@ -169,7 +169,7 @@ const PLACES = [
   open: "Seen from the street, the hospital has moved",
   checked: "2026-12-25",
   one: "Two men were paralyzed by spinal anesthetics at the hospital in Chesterfield on October 13, 1947.",
-  body: "The two were [[case-woolley-roe|Albert Woolley and Cecil Roe]]. Their drug was [[drug-cinchocaine|cinchocaine]], from glass ampoules that had been kept in phenol. The Court of Appeal accepted in 1954 that phenol had leaked in through cracks nobody could see.\n\nThe front block of the Royal Hospital opened in 1859 on Holywell Street. In April 1984 the hospital moved to a new site at Calow. Holywell House, once part of the hospital, is a listed building of the early 19th century. It became a medical center.",
+  body: "The two were [[case-woolley-roe|Albert Woolley and Cecil Roe]]. Their drug was [[drug-cinchocaine|cinchocaine]], sold as Nupercaine, from glass ampoules that had been kept in phenol. The Court of Appeal accepted in 1954 that phenol had leaked in through cracks nobody could see.\n\nThe front block of the Royal Hospital opened in 1859 on Holywell Street. In April 1984 the hospital moved to a new site at Calow. Holywell House, once part of the hospital, is a listed building of the early 19th century. It became a medical center.",
   sources: ["roeCourt", "asa", "che2", "che4"]
 },
 {
@@ -189,7 +189,7 @@ const PLACES = [
   open: "Museum inside the hospital, guided tours",
   checked: "2026-12-25",
   one: "The operating rooms of the first human heart transplant are now a museum in Cape Town.",
-  body: "The surgeon Christiaan Barnard led the operation on December 3, 1967. The Heart of Cape Town Museum keeps two of the old operating rooms and has laid them out to show that operation. It gives guided tours.\n\nThe new hospital building also holds a museum of anesthesia, named after Nagin Parbhoo. It has a copy of the inhaler of [[person-morton|William Morton]] and an [[drug-ether|ether]] inhaler of 1877 by [[person-clover|Joseph Clover]]. Dentists in Cape Town were using ether in April 1847.",
+  body: "The surgeon Christiaan Barnard led the operation on December 3, 1967. The Heart of Cape Town Museum keeps two of the old operating rooms and has laid them out to show that operation. It gives guided tours.\n\nThe new hospital building also holds a museum of anesthesia, named after Nagin Parbhoo. It has a copy of the inhaler of [[person-morton|William Morton]] and an [[drug-ether|ether]] inhaler of 1877 by [[person-clover|Joseph Clover]]. In April 1847 ether was being used in Cape Town for pulling teeth.",
   sources: ["hct3", "ct6", "ct1"]
 },
 {
@@ -220,7 +220,7 @@ const PLACES = [
   open: "Working hospital, the old building is private apartments",
   checked: "2026-12-25",
   one: "Ivan Magill worked out ways to give anesthetics for chest surgery at the Brompton Hospital in London.",
-  body: "The hospital was founded in 1841 for consumption and other diseases of the chest. [[person-magill|Magill]] made it one of his two main places of work, with the Westminster Hospital. In 1928 he gave the anesthetic when the surgeon Tudor Edwards removed a lobe of a lung. For chest operations he came to prefer [[drug-cyclopropane|cyclopropane]].\n\nThe old building north of Fulham Road was sold at the end of the 1990s and became apartments. Its name is now The Bromptons, and its gardens are private. The south block stayed in use for outpatients.",
+  body: "The hospital was founded in 1841 for consumption and other diseases of the chest. [[person-magill|Magill]] made it one of his two main places of work, with the Westminster Hospital. In 1928 he gave the anesthetic when the surgeon Tudor Edwards removed a lobe of a lung. In 1936 he called [[drug-cyclopropane|cyclopropane]] a “godsend in surgery of the chest”.\n\nThe old building north of Fulham Road was sold at the end of the 1990s and became apartments. Its name is now The Bromptons, and its gardens are private. The south block stayed in use for outpatients.",
   sources: ["mclachlan", "brgard", "bro2", "brlost"]
 },
 {

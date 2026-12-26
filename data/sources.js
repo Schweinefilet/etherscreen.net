@@ -1024,7 +1024,6 @@ const SOURCES = {
   snowpmc: ["Snowise, Memorials to John Snow, Journal of Medical Biography, 2021", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9925902", "B"],
   snowg3: ["Waymarking, John Snow’s grave with its inscriptions", "https://waymarking.com/waymarks/wmN2K8_John_Snow_Brompton_Cemetery_London_UK", "D"],
   snowg2: ["Find a Grave, John Snow", "https://www.findagrave.com/memorial/12443", "D"],
-  visitw: ["Visit Wakayama, Seishu-no-Sato", "https://visitwakayama.jp/en/attractions/detail_507.html", "B"],
   lexB: ["Lex, the Danish national encyclopedia, Blegdamshospitalet (Danish)", "https://lex.dk/Blegdamshospitalet", "B"],
   aaHer: ["Association of Anaesthetists, Museum of Anaesthesia", "https://anaesthetists.org/Home/Heritage-centre", "B"],
   gk1: ["Geoffrey Kaye Museum, significance assessment, 2023", "https://www.anzca.edu.au/resources/museum/significance-assessment-april-2023.pdf", "B"],
@@ -1173,5 +1172,10 @@ const SOURCES = {
   nepal1993: ["Tweed and colleagues, Anaesthesia services and the education of anaesthetists in Nepal, Canadian Journal of Anaesthesia, 1993", "https://pubmed.ncbi.nlm.nih.gov/8222042/", "A"],
   zambia2017: ["Janowicz and colleagues, Development of Education and Research in Anesthesia at the University Teaching Hospital in Lusaka, Anesthesia and Analgesia, 2017", "https://pubmed.ncbi.nlm.nih.gov/28537981/", "A"],
   zambia2013: ["Kinnear and colleagues, A new partnership for anesthesia training in Zambia, Canadian Journal of Anesthesia, 2013", "https://pubmed.ncbi.nlm.nih.gov/23412920/", "A"],
-  taskZambia: ["Anaesthetic task sharing in Zambia and Somaliland, interview study, BMJ Open, 2024", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11086413", "A"]
+  taskZambia: ["Anaesthetic task sharing in Zambia and Somaliland, interview study, BMJ Open, 2024", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11086413", "A"],
+  brownMulti: ["Brown, Pavone and Naranjo, Multimodal General Anesthesia, Anesthesia and Analgesia, 2018", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6203428", "B"],
+  pdphRev: ["Konduru and others, Post-dural Puncture Headache, Cureus, 2026", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13148558", "B"],
+  supraInfra: ["Kaye and others, Supraclavicular vs. Infraclavicular Brachial Plexus Nerve Blocks, Anesthesiology and Pain Medicine, 2021", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782193", "B"],
+  nerveInj: ["Bais, Guirguis and Guirguis, Nerve Injury Following Regional Nerve Block, Current Pain and Headache Reports, 2024", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11416424", "B"],
+  hypnoRev: ["Peter, Hypnosis in psychotherapy, psychosomatics and medicine, Frontiers in Psychology, 2024", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040694", "B"]
 };

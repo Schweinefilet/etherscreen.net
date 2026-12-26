@@ -5132,11 +5132,6 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "visitw": {
-  "url": "https://visitwakayama.jp/en/attractions/detail_507.html",
-  "checked": "2026-12-25",
-  "ok": true
- },
  "lexB": {
   "url": "https://lex.dk/Blegdamshospitalet",
   "checked": "2026-12-25",
@@ -5925,16 +5920,35 @@
   "status": 203,
   "ok": true
  },
- "zambia2010": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/20039762/",
-  "checked": "2026-12-26",
-  "status": 203,
-  "ok": true
- },
  "taskZambia": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11086413",
   "checked": "2026-12-26",
   "status": 200,
+  "ok": true
+ },
+ "brownMulti": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6203428",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "pdphRev": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13148558",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "supraInfra": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782193",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "nerveInj": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11416424",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "hypnoRev": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040694",
+  "checked": "2026-12-26",
   "ok": true
  }
 }

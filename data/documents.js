@@ -11,14 +11,14 @@ const DOCUMENTS = [
   id: "long-first-use", name: "An Account of the First Use of Sulphuric Ether by Inhalation as an Anæsthetic in Surgical Operations", year: 1849, who: "C. W. Long",
   link: "https://archive.org/details/southmed1849medi",
   one: "In December 1849 C. W. Long wrote that he had used ether for surgery since March 1842.",
-  body: "[[person-long|Long]] had noticed that friends who fell while under [[drug-ether|ether]] at parties felt no pain. He then removed a small growth from the neck of James Venable, who breathed ether from a towel. Sworn statements from Venable and from witnesses back up the account.\n\nHis third patient was a Black boy whom he calls the property of a Mrs. Hemphill. He also amputated two fingers of a Black boy, one with ether and one without. The boy suffered in one operation and not in the other. Long wrote that he had waited because he wanted more cases, to be sure that the relief was not imagined. By then [[person-morton|Morton]], Jackson and Wells were already disputing the discovery.",
-  sources: ["long1849"]
+  body: "[[person-long|Long]] had noticed that friends who fell while under [[drug-ether|ether]] at parties felt no pain. He then removed a small growth from the neck of James Venable, who breathed ether from a towel. Sworn statements from Venable and from witnesses back up the account.\n\nHis third patient was a Black boy whom he calls the property of a Mrs. Hemphill. He also amputated two fingers of a Black boy, one with ether and one without. The boy suffered in one operation and not in the other. Long wrote that he had waited because he wanted more cases, to be sure that the relief was not imagined. While he waited, [[person-morton|Morton]], Jackson and Wells began to dispute the discovery.",
+  sources: ["long1849", "long2"]
 },
 {
   id: "patent-4848", name: "United States Patent 4,848, Improvement in Surgical Operations", year: 1846, who: "Charles T. Jackson and William T. G. Morton",
   link: "https://patents.google.com/patent/US4848A/en",
   one: "United States patent 4,848 claimed surgery under ether vapor as an invention.",
-  body: "[[person-jackson|Charles Jackson]] and [[person-morton|William Morton]] signed the text on October 27, 1846. It was issued on November 12. Jackson signed his rights over to Morton.\n\nThe text says openly that the vapor is that of sulphuric [[drug-ether|ether]]. The two men admitted that patients had been given narcotics before surgery, but by way of the stomach. Their own method, they wrote, worked “through the lungs”. The Australian Society of Anaesthetists says the patent failed because too many people knew what the substance was.",
+  body: "[[person-jackson|Charles Jackson]] and [[person-morton|William Morton]] signed the text on October 27, 1846. It was issued on November 12. Jackson signed his rights over to Morton.\n\nThe text names the vapor of sulphuric [[drug-ether|ether]] as the one they preferred, and says that other ethers may be used. The two men admitted that patients undergoing surgery had been given narcotics, but always, they believed, by way of the stomach. Their own method, they wrote, worked “through the lungs”. The Australian Society of Anaesthetists says the patent failed because too many people knew what the substance was.",
   sources: ["siMorton", "patent4848", "asa"]
 },
 {
@@ -32,8 +32,8 @@ const DOCUMENTS = [
   id: "holmes-letter", name: "Oliver Wendell Holmes’s Letter on the Word Anaesthesia", year: 1846, who: "Oliver Wendell Holmes",
   link: "https://archive.org/details/61840210R.nlm.nih.gov",
   one: "Oliver Wendell Holmes’s letter of November 21, 1846, proposed the word anaesthesia to William Morton.",
-  body: "“Every body wants to have a hand in a great discovery”, it begins. Holmes offered [[person-morton|Morton]] “a hint or two as to names” for the state and for the substance that caused it. He gave the adjective “anaesthetic” too. He advised Morton to ask a scholar before he chose words that would be repeated by “every civilized race of mankind”.\n\nMorton named his product Letheon, but [[culture-word-anesthesia|anesthesia]] became the word for the state. The original letter was probably lost. Two printed versions survive, from 1847 and 12 years later, and what is known does not show which is correct.",
-  sources: ["warrenLetheon", "hol2", "hol1"]
+  body: "“Every body wants to have a hand in a great discovery”, it begins. Holmes offered [[person-morton|Morton]] “a hint or two as to names” for the state and for the substance that caused it. He gave the adjective “anaesthetic” too. He advised Morton to ask a scholar before he chose words that would be repeated by “every civilized race of mankind”.\n\nMorton named his product Letheon. The [[culture-word-anesthesia|word anesthesia]] was older and stood in an English medical dictionary of 1684. The original letter was probably lost. Two printed versions survive, from 1847 and 12 years later, and what is known does not show which is correct.",
+  sources: ["warrenLetheon", "hol1", "wordpm"]
 },
 {
   id: "simpson-chloroform", name: "Account of a New Anæsthetic Agent, as a Substitute for Sulphuric Ether in Surgery and Midwifery", year: 1847, who: "James Young Simpson",
@@ -60,13 +60,13 @@ const DOCUMENTS = [
   id: "davy-researches", name: "Researches, Chemical and Philosophical, Chiefly Concerning Nitrous Oxide", year: 1800, who: "Humphry Davy",
   link: "https://gutenberg.org/cache/epub/66955/pg66955-images.html",
   one: "Humphry Davy’s book on nitrous oxide suggested, in one sentence, that the gas might be used in surgery.",
-  body: "[[person-davy|Davy]] ran a Bristol institution that studied gases as medicine. The book opens with the chemistry of nitric acid and the making of [[drug-nitrous|nitrous oxide]]. One part prints reports by people who breathed the gas, among them the poets Robert Southey and Samuel Taylor Coleridge. Davy himself once cried out, “Nothing exists but thoughts!”\n\nThe gas eased his toothache, and near the end he wrote that it “appears capable of destroying physical pain”. In 1844 [[person-wells|Horace Wells]] had a tooth pulled under it.",
+  body: "[[person-davy|Davy]] ran a Bristol institution that studied gases as medicine. The book opens with the chemistry of nitric acid and the making of [[drug-nitrous|nitrous oxide]]. One part prints reports by people who breathed the gas, among them the poets Robert Southey and Samuel Taylor Coleridge. Davy himself once cried out, “Nothing exists but thoughts!”\n\nThe gas eased the pain of his inflamed gum, and near the end he wrote that it “appears capable of destroying physical pain”. In 1844 [[person-wells|Horace Wells]] had a tooth pulled under it.",
   sources: ["davyRes", "aaDavy", "asa"]
 },
 {
   id: "hickman-letter", name: "A Letter on Suspended Animation", year: 1824, who: "Henry Hill Hickman",
   link: "https://gutenberg.org/cache/epub/58071/pg58071-images.html",
-  one: "Hickman’s pamphlet proposed that patients could be made unconscious with gas before an operation.",
+  one: "Hickman’s pamphlet proposed that patients could safely be kept unconscious during an operation.",
   body: "[[person-hickman|Henry Hill Hickman]], a doctor in Shifnal, wrote it as a letter to T. A. Knight of Downton Castle and dated it August 14, 1824. It describes tests on dogs and mice that had stopped responding in closed vessels or in carbonic acid gas, now called carbon dioxide. Mice that lost a foot under carbonic acid gas had healed by the third day, he reported, with no sign that they had felt pain.\n\nHickman would not advise a patient to risk it, but said that he would try it himself. The animals were in fact unconscious because they were short of oxygen. He sent the pamphlet to [[person-davy|Humphry Davy]], and it drew no attention in Britain.",
   sources: ["hickmanLetter", "aaHickman"]
 },
@@ -94,7 +94,7 @@ const DOCUMENTS = [
 {
   id: "beecher-todd", name: "A Study of the Deaths Associated with Anesthesia and Surgery", year: 1954, who: "H. K. Beecher and D. P. Todd",
   link: "https://pubmed.ncbi.nlm.nih.gov/13159140/",
-  one: "Beecher and Todd’s study counted deaths among 599,548 anesthetics in ten American hospitals.",
+  one: "Beecher and Todd’s study counted deaths among 599,548 anesthetics in ten university hospitals.",
   body: "[[person-beecher|Beecher]] and Todd reviewed 7,977 deaths from 1948 to 1952 and assigned each a main cause. They found one death from anesthesia for every 1,560 patients. In 1952, they said, anesthesia killed 2.4 times as many people as polio. They called for it to be seen as a major public health problem.\n\nThe death rate among patients given [[drug-curare|tubocurarine]] was six times that among patients given no muscle relaxant. In 1955 J. Abajian and 15 other authors published a critique in the same journal.",
   sources: ["bt", "miller", "abajian55"]
 },
@@ -102,7 +102,7 @@ const DOCUMENTS = [
   id: "apgar-proposal", name: "A Proposal for a New Method of Evaluation of the Newborn Infant", year: 1953, who: "Virginia Apgar",
   link: "https://pubmed.ncbi.nlm.nih.gov/13083014/",
   one: "Virginia Apgar’s paper introduced the score that rates a baby’s condition just after birth.",
-  body: "[[person-apgar|Apgar]], an anesthesiologist, presented the score at a meeting in 1952, and an anesthesia journal printed it in the summer of 1953. It gives points for heart rate, breathing, muscle tone, reflexes and color. She meant it as a guide to which babies needed resuscitation. Scores at one and five minutes later became standard.\n\nAmerican guidelines now say that the [[idea-apgar|Apgar score]] should not be used to decide whether a baby needs help to breathe. American pediatricians and obstetricians said in 2015 that it does not predict death or brain outcome in the individual child.",
+  body: "[[person-apgar|Apgar]], an anesthesiologist, presented the score at a meeting in 1952, and an anesthesia journal printed it in the summer of 1953. It gives points for heart rate, breathing, muscle tone, reflexes and color. She meant it as a guide to which babies needed resuscitation. Scores at one and five minutes later became standard.\n\nAmerican guidelines now say that the [[idea-apgar|Apgar score]] should not be used to decide whether a baby needs help. American pediatricians and obstetricians said in 2015 that it does not predict death or brain outcome in the individual child.",
   sources: ["apgar53", "apg", "apc", "apgStat", "aap15"]
 },
 {
@@ -130,8 +130,8 @@ const DOCUMENTS = [
   id: "eger-mac", name: "Minimum Alveolar Anesthetic Concentration: A Standard of Anesthetic Potency", year: 1965, who: "Edmond Eger, Lawrence Saidman and B. Brandstater",
   link: "https://pubmed.ncbi.nlm.nih.gov/5844267/",
   one: "Edmond Eger and two colleagues proposed in this 1965 paper one measure for the strength of inhaled anesthetics.",
-  body: "The measure is the amount of gas in the lungs at which half of people do not move when cut. In 1963 Merkel and [[person-eger|Eger]] had published a way to compare the strength of halothane and halopropane. Doctors had judged depth until then by signs that changed from one gas to the next.\n\n[[idea-mac|MAC]] has been the standard measure since. It measures movement, and isoflurane was later found to stop movement by acting on the spinal cord and not the brain.",
-  sources: ["mac65", "macStat", "merkel63", "kissin23", "ucsfEger"]
+  body: "The measure is the concentration of the gas in the lungs at which half of people do not move when cut. In 1963 Merkel and [[person-eger|Eger]] had published a way to compare the strength of halothane and halopropane. Doctors had judged depth until then by signs that changed from one gas to the next.\n\n[[idea-mac|MAC]] has been the standard measure since. It measures movement, and isoflurane was later found to stop movement by acting on the spinal cord and not the brain.",
+  sources: ["mac65", "macStat", "ucsfEger", "merkel63", "kissin23"]
 },
 {
   id: "anand-fentanyl", name: "Randomised Trial of Fentanyl Anaesthesia in Preterm Babies Undergoing Surgery", year: 1987, who: "Kanwaljeet Anand and colleagues",
@@ -151,8 +151,8 @@ const DOCUMENTS = [
   id: "harvard-monitoring", name: "Standards for Patient Monitoring during Anesthesia at Harvard Medical School", year: 1986, who: "John Eichhorn, J. B. Cooper and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/3735628/",
   one: "Harvard’s monitoring standards, published in August 1986, set out the least that must be watched during every anesthetic at its hospitals.",
-  body: "The cost of malpractice cases started the work. A committee looked at past claims and concluded that closer watching would prevent many accidents. An anesthetist had to stay with the patient, and blood pressure and heart rate had to be measured at least every five minutes. Breathing and circulation had to be followed without a break.\n\nThe authors, among them [[person-cooper|Jeffrey Cooper]], had expected resistance and met none. The American Society of Anesthesiologists then adopted standards for the whole country. The national version of 1986 only encouraged the use of [[kit-oximeter|pulse oximeters]], and they became standard in 1989.",
-  sources: ["harvard86", "pandya21", "apsfHarvard", "apsfStd"]
+  body: "The cost of malpractice cases started the work. A committee looked at past claims, and its study suggested that closer watching would help prevent such accidents. An anesthetist had to stay with the patient, and blood pressure and heart rate had to be measured at least every five minutes. Breathing and circulation had to be followed without a break.\n\nThe authors, among them [[person-cooper|Jeffrey Cooper]], had expected resistance and met none. The American Society of Anesthesiologists then adopted standards for the whole country. The national version of 1986 only encouraged the use of [[kit-oximeter|pulse oximeters]], and they became standard in 1989.",
+  sources: ["harvard86", "pandya21", "apsfHarvard", "cooperStory", "apsfStd"]
 },
 {
   id: "weinberg-lipid", name: "Pretreatment or Resuscitation with a Lipid Infusion Shifts the Dose-Response to Bupivacaine-Induced Asystole in Rats", year: 1998, who: "Guy Weinberg and colleagues",
