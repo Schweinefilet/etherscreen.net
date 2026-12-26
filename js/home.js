@@ -1,3 +1,35 @@
+// Only on the front page: addresses from before the site had real ones, and the cards of the day.
+
+/* Addresses from before the site had real ones, such as /#drug-ether */
+if (location.pathname === '/' && location.hash.length > 1) {
+  const h = location.hash.slice(1),
+    m = h.match(/^(drug|person|kit|case)-([a-z0-9-]+)$/),
+    c = h.match(/^access-([a-z]{3})$/);
+  const pages = {
+    home: '/',
+    slang: '/terms/',
+    drugs: 0,
+    graveyard: 0,
+    labels: 0,
+    people: 0,
+    kit: 0,
+    cases: 0,
+    timeline: 0,
+    access: 0,
+    mortality: 0,
+    sources: 0
+  };
+  const to = m
+    ? `/${{ drug: 'drugs', person: 'people', kit: 'kit', case: 'cases' }[m[1]]}/${m[2]}/`
+    : c
+      ? `/access/?c=${c[1]}`
+      : h in pages
+        ? pages[h] || `/${h}/`
+        : null;
+  if (to === '/') history.replaceState(null, '', '/');
+  else if (to) location.replace(to);
+}
+
 // The home page changes with the reader's date. The build fills it in for the day it ran, and this puts that right.
 fetch('/js/home.json')
   .then(r => r.json())
@@ -25,7 +57,7 @@ fetch('/js/home.json')
           .slice(0, 2)
           .map(e => `<p><b>${full(e[0])}</b><br>${e[1]}</p>`)
           .join('');
-    for (const k of ['drug', 'person', 'case', 'term']) $('d-' + k).innerHTML = h[k][day % h[k].length];
+    for (const k of ['drug', 'person', 'case', 'term', 'kit']) $('d-' + k).innerHTML = h[k][day % h[k].length];
     $('random').onclick = e => {
       e.preventDefault();
       location.href = h.all[Math.floor(Math.random() * h.all.length)];

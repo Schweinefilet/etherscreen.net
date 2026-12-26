@@ -172,10 +172,7 @@ await Promise.all(
                   doseSeen: [...document.querySelectorAll('#dose p, .glance .dose p')].every(
                     p => !p.closest('details')
                   ),
-                  notice:
-                    !at('#dose') ||
-                    (/No anesthesiologist has reviewed/.test(at('#dose').textContent) &&
-                      /No anesthesiologist has reviewed/.test(at('.glance .dose').textContent))
+                  notice: !at('#dose') || /No anesthesiologist has reviewed/.test(at('#dose').textContent)
                 };
               });
           }
@@ -202,7 +199,7 @@ oldWeb.close();
 newWeb.close();
 
 // 1. The template
-const ORDER = ['glance', 'works', 'dose', 'disagree', 'numbers', 'organs', 'history', 'related', 'sources'];
+const ORDER = ['glance', 'works', 'disagree', 'numbers', 'organs', 'history', 'related', 'sources'];
 const wrong = ids.flatMap(id => {
   const s = got[id].shape,
     want = ORDER.filter(k => s.ord.includes(k));

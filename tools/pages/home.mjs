@@ -25,6 +25,12 @@ export function setup(c, { news, countries }) {
         `<p>${link(x.one)}</p>`,
         `<p>${first(x.body)}</p>`
       ),
+    kit: x =>
+      html(
+        `<p><b>${a('kit-' + x.id)}</b> <span class="mute">${x.year}, ${x.yearIs}</span></p>`,
+        `<p>${link(x.one)}</p>`,
+        `<p>${first(x.body)}</p>`
+      ),
     case: x =>
       html(
         `<p>${a('case-' + x.id)} <span class="mute">${x.where}, ${x.year}</span></p>`,
@@ -59,7 +65,10 @@ export function setup(c, { news, countries }) {
       `<div class="stack-b" aria-hidden="true">`,
       order.map(s => `<i class="${color(s)}" style="flex:${count(s)}"></i>`),
       '</div><div><div class="key">',
-      order.map(s => `<span>${d.STATUS[s][0]}</span><b>${count(s)}</b><i class="${color(s)}"></i>`),
+      order.map(
+        s =>
+          `<a href="/drugs/?status=${encodeURIComponent(d.STATUS[s][0])}">${d.STATUS[s][0]}</a><b>${count(s)}</b><i class="${color(s)}"></i>`
+      ),
       '</div>',
       `<p class="mute">${d.DRUGS.length} drugs in the database, ${d.DRUGS[0].year} to ${d.DRUGS.at(-1).year}.</p>`,
       '</div></div>',
@@ -70,11 +79,6 @@ export function setup(c, { news, countries }) {
   const access = () => {
     const rows = d.FIGURES.compareHome.map(code => [countries.byCode[code].name, countries.byCode[code].value]);
     return `<p>Doctors who give anesthesia, per 100,000 people</p>${bars(rows, 16)}${more('/access/', 'Access map')}`;
-  };
-
-  const kit = () => {
-    const rows = d.KIT.slice(0, 8).map(x => `<li>${a('kit-' + x.id)}<span>${x.year}</span></li>`);
-    return `<ul class="d">${html(rows)}</ul>${more('/kit/', `All ${d.KIT.length} pieces of kit`)}`;
   };
 
   const wander = () => {
@@ -105,7 +109,7 @@ export function setup(c, { news, countries }) {
       dayBox('drug', 'Drug of the day', d.DRUGS, more('/drugs/', `All ${d.DRUGS.length} drugs`)),
       box('Who gets an anesthesiologist', access()),
       dayBox('term', 'Term of the day', d.TERMS, more('/terms/', `All ${d.TERMS.length} terms`)),
-      box('The kit', kit()),
+      dayBox('kit', 'Kit of the day', d.KIT, more('/kit/', `All ${d.KIT.length} pieces of kit`)),
       box('Wander', wander())
     ].join('\n');
     return {
@@ -129,6 +133,7 @@ export function setup(c, { news, countries }) {
     person: d.PEOPLE.map(CARDS.person),
     case: d.CASES.map(CARDS.case),
     term: d.TERMS.map(CARDS.term),
+    kit: d.KIT.map(CARDS.kit),
     all: written.map(e => href(e.ref))
   });
 

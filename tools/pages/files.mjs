@@ -8,7 +8,7 @@ export function setup(c, { countries, news, homeData }) {
   const { d, SITE, all, href, short } = c;
   const written = all.filter(e => e.kind !== 'page');
 
-  /* js/search.json: address, name, section, first line, keywords, and every other word of the text */
+  /* js/search.json: the abbreviations of data/abbreviations.js, and for each page its address, name, section, first line, keywords, and every other word of the text */
   const COMMON = new Set(
     (
       'the a an of in on at to for and or was were is are it its he she his her they their that this with by from as be ' +
@@ -221,7 +221,7 @@ export function setup(c, { countries, news, homeData }) {
   };
 
   const files = made => ({
-    'js/search.json': search(made),
+    'js/search.json': { short: d.ABBREVIATIONS, pages: search(made) },
     'js/previews.json': previews(),
     'js/compare.json': compare(),
     'js/world.json': countries.world(),

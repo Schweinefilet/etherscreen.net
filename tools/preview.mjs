@@ -44,17 +44,8 @@ for (const [s, rows] of Object.entries(parts))
   writeFileSync(join(out, 'pages', s + '.json'), '[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n]\n');
 
 /* The site's scripts, each in a function that is handed the frame's stand-ins for location, history and fetch */
-// site.js is read from the repo and not from dist/, because the build takes out the comment that marks where it is cut
-const site = readFileSync(join(root, 'js/site.js'), 'utf8'),
-  cut = site.indexOf('/* Tables that sort and filter */');
-need(cut > 0, 'js/site.js no longer has its tables part');
-need(site.trimEnd().endsWith('}'), 'js/site.js no longer ends in a block');
 const wrap = (name, code) => `scripts[${JSON.stringify(name)}] = (location, history, fetch) => {\n${code}\n};\n`;
-let js =
-  'const scripts = {};\n' +
-  wrap('site', site.slice(0, cut) + '}') +
-  wrap('tables', '{ const $$ = s => document.querySelectorAll(s);\n' + site.slice(cut));
-js += wrap('drape', read('js/drape.js'));
+let js = 'const scripts = {};\n' + wrap('site', read('js/site.js')) + wrap('drape', read('js/drape.js'));
 for (const s of new Set(
   Object.values(parts)
     .flat()
@@ -90,7 +81,7 @@ const show = async () => {
   nav.querySelectorAll('.m').forEach(m => m.classList.toggle('here', !!top && [...m.querySelectorAll('a')].some(a => a.dataset.u.split('/')[1] === top)));
   const loc = { pathname: at.path, search: at.search, hash: '', get href() { return at.path + at.search; }, set href(v) { go(v); }, replace: go };
   const past = { replaceState: (s, t, to) => { const n = nameOf(at.path, new URL(to, 'https://etherscreen.net' + at.path).search); if (n && mine === turn) { shown = n; try { history.replaceState(null, '', '#' + n); } catch {} } } };
-  for (const s of ['tables', ...own]) scripts[s](loc, past, asked);
+  for (const s of own) scripts[s](loc, past, asked);
   if (jump === true) scrollTo(0, 0); else if (jump) land(jump); else scrollTo(0, seen.get(name) ?? 0);
   if (jump === true) { const h = main.querySelector('h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }
   jump = null;
@@ -118,6 +109,8 @@ writeFileSync(
     .replace('/fonts/archivo-800.woff2', `data:font/woff2;base64,${font}`)
     .replaceAll(':target', '.is-target') +
     read('css/drug.css') +
+    read('css/list.css') +
+    read('css/map.css') +
     '\n#preview-note{position:fixed;inset:auto 8px 8px;z-index:9;margin:0;padding:8px 10px;background:#123;color:#fff}\nmain h1:focus{outline:0}\n'
 );
 

@@ -1,4 +1,4 @@
-// The page of a drug, from top to bottom: text and facts, summary, how it works, dose, disagreements,
+// The page of a drug, from top to bottom: text and facts, summary with the dose, how it works, disagreements,
 // numbers, organs, history, related, sources.
 import { KINDS, bare, cites } from '../lib.mjs';
 import { citations, missing } from '../numbers.mjs';
@@ -49,8 +49,6 @@ const eight = (l, row) => {
   const ul = l => `<ul class="d">${html(l.map(row))}</ul>`;
   return ul(l.slice(0, 8)) + (l.length > 8 ? more(`${l.length - 8} more`, ul(l.slice(8))) : '');
 };
-const reviewed = what =>
-  `<p class="mute">No anesthesiologist has <a href="/method/#checks">reviewed</a> this ${what}.</p>`;
 
 export function setup(c) {
   const { d, SPEC, SEARCHED, byRef, into, link, a, statusTag, classTag, syringe, picture, molecule, eventsOf } = c;
@@ -108,24 +106,15 @@ export function setup(c) {
       `<div>${syringe(x.cls, x.name, d.CLASSES[x.cls][0], x.year)}${factsBox}</div></div>`
     );
 
-    /* Summary. It repeats what the sections say, word for word. */
-    const cell = (name, inner, cls = '') => `<div${cls && ` class="${cls}"`}><h3>${name}</h3>${inner}</div>`;
+    /* Summary. The dose stands only here. The rest repeats what the numbers say, word for word. */
+    const cell = (name, inner, more = '') => `<div${more}><h3>${name}</h3>${inner}</div>`;
     const doseCell = () => {
-      // From the first sentence with a figure in it
-      const all = rows('dose'),
-        start = all.findIndex(r => /\d/.test(r.text) && !/^The (?:dental solution|label’s doses)/.test(r.text)),
-        take = all.slice(start).slice(0, x.id === 'ketamine' ? 2 : 1),
-        said = take.map(r => r.text).join(' ');
       const saysRoute =
         /vein|muscle|mouth|skin|breath|inhal|gas|nose|epidural|spinal|infusion|block|patch|vapor|dentist|gum|ether|bottle/i;
       return html(
-        !saysRoute.test(said) && x.spec?.route && `<p><b>${bare(x.spec.route)}</b></p>`,
-        f.prose(
-          take.map((r, i) => (i ? { ...r, para: false } : r)),
-          said
-        ),
-        all.length > take.length && '<p><a href="#dose">The full dose section</a></p>',
-        reviewed('dose')
+        !saysRoute.test(x.dose) && x.spec?.route && `<p><b>${bare(x.spec.route)}</b></p>`,
+        f.prose(rows('dose'), x.dose),
+        '<p class="mute">No anesthesiologist has <a href="/method/#checks">reviewed</a> this dose.</p>'
       );
     };
     const figureCell = k => {
@@ -138,21 +127,20 @@ export function setup(c) {
       return cell(label(k), html(figureRows(n, k, v, T).map(line)));
     };
     const glance = [
-      x.dose && cell(doseName, doseCell(), 'dose'),
+      x.dose && cell(doseName, doseCell(), ` class="dose${bare(x.dose).length > 400 ? ' long' : ''}" id="dose"`),
       ...['onset', 'duration', 'half_life', 'target'].map(figureCell)
     ].filter(Boolean);
     const summary =
       glance.length > 0 &&
       box('Summary', `<div class="glance${glance.length === 1 ? ' solo' : ''}">${html(glance)}</div>`, '', 'glance');
 
-    /* The three short texts share a row on a wide screen, each as wide as its length asks for */
+    /* The short texts share a row on a wide screen, each as wide as its length asks for */
     const text = (id, title, inner) => {
       const length = inner.replace(/<[^>]+>/g, '').length;
       return box(title, inner, '', id).replace('<section', `<section style="flex-grow:${length}"`);
     };
     const short = html(
       x.works && text('works', 'How it works', f.prose(rows('works'), x.works)),
-      x.dose && text('dose', doseName, f.prose(rows('dose'), x.dose) + reviewed('section')),
       x.disagree && text('disagree', 'Where the sources disagree', f.prose(rows('disagree'), x.disagree))
     );
     const texts = short && `<div class="texts">${short}</div>`;

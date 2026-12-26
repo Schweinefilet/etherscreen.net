@@ -1,19 +1,19 @@
 // The pages that list things: one table for each kind of entry, the graveyard, the label colors, the timeline, the terms and the sources.
 import { KINDS, bare } from '../lib.mjs';
-import { box, page, table, html, options, when } from './html.mjs';
+import { box, page, table, html, jump, options, when } from './html.mjs';
 
 export function setup(c) {
   const { d, all, a, link, refs, sourceLink, sourceList, classTag, statusTag, label } = c;
 
   const year = x => `${x.year} <span class="yr">${x.yearIs}</span>`;
   const name = (kind, x) => `<b>${a(`${kind}-${x.id}`)}</b>`;
-  // The menus above a table. Each filters one column, counted from 0. js/site.js does the work, so they stay hidden without it.
+  // The menus above a table. Each filters one column, counted from 0. js/table.js does the work, so they stay hidden without it.
   const filter = (id, ...menus) =>
     html(
       `<div class="f" data-filter="${id}" hidden>`,
       menus.map(
         ([col, what, any, values]) =>
-          `<select data-col="${col}" aria-label="${what}"><option value="">${any}</option>${options(values.map(v => [v, v]))}</select>`
+          `<select data-col="${col}" aria-label="${what}" autocomplete="off"><option value="">${any}</option>${options(values.map(v => [v, v]))}</select>`
       ),
       '</div>'
     );
@@ -23,8 +23,12 @@ export function setup(c) {
     table(
       [...heads, 'In a line'],
       d[KINDS[kind].list].map(x => [name(kind, x), ...cells(x), bare(x.one)]),
-      'stack sort'
+      'stack rows sort',
+      true,
+      SORTED[kind]
     );
+  // The heading that a list is in order of. The other lists have an order of their own.
+  const SORTED = { person: 'Life', kit: 'Year', case: 'Year', doc: 'Year' };
 
   // title is only needed where it differs from the one in tools/lib.mjs
   const LISTS = {
@@ -41,7 +45,9 @@ export function setup(c) {
           table(
             ['Drug', 'Year', 'Class', 'Who', 'Status'],
             d.DRUGS.map(x => [name('drug', x), year(x), classTag(x.cls), x.who, statusTag(x.status)]),
-            'stack sort'
+            'stack rows sort drugs',
+            true,
+            'Year'
           ),
           '<p class="mute">The year is the first patient where a source gives one. ',
           'Where it is something else, such as an approval, the table says so.</p>'
@@ -106,6 +112,8 @@ export function setup(c) {
       section: 'Database',
       desc: L.desc,
       active: path,
+      css: 'list.css',
+      scripts: ['table.js'],
       body: page(title, `<p>${L.desc}</p>${L.table()}`)
     };
   };
@@ -125,7 +133,12 @@ export function setup(c) {
       section: 'Drugs',
       desc,
       active: 'drugs',
-      body: page(title, `<p>${desc}</p>` + table(['Drug', 'Year', 'Status', 'Why'], rows, 'stack sort'))
+      css: 'list.css',
+      scripts: ['table.js'],
+      body: page(
+        title,
+        `<p>${desc}</p>` + table(['Drug', 'Year', 'Status', 'Why'], rows, 'stack rows sort', true, 'Year')
+      )
     };
   };
 
@@ -149,26 +162,52 @@ export function setup(c) {
     };
   };
 
+  // The timeline in parts, each named by its first year
+  const ERAS = [0, 1846, 1900, 1920, 1950, 1980, 2000];
   const timeline = () => {
     const desc = `${d.EVENTS.length} dated events in the history of anesthesia.`,
       kinds = [...new Set(d.EVENTS.map(e => e.kind))].sort(),
-      rows = d.EVENTS.map(e => [
-        `<b id="${e.id}">${when(e.on).replaceAll(' ', '&nbsp;')}</b>`,
-        e.kind,
-        link(e.text) + refs(e.sources)
-      ]);
+      eras = ERAS.map((from, i) => {
+        const to = (ERAS[i + 1] ?? Infinity) - 1,
+          year = e => +e.on.slice(0, 4);
+        return {
+          id: 'from-' + from,
+          name: !from ? `Before ${ERAS[1]}` : to === Infinity ? `Since ${from}` : `${from} to ${to}`,
+          events: d.EVENTS.filter(e => year(e) >= from && year(e) <= to)
+        };
+      });
+    const row = e =>
+      html(
+        `<tr><td><b id="${e.id}">${when(e.on).replaceAll(' ', '&nbsp;')}</b></td>`,
+        `<td>${e.kind}</td><td>${link(e.text)}${refs(e.sources)}</td></tr>`
+      );
+    const heads = ['Date', 'Kind', 'What happened'].map(h => `<th scope="col">${h}</th>`);
     return {
       path: 'timeline',
       title: 'Timeline',
       section: 'History',
       desc,
       active: 'timeline',
+      css: 'list.css',
+      scripts: ['table.js'],
       body: page(
         'Timeline',
         html(
           `<p>${desc}</p>`,
           filter('timeline', [1, 'Kind', 'Everything', kinds]),
-          table(['Date', 'Kind', 'What happened'], rows)
+          jump(
+            'Eras',
+            eras.map(e => [e.id, e.name])
+          ),
+          `<table class="stack rows dates"><thead><tr>${html(heads)}</tr></thead>`,
+          eras.map(e =>
+            html(
+              `<tbody id="${e.id}"><tr class="era"><th colspan="3" scope="rowgroup">${e.name}</th></tr>`,
+              e.events.map(row),
+              '</tbody>'
+            )
+          ),
+          '</table>'
         )
       )
     };
@@ -177,14 +216,23 @@ export function setup(c) {
   const terms = () => {
     const title = 'Terms and slang',
       desc = `${d.TERMS.length} words from the operating room, explained.`,
+      letters = {}, // the first term under each letter
       rows = d.TERMS.map(t => `<p id="${t.id}"><b>${t.name}</b><br>${link(t.text)}${refs(t.sources)}</p>`);
+    for (const t of d.TERMS) letters[t.name.replace(/^The /i, '')[0].toUpperCase()] ??= t.id;
     return {
       path: 'terms',
       title,
       section: 'Reference',
       desc,
       active: 'terms',
-      body: page(title, `<p>${desc}</p><div class="body terms">${html(rows)}</div>`)
+      css: 'list.css',
+      body: page(
+        title,
+        `<p>${desc}</p>${jump(
+          'A to Z',
+          Object.entries(letters).map(([l, id]) => [id, l])
+        )}<div class="body terms">${html(rows)}</div>`
+      )
     };
   };
 

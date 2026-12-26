@@ -124,6 +124,7 @@ const EXTRA = {
   workforce: ['WORKFORCE'],
   pictures: ['PICTURES'],
   causes: ['CAUSES'],
+  abbreviations: ['ABBREVIATIONS'],
   waveforms: ['WAVEFORMS'],
   news: ['WANTED'],
   site: ['SITE_PAGES', 'CHANGES'],
@@ -173,6 +174,7 @@ export function load(root = ROOT) {
   for (const k of [...Object.values(KINDS), ...Object.values(ROWS)]) d[k.list] = (d[k.list] ?? []).map(unwrap);
   d.PICTURES ??= [];
   d.CAUSES ??= {};
+  d.ABBREVIATIONS ??= {};
   d.WANTED ??= [];
   d.WAVEFORMS ??= [];
   d.SITE_PAGES ??= [];

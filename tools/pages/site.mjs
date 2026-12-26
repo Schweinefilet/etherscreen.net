@@ -26,9 +26,10 @@ export function setup(c, { downloads }) {
   const compare = () => ({
     path: 'compare',
     title: 'Compare',
-    section: 'This site',
+    section: 'Drugs',
     desc: 'Two drugs, two people or two countries side by side.',
     active: 'compare',
+    css: 'list.css',
     scripts: ['compare.js'],
     body: page(
       'Compare',

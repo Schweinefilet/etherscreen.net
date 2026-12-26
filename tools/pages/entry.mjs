@@ -1,5 +1,5 @@
 // The page of one entry. Drugs have their own layout in drug.mjs. The rest have the text on the left, facts and links on the right.
-import { KINDS, bare } from '../lib.mjs';
+import { KINDS, bare, slug } from '../lib.mjs';
 import { box, page, html, dl, folded, when, esc } from './html.mjs';
 import * as drugs from './drug.mjs';
 
@@ -83,10 +83,17 @@ export function setup(c, countries) {
       back = into[ref] ?? [],
       step = (word, y) => `<span>${y ? `${word}: ${a(`${kind}-${y.id}`)}` : ''}</span>`;
 
+    // A long page has a list of its parts: beside the text on a wide screen, folded under the first line on a narrow one
+    const heads = rows(K.parts[0]).flatMap(r => r.head ?? []),
+      contents =
+        heads.length > 2 &&
+        `<ul class="links">${html(heads.map(h => `<li><a href="#${slug(h)}">${esc(h)}</a></li>`))}</ul>`;
+
     // Drawn in the order of the page, because the footnotes are numbered as they are drawn
     const text = html(
       '<div class="body">',
       `<div class="one">${f.prose(rows('one'), x.one)}</div>`,
+      contents && `<details class="narrow"><summary>On this page</summary>${contents}</details>`,
       K.parts.map(p => (K.parts.length > 1 ? `<h2>${HEADS[p]}</h2>` : '') + f.prose(rows(p), x[p])),
       '</div>',
       `<div class="pn">${step('Previous', prev)}${step('Next', next)}</div>`
@@ -121,7 +128,11 @@ export function setup(c, countries) {
       kind === 'person' && `<p class="more"><a href="/compare/?a=${ref}">Compare with another</a></p>`,
       kind === 'country' && countries.links(x)
     );
-    return `<div class="cols"><div>${left}${sources}</div><div>${right}</div></div>`;
+    return html(
+      `<div class="cols${contents ? ' essay' : ''}"><div>${left}${sources}</div><div>${right}</div>`,
+      contents && box('On this page', contents, 'toc'),
+      '</div>'
+    );
   }
 
   return function entryPage(kind, x) {

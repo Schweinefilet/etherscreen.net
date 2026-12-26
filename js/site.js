@@ -1,4 +1,4 @@
-// Runs on every page: menus, search, preview cards, table filters, the date, and old # addresses. The pages read without it.
+// Runs on every page: menus, light and dark, search, preview cards and the date. The pages read without it.
 {
   const $ = s => document.querySelector(s),
     $$ = s => document.querySelectorAll(s);
@@ -6,36 +6,6 @@
   const now = new Date();
   $('#date').textContent = `${MONTHS[now.getMonth()]} ${now.getDate()}, ${now.getFullYear()}`;
   const get = u => (get[u] ??= fetch(u).then(r => r.json()));
-
-  /* Addresses from before the site had real ones, such as /#drug-ether */
-  if (location.pathname === '/' && location.hash.length > 1) {
-    const h = location.hash.slice(1),
-      m = h.match(/^(drug|person|kit|case)-([a-z0-9-]+)$/),
-      c = h.match(/^access-([a-z]{3})$/);
-    const pages = {
-      home: '/',
-      slang: '/terms/',
-      drugs: 0,
-      graveyard: 0,
-      labels: 0,
-      people: 0,
-      kit: 0,
-      cases: 0,
-      timeline: 0,
-      access: 0,
-      mortality: 0,
-      sources: 0
-    };
-    const to = m
-      ? `/${{ drug: 'drugs', person: 'people', kit: 'kit', case: 'cases' }[m[1]]}/${m[2]}/`
-      : c
-        ? `/access/?c=${c[1]}`
-        : h in pages
-          ? pages[h] || `/${h}/`
-          : null;
-    if (to === '/') history.replaceState(null, '', '/');
-    else if (to) location.replace(to);
-  }
 
   /* Menus */
   const closeMenus = () =>
@@ -140,17 +110,19 @@
     }
     return p[b.length] <= max;
   };
-  const score = (r, tokens) => {
+  // Words count from their start, so that "lma" is not found inside Melman. Longer pieces may sit anywhere in a name: "flurane".
+  // Typos are tried only when nothing else was found.
+  const score = (r, tokens, typos) => {
     let s = 0;
     for (const t of tokens) {
-      const slack = t.length > 7 ? 2 : t.length > 3 ? 1 : 0;
+      const slack = !typos ? 0 : t.length > 7 ? 2 : t.length > 3 ? 1 : 0;
       if (r.name === t) s += 60;
-      else if (r.names.some(w => w === t)) s += 40;
+      else if (r.names.includes(t)) s += 40;
       else if (r.names.some(w => w.startsWith(t))) s += 28;
-      else if (r.name.includes(t)) s += 20;
-      else if (r.more.includes(t)) s += 12;
-      else if (r.one.includes(t)) s += 9;
-      else if (r.names.some(w => slack && near(t, w, slack))) s += 16;
+      else if (t.length > 4 && r.name.includes(t)) s += 20;
+      else if (r.more.includes(' ' + t)) s += 12;
+      else if (r.one.includes(' ' + t)) s += 9;
+      else if (slack && r.names.some(w => near(t, w, slack))) s += 7;
       else if (r.text.includes(' ' + t)) s += 5;
       else if (slack && t.length > 4 && r.words().some(w => near(t, w, 1))) s += 2;
       else return 0;
@@ -158,9 +130,14 @@
     return s;
   };
   let index;
+  const split = s =>
+    fold(s)
+      .split(/[^a-z0-9]+/)
+      .filter(Boolean);
   const load = () =>
-    (index ??= get('/js/search.json').then(l =>
-      l.map(([url, title, kind, line, more, text]) => {
+    (index ??= get('/js/search.json').then(({ short, pages }) => ({
+      short,
+      pages: pages.map(([url, title, kind, line, more, text]) => {
         const name = fold(title),
           T = ' ' + text;
         let w;
@@ -170,27 +147,30 @@
           kind,
           line,
           name,
-          names: name.split(/[^a-z0-9]+/),
-          one: fold(line),
-          more,
+          names: split(name),
+          one: ' ' + split(line).join(' '),
+          more: ' ' + more,
           text: T,
           words: () => (w ??= text.split(' '))
         };
       })
-    ));
+    })));
   const find = async () => {
     const asked = q.value.trim(),
-      tokens = fold(asked)
-        .split(/[^a-z0-9]+/)
-        .filter(Boolean);
+      tokens = split(asked);
     if (asked.length < 2 || !tokens.length) return hide();
-    const all = await load();
+    const { short, pages } = await load();
     if (q.value.trim() !== asked) return;
-    const hits = all
-      .map(r => [score(r, tokens) * (r.kind === 'Timeline' ? 0.5 : 1), r])
-      .filter(h => h[0])
-      .sort((a, b) => b[0] - a[0])
-      .slice(0, 30);
+    // An abbreviation also stands for its full words: "lma" for laryngeal mask
+    const full = tokens.flatMap(t => (Object.hasOwn(short, t) ? short[t].split(' ') : t));
+    const search = typos =>
+      pages
+        .map(r => [Math.max(score(r, tokens, typos), score(r, full, typos)) * (r.kind === 'Timeline' ? 0.5 : 1), r])
+        .filter(h => h[0])
+        .sort((a, b) => b[0] - a[0])
+        .slice(0, 30);
+    let hits = search(false);
+    if (!hits.length) hits = search(true);
     results.textContent = '';
     const say = document.createElement('p');
     say.className = 'mute';
@@ -269,52 +249,4 @@
     const a = e.target.closest('a[data-r]');
     a && a.matches(':focus-visible') ? peek(a) : unpeek();
   });
-
-  /* Tables that sort and filter */
-  $$('.f[data-filter]').forEach(f => {
-    const rows = [...f.parentNode.querySelectorAll('tbody tr')],
-      picks = [...f.querySelectorAll('select')],
-      none = document.createElement('p');
-    none.textContent = 'Nothing matches.';
-    none.hidden = true;
-    none.setAttribute('role', 'status');
-    f.after(none);
-    f.hidden = false;
-    f.onchange = () => {
-      let n = 0;
-      for (const r of rows) {
-        r.hidden = picks.some(p => p.value && r.cells[p.dataset.col].textContent !== p.value);
-        n += !r.hidden;
-      }
-      none.hidden = n > 0;
-    };
-  });
-  $$('table.sort').forEach(t =>
-    t.querySelectorAll('th').forEach((th, i) => {
-      const b = document.createElement('button');
-      b.textContent = th.textContent;
-      th.replaceChildren(b);
-      b.onclick = () => {
-        const up = th.getAttribute('aria-sort') !== 'ascending',
-          val = r => {
-            const s = r.cells[i].textContent.trim(),
-              n = parseFloat(s.replace(/,/g, ''));
-            return Number.isNaN(n) ? s : n;
-          };
-        t.querySelectorAll('th').forEach(x => x.removeAttribute('aria-sort'));
-        th.setAttribute('aria-sort', up ? 'ascending' : 'descending');
-        t.tBodies[0].append(
-          ...[...t.tBodies[0].rows].sort((x, y) => {
-            const a = val(x),
-              b = val(y);
-            return (
-              (typeof a === 'number' && typeof b === 'number'
-                ? a - b
-                : String(a).localeCompare(String(b), undefined, { numeric: true })) * (up ? 1 : -1)
-            );
-          })
-        );
-      };
-    })
-  );
 }

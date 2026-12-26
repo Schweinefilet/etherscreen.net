@@ -29,8 +29,10 @@ Work goes on the branch `main`. The public site builds from `live`, and only the
 | About, corrections, what changed, disclaimer and the other texts on the site itself | `data/site.js` |
 | The menus, the footer, the site name | `tools/pages/shell.mjs` |
 | How a page is put together | `tools/pages/`, one file for each kind of page |
-| Colors, type, spacing | `css/site.css`, and `css/drug.css` for what only the drug pages have |
-| Search, menus on a phone, sorting, link previews, the light and dark switch | `js/site.js` |
+| Colors, type, spacing | `css/site.css` for every page, `css/drug.css` for the drug pages, `css/list.css` for the lists, the timeline, the drug numbers and Compare, `css/map.css` for the access map |
+| Search, menus on a phone, link previews, the light and dark switch | `js/site.js` |
+| Sorting and filtering a table, and the address that keeps both | `js/table.js` |
+| What the search understands by LMA, MH or RSI | `data/abbreviations.js` |
 | The access map, Compare, the front page of the day | `js/map.js`, `js/compare.js`, `js/home.js` |
 | The words around a drug figure | `data/number-text.js` |
 | The numbers in the charts and on the map | `data/figures.js`, `data/workforce.js` |
@@ -73,6 +75,7 @@ Used on a patient for the first time in 1964.
 | `data/drugs.js`, `data/people.js`, `data/kit.js`, `data/cases.js`, `data/techniques.js`, `data/ideas.js`, `data/fields.js`, `data/job.js`, `data/places.js`, `data/documents.js`, `data/culture.js`, `data/myths.js`, `data/hard.js`, `data/countries.js` | Entries, each with a page of its own |
 | `data/terms.js`, `data/events.js`, `data/news.js` | Rows that share a page |
 | `data/causes.js` | The categories of the case files |
+| `data/abbreviations.js` | Abbreviations and the words the search box looks for in their place |
 | `data/sources.js` | Every source under a short key: label, address, grade from A to D |
 | `data/pictures.js` | The files in `img/` with alt text, caption, credit and license |
 | `data/figures.js`, `data/workforce.js` | The numbers in the charts and behind the map |

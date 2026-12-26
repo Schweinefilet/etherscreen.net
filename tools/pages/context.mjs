@@ -1,6 +1,6 @@
 // What the pages share: the data in its order, the links between entries, footnotes, tags and pictures.
 // Every other file in this folder gets it as "c".
-import { KINDS, entries, bare, linksIn, partsOf, cites } from '../lib.mjs';
+import { KINDS, entries, bare, linksIn, partsOf, cites, slug } from '../lib.mjs';
 import { svg, pretty } from '../structure.mjs';
 import { esc, html } from './html.mjs';
 
@@ -91,7 +91,13 @@ export function context(d, { links, ledger, SITE }) {
     `<div class="syr${striped(cls)}" style="background:${d.CLASSES[cls][1]}"><b>${name}</b>${under}</div>`;
   const syringe = (cls, name, left, right) => label(cls, name, `<span><i>${left}</i><i>${right}</i></span>`);
 
-  const RESIZED = ' Resized under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.';
+  // The Creative Commons licenses ask for a link to their text and a word on what was changed
+  const resized = license => {
+    const [, kind, version] = license.match(/^CC (BY(?:-SA)?) (\d\.\d)$/) ?? [];
+    return kind
+      ? ` Resized under <a href="https://creativecommons.org/licenses/${kind.toLowerCase()}/${version}/">${license}</a>.`
+      : '';
+  };
   const picture = id => {
     const p = d.PICTURES.find(p => p.id === id);
     if (!p) return '';
@@ -99,7 +105,7 @@ export function context(d, { links, ledger, SITE }) {
       '<figure class="">',
       `<img src="/img/${p.file}" alt="${esc(p.alt)}" width="${p.w}" height="${p.h}" loading="lazy">`,
       `<figcaption>${link(p.caption)} <span class="mute">${esc(p.creator)}, ${esc(p.date)}. `,
-      `<a href="${esc(p.page)}">${esc(p.license)}</a>.${p.license === 'CC BY-SA 4.0' ? RESIZED : ''}`,
+      `<a href="${esc(p.page)}">${esc(p.license)}</a>.${resized(p.license)}`,
       '</span></figcaption></figure>'
     );
   };
@@ -207,7 +213,7 @@ function footnotes({ link, sourceLink, sourceList }) {
       if (r.head) {
         if (open) out += '</p>';
         open = false;
-        out += `<h2>${esc(r.head)}</h2>`;
+        out += `<h2 id="${slug(r.head)}">${esc(r.head)}</h2>`;
       }
       if (r.para && open) {
         out += '</p>';

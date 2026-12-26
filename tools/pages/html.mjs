@@ -24,11 +24,12 @@ export const box = (title, inner, cls = '', id = '') =>
 export const page = (title, inner) =>
   html('<section class="box">', `<h1 tabindex="-1">${title}</h1>`, `<div class="in">${inner}</div>`, '</section>');
 
-// "stack" turns the rows into cards on a phone, with each heading beside its value. "sort" lets a click on a heading sort.
-export const table = (heads, rows, cls = 'stack', repeatLabels = true) =>
+// "stack" turns the rows into cards on a phone, with each heading beside its value. "rows" makes them two or three short lines instead.
+// "sort" lets a click on a heading sort, and "by" names the heading that the rows are in order of.
+export const table = (heads, rows, cls = 'stack', repeatLabels = true, by = '') =>
   html(
     `<table class="${cls}">`,
-    `<thead><tr>${heads.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead>`,
+    `<thead><tr>${heads.map(h => `<th scope="col"${h === by ? ' aria-sort="ascending"' : ''}>${h}</th>`).join('')}</tr></thead>`,
     '<tbody>',
     rows.map(r =>
       html(
@@ -71,5 +72,13 @@ export const when = on => {
   const [y, m, d] = on.split('-').map(Number);
   return d ? `${MONTHS[m - 1]} ${d}, ${y}` : m ? `${MONTHS[m - 1]} ${y}` : String(y);
 };
+
+// A row of links to places further down the page
+export const jump = (label, links) =>
+  html(
+    `<p class="jump" role="navigation" aria-label="${label}">`,
+    links.map(([id, words]) => `<a href="#${id}">${words}</a>`),
+    '</p>'
+  );
 
 export const options = list => html(list.map(([value, text]) => `<option value="${esc(value)}">${text}</option>`));

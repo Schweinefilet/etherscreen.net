@@ -132,9 +132,18 @@ export function setup(c) {
       section: 'World',
       desc: `${known.length} countries and who gives anesthesia in each.`,
       active: 'countries',
+      css: 'list.css',
+      scripts: ['table.js'],
       body: page(
         'Countries',
-        intro + table(['Country', 'Doctors', 'Nurses and others', 'Change since 2016'], rows, 'stack sort')
+        intro +
+          table(
+            ['Country', 'Doctors', 'Nurses and others', 'Change since 2016'],
+            rows,
+            'stack rows labeled sort',
+            true,
+            'Country'
+          )
       )
     };
   };
@@ -192,6 +201,7 @@ export function setup(c) {
       section: 'World',
       desc: 'Who gives anesthesia, country by country.',
       active: 'access',
+      css: 'map.css',
       scripts: ['map.js'],
       body: html(
         page('Access map', map() + mapTable()),

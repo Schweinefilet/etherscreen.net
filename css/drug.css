@@ -122,6 +122,9 @@
 .glance > .dose {
   flex: 2 1 280px;
 }
+.glance > .long {
+  flex-basis: 100%;
+}
 .glance p {
   margin: 0 0 3px;
 }

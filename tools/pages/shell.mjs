@@ -8,6 +8,7 @@ const MENUS = [
     [
       ['Drug database', 'drugs'],
       ['Drug numbers', 'numbers'],
+      ['Compare', 'compare'],
       ['Family trees', 'trees'],
       ['Formulary reports', 'reports'],
       ['The graveyard', 'graveyard'],
@@ -56,7 +57,6 @@ const MENUS = [
       ['Sources', 'sources'],
       ['Corrections', 'corrections'],
       ['What changed', 'changes'],
-      ['Compare', 'compare'],
       ['Open data', 'data'],
       ['Disclaimer', 'disclaimer']
     ]

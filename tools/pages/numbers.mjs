@@ -88,13 +88,15 @@ export function numberPages({ d }) {
       title: key === 'name' ? 'Drug numbers' : 'Drug numbers by ' + by,
       section: 'Drugs',
       active: 'numbers',
+      css: 'list.css',
       desc: `Drug half-life, clearance, volume of distribution and protein binding. Sorted by ${by}.`,
       body: page(
         'Drug numbers',
         html(
           '<p>Figures come from different studies. Reference only.</p>',
           `<p>Sort by ${sort.join(' · ')}</p>`,
-          basis && `<p>Weight for conversions<br>${esc(tidy(basis))}</p>`,
+          basis &&
+            `<details><summary>The weight used for figures marked converted</summary><p>${esc(tidy(basis))}</p></details>`,
           table(Object.values(orders), [...drugs].sort(order(key)).map(row), 'stack drug-figures', false)
         )
       )
