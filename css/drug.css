@@ -19,7 +19,8 @@
 .under{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:4px}
 .under details[open]{flex:1 0 100%}
 .under .more{margin:0 0 0 auto}
-.glance{display:flex;flex-wrap:wrap;gap:8px 20px}
+.glance{display:flex;flex-wrap:wrap;gap:8px 0}
+.glance:not(.solo)>div{padding-right:20px}.glance:not(.solo) h3{margin:0 -20px 5px 0;padding-bottom:3px;border-bottom:1px solid var(--line)}
 .glance>div{flex:1 1 140px}
 .glance>.dose{flex:2 1 280px}
 .glance p{margin:0 0 3px}

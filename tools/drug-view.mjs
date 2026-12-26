@@ -61,7 +61,7 @@ export function setup({ d, SPEC, SEARCHED, box, page, link, a, esc, bare, when, 
     const facts = [['Class', classTag(x.cls)], ['Status', statusTag(x.status)], fact('family'), m.year && ['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], fact('made'), fact('firstPatient'), m.who && ['Who', m.who], ...['approvals', 'maker', 'origin', 'route', 'who'].map(fact), x.from && ['Older relative', a('drug-' + x.from)], ...['replacedBy', 'left', 'aka', 'mac', 'bloodGas', 'gwp'].map(fact)].filter(Boolean);
     if (m.noWho) gone.push('Who');
     const lower = t => /^(WHO|MAC)/.test(t) ? t : t.toLowerCase();
-    const top = `<div class="lead"><div>${page(x.name, `<div class="body">${one}</div>`)}</div><div>${syringe(x.cls, x.name, 'Date', 'Initials')}${box('Facts', `<dl class="facts">${facts.map(([k, t]) => `<div><dt>${k}</dt><dd>${t}</dd></div>`).join('')}</dl>` + (gone.length ? `<p class="mute">Not found: ${gone.map(lower).join(', ')}</p>` : ''))}</div></div>`;
+    const top = `<div class="lead"><div>${page(x.name, `<div class="body">${one}</div>`)}</div><div>${syringe(x.cls, x.name, d.CLASSES[x.cls][0], x.year)}${box('Facts', `<dl class="facts">${facts.map(([k, t]) => `<div><dt>${k}</dt><dd>${t}</dd></div>`).join('')}</dl>` + (gone.length ? `<p class="mute">Not found: ${gone.map(lower).join(', ')}</p>` : ''))}</div></div>`;
 
     // 2. The strip. It repeats what the sections say, word for word.
     const reviewed = what => `<p class="mute">No anesthesiologist has <a href="/method/#checks">reviewed</a> this ${what}.</p>`, doseName = x.status === 'gone' ? 'Dose when it was in use' : 'Standard dose';
