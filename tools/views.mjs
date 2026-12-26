@@ -123,9 +123,9 @@ export function setup(d, { links, ledger, SITE }) {
     const news = X.freshNews().slice(0, 6), wide = (t, h, i) => `<section class="box" id="${i}"><h2>${t}</h2><div class="in">${h}</div></section>`;
     return { path: '', title: '', desc: 'The ultimate anesthesiology site.', active: '', scripts: ['home.js'], ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'etherscreen.net', url: SITE + '/' }], body: `<h1 class="unseen" tabindex="-1">etherscreen.net</h1><div class="cols"><div>
 ${box('Anesthesia news', (news.length ? news.map(n => `<p><a href="${esc(n.url)}">${n.title}</a><br>${link(n.text)} <span class="mute">${n.from}, ${n.date}</span></p>`).join('') : '') + '<p class="more"><a href="/news/">All news</a></p>', 'news')}
+${wide('Drug of the day', `<div id="d-drug">${X.dayCard('drug', DR)}</div>`, 'h-drug')}
 <div class="two">${box('Formulary status', `<div class="fleet"><div class="stack-b" aria-hidden="true">${order.map(s => `<i class="${d.STATUS[s][2]}" style="flex:${count(s)}"></i>`).join('')}</div><div><div class="key">${order.map(s => `<span>${d.STATUS[s][0]}</span><b>${count(s)}</b><i class="${d.STATUS[s][2]}"></i>`).join('')}</div><p class="mute">${d.DRUGS.length} drugs in the database, ${d.DRUGS[0].year} to ${d.DRUGS.at(-1).year}.</p></div></div><p class="more"><a href="/reports/">Formulary reports</a></p>`)}
 ${wide('Today in anesthesia history', `<div id="today">${X.today(new Date())}</div><p class="more"><a href="/timeline/">Full timeline</a></p>`, 'h-today')}</div>
-${wide('Drug of the day', `<div id="d-drug">${X.dayCard('drug', DR)}</div>`, 'h-drug')}
 ${wide('From the case files', `<div id="d-case">${X.dayCard('case', C)}</div><p class="more">All <a href="/cases/">${d.CASES.length} cases</a></p>`, 'h-case')}
 </div><div>
 ${wide('Person of the day', `<div id="d-person">${X.dayCard('person', P)}</div><p class="more">More <a href="/people/">profiles</a></p>`, 'h-person')}
