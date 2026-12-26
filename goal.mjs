@@ -9,6 +9,7 @@ import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { KINDS, ROWS, ROOT, load, autoNews, entries, ledger, cites, partsOf, joinRows, sentences, bare, words, style, opening, linksIn, textOf, slug } from './tools/lib.mjs';
+import { rows as numberRows, citations, dose, unitDose, list, problems as numberProblems } from './tools/numbers.mjs';
 import { cached, holds } from './tools/read.mjs';
 
 const DAY = 864e5, args = process.argv.slice(2), flag = n => args.find(a => a.startsWith(`--${n}`));
@@ -33,6 +34,28 @@ const GATES = {
   }],
   2: ['Ledger', root => {
     const d = load(root), bad = []; let claims = 0, voice = 0, seen = 0, unseen = 0, waiting = 0;
+    function checkQuote(ref, claim, e) {
+      if (!d.SOURCES[e.source]) bad.push(`${ref}: unknown source ${e.source}`);
+      if (e.unmatched) waiting++;
+      if (!e.quote?.trim() || e.quote.split(/\s+/).length > 25) bad.push(`${ref}: no quote, or one over 25 words, for "${claim.slice(0, 50)}"`);
+      else if (d.SOURCES[e.source]) { const p = cached(d.SOURCES[e.source][1]); if (!p) unseen++; else { seen++; if (!holds(p.text, e.quote)) bad.push(`${ref}: the quote is not on the page ${e.source}: "${e.quote.slice(0, 60)}"`); } }
+      if (!/^\d{4}-\d\d-\d\d$/.test(e.checked ?? '') || age(e.checked) < -1) bad.push(`${ref}: no date for "${claim.slice(0, 50)}"`);
+    }
+    const ledgerNumbers = json(root,'evidence/_numbers.json');
+    if (JSON.stringify(ledgerNumbers) !== JSON.stringify(d.NUMBERS)) bad.push('Drug numbers differ from their ledger');
+    bad.push(...numberProblems(d));
+    for (const x of d.NUMBERS.drugs) for (const {key,v} of numberRows(x)) {
+      const ref = 'numbers-' + x.id + '.' + key;
+      const refs = citations(v);
+      if (refs.length) claims++;
+      for (const a of refs) checkQuote(ref, String(v.value), {...a, checked:d.NUMBERS.generated});
+      if (unitDose(v.unit)) bad.push(ref + ': outside studied, ' + unitDose(v.unit));
+      for (const t of [...list(v.note),...refs.slice(1).flatMap(a => list(a.note))]) {
+        const note = typeof t === 'string' ? t : JSON.stringify(t);
+        const amount = dose(note.replace(/\b(?:mL|L)\/kg\b/g,'volume'));
+        if (amount) bad.push(ref + ': outside studied, ' + amount);
+      }
+    }
     for (const [ref, rows, parts, isEntry] of booked(root, d)) {
       if (!rows) { bad.push(`${ref}: no ledger`); continue; }
       let c = 0, v = 0;
@@ -45,11 +68,7 @@ const GATES = {
         const cs = cites(r);
         if (r.type !== 'claim' || !cs.length) bad.push(`${ref}: no source for "${r.text.slice(0, 50)}"`);
         for (const e of cs) {
-          if (!d.SOURCES[e.source]) bad.push(`${ref}: unknown source ${e.source}`);
-          if (e.unmatched) waiting++;
-          if (!e.quote?.trim() || e.quote.split(/\s+/).length > 25) bad.push(`${ref}: no quote, or one over 25 words, for "${r.text.slice(0, 50)}"`);
-          else if (d.SOURCES[e.source]) { const p = cached(d.SOURCES[e.source][1]); if (!p) unseen++; else { seen++; if (!holds(p.text, e.quote)) bad.push(`${ref}: the quote is not on the page ${e.source}: "${e.quote.slice(0, 60)}"`); } }
-          if (!/^\d{4}-\d\d-\d\d$/.test(e.checked ?? '') || age(e.checked) < -1) bad.push(`${ref}: no date for "${r.text.slice(0, 50)}"`);
+          checkQuote(ref, r.text, e);
         }
       }
       claims += c; voice += v;
@@ -63,6 +82,12 @@ const GATES = {
     for (const [k, s] of Object.entries(d.SOURCES)) if (!/^[ABCD]$/.test(s[2] ?? '')) bad.push(`source ${k} has no grade`);
     for (const { x, ref } of all) if (!(x.sources ?? []).some(k => 'AB'.includes(d.SOURCES[k]?.[2] ?? '-'))) x.excuse ? excused.push(ref) : bad.push(`${ref} has no grade A or B source`);
     for (const x of d.DRUGS) for (const r of (ledger(root, 'drug', x.id) ?? []).filter(r => r.part === 'dose')) if (!cites(r).some(c => d.SOURCES[c.source]?.[2] === 'A')) bad.push(`drug-${x.id}: a dose with no grade A source: ${r.text.slice(0, 50)}`);
+    for (const x of d.NUMBERS.drugs) for (const {key,v} of numberRows(x)) {
+      const refs = citations(v);
+      if (refs.length && !refs.some(a => /^[AB]$/.test(d.SOURCES[a.source]?.[2])))
+        bad.push('numbers-' + x.id + '.' + key + ' has no grade A or B source');
+      for (const a of refs) if (!Object.hasOwn(d.SOURCES,a.source)) bad.push('Unknown numbers source ' + a.source);
+    }
     if (excused.length > all.length * .05) bad.push(`${excused.length} entries are excused, which is more than 5%`);
     return { bad, note: `${all.length} entries, ${excused.length} excused` };
   }],
@@ -277,9 +302,15 @@ async function selftest() {
     console.log(`${hit ? 'CAUGHT' : 'MISSED'}  ${String(n).padStart(2)} ${GATES[n][0].padEnd(13)} planted ${what}${hit ? `. The gate said: ${hit.slice(0, 110)}` : `. New problems: ${fresh.slice(0, 2).join(' | ') || 'none'}`}`);
     rmSync(copy, { recursive: true, force: true });
   }
+  const copy = join(base,'plain');
+  cpSync(BASE,copy,{recursive:true});
+  edit(copy,'data/numbers.js',t => t + "\nNUMBERS.drugs[0].plain += ' They gave 50 mg.';\n");
+  const hit = (await run(copy,['1']))[1].bad.find(t => /\.plain: looks like a dose: 50 mg/.test(t));
+  console.log((hit ? 'CAUGHT' : 'MISSED') + '  dose in a numbers plain line');
+  if (!hit) process.exitCode = 1;
   rmSync(base, { recursive: true, force: true });
   console.log(`\nSELFTEST ${caught}/16 CAUGHT`);
-  process.exit(caught === 16 ? 0 : 1);
+  process.exit(caught === 16 && hit ? 0 : 1);
 }
 
 // The gates read their own copy, built here from the working files. A preview or a second build that replaces dist/ in the middle of a run cannot take a page away from them.

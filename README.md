@@ -26,6 +26,12 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
   - `tools/browser.mjs` runs the browser checks
   - `tools/preview.mjs` packs every page into a phone preview for a viewer with no real addresses, and `tools/preview-check.mjs` tries it at 320, 390 and 400 pixels
 
+## Drug numbers
+
+Keep this work on `numbers` until an anesthesiologist has read it. Run `node tools/numbers.mjs import ~/Downloads/drug-numbers-ten.json` with the current file name. This replaces `data/numbers.js` and `evidence/_numbers.json` and adds new addresses to `data/sources.js`. Run `node tools/links.mjs` for new addresses. The importer reports ignored keys. Review any spec sheet differences in `NEEDS-OWNER.md`.
+
+`tools/number-views.mjs` builds the drug boxes, comparisons and static sort orders. The open data files keep the original figures, units and quotations. In numbers, only the studied text may describe what subjects received. Gate 2 checks quotes against the same saved pages as the entry ledgers and reports study doses outside their field.
+
 ## Add or change an entry
 
 1. Write it in the form that `tools/ENTRY-FORM.md` describes, in a scratch file.

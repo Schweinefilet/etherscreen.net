@@ -1,4 +1,6 @@
 // The pages that are worked out from the data and not written: countries, news, reports, trees, compare, the search index and the open data.
+import { comparison, numberPages } from './number-views.mjs';
+import { rows, list, dose } from './numbers.mjs';
 import { KINDS, ROWS, bare, slug, partsOf, words, linksIn } from './lib.mjs';
 
 export function setup(c) {
@@ -63,7 +65,7 @@ export function setup(c) {
   };
 
   const compareIndex = () => Object.fromEntries([
-    ...d.DRUGS.map(x => ['drug-' + x.id, { n: x.name, k: 'Drugs', u: `/drugs/${x.id}/`, f: [['Class', d.CLASSES[x.cls][0]], ['Year', `${x.year}, ${x.yearIs}`], ['Who', x.who], ['Status', d.STATUS[x.status][0]], ...(x.spec?.formula ? [['Formula', x.spec.formula]] : []), ...Object.entries(c.SPEC).filter(([k]) => x.spec?.[k]).map(([k, l]) => [l, bare(x.spec[k])]), ['In a line', bare(x.one)]] }]),
+    ...d.DRUGS.map(x => ['drug-' + x.id, { n: x.name, k: 'Drugs', u: `/drugs/${x.id}/`, f: [['Class', d.CLASSES[x.cls][0]], ['Year', `${x.year}, ${x.yearIs}`], ['Who', x.who], ['Status', d.STATUS[x.status][0]], ...(x.spec?.formula ? [['Formula', x.spec.formula]] : []), ...Object.entries(c.SPEC).filter(([k]) => x.spec?.[k]).map(([k, l]) => [l, bare(x.spec[k])]), ...comparison(d,x), ['In a line', bare(x.one)]] }]),
     ...d.PEOPLE.map(x => ['person-' + x.id, { n: x.name, k: 'People', u: `/people/${x.id}/`, f: [['Life', x.life], ['Country', x.country], ['In a line', bare(x.one)]] }]),
     ...known.map(p => ['country-' + p.id, { n: p.name, k: 'Countries', u: `/countries/${p.id}/`, f: countryFacts(p).filter(f => f[1]).map(([k, v]) => [k, v.replace(/<[^>]+>/g, '')]) }])
   ]);
@@ -73,12 +75,12 @@ export function setup(c) {
 
   // The open data: one JSON and one CSV file for each table. The same list makes the files and the page that explains them.
   const tables = () => [...Object.entries(KINDS), ...Object.entries(ROWS)].filter(([k, K]) => k !== 'page' && d[K.list].length).map(([k, K]) => [K.file, k === 'term' ? 'Terms' : k === 'event' ? 'Timeline' : k === 'news' ? 'News' : k === 'country' ? 'Written histories of countries' : K.title, K]);
-  const downloads = () => `<ul class="links">${[...tables(), ['workforce', 'Who gives anesthesia, by country'], ['sources', 'Sources']].map(([f, t]) => `<li>${t}: <a href="/data/${f}.json">JSON</a>, <a href="/data/${f}.csv">CSV</a></li>`).join('')}</ul>`;
+  const downloads = () => `<p><a href="/numbers/">Drug numbers</a> give the study group, units, source keys and quotes. JSON groups figures by drug. CSV has one row per field or organ. Match source keys to Sources. The comparison number is for sorting. See the drug numbers table for the weight used in conversions.</p><ul class="links">${[...tables(), ['numbers', 'Drug numbers'], ['workforce', 'Who gives anesthesia, by country'], ['sources', 'Sources']].map(([f, t]) => `<li>${t}: <a href="/data/${f}.json">JSON</a>, <a href="/data/${f}.csv">CSV</a></li>`).join('')}</ul>`;
 
   const siteText = (id, title, html, desc) => ({ path: id, title, section: 'This site', desc, active: id, body: page(title, `<div class="body${['about', 'method', 'corrections', 'disclaimer'].includes(id) ? ' halves' : ''}">${html}</div>`) });
 
   const nav = () => [
-    ['Drugs', [['Drug database', 'drugs'], ...(hasTrees ? [['Family trees', 'trees']] : []), ['Formulary reports', 'reports'], ['The graveyard', 'graveyard'], ['Label color code', 'labels']]],
+    ['Drugs', [['Drug database', 'drugs'], ['Numbers', 'numbers'], ...(hasTrees ? [['Family trees', 'trees']] : []), ['Formulary reports', 'reports'], ['The graveyard', 'graveyard'], ['Label color code', 'labels']]],
     ['Practice', [['Fields', 'fields', 'FIELDS'], ['Techniques', 'techniques', 'TECHNIQUES'], ['Ideas', 'ideas', 'IDEAS'], ['The job', 'job', 'JOB'], ['Kit', 'kit'], ['Waveforms', 'waveforms', 'WAVEFORMS'], ['Terms and slang', 'terms']]],
     ['History', [['People', 'people'], ['Case files', 'cases'], ['Timeline', 'timeline'], ['Documents', 'documents', 'DOCUMENTS'], ['Places', 'places', 'PLACES'], ['Hard history', 'hard-history', 'HARD'], ['Culture', 'culture', 'CULTURE'], ['Myths', 'myths', 'MYTHS']]],
     ['World', [['Access map', 'access'], ['Countries', 'countries'], ['Death rates', 'mortality'], ['News', 'news']]],
@@ -95,7 +97,7 @@ export function setup(c) {
   const bigTable = () => `<details class="map-table"><summary>Every country in a table</summary><div class="scroll" tabindex="0" role="region" aria-label="Table of countries">${table(['Country', 'Doctors', 'Nurses and others', '2016 survey'], known.map(p => [`<a href="/countries/${p.id}/">${p.name}</a>`, p.rate === undefined ? 'No newer figure' : p.rate + (p.survey === undefined ? '' : ` (survey: ${p.survey})`), p.others ?? 'Not reported', p.rate2016 ?? '']), '')}</div></details>`;
 
   const pages = ({ prosePage, entryPage, simpleSources }) => {
-    const out = [];
+    const out = numberPages(c);
     const acc = t => `${mapHtml()}<div class="cols access"><div>${t}</div><div>${box('A few to compare', bars(d.FIGURES.compare.map(k => [byCode[k].name, byCode[k].value]), 40))}</div></div>${bigTable()}`;
     out.push(prosePage('access', acc, { section: 'World', scripts: ['map.js'] }) ?? { path: 'access', title: 'Access', section: 'World', desc: 'Who gives anesthesia, country by country.', scripts: ['map.js'], body: page('Access', acc('')) + simpleSources(d.FIGURES.accessSources) });
     const dr = d.FIGURES.deaths, mort = t => t + bars(dr.rows, Math.max(...dr.rows.map(r => r[1]))) + '<p class="mute">Deaths per million anesthetics.</p>';
@@ -138,6 +140,18 @@ export function setup(c) {
     const csv = rows => { const h = [...new Set(rows.flatMap(r => Object.keys(r)))]; return [h.join(','), ...rows.map(r => h.map(k => { const v = r[k] === undefined ? '' : String(typeof r[k] === 'object' ? JSON.stringify(r[k]) : r[k]); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; }).join(','))].join('\n') + '\n'; };
     const clean = x => Object.fromEntries(Object.entries(x).filter(([, v]) => v !== undefined).map(([k, v]) => [k, typeof v === 'string' ? bare(v) : k === 'spec' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, bare(b)])) : v]));
     for (const [file, , K] of tables()) { const l = d[K.list].map(clean); f[`data/${file}.json`] = l; f[`data/${file}.csv`] = csv(l); }
+    // Notes are optional. Keep dose-bearing editorial notes in the private ledger.
+    const exported = structuredClone(d.NUMBERS.drugs);
+    for (const x of exported) for (const {v} of rows(x)) if (v.note) {
+      v.note = list(v.note).filter(t => !dose(JSON.stringify(t)));
+      if (!v.note.length) delete v.note;
+    }
+    f['data/numbers.json'] = exported;
+    f['data/numbers.csv'] = csv(exported.flatMap(x => rows(x).map(({group,key,v}) => ({
+      id:x.id, name:x.name, plain:x.plain, route:x.route, group, key,
+      ...Object.fromEntries(Object.entries(v).filter(([k]) => k !== 'compare')),
+      n:v.compare?.n, common_unit:v.compare?.unit, converted:v.compare?.converted, comparable:v.compare?.comparable, why:v.compare?.why
+    }))));
     const wf = known.map(p => ({ code: p.code, name: p.name, doctors: p.doctors, rate: p.rate, others: p.others, rate2016: p.rate2016, survey: p.survey, from: p.from })); f['data/workforce.json'] = wf; f['data/workforce.csv'] = csv(wf);
     const src = Object.entries(d.SOURCES).map(([key, s]) => ({ key, label: s[0], address: s[1], grade: s[2] })); f['data/sources.json'] = src; f['data/sources.csv'] = csv(src);
     return f;

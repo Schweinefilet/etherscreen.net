@@ -213,3 +213,8 @@ summary{min-height:44px}
 .pn{clear:both}
 @media(max-width:600px){.molecule{float:none;width:auto;margin:4px 0 14px}}
 @media print{:root{color-scheme:light}body{background:#fff;font-size:11pt}.screen,nav,footer,.skip,.pn,.more,.peek,.back,.map-tools,.f{display:none!important}.w{max-width:none;padding:0}main{padding:0;margin:0}.cols{display:block}.box{break-inside:avoid-page}.box>h1,.box>h2{background:none;color:#000;border-bottom:1px solid #000;padding:2px 0;border-radius:0}.in{border:0;padding:6px 0}.body p{font-size:11pt;max-width:none}.notes a:not(.back)::after{content:" (" attr(href) ")";font-size:9pt;word-break:break-all}a{color:#000}}
+.figures dl,.drug-figures{overflow-wrap:anywhere}
+.figures dl{gap:12px 8px}
+.versus td{white-space:pre-line}
+@media(max-width:600px){.drug-figures td{padding:4px 0}.drug-figures td::before{display:block;float:none;width:auto;margin:0}}
+@media(min-width:601px){.drug-figures{table-layout:fixed}.drug-figures th:first-child{width:15%}.drug-figures th:nth-child(2){width:26%}}

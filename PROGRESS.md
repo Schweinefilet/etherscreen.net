@@ -2,6 +2,18 @@
 
 The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
+## Drug numbers, December 26, 2026
+
+Work on numbers only. Keep this branch out of main and live until an anesthesiologist has read the figures. Started from b795d11 and fast forwarded numbers to include the link checks in 323cc43. No release.
+
+From ~/etherscreen-numbers run `node tools/numbers.mjs import ~/Downloads/drug-numbers-54.json` with the replacement file name. Then build again. The ten drug sample has 186 rows and 148 quoted values. The boxes, static table, Compare and both downloads use the same import. MAC and blood gas appear in Numbers when present. Differences go to NEEDS-OWNER.md. Organ rows use direction. Timing uses the route in the row or its evidence, then the drug route. The four sort orders have static links. Values limited to a class sort within that class. Unranked figures follow ranked ones. Blanks come last.
+
+The file supplied five search references without a quoted value. Kept the full bibliography. A numeric reference absent from the list was PubMed 8122251. Opened it and matched the Hoshi quote. The importer requires a saved matching record before adding a new numeric reference. Ignored file.note, file.corrections, file.organ_note, units.note, units.columns and drug.formula. Each comparison gives its own unit. The weight basis comes from the file. The existing spec sheet supplies the formula.
+
+The original values, units and quotes stay intact. The pages keep amounts in study context. The downloads preserve the original units and quotations even where these contain amounts. Notes flagged as possible doses stay out of the downloads and page text. Gate 2 reports doses outside studied in the input. See NEEDS-OWNER.md before use.
+
+The board went from 14 of 16 to 15 of 16. Links passed. Ledger still fails on five cipepofol quotes and 14 new findings. Three further excerpts from one bupivacaine paper were unavailable. No target changed. The self-test caught the plain line dose and all 16 original faults. Checked the ten ids in all four places, every exported value, unit, study group and quote, all four sort orders with scripts off and both widths on Numbers, propofol, sevoflurane and ether. Tested invalid imports, source collisions, optional lists, a spec conflict and repeat imports in a copy. The full browser run opened 543 pages at three widths in both themes. The heaviest entry was 144 KB.
+
 ## Current handoff, December 26, 2026
 
 After an outside review of the live site, released to `live` on December 26, 2026 at the owner’s ask (790366c): a line under every dose says that no anesthesiologist has reviewed it. Propofol names the infusion syndrome in its text and has the label’s doses for older, sicker and younger patients and for sedation. The cipepofol entry, its event and its news item now rest on the FDA label, letter and approvals list, and Xtalks and Drugs.com are gone. The method page says what the second readers did, with 19 samples, 920 claims and 78 misses, and that they were AI models. Teasers of case files open with the summary line, so none leaves out the death. The today panel no longer says that nothing is logged. The four pages of plain text about the site run in two columns on a wide screen. About names Keith Duong, and About and Corrections give corrections@etherscreen.net, both at the owner’s ask. The new quotes were read through a tool that tidies text, so run `node tools/online.mjs` and `node tools/links.mjs` on the Mac. Gate 7 fails until then on labCyp, fdaNovel26, cypLetter and hu26.

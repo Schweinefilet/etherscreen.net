@@ -1,4 +1,9 @@
 {
+ "8122251": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8122251/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
  "cse23": {
   "url": "https://www.binasss.sa.cr/bibliotecas/bhm/jun23/57.pdf",
   "checked": "2026-12-26",
@@ -7242,6 +7247,97 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/10858837/",
   "checked": "2026-12-26",
   "status": 203,
+  "ok": true
+ },
+ "dmPro": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5cec3b97-5183-4a9d-accd-21e76c99d3dd&type=display",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mazoit99": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10073737/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "deruiter81": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7224720/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "meuldEto": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/962425/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "clements82": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7097501/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "clements81": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7459184/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "dayton83": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6884418/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "dmMid": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=737361a0-8db1-4d3c-ba5e-44df3f49fa22",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "greenblatt84": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6742481/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mcclain80": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7389247/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "meuldFen": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6214227/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "wiesner96": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8702049/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "roy02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12411790/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "torda97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9209610/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "pfizerRoc": {
+  "url": "https://www.pfizermedical.com/rocuronium-bromide-injection/clinical-pharmacology",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "strum87": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3605675/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "burmBup": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1364857",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "strichartz90": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2375517/",
+  "checked": "2026-12-26",
   "ok": true
  }
 }
