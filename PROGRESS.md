@@ -16,6 +16,7 @@ At the owner’s ask the whole site was read for uneven formatting and misplaced
 - Sources: 1,536 labels follow one pattern, and 65 cut titles were completed.
 - Errors fixed on the way are on the corrections page.
 - Left as they are: entries that overlap, because ids are permanent, the groups of the menu, and routes for curare, remifentanil and gantacurium, because no source was found.
+- Released to `live` at 6c21aa3. All 16 gates, the self-test and the preview check passed, and every address in the public sitemap answered.
 - The ether page weighs just under 150 KB. Gate 11 reads 158 KB when the browser happens to fetch the tab icon inside the count, so run it by itself before believing a failure.
 
 ## Drug page layout, December 26, 2026
