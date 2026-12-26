@@ -1,670 +1,715 @@
 {
  "scope": "m1",
- "seed": 756164,
- "drawn": "2026-12-26T02:47:21.348Z",
+ "seed": 120658,
+ "drawn": "2026-12-26T02:50:26.790Z",
  "rows": [
   {
    "row": 1,
-   "ref": "drug-methadone",
-   "part": "spec.route",
-   "text": "Intravenous in anesthesia, and by mouth",
-   "reads": "Intravenous in anesthesia, and by mouth",
+   "ref": "person-pirogov",
+   "part": "one",
+   "text": "Nikolay Pirogov gave ether to wounded soldiers in the Caucasus in the summer of 1847.",
+   "reads": "Nikolay Pirogov gave ether to wounded soldiers in the Caucasus in the summer of 1847.",
    "sources": [
     {
-     "key": "labMtd",
-     "address": "https://www.drugs.com/pro/methadone-injection.html",
-     "quote": "the usual intravenous methadone starting dose"
-    },
-    {
-     "key": "whoEml",
-     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
-     "quote": "Oral liquid: 5 mg/5 mL; 10 mg/5 mL (hydrochloride)."
+     "key": "houghtonWar",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/16800222/",
+     "quote": "Pirogoff taught and used ether anaesthesia on active service with the Russian forces in the Caucasus in the summer of 1847"
     }
    ]
   },
   {
    "row": 2,
-   "ref": "place-kaye-museum",
+   "ref": "doc-safar-mouth-to-mouth",
    "part": "body",
-   "text": "The 2023 assessment calls it the Geoffrey Kaye Museum of Anaesthetic History.",
-   "reads": "The 2023 assessment calls it the Geoffrey Kaye Museum of Anaesthetic History.",
+   "text": "[[person-safar|Safar]] ran an experiment at Baltimore City Hospital on a Saturday in December 1956.",
+   "reads": "Safar ran an experiment at Baltimore City Hospital on a Saturday in December 1956.",
    "sources": [
     {
-     "key": "gk1",
-     "address": "https://www.anzca.edu.au/resources/museum/significance-assessment-april-2023.pdf",
-     "quote": "The Geoffrey Kaye Museum of Anaesthetic History is owned and managed"
+     "key": "metroSafar",
+     "address": "https://www.metrotimes.com/arts/the-breath-of-life-dr-peter-safar-2177805/",
+     "quote": "One Saturday in December 1956, Dr. Peter Safar made history at Baltimore City Hospital"
     }
    ]
   },
   {
    "row": 3,
-   "ref": "term-epidural-space",
-   "part": "text",
-   "text": "The needle has reached it when the resistance to the syringe suddenly gives way.",
-   "reads": "The needle has reached it when the resistance to the syringe suddenly gives way.",
+   "ref": "person-eziashi",
+   "part": "body",
+   "text": "In 1971 they started a course that trained nurses to give anesthetics, because the country had [[access|far too few people]] who could.",
+   "reads": "In 1971 they started a course that trained nurses to give anesthetics, because the country had far too few people who could.",
    "sources": [
     {
-     "key": "tLoBianco26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770769",
-     "quote": "the epidural space is identified by loss of resistance (LOR) to saline or to air."
+     "key": "unnEziashi",
+     "address": "https://medicalsc.unn.edu.ng/anaesthesia-2/",
+     "quote": "developed and ran the Post Basic Nurse Anaesthetists program"
+    },
+    {
+     "key": "unnEziashi",
+     "address": "https://medicalsc.unn.edu.ng/anaesthesia-2/",
+     "quote": "immediately after the Nigerian Civil War in 1971"
+    },
+    {
+     "key": "unnEziashi",
+     "address": "https://medicalsc.unn.edu.ng/anaesthesia-2/",
+     "quote": "to help alleviate the acute anaesthesia manpower shortage experienced at the time"
     }
    ]
   },
   {
    "row": 4,
-   "ref": "idea-consciousness",
-   "part": "body",
-   "text": "Their answer was that anesthetics seem to take consciousness away when they stop the brain from joining up information.",
-   "reads": "Their answer was that anesthetics seem to take consciousness away when they stop the brain from joining up information.",
+   "ref": "event-1946-huber-patent",
+   "part": "text",
+   "text": "The dentist Ralph Huber gets an American patent on the curved needle tip that [[person-tuohy|Edward Tuohy]] used in [[kit-tuohy-needle|his needle]].",
+   "reads": "The dentist Ralph Huber gets an American patent on the curved needle tip that Edward Tuohy used in his needle.",
    "sources": [
     {
-     "key": "alkire08",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/18988836/",
-     "quote": "anesthetics seem to cause unconsciousness when they block the brain's ability to integrate information"
+     "key": "martiniTuohy",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/01/EDWARD1.pdf",
+     "quote": "Huber RL. United States Patent 2,409,979 hypoder"
+    },
+    {
+     "key": "martiniTuohy",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/01/EDWARD1.pdf",
+     "quote": "Issued October 22, 1946"
+    },
+    {
+     "key": "huberBio",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15293720/",
+     "quote": "Ralph L. Huber, a Seattle dentist, was the inventor of this widely used needle."
+    },
+    {
+     "key": "martiniTuohy",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/01/EDWARD1.pdf",
+     "quote": "a Huber point, a curved tip"
     }
    ]
   },
   {
    "row": 5,
-   "ref": "term-bronchospasm",
-   "part": "text",
-   "text": "A tightening of the airways in the lungs, often with wheezing.",
-   "reads": "A tightening of the airways in the lungs, often with wheezing.",
+   "ref": "tech-caudal",
+   "part": "body",
+   "text": "A single dose wears off soon, so doctors add a drug such as [[drug-dexmedetomidine|dexmedetomidine]] to stretch it.",
+   "reads": "A single dose wears off soon, so doctors add a drug such as dexmedetomidine to stretch it.",
    "sources": [
     {
-     "key": "bronchoStat",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/31536291/",
-     "quote": "smooth muscle constriction of the small airways. Clinically this manifests as wheezing."
+     "key": "caudalKids",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12811509",
+     "quote": "the limited duration of action of local anesthetics by themselves necessitates the addition of adjuvants to prolong postoperative pain relief. Among them, clonidine and dexmedetomidine"
     }
    ]
   },
   {
    "row": 6,
-   "ref": "drug-mepivacaine",
-   "part": "dose",
-   "text": "For a block of the nerves in the neck, to the arm or between the ribs in an adult, 5 to 40 mL of a 1 percent solution.",
-   "reads": "For a block of the nerves in the neck, to the arm or between the ribs in an adult, 5 to 40 mL of a 1 percent solution.",
+   "ref": "culture-gillray-laughing-gas",
+   "part": "body",
+   "text": "An explosion bursts his breeches.",
+   "reads": "An explosion bursts his breeches.",
    "sources": [
     {
-     "key": "mepiLab",
-     "address": "https://www.drugs.com/pro/polocaine.html",
-     "quote": "Cervical, brachial, intercostal nerve block 1% (10 mg/mL) 5 mL to 40 mL 50 mg to 400 mg"
+     "key": "welG",
+     "address": "https://wellcomecollection.org/works/watu9tbc",
+     "quote": "Sir J.C. Hippisley whose breeches are burst by a fiery explosion"
     }
    ]
   },
   {
    "row": 7,
-   "ref": "idea-apgar",
-   "part": "one",
-   "text": "The Apgar score rates a newborn baby on five signs, minutes after birth.",
-   "reads": "The Apgar score rates a newborn baby on five signs, minutes after birth.",
+   "ref": "drug-flumazenil",
+   "part": "spec.family",
+   "text": "Imidazobenzodiazepine",
+   "reads": "Imidazobenzodiazepine",
    "sources": [
     {
-     "key": "apc",
-     "address": "https://www.cuimc.columbia.edu/news/virginia-apgars-legacy-continues-50-years-after-her-death",
-     "quote": "The Apgar Score measures a newborn’s color, heart rate, reflexes, muscle tone, and respiration."
-    },
-    {
-     "key": "apgStat",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/29262097/",
-     "quote": "The score is recorded at 1 and 5 minutes after delivery"
+     "key": "labFlum",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8175c1eb-80af-48f1-813c-c8f0e736d894",
+     "quote": "Flumazenil, an imidazobenzodiazepine derivative"
     }
    ]
   },
   {
    "row": 8,
-   "ref": "culture-great-moment",
-   "part": "one",
-   "text": "Preston Sturges made a film in 1944 about William Morton and the discovery of ether anesthesia.",
-   "reads": "Preston Sturges made a film in 1944 about William Morton and the discovery of ether anesthesia.",
+   "ref": "term-locum",
+   "part": "text",
+   "text": "Short for locum tenens, a doctor who fills in for a while.",
+   "reads": "Short for locum tenens, a doctor who fills in for a while.",
    "sources": [
     {
-     "key": "tcmGM",
-     "address": "https://www.tcm.com/articles/88175/the-great-moment",
-     "quote": "The Great Moment (1944), Sturges' one movie of the period that wasn't an all-out comedy"
+     "key": "tFerreira24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11020646",
+     "quote": "locum tenens (LT) physicians, commonly referred to as “locums”"
     },
     {
-     "key": "tcmGM",
-     "address": "https://www.tcm.com/articles/88175/the-great-moment",
-     "quote": "The film tells the true story of W.T.G. Morton, the Boston dentist"
+     "key": "tFerreira24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11020646",
+     "quote": "work in a temporary capacity to fill vacancies"
     }
    ]
   },
   {
    "row": 9,
-   "ref": "drug-tsusensan",
+   "ref": "place-chesterfield",
    "part": "body",
-   "text": "Hanaoka wanted to remove the tumor and spare the breast.",
-   "reads": "Hanaoka wanted to remove the tumor and spare the breast.",
+   "text": "The Court of Appeal accepted in 1954 that phenol had leaked in through cracks nobody could see.",
+   "reads": "The Court of Appeal accepted in 1954 that phenol had leaked in through cracks nobody could see.",
    "sources": [
     {
-     "key": "matsuki1804",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/30549786/",
-     "quote": "had the idea to excise a breast cancer tumor and not to perform a breast amputation"
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "percolated through a crack in each ampoule"
+    },
+    {
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "invisible cracks"
     }
    ]
   },
   {
    "row": 10,
-   "ref": "case-bristol",
-   "part": "happened",
-   "text": "Stephen Bolsin, an anesthesiologist at the Bristol Royal Infirmary, first wrote to the chief executive in 1990.",
-   "reads": "Stephen Bolsin, an anesthesiologist at the Bristol Royal Infirmary, first wrote to the chief executive in 1990.",
+   "ref": "event-2007-ibsen-dies",
+   "part": "text",
+   "text": "[[person-ibsen|Bjørn Ibsen]] dies on a morning walk in his garden.",
+   "reads": "Bjørn Ibsen dies on a morning walk in his garden.",
    "sources": [
     {
-     "key": "brisReport",
-     "address": "https://bristol-inquiry.org.uk/final_report/the_report.pdf",
-     "quote": "Dr Bolsin first wrote to Dr Roylance in 1990"
-    },
-    {
-     "key": "brisReport",
-     "address": "https://bristol-inquiry.org.uk/final_report/the_report.pdf",
-     "quote": "Dr Bolsin, consultant anaesthetist at the BRI"
-    },
-    {
-     "key": "brisReport",
-     "address": "https://bristol-inquiry.org.uk/final_report/the_report.pdf",
-     "quote": "Dr Roylance, the Chief Executive of the Trust"
+     "key": "ibsen24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411485",
+     "quote": "On August 7, 2007, while taking a morning stroll in his garden, Bjørn Ibsen passed away"
     }
    ]
   },
   {
    "row": 11,
-   "ref": "event-1995-cisatracurium",
-   "part": "text",
-   "text": "The FDA approves [[drug-cisatracurium|cisatracurium]], sold as Nimbex.",
-   "reads": "The FDA approves cisatracurium, sold as Nimbex.",
+   "ref": "person-serturner",
+   "part": "body",
+   "text": "The French chemist Gay-Lussac read that paper and had it translated.",
+   "reads": "The French chemist Gay-Lussac read that paper and had it translated.",
    "sources": [
     {
-     "key": "cisFda",
-     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020551",
-     "quote": "12/15/1995 ORIG-1 Approval"
+     "key": "meyerMorphin",
+     "address": "https://www.pharmazeutische-zeitung.de/inhalt-16-2004/titel-16-2004/",
+     "quote": "Auf diese zweite Publikation wurde der französische Chemiker und Herausgeber der Zeitschrift Annales de chimie et de physique, Louis-Joseph Gay-Lussac, aufmerksam"
     },
     {
-     "key": "cisFda",
-     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020551",
-     "quote": "NIMBEX CISATRACURIUM BESYLATE"
+     "key": "meyerMorphin",
+     "address": "https://www.pharmazeutische-zeitung.de/inhalt-16-2004/titel-16-2004/",
+     "quote": "Er erkannte die Bedeutung Sertürners Entdeckung, nach der in Europa nach wie vor fieberhaft gesucht wurde, und veranlasste eine Übersetzung"
     }
    ]
   },
   {
    "row": 12,
-   "ref": "case-woolley-roe",
-   "part": "happened",
-   "text": "They sued the hospital and Graham.",
-   "reads": "They sued the hospital and Graham.",
+   "ref": "drug-methoxyflurane",
+   "part": "body",
+   "text": "The body breaks it down to fluoride, which damaged kidneys, and the damage grew with the dose.",
+   "reads": "The body breaks it down to fluoride, which damaged kidneys, and the damage grew with the dose.",
    "sources": [
     {
-     "key": "roeCourt",
-     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
-     "quote": "The second Defendant is the anaesthetist"
+     "key": "porter",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6200081",
+     "quote": "the nephrotoxicity was a dose-related complication caused by fluoride ions"
     }
    ]
   },
   {
    "row": 13,
-   "ref": "event-1958-acupuncture",
-   "part": "text",
-   "text": "Doctors at Shanghai First People’s Hospital take out tonsils with [[tech-acupuncture|acupuncture]] as the only anesthetic.",
-   "reads": "Doctors at Shanghai First People’s Hospital take out tonsils with acupuncture as the only anesthetic.",
+   "ref": "person-cooper",
+   "part": "body",
+   "text": "He later directed the Center for Medical Simulation in Cambridge, Massachusetts.",
+   "reads": "He later directed the Center for Medical Simulation in Cambridge, Massachusetts.",
    "sources": [
     {
-     "key": "acuMed",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6416101",
-     "quote": "On August 30, 1958, Department of Otorhinolaryngology of Shanghai First People's Hospital performed traditional acupuncture"
-    },
-    {
-     "key": "acuMed",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6416101",
-     "quote": "during patient tonsillectomy"
-    },
-    {
-     "key": "acuMed",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6416101",
-     "quote": "acupuncture analgesia was solely used"
+     "key": "cooperStory",
+     "address": "https://psnet.ahrq.gov/perspective/getting-patient-safety-personal-story",
+     "quote": "Director, Center for Medical Simulation, Cambridge, MA"
     }
    ]
   },
   {
    "row": 14,
-   "ref": "idea-mallampati",
-   "part": "body",
-   "text": "For a poor view of the voice box, the best at spotting trouble was another test, which asks patients to bite their upper lip.",
-   "reads": "For a poor view of the voice box, the best at spotting trouble was another test, which asks patients to bite their upper lip.",
+   "ref": "drug-atropine",
+   "part": "works",
+   "text": "Atropine blocks muscarinic receptors, where the messenger acetylcholine slows the heart and starts saliva.",
+   "reads": "Atropine blocks muscarinic receptors, where the messenger acetylcholine slows the heart and starts saliva.",
    "sources": [
     {
-     "key": "roth18",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/29761867/",
-     "quote": "The upper lip bite test for diagnosing difficult laryngoscopy provided the highest sensitivity compared to the other tests"
+     "key": "labAtro",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbfdf718-befe-ad22-e053-6294a90a3715",
+     "quote": "Atropine is an antimuscarinic agent since it antagonizes the muscarine-like actions of acetylcholine and other choline esters."
     },
     {
-     "key": "lipBite",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9549682",
-     "quote": "patients were asked to bite their upper lip with lower incisors"
+     "key": "labAtro",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbfdf718-befe-ad22-e053-6294a90a3715",
+     "quote": "as an antisialagogue, an antivagal agent"
     }
    ]
   },
   {
    "row": 15,
-   "ref": "kit-brain-monitor",
+   "ref": "country-zambia",
    "part": "body",
-   "text": "Guidance by brain waves did not reduce confusion in one, and light anesthesia did not reduce deaths in the other.",
-   "reads": "Guidance by brain waves did not reduce confusion in one, and light anesthesia did not reduce deaths in the other.",
+   "text": "The anesthesiologists there had not yet taken charge of treating [[idea-pain|pain]].",
+   "reads": "The anesthesiologists there had not yet taken charge of treating pain.",
    "sources": [
     {
-     "key": "engages",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/30721296/",
-     "quote": "157 of 604 patients (26.0%) in the guided group and 140 of 609 patients (23.0%) in the usual care group"
-    },
-    {
-     "key": "balanced",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/31645286/",
-     "quote": "light general anaesthesia was not associated with lower 1-year mortality than deep general anaesthesia"
+     "key": "zambia2017",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/28537981/",
+     "quote": "Anesthesiologists have yet to take responsibility for the management of pain"
     }
    ]
   },
   {
    "row": 16,
-   "ref": "country-nigeria",
+   "ref": "idea-triad",
    "part": "body",
-   "text": "Two Nigerian doctors who write about this history say that her department was the first in West Africa to train doctors formally in anesthesia after medical school.",
-   "reads": "Two Nigerian doctors who write about this history say that her department was the first in West Africa to train doctors formally in anesthesia after medical school.",
+   "text": "So one number for depth may not suit every part.",
+   "reads": "So one number for depth may not suit every part.",
    "sources": [
     {
-     "key": "wfsaNigeria",
-     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Anaesthesia-in-Nigeria-A-journey-of-resilience-innovation-and-global-impact.pdf",
-     "quote": "the Department of Anaesthesia of the LUTH became the ﬁrst in Nigeria and West Africa to oﬀer formal anaesthesia postgraduate training of doctors"
+     "key": "kissin23",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/36917547/",
+     "quote": "a single measurement of anesthetic depth (eg, minimum alveolar concentration index [MAC index]) might not be appropriate for the different component of anesthesia"
     }
    ]
   },
   {
    "row": 17,
-   "ref": "culture-doctors-wife",
+   "ref": "drug-tsusensan",
    "part": "body",
-   "text": "It begins around 1780, when Kae marries [[person-hanaoka|Hanaoka]], who is studying medicine.",
-   "reads": "It begins around 1780, when Kae marries Hanaoka, who is studying medicine.",
+   "text": "Doctors had trouble controlling the depth of anesthesia.",
+   "reads": "Doctors had trouble controlling the depth of anesthesia.",
    "sources": [
     {
-     "key": "docjt",
-     "address": "https://japantimes.co.jp/culture/2016/02/20/books/book-reviews/doctors-wife-fictionalizes-life-japans-pioneering-anesthetist",
-     "quote": "the story begins around 1780, when Kae enters an arranged marriage with medicine student Seishu"
+     "key": "jsaHistory",
+     "address": "https://anesth.or.jp/users/english/about_jsa/history",
+     "quote": "difficulty in anesthesia depth control due to oral administration"
     }
    ]
   },
   {
    "row": 18,
-   "ref": "event-2009-jackson",
-   "part": "text",
-   "text": "[[case-jackson|Michael Jackson]] dies of [[drug-propofol|propofol]] intoxication in Los Angeles.",
-   "reads": "Michael Jackson dies of propofol intoxication in Los Angeles.",
+   "ref": "country-ghana",
+   "part": "one",
+   "text": "Nurses give a large share of the anesthetics in Ghana, by an account of 2013, because few doctors do the work.",
+   "reads": "Nurses give a large share of the anesthetics in Ghana, by an account of 2013, because few doctors do the work.",
    "sources": [
     {
-     "key": "levyMJ",
-     "address": "https://www.hilarispublisher.com/open-access/the-michael-jackson-autopsy-insights-provided-by-a-forensic-anesthesiologist-2157-7145.1000138.pdf",
-     "quote": "Michael Jackson was pronounced dead on June 25, 2009 at 2:26 pm in the afternoon at UCLA Medical Center."
+     "key": "ampoGhana",
+     "address": "https://journal.gcps.edu.gh/index.php/pmjg/article/download/46/38",
+     "quote": "Because of the small numbers of physician ... anaesthetists, the nurse anaesthetists provide the service"
     },
     {
-     "key": "murrayCourt",
-     "address": "https://hallapproved.com/ca/cases/appeals/2014/2653269/",
-     "quote": "died as a result of acute Propofol intoxication with the contributing effect of benzodiazepines"
+     "key": "ampoGhana",
+     "address": "https://journal.gcps.edu.gh/index.php/pmjg/article/download/46/38",
+     "quote": "large percentage of patients in Ghana are anaesthetised ... by nurse anaesthetists"
+    },
+    {
+     "key": "ampoGhana",
+     "address": "https://journal.gcps.edu.gh/index.php/pmjg/article/download/46/38",
+     "quote": "September 2013"
     }
    ]
   },
   {
    "row": 19,
-   "ref": "event-1961-glycopyrrolate",
-   "part": "text",
-   "text": "The FDA approves [[drug-glycopyrrolate|glycopyrrolate]] tablets, sold as Robinul.",
-   "reads": "The FDA approves glycopyrrolate tablets, sold as Robinul.",
+   "ref": "case-jeffrey-lawson",
+   "part": "happened",
+   "text": "He died a month later.",
+   "reads": "He died a month later.",
    "sources": [
     {
-     "key": "fdaRobinul",
-     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=012827",
-     "quote": "08/11/1961 ORIG-1 Approval"
-    },
-    {
-     "key": "fdaRobinul",
-     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=012827",
-     "quote": "ROBINUL GLYCOPYRROLATE 1MG TABLET;ORAL"
+     "key": "avma01",
+     "address": "https://www.avma.org/javma-news/2001-12-15/evolution-pain-management-children-holds-parallels-animals-december-15-2001",
+     "quote": "Jeffrey died a month later."
     }
    ]
   },
   {
    "row": 20,
-   "ref": "country-united-states",
-   "part": "body",
-   "text": "[[person-hodgins|Agatha Hodgins]] opened a school of anesthesia in Cleveland in 1915, and later founded the national association of nurse anesthetists.",
-   "reads": "Agatha Hodgins opened a school of anesthesia in Cleveland in 1915, and later founded the national association of nurse anesthetists.",
+   "ref": "country-denmark",
+   "part": "one",
+   "text": "In December 1953 the first intensive care unit in the world opened in Copenhagen, under the anesthesiologist [[person-ibsen|Bjørn Ibsen]].",
+   "reads": "In December 1953 the first intensive care unit in the world opened in Copenhagen, under the anesthesiologist Bjørn Ibsen.",
    "sources": [
     {
-     "key": "echHodgins",
-     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
-     "quote": "The school opened in 1915 to graduate nurses"
+     "key": "berthelsenDk",
+     "address": "https://content.ugeskriftet.dk/sites/default/files/scientific_article_files/2014-04/artikel_10144.pdf",
+     "quote": "I december 1953 oprettedes verdens første intensivafdeling"
     },
     {
-     "key": "echHodgins",
-     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
-     "quote": "and founded the American Association of Nurse Anesthetists (AANA)"
+     "key": "berthelsenDk",
+     "address": "https://content.ugeskriftet.dk/sites/default/files/scientific_article_files/2014-04/artikel_10144.pdf",
+     "quote": "at the Copenhagen Municipal Hospital in December 1953"
+    },
+    {
+     "key": "berthelsenDk",
+     "address": "https://content.ugeskriftet.dk/sites/default/files/scientific_article_files/2014-04/artikel_10144.pdf",
+     "quote": "anæstesiologen Bjørn Ibsen"
     }
    ]
   },
   {
    "row": 21,
-   "ref": "drug-prilocaine",
-   "part": "spec.form",
-   "text": "Given as the hydrochloride salt. The base is drawn.",
-   "reads": "Given as the hydrochloride salt. The base is drawn.",
+   "ref": "culture-world-anaesthesia-day",
+   "part": "one",
+   "text": "World Anaesthesia Day falls on October 16, the day of the ether operation in Boston in 1846.",
+   "reads": "World Anaesthesia Day falls on October 16, the day of the ether operation in Boston in 1846.",
    "sources": [
     {
-     "key": "priloFda",
-     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=014763",
-     "quote": "PRILOCAINE HYDROCHLORIDE"
+     "key": "wfsa",
+     "address": "https://wfsahq.org/our-work/advocacy/campaigns/world-anaesthesia-day/",
+     "quote": "World Anaesthesia Day commemorates the birth of anaesthesia on 16 October 1846"
     },
     {
-     "key": "pc4906",
-     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/4906",
-     "quote": "MolecularFormula: C13H20N2O"
+     "key": "ct1",
+     "address": "https://blogs.uct.ac.za/memory/?p=14604",
+     "quote": "World Anaesthesia Day is celebrated annually on the 16 th October."
     }
    ]
   },
   {
    "row": 22,
-   "ref": "drug-thiopental",
-   "part": "disagree",
-   "text": "Alistair McKenzie dates the synthesis of thiopental to 1932.",
-   "reads": "Alistair McKenzie dates the synthesis of thiopental to 1932.",
+   "ref": "event-2000-articaine",
+   "part": "text",
+   "text": "The FDA approves [[drug-articaine|articaine]], a local anesthetic for dentistry sold as Septocaine.",
+   "reads": "The FDA approves articaine, a local anesthetic for dentistry sold as Septocaine.",
    "sources": [
     {
-     "key": "mckenzieHistory",
-     "address": "https://www.apothecaries.org/wp-content/uploads/2023/01/Short-Hx-Anaesthesia-for-DHMSA-2023-1.pdf",
-     "quote": "Thiopentone • 1932 synth by Tabern & Volwiller"
+     "key": "artiFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020971",
+     "quote": "04/03/2000 ORIG-1 Approval"
+    },
+    {
+     "key": "artiFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020971",
+     "quote": "SEPTOCAINE ARTICAINE HYDROCHLORIDE"
     }
    ]
   },
   {
    "row": 23,
-   "ref": "country-china",
-   "part": "body",
-   "text": "Richer regions had more anesthesiologists for each person.",
-   "reads": "Richer regions had more anesthesiologists for each person.",
+   "ref": "term-milk-of-amnesia",
+   "part": "text",
+   "text": "A nickname for [[drug-propofol|propofol]], which is a white liquid.",
+   "reads": "A nickname for propofol, which is a white liquid.",
    "sources": [
     {
-     "key": "chinaCensus",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356099",
-     "quote": "Regions with better economic conditions had more anaesthesiologists per 100,000 of the population"
+     "key": "milk",
+     "address": "https://www.deadiversion.usdoj.gov/drug_chem_info/propofol.pdf",
+     "quote": "Propofol is commonly referred to as the “milk of amnesia” due to its milky appearance."
+    },
+    {
+     "key": "labPro",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2022/019627s069lbl.pdf",
+     "quote": "a sterile, nonpyrogenic white or almost white homogeneous emulsion"
     }
    ]
   },
   {
    "row": 24,
-   "ref": "drug-curare",
-   "part": "spec.made",
-   "text": "Isolated from curare in 1935",
-   "reads": "Isolated from curare in 1935",
+   "ref": "kit-nerve-stimulator",
+   "part": "one",
+   "text": "A small electric shock to a nerve shows how well the muscle still answers after a relaxant.",
+   "reads": "A small electric shock to a nerve shows how well the muscle still answers after a relaxant.",
    "sources": [
     {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "1935 d-Tubocurarine isolated from curare."
+     "key": "stimRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10771978",
+     "quote": "involves electrical stimulation of the motor nerve and monitoring the response of the muscle supplied by this nerve"
+    },
+    {
+     "key": "stimRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10771978",
+     "quote": "the necessary tool to assess the degree of muscle relaxation is objective monitoring of neuromuscular function"
     }
    ]
   },
   {
    "row": 25,
-   "ref": "place-crawford-long-museum",
+   "ref": "tech-awake-intubation",
    "part": "body",
-   "text": "It reopened in January 2010 after 18 months of repairs.",
-   "reads": "It reopened in January 2010 after 18 months of repairs.",
+   "text": "He had read in the Lancet about a flexible scope made for the bile ducts.",
+   "reads": "He had read in the Lancet about a flexible scope made for the bile ducts.",
    "sources": [
     {
-     "key": "long2",
-     "address": "https://crawfordlong.org/?p=9",
-     "quote": "reopened on January 9, 2010 after eighteen months of renovations"
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "He conceived the idea after reading an article in the Lancet by J Shore & H N Lippman on the use of a flexible choledochoscope."
     }
    ]
   },
   {
    "row": 26,
-   "ref": "place-simpson-house",
+   "ref": "kit-wire-mask",
    "part": "body",
-   "text": "When they breathed in [[drug-chloroform|chloroform]], they soon fell to the floor.",
-   "reads": "When they breathed in chloroform, they soon fell to the floor.",
+   "text": "He used it mostly for [[drug-ether|ether]].",
+   "reads": "He used it mostly for ether.",
    "sources": [
     {
-     "key": "rcpe",
-     "address": "https://www.rcpe.ac.uk/walkingtour/",
-     "quote": "They tested inhaling the sample and quickly fell to the ground"
+     "key": "schimLife",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8142567/",
+     "quote": "which he used predominantly for ether anaesthesia"
     }
    ]
   },
   {
    "row": 27,
-   "ref": "term-low-flow",
+   "ref": "event-1936-aoyagi-born",
    "part": "text",
-   "text": "Running so little fresh gas that at least half of what the patient breathes out comes back through the [[term-circle-system|loop]], with the carbon dioxide removed.",
-   "reads": "Running so little fresh gas that at least half of what the patient breathes out comes back through the loop, with the carbon dioxide removed.",
+   "text": "[[person-aoyagi|Takuo Aoyagi]], who will invent [[kit-oximeter|pulse oximetry]], is born.",
+   "reads": "Takuo Aoyagi, who will invent pulse oximetry, is born.",
    "sources": [
     {
-     "key": "tUpadya18",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881317",
-     "quote": "the rebreathing fraction at least amounts to 50%"
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "Takuo’s sojourn into mortality came on February 14, 1936 when he arrived to his parents Monshichi and Tatsu Aoyagi"
     },
     {
-     "key": "tUpadya18",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881317",
-     "quote": "at least 50% of the exhaled gas mixture is returned to the patient after CO 2 removal"
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "Dr. Takuo Aoyagi, who invented pulse oximetry"
     }
    ]
   },
   {
    "row": 28,
-   "ref": "event-1847-first-reported-ether",
-   "part": "text",
-   "text": "Alexis Montigny, a blacksmith in Auxerre, France, dies in the first reported death under [[drug-ether|ether]].",
-   "reads": "Alexis Montigny, a blacksmith in Auxerre, France, dies in the first reported death under ether.",
+   "ref": "case-bromiley",
+   "part": "changed",
+   "text": "Her husband, Martin Bromiley, had asked for the review.",
+   "reads": "Her husband, Martin Bromiley, had asked for the review.",
    "sources": [
     {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "The first report of a death under ether anaesthesia"
-    },
-    {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "His name was Alexis Montigny, a blacksmith by trade."
-    },
-    {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "The case occurred in Auxerre, France, on July 10"
+     "key": "harmerFull",
+     "address": "https://mobilesim.wordpress.com/wp-content/uploads/2011/03/bromiley-case-harmer-report-06.pdf",
+     "quote": "requested by the deceased’s husband, Mr Martin Bromiley"
     }
    ]
   },
   {
    "row": 29,
-   "ref": "person-walker",
-   "part": "body",
-   "text": "A German doctor may have reported the effect of such drugs before her.",
-   "reads": "A German doctor may have reported the effect of such drugs before her.",
+   "ref": "case-moscow",
+   "part": "why",
+   "text": "The hospital 20 meters from the theater took far fewer patients than planned.",
+   "reads": "The hospital 20 meters from the theater took far fewer patients than planned.",
    "sources": [
     {
-     "key": "scieloWalker",
-     "address": "https://scielo.br/j/anp/a/tvsSmHLhT3TJy3JwSwNVCkF/?lang=en",
-     "quote": "it is now acknowledged that a German physician may have been the first to report"
+     "key": "echrFull",
+     "address": "https://www.globalhealthrights.org/wp-content/uploads/2015/02/Finogenov-v.-Russia.pdf",
+     "quote": "the hospital closest to the theatre, which was 20 metres from the building, admitted considerably fewer patients than planned"
     }
    ]
   },
   {
    "row": 30,
-   "ref": "case-halothane-study",
-   "part": "changed",
-   "text": "A summary came out in September 1966.",
-   "reads": "A summary came out in September 1966.",
+   "ref": "event-2017-clorotekal",
+   "part": "text",
+   "text": "The FDA approves a [[tech-spinal|spinal]] form of [[drug-chloroprocaine|chloroprocaine]], sold as Clorotekal.",
+   "reads": "The FDA approves a spinal form of chloroprocaine, sold as Clorotekal.",
    "sources": [
     {
-     "key": "halo66",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/5953371/",
-     "quote": "JAMA. 1966 Sep 5"
+     "key": "cloroFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208791",
+     "quote": "09/26/2017 ORIG-1 Approval"
+    },
+    {
+     "key": "cloroFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208791",
+     "quote": "CLOROTEKAL CHLOROPROCAINE HYDROCHLORIDE 50MG/5ML (10MG/ML) SOLUTION;INTRATHECAL"
     }
    ]
   },
   {
    "row": 31,
-   "ref": "culture-word-anesthesia",
+   "ref": "drug-oliceridine",
    "part": "body",
-   "text": "He said that the naturalist Linnaeus and the doctor Cullen had already used the word.",
-   "reads": "He said that the naturalist Linnaeus and the doctor Cullen had already used the word.",
+   "text": "An opioid can set off two kinds of signal inside a cell, one through G proteins and one through a protein called beta-arrestin.",
+   "reads": "An opioid can set off two kinds of signal inside a cell, one through G proteins and one through a protein called beta-arrestin.",
    "sources": [
     {
-     "key": "hol2",
-     "address": "https://www.americanheritage.com/holmes-anesthesia",
-     "quote": "This signifies insensibility, more particularly (as used by Linnaeus and Cullen) to objects of touch."
+     "key": "oliRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560257",
+     "quote": "allows a drug to activate one pathway over another selectively"
+    },
+    {
+     "key": "oliRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560257",
+     "quote": "opioids that bias towards G-protein and away from β-arrestin signalling"
     }
    ]
   },
   {
    "row": 32,
-   "ref": "culture-ether-daguerreotypes",
-   "part": "body",
-   "text": "Harvard lists another plate as a scene acted out afterward.",
-   "reads": "Harvard lists another plate as a scene acted out afterward.",
+   "ref": "event-1913-laerdal-born",
+   "part": "text",
+   "text": "[[person-laerdal|Asmund Laerdal]] is born.",
+   "reads": "Asmund Laerdal is born.",
    "sources": [
     {
-     "key": "harv1",
-     "address": "https://harvardartmuseums.org/collections/object/285736",
-     "quote": "Untitled (Reenactment of the First Public Demonstration of the Surgical Use of Ether)"
+     "key": "safarLaerdal",
+     "address": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/C039B1E4C4DCE5472562E28735B4AA1D/S1049023X00043569a.pdf/in-memoriam-asmund-s-laerdal.pdf",
+     "quote": "ASMUND S. LAERDAL Born October 11, 1913"
     }
    ]
   },
   {
    "row": 33,
-   "ref": "person-hua-tuo",
+   "ref": "drug-physostigmine",
    "part": "body",
-   "text": "No record of what was in the powder has been found.",
-   "reads": "No record of what was in the powder has been found.",
+   "text": "Robert Christison of Edinburgh ate part of one in 1855 to study its effects.",
+   "reads": "Robert Christison of Edinburgh ate part of one in 1855 to study its effects.",
    "sources": [
     {
-     "key": "zhaoMafeisan",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/30217390/",
-     "quote": "no written record of ingredients of the original Mafeisan has been found anywhere so far"
+     "key": "proud",
+     "address": "https://read.qxmd.com/read/16958557/the-early-toxicology-of-physostigmine-a-tale-of-beans-great-men-and-egos",
+     "quote": "it was 1855 before the first of many medical scientists, Robert Christison"
+    },
+    {
+     "key": "proud",
+     "address": "https://read.qxmd.com/read/16958557/the-early-toxicology-of-physostigmine-a-tale-of-beans-great-men-and-egos",
+     "quote": "investigated the effects of the beans to the extent of eating part of one himself"
     }
    ]
   },
   {
    "row": 34,
-   "ref": "doc-bier-spinal",
+   "ref": "doc-bigelow-insensibility",
    "part": "body",
-   "text": "Afterward they ate, drank wine and smoked cigars.",
-   "reads": "Afterward they ate, drank wine and smoked cigars.",
+   "text": "A boy of 12 said after losing two teeth that “it was the best fun he ever saw”.",
+   "reads": "A boy of 12 said after losing two teeth that “it was the best fun he ever saw”.",
    "sources": [
     {
-     "key": "bier99",
-     "address": "https://zenodo.org/records/1428422/files/article.pdf",
-     "quote": "zum Essen~ tranken Wein uud rauehten mehrere Cigarren"
+     "key": "bigelowWest",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10424980",
+     "quote": "A stout boy of 12, at the first inspiration coughed considerably"
+    },
+    {
+     "key": "bigelowWest",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10424980",
+     "quote": "it was the best fun he ever saw"
     }
    ]
   },
   {
    "row": 35,
-   "ref": "country-united-kingdom",
-   "part": "body",
-   "text": "The founder of the Association of Anaesthetists, Henry Featherstone, wanted to raise the standing of anesthetists and make patients safer.",
-   "reads": "The founder of the Association of Anaesthetists, Henry Featherstone, wanted to raise the standing of anesthetists and make patients safer.",
+   "ref": "drug-propofol",
+   "part": "dose",
+   "text": "To start anesthesia in a healthy adult under 65, 2 to 2.5 mg/kg by vein.",
+   "reads": "To start anesthesia in a healthy adult under 65, 2 to 2.5 mg/kg by vein.",
    "sources": [
     {
-     "key": "aaHistory",
-     "address": "https://anaesthetists.org/Home/About-us/Our-history",
-     "quote": "was determined to raise the status of his fellow anaesthetists among the medical profession, and in doing so to improve patient safety"
+     "key": "labPro",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2022/019627s069lbl.pdf",
+     "quote": "Most adult patients under 65 years of age and classified as ASA-PS I or II require 2 mg/kg to 2.5 mg/kg of DIPRIVAN."
     }
    ]
   },
   {
    "row": 36,
-   "ref": "country-south-korea",
-   "part": "one",
-   "text": "War brought trained anesthesiologists to South Korea, and Korean doctors met them for the first time on a Danish hospital ship and in a Norwegian field hospital.",
-   "reads": "War brought trained anesthesiologists to South Korea, and Korean doctors met them for the first time on a Danish hospital ship and in a Norwegian field hospital.",
+   "ref": "case-woolley-roe",
+   "part": "happened",
+   "text": "On October 13, 1947, Albert Woolley and Cecil Roe had minor operations at a hospital in Chesterfield.",
+   "reads": "On October 13, 1947, Albert Woolley and Cecil Roe had minor operations at a hospital in Chesterfield.",
    "sources": [
     {
-     "key": "wfsaKorea",
-     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-of-anaesthesia-in-Korea-A-historical-review.pdf",
-     "quote": "trained anaesthesiologists for the ﬁrst time aboard the Danish"
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "minor operations on 13th October, 1947"
     },
     {
-     "key": "wfsaKorea",
-     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-of-anaesthesia-in-Korea-A-historical-review.pdf",
-     "quote": "hospital ship and at the Norwegian mobile hospital in Pocheon"
-    },
-    {
-     "key": "wfsaKorea",
-     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-of-anaesthesia-in-Korea-A-historical-review.pdf",
-     "quote": "The outbreak of the Korean War in 1950 was a profound national"
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1947 Patients Albert Woolley & Cecil Roe rendered paraplegic after spinal anaesthesia ... on October 13 at Chesterfield Hospital in England"
     }
    ]
   },
   {
    "row": 37,
-   "ref": "drug-enflurane",
-   "part": "spec.form",
-   "text": "A mixture of two mirror image forms, so the drawing shows no wedges.",
-   "reads": "A mixture of two mirror image forms, so the drawing shows no wedges.",
+   "ref": "event-1955-chloroprocaine",
+   "part": "text",
+   "text": "The FDA approves [[drug-chloroprocaine|chloroprocaine]], a local anesthetic sold as Nesacaine.",
+   "reads": "The FDA approves chloroprocaine, a local anesthetic sold as Nesacaine.",
    "sources": [
     {
-     "key": "mitra",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3249860",
-     "quote": "Each of the inhalational anaesthetics halothane, isoflurane and enflurane contains an optically active carbon atom"
+     "key": "chloroFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=009435",
+     "quote": "03/11/1955 ORIG-1 Approval"
     },
     {
-     "key": "mitra",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3249860",
-     "quote": "Almost all these synthetic chiral drugs are administered as racemic mixture"
-    },
-    {
-     "key": "pc3226",
-     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/3226",
-     "quote": "MolecularFormula: C3H2ClF5O"
+     "key": "chloroFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=009435",
+     "quote": "NESACAINE CHLOROPROCAINE HYDROCHLORIDE"
     }
    ]
   },
   {
    "row": 38,
-   "ref": "event-1938-explosion",
-   "part": "text",
-   "text": "A [[case-explosion|fatal explosion]] of [[drug-cyclopropane|cyclopropane]] and oxygen occurs at the Lahey Clinic.",
-   "reads": "A fatal explosion of cyclopropane and oxygen occurs at the Lahey Clinic.",
+   "ref": "person-walker",
+   "part": "one",
+   "text": "Mary Walker showed in 1934 that physostigmine could give strength back for a time to people with myasthenia gravis, a disease of weak muscles.",
+   "reads": "Mary Walker showed in 1934 that physostigmine could give strength back for a time to people with myasthenia gravis, a disease of weak muscles.",
    "sources": [
     {
-     "key": "woodbridge",
-     "address": "https://anecdotesanaesthesia.wordpress.com/2022/05/31/18-philip-dudley-woodbridge/",
-     "quote": "a fatal Cyclopropane-Oxygen explosion at the Lahey Clinic in 1938"
+     "key": "scieloWalker",
+     "address": "https://scielo.br/j/anp/a/tvsSmHLhT3TJy3JwSwNVCkF/?lang=en",
+     "quote": "compared curare poisoning to myasthenia gravis (and this was how Mary thought of physostigmine as a potential treatment)"
+    },
+    {
+     "key": "mccWalker",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/31497797/",
+     "quote": "She was the first to clearly demonstrate that strength temporarily improved in patients with myasthenia gravis with physostigmine or Prostigmin (neostigmine)."
+    },
+    {
+     "key": "jllWalker",
+     "address": "https://www.jameslindlibrary.org/illustrating/records/treatment-of-myasthenia-gravis-with-physostigmine/",
+     "quote": "Walker MB (1934). Treatment of myasthenia gravis with physostigmine. Lancet 1:1200-1201."
     }
    ]
   },
   {
    "row": 39,
-   "ref": "term-bronchospasm",
-   "part": "text",
-   "text": "Under anesthesia it pushes up the pressure in the airways, less air gets in, and the carbon dioxide trace of the [[kit-capnograph|capnograph]] rises slowly.",
-   "reads": "Under anesthesia it pushes up the pressure in the airways, less air gets in, and the carbon dioxide trace of the capnograph rises slowly.",
+   "ref": "doc-bier-spinal",
+   "part": "body",
+   "text": "The first patient, on August 16, 1898, was a laborer of 34 who had suffered badly after earlier general anesthetics.",
+   "reads": "The first patient, on August 16, 1898, was a laborer of 34 who had suffered badly after earlier general anesthetics.",
    "sources": [
     {
-     "key": "tSato26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13269947",
-     "quote": "it causes an increase in airway pressure and a decrease in tidal volume, which is visualized as a prolonged expiratory upstroke on capnometry"
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "Ein 34j~thriger Arbeiter litt an hoffnungsloser Tuberculose"
+    },
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "Der Mann hatte unter den Folgen frfiherer ~Narkosen immer sehwer gelitten"
+    },
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "Am 16. August 1898"
     }
    ]
   },
   {
    "row": 40,
-   "ref": "drug-suzetrigine",
-   "part": "body",
-   "text": "In both trials it worked better than a placebo.",
-   "reads": "In both trials it worked better than a placebo.",
+   "ref": "drug-propanidid",
+   "part": "one",
+   "text": "Propanidid is a short-acting anesthetic whose first solvent caused severe allergic reactions.",
+   "reads": "Propanidid is a short-acting anesthetic whose first solvent caused severe allergic reactions.",
    "sources": [
     {
-     "key": "fdaJour",
-     "address": "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain",
-     "quote": "Both trials demonstrated a statistically significant superior reduction in pain with Journavx compared to placebo."
+     "key": "orguc",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016615",
+     "quote": "Propanidid is an intravenous short-acting sedative-hypnotic anesthetic in the eugenol family"
+    },
+    {
+     "key": "orguc",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016615",
+     "quote": "It was later shown that it was Cremophor El, its diluent"
+    },
+    {
+     "key": "orguc",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016615",
+     "quote": "ranged from skin reactions to potentially fatal anaphylactic shock"
     }
    ]
   }
