@@ -1105,6 +1105,8 @@ const SOURCES = {
   atlT: ["Atlas Obscura, twilight sleep", "https://atlasobscura.com/articles/twilight-sleep-childbirth-1910s-feminists", "C"],
   bmjT: ["Medical Humanities, twilight sleep in McClure’s Magazine, 2024", "https://blogs.bmj.com/medical-humanities/?p=3936", "B"],
   kallioDex: ["Kallio and colleagues, dexmedetomidine in volunteers, Clinical Pharmacology and Therapeutics, 1989", "https://pubmed.ncbi.nlm.nih.gov/2568211/", "A"],
+  bierZen: ["Bier, Versuche über Cocainisirung des Rückenmarkes, Zenodo publication record", "https://zenodo.org/records/1428422", "B"],
+  letheonRecord: ["National Library of Medicine, Circular, Morton’s Letheon, catalog record", "https://archive.org/metadata/66950130R.nlm.nih.gov", "A"],
   bier99: ["Bier, Versuche über Cocainisirung des Rückenmarkes, 1899 (PDF, German)", "https://zenodo.org/records/1428422/files/article.pdf", "A"],
   patent4848: ["Jackson and Morton, US patent 4,848, Improvement in Surgical Operations, 1846", "https://patents.google.com/patent/US4848A/en", "A"],
   haridasLetheon: ["Haridas and others, When was the name Letheon chosen, Journal of Anesthesia History, 2021", "https://pubmed.ncbi.nlm.nih.gov/34120708/", "B"],

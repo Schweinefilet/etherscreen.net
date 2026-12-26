@@ -205,3 +205,7 @@ Saved the interrupted batch in 266ec31. Review six (seed 468139) had two misses 
 ### Review seven, M1
 
 Full scoreboard 12/16 after the ASA pass, failures 4, 5, 8 and 15. Seed 667808 had six misses in 40. Fixed all six and related claims. The FDA approval package confirms July 2, 2020. Separated availability and marketing from approval for enflurane and propanidid, checked the other press dates and current ownership statements, corrected the Pagés claim on the epidural page too, supported both meanings of MAC and removed Merkel’s unsupported given name. Gate 7 saw a missing page once, then passed after rebuilding 488 pages. Sample eight drawn with seed 184945. Log it next. M2 audit leads: search returns a nonexistent waveforms page, skips 19 section pages and lands on the whole timeline. The data page omits many exports. Check the feed and the return links too.
+
+### Review eight, M1
+
+Seed 184945 had ten misses, all corrected. A fresh reader has sample nine, seed 422814. Rechecked 26 document bylines and reviewed related recovery, memory, awareness and nausea endpoints. Fixed six other entries. Added catalog records for the Letheon circular and Bier's paper. Reread the seven screen sources, tightened the account and dated Herb’s article to March 3, 1917 from the issue. Gate 2 matched 6,148 quotations and gates 3, 7, 12 and 14 passed. The browser build occasionally loses a file during a check, then shows all 488 on inspection. Run a fresh build before repeating. Last full run 12/16. Review nine is next.

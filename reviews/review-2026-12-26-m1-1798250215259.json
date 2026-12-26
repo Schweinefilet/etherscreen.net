@@ -1,0 +1,752 @@
+{
+ "when": "2026-12-26T01:56:55.259Z",
+ "scope": "m1",
+ "seed": 184945,
+ "rows": [
+  {
+   "ref": "person-beecher",
+   "part": "body",
+   "text": "In the 1950s the United States Army paid for his studies of LSD.",
+   "sources": [
+    {
+     "key": "mashBeecher",
+     "address": "https://bibliography.maps.org/resources/download/14933",
+     "quote": "supported in full by a grant from the Medical Research and Development Board of the United States Army"
+    },
+    {
+     "key": "mashBeecher",
+     "address": "https://bibliography.maps.org/resources/download/14933",
+     "quote": "In 1956, Beecher and coinvestigators published a study on LSD"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The article dates the LSD study to 1956 and describes Army funding and experiments."
+  },
+  {
+   "ref": "person-laerdal",
+   "part": "body",
+   "text": "He started a small printing business in 1940 and made children’s books, calendars and toys.",
+   "sources": [
+    {
+     "key": "safarLaerdal",
+     "address": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/C039B1E4C4DCE5472562E28735B4AA1D/S1049023X00043569a.pdf/in-memoriam-asmund-s-laerdal.pdf",
+     "quote": "started a small printing business in 1940"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The business began in 1940. The next lines list the books, calendars and toys."
+  },
+  {
+   "ref": "drug-ethylene",
+   "part": "body",
+   "text": "It could cause [[case-explosion|fires and explosions]] in the operating room.",
+   "sources": [
+    {
+     "key": "strickland",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Isabella-Coler-Herb-M.D._-An-Early-Leader-in-Anesthesiology.pdf",
+     "quote": "One very serious problem with ethylene anesthesia was its propensity to explode, with possible injury to the patient and others in the operating room"
+    },
+    {
+     "key": "fireMac",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8024925/",
+     "quote": "caused by ether, acetylene, ethylene and cyclopropane"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Both historical sources include ethylene among operating room fire or explosion hazards."
+  },
+  {
+   "ref": "drug-atropine",
+   "part": "body",
+   "text": "In 1962 A. T. Holt argued in the Lancet against giving it to every patient before surgery.",
+   "sources": [
+    {
+     "key": "holt62",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13961445/",
+     "quote": "Lancet. 1962 Nov 10;2(7263):984-5."
+    },
+    {
+     "key": "holt62",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13961445/",
+     "quote": "Premedication with atropine should not be routine. HOLT AT."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The Lancet record gives Holt’s initials, the year and the objection to routine premedication."
+  },
+  {
+   "ref": "person-wells",
+   "part": "body",
+   "text": "Later he experimented with [[drug-chloroform|chloroform]].",
+   "sources": [
+    {
+     "key": "lhWells",
+     "address": "https://www.lindahall.org/about/news/scientist-of-the-day/horace-wells/",
+     "quote": "started experimenting with chloroform"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The biography places the chloroform experiments after the earlier work with nitrous oxide."
+  },
+  {
+   "ref": "term-shunt",
+   "part": "text",
+   "text": "Blood that passes through parts of the lung with no air in them and comes out without picking up [[drug-oxygen|oxygen]].",
+   "sources": [
+    {
+     "key": "tMontisci26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13234966",
+     "quote": "a significant intrapulmonary shunt occurs (blood flowing through unventilated alveoli)."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "Unventilated means no fresh air moves in. The paper does not require empty air spaces. It does support absent gas exchange.",
+   "fixed": "Defined the shunt by blood flow through unventilated air sacs."
+  },
+  {
+   "ref": "case-epidural-iv",
+   "part": "why",
+   "text": "A jury at the inquest in 2008 found that poor storage of drugs on the maternity unit had led to the death.",
+   "sources": [
+    {
+     "key": "niSwindon",
+     "address": "https://4ni.co.uk/uk-national-news/71307/epidural-drug-death-mother-killed-unlawfully",
+     "quote": "The jury said sub-standard storage of drugs in the maternity unit"
+    },
+    {
+     "key": "niSwindon",
+     "address": "https://4ni.co.uk/uk-national-news/71307/epidural-drug-death-mother-killed-unlawfully",
+     "quote": "had led to the death"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The February 2008 report dates the inquest finding to that week and gives the storage finding."
+  },
+  {
+   "ref": "kit-brain-monitor",
+   "part": "body",
+   "text": "Two patients in the BIS group were awake during surgery, and 11 in the other.",
+   "sources": [
+    {
+     "key": "bAware",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15172773/",
+     "quote": "There were two reports of awareness in the BIS-guided group and 11 reports in the routine care group"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The trial counts reports of awareness under anesthesia at any time. Preserve that endpoint instead of counting patients awake during surgery.",
+   "fixed": "Counted reports of awareness in each trial group."
+  },
+  {
+   "ref": "drug-scopolamine",
+   "part": "spec.route",
+   "text": "Skin patch",
+   "sources": [
+    {
+     "key": "labScop",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b877a694-a1d0-4280-937a-a06820b12a88",
+     "quote": "transdermal system"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The label identifies a transdermal system worn on the skin."
+  },
+  {
+   "ref": "doc-beecher-todd",
+   "part": "body",
+   "text": "[[person-beecher|Henry Beecher]] and Donald Todd looked back at 7,977 deaths from 1948 to 1952 and gave each a main cause.",
+   "sources": [
+    {
+     "key": "bt",
+     "address": "https://psnet.ahrq.gov/issue/study-deaths-associated-anesthesia-and-surgery-based-study-599-548-anesthesias-ten",
+     "quote": "retrospectively reviewed 7977 deaths in 599,548 patients from 1948 to 1952 and determined the primary cause of death in each case"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The death count, dates and classification match. The citation gives Beecher HK and Todd DP only. Supply a source for the full names or use surnames.",
+   "fixed": "Used names as indexed by PSNet."
+  },
+  {
+   "ref": "drug-carfentanil",
+   "part": "body",
+   "text": "In 2002 Russian forces used a chemical aerosol to free hostages in a [[case-moscow|Moscow theater]].",
+   "sources": [
+    {
+     "key": "riches",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/23002178/",
+     "quote": "On October 26, 2002, Russian Special Forces deployed a chemical aerosol against Chechen terrorists to rescue hostages in the Dubrovka theatre."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The title gives Moscow and the abstract confirms the year, forces and rescue purpose."
+  },
+  {
+   "ref": "person-janssen",
+   "part": "body",
+   "text": "He qualified as a doctor at Ghent in 1951.",
+   "sources": [
+    {
+     "key": "hektJanssen",
+     "address": "https://hekint.org/2026/05/18/paul-janssen-fentanyl-innovator/",
+     "quote": "Paul studied medicine at Ghent University in Belgium (MD, 1951)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The biography specifies Ghent University and the 1951 medical degree."
+  },
+  {
+   "ref": "drug-xenon",
+   "part": "body",
+   "text": "In a trial at six centers, patients woke faster than after [[drug-isoflurane|isoflurane]] with [[drug-nitrous|nitrous oxide]].",
+   "sources": [
+    {
+     "key": "rossaint",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12502972/",
+     "quote": "A total of 224 patients in six centers were included in the protocol."
+    },
+    {
+     "key": "rossaint",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12502972/",
+     "quote": "with the advantage of a more rapid recovery when compared with anesthesia using isoflurane-nitrous oxide"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The six centers and comparator match. The abstract reports faster recovery without a separate time to awakening.",
+   "fixed": "Restored recovery as the outcome. Also corrected two barbiturates and cyclopropane."
+  },
+  {
+   "ref": "place-old-operating-theatre",
+   "part": "one",
+   "text": "An operating room of 1822 survives under the roof of a church in London.",
+   "sources": [
+    {
+     "key": "oot5",
+     "address": "https://oldoperatingtheatre.com/about/",
+     "quote": "The Museum is housed within the roof space of St Thomas’ Church"
+    },
+    {
+     "key": "oot5",
+     "address": "https://oldoperatingtheatre.com/about/",
+     "quote": "In 1822, the space was adapted to meet the growing demands of hospital care and was converted into a women’s operating theatre"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The museum traces the surviving London church attic theatre to an 1822 conversion."
+  },
+  {
+   "ref": "culture-stamps",
+   "part": "body",
+   "text": "The stamp cost 2 cents and was printed in rose carmine.",
+   "sources": [
+    {
+     "key": "baus",
+     "address": "https://www.baus.org.uk/museum/1450/crawford_long_usa",
+     "quote": "The face value is 2 cents. It is printed in rose carmine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The stamp description confirms the color and two cent denomination. Face value is the precise wording."
+  },
+  {
+   "ref": "term-induction",
+   "part": "text",
+   "text": "The start of a general anesthetic, with a drug into a vein or a gas through a mask, until the patient is asleep.",
+   "sources": [
+    {
+     "key": "medGa",
+     "address": "https://medlineplus.gov/ency/article/007410.htm",
+     "quote": "Some medicines are given into your vein. You may be asked to breathe in (inhale) a special gas through a mask."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The description follows the general anesthetic from either route to sleep. The phase itself is unnamed here."
+  },
+  {
+   "ref": "kit-oximeter",
+   "part": "body",
+   "text": "The American company Nellcor began to sell its N-100 in 1983.",
+   "sources": [
+    {
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "The model N-100 was marketed by Nellcor in 1983 with an extensive advertising campaign."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The history identifies Nellcor as American and describes the prototype before the 1983 marketing of the N-100."
+  },
+  {
+   "ref": "drug-bupivacaine",
+   "part": "spec.approvals",
+   "text": "United States, 1972",
+   "sources": [
+    {
+     "key": "labBup",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4373",
+     "quote": "Initial U.S. Approval: 1972"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The product label dates initial US approval to 1972."
+  },
+  {
+   "ref": "case-zion",
+   "part": "happened",
+   "text": "Her father, Sidney Zion, sued the hospital on behalf of her estate.",
+   "sources": [
+    {
+     "key": "zionApp",
+     "address": "https://static.case.law/ad2d/183/cases/0386-01.json",
+     "quote": "Sidney E. Zion, as Administrator of the Estate of Libby Zion, Deceased, Respondent, v. New York Hospital"
+    },
+    {
+     "key": "zionPenn",
+     "address": "https://pennstatelawreview.org/?p=4191",
+     "quote": "Sidney Zion and his Battle for Change"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The caption establishes the estate action and the accompanying history establishes the family relationship."
+  },
+  {
+   "ref": "person-marin",
+   "part": "body",
+   "text": "His first patient came in 1932, when a surgeon told him to turn the dial of an [[drug-ether|ether]] mask to the numbers he called out.",
+   "sources": [
+    {
+     "key": "redMarin",
+     "address": "https://www.redalyc.org/pdf/1951/195120019013.pdf",
+     "quote": "ocurrió en 1932"
+    },
+    {
+     "key": "redMarin",
+     "address": "https://www.redalyc.org/pdf/1951/195120019013.pdf",
+     "quote": "taught him hastily the anesthetic technique of providing ether with the Ombredanne"
+    },
+    {
+     "key": "redMarin",
+     "address": "https://www.redalyc.org/pdf/1951/195120019013.pdf",
+     "quote": "Marin 1, and you move the dial to 1"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The account dates the first anesthetic and identifies a dial on an Ombredanne apparatus. It does not specify a mask or say this was his first patient in any capacity.",
+   "fixed": "Described the first anesthetic and the dial on the Ombredanne apparatus."
+  },
+  {
+   "ref": "drug-desflurane",
+   "part": "spec.maker",
+   "text": "Made for Baxter",
+   "sources": [
+    {
+     "key": "labDes",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020118s027lbl.pdf",
+     "quote": "Manufactured for Baxter Healthcare Corporation"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The label expressly says manufactured for Baxter."
+  },
+  {
+   "ref": "person-janssen",
+   "part": "body",
+   "text": "In 1968 the FDA approved it only in a mixture with droperidol, called Innovar.",
+   "sources": [
+    {
+     "key": "comer",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233332",
+     "quote": "approved initially in the United States only as a combination medication with droperidol"
+    },
+    {
+     "key": "hektJanssen",
+     "address": "https://hekint.org/2026/05/18/paul-janssen-fentanyl-innovator/",
+     "quote": "resulted in the FDA's approval of Innovar (1968), which was a medication combination of droperidol and fentanyl"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The two accounts together establish initial US restriction, trade name and approval year."
+  },
+  {
+   "ref": "drug-tsusensan",
+   "part": "spec.aka",
+   "text": "Tsusensan",
+   "sources": [
+    {
+     "key": "matsukiName",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/26742420/",
+     "quote": "Mafutsusan, another name Tsusensan"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The paper specifically recommends this as the alternative name."
+  },
+  {
+   "ref": "drug-oxygen",
+   "part": "body",
+   "text": "Reports in 1781 described the use of oxygen to revive newborns in Paris, where the obstetrician François Chaussier had built a machine to make the gas.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1781 First reports of oxygen being used for the resuscitation of newborn babies"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "French obstetrician François Chaussier in Paris after inventing his own machine to produce oxygen"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The timeline dates the reports to 1781 and describes Chaussier in Paris with his invention."
+  },
+  {
+   "ref": "person-morton",
+   "part": "body",
+   "text": "He sold it as [[slang|Letheon]], a name first known from his advertisement of December 9.",
+   "sources": [
+    {
+     "key": "haridasLetheon",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/34120708/",
+     "quote": "Letheon was the commercial name that Boston dentist William T. G. Morton chose"
+    },
+    {
+     "key": "haridasLetheon",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/34120708/",
+     "quote": "December 9, 1846, the publication date of the earliest known reference to the name"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The abstract establishes a commercial name and December 9 advertisement. It does not document actual sales. Use advertised.",
+   "fixed": "Dated the advertisement without inferring a sale."
+  },
+  {
+   "ref": "idea-mac",
+   "part": "body",
+   "text": "The gas is measured at the end of a breath out, which reflects the level in the lungs and, in turn, in the brain and spinal cord.",
+   "sources": [
+    {
+     "key": "macStat",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30422569/",
+     "quote": "MAC uses the measurement of end-tidal anesthetic as a measure of the level of anesthetic within the alveoli"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The source follows end tidal measurement to alveoli and then the central nervous system."
+  },
+  {
+   "ref": "doc-weinberg-lipid",
+   "part": "one",
+   "text": "Guy Weinberg’s study found that rats given a fat solution can stand more of the local anesthetic bupivacaine before the heart stops.",
+   "sources": [
+    {
+     "key": "weinb98",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9579517/",
+     "quote": "Lipid infusion shifts the dose-response to bupivacaine-induced asystole in rats."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The rat study supports the finding. The byline gives Weinberg GL. An email handle cannot establish the given name.",
+   "fixed": "Added the named author record and the 1998 study results, also on the drug and rescue pages."
+  },
+  {
+   "ref": "person-hodgins",
+   "part": "body",
+   "text": "In 1915 she spent several months at the American Ambulance Hospital in Paris, where her team showed its way of giving anesthetics to men in shock.",
+   "sources": [
+    {
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "Here they demonstrated the superiority of their anesthetic technique for patients in shock or who had been gassed."
+    },
+    {
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "In 1915 Hodgins served for several months at the WORLD WAR I American Ambulance Hospital in Paris, France"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The hospital, service period and demonstration match. The biography says patients in shock without specifying sex.",
+   "fixed": "Kept the source’s description of patients in shock."
+  },
+  {
+   "ref": "drug-prilocaine",
+   "part": "body",
+   "text": "An Italian hospital has used prilocaine for [[tech-spinal|spinal anesthesia]] in 3,291 day patients.",
+   "sources": [
+    {
+     "key": "priloSpinal",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10589922",
+     "quote": "We analyzed all 3291 patients treated from July 2011 to June 2019"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The methods identify an Italian hospital and the results count 3291 day surgery patients."
+  },
+  {
+   "ref": "place-brompton-hospital",
+   "part": "body",
+   "text": "In 1928 he gave the anesthetic when the surgeon Tudor Edwards removed a lobe of a lung.",
+   "sources": [
+    {
+     "key": "bro2",
+     "address": "https://www.rbht.nhs.uk/sites/default/files/Misc/Panel%20displays%20-%20merged-compressed.pdf",
+     "quote": "Tudor Edwards was the first to remove a lobe of the lung in 1928, helped by anaesthetist Ivan Magill"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The hospital history credits Magill as anesthetist assisting Edwards at the 1928 lobectomy."
+  },
+  {
+   "ref": "drug-rapacuronium",
+   "part": "works",
+   "text": "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
+   "sources": [
+    {
+     "key": "rapaPK",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12403643/",
+     "quote": "Rapacuronium is an aminosteroidal nondepolarising neuromuscular blocking agent"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The sentence explains the class identified in the abstract as a nondepolarising neuromuscular blocker."
+  },
+  {
+   "ref": "person-mahfouz",
+   "part": "disagree",
+   "text": "The Royal College of Physicians dates his move to Kasr el-Aini to 1903, and a study of his books puts his years as anesthetist there at 1904 to 1906.",
+   "sources": [
+    {
+     "key": "rcpMahfouz",
+     "address": "https://history.rcplondon.ac.uk/inspiring-physicians/naguib-mahfouz",
+     "quote": "in 1903, he was transferred to the Kasr-el-Aini Hospital"
+    },
+    {
+     "key": "takrouri",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11126501/",
+     "quote": "first staff anesthetist at Kasr El-Ainy Hospital (KEAH) in Cairo between the years 1904-1906"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The two accounts give the transfer in 1903 and the staff appointment period as 1904 to 1906 respectively."
+  },
+  {
+   "ref": "drug-remifentanil",
+   "part": "body",
+   "text": "Trials disagree on whether it causes more nausea than [[drug-fentanyl|fentanyl]] or less.",
+   "sources": [
+    {
+     "key": "remif",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417946",
+     "quote": "patients in the remifentanil group had greater incidences of both PONV and rescue antiemetic treatment"
+    },
+    {
+     "key": "remif",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417946",
+     "quote": "the fentanyl group experienced a higher frequency of postoperative nausea and vomiting"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The quoted comparisons concern postoperative nausea and vomiting as a combined outcome in different surgical groups. They do not isolate nausea or establish general causation.",
+   "fixed": "Restored the combined outcome and the two surgical populations."
+  },
+  {
+   "ref": "drug-sufentanil",
+   "part": "works",
+   "text": "Sufentanil switches on the mu opioid receptor, which dulls pain and slows breathing.",
+   "sources": [
+    {
+     "key": "rosowSuf",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6230606/",
+     "quote": "It is a pure mu receptor agonist and produces the typical spectrum of opioid effects."
+    },
+    {
+     "key": "rosowSuf",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6230606/",
+     "quote": "The major side effects are truncal rigidity and prolonged respiratory depression."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The title identifies an analgesic and the abstract confirms mu agonism and respiratory depression."
+  },
+  {
+   "ref": "drug-gallamine",
+   "part": "one",
+   "text": "Gallamine was the first synthetic drug to relax muscles the way [[drug-curare|curare]] does and succeed in surgery.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Gallamine triethiodide (Flaxedil), the first successful synthetic competitive muscle relaxant, synthesized"
+    },
+    {
+     "key": "flaxFirst",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/31090608/",
+     "quote": "the First Synthetic Nondepolarizing Muscle Relaxant Used Clinically"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The timeline and article title establish priority for a successful synthetic competitive relaxant in clinical use. They do not specifically establish surgical success or explain the curare comparison.",
+   "fixed": "Limited priority to the clinical use of synthetic nondepolarizing relaxants."
+  },
+  {
+   "ref": "case-zion",
+   "part": "disagree",
+   "text": "The jury in the family’s lawsuit found her half to blame for not telling the doctors about [[drug-cocaine|cocaine]] and other drugs, and the judge set aside the part that tied her death to cocaine.",
+   "sources": [
+    {
+     "key": "zionPenn",
+     "address": "https://pennstatelawreview.org/?p=4191",
+     "quote": "the jury announced that Libby was 50 percent at fault by not telling doctors she had taken cocaine and a host of other prescription drugs"
+    },
+    {
+     "key": "zionPenn",
+     "address": "https://pennstatelawreview.org/?p=4191",
+     "quote": "He set aside the part of the verdict ruling that Libby’s death was due to cocaine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The history distinguishes the jury’s allocation of fault from the later ruling setting aside the finding about causation."
+  },
+  {
+   "ref": "drug-tribromoethanol",
+   "part": "body",
+   "text": "Butzengeiger and the pharmacologist Walther Straub advised giving it only as a base, with other anesthetics such as [[drug-ether|ether]] on top.",
+   "sources": [
+    {
+     "key": "avertin",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+     "quote": "empfahl aber zusammen mit dem Pharmakologen Walther Straub (1874-1944) nur die basisnarkotische Anwendung."
+    },
+    {
+     "key": "avertin",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+     "quote": "eine Reduzierung des zusätzlich zu verabreichenden Äthers"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The German account identifies both advocates of basal anesthesia and discusses supplementary ether."
+  },
+  {
+   "ref": "drug-nitrous",
+   "part": "one",
+   "text": "On December 11, 1844, the dentist Horace Wells had a molar pulled under nitrous oxide.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1844 N20 (nitrous oxide) used to extract a molar tooth from Horace Wells on December 11 (a dentist in Hartford"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The timeline gives the dentist, date, molar and gas in the same entry."
+  },
+  {
+   "ref": "drug-bupivacaine",
+   "part": "body",
+   "text": "[[drug-ropivacaine|Ropivacaine]], a close relative, seems to be less toxic to the heart.",
+   "sources": [
+    {
+     "key": "ropi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3106379",
+     "quote": "ropivacaine seems to be less neurotoxic and cardiotoxic than bupivacaine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The review identifies the structural relationship and the qualified cardiac toxicity comparison."
+  },
+  {
+   "ref": "culture-william-james",
+   "part": "body",
+   "text": "As the gas wore off the insight faded, and he was left staring at a few disjointed words.",
+   "sources": [
+    {
+     "key": "wjws",
+     "address": "https://en.wikisource.org/wiki/Subjective_Effects_of_Nitrous_Oxide",
+     "quote": "only as sobriety returns, the feeling of insight fades, and one is left staring vacantly at a few disjointed words and phrases"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "James introduces his own experience and describes fading insight and disconnected words on recovery."
+  }
+ ]
+}

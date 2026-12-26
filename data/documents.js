@@ -8,9 +8,9 @@ const DOCUMENTS = [
   sources: ["buffalo46", "letheonCircular", "bigelowWest", "siMorton"]
 },
 {
-  id: "long-first-use", name: "An Account of the First Use of Sulphuric Ether by Inhalation as an Anæsthetic in Surgical Operations", year: 1849, who: "Crawford Long",
+  id: "long-first-use", name: "An Account of the First Use of Sulphuric Ether by Inhalation as an Anæsthetic in Surgical Operations", year: 1849, who: "C. W. Long",
   link: "https://archive.org/details/southmed1849medi",
-  one: "Crawford Long claimed in this journal article of December 1849 that he had used ether for surgery since March 1842.",
+  one: "In December 1849 C. W. Long wrote that he had used ether for surgery since March 1842.",
   body: "[[person-long|Long]] had noticed that friends who fell while under [[drug-ether|ether]] at parties felt no pain. He then removed a small growth from the neck of James Venable, who breathed ether from a towel. Sworn statements from Venable and from witnesses back up the account.\n\nHis third patient was a Black boy whom he calls the property of a Mrs. Hemphill. He also amputated two fingers of a Black boy, one with ether and one without. The boy suffered in one operation and not in the other. Long wrote that he had waited because he wanted more cases, to be sure that the relief was not imagined. By then [[person-morton|Morton]], Jackson and Wells were already disputing the discovery.",
   sources: ["long1849"]
 },
@@ -25,8 +25,8 @@ const DOCUMENTS = [
   id: "letheon-circular", name: "Circular: Morton’s Letheon", year: 1846, who: "William T. G. Morton",
   link: "https://archive.org/details/66950130R.nlm.nih.gov",
   one: "Morton’s circular advertised his patented vapor to dentists and surgeons and threatened to sue anyone who used it without a license.",
-  body: "This printed pamphlet from Boston is mostly made of other men’s words. It copies reports by the surgeons Henry Jacob Bigelow, John Collins Warren and George Hayward on operations under [[drug-ether|ether]]. Even patients could be taken to court, it says, if they were treated by someone without a license.\n\nWarren’s report in it tells how his hospital stopped using the vapor for a time, because [[person-morton|Morton]] wanted a patent and its contents were secret. Morton then told the surgeons what it was. The name Letheon is first known from an advertisement of December 9, 1846. In October 1847 a dental supply firm announced that Morton had stopped selling rights to it.",
-  sources: ["letheonCircular", "haridasLetheon", "stocktonLetheon"]
+  body: "This printed pamphlet from Boston is mostly made of other men’s words. It reprints accounts by Bigelow, Warren and Hayward of operations under [[drug-ether|ether]]. Even patients could be taken to court, it says, if they were treated by someone without a license.\n\nWarren’s report in it tells how his hospital stopped using the vapor for a time, because [[person-morton|Morton]] wanted a patent and its contents were secret. Morton then told the surgeons what it was. The name Letheon is first known from an advertisement of December 9, 1846. In October 1847 a dental supply firm announced that Morton had stopped selling rights to it.",
+  sources: ["letheonRecord", "letheonCircular", "haridasLetheon", "stocktonLetheon"]
 },
 {
   id: "holmes-letter", name: "Oliver Wendell Holmes’s Letter on the Word Anaesthesia", year: 1846, who: "Oliver Wendell Holmes",
@@ -53,7 +53,7 @@ const DOCUMENTS = [
   id: "snow-chloroform", name: "On Chloroform and Other Anaesthetics", year: 1858, who: "John Snow",
   link: "https://archive.org/details/onchloroformothe1858snow",
   one: "Snow’s last book gathered what he knew of chloroform, and examined 50 deaths under it case by case.",
-  body: "[[person-snow|John Snow]] had his fatal illness while he was writing its last sentence, a footnote says. His friend Benjamin Ward Richardson edited the book and added a memoir. Snow had notes on more than 4,000 people to whom he had given [[drug-chloroform|chloroform]]. He believed that he had not lost a patient from it, though one had died while under it.\n\nFrom the fatal cases and from tests on animals he argued that too strong a vapor stopped the heart. He thought [[drug-ether|ether]] could not cause that kind of sudden death. The memoir also records that he gave chloroform to Queen Victoria in 1853 and 1857.",
+  body: "[[person-snow|John Snow]] had his fatal illness while he was writing its last sentence, a footnote says. Benjamin W. Richardson edited the book and added a memoir. Snow had notes on more than 4,000 people to whom he had given [[drug-chloroform|chloroform]]. He believed that he had not lost a patient from it, though one had died while under it.\n\nFrom the fatal cases and from tests on animals he argued that too strong a vapor stopped the heart. He thought [[drug-ether|ether]] could not cause that kind of sudden death. The memoir records that he gave chloroform to the queen in 1853 and 1857.",
   sources: ["snow58"]
 },
 {
@@ -82,7 +82,7 @@ const DOCUMENTS = [
   link: "https://zenodo.org/records/1428422",
   one: "August Bier’s German paper on spinal anesthesia with cocaine described six patients and two tests on doctors.",
   body: "The title means “experiments on cocainizing the spinal cord”. The first patient, on August 16, 1898, was a laborer of 34 who had suffered badly after earlier general anesthetics. On August 24 [[person-bier|Bier]] had his assistant Hildebrandt inject him, but the syringe did not fit the needle and most of the [[drug-cocaine|cocaine]] ran out. Hildebrandt then took his turn, and a hard blow on the shin with an iron hammer did not hurt.\n\nAfterward they ate, drank wine and smoked cigars. Bier then had to stay in bed for nine days, because pressure in his head and dizziness came back whenever he got up. Because of such aftereffects he did not feel justified in more tests on people. Others gave [[tech-spinal|spinal anesthesia]] in San Francisco in October 1899.",
-  sources: ["bier99", "asa"]
+  sources: ["bier99", "asa", "bierZen"]
 },
 {
   id: "meyer-narcosis", name: "Zur Theorie der Alkoholnarkose", year: 1899, who: "Hans Horst Meyer",
@@ -92,10 +92,10 @@ const DOCUMENTS = [
   sources: ["meyer99", "asa", "chau"]
 },
 {
-  id: "beecher-todd", name: "A Study of the Deaths Associated with Anesthesia and Surgery", year: 1954, who: "Henry Beecher and Donald Todd",
+  id: "beecher-todd", name: "A Study of the Deaths Associated with Anesthesia and Surgery", year: 1954, who: "H. K. Beecher and D. P. Todd",
   link: "https://pubmed.ncbi.nlm.nih.gov/13159140/",
   one: "Beecher and Todd’s study counted deaths among 599,548 anesthetics in ten American hospitals.",
-  body: "[[person-beecher|Henry Beecher]] and Donald Todd looked back at 7,977 deaths from 1948 to 1952 and gave each a main cause. They found one death from anesthesia for every 1,560 patients. In 1952, they said, anesthesia killed 2.4 times as many people as polio. They called for it to be seen as a major public health problem.\n\nThe death rate they reported was six times as high in patients who had been given [[drug-curare|curare]]. In 1955 J. Abajian and 15 other authors published a critique in the same journal.",
+  body: "[[person-beecher|Beecher]] and Todd reviewed 7,977 deaths from 1948 to 1952 and assigned each a main cause. They found one death from anesthesia for every 1,560 patients. In 1952, they said, anesthesia killed 2.4 times as many people as polio. They called for it to be seen as a major public health problem.\n\nThe death rate they reported was six times as high in patients who had been given [[drug-curare|curare]]. In 1955 J. Abajian and 15 other authors published a critique in the same journal.",
   sources: ["bt", "miller", "abajian55"]
 },
 {
@@ -127,7 +127,7 @@ const DOCUMENTS = [
   sources: ["safar58", "metroSafar", "apSafar"]
 },
 {
-  id: "eger-mac", name: "Minimum Alveolar Anesthetic Concentration: A Standard of Anesthetic Potency", year: 1965, who: "Edmond Eger, Lawrence Saidman and Bernard Brandstater",
+  id: "eger-mac", name: "Minimum Alveolar Anesthetic Concentration: A Standard of Anesthetic Potency", year: 1965, who: "Edmond Eger, Lawrence Saidman and B. Brandstater",
   link: "https://pubmed.ncbi.nlm.nih.gov/5844267/",
   one: "Edmond Eger and two colleagues proposed in this 1965 paper one measure for the strength of inhaled anesthetics.",
   body: "The measure is the amount of gas in the lungs at which half of people do not move when cut. In 1963 Merkel and [[person-eger|Eger]] had published a way to compare the strength of halothane and halopropane. Doctors had judged depth until then by signs that changed from one gas to the next.\n\n[[idea-mac|MAC]] has been the standard measure since. It measures movement, and isoflurane was later found to stop movement by acting on the spinal cord and not the brain.",
@@ -138,7 +138,7 @@ const DOCUMENTS = [
   link: "https://pubmed.ncbi.nlm.nih.gov/2879174/",
   one: "This small trial, published in The Lancet in January 1987, showed that premature babies react strongly to surgery under nitrous oxide and curare.",
   body: "[[person-anand|Kanwaljeet Anand]] and his colleagues in Oxford studied 16 babies having a heart vessel tied off. All received nitrous oxide and a muscle relaxant, and chance decided which half also got [[drug-fentanyl|fentanyl]]. Stress hormones and blood sugar changed more in the babies without it. Those babies also had more trouble with circulation and metabolism afterward.\n\nThe authors wrote only that fentanyl “may be associated” with a better outcome. The Lancet printed a corrected version three weeks later.",
-  sources: ["anand87"]
+  sources: ["anand87", "anandThesis"]
 },
 {
   id: "cooper-mishaps", name: "Preventable Anesthesia Mishaps: A Study of Human Factors", year: 1978, who: "Jeffrey Cooper and colleagues",
@@ -148,7 +148,7 @@ const DOCUMENTS = [
   sources: ["cooper78", "cooperStory"]
 },
 {
-  id: "harvard-monitoring", name: "Standards for Patient Monitoring during Anesthesia at Harvard Medical School", year: 1986, who: "John Eichhorn, Jeffrey Cooper and colleagues",
+  id: "harvard-monitoring", name: "Standards for Patient Monitoring during Anesthesia at Harvard Medical School", year: 1986, who: "John Eichhorn, J. B. Cooper and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/3735628/",
   one: "Harvard’s monitoring standards, published in August 1986, set out the least that must be watched during every anesthetic at its hospitals.",
   body: "The cost of malpractice cases started the work. A committee looked at past claims and concluded that closer watching would prevent many accidents. An anesthetist had to stay with the patient, and blood pressure and heart rate had to be measured at least every five minutes. Breathing and circulation had to be followed without a break.\n\nThe authors, among them [[person-cooper|Jeffrey Cooper]], had expected resistance and met none. The American Society of Anesthesiologists then adopted standards for the whole country. The national version of 1986 only encouraged the use of [[kit-oximeter|pulse oximeters]], and they became standard in 1989.",
@@ -157,12 +157,12 @@ const DOCUMENTS = [
 {
   id: "weinberg-lipid", name: "Pretreatment or Resuscitation with a Lipid Infusion Shifts the Dose-Response to Bupivacaine-Induced Asystole in Rats", year: 1998, who: "Guy Weinberg and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/9579517/",
-  one: "Guy Weinberg’s study found that rats given a fat solution can stand more of the local anesthetic bupivacaine before the heart stops.",
+  one: "Guy Weinberg and colleagues found that the hearts of rats given a fat solution stopped at higher doses of the local anesthetic bupivacaine.",
   body: "The team in Chicago set out to confirm something that had been noticed by chance. Rats given [[drug-lipid-emulsion|lipid emulsion]] first needed more [[drug-bupivacaine|bupivacaine]] before their hearts stopped. Rats given it as a rescue also survived larger amounts. The authors thought that the drug moving into the fat might explain part of the effect.\n\nThey suggested a possible use in treating people poisoned by the drug. Doctors in New York reported the [[case-lipid-rescue|rescue of a patient]] in 2006. Weinberg later warned that rescues that fail are probably reported less often.",
   sources: ["weinb98", "rosenb06", "lipid"]
 },
 {
-  id: "haynes-checklist", name: "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population", year: 2009, who: "A. B. Haynes, Atul Gawande and colleagues",
+  id: "haynes-checklist", name: "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population", year: 2009, who: "A. B. Haynes, A. A. Gawande and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/19144931/",
   one: "A 2009 study in eight hospitals around the world reported fewer deaths after surgical teams began to use a checklist.",
   body: "The hospitals were in Toronto, New Delhi, Amman, Auckland, Manila, Ifakara, London and Seattle. Researchers followed 3,733 patients before the [[kit-checklist|19-item checklist]] came in and 3,955 after. Complications fell from 11 to 7 percent. One item on the list is a [[kit-oximeter|pulse oximeter]].\n\nThe study compared patients before and after, and its authors wrote only that the checklist was “associated with” the change.",

@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"Blood that passes through parts of the lung with no air in them and comes out without picking up [[drug-oxygen|oxygen]].","type":"claim","source":"tMontisci26","quote":"a significant intrapulmonary shunt occurs (blood flowing through unventilated alveoli).","checked":"2026-12-25"},
-  {"part":"text","text":"It happens when a surgeon needs one lung to be still and only the other is ventilated.","type":"claim","source":"tMontisci26","quote":"When OLV is initiated","checked":"2026-12-25"}
+  {"part":"text","text":"In the lung, blood flow through air sacs that receive no fresh air.","type":"claim","source":"tMontisci26","quote":"a significant intrapulmonary shunt occurs (blood flowing through unventilated alveoli).","checked":"2026-12-26"},
+  {"part":"text","text":"This can happen during [[tech-one-lung|one-lung ventilation]].","type":"claim","source":"tMontisci26","quote":"When OLV is initiated and perfusion to the non-ventilated lung is restored post-CPB, a significant intrapulmonary shunt occurs","checked":"2026-12-26","also":[{"source":"tMontisci26","quote":"one-lung ventilation (OLV)","checked":"2026-12-26"}]}
 ]

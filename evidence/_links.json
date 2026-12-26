@@ -5537,6 +5537,17 @@
   "checked": "2026-12-25",
   "ok": true
  },
+ "bierZen": {
+  "url": "https://zenodo.org/records/1428422",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "letheonRecord": {
+  "url": "https://archive.org/metadata/66950130R.nlm.nih.gov",
+  "checked": "2026-12-26",
+  "ok": true
+ },
  "bier99": {
   "url": "https://zenodo.org/records/1428422/files/article.pdf",
   "checked": "2026-12-26",

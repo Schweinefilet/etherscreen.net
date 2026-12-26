@@ -20,7 +20,7 @@ const EVENTS = [
   { id: "1898-bier", on: "1898-08-16", kind: "First", text: "[[person-bier|August Bier]] performs the first operation under spinal anesthesia, with [[drug-cocaine|cocaine]].", sources: ["lBier"] },
   { id: "1902-mathias-seifert-coins", on: "1902", kind: "Idea", text: "Mathias Seifert of Chicago coins the word anesthesiology. In 1927 [[person-waters|Ralph Waters]] makes it a separate university department.", sources: ["seifert", "mcgoldrick"] },
   { id: "1905-procaine", on: "1905", kind: "Drug", text: "Heinrich Braun is the first to use [[drug-procaine|procaine]] in patients.", sources: ["asa"] },
-  { id: "1917-herb", on: "1917", kind: "Kit", text: "[[person-herb|Isabella Herb]] publishes “A new anesthetic shield”, her design for the [[kit-screen|ether screen]].", sources: ["strickland"] },
+  { id: "1917-herb", on: "1917-03-03", kind: "Kit", text: "[[person-herb|Isabella Herb]] publishes “A new anesthetic shield”, her design for the [[kit-screen|ether screen]].", sources: ["strickland", "herb17"] },
   { id: "1920-guedel", on: "1920", kind: "Safety", text: "[[person-guedel|Arthur Guedel]] publishes his eye signs of [[drug-ether|ether]].", sources: ["ucsfGuedel"] },
   { id: "1923-herb", on: "1923-03", kind: "First", text: "[[person-herb|Isabella Herb]] gives ethylene and oxygen to four patients, three days after she saw it demonstrated.", sources: ["strickland"] },
   { id: "1927-waters", on: "1927", kind: "Idea", text: "[[person-waters|Ralph Waters]] arrives at the University of Wisconsin.", sources: ["mcgoldrick"] },
