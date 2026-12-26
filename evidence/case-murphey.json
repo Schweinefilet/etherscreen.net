@@ -17,5 +17,5 @@
   {"part":"changed","text":"The Anesthesia Patient Safety Foundation called prosecution for medical error unjust and counterproductive.","para":true,"type":"claim","source":"apsfCrime","quote":"criminalization of medical error is unjust and counterproductive","checked":"2026-12-26"},
   {"part":"changed","text":"The hospital took vecuronium off the list of drugs that could be had by override.","type":"claim","source":"cmsVandy","quote":"workgroup determined to remove vecuronium from the AcuDose","checked":"2026-12-26"},
   {"part":"changed","text":"From November 2018 staff had to type PARA to find a paralyzing drug.","type":"claim","source":"cmsVandy","quote":"as of November 27, 2018","checked":"2026-12-26","also":[{"source":"cmsVandy","quote":"“PARA” must be used to access Paralyzing Agents","checked":"2026-12-26"}]},
-  {"part":"changed","text":"See also [[case-sudbury|the gas lines in Sudbury]], where a gas was mixed up.","type":"claim","source":"wplnVandy","quote":"administering the wrong medication","checked":"2026-12-26"}
+  {"part":"changed","text":"See also [[case-sudbury|the gas lines in Sudbury]].","type":"voice"}
 ]

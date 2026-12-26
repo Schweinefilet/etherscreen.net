@@ -1,0 +1,667 @@
+{
+ "scope": "m4",
+ "seed": 872176,
+ "drawn": "2026-12-26T03:45:41.234Z",
+ "rows": [
+  {
+   "row": 1,
+   "ref": "field-poor-world",
+   "part": "body",
+   "text": "In 2009 [[country-ethiopia|Ethiopia]] had 11 specialists for about 96 million people.",
+   "reads": "In 2009 Ethiopia had 11 specialists for about 96 million people.",
+   "sources": [
+    {
+     "key": "holmaasEthiopia",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9541354",
+     "quote": "At that time, 11 consultant anaesthetists were working in Ethiopia, a country with then 96 million inhabitants"
+    }
+   ]
+  },
+  {
+   "row": 2,
+   "ref": "drug-rapacuronium",
+   "part": "spec.maker",
+   "text": "Organon",
+   "reads": "Organon",
+   "sources": [
+    {
+     "key": "frRapa",
+     "address": "https://www.govinfo.gov/content/pkg/FR-2014-07-02/html/2014-15371.htm",
+     "quote": "Letter from Deborah Shapse, Medical Director, Organon, Inc., Re: Voluntary Market Withdrawal of RAPLON"
+    }
+   ]
+  },
+  {
+   "row": 3,
+   "ref": "field-animals",
+   "part": "body",
+   "text": "The usual one is tricaine, and in 2024 researchers in Germany tested whether the fish are truly unconscious or only paralyzed.",
+   "reads": "The usual one is tricaine, and in 2024 researchers in Germany tested whether the fish are truly unconscious or only paralyzed.",
+   "sources": [
+    {
+     "key": "tricaine24",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/39381680/",
+     "quote": "resulting in a paralyzed instead of an anesthetized fish"
+    }
+   ]
+  },
+  {
+   "row": 4,
+   "ref": "drug-etidocaine",
+   "part": "body",
+   "text": "In 1979 [[case-albright|George Albright]] named etidocaine together with bupivacaine in his warning about sudden cardiac arrest.",
+   "reads": "In 1979 George Albright named etidocaine together with bupivacaine in his warning about sudden cardiac arrest.",
+   "sources": [
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "“Cardiac Arrest Following Regional Anesthesia with Etidocaine or Bupivacaine.”"
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "ref": "field-climate",
+   "part": "body",
+   "text": "One average anesthetic at the University of Michigan came to about 22 kilograms of carbon dioxide.",
+   "reads": "One average anesthetic at the University of Michigan came to about 22 kilograms of carbon dioxide.",
+   "sources": [
+    {
+     "key": "andersen10",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/20935004/",
+     "quote": "the average climate impact per anaesthetic procedure at the University of Michigan is the same as the emission of"
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "ref": "culture-awake",
+   "part": "body",
+   "text": "Hayden Christensen plays the patient, and Jessica Alba is also in the film.",
+   "reads": "Hayden Christensen plays the patient, and Jessica Alba is also in the film.",
+   "sources": [
+    {
+     "key": "awk3",
+     "address": "https://m.scoop.co.nz/stories/GE0711/S00150.htm",
+     "quote": "Awake features Canadian actor Hayden Christensen as a young husband"
+    },
+    {
+     "key": "awk3",
+     "address": "https://m.scoop.co.nz/stories/GE0711/S00150.htm",
+     "quote": "The film co-stars Jessica Alba."
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "ref": "field-childbirth",
+   "part": "body",
+   "text": "In New York, [[person-marx|Gertie Marx]] learned the caudal method from Hingson.",
+   "reads": "In New York, Gertie Marx learned the caudal method from Hingson.",
+   "sources": [
+    {
+     "key": "sphereMarx",
+     "address": "https://sphere.nyssa-pga.org/2025/gertie-florentine-marx/",
+     "quote": "went to the U.S. Marine Hospital on Staten Island to learn the continuous caudal block technique from Dr. Robert Hingson"
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "ref": "drug-remimazolam",
+   "part": "spec.approvals",
+   "text": "United States, July 2, 2020",
+   "reads": "United States, July 2, 2020",
+   "sources": [
+    {
+     "key": "fdaBya",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/212295Orig1s000Approv.pdf",
+     "quote": "Trade Name: BYFAVO (remimazolam) for injection"
+    },
+    {
+     "key": "fdaBya",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/212295Orig1s000Approv.pdf",
+     "quote": "Approval Date: July 2, 2020"
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "ref": "person-griffith",
+   "part": "body",
+   "text": "Griffith was born in Montreal and led anesthesia at the Homeopathic Hospital there from 1923.",
+   "reads": "Griffith was born in Montreal and led anesthesia at the Homeopathic Hospital there from 1923.",
+   "sources": [
+    {
+     "key": "casGriffith",
+     "address": "https://www.cas.ca/en/about-cas/history/important-contributors/contributors/dr-harold-randall-griffith,-md,-cm,-oc",
+     "quote": "Dr Harold Randall Griffith was born in Montreal"
+    },
+    {
+     "key": "casGriffith",
+     "address": "https://www.cas.ca/en/about-cas/history/important-contributors/contributors/dr-harold-randall-griffith,-md,-cm,-oc",
+     "quote": "He became the Chief of Anesthesia at the Homeopathic Hospital in Montreal in 1923"
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "ref": "doc-koller-cocaine",
+   "part": "body",
+   "text": "He tested it on animals, then on his own eye and those of colleagues, and then on many other people.",
+   "reads": "He tested it on animals, then on his own eye and those of colleagues, and then on many other people.",
+   "sources": [
+    {
+     "key": "kollerLancet",
+     "address": "https://zenodo.org/records/1587966/files/article.pdf",
+     "quote": "of experiments on animals, which I carried out in the"
+    },
+    {
+     "key": "kollerLancet",
+     "address": "https://zenodo.org/records/1587966/files/article.pdf",
+     "quote": "upon myself and a few colleagues; later, on a large number"
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "ref": "field-pain",
+   "part": "body",
+   "text": "At the University of Washington he later set up a clinic where several kinds of specialists treated pain together.",
+   "reads": "At the University of Washington he later set up a clinic where several kinds of specialists treated pain together.",
+   "sources": [
+    {
+     "key": "uwBonica",
+     "address": "https://magazine.washington.edu/john-bonica-devoted-his-life-to-easing-peoples-pain",
+     "quote": "He also established the world’s first Multidisciplinary Pain Clinic"
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "ref": "drug-tsusensan",
+   "part": "spec.family",
+   "text": "Herbal general anesthetic",
+   "reads": "Herbal general anesthetic",
+   "sources": [
+    {
+     "key": "jsaHistory",
+     "address": "https://anesth.or.jp/users/english/about_jsa/history",
+     "quote": "Hanaoka invented a new drug he called Mafutsusan, which consisted of 6 medicinal herbs"
+    },
+    {
+     "key": "rscWilkinson",
+     "address": "https://rschg.qmul.ac.uk/Newsletter/NL2018winter.pdf",
+     "quote": "Mafutsusan was an effective orally administered general anaesthetic"
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "ref": "term-high-spinal",
+   "part": "text",
+   "text": "A spinal anesthetic that climbs further up the back than intended.",
+   "reads": "A spinal anesthetic that climbs further up the back than intended.",
+   "sources": [
+    {
+     "key": "tHadri25",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12664715",
+     "quote": "High spinal anesthesia occurs when the local anesthetic spreads higher than intended, causing severe sympathetic blockade."
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "ref": "drug-mivacurium",
+   "part": "dose",
+   "text": "The block then lasts about 13 to 23 minutes.",
+   "reads": "The block then lasts about 13 to 23 minutes.",
+   "sources": [
+    {
+     "key": "mivaUk",
+     "address": "https://www.medicines.org.uk/emc/medicine/757",
+     "quote": "produce clinically effective block for approximately 13, 16, 20 and 23 minutes respectively"
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "ref": "person-safar",
+   "part": "one",
+   "text": "Peter Safar put together the ABC of resuscitation in the late 1950s: airway, breathing by mouth to mouth, and circulation.",
+   "reads": "Peter Safar put together the ABC of resuscitation in the late 1950s: airway, breathing by mouth to mouth, and circulation.",
+   "sources": [
+    {
+     "key": "safar58",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13538712/",
+     "quote": "Ventilatory efficacy of mouth-to-mouth artificial respiration; airway obstruction during manual and mouth-to-mouth artificial respiration."
+    },
+    {
+     "key": "pittSafar",
+     "address": "https://www.pittmed.pitt.edu/node/2392",
+     "quote": "Safar pioneered the development of the ABCs (airway, breathing and circulation) of resuscitation, including the mouth-to-mouth technique."
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "ref": "place-wood-library-museum",
+   "part": "body",
+   "text": "The main emphasis is on the time since the 1840s, when [[person-long|Crawford Long]] and [[person-morton|William Morton]] gave ether.",
+   "reads": "The main emphasis is on the time since the 1840s, when Crawford Long and William Morton gave ether.",
+   "sources": [
+    {
+     "key": "woodnlm",
+     "address": "https://hmddirectory.nlm.nih.gov/hmddir/print_collection/56",
+     "quote": "with an emphasis on the era of modern surgical anesthesia, beginning in the 1840s"
+    },
+    {
+     "key": "siLong",
+     "address": "https://www.smithsonianmag.com/science-nature/ether-went-from-recreational-frolic-drug-first-surgery-anesthetic-180971820/",
+     "quote": "The date was March 30, 1842."
+    },
+    {
+     "key": "changEther",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608178",
+     "quote": "On October 16, 1846, Morton publicly administered inhaled ether to a patient at Massachusetts General Hospital"
+    }
+   ]
+  },
+  {
+   "row": 17,
+   "ref": "case-zion",
+   "part": "happened",
+   "text": "Her temperature rose to 107.8 degrees Fahrenheit, and she died.",
+   "reads": "Her temperature rose to 107.8 degrees Fahrenheit, and she died.",
+   "sources": [
+    {
+     "key": "bell03",
+     "address": "https://einsteinmed.edu/uploadedFiles/EJBM/20Bell36.pdf",
+     "quote": "Seven hours later her axillary temperature had reached 107.8ºF; she expired."
+    }
+   ]
+  },
+  {
+   "row": 18,
+   "ref": "field-regional",
+   "part": "body",
+   "text": "For [[field-dentistry|dentists]] it was a great change.",
+   "reads": "For dentists it was a great change.",
+   "sources": [
+    {
+     "key": "lopezHalsted",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/22116238/",
+     "quote": "has been revolutionary in the practice of odontology since its introduction"
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "ref": "country-south-africa",
+   "part": "body",
+   "text": "In 2022 the country still did not register nurses to give anesthesia on their own.",
+   "reads": "In 2022 the country still did not register nurses to give anesthesia on their own.",
+   "sources": [
+    {
+     "key": "nurseSa",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9305006",
+     "quote": "there is currently no professional nurse anaesthetist registration where a nurse is permitted to independently provide anaesthesia services to patients"
+    },
+    {
+     "key": "nurseSa",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9305006",
+     "quote": "© 2022 The Authors"
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "ref": "field-poor-world",
+   "part": "body",
+   "text": "Some had no anesthesiologist, and others had more than 20 for each 100,000 people.",
+   "reads": "Some had no anesthesiologist, and others had more than 20 for each 100,000 people.",
+   "sources": [
+    {
+     "key": "kempthorne17",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/28753173/",
+     "quote": "ranging from 0 to over 20 PAP per 100,000 population"
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "ref": "myth-the-anesthesiologist-leaves",
+   "part": "body",
+   "text": "In a hospital in Nigeria nearly half of the patients asked had no idea what an anesthesiologist does.",
+   "reads": "In a hospital in Nigeria nearly half of the patients asked had no idea what an anesthesiologist does.",
+   "sources": [
+    {
+     "key": "patientKnow",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693408",
+     "quote": "According to a study conducted in a Nigerian hospital"
+    },
+    {
+     "key": "patientKnow",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693408",
+     "quote": "48.5% of the patients had no idea what their role is"
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "ref": "term-dura",
+   "part": "text",
+   "text": "The tough outer covering of the brain and spinal cord.",
+   "reads": "The tough outer covering of the brain and spinal cord.",
+   "sources": [
+    {
+     "key": "tMartinovic25",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12347163",
+     "quote": "The dura mater forms the outermost and thickest layer"
+    },
+    {
+     "key": "tWiczenbach25",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12223232",
+     "quote": "The spinal dura mater is a tough membrane protecting the spinal cord."
+    }
+   ]
+  },
+  {
+   "row": 23,
+   "ref": "idea-mac",
+   "part": "body",
+   "text": "A low MAC means a strong gas, so MAC lets very different gases be compared.",
+   "reads": "A low MAC means a strong gas, so MAC lets very different gases be compared.",
+   "sources": [
+    {
+     "key": "macStat",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30422569/",
+     "quote": "making it the standard for comparison of volatile anesthetic potency"
+    }
+   ]
+  },
+  {
+   "row": 24,
+   "ref": "drug-vecuronium",
+   "part": "one",
+   "text": "Vecuronium is pancuronium with one methyl group removed.",
+   "reads": "Vecuronium is pancuronium with one methyl group removed.",
+   "sources": [
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "vecuronium lacks the N-methyl group"
+    }
+   ]
+  },
+  {
+   "row": 25,
+   "ref": "doc-hickman-letter",
+   "part": "body",
+   "text": "Mice that lost a foot under carbonic acid gas had healed by the third day, he reported, with no sign that they had felt pain.",
+   "reads": "Mice that lost a foot under carbonic acid gas had healed by the third day, he reported, with no sign that they had felt pain.",
+   "sources": [
+    {
+     "key": "hickmanLetter",
+     "address": "https://gutenberg.org/cache/epub/58071/pg58071-images.html",
+     "quote": "the wounds appeared quite healed on the third day, without the animals having apparently suffered pain"
+    }
+   ]
+  },
+  {
+   "row": 26,
+   "ref": "drug-atropine",
+   "part": "disagree",
+   "text": "The Australian Society of Anaesthetists’ timeline also credits Louis Nicolas Vauquelin with isolating atropine in 1809, though without saying it was pure.",
+   "reads": "The Australian Society of Anaesthetists’ timeline also credits Louis Nicolas Vauquelin with isolating atropine in 1809, though without saying it was pure.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1809 Atropine first isolated"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Louis Nicolas Vauquelin, French pharmacist & chemist"
+    }
+   ]
+  },
+  {
+   "row": 27,
+   "ref": "doc-sleeping-sponge",
+   "part": "disagree",
+   "text": "In 2000 Juvin and Desmonts described a technique that had been recommended everywhere and then suddenly dropped.",
+   "reads": "In 2000 Juvin and Desmonts described a technique that had been recommended everywhere and then suddenly dropped.",
+   "sources": [
+    {
+     "key": "juvin00",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10861170/",
+     "quote": "how a universally recommended medical technique was abruptly discarded."
+    },
+    {
+     "key": "juvin00",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10861170/",
+     "quote": "Anesthesiology. 2000 Jul;93(1):265-9."
+    },
+    {
+     "key": "juvin00",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10861170/",
+     "quote": "Juvin P(1), Desmonts JM."
+    }
+   ]
+  },
+  {
+   "row": 28,
+   "ref": "tech-awake-intubation",
+   "part": "body",
+   "text": "In 1965 Peter Murphy, a trainee at a London hospital for nervous diseases, used a flexible fiberoptic scope to place a breathing tube.",
+   "reads": "In 1965 Peter Murphy, a trainee at a London hospital for nervous diseases, used a flexible fiberoptic scope to place a breathing tube.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1965 First flexible fibreoptic laryngoscopy for tracheal intubation performed This was performed nasally by Dr Peter Murphy, while Senior Registrar in Anaesthesia"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "National Hospital for Nervous Diseases (now Neurology and Neurosurgery), Queen Square, London"
+    }
+   ]
+  },
+  {
+   "row": 29,
+   "ref": "place-snow-grave",
+   "part": "body",
+   "text": "[[person-snow|Snow]] studied the effects of [[drug-ether|ether]] and [[drug-chloroform|chloroform]] and made instruments for giving them.",
+   "reads": "Snow studied the effects of ether and chloroform and made instruments for giving them.",
+   "sources": [
+    {
+     "key": "snowroyal",
+     "address": "https://www.royalparks.org.uk/visit/parks/brompton-cemetery/famous-graves-burials/dr-john-snow-1813-1858",
+     "quote": "He studied the effects of ether and chloroform, which could be fatal, and developed instruments for putting patients safely to sleep"
+    }
+   ]
+  },
+  {
+   "row": 30,
+   "ref": "country-ethiopia",
+   "part": "body",
+   "text": "The course includes [[person-ibsen|intensive care]] as well as anesthesia, and beginners have practiced [[tech-epidural|epidurals]] on bananas.",
+   "reads": "The course includes intensive care as well as anesthesia, and beginners have practiced epidurals on bananas.",
+   "sources": [
+    {
+     "key": "holmaasEthiopia",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9541354",
+     "quote": "Critical care training is included"
+    },
+    {
+     "key": "holmaasEthiopia",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9541354",
+     "quote": "The residents have used bananas as skin substitutes to practice insertion of central venous lines and epidural catheters"
+    }
+   ]
+  },
+  {
+   "row": 31,
+   "ref": "field-war",
+   "part": "body",
+   "text": "That summer [[person-pirogov|Nikolay Pirogov]] taught it and used it with the Russian army in the Caucasus.",
+   "reads": "That summer Nikolay Pirogov taught it and used it with the Russian army in the Caucasus.",
+   "sources": [
+    {
+     "key": "houghtonWar",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/16800222/",
+     "quote": "Pirogoff taught and used ether anaesthesia on active service with the Russian forces in the Caucasus in the summer of 1847"
+    }
+   ]
+  },
+  {
+   "row": 32,
+   "ref": "drug-ketamine",
+   "part": "spec.aka",
+   "text": "Ketalar",
+   "reads": "Ketalar",
+   "sources": [
+    {
+     "key": "labKet",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/016812s051lbl.pdf",
+     "quote": "rapid rate of administration of KETALAR"
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "ref": "tech-epidural",
+   "part": "one",
+   "text": "An epidural numbs part of the body with medicine given just outside the sac of fluid around the spinal cord, often through a thin tube.",
+   "reads": "An epidural numbs part of the body with medicine given just outside the sac of fluid around the spinal cord, often through a thin tube.",
+   "sources": [
+    {
+     "key": "medSpinal",
+     "address": "https://medlineplus.gov/ency/article/007413.htm",
+     "quote": "Your provider injects medicine just outside of the sac of fluid around your spinal cord."
+    },
+    {
+     "key": "medSpinal",
+     "address": "https://medlineplus.gov/ency/article/007413.htm",
+     "quote": "A small tube (catheter) is often left in place."
+    }
+   ]
+  },
+  {
+   "row": 34,
+   "ref": "field-intensive-care",
+   "part": "body",
+   "text": "Machines later took over from the students.",
+   "reads": "Machines later took over from the students.",
+   "sources": [
+    {
+     "key": "ibs",
+     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
+     "quote": "Machines replaced bag-squeezing students."
+    }
+   ]
+  },
+  {
+   "row": 35,
+   "ref": "place-snow-grave",
+   "part": "body",
+   "text": "The [[place-broad-street-pump|Broad Street pump]] in Soho is his other landmark in London.",
+   "reads": "The Broad Street pump in Soho is his other landmark in London.",
+   "sources": [
+    {
+     "key": "snowucla",
+     "address": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_c.html",
+     "quote": "the replica of the Broad Street pump"
+    }
+   ]
+  },
+  {
+   "row": 36,
+   "ref": "drug-dexmedetomidine",
+   "part": "spec.form",
+   "text": "Given as the hydrochloride salt. The base is drawn.",
+   "reads": "Given as the hydrochloride salt. The base is drawn.",
+   "sources": [
+    {
+     "key": "labDex",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021038s061lbl.pdf",
+     "quote": "Dexmedetomidine hydrochloride is a central alpha2-adrenergic agonist"
+    },
+    {
+     "key": "pc5311068",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/5311068",
+     "quote": "MolecularFormula: C13H16N2"
+    }
+   ]
+  },
+  {
+   "row": 37,
+   "ref": "drug-hydromorphone",
+   "part": "spec.form",
+   "text": "It is given as the hydrochloride salt. The drug itself is drawn, as a single mirror image form.",
+   "reads": "It is given as the hydrochloride salt. The drug itself is drawn, as a single mirror image form.",
+   "sources": [
+    {
+     "key": "labHyd",
+     "address": "https://www.drugs.com/pro/hydromorphone-injection.html",
+     "quote": "hydromorphone hydrochloride is 4,5α-epoxy-3-hydroxy-17-methylmorphinan-6-one hydrochloride."
+    },
+    {
+     "key": "pc5284570",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/5284570",
+     "quote": "UndefinedAtomStereoCount: 0"
+    },
+    {
+     "key": "pc5284570",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/5284570",
+     "quote": "MolecularFormula: C17H19NO3"
+    }
+   ]
+  },
+  {
+   "row": 38,
+   "ref": "field-regional",
+   "part": "body",
+   "text": "A French hotline counted harm over ten months and published in 2002.",
+   "reads": "A French hotline counted harm over ten months and published in 2002.",
+   "sources": [
+    {
+     "key": "auroy02",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12411815/",
+     "quote": "10-month prospective survey"
+    }
+   ]
+  },
+  {
+   "row": 39,
+   "ref": "person-snow",
+   "part": "body",
+   "text": "He was apprenticed to a surgeon and apothecary in Newcastle.",
+   "reads": "He was apprenticed to a surgeon and apothecary in Newcastle.",
+   "sources": [
+    {
+     "key": "hektSnow",
+     "address": "https://hekint.org/2025/02/03/john-snow/",
+     "quote": "John was apprenticed to William Hardcastle, a surgeon apothecary in Newcastle upon Tyne"
+    }
+   ]
+  },
+  {
+   "row": 40,
+   "ref": "field-intensive-care",
+   "part": "body",
+   "text": "A French trial of [[drug-cisatracurium|cisatracurium]] in 340 of them, published in 2010, found better survival at 90 days after the figures were adjusted.",
+   "reads": "A French trial of cisatracurium in 340 of them, published in 2010, found better survival at 90 days after the figures were adjusted.",
+   "sources": [
+    {
+     "key": "acurasys",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/20843245/",
+     "quote": "340 patients presenting to the intensive care unit (ICU) with an onset of severe ARDS"
+    }
+   ]
+  }
+ ]
+}

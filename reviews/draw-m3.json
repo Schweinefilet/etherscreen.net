@@ -1,0 +1,672 @@
+{
+ "scope": "m3",
+ "seed": 696841,
+ "drawn": "2026-12-26T03:45:41.190Z",
+ "rows": [
+  {
+   "row": 1,
+   "ref": "culture-green-for-danger",
+   "part": "body",
+   "text": "Sidney Gilliat directed it, and it is a film of 1946 taken from a novel by Christianna Brand.",
+   "reads": "Sidney Gilliat directed it, and it is a film of 1946 taken from a novel by Christianna Brand.",
+   "sources": [
+    {
+     "key": "bfiG",
+     "address": "https://bfidatadigipres.github.io/martin%20scorsese%20selects%20hidden%20gems%20of%20british%20cinema/2024/09/08/green-for-danger",
+     "quote": "UK 1946, 91 mins Director: Sidney Gilliat"
+    },
+    {
+     "key": "bfiG",
+     "address": "https://bfidatadigipres.github.io/martin%20scorsese%20selects%20hidden%20gems%20of%20british%20cinema/2024/09/08/green-for-danger",
+     "quote": "taken from a novel by Christianna Brand"
+    }
+   ]
+  },
+  {
+   "row": 2,
+   "ref": "field-intensive-care",
+   "part": "body",
+   "text": "Weak muscles, trouble thinking and low mood can last after a patient goes home, and doctors call this post-intensive care syndrome.",
+   "reads": "Weak muscles, trouble thinking and low mood can last after a patient goes home, and doctors call this post-intensive care syndrome.",
+   "sources": [
+    {
+     "key": "pics19",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/31304024/",
+     "quote": "refers to physical, cognition, and mental impairments that occur during ICU stay, after ICU discharge or hospital discharge"
+    }
+   ]
+  },
+  {
+   "row": 3,
+   "ref": "field-poor-world",
+   "part": "body",
+   "text": "Worldwide, deaths caused by anesthesia alone fell from 357 in a million before the 1970s to 34 in a million by the 1990s and 2000s.",
+   "reads": "Worldwide, deaths caused by anesthesia alone fell from 357 in a million before the 1970s to 34 in a million by the 1990s and 2000s.",
+   "sources": [
+    {
+     "key": "bainbridge12",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/22998717/",
+     "quote": "from 357 per million (95% CI 324-394) before the 1970s to 52 per million (42-64) in the 1970s-80s, and 34 per million"
+    }
+   ]
+  },
+  {
+   "row": 4,
+   "ref": "doc-long-first-use",
+   "part": "body",
+   "text": "Sworn statements from Venable and from witnesses back up the account.",
+   "reads": "Sworn statements from Venable and from witnesses back up the account.",
+   "sources": [
+    {
+     "key": "long1849",
+     "address": "https://archive.org/stream/southmed1849medi/southmed1849medi_djvu.txt",
+     "quote": "I, James M. Venable, of the county of Cobb, and State of Georgia, on oath, depose and say"
+    },
+    {
+     "key": "long1849",
+     "address": "https://archive.org/stream/southmed1849medi/southmed1849medi_djvu.txt",
+     "quote": "who were present, and witnessed one or both operations"
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "ref": "term-npo",
+   "part": "text",
+   "text": "Short for the Latin nil per os, nothing by mouth.",
+   "reads": "Short for the Latin nil per os, nothing by mouth.",
+   "sources": [
+    {
+     "key": "tCorovic26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876453",
+     "quote": "keeping patients NPO (“nil per os”) after midnight"
+    },
+    {
+     "key": "uvaNpo",
+     "address": "https://blog.radiology.virginia.edu/npo-definition/",
+     "quote": "NPO means “nothing by mouth,” from the Latin nil per os"
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "ref": "field-regional",
+   "part": "body",
+   "text": "The Mayo Clinic and Virginia Mason Medical Center probably had the first structured programs in the United States, both from 1982.",
+   "reads": "The Mayo Clinic and Virginia Mason Medical Center probably had the first structured programs in the United States, both from 1982.",
+   "sources": [
+    {
+     "key": "shapiroRa",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/32001624/",
+     "quote": "Mayo Clinic Rochester and Virginia Mason Medical Center likely had the first structured RA/APM fellowships ... both starting in 1982"
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "ref": "event-1977-coma-novel",
+   "part": "text",
+   "text": "Robin Cook’s medical novel [[culture-coma|Coma]] is published.",
+   "reads": "Robin Cook’s medical novel Coma is published.",
+   "sources": [
+    {
+     "key": "coma1",
+     "address": "https://www.kirkusreviews.com/book-reviews/a/robin-cook-11/coma/",
+     "quote": "COMA by Robin Cook ‧ RELEASE DATE: April 26, 1977"
+    },
+    {
+     "key": "coma1",
+     "address": "https://www.kirkusreviews.com/book-reviews/a/robin-cook-11/coma/",
+     "quote": "the best thing to happen to the medical novel since Michael Crichton"
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "ref": "idea-physical-status",
+   "part": "body",
+   "text": "The society asked three doctors, Meyer Saklad, Emery Rovenstine and Ivan Taylor, to classify the risk of an operation.",
+   "reads": "The society asked three doctors, Meyer Saklad, Emery Rovenstine and Ivan Taylor, to classify the risk of an operation.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "The American Society of Anesthesiologists established a committee of 3 doctors (Meyer Saklad, Emery Rovenstine and Ivan Taylor) to classify \"operative risk\""
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "ref": "idea-stages",
+   "part": "body",
+   "text": "He was serving with the United States Army in France in the First World War, and had to train beginners fast.",
+   "reads": "He was serving with the United States Army in France in the First World War, and had to train beginners fast.",
+   "sources": [
+    {
+     "key": "ucsfGuedel",
+     "address": "https://broughttolight.ucsf.edu/2015/06/05/who-was-dr-arthur-guedel/",
+     "quote": "The setting for these developments was Guedel’s service with the US Army in WW I in France."
+    },
+    {
+     "key": "ucsfGuedel",
+     "address": "https://broughttolight.ucsf.edu/2015/06/05/who-was-dr-arthur-guedel/",
+     "quote": "Guedel decided additional staff had to be trained"
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "ref": "country-nigeria",
+   "part": "body",
+   "text": "During the civil war [[person-eziashi|Thaddeus Eziashi]] built a portable anesthesia machine for wounded Biafran soldiers.",
+   "reads": "During the civil war Thaddeus Eziashi built a portable anesthesia machine for wounded Biafran soldiers.",
+   "sources": [
+    {
+     "key": "unnEziashi",
+     "address": "https://medicalsc.unn.edu.ng/anaesthesia-2/",
+     "quote": "Dr. Thaddeus Eziashi was the pioneer of the Biafra wartime invention of a portable anaesthetic machine"
+    },
+    {
+     "key": "unnEziashi",
+     "address": "https://medicalsc.unn.edu.ng/anaesthesia-2/",
+     "quote": "tend to teeming number of wounded Biafran soldiers"
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "ref": "job-subspecialties",
+   "part": "body",
+   "text": "Pain clinics came from nerve blocks.",
+   "reads": "Pain clinics came from nerve blocks.",
+   "sources": [
+    {
+     "key": "senBonica",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/17543824/",
+     "quote": "Emery Rovenstine, M.D., and John Lundy, M.D., had early block clinics to treat painful conditions"
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "ref": "drug-glycopyrrolate",
+   "part": "spec.form",
+   "text": "Given as the bromide salt. The positive ion is drawn.",
+   "reads": "Given as the bromide salt. The positive ion is drawn.",
+   "sources": [
+    {
+     "key": "labGlyco",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
+     "quote": "3 [(cyclopentylhydroxyphenylacetyl)oxy]-1,1-dimethyl pyrrolidinium bromide."
+    },
+    {
+     "key": "pc3494",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/3494",
+     "quote": "MolecularFormula: C19H28NO3+"
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "ref": "hard-women-pushed-out",
+   "part": "body",
+   "text": "One account puts the change after the Flexner Report of 1910, which set out what was wrong with American medical schools.",
+   "reads": "One account puts the change after the Flexner Report of 1910, which set out what was wrong with American medical schools.",
+   "sources": [
+    {
+     "key": "womenJournal",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/35839828/",
+     "quote": "after the Flexner Report of 1910 documented the deficiencies of American medicine"
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "ref": "field-intensive-care",
+   "part": "body",
+   "text": "A patient on a ventilator often gets drugs to stay calm, and for years they simply ran on.",
+   "reads": "A patient on a ventilator often gets drugs to stay calm, and for years they simply ran on.",
+   "sources": [
+    {
+     "key": "kress00",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10816184/",
+     "quote": "infusions of sedative drugs in the intensive care unit may prolong the duration of mechanical ventilation"
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "ref": "case-murphey",
+   "part": "changed",
+   "text": "See also [[case-sudbury|the gas lines in Sudbury]], where a gas was mixed up.",
+   "reads": "See also the gas lines in Sudbury, where a gas was mixed up.",
+   "sources": [
+    {
+     "key": "wplnVandy",
+     "address": "https://wpln.org/post/nurse-convicted-in-patients-death-is-now-a-national-speaker-on-hospital-safety/",
+     "quote": "administering the wrong medication"
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "ref": "drug-gallamine",
+   "part": "body",
+   "text": "The drug makes the heart beat faster, by blocking the vagus, the nerve that slows the heart, and by making nerves in the heart release norepinephrine.",
+   "reads": "The drug makes the heart beat faster, by blocking the vagus, the nerve that slows the heart, and by making nerves in the heart release norepinephrine.",
+   "sources": [
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "gallamine releases norepinephrine from adrenergic nerve endings in the heart by an unknown mechanism"
+    },
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "Gallamine increases the heart rate by both a vagolytic effect"
+    }
+   ]
+  },
+  {
+   "row": 17,
+   "ref": "term-dissociation",
+   "part": "text",
+   "text": "The trance that [[drug-ketamine|ketamine]] brings, in which a patient is cut off from the surroundings and from pain.",
+   "reads": "The trance that ketamine brings, in which a patient is cut off from the surroundings and from pain.",
+   "sources": [
+    {
+     "key": "tKinney26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668871",
+     "quote": "placed patients into a trance-like state, separating them from their reality while blocking their pain."
+    }
+   ]
+  },
+  {
+   "row": 18,
+   "ref": "drug-curare",
+   "part": "dose",
+   "text": "In a study published in 1981, surgical patients received 0.25 to 0.75 mg/kg.",
+   "reads": "In a study published in 1981, surgical patients received 0.25 to 0.75 mg/kg.",
+   "sources": [
+    {
+     "key": "mossTubocurarine",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6166217/",
+     "quote": "following dTc administration (0.25-0.75 mg/kg) to 21 surgical patients"
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "ref": "field-regional",
+   "part": "body",
+   "text": "Eight days later [[doc-bier-spinal|Bier and his assistant tried it on each other]].",
+   "reads": "Eight days later Bier and his assistant tried it on each other.",
+   "sources": [
+    {
+     "key": "oehmeBier",
+     "address": "https://www.aerzteblatt.de/archiv/13611",
+     "quote": "am 24. August 1898"
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "ref": "hard-sims",
+   "part": "body",
+   "text": "Wall also grants that enslaved women in the American South were a vulnerable group.",
+   "reads": "Wall also grants that enslaved women in the American South were a vulnerable group.",
+   "sources": [
+    {
+     "key": "wall06",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/16731734/",
+     "quote": "enslaved African American women certainly represented a \"vulnerable population\" in the 19th century American South"
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "ref": "place-chesterfield",
+   "part": "body",
+   "text": "The front block of the Royal Hospital opened in 1859 on Holywell Street.",
+   "reads": "The front block of the Royal Hospital opened in 1859 on Holywell Street.",
+   "sources": [
+    {
+     "key": "che2",
+     "address": "https://derbyshirevch.org/?p=655",
+     "quote": "The old Chesterfield Royal Hospital front block, opened in 1859, on Holywell Street"
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "ref": "drug-remimazolam",
+   "part": "body",
+   "text": "Japan and [[country-south-korea|South Korea]] approved it for general anesthesia.",
+   "reads": "Japan and South Korea approved it for general anesthesia.",
+   "sources": [
+    {
+     "key": "remi",
+     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
+     "quote": "Remimazolam besylate has recently been approved for general anesthesia in Japan ... and South Korea"
+    }
+   ]
+  },
+  {
+   "row": 23,
+   "ref": "person-ore",
+   "part": "body",
+   "text": "So Oré, who was professor of physiology, injected chloral hydrate, a sedative, into a vein of the leg.",
+   "reads": "So Oré, who was professor of physiology, injected chloral hydrate, a sedative, into a vein of the leg.",
+   "sources": [
+    {
+     "key": "gmnOre",
+     "address": "https://historyofmedicine.com/author?id=8020",
+     "quote": "Oré, professor of physiology at Bordeaux, reported the successful use of this method in animals"
+    },
+    {
+     "key": "ore1874",
+     "address": "https://www.char-fr.net/IMG/pdf/3_extraits_acad_sciences_1874-1.pdf",
+     "quote": "La saphène interne gauche ayant été ponctionnée directement"
+    }
+   ]
+  },
+  {
+   "row": 24,
+   "ref": "tech-spinal",
+   "part": "body",
+   "text": "Dudley Tait and Guido Caglieri gave a spinal anesthetic in San Francisco on October 26, 1899.",
+   "reads": "Dudley Tait and Guido Caglieri gave a spinal anesthetic in San Francisco on October 26, 1899.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1899 The first spinal anaesthetic given in America (October 26)"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Dr Frederick Dudley Tait & Guido E Caglieri, surgeons in San Francisco"
+    }
+   ]
+  },
+  {
+   "row": 25,
+   "ref": "tech-hypothermia",
+   "part": "body",
+   "text": "Cold and the pump are still used together in surgery on the arch of the aorta, the main artery of the body, when the circulation has to be stopped.",
+   "reads": "Cold and the pump are still used together in surgery on the arch of the aorta, the main artery of the body, when the circulation has to be stopped.",
+   "sources": [
+    {
+     "key": "archHistory",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471114",
+     "quote": "evaluates outcomes among deep hypothermic circulatory arrest, retrograde cerebral perfusion, and antegrade cerebral perfusion"
+    },
+    {
+     "key": "archHistory",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471114",
+     "quote": "The optimal core temperature in the setting of ACP has been reported to be between 20 and 28 ℃"
+    },
+    {
+     "key": "archHistory",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471114",
+     "quote": "Use of hypothermic circulatory arrest (HCA) in combination with CPB in adults"
+    }
+   ]
+  },
+  {
+   "row": 26,
+   "ref": "person-davy",
+   "part": "body",
+   "text": "A woodcarver’s son from Penzance, he was apprenticed to a surgeon there at 17.",
+   "reads": "A woodcarver’s son from Penzance, he was apprenticed to a surgeon there at 17.",
+   "sources": [
+    {
+     "key": "aaDavy",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Humphry-Davy-1778-1829",
+     "quote": "Born in Penzance, Humphry Davy was the son of a woodcarver."
+    },
+    {
+     "key": "aaDavy",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Humphry-Davy-1778-1829",
+     "quote": "he was apprenticed at the age of 17 to Penzance surgeon/apothecary John Borlaze"
+    }
+   ]
+  },
+  {
+   "row": 27,
+   "ref": "field-animals",
+   "part": "body",
+   "text": "Animals were made unconscious before people were.",
+   "reads": "Animals were made unconscious before people were.",
+   "sources": [
+    {
+     "key": "jonesVet",
+     "address": "https://revistas.um.es/analesvet/article/download/16901/16281/80661",
+     "quote": "the discovery of the anaesthetic properties of ether in birds in the 16th century"
+    }
+   ]
+  },
+  {
+   "row": 28,
+   "ref": "field-intensive-care",
+   "part": "body",
+   "text": "[[case-copenhagen-ward|About 1,500 students]] did it by hand, for 165,000 hours in all.",
+   "reads": "About 1,500 students did it by hand, for 165,000 hours in all.",
+   "sources": [
+    {
+     "key": "ibsen24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411485",
+     "quote": "approximately 1,500 students had provided manual ventilation"
+    }
+   ]
+  },
+  {
+   "row": 29,
+   "ref": "person-pask",
+   "part": "one",
+   "text": "Edgar Pask was anesthetized and put into a pool in wartime to find out which life jackets kept an unconscious man’s face out of the water.",
+   "reads": "Edgar Pask was anesthetized and put into a pool in wartime to find out which life jackets kept an unconscious man’s face out of the water.",
+   "sources": [
+    {
+     "key": "aaPaskWar",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/what-we-did-during-the-war/edgar-pask",
+     "quote": "Pask was anaesthetised with ether, sometimes for several hours"
+    },
+    {
+     "key": "aaPaskWar",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/what-we-did-during-the-war/edgar-pask",
+     "quote": "and put into a pool whilst wearing the lifejacket"
+    },
+    {
+     "key": "aaPask",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Edgar-Pask-1913-1966",
+     "quote": "to investigate whether he rotated until his head was above the surface"
+    }
+   ]
+  },
+  {
+   "row": 30,
+   "ref": "field-children",
+   "part": "body",
+   "text": "In 1919 he became chief anesthetist at the Hospital for Sick Children in Toronto, and he kept the post until 1951.",
+   "reads": "In 1919 he became chief anesthetist at the Hospital for Sick Children in Toronto, and he kept the post until 1951.",
+   "sources": [
+    {
+     "key": "robsonVig",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/22023512/",
+     "quote": "in 1919, he joined the staff of the Hospital for Sick Children in Toronto as chief anesthetist, a position he held until 1951"
+    }
+   ]
+  },
+  {
+   "row": 31,
+   "ref": "job-who-may-do-it",
+   "part": "one",
+   "text": "The argument over whether a nurse may give an anesthetic without a doctor in charge was in court by 1936, and studies since then have not ended it.",
+   "reads": "The argument over whether a nurse may give an anesthetic without a doctor in charge was in court by 1936, and studies since then have not ended it.",
+   "sources": [
+    {
+     "key": "chalmers36",
+     "address": "https://scocal.stanford.edu/opinion/chalmers-francis-v-nelson-24857",
+     "quote": "May 18 1936"
+    },
+    {
+     "key": "silberLdi",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12524701/",
+     "quote": "is politically and financially charged, and hotly debated"
+    }
+   ]
+  },
+  {
+   "row": 32,
+   "ref": "job-anesthesiologist-assistants",
+   "part": "body",
+   "text": "Surgery was growing in amount and in difficulty, and there were not enough people to give anesthetics.",
+   "reads": "Surgery was growing in amount and in difficulty, and there were not enough people to give anesthetics.",
+   "sources": [
+    {
+     "key": "asaCaa",
+     "address": "https://asahq.org/standards-and-practice-parameters/statement-on-certified-anesthesiologist-assistants-description-and-practice",
+     "quote": "with the increased number and complexity of surgical procedures, there developed a widespread workforce shortage"
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "ref": "field-childbirth",
+   "part": "body",
+   "text": "In 1979 an editorial warned that [[drug-bupivacaine|bupivacaine]], a favorite for epidurals, [[case-albright|could stop the heart]].",
+   "reads": "In 1979 an editorial warned that bupivacaine, a favorite for epidurals, could stop the heart.",
+   "sources": [
+    {
+     "key": "csaBupi",
+     "address": "https://csahq.org/2022/03/28/bupivacaine-cardiotoxicity-from-observation-to-evidence/",
+     "quote": "he chose to publish the manuscript not as an original article, but as an editorial instead"
+    }
+   ]
+  },
+  {
+   "row": 34,
+   "ref": "drug-bupivacaine",
+   "part": "one",
+   "text": "Bupivacaine is a long-acting [[field-regional|local anesthetic]] from the Swedish firm Bofors.",
+   "reads": "Bupivacaine is a long-acting local anesthetic from the Swedish firm Bofors.",
+   "sources": [
+    {
+     "key": "flaten",
+     "address": "https://tidsskriftet.no/node/61798/pdf",
+     "quote": "Den kreative Bo af Ekenstam var kjemiker på AB Bofors Nobelkrut der han utviklet"
+    },
+    {
+     "key": "patBofors",
+     "address": "https://patents.google.com/patent/US2799679A/en",
+     "quote": "Aktiebolaget Bofors, Bofors, Sweden, a corporation of Sweden"
+    },
+    {
+     "key": "mitra",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3249860",
+     "quote": "Racemic bupivacaine is a potent local anaesthetic widely used for long lasting regional anaesthesia."
+    }
+   ]
+  },
+  {
+   "row": 35,
+   "ref": "case-execution-drugs",
+   "part": "happened",
+   "text": "It let them go once state officials explained what they were for.",
+   "reads": "It let them go once state officials explained what they were for.",
+   "sources": [
+    {
+     "key": "cookFda",
+     "address": "https://www.govinfo.gov/content/pkg/USCOURTS-caDC-12-05176/pdf/USCOURTS-caDC-12-05176-0.pdf",
+     "quote": "After state officials explained the purpose of the imported thiopental, however, the FDA released the shipments."
+    }
+   ]
+  },
+  {
+   "row": 36,
+   "ref": "drug-morphine",
+   "part": "spec.maker",
+   "text": "Hospira, as distributor of the injection",
+   "reads": "Hospira, as distributor of the injection",
+   "sources": [
+    {
+     "key": "labMor",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/202515s037lbl.pdf",
+     "quote": "Distributed by Hospira, Inc., Lake Forest, IL 60045 USA"
+    }
+   ]
+  },
+  {
+   "row": 37,
+   "ref": "idea-half-time",
+   "part": "body",
+   "text": "Fentanyl’s half-time climbs steeply the longer it runs.",
+   "reads": "Fentanyl’s half-time climbs steeply the longer it runs.",
+   "sources": [
+    {
+     "key": "sufIcu",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13412574",
+     "quote": "fentanyl, whose context-sensitive half-time increases markedly with infusion duration"
+    }
+   ]
+  },
+  {
+   "row": 38,
+   "ref": "country-nepal",
+   "part": "body",
+   "text": "A survey of 1992 found that they often used [[tech-nerve-blocks|regional anesthesia]], drugs given only into a vein, and [[term-vaporizer|vaporizers]] that work by drawing in air.",
+   "reads": "A survey of 1992 found that they often used regional anesthesia, drugs given only into a vein, and vaporizers that work by drawing in air.",
+   "sources": [
+    {
+     "key": "nepal1993",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8222042/",
+     "quote": "Techniques commonly used at the zonal level: regional, draw-over, and total IV anaesthesia"
+    },
+    {
+     "key": "nepal1993",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8222042/",
+     "quote": "we conducted a national survey in 1992"
+    }
+   ]
+  },
+  {
+   "row": 39,
+   "ref": "drug-suzetrigine",
+   "part": "dose",
+   "text": "It has not been studied for longer than 14 days.",
+   "reads": "It has not been studied for longer than 14 days.",
+   "sources": [
+    {
+     "key": "labSuz",
+     "address": "https://pi.vrtx.com/files/uspi_suzetrigine.pdf",
+     "quote": "Use of JOURNAVX for the treatment of moderate to severe acute pain has not been studied beyond 14 days."
+    }
+   ]
+  },
+  {
+   "row": 40,
+   "ref": "drug-droperidol",
+   "part": "body",
+   "text": "Patients were often drowsy and restless afterward, and in 1999 reviewers wrote that the method might be nearly extinct.",
+   "reads": "Patients were often drowsy and restless afterward, and in 1999 reviewers wrote that the method might be nearly extinct.",
+   "sources": [
+    {
+     "key": "bissNla",
+     "address": "https://general-anaesthesia.com/neuroleptanaesthesia.html",
+     "quote": "the high incidence of post-operative sedation and restlessness discourage its use for other surgical or diagnostic procedures"
+    },
+    {
+     "key": "bissNla",
+     "address": "https://general-anaesthesia.com/neuroleptanaesthesia.html",
+     "quote": "techniques that may be nearly extinct"
+    },
+    {
+     "key": "bissNla",
+     "address": "https://general-anaesthesia.com/neuroleptanaesthesia.html",
+     "quote": "1999 Feb"
+    }
+   ]
+  }
+ ]
+}

@@ -27,7 +27,7 @@ const PLACES = [
   open: "Contact the museum first",
   checked: "2026-12-25",
   one: "The Wood Library-Museum holds one of the largest collections in the world on anesthesiology.",
-  body: "Paul Meyer Wood, a doctor and an officer of what is now the American Society of Anesthesiologists, began it with his own books. In 1933 he gave the collection to the society, which asked him to keep it at his home. It moved to Schaumburg, Illinois, in 2014.\n\nThe library has more than 13,000 books, and a rare book room on the start of surgical anesthesia. The museum keeps instruments, anesthesia machines, drug packages and memorabilia. The main emphasis is on the time since the 1840s, when [[person-long|Crawford Long]] and [[person-morton|William Morton]] gave ether. The papers of [[person-waters|Ralph Waters]] are among its manuscripts.\n\nSee also [[place-museum-of-anaesthesia|the museum in London]].",
+  body: "Paul Meyer Wood, a doctor and an officer of what is now the American Society of Anesthesiologists, began it with his own books. In 1933 he gave the collection to the society, which asked him to keep it at his home. It moved to Schaumburg, Illinois, in 2014.\n\nThe library has more than 13,000 books, and a rare book room on the start of surgical anesthesia. The museum keeps instruments, anesthesia machines, drug packages and memorabilia. The museum’s main emphasis is on the time since the 1840s, when [[person-long|Crawford Long]] and [[person-morton|William Morton]] gave ether. The papers of [[person-waters|Ralph Waters]] are among its manuscripts.\n\nSee also [[place-museum-of-anaesthesia|the museum in London]].",
   sources: ["woodnlm", "wikW", "siLong", "changEther"]
 },
 {
@@ -77,7 +77,7 @@ const PLACES = [
   open: "Cemetery, outdoors",
   checked: "2026-12-25",
   one: "John Snow was buried in Brompton Cemetery in London in 1858.",
-  body: "[[person-snow|Snow]] studied the effects of [[drug-ether|ether]] and [[drug-chloroform|chloroform]] and made instruments for giving them. He died of a stroke at 45. Colleagues and friends put up the first monument on the grave. Its lettering was restored in 1938 by anesthetists from Britain and the United States.\n\nAn air raid destroyed the monument in April 1941. The stone there now is a copy. The Association of Anaesthetists put it up in September 1951. The [[place-broad-street-pump|Broad Street pump]] in Soho is his other landmark in London.",
+  body: "[[person-snow|Snow]] studied the effects of [[drug-ether|ether]] and [[drug-chloroform|chloroform]] and made instruments for giving them. He died of a stroke at 45. Colleagues and friends put up the first monument on the grave. Its lettering was restored in 1938 by anesthetists from Britain and the United States.\n\nAn air raid destroyed the monument in April 1941. The stone there now is a copy. The Association of Anaesthetists put it up in September 1951. A replica of the [[place-broad-street-pump|Broad Street pump]] stands in Soho.",
   disagree: "The text of the stone as copied by a visitor says the monument was restored in 1895. Another page on the grave gives 1885.",
   sources: ["snowpmc", "snowroyal", "snowg3", "snowg2", "snowucla"]
 },

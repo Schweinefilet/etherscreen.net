@@ -7,7 +7,7 @@
   {"part":"body","text":"An air raid destroyed the monument in April 1941.","para":true,"type":"claim","source":"snowg3","quote":"The original memorial to John Snow was destroyed by enemy action in April 1941.","checked":"2026-12-25"},
   {"part":"body","text":"The stone there now is a copy.","type":"claim","source":"snowg2","quote":"This is a replica.","checked":"2026-12-25"},
   {"part":"body","text":"The Association of Anaesthetists put it up in September 1951.","type":"claim","source":"snowg3","quote":"This replica was erected by the Association of Anaesthetists of great Britain and Ireland in September 1951","checked":"2026-12-25"},
-  {"part":"body","text":"The [[place-broad-street-pump|Broad Street pump]] in Soho is his other landmark in London.","type":"claim","source":"snowucla","quote":"the replica of the Broad Street pump","checked":"2026-12-25"},
+  {"part":"body","text":"A replica of the [[place-broad-street-pump|Broad Street pump]] stands in Soho.","type":"claim","source":"snowucla","quote":"the replica of the Broad Street pump","checked":"2026-12-25"},
   {"part":"disagree","text":"The text of the stone as copied by a visitor says the monument was restored in 1895.","type":"claim","source":"snowg3","quote":"Restored in 1895 by Sir Benjamin W Richardson FRCS and a few surviving friends","checked":"2026-12-25"},
   {"part":"disagree","text":"Another page on the grave gives 1885.","type":"claim","source":"snowg2","quote":"It was restored in 1885 and in 1938.","checked":"2026-12-25"}
 ]

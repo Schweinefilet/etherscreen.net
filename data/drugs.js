@@ -422,7 +422,7 @@ const DRUGS = [
   one: "Suzetrigine is a painkiller that blocks a sodium channel in nerves outside the brain.",
   body: "The FDA approved it on January 30, 2025, for moderate to severe acute pain in adults. It was the first drug of its class. Vertex makes it, and it comes as a tablet.\n\nIt was tested after two operations, a tummy tuck and the removal of bunions. In both trials it worked better than a placebo. The most common side effects were itching and muscle spasms. It is not an opioid, as [[drug-morphine|morphine]] and [[drug-fentanyl|fentanyl]] are.",
   works: "Suzetrigine blocks one sodium channel, NaV1.8, that nerves use to send pain signals.",
-  dose: "For adults, 100 mg by mouth at first, then 50 mg every 12 hours. It has not been studied for longer than 14 days.",
+  dose: "For adults, 100 mg by mouth at first, then 50 mg every 12 hours. For this kind of pain it has not been studied for longer than 14 days.",
   spec: { approvals: "United States, January 30, 2025", maker: "Vertex", route: "By mouth", aka: "Journavx", family: "Sodium channel blocker", made: "Vertex, 2021", who: "Not on the 2025 list", formula: "C21H20F5N3O4", form: "A single isomer with four fixed centers, shown by the wedges." },
   sources: ["labSuz", "fdaJour", "suzSynth", "whoEml", "pc156445116"]
 },
