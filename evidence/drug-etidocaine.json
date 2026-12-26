@@ -17,7 +17,7 @@
   {"part":"spec.firstPatient","text":"By Peere Lund, date not given","type":"claim","source":"asa","quote":"It was first used clinically by Peere C Lund","checked":"2026-12-26"},
   {"part":"spec.approvals","text":"United States, August 30, 1976","type":"claim","source":"etidoFda","quote":"08/30/1976 ORIG-1 Approval","checked":"2026-12-26"},
   {"part":"spec.maker","text":"AstraZeneca (Duranest)","type":"claim","source":"etidoFda","quote":"ASTRAZENECA","checked":"2026-12-26"},
-  {"part":"spec.route","text":"Injection near nerves, epidural","type":"claim","source":"etidoFda","quote":"INJECTABLE;INJECTION","checked":"2026-12-26","also":[{"source":"etidoCs","quote":"extradural anaesthesia","checked":"2026-12-26"}]},
+  {"part":"spec.route","text":"Injection, among others epidural","type":"claim","source":"etidoFda","quote":"INJECTABLE;INJECTION","checked":"2026-12-26","also":[{"source":"etidoCs","quote":"extradural anaesthesia","checked":"2026-12-26"}]},
   {"part":"spec.left","text":"Discontinued in the United States, date not given","type":"claim","source":"etidoFda","quote":"INJECTABLE;INJECTION Discontinued None Yes No DURANEST","checked":"2026-12-26","also":[{"source":"etidoFda","quote":"DURANEST ETIDOCAINE HYDROCHLORIDE","checked":"2026-12-26"}]},
   {"part":"spec.aka","text":"Duranest","type":"claim","source":"etidoFda","quote":"DURANEST ETIDOCAINE HYDROCHLORIDE","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},

@@ -40,13 +40,13 @@ const CULTURE = [
   id: "green-for-danger", name: "Green for Danger", year: 1946,
   type: "Film",
   one: "A patient dies on the operating table in this British film, and the doctors and nurses who were there are suspects.",
-  body: "Sidney Gilliat made it in 1946 from a novel by Christianna Brand. The dead man is a postman hurt by a flying bomb, and Trevor Howard plays the anesthetist. Gilliat said that the [[tech-general|anesthetics]] had drawn him to the story more than the detective had. He liked the flow meters, the hissing gas cylinders and the rubber bags. The title refers to the colors on the gas cylinders of anesthetists.\n\nThe British censor banned the film at first, and later passed it with one cut. He feared that wounded soldiers who saw it would be afraid of being murdered by a nurse. The hospital in the novel was a military one, and the hospital in the film is not. A later thriller with a crime in the operating room is [[culture-coma|Coma]].",
+  body: "Sidney Gilliat directed it, and it is a film of 1946 taken from a novel by Christianna Brand. The dead man is a postman hurt by a flying bomb, and Trevor Howard plays the anesthetist. Gilliat said that the [[tech-general|anesthetics]] had drawn him to the story more than the detective had. He liked the flow meters, the hissing gas cylinders and the rubber bags. The title refers to the colors on the gas cylinders of anesthetists.\n\nThe British censor banned the film at first, and later passed it with one cut. He feared that wounded soldiers who saw it would be afraid of being murdered by a nurse. The hospital in the novel was a military one, and the hospital in the film is not. A later thriller with a crime in the operating room is [[culture-coma|Coma]].",
   sources: ["bfiG", "tcmG", "wikGFDf", "sfeC"]
 },
 {
   id: "great-moment", name: "The Great Moment", year: 1944,
   type: "Film",
-  one: "Preston Sturges made a film in 1944 about William Morton and the discovery of ether anesthesia.",
+  one: "Preston Sturges’s film about William Morton and the discovery of ether anesthesia came out in 1944, two years late.",
   body: "Joel McCrea plays [[person-morton|Morton]]. The story starts in 1868, after his death, and then goes back. Sturges took it from the book Triumph over Pain by René Fülöp-Miller. Many people disputed the claim in the book that Morton was the first or only discoverer. [[person-long|Crawford Long]] had used [[drug-ether|ether]] in an operation in 1842.\n\nThe film was first called Great Without Glory.",
   sources: ["tcmGM", "smgMorton"]
 },
@@ -111,7 +111,7 @@ const CULTURE = [
   id: "doctors-wife", name: "The Doctor’s Wife", year: 1966,
   type: "Novel and film",
   one: "Sawako Ariyoshi’s novel is about the wife and the mother of the surgeon Hanaoka Seishu.",
-  body: "It begins around 1780, when Kae marries [[person-hanaoka|Hanaoka]], who is studying medicine. Kae and his mother, Otsugi, become rivals. Both offer to try [[drug-tsusensan|the drug]] he is working on, and it ends badly. The museum park at Hanaoka’s home says that the two women did volunteer. The novel is partly historical, and many of its events were added for drama.\n\nYasuzo Masumura made a black and white film of it in 1967. Raizo Ichikawa, Ayako Wakao and Hideko Takamine are in the cast. The house where Hanaoka worked, [[place-shunrinken|Shunrinken]], can be visited.",
+  body: "It begins around 1780, when Kae marries [[person-hanaoka|Hanaoka]], who is studying medicine. Kae and his mother, Otsugi, become rivals. Both offer to try [[drug-tsusensan|the drug]] he is working on, and it ends badly. The museum park at Hanaoka’s home says that the two women did volunteer. The novel is partly historical, and many of its events were added for drama.\n\nYasuzo Masumura directed a black and white film of it, dated 1967. Raizo Ichikawa, Ayako Wakao and Hideko Takamine are in the cast. The house where Hanaoka worked, [[place-shunrinken|Shunrinken]], can be visited.",
   disagree: "Wikipedia dates the novel to 1966. The Japan Times gives 1978, the year of the English translation.",
   sources: ["docjt", "kotler", "wikDW", "kado"]
 },

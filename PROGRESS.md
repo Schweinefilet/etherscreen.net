@@ -237,3 +237,7 @@ Points that rest on thin support, for the list of least trusted pages:
 - “A low MAC means a strong drug” rests on WikiDoc, and minute ventilation partly on a veterinary page.
 - Benzocaine has two years in its sources, 1888 and 1890. Eger’s book has 1974 and 1975.
 - Ethiopia’s population figure is the source’s own and looks high.
+
+### Review ten, M1
+
+Seed 756164 had four misses, all fixed: a route with no source for surgery, a sign in anatomy stated as certain, a film's release given as the year it was made, and a title a man held only later. Then every spec row on route, first patient, maker, origin and reason for leaving was read again for the same slips, and every film date. Nine entries changed. Three inhaled agents no longer say that they are sold as an even mixture, which the page only implied.

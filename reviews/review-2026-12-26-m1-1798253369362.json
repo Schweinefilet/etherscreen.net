@@ -1,0 +1,756 @@
+{
+ "when": "2026-12-26T02:49:29.362Z",
+ "scope": "m1",
+ "seed": 756164,
+ "rows": [
+  {
+   "ref": "drug-methadone",
+   "part": "spec.route",
+   "text": "Intravenous in anesthesia, and by mouth",
+   "sources": [
+    {
+     "key": "labMtd",
+     "address": "https://www.drugs.com/pro/methadone-injection.html",
+     "quote": "the usual intravenous methadone starting dose"
+    },
+    {
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "Oral liquid: 5 mg/5 mL; 10 mg/5 mL (hydrochloride)."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "Neither page gives methadone a use in anesthesia. The injection label is for severe persistent pain and opioid dependence, and names anesthetics only as interacting drugs. The WHO list gives the oral forms only.",
+   "fixed": "Now cites a trial that gave it by vein at the start of surgery."
+  },
+  {
+   "ref": "place-kaye-museum",
+   "part": "body",
+   "text": "The 2023 assessment calls it the Geoffrey Kaye Museum of Anaesthetic History.",
+   "sources": [
+    {
+     "key": "gk1",
+     "address": "https://www.anzca.edu.au/resources/museum/significance-assessment-april-2023.pdf",
+     "quote": "The Geoffrey Kaye Museum of Anaesthetic History is owned and managed"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "term-epidural-space",
+   "part": "text",
+   "text": "The needle has reached it when the resistance to the syringe suddenly gives way.",
+   "sources": [
+    {
+     "key": "tLoBianco26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770769",
+     "quote": "the epidural space is identified by loss of resistance (LOR) to saline or to air."
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The page says loss of resistance is \"necessary but not sufficient\" and \"can be falsely positive\", so the needle has not always reached the space. It also does not say \"suddenly\".",
+   "fixed": "Now says it is the usual sign and can be false, with the page's own words."
+  },
+  {
+   "ref": "idea-consciousness",
+   "part": "body",
+   "text": "Their answer was that anesthetics seem to take consciousness away when they stop the brain from joining up information.",
+   "sources": [
+    {
+     "key": "alkire08",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/18988836/",
+     "quote": "anesthetics seem to cause unconsciousness when they block the brain's ability to integrate information"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "term-bronchospasm",
+   "part": "text",
+   "text": "A tightening of the airways in the lungs, often with wheezing.",
+   "sources": [
+    {
+     "key": "bronchoStat",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/31536291/",
+     "quote": "smooth muscle constriction of the small airways. Clinically this manifests as wheezing."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "drug-mepivacaine",
+   "part": "dose",
+   "text": "For a block of the nerves in the neck, to the arm or between the ribs in an adult, 5 to 40 mL of a 1 percent solution.",
+   "sources": [
+    {
+     "key": "mepiLab",
+     "address": "https://www.drugs.com/pro/polocaine.html",
+     "quote": "Cervical, brachial, intercostal nerve block 1% (10 mg/mL) 5 mL to 40 mL 50 mg to 400 mg"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "idea-apgar",
+   "part": "one",
+   "text": "The Apgar score rates a newborn baby on five signs, minutes after birth.",
+   "sources": [
+    {
+     "key": "apc",
+     "address": "https://www.cuimc.columbia.edu/news/virginia-apgars-legacy-continues-50-years-after-her-death",
+     "quote": "The Apgar Score measures a newborn’s color, heart rate, reflexes, muscle tone, and respiration."
+    },
+    {
+     "key": "apgStat",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29262097/",
+     "quote": "The score is recorded at 1 and 5 minutes after delivery"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "culture-great-moment",
+   "part": "one",
+   "text": "Preston Sturges made a film in 1944 about William Morton and the discovery of ether anesthesia.",
+   "sources": [
+    {
+     "key": "tcmGM",
+     "address": "https://www.tcm.com/articles/88175/the-great-moment",
+     "quote": "The Great Moment (1944), Sturges' one movie of the period that wasn't an all-out comedy"
+    },
+    {
+     "key": "tcmGM",
+     "address": "https://www.tcm.com/articles/88175/the-great-moment",
+     "quote": "The film tells the true story of W.T.G. Morton, the Boston dentist"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "1944 is the release year. The page says the film \"was held back from release for two years\", so it was made about 1942.",
+   "fixed": "Now says the film came out in 1944, two years late. Two other films dated the same way were reworded."
+  },
+  {
+   "ref": "drug-tsusensan",
+   "part": "body",
+   "text": "Hanaoka wanted to remove the tumor and spare the breast.",
+   "sources": [
+    {
+     "key": "matsuki1804",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30549786/",
+     "quote": "had the idea to excise a breast cancer tumor and not to perform a breast amputation"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "case-bristol",
+   "part": "happened",
+   "text": "Stephen Bolsin, an anesthesiologist at the Bristol Royal Infirmary, first wrote to the chief executive in 1990.",
+   "sources": [
+    {
+     "key": "brisReport",
+     "address": "https://bristol-inquiry.org.uk/final_report/the_report.pdf",
+     "quote": "Dr Bolsin first wrote to Dr Roylance in 1990"
+    },
+    {
+     "key": "brisReport",
+     "address": "https://bristol-inquiry.org.uk/final_report/the_report.pdf",
+     "quote": "Dr Bolsin, consultant anaesthetist at the BRI"
+    },
+    {
+     "key": "brisReport",
+     "address": "https://bristol-inquiry.org.uk/final_report/the_report.pdf",
+     "quote": "Dr Roylance, the Chief Executive of the Trust"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The report gives Roylance as District General Manager in August 1990. He became Chief Executive when the Trust came into existence on 1 April 1991.",
+   "fixed": "Now gives the post he held in August 1990, with the letter list as the source."
+  },
+  {
+   "ref": "event-1995-cisatracurium",
+   "part": "text",
+   "text": "The FDA approves [[drug-cisatracurium|cisatracurium]], sold as Nimbex.",
+   "sources": [
+    {
+     "key": "cisFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020551",
+     "quote": "12/15/1995 ORIG-1 Approval"
+    },
+    {
+     "key": "cisFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020551",
+     "quote": "NIMBEX CISATRACURIUM BESYLATE"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "case-woolley-roe",
+   "part": "happened",
+   "text": "They sued the hospital and Graham.",
+   "sources": [
+    {
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "The second Defendant is the anaesthetist"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "event-1958-acupuncture",
+   "part": "text",
+   "text": "Doctors at Shanghai First People’s Hospital take out tonsils with [[tech-acupuncture|acupuncture]] as the only anesthetic.",
+   "sources": [
+    {
+     "key": "acuMed",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6416101",
+     "quote": "On August 30, 1958, Department of Otorhinolaryngology of Shanghai First People's Hospital performed traditional acupuncture"
+    },
+    {
+     "key": "acuMed",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6416101",
+     "quote": "during patient tonsillectomy"
+    },
+    {
+     "key": "acuMed",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6416101",
+     "quote": "acupuncture analgesia was solely used"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "idea-mallampati",
+   "part": "body",
+   "text": "For a poor view of the voice box, the best at spotting trouble was another test, which asks patients to bite their upper lip.",
+   "sources": [
+    {
+     "key": "roth18",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29761867/",
+     "quote": "The upper lip bite test for diagnosing difficult laryngoscopy provided the highest sensitivity compared to the other tests"
+    },
+    {
+     "key": "lipBite",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9549682",
+     "quote": "patients were asked to bite their upper lip with lower incisors"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "kit-brain-monitor",
+   "part": "body",
+   "text": "Guidance by brain waves did not reduce confusion in one, and light anesthesia did not reduce deaths in the other.",
+   "sources": [
+    {
+     "key": "engages",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30721296/",
+     "quote": "157 of 604 patients (26.0%) in the guided group and 140 of 609 patients (23.0%) in the usual care group"
+    },
+    {
+     "key": "balanced",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/31645286/",
+     "quote": "light general anaesthesia was not associated with lower 1-year mortality than deep general anaesthesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "country-nigeria",
+   "part": "body",
+   "text": "Two Nigerian doctors who write about this history say that her department was the first in West Africa to train doctors formally in anesthesia after medical school.",
+   "sources": [
+    {
+     "key": "wfsaNigeria",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Anaesthesia-in-Nigeria-A-journey-of-resilience-innovation-and-global-impact.pdf",
+     "quote": "the Department of Anaesthesia of the LUTH became the ﬁrst in Nigeria and West Africa to oﬀer formal anaesthesia postgraduate training of doctors"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "culture-doctors-wife",
+   "part": "body",
+   "text": "It begins around 1780, when Kae marries [[person-hanaoka|Hanaoka]], who is studying medicine.",
+   "sources": [
+    {
+     "key": "docjt",
+     "address": "https://japantimes.co.jp/culture/2016/02/20/books/book-reviews/doctors-wife-fictionalizes-life-japans-pioneering-anesthetist",
+     "quote": "the story begins around 1780, when Kae enters an arranged marriage with medicine student Seishu"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "event-2009-jackson",
+   "part": "text",
+   "text": "[[case-jackson|Michael Jackson]] dies of [[drug-propofol|propofol]] intoxication in Los Angeles.",
+   "sources": [
+    {
+     "key": "levyMJ",
+     "address": "https://www.hilarispublisher.com/open-access/the-michael-jackson-autopsy-insights-provided-by-a-forensic-anesthesiologist-2157-7145.1000138.pdf",
+     "quote": "Michael Jackson was pronounced dead on June 25, 2009 at 2:26 pm in the afternoon at UCLA Medical Center."
+    },
+    {
+     "key": "murrayCourt",
+     "address": "https://hallapproved.com/ca/cases/appeals/2014/2653269/",
+     "quote": "died as a result of acute Propofol intoxication with the contributing effect of benzodiazepines"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "event-1961-glycopyrrolate",
+   "part": "text",
+   "text": "The FDA approves [[drug-glycopyrrolate|glycopyrrolate]] tablets, sold as Robinul.",
+   "sources": [
+    {
+     "key": "fdaRobinul",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=012827",
+     "quote": "08/11/1961 ORIG-1 Approval"
+    },
+    {
+     "key": "fdaRobinul",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=012827",
+     "quote": "ROBINUL GLYCOPYRROLATE 1MG TABLET;ORAL"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "country-united-states",
+   "part": "body",
+   "text": "[[person-hodgins|Agatha Hodgins]] opened a school of anesthesia in Cleveland in 1915, and later founded the national association of nurse anesthetists.",
+   "sources": [
+    {
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "The school opened in 1915 to graduate nurses"
+    },
+    {
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "and founded the American Association of Nurse Anesthetists (AANA)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "drug-prilocaine",
+   "part": "spec.form",
+   "text": "Given as the hydrochloride salt. The base is drawn.",
+   "sources": [
+    {
+     "key": "priloFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=014763",
+     "quote": "PRILOCAINE HYDROCHLORIDE"
+    },
+    {
+     "key": "pc4906",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/4906",
+     "quote": "MolecularFormula: C13H20N2O"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "drug-thiopental",
+   "part": "disagree",
+   "text": "Alistair McKenzie dates the synthesis of thiopental to 1932.",
+   "sources": [
+    {
+     "key": "mckenzieHistory",
+     "address": "https://www.apothecaries.org/wp-content/uploads/2023/01/Short-Hx-Anaesthesia-for-DHMSA-2023-1.pdf",
+     "quote": "Thiopentone • 1932 synth by Tabern & Volwiller"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "country-china",
+   "part": "body",
+   "text": "Richer regions had more anesthesiologists for each person.",
+   "sources": [
+    {
+     "key": "chinaCensus",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356099",
+     "quote": "Regions with better economic conditions had more anaesthesiologists per 100,000 of the population"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "drug-curare",
+   "part": "spec.made",
+   "text": "Isolated from curare in 1935",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1935 d-Tubocurarine isolated from curare."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "place-crawford-long-museum",
+   "part": "body",
+   "text": "It reopened in January 2010 after 18 months of repairs.",
+   "sources": [
+    {
+     "key": "long2",
+     "address": "https://crawfordlong.org/?p=9",
+     "quote": "reopened on January 9, 2010 after eighteen months of renovations"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "place-simpson-house",
+   "part": "body",
+   "text": "When they breathed in [[drug-chloroform|chloroform]], they soon fell to the floor.",
+   "sources": [
+    {
+     "key": "rcpe",
+     "address": "https://www.rcpe.ac.uk/walkingtour/",
+     "quote": "They tested inhaling the sample and quickly fell to the ground"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "term-low-flow",
+   "part": "text",
+   "text": "Running so little fresh gas that at least half of what the patient breathes out comes back through the [[term-circle-system|loop]], with the carbon dioxide removed.",
+   "sources": [
+    {
+     "key": "tUpadya18",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881317",
+     "quote": "the rebreathing fraction at least amounts to 50%"
+    },
+    {
+     "key": "tUpadya18",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881317",
+     "quote": "at least 50% of the exhaled gas mixture is returned to the patient after CO 2 removal"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "event-1847-first-reported-ether",
+   "part": "text",
+   "text": "Alexis Montigny, a blacksmith in Auxerre, France, dies in the first reported death under [[drug-ether|ether]].",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "The first report of a death under ether anaesthesia"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "His name was Alexis Montigny, a blacksmith by trade."
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "The case occurred in Auxerre, France, on July 10"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "person-walker",
+   "part": "body",
+   "text": "A German doctor may have reported the effect of such drugs before her.",
+   "sources": [
+    {
+     "key": "scieloWalker",
+     "address": "https://scielo.br/j/anp/a/tvsSmHLhT3TJy3JwSwNVCkF/?lang=en",
+     "quote": "it is now acknowledged that a German physician may have been the first to report"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "case-halothane-study",
+   "part": "changed",
+   "text": "A summary came out in September 1966.",
+   "sources": [
+    {
+     "key": "halo66",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/5953371/",
+     "quote": "JAMA. 1966 Sep 5"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "culture-word-anesthesia",
+   "part": "body",
+   "text": "He said that the naturalist Linnaeus and the doctor Cullen had already used the word.",
+   "sources": [
+    {
+     "key": "hol2",
+     "address": "https://www.americanheritage.com/holmes-anesthesia",
+     "quote": "This signifies insensibility, more particularly (as used by Linnaeus and Cullen) to objects of touch."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "culture-ether-daguerreotypes",
+   "part": "body",
+   "text": "Harvard lists another plate as a scene acted out afterward.",
+   "sources": [
+    {
+     "key": "harv1",
+     "address": "https://harvardartmuseums.org/collections/object/285736",
+     "quote": "Untitled (Reenactment of the First Public Demonstration of the Surgical Use of Ether)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "person-hua-tuo",
+   "part": "body",
+   "text": "No record of what was in the powder has been found.",
+   "sources": [
+    {
+     "key": "zhaoMafeisan",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30217390/",
+     "quote": "no written record of ingredients of the original Mafeisan has been found anywhere so far"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "doc-bier-spinal",
+   "part": "body",
+   "text": "Afterward they ate, drank wine and smoked cigars.",
+   "sources": [
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "zum Essen~ tranken Wein uud rauehten mehrere Cigarren"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "country-united-kingdom",
+   "part": "body",
+   "text": "The founder of the Association of Anaesthetists, Henry Featherstone, wanted to raise the standing of anesthetists and make patients safer.",
+   "sources": [
+    {
+     "key": "aaHistory",
+     "address": "https://anaesthetists.org/Home/About-us/Our-history",
+     "quote": "was determined to raise the status of his fellow anaesthetists among the medical profession, and in doing so to improve patient safety"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "country-south-korea",
+   "part": "one",
+   "text": "War brought trained anesthesiologists to South Korea, and Korean doctors met them for the first time on a Danish hospital ship and in a Norwegian field hospital.",
+   "sources": [
+    {
+     "key": "wfsaKorea",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-of-anaesthesia-in-Korea-A-historical-review.pdf",
+     "quote": "trained anaesthesiologists for the ﬁrst time aboard the Danish"
+    },
+    {
+     "key": "wfsaKorea",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-of-anaesthesia-in-Korea-A-historical-review.pdf",
+     "quote": "hospital ship and at the Norwegian mobile hospital in Pocheon"
+    },
+    {
+     "key": "wfsaKorea",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-of-anaesthesia-in-Korea-A-historical-review.pdf",
+     "quote": "The outbreak of the Korean War in 1950 was a profound national"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "drug-enflurane",
+   "part": "spec.form",
+   "text": "A mixture of two mirror image forms, so the drawing shows no wedges.",
+   "sources": [
+    {
+     "key": "mitra",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3249860",
+     "quote": "Each of the inhalational anaesthetics halothane, isoflurane and enflurane contains an optically active carbon atom"
+    },
+    {
+     "key": "mitra",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3249860",
+     "quote": "Almost all these synthetic chiral drugs are administered as racemic mixture"
+    },
+    {
+     "key": "pc3226",
+     "address": "https://pubchem.ncbi.nlm.nih.gov/compound/3226",
+     "quote": "MolecularFormula: C3H2ClF5O"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Inferred: the page does not say outright that enflurane is racemic, but lists it as chiral, says almost all such drugs are given as racemates, and does not list it as an exception."
+  },
+  {
+   "ref": "event-1938-explosion",
+   "part": "text",
+   "text": "A [[case-explosion|fatal explosion]] of [[drug-cyclopropane|cyclopropane]] and oxygen occurs at the Lahey Clinic.",
+   "sources": [
+    {
+     "key": "woodbridge",
+     "address": "https://anecdotesanaesthesia.wordpress.com/2022/05/31/18-philip-dudley-woodbridge/",
+     "quote": "a fatal Cyclopropane-Oxygen explosion at the Lahey Clinic in 1938"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "term-bronchospasm",
+   "part": "text",
+   "text": "Under anesthesia it pushes up the pressure in the airways, less air gets in, and the carbon dioxide trace of the [[kit-capnograph|capnograph]] rises slowly.",
+   "sources": [
+    {
+     "key": "tSato26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13269947",
+     "quote": "it causes an increase in airway pressure and a decrease in tidal volume, which is visualized as a prolonged expiratory upstroke on capnometry"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  },
+  {
+   "ref": "drug-suzetrigine",
+   "part": "body",
+   "text": "In both trials it worked better than a placebo.",
+   "sources": [
+    {
+     "key": "fdaJour",
+     "address": "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain",
+     "quote": "Both trials demonstrated a statistically significant superior reduction in pain with Journavx compared to placebo."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Supported by the passage."
+  }
+ ]
+}

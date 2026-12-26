@@ -14,7 +14,7 @@
   {"part":"spec.family","text":"Ester local anesthetic","type":"claim","source":"ritsertPz","quote":"p-Aminobenzoesäureesters","checked":"2026-12-26"},
   {"part":"spec.made","text":"Eduard Ritsert, 1888 or 1890","type":"claim","source":"noorden","quote":"was first prepared by Dr. E. Ritsert, of Frankfort on the Main, in 1890","checked":"2026-12-26","also":[{"source":"ritsertPz","quote":"1888 arbeitete Ritsert in der Rosen-Apotheke Offenbach am Main","checked":"2026-12-26"}]},
   {"part":"spec.firstPatient","text":"About 1900, by Carl von Noorden","type":"claim","source":"noorden","quote":"Dr. Ritsert gave this preparation to me some two years ago","checked":"2026-12-26"},
-  {"part":"spec.route","text":"On the skin or in the mouth","type":"claim","source":"noorden","quote":"When placed upon the tongue a sense of numbness results.","checked":"2026-12-26","also":[{"source":"guayMeth","quote":"A single spray of benzocaine","checked":"2026-12-26"}]},
+  {"part":"spec.route","text":"On the surface of the mouth and throat","type":"claim","source":"noorden","quote":"When placed upon the tongue a sense of numbness results.","checked":"2026-12-26","also":[{"source":"guayMeth","quote":"A single spray of benzocaine","checked":"2026-12-26"}]},
   {"part":"spec.aka","text":"Anaesthesin, Anesthesin","type":"claim","source":"noorden","quote":"Anesthesin is a white powder","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C9H11NO2","type":"claim","source":"pc2337","quote":"MolecularFormula: C9H11NO2","checked":"2026-12-26"}
