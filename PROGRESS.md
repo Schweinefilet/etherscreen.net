@@ -5,9 +5,9 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 ## Now, December 26, 2026
 
 - The site has 543 pages, and all 16 gates passed at the last run.
-- `live` is at 85b1a60, released at the owner’s ask on December 26, 2026. It holds the eight changes below. All 542 public addresses answered afterward, each the same as the build.
+- `live` is at 2208e89, released at the owner’s ask on December 26, 2026. It holds everything below. All 542 public addresses answered afterward, each the same as the build.
 
-**The Formulary status box on the front page has no legend anymore**, at the owner’s ask. Each status has its own bar in its own color, drawn by `bars` in `tools/pages/html.mjs` like the box on doctors per country. A full bar would be all the drugs. It is on `main` and not yet released.
+**The Formulary status box on the front page has no legend anymore**, at the owner’s ask. Each status has its own bar in its own color, drawn by `bars` in `tools/pages/html.mjs` like the box on doctors per country. A full bar would be all the drugs.
 
 **Eight changes to how the site reads**, at the owner’s ask, with a switch for Auto, Light and Dark in the footer.
 
