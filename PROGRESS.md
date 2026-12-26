@@ -6,7 +6,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 Both misses from seed 364514 are fixed. The label supports ten possible isomers. The historical account credits physicians collectively. The owner authorized one new sample after gates 11 and 16.
 
-The full board passed 13 of 16. Gate 5 passed. Gate 11 needs a smaller Davy portrait (page 185 KB, limit 150). Gate 15 needs at most one miss and all misses fixed. Gate 16 reports missing README references to pictures.js and the pre-existing untracked make-waves.mjs. Links checked, 1,427 answered and one archived.
+Repacked ten originals as WebP, each under 16 KB. Gate 11 measured 142 KB for the largest entry. README covers picture records and the optional local waveform tool. Its output is absent and the script remains untracked. Links checked, 1,427 answered and one archived.
 
 Ten pictures in cfb6b4f. Source excerpts are in evidence/_pictures.json. The Ether Dome photograph was resized. Left out the Morton replica because the museum credit and the federal rights statement do not clearly agree. Site sample 78652 had seven misses. Corrected unsupported details in three fields, a job, a drug and a biography. Split 144 abbreviated quotations into verified passages and kept the original OCR in the screen quote. The reviewer used saved copies of the pages. The second sample is complete. The untracked tools/make-waves.mjs predates this work.
 
