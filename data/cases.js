@@ -176,7 +176,7 @@ const CASES = [
   why: "One belief was that drugs could not be used safely in babies. Some also believed that newborns felt no pain because their nerves were not mature, though not everyone agreed. A review in 1985 of more than 40 reports on premature newborns found that 76% had been given only a muscle relaxant, with or without [[drug-nitrous|nitrous oxide]].",
   changed: "In 1987 [[person-anand|Kanwaljeet Anand]] and colleagues published a trial of [[drug-fentanyl|fentanyl]] in premature babies having the same operation. Those without it had a stronger stress response and more trouble with circulation afterward. In September 1987 the American Academy of Pediatrics published a paper on anesthesia for newborns. A journal for operating room nurses printed a piece by Jill Lawson in 1988 under the title “Unanesthetized infants question raised again”. A 2021 article says that her campaign helped start the study of pain in children.",
   disagree: "One account says that he died a month after the operation, and another says five weeks.",
-  sources: ["birnie21", "iflLawson", "avma01", "friesen", "anand87", "aap87", "lawson88"]
+  sources: ["birnie21", "iflLawson", "avma01", "friesen", "anand87", "anandThesis", "aap87", "lawson88"]
 },
 {
   id: "dental-deaths", name: "Deaths in British dental chairs", year: 1998, where: "Edinburgh, Scotland", cause: "monitoring",

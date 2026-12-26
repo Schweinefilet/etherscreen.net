@@ -8,7 +8,7 @@ const EVENTS = [
   { id: "1844-wells", on: "1844-12-11", kind: "First", text: "[[person-wells|Horace Wells]] has a tooth pulled under [[drug-nitrous|nitrous oxide]].", sources: ["asa"] },
   { id: "1845-wells-demonstrates-it", on: "1845-01", kind: "Failure", text: "[[person-wells|Horace Wells]] demonstrates [[drug-nitrous|nitrous oxide]] in Boston. The patient groans and the audience calls Wells a humbug.", sources: ["lhWells"] },
   { id: "1846-morton", on: "1846-10-16", kind: "First", text: "[[person-morton|William Morton]] demonstrates [[drug-ether|ether]] at Massachusetts General Hospital.", sources: ["changEther"] },
-  { id: "1846-morton-and-charles", on: "1846-11-12", kind: "Idea", text: "[[person-morton|William Morton]] gets patent 4,848 for [[drug-ether|ether]] under the name [[slang|Letheon]].", sources: ["siMorton"] },
+  { id: "1846-morton-and-charles", on: "1846-11-12", kind: "Idea", text: "[[person-morton|William Morton]] and [[person-jackson|Charles Jackson]] get patent 4,848 for surgery under [[drug-ether|ether]].", sources: ["siMorton", "patent4848"] },
   { id: "1846-james-robinson-gives", on: "1846-12-19", kind: "First", text: "The dentist James Robinson gives [[drug-ether|ether]] in London and pulls a tooth.", sources: ["asa"] },
   { id: "1846-william-scott-in", on: "1846-12-21", kind: "First", text: "Robert Liston amputates a leg under [[drug-ether|ether]] in London. William Scott had operated with ether in Dumfries two days earlier, as he reported in 1872.", sources: ["asa", "hekRobinson"] },
   { id: "1847-first-reported-ether", on: "1847-07-10", kind: "Death", text: "Alexis Montigny, a blacksmith in Auxerre, France, dies in the first reported death under [[drug-ether|ether]].", sources: ["asa"] },

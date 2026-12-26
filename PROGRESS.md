@@ -189,3 +189,5 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 | 8 | Missing fields, narrow history | |
 | 9 | No About, corrections or method | b22590e |
 | 10 | No pictures | |
+
+Recovery, turn 1. Saved 26 documents and review six. Dated the sponge entry by the linked Juvin and Desmonts paper (2000). M1 still open.

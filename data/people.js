@@ -25,9 +25,9 @@ const PEOPLE = [
 {
   id: "morton", name: "William T. G. Morton", life: "1819 to 1868 or 1869", born: 1819, died: 1869, country: "United States", base: "US",
   one: "William Morton gave ether in public at Massachusetts General Hospital on October 16, 1846.",
-  body: "He was born in Charlton, Massachusetts, on August 9, 1819. His partnership with the dentist [[person-wells|Horace Wells]] lost money and ended. In March 1844 he began to study medicine with the chemist [[person-jackson|Charles Jackson]]. The surgeon John Collins Warren invited him to show his discovery at the hospital.\n\nA patent followed on November 12, 1846, with the drug called [[slang|Letheon]]. He and Jackson did not say that the drug was [[drug-ether|ether]], but that soon came out. Two bills in Congress would have paid $200,000 for the discovery, and neither passed.",
+  body: "He was born in Charlton, Massachusetts, on August 9, 1819. His partnership with the dentist [[person-wells|Horace Wells]] lost money and ended. In March 1844 he began to study medicine with the chemist [[person-jackson|Charles Jackson]]. The surgeon John Collins Warren invited him to show his discovery at the hospital.\n\nA patent for him and Jackson followed on November 12, 1846, and its text names sulphuric [[drug-ether|ether]]. He sold it as [[slang|Letheon]], a name first known from his advertisement of December 9. Two bills in Congress would have paid $200,000 for the discovery, and neither passed.",
   disagree: "The Smithsonian’s guide to his papers dates his death to July 15, 1869. The Science Museum in London gives 1868.",
-  sources: ["changEther", "siMorton", "smgMorton"]
+  sources: ["changEther", "siMorton", "patent4848", "haridasLetheon", "smgMorton"]
 },
 {
   id: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, died: 1870, country: "Scotland", base: "GB",
@@ -56,9 +56,9 @@ const PEOPLE = [
 {
   id: "bier", name: "August Bier", life: "1861 to 1949", born: 1861, died: 1949, country: "Germany", base: "DE",
   one: "August Bier gave the first spinal anesthetic with cocaine in Kiel in 1898.",
-  body: "He injected [[drug-cocaine|cocaine]] into the back of a man of 34 who needed part of his leg removed, and the man felt no pain. On August 24, 1898, Bier and his assistant, August Hildebrandt, tried the method on each other. The syringe did not fit the needle, so Bier’s own injection failed. Hildebrandt’s worked, and he felt no pain when his shin was hit hard with an iron hammer. Both had severe headaches that lasted almost a week.\n\nIn 1908 he numbed a limb by injecting [[drug-procaine|procaine]] into its veins, and the method still has his name.",
+  body: "He injected [[drug-cocaine|cocaine]] into the back of a man of 34 with tuberculosis, removed the diseased ankle joint, and was told afterward that it had not hurt. On August 24, 1898, Bier and his assistant, August Hildebrandt, tried the method on each other. The syringe did not fit the needle, so Bier’s own injection failed. Hildebrandt’s worked, and he felt no pain when his shin was hit hard with an iron hammer. Bier then spent nine days in bed, because pressure in his head and dizziness came back whenever he got up. Hildebrandt had a severe headache that night and felt unwell for three or four days more.\n\nIn 1908 he numbed a limb by injecting [[drug-procaine|procaine]] into its veins, and the method still has his name.",
   disagree: "In 1905 Hildebrandt wrote that the credit belonged to J. Leonard Corning, a neurologist in New York. Bier answered that Corning had undoubtedly done the groundwork, but that it had been forgotten.",
-  sources: ["lBier", "oehmeBier", "reigstadLocal"]
+  sources: ["lBier", "bier99", "oehmeBier", "reigstadLocal"]
 },
 {
   id: "herb", name: "Isabella Herb", life: "1863 or 1864 to 1943", born: 1863, died: 1943, country: "United States", base: "US",
@@ -373,7 +373,7 @@ const PEOPLE = [
 {
   id: "walker", name: "Mary Walker", life: "1888 to 1974", born: 1888, died: 1974, country: "Scotland", base: "GB",
   one: "Mary Walker showed in 1934 that physostigmine could give strength back for a time to people with myasthenia gravis, a disease of weak muscles.",
-  body: "Born in Wigtown, Scotland, she graduated in medicine in 1913 and served with the army medical corps in Malta. From 1920 she was an assistant doctor at a Poor Law hospital in Greenwich, London. The neurologist Derek Denny-Brown had compared it to [[drug-curare|curare]] poisoning, so she tried [[drug-physostigmine|physostigmine]]. The effect was striking and wore off. She then used [[drug-neostigmine|neostigmine]], and that worked as well.\n\nDenny-Brown spoke against her findings. She never held a post in a teaching hospital. A German doctor may have reported the effect of such drugs before her.",
+  body: "Born in Wigtown, Scotland, she graduated in medicine in 1913 and served with the army medical corps in Malta. From 1920 she was an assistant doctor at a Poor Law hospital in Greenwich, London. The neurologist Denny-Brown had compared it to [[drug-curare|curare]] poisoning, so she tried [[drug-physostigmine|physostigmine]]. The effect was striking and wore off. She then used [[drug-neostigmine|neostigmine]], and that worked as well.\n\nDenny-Brown spoke against her findings. She never held a post in a teaching hospital. A German doctor may have reported the effect of such drugs before her.",
   sources: ["scieloWalker", "mccWalker", "jllWalker", "viets"]
 },
 {
@@ -435,7 +435,7 @@ const PEOPLE = [
   one: "Asmund Laerdal, a toymaker in Stavanger, made the first Resusci Anne in 1960, the doll on which people learn mouth to mouth breathing.",
   body: "He started a small printing business in 1940 and made children’s books, calendars and toys. His soft plastic doll Anne was toy of the year. In 1958 Norway’s civil defense asked him for a mask on which people could practice rescue breathing. He wanted to make a whole body, and the anesthesiologist Bjørn Lind told him whom to ask in America. In 1959 he took a model to [[person-safar|Peter Safar]] in Baltimore. The face came from the death mask of a young woman of Paris that was in his in-laws’ home.\n\nA spring was later added to the chest so that people could practice pressing the heart too. His company also made an improved version of [[person-ruben|Henning Ruben’s]] breathing bag.",
   disagree: "The memorial article gives his birth year as 1913, and the Science Museum in London gives 1916.",
-  sources: ["safarLaerdal", "ntmLaerdal", "smgLaerdal"]
+  sources: ["safarLaerdal", "ntmLaerdal", "asa", "smgLaerdal"]
 },
 {
   id: "bonica", name: "John Bonica", life: "1917 to 1994", born: 1917, died: 1994, country: "Italy, then United States", base: "US",
@@ -473,7 +473,7 @@ const PEOPLE = [
   id: "anand", name: "Kanwaljeet Anand", life: "Dates not found", country: "England, then United States", base: "US",
   order: 1957,
   one: "Kanwaljeet Anand measured what surgery does to newborn babies given weak anesthesia, and published the results in 1987.",
-  body: "Doctors had denied for over a century that infants feel pain, he later wrote. In Oxford, Anand measured hormones and sugar in the blood of 29 newborns and found that they reacted strongly to surgery. Then he ran a trial on premature babies having a heart vessel tied off. All had [[drug-nitrous|nitrous oxide]] and [[drug-curare|curare]], and half also had [[drug-fentanyl|fentanyl]]. The babies without fentanyl had larger stress reactions, and more trouble with circulation and metabolism afterward.\n\nAt Harvard later that year, he and Paul Hickey published a review of pain in newborns. In 2000 the American and Canadian pediatric societies stated that newborns do feel pain and that it should be treated.",
+  body: "Doctors had denied for over a century that infants feel pain, he later wrote. In Oxford, Anand measured hormones and sugar in the blood of 29 newborns and found that they reacted strongly to surgery. Then he ran a trial on premature babies having a heart vessel tied off. All had [[drug-nitrous|nitrous oxide]] and [[drug-curare|curare]], and half also had [[drug-fentanyl|fentanyl]]. The babies without fentanyl had larger stress reactions, and more trouble with circulation and metabolism afterward.\n\nAt Harvard later that year, he and P. R. Hickey published a review of pain in newborns. In 2000 the American and Canadian pediatric societies stated that newborns do feel pain and that it should be treated.",
   sources: ["anand87", "anandThesis", "anand2020", "anandNejm"]
 }
 ];

@@ -192,35 +192,35 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | place | Magill’s Royal Brompton | written place-brompton-hospital |  |
 | place | The Science Museum in London | written place-science-museum |  |
 | place | The Horace Wells grave at Cedar Hill | written place-cedar-hill |  |
-| doc | Bigelow 1846 on insensibility | open | |
-| doc | Long 1849 | open | |
-| doc | Morton’s patent 4848 | open | |
-| doc | Morton’s circular on Letheon | open | |
-| doc | Holmes’s letter naming anesthesia | open | |
-| doc | Simpson 1847 on chloroform | open | |
-| doc | Snow 1847 on ether | open | |
-| doc | Snow 1858 on chloroform | open | |
-| doc | Davy 1800 | open | |
-| doc | Hickman 1824 | open | |
-| doc | Koller 1884 | open | |
-| doc | Bier 1899 | open | |
-| doc | Meyer 1899 | open | |
-| doc | Guedel 1920 | open | |
-| doc | Waters on carbon dioxide absorption 1924 | open | |
-| doc | Griffith and Johnson 1942 | open | |
-| doc | Beecher and Todd 1954 | open | |
-| doc | Apgar 1953 | open | |
-| doc | Beecher 1966 | open | |
-| doc | Sellick 1961 | open | |
-| doc | Safar on mouth to mouth 1958 | open | |
-| doc | Eger 1963 or 1965 | open | |
-| doc | Anand 1987 | open | |
-| doc | Cooper 1978 | open | |
-| doc | Harvard monitoring standards 1986 | open | |
-| doc | Weinberg 1998 | open | |
-| doc | Haynes 2009 on the checklist | open | |
-| doc | Hyoscine or the sleeping sponge recipes | open | |
-| doc | Pagés 1921 | open | |
+| doc | Bigelow 1846 on insensibility | written doc-bigelow-insensibility |  |
+| doc | Long 1849 | written doc-long-first-use |  |
+| doc | Morton’s patent 4848 | written doc-patent-4848 |  |
+| doc | Morton’s circular on Letheon | written doc-letheon-circular |  |
+| doc | Holmes’s letter naming anesthesia | written doc-holmes-letter |  |
+| doc | Simpson 1847 on chloroform | written doc-simpson-chloroform |  |
+| doc | Snow 1847 on ether | written doc-snow-ether |  |
+| doc | Snow 1858 on chloroform | written doc-snow-chloroform |  |
+| doc | Davy 1800 | written doc-davy-researches |  |
+| doc | Hickman 1824 | written doc-hickman-letter |  |
+| doc | Koller 1884 | written doc-koller-cocaine |  |
+| doc | Bier 1899 | written doc-bier-spinal |  |
+| doc | Meyer 1899 | written doc-meyer-narcosis |  |
+| doc | Guedel 1920 | dropped | No copy or record of the paper opened. His stages are told in idea-stages. |
+| doc | Waters on carbon dioxide absorption 1924 | dropped | No copy or record of the paper opened. His work is told on his own page. |
+| doc | Griffith and Johnson 1942 | dropped | No record of the paper opened. It is told on the pages on Griffith and curare. |
+| doc | Beecher and Todd 1954 | written doc-beecher-todd |  |
+| doc | Apgar 1953 | written doc-apgar-proposal |  |
+| doc | Beecher 1966 | written doc-beecher-ethics |  |
+| doc | Sellick 1961 | written doc-sellick-cricoid |  |
+| doc | Safar on mouth to mouth 1958 | written doc-safar-mouth-to-mouth |  |
+| doc | Eger 1963 or 1965 | written doc-eger-mac |  |
+| doc | Anand 1987 | written doc-anand-fentanyl |  |
+| doc | Cooper 1978 | written doc-cooper-mishaps |  |
+| doc | Harvard monitoring standards 1986 | written doc-harvard-monitoring |  |
+| doc | Weinberg 1998 | written doc-weinberg-lipid |  |
+| doc | Haynes 2009 on the checklist | written doc-haynes-checklist |  |
+| doc | Hyoscine or the sleeping sponge recipes | written doc-sleeping-sponge |  |
+| doc | Pagés 1921 | written doc-pages-metameric |  |
 | myth | Pearl Harbor | open | |
 | myth | Redheads | open | |
 | myth | Counting backward | open | |
@@ -244,12 +244,12 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | culture | Coma by Robin Cook | written culture-coma |  |
 | culture | Green for Danger | written culture-green-for-danger |  |
 | culture | The Great Moment | written culture-great-moment |  |
-| culture | The House of God | open | |
+| culture | The House of God | dropped | A novel about interns. No source ties it to anesthesia. |
 | culture | ER and Grey’s Anatomy at the head of the table | written culture-tv-medical-dramas |  |
 | culture | Stamps for anesthesia | written culture-stamps |  |
 | culture | World Anaesthesia Day | written culture-world-anaesthesia-day |  |
 | culture | The word anesthesia | written culture-word-anesthesia |  |
-| culture | Hits Under Ether or The Exquisite Horror of ether dreams | open | |
+| culture | Hits Under Ether or The Exquisite Horror of ether dreams | dropped | No source that opens confirms the works named. |
 | culture | Dr Jekyll or Sherlock Holmes and cocaine | written culture-sherlock-holmes |  |
 | culture | Laughing gas prints by Gillray | written culture-gillray-laughing-gas |  |
 | culture | The Ether Monument’s inscription | written culture-ether-monument-words |  |

@@ -1,9 +1,9 @@
 // Ideas. Change entries with tools/entry.mjs, which keeps the evidence in step.
 const IDEAS = [
 {
-  id: "mechanism", name: "How anesthetics work", year: 1984, who: "Nicholas Franks and William Lieb",
+  id: "mechanism", name: "How anesthetics work", year: 1984, who: "N. P. Franks and W. R. Lieb",
   one: "Most general anesthetics are thought to act on proteins in nerve cells, and no single target explains them all.",
-  body: "It was long common to believe that anesthetics act on the fat in cell membranes. In 1984 Nicholas Franks and William Lieb tried them on a pure protein dissolved in water, the light-making enzyme of the firefly. They blocked it at about the same concentrations that put animals under. The match held over a 100,000-fold range of strength.\n\nAttention turned to proteins on nerve cells. Many anesthetics, [[drug-propofol|propofol]] among them, strengthen [[idea-gaba|GABA]], the brain’s main calming signal. [[drug-ketamine|Ketamine]], [[drug-nitrous|nitrous oxide]] and [[drug-xenon|xenon]] mostly block a different receptor, called NMDA. In 2003 a team in Zürich changed one building block of the GABA receptor in mice. Propofol and [[drug-etomidate|etomidate]] no longer stopped those mice from moving when hurt. Halothane and enflurane still worked almost as well.\n\nPlace matters as well as target. Isoflurane stops movement mainly in the spinal cord, not the brain. The argument between fat and protein is still going on.",
+  body: "It was long common to believe that anesthetics act on the fat in cell membranes. In 1984 N. P. Franks and W. R. Lieb reported trying them on a pure protein dissolved in water, the light-making enzyme of the firefly. They blocked it at about the same concentrations that put animals under. The match held over a 100,000-fold range of strength.\n\nAttention turned to proteins on nerve cells. Many anesthetics, [[drug-propofol|propofol]] among them, strengthen [[idea-gaba|GABA]], the brain’s main calming signal. [[drug-ketamine|Ketamine]], [[drug-nitrous|nitrous oxide]] and [[drug-xenon|xenon]] mostly block a different receptor, called NMDA. In 2003 a team in Zürich changed one building block of the GABA receptor in mice. Propofol and [[drug-etomidate|etomidate]] no longer stopped those mice from moving when hurt. Halothane and enflurane still worked almost as well.\n\nPlace matters as well as target. Isoflurane stops movement mainly in the spinal cord, not the brain. The argument between fat and protein is still going on.",
   sources: ["chau", "kissin23", "franks84", "gabaRev", "jurd03", "baiTrek"]
 },
 {
@@ -40,7 +40,7 @@ const IDEAS = [
   id: "uptake", name: "Uptake and distribution", year: 1951, who: "Seymour Kety and Edmond Eger",
   one: "How fast an anesthetic gas works depends on how it moves from the lungs into the blood and then into the rest of the body.",
   body: "Seymour Kety set out the theory of how gases pass through the lungs and tissues in 1951. [[person-eger|Edmond Eger]] worked out the details for anesthetics, and his book on the subject came out in 1974.\n\nA gas that dissolves well in blood works more slowly and wears off more slowly. Blood flow and the size of each tissue matter too. Fat can store a large share of the gas and give it back later. Eger and Lawrence Saidman argued in 2005 that this might matter little for waking up.\n\nIn the concentration effect, a gas breathed in at a high concentration rises faster in the lungs, even in proportion. In the second gas effect, plenty of [[drug-nitrous|nitrous oxide]] also speeds up another gas given with it. A study of patients breathing nitrous oxide with [[drug-desflurane|desflurane]], published in 1999, showed both.",
-  sources: ["egerSaid05", "kety51", "lEger", "chirality", "taheri99"]
+  sources: ["egerSaid05", "kety51", "lEger", "chirality", "ucsfEger", "taheri99"]
 },
 {
   id: "half-time", name: "Context-sensitive half-time", year: 1992, who: "M. A. Hughes, P. S. Glass and J. R. Jacobs",
@@ -64,7 +64,7 @@ const IDEAS = [
   id: "pain", name: "Pain as a thing worth treating", year: 1953, who: "John Bonica, Ronald Melzack, Patrick Wall and Kanwaljeet Anand",
   one: "Many of today’s ideas about treating lasting pain go back to an anesthesiologist, John Bonica.",
   body: "[[person-bonica|John Bonica]] founded the first pain clinic in the United States in 1947. His book The Management of Pain followed in 1953. He built on others, since Emery Rovenstine and [[person-lundy|John Lundy]] had run clinics for painful conditions before him. In 1965 Ronald Melzack and Patrick Wall published the gate control theory. It changed how pain is understood and opened the way to new treatments.\n\nR. M. Marks and E. J. Sachar reported in 1973 that medical inpatients got too little opioid. In 1987 [[person-anand|Kanwaljeet Anand]] and his colleagues reported a trial in premature babies having a vessel near the heart closed. The stress reaction was much greater in babies who got no [[drug-fentanyl|fentanyl]].\n\nThe International Association for the Study of Pain adopted a definition in 1979 and revised it in 2020. It calls pain an unpleasant sensory and emotional experience, linked to real or possible damage or resembling it.",
-  sources: ["senBonica", "pain5000", "uwBonica", "marks73", "anand87", "iasp20"]
+  sources: ["senBonica", "pain5000", "uwBonica", "marks73", "anand87", "anandThesis", "iasp20"]
 },
 {
   id: "physical-status", name: "The physical status score", year: 1941, who: "Meyer Saklad, Emery Rovenstine and Ivan Taylor",

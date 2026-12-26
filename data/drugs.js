@@ -145,8 +145,8 @@ const DRUGS = [
   body: "John Aeschlimann and Marc Reinert made 45 relatives of physostigmine, and number 32 became neostigmine. [[drug-physostigmine|Physostigmine]] comes from a seed once known as the ordeal bean of Old Calabar. In 1934 [[person-walker|Mary Walker]] reported that injections of physostigmine helped a patient with myasthenia gravis for a short time. Her mentor Philip Hamill said that Prostigmin, a brand of neostigmine, did the same.\n\nIn the 1940s it was seldom given to reverse [[drug-curare|tubocurarine]]. A 2024 review found that [[drug-sugammadex|sugammadex]] works better. A study published in 1982 found [[drug-edrophonium|edrophonium]] much quicker.",
   works: "Neostigmine blocks the enzymes that break down acetylcholine, the messenger between nerve and muscle. The extra acetylcholine also slows the heart, so a second drug such as [[drug-atropine|atropine]] or [[drug-glycopyrrolate|glycopyrrolate]] is given with it.",
   dose: "To reverse a muscle relaxant, 0.03 to 0.07 mg/kg by vein. The most in total is 0.07 mg/kg or 5 mg, whichever is less.",
-  spec: { family: "Cholinesterase inhibitor", route: "Intravenous", aka: "Prostigmin, Bloxiverz", made: "John Aeschlimann and Marc Reinert, 1931", firstPatient: "Earliest found: Mary Walker’s two patients with myasthenia, 1935", approvals: "United States, 1939", maker: "Roche (Prostigmin)", who: "Listed in 2025", formula: "C12H19N2O2+", form: "Given as the methylsulfate salt. The positive ion is drawn." },
-  sources: ["labNeo", "viets", "proud", "neoRev", "neoSug", "cronnelly82", "litflWalker", "whoEml", "pc4456"]
+  spec: { family: "Cholinesterase inhibitor", route: "Intravenous", aka: "Prostigmin, Bloxiverz", made: "John Aeschlimann and Marc Reinert, 1931", firstPatient: "Earliest found: patients with myasthenia, reported in March 1935 by L. P. Laurent and then by Mary Walker", approvals: "United States, 1939", maker: "Roche (Prostigmin)", who: "Listed in 2025", formula: "C12H19N2O2+", form: "Given as the methylsulfate salt. The positive ion is drawn." },
+  sources: ["labNeo", "viets", "proud", "neoRev", "neoSug", "cronnelly82", "laurentPro", "litflWalker", "whoEml", "pc4456"]
 },
 {
   id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "clinical trials began", who: "Nils Löfgren, Bengt Lundqvist, Torsten Gordh", status: "use",
@@ -176,7 +176,7 @@ const DRUGS = [
   works: "Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle and holds them open, so the muscle cannot contract again. An enzyme in the blood breaks it down.",
   dose: "For placing a breathing tube in an adult, an average of 0.6 mg/kg by vein.",
   spec: { family: "Depolarizing muscle relaxant", route: "Intravenous", aka: "Suxamethonium, Quelicin", made: "Reid Hunt and René Taveau, 1906", firstPatient: "Austria and Sweden, 1951", approvals: "United States, 1952", maker: "Hospira, as distributor of Quelicin", who: "Listed in 2025", formula: "C14H30N2O4+2", form: "Given as the chloride salt. The positive ion is drawn." },
-  sources: ["labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "whoEml", "pc5314"]
+  sources: ["labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "asa", "whoEml", "pc5314"]
 },
 {
   id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "first patients", who: "Charles Suckling, Michael Johnstone", status: "lim",
@@ -202,8 +202,8 @@ const DRUGS = [
   body: "Abbott Laboratories sold it as Penthrane, a general anesthetic, from the early 1960s. The body breaks it down to fluoride, which damaged kidneys, and the damage grew with the dose. In 2005 the FDA ruled that it had been withdrawn for safety, and cited fatal damage to the kidneys and liver. US regulations list it, like [[drug-rapacuronium|rapacuronium]], among the drugs withdrawn for safety or effectiveness.\n\nIn small amounts it relieves pain. Ambulance crews in Australia have given it for more than 40 years. It was compared with [[drug-nitrous|nitrous oxide]] for pain in childbirth.",
   works: "How it relieves pain is not fully understood.",
   dose: "For injury pain from the age of six, one 3 ml bottle breathed through the inhaler, and a second if needed. The most is 6 ml in a day and 15 ml in a week.",
-  spec: { route: "Inhaled", aka: "Penthrane, Penthrox", left: "Kidney and liver damage, United States", family: "Fluorinated hydrocarbon", firstPatient: "Earliest found: Joseph Artusio and colleagues, 1960", approvals: "United States, 1962", maker: "Abbott Laboratories (Penthrane)", who: "Not on the 2025 list", mac: "0.2%", bloodGas: "13", formula: "C3H4Cl2F2O" },
-  sources: ["fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "artusio", "whoEml", "macTable", "pc4116"]
+  spec: { route: "Inhaled", aka: "Penthrane, Penthrox", left: "Kidney and liver damage, United States", family: "Fluorinated hydrocarbon", firstPatient: "Earliest found: neurosurgical patients, reported in May 1960", approvals: "United States, 1962", maker: "Abbott Laboratories (Penthrane)", who: "Not on the 2025 list", mac: "0.2%", bloodGas: "13", formula: "C3H4Cl2F2O" },
+  sources: ["fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "poznakMeth", "whoEml", "macTable", "pc4116"]
 },
 {
   id: "fentanyl", name: "Fentanyl", cls: "opi", year: 1960, yearIs: "first made", who: "Paul Janssen", status: "use",
@@ -247,7 +247,7 @@ const DRUGS = [
   works: "Naloxone competes with opioids for their receptors in the brain and spinal cord.",
   dose: "For an opioid overdose in an adult, 0.4 to 2 mg by vein to start, repeated every 2 to 3 minutes if needed. For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.",
   spec: { family: "Opioid antagonist", approvals: "United States, 1971", aka: "Narcan", made: "Jack Fishman and Mozes Lewenstein, patented in 1961", who: "Listed in 2025", route: "Into a vein, a muscle or under the skin", formula: "C19H21NO4", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["naltHist", "britchNal", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml", "pc5284596"]
+  sources: ["naltHist", "britchNal", "asa", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml", "pc5284596"]
 },
 {
   id: "althesin", name: "Althesin", cls: "ind", year: 1972, yearIs: "introduced", who: "Glaxo", status: "gone",
@@ -303,8 +303,8 @@ const DRUGS = [
   works: "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-halothane|halothane]]. [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.",
   dose: "To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes. To keep the patient asleep, 1% to 2.5% with nitrous oxide.",
   disagree: "A thesis from the University of Cape Town dates the release to 1981. The current label gives 1979 for the first American approval.",
-  spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "1965", firstPatient: "Earliest found: a report published in 1972", approvals: "United States, 1979", maker: "Made for Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539", formula: "C3H2ClF5O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
-  sources: ["isoBall", "lEger", "labIso", "labSev", "chau", "spEnfl", "homiIso", "whoEml", "macTable", "gwpUba", "pc3763", "mitra"]
+  spec: { bloodGas: "1.43", route: "Inhaled", aka: "Forane", family: "Halogenated ether", made: "1965", firstPatient: "Earliest found: a report published in May 1971", approvals: "United States, 1979", maker: "Made for Baxter", who: "Listed in 2025", mac: "1.15%", gwp: "539", formula: "C3H2ClF5O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
+  sources: ["isoBall", "lEger", "labIso", "labSev", "chau", "spEnfl", "dobkinFor", "whoEml", "macTable", "gwpUba", "pc3763", "mitra"]
 },
 {
   id: "atracurium", name: "Atracurium", cls: "rel", year: 1981, yearIs: "first patients reported", who: "J. B. Stenlake", status: "use",
@@ -312,8 +312,8 @@ const DRUGS = [
   body: "J. B. Stenlake and four colleagues designed it around a reaction that breaks the molecule down. The reaction, called Hofmann elimination, needs no enzyme and runs at the body’s normal acidity. So the block lasts about as long in patients whose kidneys or liver work badly.\n\nR. Hughes and D. J. Chapple tested it in cats, dogs and monkeys. A report on anesthetized people followed in 1981. The block wore off quickly by itself, and [[drug-neostigmine|neostigmine]] could reverse it. [[drug-sugammadex|Sugammadex]] does not work on it, because that drug binds only steroid relaxants.",
   works: "Atracurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: "To start, 0.4 to 0.5 mg/kg by vein for most adults, which allows a breathing tube after 2 to 2.5 minutes. That lasts 20 to 35 minutes.",
-  spec: { family: "Benzylisoquinoline", made: "J. B. Stenlake and colleagues", aka: "Tracrium", firstPatient: "Earliest found: a report in February 1981", maker: "Gland Pharma, for Hospira (2021 label)", who: "Listed in 2025", route: "Intravenous", formula: "C53H72N2O12+2", form: "Given as the besylate salt. The positive ion is drawn. It is a mixture of ten isomers, so the drawing shows no wedges." },
-  sources: ["fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "neoSug", "miller", "obTracrium", "whoEml", "pc47319"]
+  spec: { family: "Benzylisoquinoline", made: "J. B. Stenlake and colleagues", aka: "Tracrium", firstPatient: "Earliest found: a report in January 1981", maker: "Gland Pharma, for Hospira (2021 label)", who: "Listed in 2025", route: "Intravenous", formula: "C53H72N2O12+2", form: "Given as the besylate salt. The positive ion is drawn. It is a mixture of ten isomers, so the drawing shows no wedges." },
+  sources: ["fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "neoSug", "miller", "obTracrium", "payneAtr", "whoEml", "pc47319"]
 },
 {
   id: "propofol", name: "Propofol", cls: "ind", year: 1986, yearIs: "approved", who: "John (Iain) Glen", status: "use",
@@ -344,7 +344,7 @@ const DRUGS = [
 {
   id: "rocuronium", name: "Rocuronium", cls: "rel", year: 1994, yearIs: "approved", who: "Organon", status: "use",
   one: "Rocuronium is a muscle relaxant that the FDA approved on March 17, 1994.",
-  body: "Organon brought it to market as Zemuron. In 1988 William Bowman’s group in Glasgow tested weaker versions of [[drug-pancuronium|pancuronium]] and [[drug-vecuronium|vecuronium]] in cats. The weaker ones started to work faster. In a study of 99 patients and five relaxants, only [[drug-sux|succinylcholine]] was faster than rocuronium.\n\nA Cochrane review pooled 50 trials with 4,151 people. Succinylcholine gave better conditions for placing a breathing tube. The difference disappeared at a higher dose of rocuronium. Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.",
+  body: "Organon brought it to market as Zemuron. In 1988 W. C. Bowman’s group in Glasgow reported on weaker versions of [[drug-pancuronium|pancuronium]] and [[drug-vecuronium|vecuronium]] in cats. The weaker ones started to work faster. In a study of 99 patients and five relaxants, only [[drug-sux|succinylcholine]] was faster than rocuronium.\n\nA Cochrane review pooled 50 trials with 4,151 people. Succinylcholine gave better conditions for placing a breathing tube. The difference disappeared at a higher dose of rocuronium. Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.",
   works: "Rocuronium blocks the receptors that acetylcholine would use to make a muscle contract.",
   dose: "To place a breathing tube, 0.6 mg/kg by vein. That gives about 31 minutes of relaxation, with a range from 15 to 85. For a rapid sequence induction, 0.6 to 1.2 mg/kg.",
   spec: { family: "Aminosteroid", approvals: "United States, March 17, 1994", maker: "Organon", route: "Intravenous", aka: "Zemuron", firstPatient: "Earliest found: Wierda and colleagues, April 1990", who: "Not on the 2025 list", formula: "C32H53N2O4+", form: "Given as the bromide salt. The positive ion is drawn." },
@@ -356,8 +356,8 @@ const DRUGS = [
   body: "A team at Glaxo Wellcome discovered it, and the FDA approved it in 1996. Enzymes in the blood and tissues break it down. Other opioids depend on an organ to remove them. After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.\n\nThe pain relief ends as fast as the drug does, so the label calls for another painkiller before it is stopped. Trials disagree on whether it causes more nausea than [[drug-fentanyl|fentanyl]] or less. The same laboratory went on to start work on [[drug-remimazolam|remimazolam]]. It belongs to the same chemical family as fentanyl, [[drug-sufentanil|sufentanil]] and [[drug-alfentanil|alfentanil]].",
   works: "Remifentanil switches on opioid receptors, which dulls pain and slows breathing.",
   dose: "To start anesthesia in adults, 0.5 to 1 mcg/kg each minute by infusion, with another anesthetic. The rate is lowered once the breathing tube is in.",
-  spec: { family: "Opioid, a 4-anilidopiperidine", approvals: "United States, 1996", aka: "Ultiva", firstPatient: "Earliest found: 24 surgical patients, reported in November 1993", maker: "Glaxo Wellcome", who: "Not on the 2025 list", formula: "C20H28N2O5", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["dcUlt", "remi", "remif", "fentSeries", "westRemi", "whoEml", "pc60815"]
+  spec: { family: "Opioid, a 4-anilidopiperidine", approvals: "United States, 1996", aka: "Ultiva", firstPatient: "Earliest found: ten volunteers and 24 surgical patients, in two reports of November 1993", maker: "Glaxo Wellcome", who: "Not on the 2025 list", formula: "C20H28N2O5", form: "Given as the hydrochloride salt. The base is drawn." },
+  sources: ["dcUlt", "remi", "remif", "fentSeries", "westRemi", "eganRemi", "whoEml", "pc60815"]
 },
 {
   id: "ropivacaine", name: "Ropivacaine", cls: "loc", year: 1996, yearIs: "approved", who: "Bo af Ekenstam", status: "use",
@@ -429,8 +429,8 @@ const DRUGS = [
   body: "Chemists at [[person-janssen|Janssen Pharmaceutica]] made it in 1974 by changing the [[drug-fentanyl|fentanyl]] molecule. In rats it was about 4,500 times as strong as [[drug-morphine|morphine]]. By 1977 healthy volunteers had received it while their brain waves were recorded.\n\nHeart surgeons’ patients were among the first to have it as their main anesthetic. In a 1982 study of 40 of them, blood pressure stayed fairly steady, though 16 had high pressure when the breastbone was opened. The United States approved it in 1984. Its main side effects are a rigid chest and slow breathing that can last. It is also given by epidural during labor, mixed with [[drug-bupivacaine|bupivacaine]].",
   works: "Sufentanil switches on the mu opioid receptor, which dulls pain and slows breathing.",
   dose: "Alongside other anesthetics for an adult’s operation of one to two hours, 1 to 2 mcg/kg in all by vein. As the main anesthetic with pure oxygen, 8 to 30 mcg/kg. By epidural in labor, 10 to 15 mcg with bupivacaine.",
-  spec: { family: "Opioid, a 4-anilidopiperidine", made: "Janssen Pharmaceutica, 1974", firstPatient: "Earliest found: healthy volunteers, reported in July 1977", approvals: "United States, 1984", route: "Intravenous or epidural", aka: "R 30 730", who: "Not on the 2025 list", formula: "C22H30N2O2S", form: "It is given as the citrate salt. The drug itself is drawn, without the citrate." },
-  sources: ["fentSeries", "labSuf", "asa", "nieSuf", "kugler77", "sebelSuf", "rosowSuf", "whoEml", "pc41693"]
+  spec: { family: "Opioid, a 4-anilidopiperidine", made: "Janssen Pharmaceutica, 1974", firstPatient: "Earliest found: 22 patients having X-rays of the arteries, reported in August 1976", approvals: "United States, 1984", route: "Intravenous or epidural", aka: "R 30 730", who: "Not on the 2025 list", formula: "C22H30N2O2S", form: "It is given as the citrate salt. The drug itself is drawn, without the citrate." },
+  sources: ["fentSeries", "labSuf", "asa", "nieSuf", "kugler77", "sebelSuf", "rosowSuf", "kalendaSuf", "whoEml", "pc41693"]
 },
 {
   id: "alfentanil", name: "Alfentanil", cls: "opi", year: 1980, yearIs: "first patients reported", who: "Janssen Pharmaceutica", status: "use",
@@ -439,7 +439,7 @@ const DRUGS = [
   body: "[[person-janssen|Janssen Pharmaceutica]] made it from [[drug-fentanyl|fentanyl]] in 1976, two years after [[drug-sufentanil|sufentanil]]. In October 1980 Kay and Pleuvry reported tests on five volunteers. Two months later Kay described 22 patients who had it for minor surgery. Fifteen of them woke within a minute. Many moved, stopped breathing for a time, or felt sick.\n\nIn 1981 doctors reported trying it as the main anesthetic in 15 heart bypass patients. Patients were unconscious in about 75 seconds, but a quarter of them went rigid. The United States approved it in 1986.",
   works: "Alfentanil switches on opioid receptors to relieve pain and sedate.",
   dose: "For pain relief during general anesthesia in a patient who is still breathing, 8 to 20 mcg/kg by vein to start. To start anesthesia, 130 to 245 mcg/kg over three minutes.",
-  spec: { family: "Opioid, a 4-anilidopiperidine", made: "Janssen Pharmaceutica, 1976", firstPatient: "Earliest found: 22 patients, reported in December 1980", approvals: "United States, 1986", route: "Intravenous", aka: "R39209", who: "Not on the 2025 list", formula: "C21H32N6O3", form: "It is given as the hydrochloride salt. The drug itself is drawn." },
+  spec: { family: "Opioid, a 4-anilidopiperidine", made: "Janssen Pharmaceutica, 1976", firstPatient: "Earliest found: five volunteers, reported in October 1980", approvals: "United States, 1986", route: "Intravenous", aka: "R39209", who: "Not on the 2025 list", formula: "C21H32N6O3", form: "It is given as the hydrochloride salt. The drug itself is drawn." },
   sources: ["kayVol", "asa", "leeuwen", "kayAlf", "langeAlf", "labAlf", "fentSeries", "whoEml", "pc51263"]
 },
 {
@@ -458,7 +458,7 @@ const DRUGS = [
   works: "Methadone switches on the mu opioid receptor. It may also block the NMDA receptor, the target of [[drug-ketamine|ketamine]].",
   dose: "In a trial of spinal fusion surgery, 0.2 mg/kg by vein at the start of the operation. For severe pain in adults who are not used to opioids, 2.5 to 10 mg by vein every 8 to 12 hours to start.",
   spec: { family: "Opioid, a diphenylmethane", made: "Hoechst, Germany, 1939", firstPatient: "Clinical tests in autumn 1942", maker: "Eli Lilly, from 1947", route: "Intravenous in anesthesia, and by mouth", aka: "Dolophine, Amidon, Polamidon", who: "On the 2025 complementary list, for cancer pain and opioid use disorder", formula: "C21H27NO", form: "It is given as a mixture of two mirror image forms, and the R form is about 50 times as strong as the S. The drawing does not separate them." },
-  sources: ["indro", "khaMtd", "gourlay86", "labMtd", "murphyMtd", "labKet", "murphyAln", "whoEml", "pc4095", "sharmaMtd"]
+  sources: ["indro", "khaMtd", "inhnEhrhart", "gourlay86", "labMtd", "murphyMtd", "labKet", "murphyAln", "whoEml", "pc4095", "sharmaMtd"]
 },
 {
   id: "hydromorphone", name: "Hydromorphone", cls: "opi", year: 1932, yearIs: "introduced in the United States", who: "Knoll", status: "use",
@@ -701,8 +701,8 @@ const DRUGS = [
   body: "Chemists at Burroughs Wellcome developed it with doctors at the Massachusetts General Hospital. Its paralysis lasts about 2 to 2.5 times as long as that of [[drug-sux|succinylcholine]], which the same enzyme breaks down. In an early study of 97 patients, some had a red face for a few minutes as histamine rose in the blood.\n\nAbout one person in 2,500 inherits two copies of a gene for a weak form of the enzyme, and is extremely sensitive to the drug. A French center measured the paralysis in patients sent to it for a long block. It lasted 301 minutes on average after mivacurium and 90 minutes after succinylcholine.\n\nThe FDA approved the drug in January 1992. Abbott stopped selling it in the United States in 2006, and the FDA found that safety was not the reason. A related relaxant, [[drug-cisatracurium|cisatracurium]], does not need the enzyme.",
   works: "Mivacurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: "For healthy adults, 0.07 to 0.25 mg/kg by vein. The block then lasts about 13 to 23 minutes.",
-  spec: { family: "Benzylisoquinoline", made: "Burroughs Wellcome and the Massachusetts General Hospital", firstPatient: "Earliest found: a report in 1988", approvals: "United States, January 22, 1992", maker: "Aspen (United Kingdom)", route: "Intravenous", aka: "Mivacron, BW B1090U", who: "Not on the 2025 list", formula: "C58H80N2O14+2", form: "Given as the chloride salt. The positive ion is drawn. It is a mixture of three stereoisomers, forms that differ only in how their atoms point in space." },
-  sources: ["miva88", "mivaUk", "mivaHist", "miva89", "mivaLab", "mivaLong", "mivaFr", "cisLab", "mivaFda", "whoEml", "pc5281042"]
+  spec: { family: "Benzylisoquinoline", made: "Burroughs Wellcome and the Massachusetts General Hospital", firstPatient: "Earliest found: 72 patients, reported in May 1988", approvals: "United States, January 22, 1992", maker: "Aspen (United Kingdom)", route: "Intravenous", aka: "Mivacron, BW B1090U", who: "Not on the 2025 list", formula: "C58H80N2O14+2", form: "Given as the chloride salt. The positive ion is drawn. It is a mixture of three stereoisomers, forms that differ only in how their atoms point in space." },
+  sources: ["miva88", "mivaUk", "mivaHist", "miva89", "mivaLab", "mivaLong", "mivaFr", "cisLab", "savMiva", "mivaFda", "whoEml", "pc5281042"]
 },
 {
   id: "cisatracurium", name: "Cisatracurium", cls: "rel", year: 1995, yearIs: "first patients reported", who: "Mary Jackson, James Wisowaty", status: "use",
@@ -711,8 +711,8 @@ const DRUGS = [
   body: "Mary Jackson and James Wisowaty made it at Burroughs Wellcome in 1989. The company tested six of the ten molecules in anesthetized cats. At large doses, all but cisatracurium affected the heart and blood vessels. It makes up about 15 percent of atracurium. It is three to four times as potent, and it does not release histamine.\n\nA report on 99 surgical patients came out in May 1995, and the FDA approved the drug that December.\n\nIt is too slow for [[tech-rapid-sequence|rapid sequence intubation]], in which the breathing tube must go in fast. In intensive care, a French trial of 340 patients with severe lung failure, published in 2010, found better survival at 90 days once the figures were adjusted. A larger trial of 1,006 patients, published in 2019, was stopped early and found no clear difference.",
   works: "It competes with acetylcholine for the receptors on muscle. Most of it falls apart by itself at the body’s acidity and temperature, without the liver or kidneys.",
   dose: "For a breathing tube in adults, 0.15 to 0.2 mg/kg by vein.",
-  spec: { family: "Benzylisoquinoline, one isomer of atracurium", made: "Mary Jackson and James Wisowaty, Burroughs Wellcome, 1989", firstPatient: "Earliest found: a report in May 1995", approvals: "United States, December 15, 1995", maker: "AbbVie (Nimbex)", route: "Intravenous", aka: "Nimbex, 51W89", who: "Not named on the 2025 list, which has atracurium", formula: "C53H72N2O12+2", form: "Given as the besylate salt. The positive ion is drawn. It is a single isomer, shown by the wedges." },
-  sources: ["cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial", "whoEml", "pc62887"]
+  spec: { family: "Benzylisoquinoline, one isomer of atracurium", made: "Mary Jackson and James Wisowaty, Burroughs Wellcome, 1989", firstPatient: "Earliest found: 68 children, reported in January 1995", approvals: "United States, December 15, 1995", maker: "AbbVie (Nimbex)", route: "Intravenous", aka: "Nimbex, 51W89", who: "Not named on the 2025 list, which has atracurium", formula: "C53H72N2O12+2", form: "Given as the besylate salt. The positive ion is drawn. It is a single isomer, shown by the wedges." },
+  sources: ["cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial", "meretojaCis", "whoEml", "pc62887"]
 },
 {
   id: "gallamine", name: "Gallamine", cls: "rel", year: 1949, yearIs: "first clinical use", who: "Daniel Bovet", status: "gone",
@@ -723,9 +723,9 @@ const DRUGS = [
   sources: ["asa", "flaxFirst", "bovetLecture", "miller", "bovetBio", "oldRelaxants", "flaxFda", "whoEml", "pc67425"]
 },
 {
-  id: "gantacurium", name: "Gantacurium", cls: "rel", year: 2004, yearIs: "first volunteers reported", who: "John Savarese, Matthew Belmont", status: "unknown",
+  id: "gantacurium", name: "Gantacurium", cls: "rel", year: 2004, yearIs: "first volunteers reported", who: "John Savarese", status: "unknown",
   one: "Gantacurium is an experimental relaxant that a common amino acid switches off within minutes.",
-  body: "Researchers wanted a drug as fast and short as [[drug-sux|succinylcholine]] that works without first setting off the muscle. Gantacurium was the first of a new chemical family, the chlorofumarates. In 2004 Matthew Belmont and colleagues reported a test in 31 volunteers. It acted fast and wore off very quickly. At higher doses it also had brief effects on the heart and blood vessels, which pointed to a release of histamine.\n\nThe amino acid cysteine takes the place of a chlorine atom in the molecule. In monkeys, extra cysteine ended the block within two to three minutes. In 2018 the same laboratory described a related compound, meant to keep the short action without the histamine. A review that year still asked whether gantacurium might replace succinylcholine. [[drug-mivacurium|Mivacurium]], a short-acting relaxant from the same lead researcher, did reach patients.",
+  body: "Researchers wanted a drug as fast and short as [[drug-sux|succinylcholine]] that works without first setting off the muscle. Gantacurium was the first of a new chemical family, the chlorofumarates. In 2004 M. R. Belmont and colleagues reported a test in 31 volunteers. It acted fast and wore off very quickly. At higher doses it also had brief effects on the heart and blood vessels, which pointed to a release of histamine.\n\nThe amino acid cysteine takes the place of a chlorine atom in the molecule. In monkeys, extra cysteine ended the block within two to three minutes. In 2018 the same laboratory described a related compound, meant to keep the short action without the histamine. A review that year still asked whether gantacurium might replace succinylcholine. [[drug-mivacurium|Mivacurium]], a short-acting relaxant from the same lead researcher, did reach patients.",
   works: "It keeps acetylcholine from acting on the muscle, without setting the muscle off.",
   spec: { family: "Chlorofumarate", firstPatient: "Volunteers, reported in April 2004", aka: "GW280430A, AV430A", who: "Not on the 2025 list", formula: "C53H69ClN2O14+2", form: "The positive ion is drawn. It is a single isomer." },
   sources: ["gantaMonkey", "gantaRev", "gantaVol", "gantaCys", "gantaNext", "mivaHist", "mivaFr", "whoEml", "pc10102486"]
@@ -793,9 +793,9 @@ const DRUGS = [
   sources: ["reigstadLocal", "priloCdc", "asa", "priloLab", "priloMeth", "guayMeth", "emla85", "priloSpinal", "priloFda", "whoEml", "pc4906"]
 },
 {
-  id: "articaine", name: "Articaine", cls: "loc", year: 1976, yearIs: "introduced in Germany", who: "Stanley Malamed", status: "use",
+  id: "articaine", name: "Articaine", cls: "loc", year: 1976, yearIs: "introduced in Germany", who: "Not found", status: "use",
   one: "Dentists in much of the world inject articaine, a German drug from 1969.",
-  body: "It reached German patients in 1976, then the rest of Europe and Canada. The American dentist Stanley Malamed calls it the first and only local anesthetic designed for dentistry. Its core is a ring called thiophene, which holds a sulfur atom. An enzyme in the blood breaks it down to an inactive substance.\n\nTrials in 1,325 people compared it with [[drug-lidocaine|lidocaine]] and found it safe and effective. The FDA approved it in April 2000.\n\nSome patients have been left with a numb or tingling lip or tongue that lasts. Studies have suggested that this is more common after dentistry’s two 4 percent solutions, articaine and [[drug-prilocaine|prilocaine]], wrote Daniel Haas in Toronto.",
+  body: "It reached German patients in 1976, then the rest of Europe and Canada. The American dentist S. F. Malamed calls it the first and only local anesthetic designed for dentistry. Its core is a ring called thiophene, which holds a sulfur atom. An enzyme in the blood breaks it down to an inactive substance.\n\nTrials in 1,325 people compared it with [[drug-lidocaine|lidocaine]] and found it safe and effective. The FDA approved it in April 2000.\n\nSome patients have been left with a numb or tingling lip or tongue that lasts. Studies have suggested that this is more common after dentistry’s two 4 percent solutions, articaine and [[drug-prilocaine|prilocaine]], a Toronto dental researcher wrote in 2006.",
   works: "Articaine keeps a nerve from starting its signal or passing it on.",
   dose: "The dental solution is 4 percent, with [[drug-epinephrine|epinephrine]]. For numbing the gum around a tooth in an adult, 0.5 to 2.5 mL, and for a nerve block, 0.5 to 3.4 mL. For a healthy adult the limit is 7 mg/kg.",
   spec: { family: "Amide local anesthetic with a thiophene ring", made: "Germany, 1969", firstPatient: "In use from 1976, Germany", approvals: "United States, April 3, 2000", maker: "Deproco (Septocaine)", route: "Injection in the mouth", aka: "Carticaine, Septocaine", who: "Not on the 2025 list", formula: "C13H20N2O3S", form: "Given as the hydrochloride salt. The base is drawn. It is an even mixture of two mirror image forms, so the drawing shows no wedges." },

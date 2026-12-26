@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"[[person-morton|William Morton]] gets patent 4,848 for [[drug-ether|ether]] under the name [[slang|Letheon]].","type":"claim","source":"siMorton","quote":"Patent No. 4848 was issued on November 12, 1846.","checked":"2026-12-25","also":[{"source":"siMorton","quote":"On the application for patent it was labeled \"Letheon\".","checked":"2026-12-25"}]}
+  {"part":"text","text":"[[person-morton|William Morton]] and [[person-jackson|Charles Jackson]] get patent 4,848 for surgery under [[drug-ether|ether]].","type":"claim","source":"siMorton","quote":"Patent No. 4848 was issued on November 12, 1846.","checked":"2026-12-26","also":[{"source":"patent4848","quote":"particularly those of sulphuric ether) would produce insensibility to pain","checked":"2026-12-26"},{"source":"siMorton","quote":"Morton and Jackson applied for a patent which was issued November 12, 1846","checked":"2026-12-26"}]}
 ]
