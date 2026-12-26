@@ -270,6 +270,7 @@ Seed 377600 had one miss in 40, a condition left out of Hickman’s letter. Fixe
 
 - Built at the owner’s ask, with a trial of two weeks in which every item waits for the owner. README.md says how it works, NEEDS-OWNER.md what the owner still has to set.
 - `node tools/news.mjs test` passes 55 of 55: two good items go through, 24 bad ones are refused for the right reason, and the whole way from draft to site, undo and merge into `goal` runs in a copy against a stand-in for GitHub.
-- Not tried yet, because this shell has no web and no Claude key: the feeds from GitHub’s computers, and a real answer from Claude.
+- First run on GitHub, December 25, 11:48 PM local time: every part finished in a minute. The FDA feeds and PubMed answered and gave five pages to look at. The Anesthesia Patient Safety Foundation refuses programs there (403), so it was taken out and is not tried another way.
+- Not tried yet, because the key is not there: a real answer from Claude.
 - Left out: the FDA list of shortages, because its records have no page of their own to link to, and Newswise, whose rules bar programs from its feed.
 - On the home page Drug of the day now stands above Formulary status and Today in anesthesia history.

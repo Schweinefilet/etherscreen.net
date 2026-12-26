@@ -33,7 +33,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 
 ## The daily news check
 
-`.github/workflows/news.yml` runs every morning on GitHub’s computers. It reads three FDA feeds, PubMed and the Anesthesia Patient Safety Foundation, and works from `live`. Claude gets the text of the pages it kept, with no tools and no access to the repository, and may write one item or none. `tools/news.mjs` then refuses an item with a quote that is not on the page, a number, name or drug that its quotes do not hold, a dropped “not” or “may”, a dose, or advice. A second Claude reads each sentence against its quotes. What is left is checked once more in a part that never sees Claude’s key, built, and run through the gates that need no browser.
+`.github/workflows/news.yml` runs every morning on GitHub’s computers. It reads three FDA feeds and PubMed, and works from `live`. Claude gets the text of the pages it kept, with no tools and no access to the repository, and may write one item or none. `tools/news.mjs` then refuses an item with a quote that is not on the page, a number, name or drug that its quotes do not hold, a dropped “not” or “may”, a dose, or advice. A second Claude reads each sentence against its quotes. What is left is checked once more in a part that never sees Claude’s key, built, and run through the gates that need no browser.
 
 - For two weeks from the first item, and until the owner has said yes to one, every item is a pull request to `live`. Merge puts it on the site. Close turns it down for good.
 - After that it publishes by itself. Anything with a person, a death, the law or misuse in it still waits.

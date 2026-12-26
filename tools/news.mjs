@@ -25,8 +25,7 @@ const FDA = 'https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/'
 const FEEDS = [
   { url: `${FDA}medwatch/rss.xml`, from: 'FDA', host: 'www.fda.gov', grade: 'A' },
   { url: `${FDA}drugs/rss.xml`, from: 'FDA', host: 'www.fda.gov', grade: 'A' },
-  { url: `${FDA}press-releases/rss.xml`, from: 'FDA', host: 'www.fda.gov', grade: 'A' },
-  { url: 'https://www.apsf.org/feed/', from: 'Anesthesia Patient Safety Foundation', host: 'www.apsf.org', grade: 'B', all: true }
+  { url: `${FDA}press-releases/rss.xml`, from: 'FDA', host: 'www.fda.gov', grade: 'A' }
 ];
 const JOURNALS = { 'N Engl J Med': 'New England Journal of Medicine', Lancet: 'The Lancet', JAMA: 'JAMA', BMJ: 'BMJ', Anesthesiology: 'Anesthesiology', 'Br J Anaesth': 'British Journal of Anaesthesia', Anaesthesia: 'Anaesthesia', 'Anesth Analg': 'Anesthesia and Analgesia' };
 const PUBMED = `(anesthesia[tiab] OR anaesthesia[tiab] OR anesthetic[tiab] OR anaesthetic[tiab]) AND (randomized controlled trial[pt] OR practice guideline[pt] OR multicenter study[pt] OR randomised[ti] OR randomized[ti] OR guideline*[ti]) NOT (letter[pt] OR comment[pt] OR editorial[pt] OR published erratum[pt] OR retraction of publication[pt]) AND (${Object.keys(JOURNALS).map(j => `"${j}"[ta]`).join(' OR ')})`;
@@ -87,7 +86,7 @@ async function find(dir) {
   for (const f of FEEDS) try {
     const all = parseFeed(await get(f.url)); let n = 0;
     if (!all.length) throw new Error('the feed has no items in it');
-    for (const x of all) if (recent(x.date) && x.url.startsWith(`https://${f.host}/`) && (f.all || onTopic(`${x.title} ${x.about}`, d))) { seen.push({ ...x, from: f.from, grade: f.grade }); n++; }
+    for (const x of all) if (recent(x.date) && x.url.startsWith(`https://${f.host}/`) && onTopic(`${x.title} ${x.about}`, d)) { seen.push({ ...x, from: f.from, grade: f.grade }); n++; }
     notes.push(`${f.url}: ${all.length} items, ${n} recent and on the subject`);
   } catch (e) { notes.push(`${f.url}: FAILED, ${e.message}`); }
   try {
