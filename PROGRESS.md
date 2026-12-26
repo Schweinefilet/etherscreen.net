@@ -274,6 +274,7 @@ Seed 377600 had one miss in 40, a condition left out of Hickman’s letter. Fixe
 - Not tried yet, because the key is not there: a real answer from Claude.
 - Left out: the FDA list of shortages, because its records have no page of their own to link to, and Newswise, whose rules bar programs from its feed.
 - On the home page Drug of the day now stands above Formulary status and Today in anesthesia history.
+- Later the same day, at the owner’s ask, Drug of the day and Person of the day traded places: the person is under the news, the drug heads the right column.
 
 ## December 26, 2026, two branches
 
