@@ -4,7 +4,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Drug page layout, December 26, 2026
 
-On the branch `drug-layout`. The owner said not to merge or release it until he says so. All 86 drug pages share one template, `tools/drug-view.mjs`. The order is name and facts, a Summary strip, how it works, dose, disagreements, numbers, organs, history, related and sources. A drug with no numbers has its history right after the summary. The owner dropped the bar of section links and named the strip Summary.
+All 86 drug pages share one template, `tools/drug-view.mjs`. The order is name and facts, a Summary strip, how it works, dose, disagreements, numbers, organs, history, related and sources. A drug with no numbers has its history right after the summary. The owner dropped the bar of section links and named the strip Summary.
 
 The import and its ledger did not change. `data/number-text.js` holds the reader’s wording of 276 working notes and the Studied in column. A figure’s route is read from its own words, which misled for five figures. Their routes are set by hand under `routes`. Read that list again after an import. `tools/drug-pages-check.mjs` compares the pages with an older build and measures them.
 
@@ -12,7 +12,7 @@ The import and its ledger did not change. `data/number-text.js` holds the reader
 - At the owner’s ask the about page says who made the site in one line, and the lines on how entries were written and on the charts are gone.
 - At the owner’s ask the syringe label on a drug page shows the class and the year, as on the home page, in place of Date and Initials. A line runs under the headings of the Summary.
 - At the owner’s ask the heading row and the group rows of the tables have background colors of their own. The ether page is just under the 150 KB limit, so anything added to it or to the shared files needs something taken out.
-- The gates stand at 16 of 16. The branch `drug-layout` waits for the owner’s word before it is merged or released.
+- The gates stand at 16 of 16. At the owner’s ask `drug-layout` was joined into `main` and released to `live` on December 26, 2026.
 
 ## Drug numbers, corrected file, December 26, 2026
 
