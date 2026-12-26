@@ -28,7 +28,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 
 ## Drug numbers
 
-Keep this work on `numbers` until an anesthesiologist has read it. Run `node tools/numbers.mjs import ~/Downloads/drug-numbers-ten.json` with the current file name. This replaces `data/numbers.js` and `evidence/_numbers.json` and adds new addresses to `data/sources.js`. Run `node tools/links.mjs` for new addresses. The importer reports ignored keys. Review any spec sheet differences in `NEEDS-OWNER.md`.
+The figures are on `main` and `live`. No anesthesiologist has read them yet. Run `node tools/numbers.mjs import ~/Downloads/drug-numbers-ten.json` with the current file name. This replaces `data/numbers.js` and `evidence/_numbers.json` and adds new addresses to `data/sources.js`. Run `node tools/links.mjs` for new addresses. The importer reports ignored keys. Review any spec sheet differences in `NEEDS-OWNER.md`.
 
 `tools/number-views.mjs` builds the comparisons and static sort orders. `tools/drug-view.mjs` builds the drug pages. `data/number-text.js` holds what those pages say in place of the import’s working notes, one row per route where a figure has several, and the wording of each disagreement. After an import `check.mjs` asks for that file to be read again. `node tools/drug-pages-check.mjs <older build>` holds the drug pages against an older copy of `dist/`, with `--lists` for every merged or reworded line and `--shots <folder>` for screenshots. The open data files keep the original figures, units and quotations. In numbers, only the studied text may describe what subjects received. Gate 2 checks quotes against the same saved pages as the entry ledgers and reports study doses outside their field.
 

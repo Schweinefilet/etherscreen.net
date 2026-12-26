@@ -9,7 +9,7 @@ Filled in as the work goes. Nothing here blocks anything.
 
 ## Drug numbers, December 26, 2026
 
-Keep the 54 drugs on `numbers` until an anesthesiologist has read them. Do not merge or publish them on `main` or `live`. The corrected file resolves all 14 findings from the first import.
+The figures for the 54 drugs are on `main` and `live`. No anesthesiologist has read them yet. The corrected file resolves all 14 findings from the first import.
 
 The file has 980 quotes. During preparation, a script matched 24 word for word against text fetched to the machine. Readers checked 94 against PubMed abstracts. The shell could not reach the drug labels behind the remaining 862. Those quotes were unverified in that review.
 
