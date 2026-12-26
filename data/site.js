@@ -3,7 +3,7 @@ const SITE_PAGES = [
 { id: 'about', title: 'About', desc: 'What this site is and how it is put together.',
   html: `<p>etherscreen.net is a reference site about anesthesiology: the drugs, the people, the techniques and the cases that changed the work. It is named after <a href="/kit/screen/">the drape at the head of the operating table</a>.</p>
 <p>It has {entries} entries and {sources} sources. It is selective. A subject gets an entry when it changed how patients are cared for, or explains something that did.</p>
-<p>Claude and Codex have helped research and write the entries. {noted} of the {entries} entries have numbered notes, and a record is kept of the passage behind each note. No anesthesiologist has reviewed the site yet.</p>
+<p>Claude and Codex have helped research and write the entries. {noted} have numbered notes, and a record is kept of the passage behind each note. No anesthesiologist has reviewed the site yet.</p>
 <p>{dosed} of the {drugs} drug pages give a standard dose so far.</p>
 <p>Code draws the maps and charts.</p>
 <p>The site sets no cookies, runs no analytics and loads nothing from other servers.</p>
@@ -38,5 +38,5 @@ const SITE_PAGES = [
 <p>The license for the words and the data has not been set yet.</p>` }
 ];
 const CHANGES = [
-  { on: '2026-12-25', text: 'Drugs, people, kit and case files got individual pages. The first numbered notes appeared on the ether screen page. Every drug and case file was rewritten from its sources. Standard doses, how each drug works and most of the empty spec sheet rows were added.' }
+  { on: '2026-12-25', text: 'Drugs, people, kit and case files got individual pages. The first numbered notes appeared on the ether screen page. Every drug and case file was rewritten from its sources. Standard doses, how each drug works and most of the empty spec sheet rows were added. New sections cover techniques, ideas, fields, the job, countries, places, documents, myths, culture and hard history. Drugs with a single molecule behind them show its formula and structure. The family trees were drawn.' }
 ];
