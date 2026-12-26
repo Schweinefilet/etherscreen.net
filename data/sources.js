@@ -1144,5 +1144,13 @@ const SOURCES = {
   openDropFilm: ["Wellcome Collection, Open drop ether, training film, catalog record", "https://wellcomecollection.org/works/xe9csvw8", "B"],
   patBofors: ["US patent 2,799,679, Ekenstam and Egnér for Bofors, 1957", "https://patents.google.com/patent/US2799679A/en", "A"],
   oshaWag: ["OSHA, Anesthetic Gases, Guidelines for Workplace Exposures", "https://www.osha.gov/waste-anesthetic-gases/workplace-exposures-guidelines", "A"],
-  welliver09: ["Welliver and colleagues, Discovery, development, and clinical application of sugammadex sodium, Drug Des Devel Ther, 2009", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2761174", "B"]
+  welliver09: ["Welliver and colleagues, Discovery, development, and clinical application of sugammadex sodium, Drug Des Devel Ther, 2009", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2761174", "B"],
+  wfsaNigeria: ["Onajin-Obembe and Alagbe-Briggs, Anaesthesia in Nigeria, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-Anaesthesia-in-Nigeria-A-journey-of-resilience-innovation-and-global-impact.pdf", "B"],
+  bulambaUganda: ["Bulamba and colleagues, Development of the anaesthesia workforce in Uganda, Southern African Journal of Anaesthesia and Analgesia, 2022 (PDF)", "https://nru.uncst.go.ug/bitstreams/431ce7cb-c825-4d10-a8ea-e4d9a66f5b08/download", "B"],
+  wfsaIndia: ["Kamabathula and colleagues, The Journey of Anaesthesia in India, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-journey-of-anaesthesia-in-India.pdf", "B"],
+  wfsaPakistan: ["Khan and Afshan, A Historical Overview of Anaesthesia in Pakistan, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-A-historical-overview-of-anaesthesia-in-Pakistan-1947–2025-1.pdf", "B"],
+  gordonSa: ["Gordon and James, A brief history of anaesthesia in South Africa, Journal of the Colleges of Medicine of South Africa, 2023", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12376209", "B"],
+  nurseSa: ["The development and evaluation of a nurse anaesthesia model for practice in South Africa, International Journal of Nursing Sciences, 2022", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9305006", "B"],
+  guluUganda: ["Anaesthetic practices at Gulu Regional Referral Hospital in Northern Uganda, Human Resources for Health, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995501", "A"],
+  kybeleGhana: ["Evolution of a Nurse Anesthesia Training School in Ghana, Frontiers in Public Health, 2017", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390021", "B"]
 };
