@@ -1,0 +1,3 @@
+[
+  {"part":"text","text":"The FDA approves an injection of [[drug-mepivacaine|mepivacaine]], a local anesthetic sold as Carbocaine.","type":"claim","source":"mepiFda","quote":"05/17/1960 ORIG-1 Approval Type 3 - New Dosage Form","checked":"2026-12-26","also":[{"source":"mepiFda","quote":"CARBOCAINE MEPIVACAINE HYDROCHLORIDE","checked":"2026-12-26"}]}
+]

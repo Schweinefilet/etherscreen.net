@@ -1,0 +1,3 @@
+[
+  {"part":"text","text":"The FDA approves an injection of [[drug-diazepam|diazepam]], sold as Valium.","type":"claim","source":"fdaValium","quote":"08/24/1966 ORIG-1 Approval Type 3 - New Dosage Form","checked":"2026-12-26","also":[{"source":"fdaValium","quote":"VALIUM DIAZEPAM 5MG/ML","checked":"2026-12-26"}]}
+]
