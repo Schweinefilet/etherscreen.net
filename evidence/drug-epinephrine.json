@@ -17,7 +17,7 @@
   {"part":"spec.made","text":"Jokichi Takamine, 1900","type":"claim","source":"takamine","quote":"crystallized adrenalin, the first hormone to be isolated in the twentieth century, from the adrenal medulla, in the summer of 1900.","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, 1939","type":"claim","source":"labEpi","quote":"Initial U.S. Approval: 1939","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Parke-Davis (Adrenalin)","type":"claim","source":"mightyPen","quote":"Takamine sold these patents to Parke-Davis, which trademarked the product as Adrenalin.","checked":"2026-12-25"},
-  {"part":"spec.route","text":"Intramuscular, subcutaneous, intravenous","type":"claim","source":"labEpi","quote":"for intramuscular, subcutaneous and intravenous use","checked":"2026-12-25"},
+  {"part":"spec.route","text":"Intravenous, intramuscular or subcutaneous","type":"claim","source":"labEpi","quote":"for intramuscular, subcutaneous and intravenous use","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Adrenaline, Adrenalin","type":"claim","source":"whoEml","quote":"epinephrine (adrenaline)","checked":"2026-12-25","also":[{"source":"mightyPen","quote":"which trademarked the product as Adrenalin.","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"epinephrine (adrenaline)","checked":"2026-12-25"},
   {"part":"spec.formula","text":"C9H13NO3","type":"claim","source":"pc5816","quote":"MolecularFormula: C9H13NO3","checked":"2026-12-25"},

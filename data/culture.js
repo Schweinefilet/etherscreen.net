@@ -16,7 +16,7 @@ const CULTURE = [
 },
 {
   id: "gross-and-agnew-clinics", name: "The Gross Clinic and The Agnew Clinic", year: 1875,
-  type: "Paintings",
+  type: "Painting",
   one: "Thomas Eakins painted two operations in [[place-mutter-museum|Philadelphia]], in 1875 and 1889, and both patients are under anesthesia.",
   body: "In the first, the surgeon Samuel Gross stands with a bloody hand while his assistants cut into a patient’s thigh. One of them holds a cloth over the patient’s face. Eakins made the picture for the Centennial Exhibition of 1876, but the art jury turned it down. It was shown in a model army hospital instead.\n\nThe medical class of 1889 at the University of Pennsylvania ordered the second, of the surgeon D. Hayes Agnew. Gross’s team works in street clothes, and Agnew’s wears clean white gowns. Agnew’s patient breathes [[drug-ether|ether]] from a cone.",
   disagree: "Two sources in Philadelphia say that the cloth in the first painting holds [[drug-chloroform|chloroform]]. A doctor writing for PBS says ether.",

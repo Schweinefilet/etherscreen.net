@@ -13,7 +13,7 @@
   {"part":"changed","text":"A jury convicted Desai, and in 2013 he was sentenced to 18 years to life in prison.","type":"claim","source":"beckDesai","quote":"Desai was sentenced in July 2013 to 18 years to life in state prison","checked":"2026-12-26","also":[{"source":"desaiCourt","quote":"all counts except one omitted count of insurance fraud","checked":"2026-12-26"}]},
   {"part":"changed","text":"He died in prison in April 2017.","para":true,"type":"claim","source":"beckDesai","quote":"who died in April in state prison while serving sentences","checked":"2026-12-26"},
   {"part":"changed","text":"That July the Nevada Supreme Court threw out the conviction for second-degree murder, for lack of evidence, and upheld the others.","type":"claim","source":"desaiCourt","quote":"we conclude that there was insufficient evidence to convict him under either theory","checked":"2026-12-26","also":[{"source":"desaiCourt","quote":"except for Desai's second-degree murder conviction, which we reverse","checked":"2026-12-26"}]},
-  {"part":"changed","text":"See also [[case-woolley-roe|Woolley and Roe]].","type":"claim","source":"roeCourt","quote":"the damage had been caused by phenol","checked":"2026-12-26"},
+  {"part":"changed","text":"See also [[case-woolley-roe|Woolley and Roe]].","type":"claim","source":"roeCourt","quote":"the damage had been caused by phenol","checked":"2026-12-26","para":true},
   {"part":"disagree","text":"The CDC’s first report in 2008 gives about 40,000 patients who were told.","type":"claim","source":"mmwrVegas","quote":"approximately 40,000 patients of the clinic","checked":"2026-12-26"},
   {"part":"disagree","text":"Its later table gives more than 60,000.","type":"claim","source":"cdcTable","quote":">60,000","checked":"2026-12-26"}
 ]

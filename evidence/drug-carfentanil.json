@@ -12,12 +12,13 @@
   {"part":"body","text":"Veterinary groups feared that it would be harder to get for large animals.","type":"claim","source":"whoCarf","quote":"Veterinary Associations have expressed concern that scheduling might reduce the drug’s availability","checked":"2026-12-26","also":[{"source":"whoCarf","quote":"when needed to immobilize large animals","checked":"2026-12-26"}]},
   {"part":"body","text":"In 2018 the FDA withdrew approval of the American product, Wildnil, at its maker’s request.","type":"claim","source":"wildnil","quote":"WILDNIL (carfentanil citrate) Injection","checked":"2026-12-26","also":[{"source":"wildnil","quote":"at the sponsors' request because these products are no longer manufactured or marketed","checked":"2026-12-26"}]},
   {"part":"works","text":"Carfentanil binds tightly to mu opioid receptors, and less tightly to two related kinds.","type":"claim","source":"trs1009","quote":"Carfentanil binds with high affinity to μ-opioid receptors, and less so to δ- and κ-opioid receptors.","checked":"2026-12-26"},
-  {"part":"spec.family","text":"Fentanyl relative","type":"claim","source":"deaChina","quote":"four fentanyl-class substances - carfentanil","checked":"2026-12-26"},
+  {"part":"spec.family","text":"Opioid, a relative of fentanyl","type":"claim","source":"deaChina","quote":"four fentanyl-class substances - carfentanil","checked":"2026-12-26"},
   {"part":"spec.approvals","text":"United States, for animals only. Withdrawn April 9, 2018","type":"claim","source":"wildnil","quote":"effective April 9, 2018","checked":"2026-12-26"},
   {"part":"spec.maker","text":"Wildlife Laboratories (United States)","type":"claim","source":"wildnil","quote":"Wildlife Laboratories, Inc.","checked":"2026-12-26"},
   {"part":"spec.left","text":"No longer made or sold. US approval ended April 9, 2018","type":"claim","source":"wildnil","quote":"because the products are no longer manufactured or marketed","checked":"2026-12-26","also":[{"source":"wildnil","quote":"effective April 9, 2018","checked":"2026-12-26"}]},
   {"part":"spec.aka","text":"Wildnil","type":"claim","source":"wildnil","quote":"WILDNIL (carfentanil citrate) Injection","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C24H30N2O3","type":"claim","source":"pc62156","quote":"MolecularFormula: C24H30N2O3","checked":"2026-12-26"},
-  {"part":"spec.form","text":"It was sold as the citrate salt. The base is drawn.","type":"claim","source":"wildnil","quote":"carfentanil citrate","checked":"2026-12-26","also":[{"source":"pc62156","quote":"MolecularFormula: C24H30N2O3","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"It was sold as the citrate salt. The base is drawn.","type":"claim","source":"wildnil","quote":"carfentanil citrate","checked":"2026-12-26","also":[{"source":"pc62156","quote":"MolecularFormula: C24H30N2O3","checked":"2026-12-26"}]},
+  {"part":"spec.route","text":"Injected, in animals only","type":"claim","source":"wildnil","quote":"WILDNIL (carfentanil citrate) Injection","checked":"2026-12-26"}
 ]

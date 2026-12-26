@@ -9,7 +9,7 @@ const MYTHS = [
 {
   id: "redheads", name: "Redheads need more anesthetic",
   one: "Two studies of redheads disagree, and the larger one found that they need no more anesthetic than anyone else.",
-  body: "In 2004 researchers in Louisville gave [[drug-desflurane|desflurane]] to ten women with bright red hair and ten with dark hair. The redheads needed a concentration of 6.2 percent, and the others 5.2 percent. Nine of the ten redheads had two altered copies of the gene for the melanocortin-1 receptor, which red hair comes from.\n\nIn 2015 another group compared 319 surgical patients who said they had natural red hair with 1,595 who did not. They found no difference in response to the drugs, in waking or in [[idea-awareness|awareness]] during surgery. The authors advised against changing an anesthetic because of a patient’s red hair.",
+  body: "In 2004 researchers in Louisville gave [[drug-desflurane|desflurane]] to ten women with bright red hair and ten with dark hair. The redheads needed a concentration of 6.2%, and the others 5.2%. Nine of the ten redheads had two altered copies of the gene for the melanocortin-1 receptor, which red hair comes from.\n\nIn 2015 another group compared 319 surgical patients who said they had natural red hair with 1,595 who did not. They found no difference in response to the drugs, in waking or in [[idea-awareness|awareness]] during surgery. The authors advised against changing an anesthetic because of a patient’s red hair.",
   sources: ["liem", "gradwohl"]
 },
 {
@@ -45,7 +45,7 @@ const MYTHS = [
 {
   id: "epidural-back-pain", name: "An epidural leaves you with back pain for years",
   one: "In a randomized trial of 369 women, those offered an [[tech-epidural|epidural]] in labor had no more back pain two years later than the others.",
-  body: "The worry has a source. In 1990 a survey of 11,701 mothers in Birmingham, England, found lasting backache in 19 percent of those who had had an epidural and 11 percent of those who had not. The authors thought that the epidural was probably the cause. But a survey cannot tell whether the women who chose an epidural differed in other ways.\n\nIn the later trial chance decided which women were offered one. Nearly a third of the women in each group had had back pain in the week before they were asked, so it is common after childbirth with or without an epidural. Not everyone kept to her group, and the trial counted each woman where chance had put her. The first epidural in people at this level of the back was described by [[person-pages|Fidel Pagés]] in 1921.",
+  body: "The worry has a source. In 1990 a survey of 11,701 mothers in Birmingham, England, found lasting backache in 19% of those who had had an epidural and 11% of those who had not. The authors thought that the epidural was probably the cause. But a survey cannot tell whether the women who chose an epidural differed in other ways.\n\nIn the later trial chance decided which women were offered one. Nearly a third of the women in each group had had back pain in the week before they were asked, so it is common after childbirth with or without an epidural. Not everyone kept to her group, and the trial counted each woman where chance had put her. The first epidural in people at this level of the back was described by [[person-pages|Fidel Pagés]] in 1921.",
   sources: ["howell02", "macarthur90", "chinnPages"]
 },
 {
@@ -88,13 +88,13 @@ const MYTHS = [
 {
   id: "children-and-one-anesthetic", name: "One anesthetic harms a child’s brain",
   one: "Infants who had one short general anesthetic did as well on tests at the age of five as infants who had been kept awake for the same surgery.",
-  body: "The fear comes from laboratory animals, in which most general anesthetics can kill nerve cells in the young brain. A trial at 28 hospitals in seven countries let chance decide which of 722 infants got a general anesthetic and which got a [[tech-spinal|block]] while awake. At five the two groups had almost the same average score on an intelligence test, 99. Half of the anesthetics lasted 54 minutes or less, and most of the children were boys.\n\nSeveral anesthetics are less clear. A study of 997 children found the same general intelligence with none, one or several before the age of three. But those who had had several were slower on some tests, and their parents reported more trouble with behavior and reading. See also [[doc-anand-fentanyl|the study of pain relief for newborns in surgery]].",
+  body: "The fear comes from laboratory animals, in which most general anesthetics can kill nerve cells in the young brain. A trial at 28 hospitals in seven countries let chance decide which of 722 infants got a general anesthetic and which got a [[tech-spinal|block]] while awake. At five the two groups had almost the same average score on an intelligence test, 99. Half of the anesthetics lasted 54 minutes or less, and most of the children were boys.\n\nSeveral anesthetics are less clear. A study of 997 children found the same general intelligence with none, one or several before the age of three. But those who had had several were slower on some tests, and their parents reported more trouble with behavior and reading.\n\nSee also [[doc-anand-fentanyl|the study of pain relief for newborns in surgery]].",
   sources: ["gas19", "mask18"]
 },
 {
   id: "anesthesiologists-are-not-doctors", name: "The anesthesiologist is not a doctor",
   one: "In the United States an anesthesiologist is a doctor, though anesthetics are also given by [[term-crna|nurse anesthetists]].",
-  body: "How many patients know this depends on where they are asked. A review of surveys found that 33 percent of patients in New Delhi knew it, and 99 percent in Switzerland. Even among the Swiss, 45 percent thought that the surgeon was in charge of the anesthesia team.\n\nThe words add to the confusion. In Britain and in Australia the doctor is an anaesthetist, while in the United States an anesthetist can be a nurse. The specialty had to win its place, and one step was a [[person-waters|department of its own]] at the University of Wisconsin in 1927.",
+  body: "How many patients know this depends on where they are asked. A review of surveys found that 33% of patients in New Delhi knew it, and 99% in Switzerland. Even among the Swiss, 45% thought that the surgeon was in charge of the anesthesia team.\n\nThe words add to the confusion. In Britain and in Australia the doctor is an anaesthetist, while in the United States an anesthetist can be a nurse. The specialty had to win its place, and one step was a [[person-waters|department of its own]] at the University of Wisconsin in 1927.",
   sources: ["medGa", "patientKnow", "aaHistory", "tTracy26", "mcgoldrick"]
 }
 ];

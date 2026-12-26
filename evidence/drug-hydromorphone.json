@@ -15,7 +15,7 @@
   {"part":"spec.made","text":"Germany, after the First World War","type":"claim","source":"reisfield","quote":"clinically introduced in post–World War I Germany.","checked":"2026-12-26"},
   {"part":"spec.approvals","text":"The label gives January 1984 for the United States, though it was in use there from 1932","type":"claim","source":"labHyd","quote":"Initial U.S. Approval: January 1984","checked":"2026-12-26","also":[{"source":"reisfield","quote":"introduced in the United States in 1932","checked":"2026-12-26"}]},
   {"part":"spec.maker","text":"Knoll, as Dilaudid","type":"claim","source":"reisfield","quote":"Dilaudid (Knoll Laboratories","checked":"2026-12-26"},
-  {"part":"spec.route","text":"Intravenous, intramuscular or under the skin","type":"claim","source":"labHyd","quote":"for intravenous, intramuscular, or subcutaneous use, CII","checked":"2026-12-26"},
+  {"part":"spec.route","text":"Intravenous, intramuscular or subcutaneous","type":"claim","source":"labHyd","quote":"for intravenous, intramuscular, or subcutaneous use, CII","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Dilaudid, dihydromorphinone","type":"claim","source":"labDil","quote":"DILAUDID (hydromorphone hydrochloride), a hydrogenated ketone of morphine","checked":"2026-12-26","also":[{"source":"reisfield","quote":"dihydromorphinone","checked":"2026-12-26"}]},
   {"part":"spec.who","text":"Named on the 2025 list as an alternative to morphine","type":"claim","source":"whoEml","quote":"Therapeutic alternatives: - hydromorphone - oxycodone","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C17H19NO3","type":"claim","source":"pc5284570","quote":"MolecularFormula: C17H19NO3","checked":"2026-12-26"},

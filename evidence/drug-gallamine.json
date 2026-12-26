@@ -13,7 +13,7 @@
   {"part":"spec.made","text":"Daniel Bovet, with Depierre and de Lestrange, 1947","type":"claim","source":"bovetLecture","quote":"Gallamine (Bovet, Depierre, and de Lestrange, 1947)","checked":"2026-12-26"},
   {"part":"spec.firstPatient","text":"1949, Welsh National School of Medicine","type":"claim","source":"asa","quote":"1949 Gallamine triethiodide (Flaxedil) first used clinically (see 1947)","checked":"2026-12-26","also":[{"source":"asa","quote":"Professor William Woolf Mushin et al at the Welsh National School of Medicine","checked":"2026-12-26"}]},
   {"part":"spec.maker","text":"Davis and Geck (United States)","type":"claim","source":"flaxFda","quote":"DAVIS AND GECK","checked":"2026-12-26"},
-  {"part":"spec.route","text":"Injection","type":"claim","source":"flaxFda","quote":"INJECTABLE;INJECTION","checked":"2026-12-26"},
+  {"part":"spec.route","text":"Injected","type":"claim","source":"flaxFda","quote":"INJECTABLE;INJECTION","checked":"2026-12-26"},
   {"part":"spec.left","text":"Discontinued in the United States, date not given","type":"claim","source":"flaxFda","quote":"FLAXEDIL GALLAMINE TRIETHIODIDE 20MG/ML INJECTABLE;INJECTION Discontinued","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Flaxedil, gallamine triethiodide","type":"claim","source":"flaxFda","quote":"FLAXEDIL GALLAMINE TRIETHIODIDE","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-26"},

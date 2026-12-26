@@ -8,9 +8,9 @@ const DOCUMENTS = [
   sources: ["buffalo46", "letheonCircular", "bigelowWest", "siMorton"]
 },
 {
-  id: "long-first-use", name: "An Account of the First Use of Sulphuric Ether by Inhalation as an Anæsthetic in Surgical Operations", year: 1849, who: "C. W. Long",
+  id: "long-first-use", name: "An Account of the First Use of Sulphuric Ether by Inhalation as an Anæsthetic in Surgical Operations", year: 1849, who: "Crawford Long",
   link: "https://archive.org/details/southmed1849medi",
-  one: "In December 1849 C. W. Long wrote that he had used ether for surgery since March 1842.",
+  one: "In December 1849 Crawford Long wrote that he had used ether for surgery since March 1842.",
   body: "[[person-long|Long]] had noticed that friends who fell while under [[drug-ether|ether]] at parties felt no pain. He then removed a small growth from the neck of James Venable, who breathed ether from a towel. A sworn statement from Venable and certificates from witnesses back up the account.\n\nHis third patient was a Black boy whom he calls the property of a Mrs. Hemphill. He also amputated two fingers of a Black boy, one with ether and one without. The boy suffered in one operation and not in the other. Long wrote that he had waited because he wanted more cases, to be sure that the relief was not imagined. While he waited, [[person-morton|Morton]], Jackson and Wells began to dispute the discovery.\n\nSee also [[hard-long-enslaved-patients|the enslaved patients of Crawford Long]].",
   sources: ["long1849", "long2"]
 },
@@ -92,7 +92,7 @@ const DOCUMENTS = [
   sources: ["meyer99", "asa", "chau"]
 },
 {
-  id: "beecher-todd", name: "A Study of the Deaths Associated with Anesthesia and Surgery", year: 1954, who: "H. K. Beecher and D. P. Todd",
+  id: "beecher-todd", name: "A Study of the Deaths Associated with Anesthesia and Surgery", year: 1954, who: "Henry Beecher and D. P. Todd",
   link: "https://pubmed.ncbi.nlm.nih.gov/13159140/",
   one: "Beecher and Todd’s study counted deaths among 599,548 anesthetics in ten university hospitals.",
   body: "[[person-beecher|Beecher]] and Todd reviewed 7,977 deaths from 1948 to 1952 and assigned each a main cause. They found one death from anesthesia for every 1,560 patients. In 1952, they said, anesthesia killed 2.4 times as many people as polio. They called for it to be seen as a major public health problem.\n\nThe death rate among patients given [[drug-curare|tubocurarine]] was six times that among patients given no muscle relaxant. In 1955 J. Abajian and 15 other authors published a critique in the same journal.",
@@ -109,7 +109,7 @@ const DOCUMENTS = [
   id: "beecher-ethics", name: "Ethics and Clinical Research", year: 1966, who: "Henry Beecher",
   link: "https://pubmed.ncbi.nlm.nih.gov/5327352/",
   one: "Ethics and Clinical Research, an article of June 1966, described 22 studies that its author thought unethical.",
-  body: "The anesthesiologist [[person-beecher|Henry Beecher]] took his examples from published research and named none of the researchers. One journal had turned the paper down as too long and controversial. At the New England Journal of Medicine, six of seven reviewers opposed it, and the editor overruled them. In one of the [[case-beecher-paper|studies]], doctors held back penicillin from soldiers with rheumatic fever.\n\nThe National Institutes of Health made new rules that required proof of consent in the research it paid for. None of Beecher’s own studies was in the article.",
+  body: "The anesthesiologist [[person-beecher|Henry Beecher]] took his examples from published research and named none of the researchers. One journal had turned the paper down as too long and controversial. At the New England Journal of Medicine, six of seven reviewers opposed it, and the editor overruled them. In one of the [[case-beecher-paper|studies]], doctors held back penicillin from soldiers with strep throat, and some of them developed rheumatic fever.\n\nThe National Institutes of Health made new rules that required proof of consent in the research it paid for. None of Beecher’s own studies was in the article.",
   sources: ["beecher66", "facsBeecher", "statBeecher"]
 },
 {
@@ -122,12 +122,12 @@ const DOCUMENTS = [
 {
   id: "safar-mouth-to-mouth", name: "Ventilatory Efficacy of Mouth-to-Mouth Artificial Respiration", year: 1958, who: "Peter Safar",
   link: "https://pubmed.ncbi.nlm.nih.gov/13538712/",
-  one: "Peter Safar’s paper of May 1958 tested mouth to mouth breathing and methods worked by hand.",
-  body: "[[person-safar|Safar]] ran an experiment at Baltimore City Hospital on a Saturday in December 1956. Volunteers were sedated and their breathing muscles paralyzed with [[drug-curare|curare]]. Each was then given mouth to mouth breathing. The method was not well known at the time. Safar later said that the results had “convinced the world in one year”.\n\nHe joined it to chest compression, which others had already worked out.",
+  one: "Peter Safar’s paper of May 1958 tested mouth-to-mouth breathing and methods worked by hand.",
+  body: "[[person-safar|Safar]] ran an experiment at Baltimore City Hospital on a Saturday in December 1956. Volunteers were sedated and their breathing muscles paralyzed with [[drug-curare|curare]]. Each was then given mouth-to-mouth breathing. The method was not well known at the time. Safar later said that the results had “convinced the world in one year”.\n\nHe joined it to chest compression, which others had already worked out.",
   sources: ["safar58", "metroSafar", "apSafar"]
 },
 {
-  id: "eger-mac", name: "Minimum Alveolar Anesthetic Concentration: A Standard of Anesthetic Potency", year: 1965, who: "Edmond Eger, Lawrence Saidman and B. Brandstater",
+  id: "eger-mac", name: "Minimum Alveolar Anesthetic Concentration: A Standard of Anesthetic Potency", year: 1965, who: "Edmond Eger, Lawrence Saidman and Bernard Brandstater",
   link: "https://pubmed.ncbi.nlm.nih.gov/5844267/",
   one: "Edmond Eger and two colleagues proposed in this 1965 paper one measure for the strength of inhaled anesthetics.",
   body: "The measure is the concentration of the gas in the lungs at which half of people do not move when cut. In 1963 Merkel and [[person-eger|Eger]] had published a way to compare the strength of halothane and halopropane. Doctors had judged depth until then by signs that changed from one gas to the next.\n\n[[idea-mac|MAC]] has been the standard measure since. It measures movement, and isoflurane was later found to stop movement by acting on the spinal cord and not the brain.",
@@ -144,11 +144,11 @@ const DOCUMENTS = [
   id: "cooper-mishaps", name: "Preventable Anesthesia Mishaps: A Study of Human Factors", year: 1978, who: "Jeffrey Cooper and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/727541/",
   one: "Preventable Anesthesia Mishaps, a paper of December 1978, found human error behind most of the incidents it studied.",
-  body: "[[person-cooper|Jeffrey Cooper]], an engineer, and three colleagues interviewed anesthesiologists at one teaching hospital. The 47 interviews gave them 359 incidents that could have been prevented. Breathing tubes came apart, gas flows were changed by accident and syringes were mixed up. Equipment failure alone made up 14 percent, but poor design played a part in many human errors.\n\nThe method came from a listener at one of Cooper’s talks, who suggested collecting accounts of such incidents. In 1984 Cooper, [[person-pierce|Ellison Pierce]] and Richard Kitz organized an international meeting on preventing them.\n\nSee also [[job-hours-and-handoffs|hours and handoffs]] and [[doc-haynes-checklist|the checklist study of 2009]].",
+  body: "[[person-cooper|Jeffrey Cooper]], an engineer, and three colleagues interviewed anesthesiologists at one teaching hospital. The 47 interviews gave them 359 incidents that could have been prevented. Breathing tubes came apart, gas flows were changed by accident and syringes were mixed up. Equipment failure alone made up 14%, but poor design played a part in many human errors.\n\nThe method came from a listener at one of Cooper’s talks, who suggested collecting accounts of such incidents. In 1984 Cooper, [[person-pierce|Ellison Pierce]] and Richard Kitz organized an international meeting on preventing them.\n\nSee also [[job-hours-and-handoffs|hours and handoffs]] and [[doc-haynes-checklist|the checklist study of 2009]].",
   sources: ["cooper78", "cooperStory"]
 },
 {
-  id: "harvard-monitoring", name: "Standards for Patient Monitoring during Anesthesia at Harvard Medical School", year: 1986, who: "John Eichhorn, J. B. Cooper and colleagues",
+  id: "harvard-monitoring", name: "Standards for Patient Monitoring during Anesthesia at Harvard Medical School", year: 1986, who: "John Eichhorn, Jeffrey Cooper and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/3735628/",
   one: "Harvard’s monitoring standards, published in August 1986, set out the least that must be watched during every anesthetic at its hospitals.",
   body: "The cost of malpractice cases started the work. A committee looked at past claims, and its study suggested that closer watching would help prevent such accidents. An anesthetist had to stay with the patient, and blood pressure and heart rate had to be measured at least every five minutes. Breathing and circulation had to be followed without a break.\n\nThe authors, among them [[person-cooper|Jeffrey Cooper]], had expected resistance and met none. The American Society of Anesthesiologists then adopted standards for the whole country. The national version of 1986 only encouraged the use of [[kit-oximeter|pulse oximeters]], and they became standard in 1989.",
@@ -162,11 +162,11 @@ const DOCUMENTS = [
   sources: ["weinb98", "rosenb06", "lipid"]
 },
 {
-  id: "haynes-checklist", name: "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population", year: 2009, who: "A. B. Haynes, A. A. Gawande and colleagues",
+  id: "haynes-checklist", name: "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population", year: 2009, who: "A. B. Haynes, Atul Gawande and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/19144931/",
   one: "A 2009 study in eight hospitals around the world reported fewer deaths after surgical teams began to use a checklist.",
-  body: "The hospitals were in Toronto, New Delhi, Amman, Auckland, Manila, Ifakara, London and Seattle. Researchers followed 3,733 patients aged 16 or older before the [[kit-checklist|19-item checklist]] came in and 3,955 after, all having surgery other than on the heart. Complications fell from 11 to 7 percent. One item on the list is a [[kit-oximeter|pulse oximeter]].\n\nThe study compared patients before and after, and its authors wrote only that the checklist was “associated with” the change.",
-  disagree: "After a policy in Ontario encouraged all hospitals to use checklists, deaths went from 0.71 to 0.65 percent, which was not a clear fall.",
+  body: "The hospitals were in Toronto, New Delhi, Amman, Auckland, Manila, Ifakara, London and Seattle. Researchers followed 3,733 patients aged 16 or older before the [[kit-checklist|19-item checklist]] came in and 3,955 after, all having surgery other than on the heart. Complications fell from 11 to 7%. One item on the list is a [[kit-oximeter|pulse oximeter]].\n\nThe study compared patients before and after, and its authors wrote only that the checklist was “associated with” the change.",
+  disagree: "After a policy in Ontario encouraged all hospitals to use checklists, deaths went from 0.71 to 0.65%, which was not a clear fall.",
   sources: ["haynes09", "checkTen", "urbach14"]
 },
 {

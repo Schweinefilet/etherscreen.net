@@ -18,7 +18,7 @@
   {"part":"spec.maker","text":"Haisco Pharmaceutical Group","type":"claim","source":"liangCip","quote":"produced by the Haisco Pharmaceutical Group Co. Ltd, Chengdu, China","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Cypsedo, ciprofol, HSK3486","type":"claim","source":"labCyp","quote":"CYPSEDO is a general anesthetic drug","checked":"2026-12-26","also":[{"source":"liangCip","quote":"Efficacy and safety of ciprofol vs. propofol","checked":"2026-12-26"},{"source":"ganCip","quote":"injection-site pain with HSK3486","checked":"2026-12-26"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-26"},
-  {"part":"spec.route","text":"By injection, as an emulsion","type":"claim","source":"ganCip","quote":"HSK3486 injectable emulsion (ciprofol)","checked":"2026-12-26"},
+  {"part":"spec.route","text":"Injected, as an emulsion","type":"claim","source":"ganCip","quote":"HSK3486 injectable emulsion (ciprofol)","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C14H20O","type":"claim","source":"pc86301664","quote":"MolecularFormula: C14H20O","checked":"2026-12-26"},
   {"part":"spec.form","text":"A single mirror image form, shown by the wedge.","type":"claim","source":"pc86301664","quote":"UndefinedAtomStereoCount: 0","checked":"2026-12-26"}
 ]

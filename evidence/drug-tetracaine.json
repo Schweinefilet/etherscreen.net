@@ -16,7 +16,7 @@
   {"part":"spec.made","text":"Otto Eisleb, 1928","type":"claim","source":"asa","quote":"1928 Tetracaine (Amethocaine) synthesized O Eisleb.","checked":"2026-12-26","also":[{"source":"tetraPat","quote":"Eisleb Otto","checked":"2026-12-26"}]},
   {"part":"spec.firstPatient","text":"1933, by Kless","type":"claim","source":"asa","quote":"First used clinically by Kless in 1933","checked":"2026-12-26"},
   {"part":"spec.maker","text":"BPI Labs (2020 label)","type":"claim","source":"tetraLab","quote":"BPI Labs","checked":"2026-12-26"},
-  {"part":"spec.route","text":"Spinal injection, eye drops","type":"claim","source":"tetraLab","quote":"SUBARACHNOID","checked":"2026-12-26","also":[{"source":"whoEml","quote":"Solution (eye drops): 0.5% (hydrochloride).","checked":"2026-12-26"}]},
+  {"part":"spec.route","text":"Spinal, or as eye drops","type":"claim","source":"tetraLab","quote":"SUBARACHNOID","checked":"2026-12-26","also":[{"source":"whoEml","quote":"Solution (eye drops): 0.5% (hydrochloride).","checked":"2026-12-26"}]},
   {"part":"spec.aka","text":"Amethocaine","type":"claim","source":"asa","quote":"Tetracaine (Amethocaine)","checked":"2026-12-26"},
   {"part":"spec.who","text":"Listed in 2025, as eye drops","type":"claim","source":"whoEml","quote":"Solution (eye drops): 0.5% (hydrochloride).","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C15H24N2O2","type":"claim","source":"pc5411","quote":"MolecularFormula: C15H24N2O2","checked":"2026-12-26"},

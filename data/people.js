@@ -10,33 +10,38 @@ const PEOPLE = [
   sources: ["jsaHistory", "kotler", "rscWilkinson", "izuo1804", "siLong"]
 },
 {
-  id: "long", picture: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
+  id: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
+  picture: "long",
   one: "Crawford Long gave ether for surgery in 1842 and published his account in 1849.",
   body: "He was born in Danielsville, Georgia, and studied medicine in Lexington, Kentucky, and then in Philadelphia. In 1841 he took over a country practice in Jefferson, Georgia. He and James Venable had both taken part in “ether frolics,” using [[drug-ether|ether]] for fun. On March 30, 1842, he removed a tumor from Venable’s neck while Venable was under ether.\n\n[[person-morton|William Morton]] gave his public demonstration in Boston four years later. Long waited seven years to publish. He died on June 16, 1878, shortly after he had helped to deliver a baby.\n\nSee also [[hard-long-enslaved-patients|the enslaved patients of Crawford Long]].",
   sources: ["siLong", "georgiaLong", "changEther"]
 },
 {
-  id: "wells", picture: "wells", name: "Horace Wells", life: "1815 to 1848", born: 1815, died: 1848, country: "United States", base: "US",
+  id: "wells", name: "Horace Wells", life: "1815 to 1848", born: 1815, died: 1848, country: "United States", base: "US",
+  picture: "wells",
   one: "Horace Wells was a Hartford dentist who had his own tooth pulled under nitrous oxide in 1844.",
   body: "The eldest son of a farmer and miller in Vermont, he began to practice in Hartford in 1836. [[person-morton|William Morton]] was his partner for a time. On December 10, 1844, he went to [[person-colton|Gardner Quincy Colton]]’s public show of [[drug-nitrous|nitrous oxide]]. The next day Colton gave him the gas, and the dentist John Riggs pulled the tooth.\n\nWells then took the gas to Boston, where a student agreed to have a tooth out in front of an audience. The audience called him a fraud and a humbug. Later he experimented with [[drug-chloroform|chloroform]]. He died in New York on January 24, 1848.\n\nSee also [[culture-ether-dome-play|the play Ether Dome]].",
   disagree: "The Smithsonian’s guide to Morton’s papers ends the partnership in the fall of 1843. The Linda Hall Library says the fall of 1844.",
   sources: ["asa", "lhWells", "siMorton"]
 },
 {
-  id: "morton", picture: "morton", name: "William T. G. Morton", life: "1819 to 1868 or 1869", born: 1819, died: 1869, country: "United States", base: "US",
+  id: "morton", name: "William T. G. Morton", life: "1819 to 1868 or 1869", born: 1819, died: 1869, country: "United States", base: "US",
+  picture: "morton",
   one: "William Morton gave ether in public at Massachusetts General Hospital on [[culture-world-anaesthesia-day|October 16, 1846]].",
   body: "He was born in Charlton, Massachusetts, on August 9, 1819. His partnership with the dentist [[person-wells|Horace Wells]] lost money and ended. In March 1844 he began to study medicine with the chemist [[person-jackson|Charles Jackson]]. The surgeon John Collins Warren invited him to show his discovery at the hospital.\n\nA patent for him and Jackson followed on November 12, 1846, and its text names sulphuric [[drug-ether|ether]]. His advertisement of December 9, 1846, is the earliest known use of the name [[term-letheon|Letheon]]. Two bills in Congress would have paid $200,000 for the discovery, and neither passed.\n\nSee also [[place-morton-grave|his grave]], [[doc-letheon-circular|his circular]] and [[culture-great-moment|the film The Great Moment]].",
   disagree: "The Smithsonian’s guide to his papers dates his death to July 15, 1869. The Science Museum in London gives 1868.",
   sources: ["changEther", "siMorton", "patent4848", "haridasLetheon", "smgMorton"]
 },
 {
-  id: "simpson", picture: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, died: 1870, country: "Scotland", base: "GB",
+  id: "simpson", name: "James Young Simpson", life: "1811 to 1870", born: 1811, died: 1870, country: "Scotland", base: "GB",
+  picture: "simpson",
   one: "James Young Simpson was the Edinburgh obstetrician who introduced chloroform in 1847.",
   body: "Born in Bathgate in 1811, he won the chair of midwifery at Edinburgh in 1840 by one vote. In January 1847 he began to use [[drug-ether|ether]] in childbirth. On November 4 he tried [[drug-chloroform|chloroform]] on himself, and that month he gave it to a patient. The first death under it, that of [[case-greener|Hannah Greener]], came within three months.\n\nSimpson answered religious objections to painless birth with his own reading of the Hebrew Bible. He was made a baronet in 1866.\n\nSee also [[place-simpson-house|his house]] and [[doc-simpson-chloroform|his pamphlet]].",
   sources: ["asa", "embSimpson", "wawersik"]
 },
 {
-  id: "snow", picture: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
+  id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
+  picture: "snow",
   one: "John Snow gave anesthetics in London and showed that cholera spreads through water.",
   body: "He was the son of a laborer in York. He was apprenticed to a surgeon and apothecary in Newcastle. In December 1846 he saw [[drug-ether|ether]] used in London, days after it first came to [[country-united-kingdom|England]]. He made an inhaler of his own in August 1847. [[doc-snow-ether|His book]] on ether came out in 1847. He described five stages of anesthesia.\n\nHe gave [[drug-chloroform|chloroform]] to [[myth-queen-victoria-church|Queen Victoria]] at the birth of Prince Leopold in 1853, and gave her an anesthetic again when Princess Beatrice was born in 1857. In 1854 cholera killed about 600 people in Soho. Snow mapped the cases and found that nearly all the deaths were close to one water pump. He persuaded the local authorities to take the handle off the pump. He died of a stroke in June 1858, at 45. He also gave [[drug-ethyl-chloride|ethyl chloride]] in 1851.\n\nSee also [[place-snow-grave|his grave]] and [[doc-snow-chloroform|his last book]].",
   sources: ["hektSnow", "asa", "ec1903"]
@@ -127,7 +132,7 @@ const PEOPLE = [
 {
   id: "harrison", name: "Gaisford Harrison", life: "1926 to 2003", born: 1926, died: 2003, country: "South Africa", base: "ZA",
   one: "Gaisford Harrison found that dantrolene treats malignant hyperthermia in pigs.",
-  body: "He finished his training in Britain in 1955 and spent his career at the University of Cape Town. Some of his Landrace pigs developed [[slang|malignant hyperthermia]] under anesthesia. They gave researchers the first animal in which to study the condition. He then tried [[drug-dantrolene|dantrolene]]. His university says that in the pigs it cut deaths from 70% or 80% of attacks to almost none.\n\nHe also studied [[mortality|deaths under anesthesia]] over 30 years and recorded how much safer it became. He led the department from 1981 until he retired in 1987. See also [[case-melbourne|the student in Melbourne]], whose case was the first to be described.\n\nSee also [[person-denborough|Michael Denborough]].",
+  body: "He finished his training in Britain in 1955 and spent his career at the University of Cape Town. Some of his Landrace pigs developed [[slang|malignant hyperthermia]] under anesthesia. They gave researchers the first animal in which to study the condition. He then tried [[drug-dantrolene|dantrolene]]. His university says that in the pigs it cut deaths from 70% or 80% of attacks to almost none.\n\nHe also studied [[mortality|deaths under anesthesia]] over 30 years and recorded how much safer it became. He led the department from 1981 until he retired in 1987.\n\nSee also [[person-denborough|Michael Denborough]] and [[case-melbourne|the student in Melbourne]], whose case was the first to be described.",
   sources: ["uctHarrison", "lDen", "mhausDen"]
 },
 {
@@ -149,7 +154,7 @@ const PEOPLE = [
   sources: ["aoyagi", "apsfStd", "apsfCap"]
 },
 {
-  id: "glen", name: "John (Iain) Glen", life: "Dates not found", born: 1940, country: "Scotland", base: "GB",
+  id: "glen", name: "Iain Glen", life: "Dates not found", born: 1940, country: "Scotland", base: "GB",
   one: "Iain Glen was the vet who developed propofol at ICI.",
   body: "He grew up on the island of Arran and qualified as a vet in Glasgow in 1963. He taught veterinary anesthesia from 1965 and joined ICI in 1972. In 1973 he showed that [[drug-propofol|propofol]] worked in animals.\n\nThe first version was dissolved in a castor oil product, as [[drug-althesin|Althesin]] was. In 1979, with doubts about that version, a company meeting voted by five to four to carry on. His team turned the drug into an emulsion of [[myth-egg-allergy-propofol|soybean oil]]. Britain approved it in 1986 and the United States in 1989. Glen received a Lasker Award in 2018.",
   sources: ["las", "glenBio", "glenEssay"]
@@ -168,7 +173,8 @@ const PEOPLE = [
   sources: ["houhanshu82", "sanguozhi29", "zhaoMafeisan", "jsaHistory", "deHert1846"]
 },
 {
-  id: "ibn-sina", picture: "ibn-sina", name: "Ibn Sina (Avicenna)", life: "980 to 1037", born: 980, died: 1037, country: "Persia", base: "IR",
+  id: "ibn-sina", name: "Ibn Sina (Avicenna)", life: "980 to 1037", born: 980, died: 1037, country: "Persia", base: "IR",
+  picture: "ibn-sina",
   one: "Ibn Sina wrote recipes for dulling pain before surgery into a textbook that Europe used for centuries.",
   body: "The book was the Canon of Medicine, and the plants he named include mandrake, henbane and [[drug-morphine|opium]]. It also describes a tube passed through the mouth and an opening made in the windpipe for patients who were struggling to breathe. He warned that opium is dangerous when the bowel is blocked, because it stops the bowel from moving. He listed three ways to relieve pain and preferred the first, which was to remove its cause. Ibn Sina believed that opium relieved pain by cooling the nerves.\n\nHe also wrote that Arabic physicians held a [[doc-sleeping-sponge|sponge]] soaked in a herbal potion under the nose to make a patient [[tech-general|unconscious]].\n\nSee also [[country-iran|Iran]].",
   disagree: "The sponge has more than one claimant, and a review from Iran gives it to the earlier physician Rhazes.",
@@ -182,7 +188,8 @@ const PEOPLE = [
   sources: ["meyerMorphin", "klockSerturner", "bowmanBlock"]
 },
 {
-  id: "pirogov", picture: "pirogov", name: "Nikolay Pirogov", life: "1810 to 1881", born: 1810, died: 1881, country: "Russia", base: "RU",
+  id: "pirogov", name: "Nikolay Pirogov", life: "1810 to 1881", born: 1810, died: 1881, country: "Russia", base: "RU",
+  picture: "pirogov",
   one: "Nikolay Pirogov gave ether at war, with the Russian army in the Caucasus in the summer of 1847.",
   body: "At first the surgeon distrusted [[drug-ether|ether]] and worried about how patients would wake from it. He experimented with it in January 1847 and changed his mind. On February 14 he did his first two operations with it in a military hospital in Saint Petersburg, using a green bottle and a rubber tube. Within a year he had operated on more than 300 patients under ether, some of them [[field-war|on the battlefield]]. He also gave ether through the rectum, but lost his enthusiasm for it, and the method never spread.\n\nThat December he turned to [[drug-chloroform|chloroform]], which does not burn and needs only a rag and a bottle. He was the first to study deaths and harm from anesthesia in a systematic way, according to historians in Leiden. In the Crimean War he sorted the wounded into four groups: the hopeless, those who needed surgery at once, those who could wait, and the slightly wounded.",
   sources: ["houghtonWar", "hendriksPirogov20", "hendriksPirogov15", "koutsPirogov"]
@@ -195,9 +202,10 @@ const PEOPLE = [
 },
 {
   id: "braun", name: "Heinrich Braun", life: "1862 to 1934", born: 1862, died: 1934, country: "Germany", base: "DE",
-  one: "Heinrich Braun found that adding adrenaline to a local anesthetic made it last longer and made it less poisonous.",
+  one: "Heinrich Braun found that adding epinephrine to a local anesthetic made it last longer and made it less poisonous.",
   body: "He was born in Rawicz, now in Poland, lost his parents early and went to boarding school in Dresden at nine. Music nearly became his profession. As a surgeon in Leipzig he built a machine that gave ether, chloroform or a mixture of the two, and showed it in Berlin in 1901. Then he worked on numbing single nerves, first for operations on the jaw. In 1904 he first tested [[drug-procaine|procaine]] in patients as a replacement for [[drug-cocaine|cocaine]], which was very poisonous.\n\nHis textbook on local anesthesia came out in 1905 and reached nine more editions by 1951. In 1906 he took over the hospital in Zwickau, and he designed its new buildings himself. The hospital was later named after him.",
-  sources: ["hofmannDiss", "zmBraun"]
+  sources: ["hofmannDiss", "zmBraun", "asa"],
+  disagree: "The Australian Society of Anaesthetists puts his first use of procaine in 1905."
 },
 {
   id: "kuhn", name: "Franz Kuhn", life: "1866 to 1929", born: 1866, died: 1929, country: "Germany", base: "DE",
@@ -278,7 +286,7 @@ const PEOPLE = [
   id: "sun", name: "Sadi Sun", life: "Dates not found", country: "Turkey", base: "TR",
   order: 1922,
   one: "Sadi Sun was the first doctor in [[country-turkey|Turkey]] to make anesthesia his work.",
-  body: "In 1948 the medical school of Istanbul University got an anesthesia machine for [[drug-nitrous|nitrous oxide]], oxygen and ether, and Sun, a trainee surgeon, was told to run it. On August 3, 1949 he gave the anesthetic for an operation on the gullet, and for the first time in Turkey the patient breathed through a tube in the windpipe. By the end of that year he had given 169 general anesthetics, some of them with [[drug-thiopental|thiopental]].\n\nA visiting chest surgeon sent by the World Health Organization invited him to its anesthesia course in [[country-denmark|Denmark]] in 1952. In March 1956 he received the country’s first specialist diploma in anesthesia, for a thesis on [[drug-trichloroethylene|trichloroethylene]]. That year he helped found the Turkish society of anesthesia, and he was its president from 1958 to 1994.",
+  body: "In 1948 the medical school of Istanbul University got an anesthesia machine for [[drug-nitrous|nitrous oxide]], oxygen and ether, and Sun, a trainee surgeon, was told to run it. On August 3, 1949 he gave the anesthetic for an operation on the gullet, and for the first time in Turkey the patient breathed through a tube in the windpipe. By the end of that year he had given 169 general anesthetics, some of them with [[drug-thiopental|thiopental]].\n\nA visiting chest surgeon sent by the WHO invited him to its anesthesia course in [[country-denmark|Denmark]] in 1952. In March 1956 he received the country’s first specialist diploma in anesthesia, for a thesis on [[drug-trichloroethylene|trichloroethylene]]. That year he helped found the Turkish society of anesthesia, and he was its president from 1958 to 1994.",
   sources: ["akpirSun", "bilkSun", "tjarSun"]
 },
 {
@@ -322,7 +330,8 @@ const PEOPLE = [
   sources: ["unnEziashi", "safeVap"]
 },
 {
-  id: "davy", picture: "davy", name: "Humphry Davy", life: "1778 to 1829", born: 1778, died: 1829, country: "England", base: "GB",
+  id: "davy", name: "Humphry Davy", life: "1778 to 1829", born: 1778, died: 1829, country: "England", base: "GB",
+  picture: "davy",
   one: "Humphry Davy breathed nitrous oxide in Bristol and wrote in 1800 that it might be used in surgery.",
   body: "A woodcarver’s son from Penzance, he was apprenticed to a surgeon there at 17. Three years later he took charge of an institute in Bristol that tried to treat illness with inhaled gases. He tested gases on himself, among them [[drug-nitrous|nitrous oxide]], nitric oxide and carbon monoxide. When a wisdom tooth came through and his gum swelled, he found that nitrous oxide eased the pain for a few minutes. His book was the first to record a measurement of the air left in the lungs after breathing out.\n\nHe later discovered potassium, sodium and four other elements, and invented a safety lamp for coal miners. In 1824 [[person-hickman|Henry Hill Hickman]] sent him a pamphlet on painless surgery, and it attracted no attention in Britain. It was 44 years before [[person-wells|Horace Wells]] had a tooth pulled under the gas.\n\nSee also [[doc-davy-researches|his book]] and [[culture-william-james|William James and the gas]].",
   sources: ["davyRes", "aaDavy", "spriggeDavy", "aaHickman", "asa"]
@@ -447,7 +456,7 @@ const PEOPLE = [
   id: "severinghaus", name: "John Severinghaus", life: "1922 to 2021", born: 1922, died: 2021, country: "United States", base: "US",
   students: ["eger"],
   one: "John Severinghaus built the first machine to measure oxygen, carbon dioxide and acidity in one sample of blood.",
-  body: "He was born in Madison, Wisconsin, while his mother was under [[drug-chloroform|chloroform]]. In the Second World War he designed radar, and after the atom bomb was dropped he turned to medicine. As a resident he had [[person-safar|Peter Safar]] try out [[drug-sux|succinylcholine]] on him, and to his surprise he stopped breathing for a time. In 1953 he heard Richard Stow describe an electrode for carbon dioxide that would not hold a steady reading, and he fixed it by adding baking soda. He joined it with Leland Clark’s oxygen electrode, and the result is now in the Smithsonian.\n\nHe had built it for his own lung research and did not see at first what it would mean for patients. [[person-eger|Ted Eger]] came to his laboratory in San Francisco as a fellow in 1960.",
+  body: "He was born in Madison, Wisconsin, while his mother was under [[drug-chloroform|chloroform]]. In the Second World War he designed radar, and after the atom bomb was dropped he turned to medicine. As a resident he had [[person-safar|Peter Safar]] try out [[drug-sux|succinylcholine]] on him, and to his surprise he stopped breathing for a time. In 1953 he heard Richard Stow describe an electrode for carbon dioxide that would not hold a steady reading, and he fixed it by adding baking soda. He joined it with Leland Clark’s oxygen electrode, and the result is now in the Smithsonian.\n\nHe had built it for his own lung research and did not see at first what it would mean for patients. [[person-eger|Edmond Eger]] came to his laboratory in San Francisco as a fellow in 1960.",
   sources: ["bicklerSev", "sevSelf", "ucsfSev"]
 },
 {

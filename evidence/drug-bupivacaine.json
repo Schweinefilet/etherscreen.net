@@ -18,7 +18,7 @@
   {"part":"spec.firstPatient","text":"Ekenstam himself, under the skin and then at the dentist","type":"claim","source":"flaten","quote":"Han testet det på seg selv, satte «kvadler» subkutant","checked":"2026-12-26","also":[{"source":"flaten","quote":"Han skulle rotfylle en tann","checked":"2026-12-26"}]},
   {"part":"spec.maker","text":"Bofors, then Astra","type":"claim","source":"flaten","quote":"ble overtatt og videreutviklet av Astra.","checked":"2026-12-26"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
-  {"part":"spec.route","text":"Infiltration, nerve block, caudal, epidural and behind the eye","type":"claim","source":"labBup","quote":"for infiltration, perineural, caudal, epidural, or retrobulbar use","checked":"2026-12-26"},
+  {"part":"spec.route","text":"Infiltration, nerve block, caudal, epidural or behind the eye","type":"claim","source":"labBup","quote":"for infiltration, perineural, caudal, epidural, or retrobulbar use","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C18H28N2O","type":"claim","source":"pc2474","quote":"MolecularFormula: C18H28N2O","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labBup","quote":"bupivacaine hydrochloride","checked":"2026-12-26","also":[{"source":"pc2474","quote":"MolecularFormula: C18H28N2O","checked":"2026-12-26"}]},
   {"part":"spec.form","text":"It is an even mixture of two mirror image forms, so the drawing shows no wedges.","type":"claim","source":"mitra","quote":"bupivacaine has been marketed as a 50:50 racemic mixture of two enantiomers","checked":"2026-12-26"}

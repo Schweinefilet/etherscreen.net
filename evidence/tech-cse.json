@@ -10,5 +10,5 @@
   {"part":"body","text":"In 1982 Coates in Bath, England, and Mumtaz and colleagues in Ludvika, Sweden, independently used a device in which one needle passed through the other.","type":"claim","source":"asa","quote":"Independently by M B Coates, in Bath, England and M H Mumtaz et al, in Ludvika, Sweden. They both used the newly developed needle-through-needle apparatus.","checked":"2026-12-26","also":[{"source":"asa","quote":"1982 Combined spinal & epidural (CSE) \"single segment\" technique first used","checked":"2026-12-26"}]},
   {"part":"body","text":"Their patients were having leg operations.","type":"claim","source":"asa","quote":"Their cases were orthopaedic on lower limbs","checked":"2026-12-26"},
   {"part":"body","text":"Kazuo Hanaoka of Tokyo brought out an epidural needle in 1986 with a second hole at the back for the spinal needle.","type":"claim","source":"asa","quote":"Tuohy needle with \"back hole\" introduced Professor Kazuo Hanaoka, Department of Anesthesiology, University of Tokyo, Japan","checked":"2026-12-26"},
-  {"part":"body","text":"See also [[tech-spinal|spinal]] and [[tech-epidural|epidural]].","type":"voice"}
+  {"part":"body","text":"See also [[tech-spinal|spinal]] and [[tech-epidural|epidural]].","type":"voice","para":true}
 ]

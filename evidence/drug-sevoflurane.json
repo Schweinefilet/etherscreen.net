@@ -16,7 +16,7 @@
   {"part":"spec.bloodGas","text":"0.63 to 0.69","type":"claim","source":"labSev","quote":"(blood/gas partition coefficient @ 37°C = 0.63-0.69)","checked":"2026-12-26"},
   {"part":"spec.route","text":"Inhaled","type":"claim","source":"labSev","quote":"Sevoflurane has a nonpungent odor and is suitable for mask induction in pediatric patients.","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Ultane","type":"claim","source":"labSev","quote":"Ultane","checked":"2026-12-26"},
-  {"part":"spec.family","text":"Organohalogen compound","type":"claim","source":"chirality","quote":"isoflurane, desflurane, sevoflurane, enflurane, methoxyflurane","checked":"2026-12-26"},
+  {"part":"spec.family","text":"Halogenated ether","type":"claim","source":"labSev","quote":"is a halogenated general inhalation anesthetic drug","checked":"2026-12-26","also":[{"source":"labSev","quote":"fluoromethyl 2,2,2,-trifluoro-1-(trifluoromethyl) ethyl ether","checked":"2026-12-26"}]},
   {"part":"spec.made","text":"Early 1970s","type":"claim","source":"sevoRev","quote":"Although sevoflurane was synthesized in the early 1970s","checked":"2026-12-26"},
   {"part":"spec.firstPatient","text":"Earliest found: six volunteers, reported in February 1981","type":"claim","source":"holaday","quote":"six healthy adult male volunteers","checked":"2026-12-26","also":[{"source":"holaday","quote":"1981 Feb","checked":"2026-12-26"}]},
   {"part":"spec.maker","text":"AbbVie, under license from Maruishi","type":"claim","source":"labSev","quote":"AbbVie Inc., North Chicago, IL 60064, USA under license from Maruishi Pharmaceutical","checked":"2026-12-26"},

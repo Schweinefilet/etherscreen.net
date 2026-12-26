@@ -15,5 +15,5 @@
   {"part":"changed","text":"He was released in October 2013.","type":"claim","source":"murrayFacts","quote":"October 28, 2013 – Is released.","checked":"2026-12-26"},
   {"part":"changed","text":"In January 2014 a California appeal court upheld the verdict and the sentence.","type":"claim","source":"murrayCourt","quote":"the opinion filed herein on January 15, 2014","checked":"2026-12-26","also":[{"source":"murrayCourt","quote":"Accordingly, we affirm","checked":"2026-12-26"}]},
   {"part":"changed","text":"The published review of the autopsy says that the standard of care for propofol was not met.","para":true,"type":"claim","source":"levyMJ","quote":"The standard of care for administering propofol was not met.","checked":"2026-12-26"},
-  {"part":"changed","text":"See also [[case-las-vegas|the Las Vegas vials]], another case with propofol.","type":"claim","source":"mmwrVegas","quote":"Medication remaining in the vial was used to sedate the next patient.","checked":"2026-12-26"}
+  {"part":"changed","text":"See also [[case-las-vegas|the Las Vegas vials]], another case with propofol.","type":"claim","source":"mmwrVegas","quote":"Medication remaining in the vial was used to sedate the next patient.","checked":"2026-12-26","para":true}
 ]

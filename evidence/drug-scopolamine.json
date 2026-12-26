@@ -21,7 +21,7 @@
   {"part":"spec.maker","text":"Baxter (Transderm Scop)","type":"claim","source":"labScop","quote":"Baxter","checked":"2026-12-26"},
   {"part":"spec.route","text":"Skin patch","type":"claim","source":"labScop","quote":"transdermal system","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Hyoscine, Transderm Scop","type":"claim","source":"asa","quote":"1881 Scopolamine (hyoscine) first isolated","checked":"2026-12-26","also":[{"source":"labScop","quote":"TRANSDERM SCŌP","checked":"2026-12-26"}]},
-  {"part":"spec.who","text":"Listed in 2025 as hyoscine hydrobromide","type":"claim","source":"whoEml","quote":"Transdermal patches: 1 mg/72 hours.","checked":"2026-12-26"},
+  {"part":"spec.who","text":"Listed in 2025, as hyoscine hydrobromide","type":"claim","source":"whoEml","quote":"Transdermal patches: 1 mg/72 hours.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C17H21NO4","type":"claim","source":"pc3000322","quote":"MolecularFormula: C17H21NO4","checked":"2026-12-26"},
   {"part":"spec.form","text":"The patch holds the base, which is drawn. It is a single mirror image form, shown by the wedges.","type":"claim","source":"labScop","quote":"Each system contains 1.3 mg of scopolamine base.","checked":"2026-12-26","also":[{"source":"pc3000322","quote":"DefinedAtomStereoCount: 5 UndefinedAtomStereoCount: 0","checked":"2026-12-26"},{"source":"pc3000322","quote":"MolecularFormula: C17H21NO4","checked":"2026-12-26"}]}
 ]

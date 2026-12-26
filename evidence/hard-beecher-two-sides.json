@@ -18,5 +18,5 @@
   {"part":"body","text":"The nearest he came to saying so in public was a lecture in 1965, where he allowed that work in his laboratory “could have been criticized”.","type":"claim","source":"harvBeecher","quote":"Only in a 1965 lecture had Beecher ever hinted publicly","checked":"2026-12-26","also":[{"source":"harvBeecher","quote":"work in my laboratory could have been criticized","checked":"2026-12-26"}]},
   {"part":"body","text":"The paper did its work all the same.","para":true,"type":"claim","source":"statBeecher","quote":"The rules explicitly required researchers to document that they had obtained informed consent from people taking part in clinical research.","checked":"2026-12-26"},
   {"part":"body","text":"The National Institutes of Health began to demand proof of consent in the research that it paid for.","type":"claim","source":"statBeecher","quote":"The rules explicitly required researchers to document that they had obtained informed consent from people taking part in clinical research.","checked":"2026-12-26"},
-  {"part":"body","text":"See also [[case-beecher-paper|the case file]].","type":"voice"}
+  {"part":"body","text":"See also [[case-beecher-paper|the case file]].","type":"voice","para":true}
 ]

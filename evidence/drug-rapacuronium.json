@@ -19,5 +19,6 @@
   {"part":"spec.firstPatient","text":"Earliest found: Wierda and colleagues, September 1993","type":"claim","source":"wierdaRap","quote":"Time Course of Action and Endotracheal Intubating Conditions of Org 9487","checked":"2026-12-26","also":[{"source":"wierdaRap","quote":"1993 Sep","checked":"2026-12-26"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C37H61N2O4+","type":"claim","source":"pc5311399","quote":"MolecularFormula: C37H61N2O4+","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"cfrWithdrawn","quote":"All drug products containing rapacuronium bromide","checked":"2026-12-26","also":[{"source":"pc5311399","quote":"MolecularFormula: C37H61N2O4+","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"cfrWithdrawn","quote":"All drug products containing rapacuronium bromide","checked":"2026-12-26","also":[{"source":"pc5311399","quote":"MolecularFormula: C37H61N2O4+","checked":"2026-12-26"}]},
+  {"part":"spec.route","text":"Injected","type":"claim","source":"frRapa","quote":"formerly marketed as RAPLON for Injection","checked":"2026-12-26"}
 ]
