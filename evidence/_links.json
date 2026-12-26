@@ -6682,12 +6682,6 @@
   "checked": "2026-12-26",
   "ok": true
  },
- "vachonLabat": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/18806053/",
-  "checked": "2026-12-26",
-  "status": 203,
-  "ok": true
- },
  "baconRoven": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/9168221/",
   "checked": "2026-12-26",
@@ -6727,12 +6721,6 @@
  "lipoBupi21": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/33372953/",
   "checked": "2026-12-26",
-  "ok": true
- },
- "meldrum03": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/14612484/",
-  "checked": "2026-12-26",
-  "status": 203,
   "ok": true
  },
  "mendellGate": {
@@ -7210,6 +7198,36 @@
  "koch20": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/32346776/",
   "checked": "2026-12-26",
+  "ok": true
+ },
+ "tianRoc": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1356399/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "delboyRapa": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11973169/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "targHalo": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2719290/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "fregert79": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/455966/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "biscop00": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10858837/",
+  "checked": "2026-12-26",
+  "status": 203,
   "ok": true
  }
 }

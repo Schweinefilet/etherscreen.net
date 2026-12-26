@@ -1,0 +1,1427 @@
+{
+ "when": "2026-12-26T07:24:15.744Z",
+ "scope": "site",
+ "seed": 364514,
+ "rows": [
+  {
+   "ref": "culture-ether-daguerreotypes",
+   "part": "body",
+   "text": "It was taken in the operating room of Massachusetts General Hospital, now called the [[place-ether-dome|Ether Dome]].",
+   "sources": [
+    {
+     "key": "gac",
+     "address": "https://artsandculture.google.com/asset/early-operation-using-ether-for-anesthesia-southworth-hawes/5AGzvXMm37XXmA",
+     "quote": "The setting for this daguerreotype is the teaching amphitheater of Boston 's Massachusetts General Hospital."
+    },
+    {
+     "key": "linda",
+     "address": "https://www.lindahall.org/about/news/scientist-of-the-day/ether-dome",
+     "quote": "the operating theater at Massachusetts General"
+    },
+    {
+     "key": "linda",
+     "address": "https://www.lindahall.org/about/news/scientist-of-the-day/ether-dome",
+     "quote": "was nicknamed the “Ether Dome”"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "doc-sellick-cricoid",
+   "part": "body",
+   "text": "A trial of 3,472 patients, published in 2019, compared it with a pretended version.",
+   "sources": [
+    {
+     "key": "iris19",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30347104/",
+     "quote": "Of 3472 patients randomized"
+    },
+    {
+     "key": "iris19",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30347104/",
+     "quote": "Patients were assigned to a cricoid pressure (Sellick group) or a sham procedure group."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "job-at-the-head-of-the-table",
+   "part": "body",
+   "text": "Blood pressure and heart rate had to be measured at least every five minutes.",
+   "sources": [
+    {
+     "key": "apsfHarvard",
+     "address": "https://www.apsf.org/article/from-the-literature-standards-for-patient-monitoring-during-anesthesia-at-harvard-medical-school/",
+     "quote": "blood pressure and heart rate measurement at least every five minutes"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-oxygen",
+   "part": "body",
+   "text": "Reports in 1781 described the use of oxygen to revive newborns in Paris, where the obstetrician François Chaussier had built a machine to make the gas.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1781 First reports of oxygen being used for the resuscitation of newborn babies"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "French obstetrician François Chaussier in Paris after inventing his own machine to produce oxygen"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "job-addiction",
+   "part": "body",
+   "text": "Another study compared American anesthesiologists with internists from 1979 to 1995, and found that they had a higher risk of death from drugs and from suicide.",
+   "sources": [
+    {
+     "key": "alexander00",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11020740/",
+     "quote": "compared mortality risks of anesthesiologists to those of internal medicine physicians between 1979 and 1995"
+    },
+    {
+     "key": "alexander00",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11020740/",
+     "quote": "Anesthesiologists had an increased risk of death from suicide"
+    },
+    {
+     "key": "alexander00",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11020740/",
+     "quote": "drug-related death (RR = 2.79"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-climate",
+   "part": "body",
+   "text": "From 2014 to 2022 the warming from the gases fell by 83 percent for each patient, and the authors counted 124,428 patients.",
+   "sources": [
+    {
+     "key": "seibold25",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/40675839/",
+     "quote": "per patient decreased by 82.8%"
+    },
+    {
+     "key": "seibold25",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/40675839/",
+     "quote": "From 124 428 patients undergoing inhalational anaesthesia between 2014 and 2022"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-papua-new-guinea",
+   "part": "body",
+   "text": "Himson Mulas was the first specialist anesthetist from the country.",
+   "sources": [
+    {
+     "key": "wfsaPng",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Development-of-anaesthesia-in-Papua-New-Guinea.pdf",
+     "quote": "Dr Himson Mulas, went on to become the ﬁrst"
+    },
+    {
+     "key": "wfsaPng",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Development-of-anaesthesia-in-Papua-New-Guinea.pdf",
+     "quote": "specialist anaesthetist from Papua and New Guinea"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-bupivacaine",
+   "part": "spec.family",
+   "text": "Amide local anesthetic",
+   "sources": [
+    {
+     "key": "labBup",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4373",
+     "quote": "MARCAINE contains bupivacaine, an amide local anesthetic"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-mexico",
+   "part": "body",
+   "text": "They had no record of the exact day, so they chose November 20.",
+   "sources": [
+    {
+     "key": "mexCollege",
+     "address": "https://www.medigraphic.com/pdfs/rma/cma-2013/cma132k.pdf",
+     "quote": "faltos de datos para designar la fecha exacta de fundación de la organización, tomamos el 20 de noviembre de 1934"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "doc-harvard-monitoring",
+   "part": "body",
+   "text": "The national version of 1986 only encouraged the use of [[kit-oximeter|pulse oximeters]], and they became standard in 1989.",
+   "sources": [
+    {
+     "key": "apsfStd",
+     "address": "https://www.apsf.org/article/asa-1986-monitoring-standards-launched-new-era-of-care-improved-patient-safety/",
+     "quote": "pulse oximetry was only “encouraged” in the original 1986 version"
+    },
+    {
+     "key": "apsfStd",
+     "address": "https://www.apsf.org/article/asa-1986-monitoring-standards-launched-new-era-of-care-improved-patient-safety/",
+     "quote": "which came in 1989, when continuous pulse oximetry during anesthesia care became the official standard of care"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "culture-asa-seal",
+   "part": "body",
+   "text": "The moon stands for sleep.",
+   "sources": [
+    {
+     "key": "asa3",
+     "address": "https://ronlitman.substack.com/p/reader-response-1c4",
+     "quote": "knowledge of the art of sleep (moon)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-desflurane",
+   "part": "spec.who",
+   "text": "Not on the 2025 list",
+   "sources": [
+    {
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "Inhalational medicines"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Support is by absence. The 2025 list's inhalational section names three gases and nitrous oxide, and the full source never mentions the drug."
+  },
+  {
+   "ref": "case-bromiley",
+   "part": "why",
+   "text": "He could not say for certain that it would have saved her.",
+   "sources": [
+    {
+     "key": "harmerFull",
+     "address": "https://mobilesim.wordpress.com/wp-content/uploads/2011/03/bromiley-case-harmer-report-06.pdf",
+     "quote": "there is no way of knowing with certainty that the outcome would have been different"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-meperidine",
+   "part": "body",
+   "text": "Addiction was soon seen, and Congress brought it under the narcotic laws.",
+   "sources": [
+    {
+     "key": "mather",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736265",
+     "quote": "the morphine-like addicting properties of pethidine were quickly recognised"
+    },
+    {
+     "key": "mather",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736265",
+     "quote": "hurriedly amended the federal narcotic laws to include this new agent"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-morton",
+   "part": "body",
+   "text": "The surgeon John Collins Warren invited him to show his discovery at the hospital.",
+   "sources": [
+    {
+     "key": "siMorton",
+     "address": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0118.pdf",
+     "quote": "John Collins Warren, the surgical chief at Massachusetts General invited Morton to demonstrate his discovery there."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "myth-egg-allergy-propofol",
+   "part": "body",
+   "text": "Four other patients were allergic to propofol itself, and none of them had trouble with these foods.",
+   "sources": [
+    {
+     "key": "asserhoj16",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/26675952/",
+     "quote": "None of the four had allergic symptoms when eating egg, soy or peanut"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-norway",
+   "part": "body",
+   "text": "In a survey that year 39 percent said that an anesthesiologist was present when they gave an anesthetic, and in 2018 it was 90 percent.",
+   "sources": [
+    {
+     "key": "leonardsen23",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/37788178/",
+     "quote": "the presence of an anesthesiologist when performing anesthesia had significantly increased during that time (39% in 1979 vs 90% in 2018)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-methadone",
+   "part": "spec.made",
+   "text": "Hoechst, Germany, 1939",
+   "sources": [
+    {
+     "key": "indro",
+     "address": "https://indro-online.de/?p=2524",
+     "quote": "Methadone was first synthetized in 1939 at the pharmaceutical laboratories of the I.G. Farbenkonzern"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "The source says the compound was made at the parent company's laboratories, a subsidiary of the Hoechst works. The claim's short form is a fair summary."
+  },
+  {
+   "ref": "culture-ether-dome-play",
+   "part": "body",
+   "text": "It was first shown at the Alley Theatre in Houston in 2011.",
+   "sources": [
+    {
+     "key": "hswil",
+     "address": "https://hartfordstage.org/stagenotes/ether-dome/wilson",
+     "quote": "Ether Dome debuted at the Alley Theatre in Houston in 2011"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-gray",
+   "part": "body",
+   "text": "In 1947 he became head of the university’s new department of anesthetics.",
+   "sources": [
+    {
+     "key": "rcpGray",
+     "address": "https://history.rcplondon.ac.uk/inspiring-physicians/thomas-cecil-gray",
+     "quote": "In 1947 he was appointed reader and head of the newly established academic department of anaesthetics."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-apgar",
+   "part": "one",
+   "text": "Virginia Apgar was the anesthesiologist who devised the newborn score that carries her name.",
+   "sources": [
+    {
+     "key": "apc",
+     "address": "https://www.cuimc.columbia.edu/news/virginia-apgars-legacy-continues-50-years-after-her-death",
+     "quote": "She returned to Columbia in 1938 as director of the new division of anesthesia."
+    },
+    {
+     "key": "apg",
+     "address": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+     "quote": "The score was presented in 1952 at a scientific meeting, and first published in 1953."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1974-mahfouz-dies",
+   "part": "text",
+   "text": "[[person-mahfouz|Naguib Mahfouz]] dies at 92.",
+   "sources": [
+    {
+     "key": "rcpMahfouz",
+     "address": "https://history.rcplondon.ac.uk/inspiring-physicians/naguib-mahfouz",
+     "quote": "b.5 January 1882 d.25 July 1974"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-glycopyrrolate",
+   "part": "spec.approvals",
+   "text": "United States, tablets in 1961 and injection in 1975",
+   "sources": [
+    {
+     "key": "fdaRobinul",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=012827",
+     "quote": "08/11/1961 ORIG-1 Approval"
+    },
+    {
+     "key": "labGlyco",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
+     "quote": "Initial U.S. Approval: 1975"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-kuhn",
+   "part": "body",
+   "text": "The value of Kuhn’s work was not seen until forty years later.",
+   "sources": [
+    {
+     "key": "thierKuhn",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11278082/",
+     "quote": "the value of his work and his revolutionary ideas were not appreciated until 40 years later"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-vecuronium",
+   "part": "body",
+   "text": "Repeated doses did not build up.",
+   "sources": [
+    {
+     "key": "crul",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6107106/",
+     "quote": "No cumulative effects were noticed over several consecutive doses of Org NC 45"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1934-australian-society",
+   "part": "text",
+   "text": "The Australian Society of Anaesthetists is founded, in part through the lobbying of [[person-kaye|Geoffrey Kaye]].",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Australian Society of Anaesthetists (ASA) founded January 19 1934"
+    },
+    {
+     "key": "kayeFellow",
+     "address": "https://www.geoffreykayemuseum.org.au/fellows/home/geoffrey-kaye/",
+     "quote": "Due in part to his lobbying, the Australian Society of Anaesthetics was established in 1934"
+    },
+    {
+     "key": "kayeFellow",
+     "address": "https://www.geoffreykayemuseum.org.au/fellows/home/geoffrey-kaye/",
+     "quote": "Geoffrey Kaye was born in 1903"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "job-hours-and-handoffs",
+   "part": "body",
+   "text": "A German trial then let chance decide for 1,817 patients.",
+   "sources": [
+    {
+     "key": "handicap22",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/35665794/",
+     "quote": "randomized clinical trial conducted in 12 German centers"
+    },
+    {
+     "key": "handicap22",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/35665794/",
+     "quote": "A total of 1817 participants were randomized"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-suzetrigine",
+   "part": "works",
+   "text": "Suzetrigine blocks one sodium channel, NaV1.8, that nerves use to send pain signals.",
+   "sources": [
+    {
+     "key": "labSuz",
+     "address": "https://pi.vrtx.com/files/uspi_suzetrigine.pdf",
+     "quote": "Suzetrigine is a selective blocker of the NaV1.8 voltage-gated sodium channel"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-ephedrine",
+   "part": "body",
+   "text": "In 2016 the Food and Drug Administration approved it for low blood pressure during anesthesia, after decades of use without approval.",
+   "sources": [
+    {
+     "key": "fdaEphedSum",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208289Orig1s000SumR.pdf",
+     "quote": "Ephedrine has been used clinically as a vasopressor for decades; however, it is currently a marketed, unapproved product."
+    },
+    {
+     "key": "labEphed",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecd9746-25c7-4bd4-9503-eb97e7db5aa5",
+     "quote": "Initial U.S. Approval: 2016"
+    },
+    {
+     "key": "labEphed",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecd9746-25c7-4bd4-9503-eb97e7db5aa5",
+     "quote": "indicated for the treatment of clinically important hypotension occurring in the setting of anesthesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-herb",
+   "part": "body",
+   "text": "In 1917 she described a new design for the [[kit-screen|ether screen]].",
+   "sources": [
+    {
+     "key": "strickland",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Isabella-Coler-Herb-M.D._-An-Early-Leader-in-Anesthesiology.pdf",
+     "quote": "In 1917, she described a new type of ether or anesthetic screen"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1945-hodgins-dies",
+   "part": "text",
+   "text": "[[person-hodgins|Agatha Hodgins]], a nurse who pioneered anesthesia with [[drug-nitrous|nitrous oxide]], dies.",
+   "sources": [
+    {
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "HODGINS, AGATHA C. (1877-24 March 1945) was a nurse who pioneered nitrous oxide anesthesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-meperidine",
+   "part": "spec.aka",
+   "text": "Pethidine, Demerol, Dolantin",
+   "sources": [
+    {
+     "key": "mather",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736265",
+     "quote": "named Dolantin (now generically known as pethidine and meperidine)"
+    },
+    {
+     "key": "mather",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736265",
+     "quote": "followed by marketing with the brand name Demerol."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "myth-allergy-to-local-anesthetic",
+   "part": "body",
+   "text": "Most bad reactions have other causes.",
+   "sources": [
+    {
+     "key": "laAllergy",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7837570",
+     "quote": "the vast majority of the ADRs are nonimmunologic reactions"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-simpson",
+   "part": "body",
+   "text": "He was made a baronet in 1866.",
+   "sources": [
+    {
+     "key": "embSimpson",
+     "address": "https://embryo.asu.edu/pages/james-young-simpson-1811-1870",
+     "quote": "Simpson was made first baronet in 1866, which gave him the prefix sir."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-atracurium",
+   "part": "spec.form",
+   "text": "It is a mixture of ten isomers, so the drawing shows no wedges.",
+   "sources": [
+    {
+     "key": "labAtr",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4665",
+     "quote": "results in only ten, instead of sixteen, possible different isomers"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The source says only ten isomers are possible and are made in unequal amounts. It says nothing about how the structure drawing is shown, including wedges. It also doesn't say outright that the drug is a mixture of all ten."
+  },
+  {
+   "ref": "idea-apgar",
+   "part": "body",
+   "text": "Scores at one and five minutes became the standard.",
+   "sources": [
+    {
+     "key": "apg",
+     "address": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+     "quote": "Eventually, the one- and five-minute Apgar Score became standard."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-regional",
+   "part": "body",
+   "text": "Hildebrandt had a severe headache that night, and Bier lay in bed for nine days, because [[term-spinal-headache|the pressure in his head]] came back whenever he got up.",
+   "sources": [
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "Abend zu Bert legen und 9 Tage das Bett htiten~ well beim Aufstehen"
+    },
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "Um 12 Uhr traten heftige Kopfsehmerzen auf"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-chlorpromazine",
+   "part": "one",
+   "text": "Chlorpromazine was tested to strengthen anesthesia and became a psychiatric drug used around the world.",
+   "sources": [
+    {
+     "key": "banSer",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181823",
+     "quote": "released in May 1951 for clinical investigation as a, potentiator of general, anesthesia."
+    },
+    {
+     "key": "banFifty",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2655089",
+     "quote": "CPZ treatment in psychiatry spread around the world"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-naloxone",
+   "part": "spec.family",
+   "text": "Opioid antagonist",
+   "sources": [
+    {
+     "key": "labNal",
+     "address": "https://labeling.pfizer.com/showlabeling.aspx?id=4542",
+     "quote": "naloxone antagonizes opioid effects"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-pain",
+   "part": "body",
+   "text": "In 1804 [[person-serturner|Friedrich Sertürner]], just out of his apprenticeship as a pharmacist, separated [[drug-morphine|morphine]] from it in Paderborn.",
+   "sources": [
+    {
+     "key": "meyerMorphin",
+     "address": "https://www.pharmazeutische-zeitung.de/inhalt-16-2004/titel-16-2004/",
+     "quote": "eben erst seine Lehrzeit beendet hatte, analysierte 1804 in Paderborn das Opium und isolierte daraus das wirksame Prinzip"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-poor-world",
+   "part": "body",
+   "text": "In 2010 a study estimated that about one operating room in five in the world, some 77,700, had no [[kit-oximeter|pulse oximeter]].",
+   "sources": [
+    {
+     "key": "funk10",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/20598365/",
+     "quote": "around 77,700 (63,195-95,533) theatres worldwide (19·2% [15·2-23·9]) were not equipped with pulse oximeters"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-ether-monument",
+   "part": "body",
+   "text": "The surgeon [[doc-bigelow-insensibility|Henry J. Bigelow]] of Massachusetts General Hospital gave the address.",
+   "sources": [
+    {
+     "key": "nlmMon",
+     "address": "https://digirepo.nlm.nih.gov/pdf/nlm:nlmuid-101208021-bk",
+     "quote": "Dr. Henry J. Bigelow, surgeon at the Massachusetts General Hospital"
+    },
+    {
+     "key": "nlmMon",
+     "address": "https://digirepo.nlm.nih.gov/pdf/nlm:nlmuid-101208021-bk",
+     "quote": "was selected by the friends of Mr. Lee to deliver the address of dedication"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-ondansetron",
+   "part": "body",
+   "text": "The United States approved ondansetron in 1991.",
+   "sources": [
+    {
+     "key": "labOnd",
+     "address": "https://www.drugs.com/pro/ondansetron-injection.html",
+     "quote": "Initial U.S. Approval: 1991"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "hard-prisoners-and-patients",
+   "part": "body",
+   "text": "He had seen women speak freely under it in childbirth.",
+   "sources": [
+    {
+     "key": "ciaTruth",
+     "address": "https://cia.gov/resources/csi/static/Truth-Drugs-in-Interrogation.pdf",
+     "quote": "women in twilight sleep answered questions accurately and often volunteered exceedingly candid remarks"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The source says physicians in general noted that women under the drug answered questions candidly. It doesn't say the person in the claim saw this himself."
+  },
+  {
+   "ref": "kit-epidural-catheter",
+   "part": "body",
+   "text": "A trial of about 900 high-risk patients having major surgery, published in 2002, found less pain and less respiratory failure with an epidural, but no fewer deaths.",
+   "sources": [
+    {
+     "key": "masterTrial",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11965272/",
+     "quote": "adverse outcomes in high-risk patients managed for major surgery"
+    },
+    {
+     "key": "masterTrial",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11965272/",
+     "quote": "Postoperative epidural analgesia was associated with lower pain scores during the first 3 postoperative days."
+    },
+    {
+     "key": "masterTrial",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11965272/",
+     "quote": "447 patients assigned epidural and 441 control"
+    },
+    {
+     "key": "masterTrial",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11965272/",
+     "quote": "(respiratory failure) occurred less frequently in patients managed with epidural techniques"
+    },
+    {
+     "key": "masterTrial",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11965272/",
+     "quote": "Mortality at 30 days was low in both groups (epidural 23 [5.1%], control 19 [4.3%], p=0.67)."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-thiopental",
+   "part": "dose",
+   "text": "To start anesthesia in an adult, 4 to 6 mg/kg by vein.",
+   "sources": [
+    {
+     "key": "labThi",
+     "address": "https://www.medicines.org.uk/emc/product/665/smpc",
+     "quote": "A normal adult dose for induction of anaesthesia is 4-6 mg/kg body weight"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-ephedrine",
+   "part": "works",
+   "text": "Repeated doses can lose their effect, which is called tachyphylaxis.",
+   "sources": [
+    {
+     "key": "labEphed",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecd9746-25c7-4bd4-9503-eb97e7db5aa5",
+     "quote": "Data indicate that repeated administration of ephedrine can result in tachyphylaxis."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-explosion",
+   "part": "one",
+   "text": "Anesthetic gases caused fatal explosions in 1931 and 1938.",
+   "sources": [
+    {
+     "key": "timeBranton",
+     "address": "https://content.time.com/time/subscriber/article/0,33009,740940,00.html",
+     "quote": "Mrs. Maude Branton, 43, clergyman's wife"
+    },
+    {
+     "key": "woodbridge",
+     "address": "https://anecdotesanaesthesia.wordpress.com/2022/05/31/18-philip-dudley-woodbridge/",
+     "quote": "a fatal Cyclopropane-Oxygen explosion at the Lahey Clinic in 1938"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-animals",
+   "part": "body",
+   "text": "They had in fact run short of oxygen.",
+   "sources": [
+    {
+     "key": "aaHickman",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Henry-Hill-Hickman-1800-1830",
+     "quote": "This insensibility was caused by asphyxia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "term-diffusion-hypoxia",
+   "part": "text",
+   "text": "A short dip in [[drug-oxygen|oxygen]] when [[drug-nitrous|nitrous oxide]] is switched off, because the gas pours out of the blood into the lungs and thins what is there.",
+   "sources": [
+    {
+     "key": "tVlasica26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761820",
+     "quote": "prevents postdiffusion hypoxia"
+    },
+    {
+     "key": "tVlasica26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761820",
+     "quote": "the absorbed nitrous oxide from the circulation is eliminated into the alveoli, potentially causing transient dilution of alveolar oxygen."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-ether",
+   "part": "spec.made",
+   "text": "Valerius Cordus recorded a synthesis in 1540",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1540 Diethyl ether synthesis"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "recorded & called oleum dulce vitrioli Valerius Cordus"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-ewing",
+   "part": "happened",
+   "text": "Oxygen was then sent through it at a high flow, and the gas went into his tissues.",
+   "sources": [
+    {
+     "key": "ewingFai",
+     "address": "https://www.scotcourts.gov.uk/media/4cjcwbip/fai-gordon-ewing.pdf",
+     "quote": "The subsequent introduction of oxygen through the catheter at high volume allowed air to flow directly into the tissues"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "kit-nerve-stimulator",
+   "part": "body",
+   "text": "T. H. Christie and Harry Churchill-Davidson built one at St. Thomas’s Hospital in 1958.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "T H Christie and Harry Cunningham Churchill-Davidson"
+    },
+    {
+     "key": "stim58",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13526270/",
+     "quote": "The St. Thomas's Hospital nerve stimulator in the diagnosis of prolonged apnoea."
+    },
+    {
+     "key": "stimRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10771978",
+     "quote": "In 1958, Christie and Churchill-Davidson constructed the first tool to monitor intraoperative neuromuscular transmission"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-ibsen",
+   "part": "body",
+   "text": "About 1,500 students then squeezed bags for the other patients.",
+   "sources": [
+    {
+     "key": "ibsen24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411485",
+     "quote": "approximately 1,500 students had provided manual ventilation for a total of 165,000 hours"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-heart",
+   "part": "body",
+   "text": "On May 6, 1953, in Philadelphia, John Gibbon closed such a hole in Cecelia Bavolek, who was 18, with a machine doing the work of her heart and lungs.",
+   "sources": [
+    {
+     "key": "jeffGibbon",
+     "address": "https://library.jefferson.edu/archives/collections/highlights/Gibbon",
+     "quote": "closed a very serious septal defect between the upper chambers of the heart of eighteen-year-old Cecelia Bavolek"
+    },
+    {
+     "key": "jeffGibbon",
+     "address": "https://library.jefferson.edu/archives/collections/highlights/Gibbon",
+     "quote": "On May 6, 1953 at Jefferson Medical College Hospital, Dr. John Heysham Gibbon, Jr. and his staff"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-wells-hartford",
+   "part": "body",
+   "text": "His grave is in [[place-cedar-hill|Cedar Hill Cemetery]].",
+   "sources": [
+    {
+     "key": "ced2",
+     "address": "https://cedarhillfoundation.org/?p=1090",
+     "quote": "Charles T. Wells arranged to have a monument erected at Cedar Hill Cemetery in honor of his father"
+    },
+    {
+     "key": "ced2",
+     "address": "https://cedarhillfoundation.org/?p=1090",
+     "quote": "were originally buried in Hartford’s Old North Cemetery and were moved here in 1908"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-brompton-hospital",
+   "part": "body",
+   "text": "In 1928 he gave the anesthetic when the surgeon Tudor Edwards removed a lobe of a lung.",
+   "sources": [
+    {
+     "key": "bro2",
+     "address": "https://www.rbht.nhs.uk/sites/default/files/Misc/Panel%20displays%20-%20merged-compressed.pdf",
+     "quote": "Tudor Edwards was the first to remove a lobe of the lung in 1928, helped by anaesthetist Ivan Magill"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-smith",
+   "part": "body",
+   "text": "They recorded his brain waves to confirm that he was awake.",
+   "sources": [
+    {
+     "key": "cur",
+     "address": "https://curiousclinicians.com/2022/03/30/episode-46-the-man-who-purposefully-paralyzed-himself/",
+     "quote": "They even had him connected to an EEG to confirm wakefulness"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "job-addiction",
+   "part": "body",
+   "text": "An American study followed 44,612 doctors who began training in anesthesiology from 1975 to 2009.",
+   "sources": [
+    {
+     "key": "warner13",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/24302092/",
+     "quote": "July 1, 1975, to July 1, 2009, including 44,612 residents"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-sugammadex",
+   "part": "spec.made",
+   "text": "March 1999, first batch",
+   "sources": [
+    {
+     "key": "apsfSug",
+     "address": "https://www.apsf.org/article/the-development-and-regulatory-history-of-sugammadex-in-the-united-states/",
+     "quote": "In March of 1999, the first batch of Org 25969 (now known as sugammadex) was produced."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-kiel",
+   "part": "body",
+   "text": "Bier’s injection failed because the syringe did not fit the needle.",
+   "sources": [
+    {
+     "key": "oehmeBier",
+     "address": "https://www.aerzteblatt.de/archiv/13611",
+     "quote": "Dieses Experiment mißlang, da die benutzte Pravazsche Spritze nicht zur Kanüle paßte."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-2010-long-museum",
+   "part": "text",
+   "text": "The [[place-crawford-long-museum|Crawford Long Museum]] in Jefferson, Georgia, reopens after eighteen months of renovations.",
+   "sources": [
+    {
+     "key": "long2",
+     "address": "https://crawfordlong.org/?p=9",
+     "quote": "Jefferson’s Crawford Long Museum, just off Jefferson City Square, reopened on January 9, 2010 after eighteen months of renovations"
+    },
+    {
+     "key": "long2",
+     "address": "https://crawfordlong.org/?p=9",
+     "quote": "City of Jefferson"
+    },
+    {
+     "key": "siLong",
+     "address": "https://www.smithsonianmag.com/science-nature/ether-went-from-recreational-frolic-drug-first-surgery-anesthetic-180971820/",
+     "quote": "In the small town of Jefferson, Georgia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1934-thiopental",
+   "part": "text",
+   "text": "[[person-waters|Ralph Waters]] uses [[drug-thiopental|thiopental]] to start a general anesthetic.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1934 Thiopentone"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "first used for induction of general anaesthesia on March 8 Professor Ralph Milton Waters at the University of Wisconsin"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "job-nurse-anesthetists",
+   "part": "body",
+   "text": "In California two doctors asked the courts to stop a nurse, Dagmar Nelson, from giving anesthetics.",
+   "sources": [
+    {
+     "key": "chalmers36",
+     "address": "https://scocal.stanford.edu/opinion/chalmers-francis-v-nelson-24857",
+     "quote": "brought this injunction proceeding to restrain the defendant Nelson, a licensed and registered nurse"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-hanaoka",
+   "part": "body",
+   "text": "There he worked on an anesthetic that patients could drink.",
+   "sources": [
+    {
+     "key": "rscWilkinson",
+     "address": "https://rschg.qmul.ac.uk/Newsletter/NL2018winter.pdf",
+     "quote": "Mafutsusan was an effective orally administered general anaesthetic"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-poor-world",
+   "part": "body",
+   "text": "In Sierra Leone 198 people held full-time posts in 2022 and 2023, and only 40 in 100 were trained to work on their own.",
+   "sources": [
+    {
+     "key": "sierra26",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/41708170/",
+     "quote": "the anaesthesia workforce comprised 198 full-time positions, predominantly non-physician providers"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-woolley-roe",
+   "part": "changed",
+   "text": "The ruling set out that doctors are judged by what was known at the time.",
+   "sources": [
+    {
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "by the standard of knowledge to be imputed to competent anaesthetists in 1947, Dr Graham was not negligent"
+    },
+    {
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "In 1947 the general run of competent anaesthetists would not appreciate this risk."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-sux",
+   "part": "spec.family",
+   "text": "Depolarizing muscle relaxant",
+   "sources": [
+    {
+     "key": "labSux",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4621",
+     "quote": "it combines with the cholinergic receptors of the motor end plate to produce depolarization."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "myth-pearl-harbor",
+   "part": "body",
+   "text": "The story goes back to a paper of 1943 by a surgeon in Hawaii, F. J. Halford, who warned against anesthesia by vein for patients in shock.",
+   "sources": [
+    {
+     "key": "bennetts",
+     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
+     "quote": "published in Anesthesiology in January 1943 by Dr F. J. Halford"
+    },
+    {
+     "key": "bennetts",
+     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
+     "quote": "I.v. agents were dangerous for shocked patients suffering from heavy blood loss."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "culture-ether-monument-words",
+   "part": "body",
+   "text": "One side says that it is there “to commemorate the discovery that the inhalation of ether causes insensibility to pain”.",
+   "sources": [
+    {
+     "key": "nlmMon",
+     "address": "https://digirepo.nlm.nih.gov/pdf/nlm:nlmuid-101208021-bk",
+     "quote": "To commemorate the discovery that the inhalation of ether causes insensibility to pain."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "myth-epidural-back-pain",
+   "part": "body",
+   "text": "The authors thought that the epidural was probably the cause.",
+   "sources": [
+    {
+     "key": "macarthur90",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/2143425/",
+     "quote": "The relation between backache and epidural anaesthesia is probably causal"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-kaye",
+   "part": "body",
+   "text": "The faculty made him an honorary fellow twenty years later.",
+   "sources": [
+    {
+     "key": "kayeFellow",
+     "address": "https://www.geoffreykayemuseum.org.au/fellows/home/geoffrey-kaye/",
+     "quote": "Honorary Fellowship of the Faculty in 1977"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-bupivacaine",
+   "part": "spec.who",
+   "text": "Listed in 2025",
+   "sources": [
+    {
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "Local anaesthetics"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1965-prilocaine",
+   "part": "text",
+   "text": "The FDA approves [[drug-prilocaine|prilocaine]], sold as Citanest.",
+   "sources": [
+    {
+     "key": "priloFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=014763",
+     "quote": "11/18/1965 ORIG-1 Approval"
+    },
+    {
+     "key": "priloFda",
+     "address": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=014763",
+     "quote": "CITANEST PRILOCAINE HYDROCHLORIDE"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-neostigmine",
+   "part": "spec.approvals",
+   "text": "United States, 1939",
+   "sources": [
+    {
+     "key": "labNeo",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/204078Orig1s014lbl.pdf",
+     "quote": "Initial U.S. Approval: 1939"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1992-propofol-children",
+   "part": "text",
+   "text": "The British Medical Journal reports the deaths of five children after infusions of [[drug-propofol|propofol]], a danger later named [[case-propofol-infusion|propofol infusion syndrome]].",
+   "sources": [
+    {
+     "key": "parke92",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1393073/",
+     "quote": "BMJ. 1992 Sep 12"
+    },
+    {
+     "key": "parke92",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1393073/",
+     "quote": "Metabolic acidosis and fatal myocardial failure after propofol infusion in children: five case reports."
+    },
+    {
+     "key": "bray98",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9836214/",
+     "quote": "Propofol infusion syndrome in children."
+    },
+    {
+     "key": "bray98",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9836214/",
+     "quote": "Paediatr Anaesth. 1998"
+    },
+    {
+     "key": "parke92",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1393073/",
+     "quote": "in the deaths of children who were intubated and required intensive care"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-martinez-curbelo",
+   "part": "body",
+   "text": "The tube for his continuous [[tech-epidural|epidural]] was a catheter made for the ureter, the duct between kidney and bladder.",
+   "sources": [
+    {
+     "key": "curbelo49",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/18105827/",
+     "quote": "by means of a ureteral catheter"
+    },
+    {
+     "key": "chinnPages",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840793",
+     "quote": "pioneered the use of ureteral catheters for continuous lumbar epidural anesthesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-ondansetron",
+   "part": "dose",
+   "text": "An adult who had nothing to prevent it and is sick within two hours of surgery can have that dose then.",
+   "sources": [
+    {
+     "key": "labOnd",
+     "address": "https://www.drugs.com/pro/ondansetron-injection.html",
+     "quote": "postoperatively if the patient did not receive prophylactic antiemetics and experiences nausea and/or vomiting occurring within 2 hours after surgery"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "myth-chewing-gum",
+   "part": "body",
+   "text": "They found no difference between those who chewed and those who did not.",
+   "sources": [
+    {
+     "key": "dubin94",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8087909/",
+     "quote": "There was no difference between groups in terms of gastric volume or pH"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-suzetrigine",
+   "part": "spec.who",
+   "text": "Not on the 2025 list",
+   "sources": [
+    {
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "Opioid analgesics"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Support is by absence. The drug is not named anywhere in the 2025 list text."
+  }
+ ]
+}

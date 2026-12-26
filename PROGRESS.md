@@ -4,7 +4,11 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Current handoff, December 26, 2026
 
-Ten pictures in cfb6b4f. Source excerpts are in evidence/_pictures.json. The Ether Dome photograph was resized. Left out the Morton replica because the museum credit and the federal rights statement do not clearly agree. Site sample 78652 had seven misses. Corrected unsupported details in three fields, a job, a drug and a biography. Split 144 abbreviated quotations into verified passages and kept the original OCR in the screen quote. The reviewer used saved copies of the pages. Next comes the second sample. The untracked tools/make-waves.mjs predates this work.
+Stopped at the two-sample limit. Site seed 364514 had two wrong in 80. In reviews/review-2026-12-26-site-1798269855744.json, fixed command index 34 concerns the atracurium structure. The source gives possible isomers but does not establish all ten in the mixture or explain the drawing. Index 43 in Prisoners and patients attributes an observation by physicians to one man. Both remain open. No third draw.
+
+The full board passed 13 of 16. Gate 5 passed. Gate 11 needs a smaller Davy portrait (page 185 KB, limit 150). Gate 15 needs at most one miss and all misses fixed. Gate 16 reports missing README references to pictures.js and the pre-existing untracked make-waves.mjs. Links checked, 1,427 answered and one archived.
+
+Ten pictures in cfb6b4f. Source excerpts are in evidence/_pictures.json. The Ether Dome photograph was resized. Left out the Morton replica because the museum credit and the federal rights statement do not clearly agree. Site sample 78652 had seven misses. Corrected unsupported details in three fields, a job, a drug and a biography. Split 144 abbreviated quotations into verified passages and kept the original OCR in the screen quote. The reviewer used saved copies of the pages. The second sample is complete. The untracked tools/make-waves.mjs predates this work.
 
 
 M1, sample seven drawn with seed 667808. Read the latest log below before using older counts. The sixth review fixes are in 51580f9. Checked the ASA timeline around 223 claims. Where the source gives only initials, a workplace, an animal study or the year of a report, the revised entries keep those limits. Added the missing years to quotes. On mobile the document links now wrap beside their section labels. The 26 documents are already in data/documents.js. Do not add docs.txt again.
