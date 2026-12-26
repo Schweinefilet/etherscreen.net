@@ -2,7 +2,7 @@
 // numbers, organs, history, related, sources.
 import { KINDS, bare, cites } from '../lib.mjs';
 import { citations, missing } from '../numbers.mjs';
-import { box, page, html, when, esc } from './html.mjs';
+import { box, html, when, esc } from './html.mjs';
 import { label, inLine, tidy, routeOf, DIRECTIONS, figureRows } from './figures.mjs';
 
 // The year and the people often stand in another fact as well, such as "First made". Then they are not said twice.
@@ -102,8 +102,8 @@ export function setup(c) {
       )
     );
     const lead = html(
-      `<div class="lead"><div>${page(x.name, `<div class="body">${one}</div>`)}</div>`,
-      `<div>${syringe(x.cls, x.name, d.CLASSES[x.cls][0], x.year)}${factsBox}</div></div>`
+      `<div class="lead"><section class="box">${syringe(x, true)}<div class="in"><div class="body">${one}</div></div></section>`,
+      `${factsBox}</div>`
     );
 
     /* Summary. The dose stands only here. The rest repeats what the numbers say, word for word. */

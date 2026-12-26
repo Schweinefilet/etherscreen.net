@@ -4,7 +4,10 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
   gap: 12px;
 }
-.lead .syr b {
+.lead .syr {
+  margin: 0;
+}
+.lead .syr h1 {
   font-size: 20px;
   padding: 5px 10px;
 }

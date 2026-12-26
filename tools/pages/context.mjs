@@ -88,8 +88,14 @@ export function context(d, { links, ledger, SITE }) {
   const classTag = cls =>
     `<span class="lab${striped(cls)}" style="background:${d.CLASSES[cls][1]}">${d.CLASSES[cls][0]}</span>`;
   const label = (cls, name, under) =>
-    `<div class="syr${striped(cls)}" style="background:${d.CLASSES[cls][1]}"><b>${name}</b>${under}</div>`;
-  const syringe = (cls, name, left, right) => label(cls, name, `<span><i>${left}</i><i>${right}</i></span>`);
+    `<div class="syr${striped(cls)}" style="background:${d.CLASSES[cls][1]}">${name}${under}</div>`;
+  // The syringe label of a drug. On the drug's own page the name on it is the title of the page.
+  const syringe = (x, title = false) =>
+    label(
+      x.cls,
+      title ? `<h1 tabindex="-1">${x.name}</h1>` : `<b>${x.name}</b>`,
+      `<span><i>${d.CLASSES[x.cls][0]}</i><i>${x.year}</i></span>`
+    );
 
   // The Creative Commons licenses ask for a link to their text and a word on what was changed
   const resized = ({ license, cropped }) => {

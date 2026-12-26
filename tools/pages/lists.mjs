@@ -149,7 +149,7 @@ export function setup(c) {
       drugs = cls => d.DRUGS.filter(x => x.cls === cls).map(x => a('drug-' + x.id)),
       colors = Object.keys(d.CLASSES)
         .filter(cls => !noLabel.includes(cls))
-        .map(cls => label(cls, d.CLASSES[cls][0], `<span class="list">${drugs(cls).join(', ')}</span>`));
+        .map(cls => label(cls, `<b>${d.CLASSES[cls][0]}</b>`, `<span class="list">${drugs(cls).join(', ')}</span>`));
     return {
       path: 'labels',
       title,

@@ -1,4 +1,4 @@
-// The timeline. "on" is a year, a year and month, or a full date. Full dates feed the "Today in anesthesia history" box.
+// The timeline. "on" is a year, a year and month, or a full date. Full dates feed the "This week in anesthesia history" box.
 // "kind" is one of: Birth, Case, Culture, Death, Drug, First, Idea, Kit, Profession, Safety, Withdrawn.
 const EVENTS = [
 {

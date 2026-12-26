@@ -2809,7 +2809,7 @@ const NUMBERS = {
     {
       "id": "dantrolene",
       "name": "Dantrolene",
-      "class": "Something else",
+      "class": "Other",
       "route": "Intravenous (Ryanodex)",
       "plain": "Dantrolene is the antidote for malignant hyperthermia, a rare reaction to anaesthesia in which the muscles stiffen and overheat. It quiets the muscle from the inside.",
       "fields": {
@@ -4034,7 +4034,7 @@ const NUMBERS = {
     {
       "id": "dexmedetomidine",
       "name": "Dexmedetomidine",
-      "class": "Something else",
+      "class": "Other",
       "route": "Intravenous",
       "plain": "Dexmedetomidine calms and settles patients without taking away their breathing. People sedated with it can usually still be woken and will answer when spoken to.",
       "fields": {
@@ -4442,7 +4442,7 @@ const NUMBERS = {
     {
       "id": "suzetrigine",
       "name": "Suzetrigine",
-      "class": "Something else",
+      "class": "Other",
       "route": "By mouth",
       "plain": "Suzetrigine is a painkiller taken by mouth that is not an opioid. It switches off a signal in the pain nerves outside the brain and spinal cord, so it does not cause the high or the dependence that opioids do.",
       "fields": {
@@ -5887,7 +5887,7 @@ const NUMBERS = {
     {
       "id": "chlorpromazine",
       "name": "Chlorpromazine",
-      "class": "Something else",
+      "class": "Other",
       "route": "Intramuscular or intravenous in surgery",
       "plain": "Chlorpromazine was the first antipsychotic drug. In the operating room it has been used to calm patients, stop sickness and open up the circulation.",
       "fields": {
@@ -6244,7 +6244,7 @@ const NUMBERS = {
     {
       "id": "lipid-emulsion",
       "name": "Lipid emulsion",
-      "class": "Something else",
+      "class": "Other",
       "route": "Intravenous",
       "plain": "Intralipid is a white fat emulsion made to feed people through a drip. Anesthetists also give it quickly to rescue someone poisoned by a local anesthetic.",
       "fields": {
@@ -8853,7 +8853,7 @@ const NUMBERS = {
     {
       "id": "oxygen",
       "name": "Oxygen",
-      "class": "Something else",
+      "class": "Other",
       "route": "Inhaled",
       "plain": "Oxygen is the gas the body must have to stay alive. In hospital it is given through a mask or a breathing tube when someone cannot take in enough of it from the air.",
       "fields": {

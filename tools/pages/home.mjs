@@ -14,7 +14,7 @@ export function setup(c, { news, countries }) {
   const CARDS = {
     drug: x =>
       html(
-        syringe(x.cls, x.name, d.CLASSES[x.cls][0], x.year),
+        syringe(x),
         `<p><b>${link(x.one)}</b></p>`,
         `<p>${first(x.body)}</p>`,
         more(`/drugs/${x.id}/`, 'Open the entry')
@@ -40,20 +40,21 @@ export function setup(c, { news, countries }) {
     term: x => `<p><b>${x.name}</b></p><p>${link(x.text)}</p>`
   };
 
-  // Events of this day in any year. On a day with none, the last two before it.
+  // Dates of the last seven days in any year, the latest first: two of them, or all of today's if there are more.
+  // In a week with none, the next one to come. js/home.js does the same for the reader's own date.
   const dated = d.EVENTS.filter(e => e.on.length === 10);
-  const today = now => {
-    const two = n => String(n).padStart(2, '0'),
-      hits = dated.filter(e => e.on.slice(5) === `${two(now.getMonth() + 1)}-${two(now.getDate())}`);
-    if (hits.length) return html(hits.map(e => `<p><b>${e.on.slice(0, 4)}</b> ${link(e.text)}</p>`));
+  const week = now => {
+    const year = now.getFullYear(),
+      today = Date.UTC(year, now.getMonth(), now.getDate());
     const ago = e => {
-      const [, m, day] = e.on.split('-').map(Number);
-      let t = Date.UTC(now.getFullYear(), m - 1, day);
-      if (t > now) t = Date.UTC(now.getFullYear() - 1, m - 1, day);
-      return now - t;
+      const [, m, day] = e.on.split('-').map(Number),
+        t = Date.UTC(year, m - 1, day);
+      return (today - (t > today ? Date.UTC(year - 1, m - 1, day) : t)) / 864e5;
     };
-    const last = [...dated].sort((x, y) => ago(x) - ago(y)).slice(0, 2);
-    return html(last.map(e => `<p><b>${when(e.on)}</b><br>${link(e.text)}</p>`));
+    const near = [...dated].sort((x, y) => ago(x) - ago(y)),
+      last = near.filter(e => ago(e) < 7),
+      show = last.length ? last.slice(0, Math.max(2, last.filter(e => !ago(e)).length)) : near.slice(-1);
+    return html(show.map(e => `<p><b>${when(e.on)}</b><br>${link(e.text)}</p>`));
   };
 
   // One bar for each status, in its own color. A full bar would be every drug.
@@ -88,7 +89,7 @@ export function setup(c, { news, countries }) {
     // A box that a phone moves by its id, and a card that js/home.js replaces
     const dayBox = (kind, title, list, rest) =>
       box(title, `<div id="d-${kind}">${CARDS[kind](daily(list))}</div>${rest}`, '', 'h-' + kind);
-    const history = `<div id="today">${today(new Date())}</div>${more('/timeline/', `All ${d.EVENTS.length} dates`)}`;
+    const history = `<div id="today">${week(new Date())}</div>${more('/timeline/', `All ${d.EVENTS.length} dates`)}`;
     const left = html(
       box('Anesthesia news', news.list(news.fresh.slice(0, 6), false) + more('/news/', 'All news'), 'news'),
       '\n',
@@ -96,7 +97,7 @@ export function setup(c, { news, countries }) {
       '\n<div class="two">',
       box('Formulary status', status()),
       '\n',
-      box('Today in anesthesia history', history, '', 'h-today'),
+      box('This week in anesthesia history', history, '', 'h-today'),
       '</div>\n',
       dayBox('case', 'From the case files', d.CASES, more('/cases/', `All ${d.CASES.length} cases`))
     );

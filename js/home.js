@@ -42,21 +42,18 @@ fetch('/js/home.json')
         const [y, m, d] = on.split('-').map(Number);
         return `${MONTHS[m - 1]} ${d}, ${y}`;
       };
-    const md = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`,
-      hits = h.today.filter(e => e[0].slice(5) === md);
+    // Dates of the last seven days, as in tools/pages/home.mjs
+    const year = now.getFullYear(),
+      today = Date.UTC(year, now.getMonth(), now.getDate());
     const ago = ([on]) => {
       const [, m, d] = on.split('-').map(Number),
-        t = new Date(now.getFullYear(), m - 1, d);
-      if (t > now) t.setFullYear(t.getFullYear() - 1);
-      return now - t;
+        t = Date.UTC(year, m - 1, d);
+      return (today - (t > today ? Date.UTC(year - 1, m - 1, d) : t)) / 864e5;
     };
-    $('today').innerHTML = hits.length
-      ? hits.map(e => `<p><b>${e[0].slice(0, 4)}</b> ${e[1]}</p>`).join('')
-      : [...h.today]
-          .sort((a, b) => ago(a) - ago(b))
-          .slice(0, 2)
-          .map(e => `<p><b>${full(e[0])}</b><br>${e[1]}</p>`)
-          .join('');
+    const near = [...h.today].sort((a, b) => ago(a) - ago(b)),
+      last = near.filter(e => ago(e) < 7),
+      show = last.length ? last.slice(0, Math.max(2, last.filter(e => !ago(e)).length)) : near.slice(-1);
+    $('today').innerHTML = show.map(e => `<p><b>${full(e[0])}</b><br>${e[1]}</p>`).join('');
     for (const k of ['drug', 'person', 'case', 'term', 'kit']) $('d-' + k).innerHTML = h[k][day % h[k].length];
     $('random').onclick = e => {
       e.preventDefault();

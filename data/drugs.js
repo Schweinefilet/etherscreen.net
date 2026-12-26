@@ -23,7 +23,7 @@ const CLASSES = {
   ach: ['Anticholinergic', '#a4d65e'],
   eme: ['Antiemetic', '#f6b49a'],
   loc: ['Local anesthetic', '#c3c7c9'],
-  oth: ['Something else', '#f4f4ef'],
+  oth: ['Other', '#f4f4ef'],
   old: ['Before the labels', '#e4d3b2']
 };
 const STATUS = {

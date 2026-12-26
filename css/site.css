@@ -525,8 +525,10 @@ tbody tr:hover {
     sans-serif;
   margin: 0 0 10px;
 }
-.syr b {
+.syr b,
+.syr h1 {
   display: block;
+  margin: 0;
   font:
     800 23px/1.1 Archivo,
     Arial Black,
