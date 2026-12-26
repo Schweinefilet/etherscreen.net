@@ -6,12 +6,25 @@ import { cites } from './lib.mjs';
 const LABEL = { mac: 'MAC', blood_gas: 'Blood gas partition', pka: 'pKa', ...columns };
 export const label = k => LABEL[k] ?? (k[0].toUpperCase() + k.slice(1)).replaceAll('_', ' ');
 const inLine = k => ['pka', 'mac'].includes(k) ? label(k) : label(k).toLowerCase();
+// The page prints the import in the site's own style: American spelling, % and one form for each unit. The import keeps the words of its sources, and so do the downloads.
+const AMERICAN = [[/haem(?=o|a|at)/g, 'hem'], [/Haem(?=o|a|at)/g, 'Hem'], [/aemi(?=a|c)/g, 'emi'], [/naesth/g, 'nesth'], [/oesoph/g, 'esoph'], [/\bpaed/g, 'ped'], [/\bPaed/g, 'Ped'], [/oedema/g, 'edema'], [/dyspnoea/g, 'dyspnea'], [/apnoea/g, 'apnea'], [/rrhoea/g, 'rrhea'], [/faec(?=es|al)/g, 'fec'], [/foet/g, 'fet'], [/caesar/g, 'cesar'], [/\blitre/g, 'liter'], [/centre/g, 'center'], [/labour/g, 'labor'], [/tumour/g, 'tumor'], [/colour/g, 'color'], [/sulph/g, 'sulf'], [/labelled/g, 'labeled'], [/(metabol|hydrol|recogn|random|antagon|ventil|hospital|stabil|normal|character|anesthet|util|organ|neutral|ion|minim|maxim|summar|standard|general|optim)i?s(e[ds]?|ing|ation)\b/g, (w, a, b) => /^(?:hydrol)$/.test(a) ? w.replace('lys', 'lyz') : /is(?:e[ds]?|ing|ation)$/.test(w) ? w.replace(/is(e[ds]?|ing|ation)$/, 'iz$1') : w]];
+export const plain = t => AMERICAN.reduce((s, [a, b]) => s.replace(a, b), String(t)).replace(/(\w)'(?=\w|\s)/g, '$1’').replace(/"([^"]*)"/g, '“$1”')
+  .replace(/(\d) percent\b/g, '$1%').replace(/ ?\+\/- ?/g, ' ± ').replace(/ degrees C\b/g, ' °C').replace(/(\d) C\b/g, '$1 °C').replace(/2 1\/2 hours/g, '2.5 hours')
+  .replace(/\/hr\b/g, '/h').replace(/\.ml-1\b/g, '/mL').replace(/\bm[lL]\/min\/kg\b/g, 'mL/kg/min').replace(/;”/g, '”').replace(/\/minute\b/g, '/min').replace(/\/mL\/(?=min)/g, '/mL/').replace(/(\d) liters?\b/g, '$1 L').replace(/(\d) ml\b/g, '$1 mL').replace(/\b([a-z]+) \1\b/g, '$1');
+export const tidy = t => { const s = plain(t).replace(/; ([a-z])/g, (_, c) => '. ' + c.toUpperCase()).replace(/; /g, ', '); return /^[a-z](?![A-Z]|H\b)/.test(s) ? s[0].toUpperCase() + s.slice(1) : s; };
+// What the row is called does not need saying again after the figure.
+const SAID = /^(?:half-life|pKa|percent|hours|minutes|days|blood\/gas partition coefficient)$/, AGAIN = /,? ?(?:\([^)]*\) ?)?(?:(?:apparent|total|mean|average|systemic|plasma|body|serum|metabolic|estimated|steady-state|oral) )*(?:volume of distribution|space of distribution|clearance rate|clearance)\b/;
 export const figure = v => {
-  const value = String(v.value), unit = v.unit;
-  if (!unit || unit === '-' || unitDose(unit) || (value.includes(unit) && !/\d$/.test(value))) return value;
-  if (/^(?:half-life|pKa)$/.test(unit) || /^(?:terminal |elimination )?half-life |^blood\/gas|^blood-brain/.test(unit) || value.includes(unit.split(',')[0])) return value + ' (' + unit + ')';
-  return value + ' ' + unit;
+  const value = String(v.value); let unit = v.unit;
+  if (!unit || unit === '-' || SAID.test(unit) && (/pKa|half|blood/.test(unit) || value.includes(unit)) || unitDose(unit) || (value.includes(unit) && !/\d$/.test(value))) return value;
+  if (/^percent/.test(unit)) return /percent$/.test(value) ? value + unit.slice(7) : /percent/.test(value) || !/\d$/.test(value) ? value : value + ' ' + unit;
+  unit = unit.replace(AGAIN, '').replace(/^blood\/gas partition coefficient ?/, '').trim();
+  const [name, ...rest] = unit.split(', '), more = rest.join(', ');
+  if (name && value.includes(name) && !/\d$/.test(value)) return value + (more && !value.includes(more) ? ', ' + more : '');
+  return !unit ? value : value + (/half-life/.test(unit) && !/\d$/.test(value) ? ', ' : ' ') + unit;
 };
+// A figure as it stands on a page. data/number-text.js has the ones that no rule puts right.
+export const said = (T, key, v) => T.values?.[key] ?? tidy(figure(v));
 // The route a figure's own text names. Onset and duration fall back on the routes of the drug.
 const ROUTES = [['Intravenous', /intravenous|by vein|\bIV\b/i], ['Intramuscular', /intramuscular|by muscle|\bIM\b/i], ['Spinal', /intrathecal|spinal (?:injection|anaesthesia)/i], ['Epidural', /\bepidural/i], ['Dental injection', /dental injection/i], ['Skin patch', /transdermal|patch/i], ['By mouth', /\boral(?:ly)?\b|by mouth/i]];
 export function routeOf(v, fallback) {
@@ -25,10 +38,10 @@ export const DIRECTIONS = { organ: 'What the drug does', drug: 'What organ failu
 // The rows of one figure, one for each route, as the page prints them.
 export function figureRows(x, k, v, text) {
   const key = x.id + '.' + k, unit = unitDose(v.unit) ? v.unit : '', timed = ['onset', 'duration'].includes(k);
-  const studied = [text.studied[key] ?? v.studied, unit].filter(Boolean).join(', ');
+  const studied = tidy([text.studied[key] ?? v.studied, unit].filter(Boolean).join(', '));
   const own = [...new Set([v.source, ...list(v.also).map(a => a.source), ...list(v.note).map(t => t.source).filter(Boolean)])];
-  const other = text.other[key] ? { text: text.other[key], sources: list(v.disagree).map(a => a.source) } : null;
-  const rows = text.rows[key]?.map(r => ({ route: r.route, value: r.value, studied: r.studied ?? studied, sources: r.sources ?? own })) ?? [{ route: text.routes[key] ?? (timed ? routeOf(v, x.route) : ''), value: figure(v), studied, sources: own }];
+  const other = text.other[key] ? { text: tidy(text.other[key]), sources: list(v.disagree).map(a => a.source) } : null;
+  const rows = text.rows[key]?.map(r => ({ route: r.route, value: tidy(r.value), studied: r.studied === undefined ? studied : tidy(r.studied), sources: r.sources ?? own })) ?? [{ route: text.routes[key] ?? (timed ? routeOf(v, x.route) : ''), value: said(text, key, v), studied, sources: own }];
   if (other) rows[0].other = other;
   return rows;
 }
@@ -36,7 +49,7 @@ export function figureRows(x, k, v, text) {
 // Facts that the old Data and Spec sheet boxes both gave. The year goes when the row it belongs to already says it, and so does a name.
 export function mergeFacts(x) {
   const s = x.spec ?? {}, is = x.yearIs, year = String(x.year), merged = [];
-  const home = /approv|released|available|sold/.test(is) ? ['approvals'] : /introduced/.test(is) ? ['approvals', 'firstPatient'] : /patent/.test(is) ? [] : /made|isolated|crystal|described|chemistry/.test(is) && !/first patient/.test(is) ? ['made'] : ['firstPatient'];
+  const home = /approv|available|sold/.test(is) ? ['approvals'] : /introduced/.test(is) ? ['approvals', 'firstPatient'] : /patent/.test(is) ? [] : /made|isolated|crystal|described|chemistry/.test(is) && !/first patient/.test(is) ? ['made'] : ['firstPatient'];
   const at = x.id === 'ether' ? undefined : home.find(k => s[k]?.includes(year)); // for ether the year and the first patient are two events
   if (at) merged.push(['Year', `${year} ${is}`, at]);
   const who = x.who === 'Not found' ? [] : x.who.split(', ').filter(n => { const k = ['made', 'firstPatient', 'maker'].find(k => s[k]?.includes(n)); if (k) merged.push(['Who', n, k]); return !k; });
@@ -57,7 +70,8 @@ export function setup({ d, SPEC, SEARCHED, box, page, link, a, esc, bare, when, 
     // 1. One box of facts
     const m = mergeFacts(x), gone = [], spec = k => x.spec?.[k] ? link(x.spec[k]) + (marks('spec.' + k).length ? f.mark(marks('spec.' + k)) : '') : '';
     const has = { mac: n && !missing(n.fields.mac), bloodGas: n && !missing(n.fields.blood_gas) };
-    const fact = k => { if (has[k]) return; const t = spec(k); if (t) return [SPEC[k], t]; if (['mac', 'bloodGas', 'gwp'].includes(k) && x.cls !== 'vol' || k === 'left' && x.status === 'use' || k === 'replacedBy' && x.status !== 'gone') return; if (SEARCHED[ref]?.[k]) gone.push(SPEC[k]); };
+    const name = k => k === 'left' && x.status === 'lim' ? 'Why it is limited' : SPEC[k];
+    const fact = k => { if (has[k]) return; const t = spec(k); if (t) return [name(k), t]; if (['mac', 'bloodGas', 'gwp'].includes(k) && x.cls !== 'vol' || k === 'left' && x.status === 'use' || k === 'replacedBy' && x.status !== 'gone') return; if (SEARCHED[ref]?.[k]) gone.push(name(k)); };
     const facts = [['Class', classTag(x.cls)], ['Status', statusTag(x.status)], fact('family'), m.year && ['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], fact('made'), fact('firstPatient'), m.who && ['Who', m.who], ...['approvals', 'maker', 'origin', 'route', 'who'].map(fact), x.from && ['Older relative', a('drug-' + x.from)], ...['replacedBy', 'left', 'aka', 'mac', 'bloodGas', 'gwp'].map(fact)].filter(Boolean);
     if (m.noWho) gone.push('Who');
     const lower = t => /^(WHO|MAC)/.test(t) ? t : t.toLowerCase();
@@ -91,13 +105,13 @@ export function setup({ d, SPEC, SEARCHED, box, page, link, a, esc, bare, when, 
     const line = (name, route, r) => `<tr><td>${name}${route ? ` <span class="mute">${esc(route)}</span>` : ''}</td><td>${esc(r.value)}${f.mark(r.sources)}${r.other ? `<br>${esc(r.other.text)}${f.mark(r.other.sources)}` : ''}</td><td>${r.studied ? esc(r.studied) : ''}</td></tr>`;
     const under = items => {
       const lost = items.filter(([, v]) => v.value === 'not found'), noted = items.filter(([k, v]) => !missing(v) && T.notes[x.id + '.' + k]);
-      return (lost.length ? more(`Not found: ${lost.map(([k]) => inLine(k)).join(', ')}`, pairs(lost.map(([k, v]) => { const s = [...new Set(citations(v).map(c => c.source))]; return [label(k), esc(T.notes[x.id + '.' + k]) + (s.length ? f.mark(s) : '')]; }))) : '')
-        + (noted.length ? more('Notes on these figures', pairs(noted.map(([k]) => [label(k), esc(T.notes[x.id + '.' + k])]))) : '');
+      return (lost.length ? more(`Not found: ${lost.map(([k]) => inLine(k)).join(', ')}`, pairs(lost.map(([k, v]) => { const s = [...new Set(citations(v).map(c => c.source))]; return [label(k), esc(tidy(T.notes[x.id + '.' + k])) + (s.length ? f.mark(s) : '')]; }))) : '')
+        + (noted.length ? more('Notes on these figures', pairs(noted.map(([k]) => [label(k), esc(tidy(T.notes[x.id + '.' + k]))]))) : '');
     };
     const figures = () => {
       if (!n) return;
       const shown = Object.entries(n.fields).filter(([, v]) => v.value !== 'does not apply'), found = shown.filter(([, v]) => !missing(v));
-      add('numbers', 'Numbers', `<p>${esc(n.plain)}</p>` + (found.length ? '<p>Figures come from different studies. Reference only.</p>' + table('numbers', ['Measure', 'Value', 'Studied in'], `<tbody>${found.map(([k, v]) => figureRows(n, k, v, T).map(r => line(label(k), r.route, r)).join('')).join('')}</tbody>`) : '')
+      add('numbers', 'Numbers', `<p>${esc(tidy(n.plain))}</p>` + (found.length ? '<p>Figures come from different studies. Reference only.</p>' + table('numbers', ['Measure', 'Value', 'Studied in'], `<tbody>${found.map(([k, v]) => figureRows(n, k, v, T).map(r => line(label(k), r.route, r)).join('')).join('')}</tbody>`) : '')
         + `<div class="under">${under(shown)}<p class="more"><a href="/numbers/">All drug numbers</a> | <a href="/compare/?a=${ref}">Compare with another</a></p></div>`);
       const organs = Object.entries(n.organs).filter(([, v]) => v.value !== 'does not apply');
       const groups = Object.entries(DIRECTIONS).map(([dir, title]) => { const l = organs.filter(([, v]) => v.direction === dir && !missing(v)); return l.length ? `<tbody><tr class="group"><th colspan="3" scope="rowgroup">${title}</th></tr>${l.map(([k, v]) => figureRows(n, k, v, T).map(r => line(label(k), '', r)).join('')).join('')}</tbody>` : ''; }).join('');
@@ -107,7 +121,7 @@ export function setup({ d, SPEC, SEARCHED, box, page, link, a, esc, bare, when, 
     // 7. History
     const dates = eventsOf(ref), date = e => `<p class="date"><b><a href="/timeline/#${e.id}">${when(e.on)}</a></b> ${bare(e.text)}</p>`;
     const history = () => add('history', 'History', `<div class="body story">${f.prose(rows('body'), x.body)}${x.picture ? picture(x.picture) : ''}${X.after?.('drug', x) ?? ''}${dates.length ? `<h3>On the timeline</h3>${dates.slice(0, 8).map(date).join('')}${dates.length > 8 ? more(`${dates.length - 8} more`, dates.slice(8).map(date).join('')) : ''}` : ''}</div>`);
-    if (n) { text(); figures(); history(); } else { history(); text(); }
+    text(); figures(); history();
 
     // 8. Related
     const others = d.DRUGS.filter(o => o.cls === x.cls && o !== x), back = into[ref] ?? [];

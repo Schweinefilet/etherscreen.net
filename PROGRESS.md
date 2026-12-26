@@ -2,9 +2,25 @@
 
 The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
+## One layout for every page, December 26, 2026
+
+At the owner’s ask the whole site was read for uneven formatting and misplaced facts, then made uniform and released to `live`.
+
+- Lists: one table for all kinds, the name first, then the year, the first sentence of the entry last. Every list has its one line of introduction and sorts.
+- Entries: the box on the right is called Facts on every page. Long lists fold and give the number left, and nothing is cut off without a word. Teachers and students show on both people. Terms, dates and waveforms carry the same small source numbers as the entries.
+- Countries: all 153 use the entry layout. One without a written history gets two sentences worked out from its figures. Figures from the 2016 survey are marked in the rankings. `fromSource` in `data/workforce.js` names the source for Japan and Tanzania.
+- Drugs: every page has the same section order, also the ones without numbers. The year is the first patient or volunteer where a source gives one, which moved 17 drugs. Carfentanil and etidocaine are gone, not unconfirmed. Every restricted or gone drug has a sourced reason.
+- Drug figures: `tidy()` in `tools/drug-view.mjs` gives American spelling, % and one form for each unit. `values` in `data/number-text.js` holds the 37 figures that no rule puts right. The import, its ledger and the downloads keep the words of the sources. Read `values` again after an import.
+- Compare: one row order, the order of the drug page. “Not found” is only for what was looked for, and “Not listed” is for the rest.
+- Timeline: the kind Failure is gone. The kinds are listed at the top of `data/events.js`.
+- Sources: 1,536 labels follow one pattern, and 65 cut titles were completed.
+- Errors fixed on the way are on the corrections page.
+- Left as they are: entries that overlap, because ids are permanent, the groups of the menu, and routes for curare, remifentanil and gantacurium, because no source was found.
+- The ether page weighs just under 150 KB. Gate 11 reads 158 KB when the browser happens to fetch the tab icon inside the count, so run it by itself before believing a failure.
+
 ## Drug page layout, December 26, 2026
 
-All 86 drug pages share one template, `tools/drug-view.mjs`. The order is name and facts, a Summary strip, how it works, dose, disagreements, numbers, organs, history, related and sources. A drug with no numbers has its history right after the summary. The owner dropped the bar of section links and named the strip Summary.
+All 86 drug pages share one template, `tools/drug-view.mjs`. The order is name and facts, a Summary strip, how it works, dose, disagreements, numbers, organs, history, related and sources. The owner dropped the bar of section links and named the strip Summary.
 
 The import and its ledger did not change. `data/number-text.js` holds the reader’s wording of 276 working notes and the Studied in column. A figure’s route is read from its own words, which misled for five figures. Their routes are set by hand under `routes`. Read that list again after an import. `tools/drug-pages-check.mjs` compares the pages with an older build and measures them.
 

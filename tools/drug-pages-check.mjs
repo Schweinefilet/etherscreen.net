@@ -71,8 +71,8 @@ if (shots) for (const id of (process.env.SHOW ?? 'ketamine,atropine,prilocaine,t
 await browser.close(); oldWeb.close(); newWeb.close();
 
 // 1. The template
-const ORDER = n => n ? ['glance', 'works', 'dose', 'disagree', 'numbers', 'organs', 'history', 'related', 'sources'] : ['glance', 'history', 'works', 'dose', 'disagree', 'related', 'sources'];
-const wrong = ids.flatMap(id => { const s = got[id].shape, n = d.NUMBERS.drugs.some(x => x.id === id), want = ORDER(n).filter(k => s.ord.includes(k)); return [!s.ok && 'old layout', s.ord.join() !== want.join() && 'order ' + s.ord, s.bar && 'a bar of links', s.ord.includes('glance') && s.summary !== 'Summary' && 'the strip is called ' + s.summary, s.empty && 'an empty box', !s.doseSeen && 'a folded dose', !s.notice && 'a dose without its notice', !got[id].stack && 'rows that do not stack', got[id].new.back.some(n => n !== 1) && 'a source without one return link'].filter(Boolean).map(t => `${id}: ${t}`); });
+const ORDER = ['glance', 'works', 'dose', 'disagree', 'numbers', 'organs', 'history', 'related', 'sources'];
+const wrong = ids.flatMap(id => { const s = got[id].shape, want = ORDER.filter(k => s.ord.includes(k)); return [!s.ok && 'old layout', s.ord.join() !== want.join() && 'order ' + s.ord, s.bar && 'a bar of links', s.ord.includes('glance') && s.summary !== 'Summary' && 'the strip is called ' + s.summary, s.empty && 'an empty box', !s.doseSeen && 'a folded dose', !s.notice && 'a dose without its notice', !got[id].stack && 'rows that do not stack', got[id].new.back.some(n => n !== 1) && 'a source without one return link'].filter(Boolean).map(t => `${id}: ${t}`); });
 say(!wrong.length, 'Template', `${ids.length - new Set(wrong.map(w => w.split(':')[0])).size} of ${ids.length} pages build and use the new template`, wrong);
 
 // 2. Old against new. What the page says differently comes from the data, so the list is worked out from there and not from the page.

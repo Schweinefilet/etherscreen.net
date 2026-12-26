@@ -61,7 +61,7 @@ main{background:var(--panel);border-radius:4px;margin:8px 0;padding:10px}
 .more{text-align:right;margin:7px 0 0}
 .mute{color:var(--mute);font-size:13px}
 .news p{margin:0 0 11px}
-.news p>a:first-child{font-weight:bold}
+.news p:not(.more)>a:first-child{font-weight:bold}
 ul.d{list-style:none;margin:0;padding:0}ul.d li{display:flex;gap:8px;justify-content:space-between;padding:4px 0;border-bottom:1px dotted var(--line)}ul.d li span:last-child{min-width:min-content;color:var(--mute);text-align:right}
 .fleet{display:grid;grid-template-columns:44px 1fr;gap:12px}
 .stack-b{display:flex;flex-direction:column;border:1px solid var(--ink)}
@@ -77,7 +77,6 @@ ul.d{list-style:none;margin:0;padding:0}ul.d li{display:flex;gap:8px;justify-con
 table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--line)}th{background:var(--tint)}tbody tr:hover{background:var(--tint)}th button{font:bold 14px Arial,sans-serif;background:none;border:0;color:var(--ink);padding:4px 0;cursor:pointer;text-decoration:underline dotted}
 .f{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
 .f select{height:44px;font:16px Arial,sans-serif;background:var(--panel);color:var(--ink);border:1px solid var(--mute);padding:0 8px;max-width:100%}
-.big{font:800 40px/1 Archivo,Arial Black,sans-serif;display:block}
 .body p{font-size:16px;line-height:1.55;max-width:68ch}
 .body h2{font-size:16px;margin:18px 0 -8px}
 .row{display:grid;grid-template-columns:minmax(90px,150px) 1fr 58px;gap:8px;align-items:center;margin:6px 0}
@@ -97,12 +96,10 @@ dl{display:grid;grid-template-columns:96px 1fr;gap:5px 8px;margin:0}dt{color:var
 footer{background:#0c1a19;color:#cfe0dc;border-radius:4px;padding:16px;text-align:center;margin-bottom:10px}footer a{color:#fff}
 /* Added after the draft */
 .yr{color:var(--mute);font-size:13px}
-.swatch{display:inline-block;width:14px;height:14px;border:1px solid #0006;vertical-align:-2px;margin-right:6px}
 .links{margin:0;padding-left:18px}
 .links li{margin:3px 0;overflow-wrap:anywhere}
 .cols2{columns:300px}
 .cols2 li{break-inside:avoid}
-.src{color:var(--mute);font-size:13px;white-space:nowrap}
 main h1:focus{outline:0}
 /* .unseen is for screen readers only and never shows. .skip shows when it is tabbed to. */
 .unseen{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -144,9 +141,8 @@ main h1:focus{outline:0}
 .map-key li{display:flex;align-items:center;gap:6px}
 .map-key i{width:22px;height:13px;border:1px solid light-dark(#0003,#fff3)}
 .map-out{font-size:16px;min-height:3em;margin:10px 0 0;padding:9px 11px;background:var(--tint)}
-.access{margin-top:16px}
 .map-table{margin-top:12px}
-.map-table summary{cursor:pointer;min-height:44px;display:list-item;padding:11px 0;font-weight:bold}
+.map-table summary{font-weight:bold}
 
 /* Real addresses: menus, search, footnotes, previews */
 nav>a[aria-current],.m.here>button{color:var(--hot)}
@@ -164,15 +160,16 @@ nav>a[aria-current],.m.here>button{color:var(--hot)}
 .one p{font-weight:bold}
 .one .fn a{font-weight:normal}
 .fn{font-size:12px;line-height:1;white-space:nowrap;vertical-align:super}
-.fn a{display:inline-block;padding:5px 3px;margin:-5px 0;min-width:14px;text-align:center;text-decoration:none}
+.fn a{padding:5px 2px;text-decoration:none}
 .fn a:hover{text-decoration:underline}
 .fn a:target,.notes li:target{background:var(--hot);color:#111}
 .notes li:target a{color:#0b4a7a}
 .notes{margin:0;padding-left:26px}
 .notes li{margin:5px 0;overflow-wrap:anywhere}
 .back{display:inline-block;min-width:24px;min-height:24px;text-align:center;text-decoration:none;color:var(--link)}
-.links li a,.notes li a:not(.back),.more a{display:inline-block;padding:3px 0}
-.src a{display:inline-block;min-width:24px;min-height:24px;text-align:center}
+.more a{display:inline-block;padding:3px 0}
+.links li,.notes li{line-height:24px}
+.links li a,.notes li a:not(.back){padding:4px 0}
 .arc{font-size:13px;color:var(--mute)}
 .peek{position:absolute;z-index:7;max-width:320px;background:#0c1a19;color:#fff;border:1px solid #47736b;padding:7px 10px;font-size:13px;pointer-events:none}
 .body h2{margin:18px 0 6px}
@@ -199,7 +196,10 @@ figcaption{font-size:13px;margin-top:4px}
 footer{text-align:left}
 footer p{margin:0 0 8px;line-height:2}
 footer p:last-child{margin:0}
-summary{min-height:44px}
+summary{min-height:44px;cursor:pointer;padding:11px 0}
+.cols>div>.more{margin:0 0 12px}
+.home .in>div>:first-child{margin-top:0}.home .in>div>:last-child{margin-bottom:0}
+.versus .no{display:block;font-weight:normal;color:var(--mute);font-size:13px}
 .scroll:focus-visible{outline-offset:-3px}
 @media(max-width:600px){.versus th[scope=row]{width:6em}}
 /* The structure of a drug, inside its entry */

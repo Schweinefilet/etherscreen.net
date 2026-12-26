@@ -9,7 +9,7 @@
 // The form is described in tools/ENTRY-FORM.md.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { KINDS, ROWS, ROOT, load, slug, bare, words, style, sentences, joinRows, ledger, ledgerFile, cites, linksIn, entries, partsOf } from './lib.mjs';
+import { KINDS, ROWS, ROOT, load, slug, bare, words, style, sentences, joinRows, ledger, ledgerFile, cites, linksIn, entries, partsOf, autoNews } from './lib.mjs';
 import { cached, read, holds, nearest, done } from './read.mjs';
 
 const today = new Date().toISOString().slice(0, 10);

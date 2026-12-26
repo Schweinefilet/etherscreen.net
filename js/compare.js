@@ -8,12 +8,14 @@ fetch('/js/compare.json').then(r => r.json()).then(all => {
   const draw = push => {
     const x = all[a.value], y = all[b.value], t = el('table'), h = el('tr'), body = el('tbody'), head = el('thead'); t.className = 'versus'; h.append(el('td'));
     for (const z of [x, y]) { const th = el('th'), l = el('a', z.n); th.scope = 'col'; l.href = z.u; th.append(l); h.append(th); } head.append(h);
-    for (const k of new Set([...x.f, ...y.f].map(f => f[0]))) { const r = el('tr'), th = el('th', k); th.scope = 'row'; r.append(th);
+    // The rows keep the order of the first, and a row that only the second has goes where the second has it
+    const keys = x.f.map(f => f[0]); y.f.forEach(([k], i) => { if (!keys.includes(k)) keys.splice(i ? keys.indexOf(y.f[i - 1][0]) + 1 : 0, 0, k); });
+    for (const k of keys) { const r = el('tr'), th = el('th', k); th.scope = 'row'; r.append(th);
       const pair = [x,y].map(z => z.f.find(f => f[0] === k));
       const [m,n] = pair.map(f => f?.[2]);
       if ((m || n) && (!m || !n || m.mode === 'no' || n.mode === 'no' || m.unit !== n.unit ||
-          ([m.mode,n.mode].includes('within class') && m.cls !== n.cls))) th.append(el('br'), 'Cannot compare');
-      for (const f of pair) r.append(el('td', f?.[1] ?? 'Not found'));
+          ([m.mode,n.mode].includes('within class') && m.cls !== n.cls))) { const no = el('span', 'Cannot compare'); no.className = 'no'; th.append(no); }
+      for (const f of pair) r.append(el('td', f?.[1] ?? 'Not listed'));
       body.append(r);
     }
     t.append(head, body); $('co').replaceChildren(t); document.title = `${x.n} and ${y.n} | etherscreen.net`;

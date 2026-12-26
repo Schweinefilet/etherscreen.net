@@ -46,7 +46,7 @@
 .kin{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
 @media(min-width:1000px){.kin{grid-template-columns:minmax(0,5fr) minmax(0,6fr) minmax(0,2.4fr)}.kin.no{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.kin ul{columns:2;column-gap:16px}}
 @media(min-width:701px){.drug .srcs li a:not(.back){display:inline;padding:0}}
-@media(max-width:700px){.drug summary{min-height:44px;padding:11px 0}.drug .srcs li a{min-height:24px}.under .more{padding:8px 0}
+@media(max-width:700px){.drug summary{min-height:44px;padding:11px 0}.drug .notes li{line-height:24px}.under .more{padding:8px 0}
 .lead{grid-template-columns:minmax(0,1fr);gap:0}
 .facts{columns:1}.texts{display:block}
 .glance{flex-direction:column;gap:6px}.glance>div,.glance>.dose{flex:none}
