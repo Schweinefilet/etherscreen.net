@@ -216,7 +216,8 @@ export function setup(c) {
       );
 
     /* Related */
-    const others = d.DRUGS.filter(o => o.cls === x.cls && o !== x),
+    // "Other" is no class, so the drugs in it are not listed as relatives
+    const others = x.cls === 'oth' ? [] : d.DRUGS.filter(o => o.cls === x.cls && o !== x),
       back = into[ref] ?? [];
     const sameClass = o => `<li>${a('drug-' + o.id)}<span>${o.year}</span></li>`,
       linksHere = b => `<li>${a(b)}<span>${KINDS[byRef[b].kind].title}</span></li>`;

@@ -5,13 +5,13 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 ## Now, December 26, 2026
 
 - The site has 543 pages, and all 16 gates passed at the last run.
-- `live` is at 9cb08dd, released at the owner’s ask on December 26, 2026. It holds everything below. All 542 public addresses answered afterward, each the same as the build.
+- `live` is at 9cb08dd, released at the owner’s ask on December 26, 2026. It holds everything below, except that the “Same class” list is still on the six pages of the class Other. All 542 public addresses answered afterward, each the same as the build.
 
 **Three changes at the owner’s ask**, December 26, 2026.
 
 - The name of a drug stands once at the top of its page. The colored label is the title now and holds the `h1`, and the text box hangs under it (`syringe` in `tools/pages/context.mjs`).
 - The history box on the front page is called “This week in anesthesia history”. It shows dates of the last seven days, the latest first: two, or all of today’s if there are more. About five days a year have none, and then the next date to come stands there. `tools/pages/home.mjs` and `js/home.js` hold the same rule. The ids there still say `today`.
-- The class “Something else” is called “Other”. It was changed in `data/drugs.js`, and by a replace in `data/numbers.js` and `evidence/_numbers.json`, where the import had copied it. The Family row says what the drug is, except on the page of lipid emulsion, which has none.
+- The class “Something else” is called “Other”. It was changed in `data/drugs.js`, and by a replace in `data/numbers.js` and `evidence/_numbers.json`, where the import had copied it. The Family row says what the drug is, except on the page of lipid emulsion, which has none. These six pages have no “Same class” list, because they are not related.
 
 **The Formulary status box on the front page has no legend anymore**, at the owner’s ask. Each status has its own bar in its own color, drawn by `bars` in `tools/pages/html.mjs` like the box on doctors per country. A full bar would be all the drugs.
 
