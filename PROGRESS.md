@@ -5,7 +5,7 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 ## Now, December 26, 2026
 
 - The site has 543 pages, and all 16 gates passed at the last run.
-- `live` is at 2208e89, released at the owner’s ask on December 26, 2026. It holds everything below. All 542 public addresses answered afterward, each the same as the build.
+- `live` is at 9cb08dd, released at the owner’s ask on December 26, 2026. It holds everything below. Cloudflare reports the build of it as a success. The public addresses were not opened after this release, because the machine could not reach the site.
 
 **Three changes at the owner’s ask**, December 26, 2026.
 
