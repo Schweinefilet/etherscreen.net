@@ -56,22 +56,17 @@ export function setup(c, { news, countries }) {
     return html(last.map(e => `<p><b>${when(e.on)}</b><br>${link(e.text)}</p>`));
   };
 
+  // One bar for each status, in its own color. A full bar would be every drug.
   const status = () => {
-    const order = Object.keys(d.STATUS).reverse(),
-      count = s => d.DRUGS.filter(x => x.status === s).length,
-      color = s => d.STATUS[s][2];
+    const rows = Object.values(d.STATUS).map(([name, color]) => [
+      `<a href="/drugs/?status=${encodeURIComponent(name)}">${name}</a>`,
+      d.DRUGS.filter(x => d.STATUS[x.status][0] === name).length,
+      color
+    ]);
+    rows.sort((x, y) => y[1] - x[1]);
     return html(
-      '<div class="fleet">',
-      `<div class="stack-b" aria-hidden="true">`,
-      order.map(s => `<i class="${color(s)}" style="flex:${count(s)}"></i>`),
-      '</div><div><div class="key">',
-      order.map(
-        s =>
-          `<a href="/drugs/?status=${encodeURIComponent(d.STATUS[s][0])}">${d.STATUS[s][0]}</a><b>${count(s)}</b><i class="${color(s)}"></i>`
-      ),
-      '</div>',
-      `<p class="mute">${d.DRUGS.length} drugs in the database, ${d.DRUGS[0].year} to ${d.DRUGS.at(-1).year}.</p>`,
-      '</div></div>',
+      `<p>${d.DRUGS.length} drugs in the database, ${d.DRUGS[0].year} to ${d.DRUGS.at(-1).year}</p>`,
+      bars(rows, d.DRUGS.length),
       more('/reports/', 'Formulary reports')
     );
   };

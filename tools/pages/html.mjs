@@ -43,11 +43,11 @@ export const table = (heads, rows, cls = 'stack', repeatLabels = true, by = '') 
 
 export const bars = (rows, max = Math.max(...rows.map(r => r[1]))) =>
   html(
-    rows.map(([name, v]) =>
+    rows.map(([name, v, color]) =>
       html(
         '<div class="row">',
         `<span>${name}</span>`,
-        `<div><i style="width:${((v / max) * 100).toFixed(1)}%"></i></div>`,
+        `<div><i style="width:${((v / max) * 100).toFixed(1)}%${color ? `;background:${color}` : ''}"></i></div>`,
         `<b>${v}</b>`,
         '</div>'
       )

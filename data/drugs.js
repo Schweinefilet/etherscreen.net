@@ -27,10 +27,10 @@ const CLASSES = {
   old: ['Before the labels', '#e4d3b2']
 };
 const STATUS = {
-  unknown: ['Not confirmed', '#808080', 's-unknown'],
-  use: ['In use', '#2f8f6b', 's-use'],
-  lim: ['Restricted or regional', '#e2a400', 's-lim'],
-  gone: ['Gone', '#b3261e', 's-gone']
+  unknown: ['Not confirmed', '#808080'],
+  use: ['In use', '#2f8f6b'],
+  lim: ['Restricted or regional', '#e2a400'],
+  gone: ['Gone', '#b3261e']
 };
 const DRUGS = [
 {
