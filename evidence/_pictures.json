@@ -86,5 +86,145 @@
       "Yale, Medical Historical Library",
       "is in the public domain"
     ]
+  },
+  "screen": {
+    "page": "https://archive.org/details/sim_jama_1917-03-03_68_9",
+    "quotes": [
+      "A NEW ANESTHETIC SHIELD",
+      "ISABELLA C. HERB, M.D., CHICAGO",
+      "Fig. 1.—New anesthetic shield.",
+      "JOUR. A. M. A. MARCH 3, 1917",
+      "The plate is placed under the pillow or between the pillow and the pad covering the table."
+    ],
+    "note": "Page 708. Printed in the United States before 1929, so it is in the public domain there."
+  },
+  "cuff": {
+    "page": "https://commons.wikimedia.org/wiki/File:TubusGeblockt.jpg",
+    "quotes": [
+      "Geblockter Endotrachealtubus",
+      "Sonde endotrachéale, ballonnet gonflé",
+      "Date 13 October 2004",
+      "Author http://de.wikipedia.org/wiki/Benutzer:Kalumet",
+      "Creative Commons Attribution-Share Alike 3.0 Unported"
+    ]
+  },
+  "blade": {
+    "page": "https://commons.wikimedia.org/wiki/File:Macintosh_Blades.jpg",
+    "quotes": [
+      "Laryngoscope with Macintosh type curved blades. The complete range of sizes is shown: sizes 0 (neonate) through 4 (large adult)",
+      "Date 12 August 2010",
+      "Author Sasata",
+      "Creative Commons Attribution 3.0 Unported"
+    ]
+  },
+  "capnograph": {
+    "page": "https://commons.wikimedia.org/wiki/File:Capnogram1.jpg",
+    "quotes": [
+      "Een capnogram",
+      "Date 31 October 2007",
+      "Author Rschiedon at Dutch Wikipedia",
+      "Creative Commons Attribution-Share Alike 3.0"
+    ]
+  },
+  "oximeter": {
+    "page": "https://commons.wikimedia.org/wiki/File:Pulse_oximeter_on_a_finger.jpg",
+    "quotes": [
+      "Pulsoksymetr na palcu wysoki puls",
+      "Date 29 October 2026",
+      "Author Jakub T. Jankiewicz",
+      "Creative Commons Attribution-Share Alike 4.0 International"
+    ]
+  },
+  "lma": {
+    "page": "https://commons.wikimedia.org/wiki/File:LMA_Adult_size_4.JPG",
+    "quotes": [
+      "LMA Adult size 4",
+      "laryngeal mask airway",
+      "Date 1 August 2014",
+      "Author ICUnurses",
+      "Creative Commons Attribution-Share Alike 4.0 International"
+    ]
+  },
+  "epidural-catheter": {
+    "page": "https://commons.wikimedia.org/wiki/File:Peridural_kateter.jpg",
+    "quotes": [
+      "Epidural catheter",
+      "Date 11 May 2011",
+      "Author Privatarchiv Foto von MrArifnajafov",
+      "Creative Commons Attribution 3.0"
+    ]
+  },
+  "tuohy-needle": {
+    "page": "https://commons.wikimedia.org/wiki/File:Tuohy_needle_tip.jpg",
+    "quotes": [
+      "Tip of 16G Portex Tuohy needle and epidural catheter tip",
+      "Date 20 July 2004",
+      "Author Erich Schulz",
+      "This work has been released into the public domain by its author"
+    ]
+  },
+  "self-inflating-bag": {
+    "page": "https://commons.wikimedia.org/wiki/File:Bag_valve_mask.jpg",
+    "quotes": [
+      "Bag valve mask (1) mask (2) bacterial filter (3) bag",
+      "Date March 2007",
+      "Author Pflegewiki-User Würfel",
+      "Creative Commons Attribution-Share Alike 3.0"
+    ]
+  },
+  "bougie": {
+    "page": "https://doi.org/10.3390/healthcare12222232",
+    "quotes": [
+      "Figure 2 The flexible tip bougie.",
+      "a flexible and steerable tip with bright phosphorus coating",
+      "This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)"
+    ],
+    "note": "Read in Europe PMC, PMC11593639."
+  },
+  "record": {
+    "page": "https://archive.org/details/anesthesia00gwat",
+    "quotes": [
+      "Fig. 22.—Chart of the Pulse, Respiration and Blood-Pressure During Anesthesia of Two Hours and Fifteen Minutes’ Duration.",
+      "COPYRIGHT, 1914, BY D. APPLETON AND COMPANY",
+      "Printed in the United States of America"
+    ],
+    "note": "Page 106. Printed in the United States before 1929, so it is in the public domain there."
+  },
+  "wire-mask": {
+    "page": "https://commons.wikimedia.org/wiki/File:BLW_Masks_for_Anaesthetics.jpg",
+    "quotes": [
+      "Britain Loves Wikipedia at the Old Operating Theatre",
+      "Masks for Anaesthetics",
+      "Photographed in February 2010",
+      "Jenny O'Donnell",
+      "CC BY-SA 2.0 uk"
+    ]
+  },
+  "nerve-stimulator": {
+    "page": "https://commons.wikimedia.org/wiki/File:NMT_monitor_for_measuring_neuromuscular_blockade.jpg",
+    "quotes": [
+      "NMT monitor for measuring neuromuscular blockade",
+      "Date 22/Dec./2005",
+      "Author ignis",
+      "Creative Commons Attribution-Share Alike 3.0 Unported"
+    ]
+  },
+  "video-laryngoscope": {
+    "page": "https://commons.wikimedia.org/wiki/File:Glidescope_01.JPG",
+    "quotes": [
+      "Glidescope video laryngoscope , incorporating a CMOS active pixel sensor (CMOS APS) video camera and a high resolution LCD monitor",
+      "Date 22 July 2010",
+      "Author DiverDave at en.wikipedia",
+      "Creative Commons Attribution 3.0 Unported"
+    ]
+  },
+  "brain-monitor": {
+    "page": "https://commons.wikimedia.org/wiki/File:BIS_Monitor-Burst_Suppression.JPG",
+    "quotes": [
+      "Bispectral index monitor indicating a nearly isoelectric pattern of electroencephalographic activity.",
+      "Date 21 July 2010",
+      "Author DiverDave",
+      "Creative Commons Attribution 3.0 Unported"
+    ]
   }
 }

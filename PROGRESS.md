@@ -5,9 +5,21 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 ## Now, December 26, 2026
 
 - The site has 543 pages, and all 16 gates passed at the last run.
-- `live` is at 6109cd7, released at the owner’s ask on December 26, 2026. It holds the clean-up below, which changes nothing a reader sees. All 542 public addresses answered afterward.
+- `live` is released together with this batch, at the owner’s ask on December 26, 2026.
 
-**The footer has a switch for Auto, Light and Dark**, at the owner’s ask. It is on `main` and not yet released. Auto follows the reader’s device. The choice is kept in the reader’s own browser (localStorage, no cookie), and a short script in the head of each page sets it before the page is drawn. Paper is always light. All 16 gates passed with it.
+**Eight changes to how the site reads**, at the owner’s ask, with a switch for Auto, Light and Dark in the footer.
+
+- Switch: Auto follows the reader’s device. The choice is kept in the reader’s own browser (localStorage, no cookie), and a short script in the head of each page sets it before the page is drawn. Paper is always light.
+- Search knows abbreviations (`data/abbreviations.js`) and matches from the start of a word. It tries typos only when it finds nothing else.
+- Lists take two short lines per entry on a phone. The timeline has jumps by era, and the terms have a row from A to Z.
+- Long texts have a box “On this page” and an address for each heading. Drug pages do not.
+- The dose of a drug stands once, in the Summary.
+- A table shows how it is sorted, and the filter and the order are in the address (`js/table.js`). `/drugs/?status=Gone` can be shared.
+- The phone menu is one line. Home is left out there, because the site name leads home.
+- Compare is under Drugs, the weight conversions are folded away, and the kit box on the front page changes daily.
+- 15 of the 16 kit pages have a picture. The records are in `data/pictures.js` and the words of each source page in `evidence/_pictures.json`. A cropped one has `cropped: true`, and its credit says so. On a phone the picture comes right after the text, on people pages too.
+- The surgical safety checklist has no picture. No picture of it with a clear open license was found.
+- The styles of the lists and the map moved to `css/list.css` and `css/map.css`, so the other pages do not load them. The ether page is at 145 KB.
 
 **The repo was cleaned up for editing by hand**, at the owner’s ask.
 
@@ -26,7 +38,7 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 - The daily news check waits for its key (`NEEDS-OWNER.md`). A real answer from Claude has not been tried yet.
 - Waveforms have no page yet. The local script tools/make-waves.mjs is the owner’s and is not in git.
 - `tools/make-icons.py` still draws the old `favicon.svg` and would write over the new one. `apple-touch-icon.png` is still the old design.
-- The ether page is just under the limit of 150 KB in gate 11, and the theme switch used up most of what was left. Anything added to it or to the shared files needs something taken out. The gate reads about 158 KB when the browser fetches the tab icon inside the count, so run it by itself before you believe a failure.
+- The ether page is at 145 KB, and the limit in gate 11 is 150 KB. The gate reads several KB more when the browser fetches the tab icon inside the count, so run it by itself before you believe a failure.
 
 ## Decisions of the owner
 

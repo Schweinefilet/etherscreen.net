@@ -92,11 +92,11 @@ export function context(d, { links, ledger, SITE }) {
   const syringe = (cls, name, left, right) => label(cls, name, `<span><i>${left}</i><i>${right}</i></span>`);
 
   // The Creative Commons licenses ask for a link to their text and a word on what was changed
-  const resized = license => {
-    const [, kind, version] = license.match(/^CC (BY(?:-SA)?) (\d\.\d)$/) ?? [];
-    return kind
-      ? ` Resized under <a href="https://creativecommons.org/licenses/${kind.toLowerCase()}/${version}/">${license}</a>.`
-      : '';
+  const resized = ({ license, cropped }) => {
+    const [, kind, ...where] = license.match(/^CC (BY(?:-SA)?) (\d\.\d)(?: (\w\w))?$/) ?? [];
+    if (!kind) return '';
+    const deed = [kind.toLowerCase(), ...where.filter(Boolean)].join('/');
+    return ` ${cropped ? 'Cropped and resized' : 'Resized'} under <a href="https://creativecommons.org/licenses/${deed}/">${license}</a>.`;
   };
   const picture = id => {
     const p = d.PICTURES.find(p => p.id === id);
@@ -105,7 +105,7 @@ export function context(d, { links, ledger, SITE }) {
       '<figure class="">',
       `<img src="/img/${p.file}" alt="${esc(p.alt)}" width="${p.w}" height="${p.h}" loading="lazy">`,
       `<figcaption>${link(p.caption)} <span class="mute">${esc(p.creator)}, ${esc(p.date)}. `,
-      `<a href="${esc(p.page)}">${esc(p.license)}</a>.${resized(p.license)}`,
+      `<a href="${esc(p.page)}">${esc(p.license)}</a>.${resized(p)}`,
       '</span></figcaption></figure>'
     );
   };

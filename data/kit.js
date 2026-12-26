@@ -3,6 +3,7 @@ const KIT = [
 {
   id: "screen", name: "The ether screen", year: 1907, yearIs: "earliest description found",
   who: "Inventor not found",
+  picture: "screen",
   one: "The ether screen is the drape, held up on a frame, that separates the anesthesiologist at the patient’s head from the operation.",
   body: `
     In 1907 an Indianapolis journal reported that several hospitals used screens.
@@ -22,6 +23,7 @@ const KIT = [
 },
 {
   id: "cuff", name: "The cuffed tube", year: 1928, yearIs: "published", who: "Arthur Guedel, Ralph Waters",
+  picture: "cuff",
   one: "The cuffed tube has a balloon that seals the windpipe and stops gas from leaking.",
   body: `
     [[person-guedel|Arthur Guedel]] and [[person-waters|Ralph Waters]] described it in 1928.
@@ -38,6 +40,7 @@ const KIT = [
 },
 {
   id: "blade", name: "The Macintosh blade", year: 1943, yearIs: "introduced", who: "Robert Macintosh",
+  picture: "blade",
   one: "The Macintosh blade is a curved laryngoscope blade introduced in 1943.",
   body: `
     [[person-macintosh|Robert Macintosh]] found the idea during a morning of tonsil operations.
@@ -57,6 +60,7 @@ const KIT = [
 {
   id: "capnograph", name: "The capnograph", year: 1978, yearIs: "standard in the Netherlands",
   who: "No single inventor found",
+  picture: "capnograph",
   one: "The capnograph shows the carbon dioxide in each breath, which confirms that a breathing tube is in the windpipe.",
   body: `
     Its use in patients goes back to the Second World War.
@@ -72,6 +76,7 @@ const KIT = [
 },
 {
   id: "oximeter", name: "The pulse oximeter", year: 1974, yearIs: "principle published", who: "Takuo Aoyagi",
+  picture: "oximeter",
   one: "The pulse oximeter reads the [[drug-oxygen|oxygen]] in arterial blood by shining light through tissue.",
   body: `
     [[person-aoyagi|Takuo Aoyagi]] was trying to measure how much blood the heart pumps, with a dye and a light on the ear.
@@ -87,6 +92,7 @@ const KIT = [
 },
 {
   id: "lma", name: "The laryngeal mask", year: 1981, yearIs: "first prototype", who: "Archie Brain",
+  picture: "lma",
   one: "The laryngeal mask is an inflatable mask that sits over the voice box.",
   body: `
     [[person-brain|Archie Brain]] made the first one at home in London in 1981.
@@ -107,6 +113,7 @@ const KIT = [
 {
   id: "epidural-catheter", name: "The epidural catheter", year: 1947,
   yearIs: "first continuous lumbar epidural", who: "Manuel Martínez Curbelo",
+  picture: "epidural-catheter",
   one: "A thin tube left in the [[tech-epidural|epidural space]], just outside the sac around the spinal cord, lets anesthesia go on for days.",
   body: `
     [[person-martinez-curbelo|Manuel Martínez Curbelo]] of Havana visited the Mayo Clinic in November 1946.
@@ -127,6 +134,7 @@ const KIT = [
 {
   id: "tuohy-needle", name: "The Tuohy needle", year: 1945, yearIs: "described by Tuohy",
   who: "Ralph Huber, Edward Tuohy",
+  picture: "tuohy-needle",
   one: "Ralph Huber, a dentist in Seattle, designed the needle that carries Edward Tuohy’s name.",
   body: `
     Huber wanted a needle that hurts less and does not clog with a plug of tissue.
@@ -168,6 +176,7 @@ const KIT = [
 {
   id: "self-inflating-bag", name: "The self-inflating bag", year: 1954, yearIs: "first prototype",
   who: "Henning Ruben, Holger Hesse",
+  picture: "self-inflating-bag",
   one: "Bicycle spokes held open the first breathing bag that fills itself with air.",
   body: `
     In 1954 a strike by truck drivers left Danish hospitals short of oxygen.
@@ -188,6 +197,7 @@ const KIT = [
 {
   id: "bougie", name: "The bougie", year: 1949, yearIs: "described by Macintosh",
   who: "Robert Macintosh, Paul Hex Venn",
+  picture: "bougie",
   one: "[[person-macintosh|Robert Macintosh]] took the bougie, a rod used to widen a narrowed urethra, and guided breathing tubes with it.",
   body: `
     He passed the rod between the vocal cords and slid the breathing tube over it.
@@ -209,6 +219,7 @@ const KIT = [
 {
   id: "record", name: "The anesthesia record", year: 1894, yearIs: "first charts",
   who: "Ernest Codman, Harvey Cushing",
+  picture: "record",
   one: "Two medical students in Boston, Ernest Codman and Harvey Cushing, kept the first anesthesia records.",
   body: `
     In 1894 they bet a dinner on who gave [[drug-ether|ether]] better.
@@ -228,6 +239,7 @@ const KIT = [
 {
   id: "wire-mask", name: "The wire mask", year: 1862, yearIs: "Skinner’s mask",
   who: "Thomas Skinner, Curt Schimmelbusch",
+  picture: "wire-mask",
   one: "Thomas Skinner of Liverpool stretched cloth over a wire frame in 1862 and dripped [[drug-chloroform|chloroform]] on it.",
   body: `
     Skinner, a doctor for women, wanted to keep the liquid off the skin, which it can burn.
@@ -248,6 +260,7 @@ const KIT = [
 {
   id: "nerve-stimulator", name: "The nerve stimulator", year: 1958, yearIs: "first described",
   who: "T. H. Christie, Harry Churchill-Davidson",
+  picture: "nerve-stimulator",
   one: "A small electric shock to a nerve shows how well the muscle still answers after a relaxant.",
   body: `
     T. H. Christie and Harry Churchill-Davidson built one at St. Thomas’s Hospital in 1958.
@@ -266,6 +279,7 @@ const KIT = [
 {
   id: "video-laryngoscope", name: "The video laryngoscope", year: 2001, yearIs: "on sale",
   who: "John Allen Pacey",
+  picture: "video-laryngoscope",
   one: "With a camera on the underside of its blade, the video laryngoscope shows the vocal cords on a screen.",
   body: `
     The older [[kit-blade|laryngoscope]] works only when the eye has a straight line to the cords.
@@ -286,6 +300,7 @@ const KIT = [
 {
   id: "brain-monitor", name: "The brain monitor", year: 1996, yearIs: "released for clinical use",
   who: "Aspect Medical Systems",
+  picture: "brain-monitor",
   one: "BIS, short for bispectral index, turns the brain’s electrical waves into a number from 0 to 100.",
   body: `
     The number is meant to tell how deeply a patient sleeps in [[tech-general|general anesthesia]], with 100 for wide awake.
