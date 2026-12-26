@@ -4,9 +4,9 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Current handoff, December 26, 2026
 
-Both misses from seed 364514 are fixed. The label supports ten possible isomers. The historical account credits physicians collectively. The owner authorized one new sample after gates 11 and 16.
+The full board passed 15 of 16. Only gate 15 failed. Fresh Sonnet review 783749 found two wrong in 80. Fixed both in reviews/review-2026-12-26-site-1798270494709.json. Long now describes ether frolics without calling them parties. Ibn Sina gives the historical explanation without judging it. The gate counts the original two misses. The owner allowed one draw this round, now spent. A new independent sample needs authorization.
 
-Repacked ten originals as WebP, each under 16 KB. Gate 11 measured 142 KB for the largest entry. README covers picture records and the optional local waveform tool. Its output is absent and the script remains untracked. Links checked, 1,427 answered and one archived.
+Both earlier misses from 364514 are fixed. Pulled d6e694e after the full board. Gates 9, 10 and 16 passed on the combined checkout. Weight varied between runs, with ether at 152 KB once. Repacked all ten originals to under 9 KB each. Gates 11 and 13 passed with the heaviest entry at 142 KB. The optional local tools/make-waves.mjs remains untracked. Links checked, 1,427 answered and one archived.
 
 Ten pictures in cfb6b4f. Source excerpts are in evidence/_pictures.json. The Ether Dome photograph was resized. Left out the Morton replica because the museum credit and the federal rights statement do not clearly agree. Site sample 78652 had seven misses. Corrected unsupported details in three fields, a job, a drug and a biography. Split 144 abbreviated quotations into verified passages and kept the original OCR in the screen quote. The reviewer used saved copies of the pages. The second sample is complete. The untracked tools/make-waves.mjs predates this work.
 

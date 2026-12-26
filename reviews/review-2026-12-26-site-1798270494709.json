@@ -1,0 +1,1436 @@
+{
+ "when": "2026-12-26T07:34:54.709Z",
+ "scope": "site",
+ "seed": 783749,
+ "rows": [
+  {
+   "ref": "event-1995-sevoflurane",
+   "part": "text",
+   "text": "The FDA approves [[drug-sevoflurane|sevoflurane]].",
+   "sources": [
+    {
+     "key": "whoSevo",
+     "address": "https://cdn.who.int/media/docs/default-source/essential-medicines/2023-eml-expert-committee/applications-for-addition-of-new-medicines/a41_sevoflurane.pdf",
+     "quote": "United States 6/7/1995"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-intensive-care",
+   "part": "body",
+   "text": "He had trained in Denmark and in the United States.",
+   "sources": [
+    {
+     "key": "angelesIbsen",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/39301333/",
+     "quote": "Trained in Denmark and the United States"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-pearl-harbor",
+   "part": "why",
+   "text": "Tripler received 344 people who were wounded and alive, and 13 of them died.",
+   "sources": [
+    {
+     "key": "bennetts",
+     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
+     "quote": "Tripler Army Hospital received 482 battle casualties"
+    },
+    {
+     "key": "bennetts",
+     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
+     "quote": "Of the 344 wounded, 13 did not survive."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1937-macintosh",
+   "part": "text",
+   "text": "[[person-macintosh|Robert Macintosh]] becomes professor of anesthetics at Oxford.",
+   "sources": [
+    {
+     "key": "aaMac",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Biographies/Robert-Reynolds-Macintosh-1897-1989",
+     "quote": "appointed Nuffield Professor of Anaesthetics in Oxford in 1937"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-ropivacaine",
+   "part": "works",
+   "text": "Ropivacaine keeps sodium out of nerve cells, so they cannot pass on their signals.",
+   "sources": [
+    {
+     "key": "ropi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3106379",
+     "quote": "Ropivacaine causes reversible inhibition of sodium ion influx"
+    },
+    {
+     "key": "dmNar",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23d2d448-a744-4877-9f2d-7e57c198da89",
+     "quote": "Local anesthetics block the generation and the conduction of nerve impulses"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "culture-william-james",
+   "part": "one",
+   "text": "The philosopher William James wrote about what nitrous oxide did to his mind.",
+   "sources": [
+    {
+     "key": "wjws",
+     "address": "https://en.wikisource.org/wiki/Subjective_Effects_of_Nitrous_Oxide",
+     "quote": "Some observations of the effects of nitrous-oxide-gas-intoxication which I was prompted to make"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "tech-hypothermia",
+   "part": "body",
+   "text": "Cold and the pump are still used together in surgery on the arch of the aorta, the main artery of the body, when the circulation has to be stopped.",
+   "sources": [
+    {
+     "key": "archHistory",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471114",
+     "quote": "evaluates outcomes among deep hypothermic circulatory arrest, retrograde cerebral perfusion, and antegrade cerebral perfusion"
+    },
+    {
+     "key": "archHistory",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471114",
+     "quote": "The optimal core temperature in the setting of ACP has been reported to be between 20 and 28 ℃"
+    },
+    {
+     "key": "archHistory",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471114",
+     "quote": "Use of hypothermic circulatory arrest (HCA) in combination with CPB in adults"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-explosion",
+   "part": "changed",
+   "text": "[[drug-halothane|Halothane]], which does not burn, came into use in Britain in 1956.",
+   "sources": [
+    {
+     "key": "labHal",
+     "address": "https://drugs.com/pro/halothane.html",
+     "quote": "Halothane is nonflammable, and its vapors mixed with oxygen in proportions from 0.5 to 50% (v/v) are not explosive."
+    },
+    {
+     "key": "natHalo",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/41085307/",
+     "quote": "was introduced into clinical practice in the United Kingdom in 1956"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-children",
+   "part": "body",
+   "text": "In 1919 he became chief anesthetist at the Hospital for Sick Children in Toronto, and he kept the post until 1951.",
+   "sources": [
+    {
+     "key": "robsonVig",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/22023512/",
+     "quote": "in 1919, he joined the staff of the Hospital for Sick Children in Toronto as chief anesthetist, a position he held until 1951"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-rapacuronium",
+   "part": "spec.family",
+   "text": "Aminosteroid, similar to pancuronium",
+   "sources": [
+    {
+     "key": "rapaPK",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12403643/",
+     "quote": "Rapacuronium is an aminosteroidal nondepolarising neuromuscular blocking agent"
+    },
+    {
+     "key": "delboyRapa",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11973169/",
+     "quote": "a nondepolarizing muscle relaxant similar in structure to pancuronium, rocuronium, and vecuronium"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-egypt",
+   "part": "body",
+   "text": "In 1929 he became the first Egyptian professor of obstetrics and gynecology.",
+   "sources": [
+    {
+     "key": "rcpMahfouz",
+     "address": "https://history.rcplondon.ac.uk/inspiring-physicians/naguib-mahfouz",
+     "quote": "In 1929, Mahfouz was appointed first Egyptian Professor of Obstetrics and Gynaecology"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-ebert",
+   "part": "changed",
+   "text": "Ebert left the hospital in 1959.",
+   "sources": [
+    {
+     "key": "ibs",
+     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
+     "quote": "she left Blegdam in 1959 after a seven-year convalescence."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-jeffrey-lawson",
+   "part": "happened",
+   "text": "The public reacted with anger after The Washington Post printed her account, and other parents came forward.",
+   "sources": [
+    {
+     "key": "avma01",
+     "address": "https://www.avma.org/javma-news/2001-12-15/evolution-pain-management-children-holds-parallels-animals-december-15-2001",
+     "quote": "Public outcry came after her account was published in The Washington Post in 1987."
+    },
+    {
+     "key": "avma01",
+     "address": "https://www.avma.org/javma-news/2001-12-15/evolution-pain-management-children-holds-parallels-animals-december-15-2001",
+     "quote": "This prompted other parents to speak out about their experiences."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-long",
+   "part": "body",
+   "text": "He and James Venable had both breathed [[drug-ether|ether]] for fun, at parties called ether frolics.",
+   "sources": [
+    {
+     "key": "siLong",
+     "address": "https://www.smithsonianmag.com/science-nature/ether-went-from-recreational-frolic-drug-first-surgery-anesthetic-180971820/",
+     "quote": "Venable was likely convinced to try it, because both had participated in"
+    },
+    {
+     "key": "siLong",
+     "address": "https://www.smithsonianmag.com/science-nature/ether-went-from-recreational-frolic-drug-first-surgery-anesthetic-180971820/",
+     "quote": "the recreational use of ether in what was known at the time as"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "Sources describe recreational ether inhalation called ether frolics, but never call them parties. The word 'parties' is an addition.",
+   "fixed": "Removed parties and included the name of the frolics in the excerpt."
+  },
+  {
+   "ref": "case-moscow",
+   "part": "disagree",
+   "text": "The official experts found no direct link between the gas and the 125 deaths.",
+   "sources": [
+    {
+     "key": "echrFull",
+     "address": "https://www.globalhealthrights.org/wp-content/uploads/2015/02/Finogenov-v.-Russia.pdf",
+     "quote": "The official experts"
+    },
+    {
+     "key": "echrFull",
+     "address": "https://www.globalhealthrights.org/wp-content/uploads/2015/02/Finogenov-v.-Russia.pdf",
+     "quote": "concluded that there was no “direct causal link” between the death of those 125 people and the use of the gas"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1952-ibsen",
+   "part": "text",
+   "text": "[[person-ibsen|Bjørn Ibsen]] ventilates [[case-ebert|Vivi Ebert]] by hand in Copenhagen.",
+   "sources": [
+    {
+     "key": "ibs",
+     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
+     "quote": "in front of Ibsen and his colleagues on August 27, 1952, at the height of the epidemic"
+    },
+    {
+     "key": "ibs",
+     "address": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/",
+     "quote": "Air filled her lungs with each squeeze of the bag"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "term-swan",
+   "part": "text",
+   "text": "Jeremy Swan and William Ganz introduced it in 1970.",
+   "sources": [
+    {
+     "key": "tBootsma22",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8894225",
+     "quote": "In 1970 the floating pulmonary artery catheter (PAC) was introduced by Swan and Ganz"
+    },
+    {
+     "key": "lSwan",
+     "address": "https://litfl.com/jeremy-swan/",
+     "quote": "co-invented in 1970 by William Ganz and Jeremy Swan"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-greener",
+   "part": "why",
+   "text": "Sir John Fife thought that something unusual in her constitution was to blame.",
+   "sources": [
+    {
+     "key": "snowLetter",
+     "address": "https://johnsnow.matrix.msu.edu/work.php/id=15-78-22/",
+     "quote": "Sir John Fife attributes the fatal effect of the chloroform to peculiarity in the constitution of the young woman"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-climate",
+   "part": "body",
+   "text": "Over a year, the authors wrote, such a leak would equal 101 tonnes of carbon dioxide.",
+   "sources": [
+    {
+     "key": "gaff24",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/38006875/",
+     "quote": "the leak would be equivalent to 101 tonnes of carbon dioxide per annum"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "hard-beecher-two-sides",
+   "part": "body",
+   "text": "The nearest he came to saying so in public was a lecture in 1965, where he allowed that work in his laboratory “could have been criticized”.",
+   "sources": [
+    {
+     "key": "harvBeecher",
+     "address": "https://www.harvardmagazine.com/2017/02/henry-knowles-beecher",
+     "quote": "Only in a 1965 lecture had Beecher ever hinted publicly"
+    },
+    {
+     "key": "harvBeecher",
+     "address": "https://www.harvardmagazine.com/2017/02/henry-knowles-beecher",
+     "quote": "work in my laboratory could have been criticized"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1898-bier",
+   "part": "text",
+   "text": "[[person-bier|August Bier]] performs the first operation under spinal anesthesia, with [[drug-cocaine|cocaine]].",
+   "sources": [
+    {
+     "key": "lBier",
+     "address": "https://litfl.com/august-bier/",
+     "quote": "August 16, 1898, Bier performed the first spinal anaesthetic using 3mL of 0.5% solution of cocaine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-hua-tuo",
+   "part": "body",
+   "text": "The powder was called mafeisan, and he kept it for illness that needles and medicines could not reach.",
+   "sources": [
+    {
+     "key": "sanguozhi29",
+     "address": "https://zh.wikisource.org/wiki/三國志/卷29",
+     "quote": "若病結積在內，針藥所不能及，當須刳割者，便飲其麻沸散"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-uganda",
+   "part": "body",
+   "text": "By 1901 they did more than 200 a year with [[drug-chloroform|chloroform]].",
+   "sources": [
+    {
+     "key": "bulambaUganda",
+     "address": "https://nru.uncst.go.ug/bitstreams/431ce7cb-c825-4d10-a8ea-e4d9a66f5b08/download",
+     "quote": "By 1901, the brothers"
+    },
+    {
+     "key": "bulambaUganda",
+     "address": "https://nru.uncst.go.ug/bitstreams/431ce7cb-c825-4d10-a8ea-e4d9a66f5b08/download",
+     "quote": "conducted over 200 surgeries per year under general anaesthesia"
+    },
+    {
+     "key": "bulambaUganda",
+     "address": "https://nru.uncst.go.ug/bitstreams/431ce7cb-c825-4d10-a8ea-e4d9a66f5b08/download",
+     "quote": "with chloroform"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "kit-screen",
+   "part": "body",
+   "text": "A steel plate under the pillow supported four bars of adjustable height.",
+   "sources": [
+    {
+     "key": "herb17",
+     "address": "https://archive.org/stream/sim_jama_1917-03-03_68_9/sim_jama_1917-03-03_68_9_djvu.txt",
+     "quote": "steel 20 inches long, 8 inches wide"
+    },
+    {
+     "key": "herb17",
+     "address": "https://archive.org/stream/sim_jama_1917-03-03_68_9/sim_jama_1917-03-03_68_9_djvu.txt",
+     "quote": "the shield portion is composed of four bars"
+    },
+    {
+     "key": "herb17",
+     "address": "https://archive.org/stream/sim_jama_1917-03-03_68_9/sim_jama_1917-03-03_68_9_djvu.txt",
+     "quote": "enables the adjustment of the shield at various levels to suit the thickness of the patient’s chest"
+    },
+    {
+     "key": "herb17",
+     "address": "https://archive.org/stream/sim_jama_1917-03-03_68_9/sim_jama_1917-03-03_68_9_djvu.txt",
+     "quote": "The plate is placed under the pillow"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-methoxyflurane",
+   "part": "dose",
+   "text": "For injury pain from the age of six, one 3 ml bottle breathed through the inhaler, and a second if needed.",
+   "sources": [
+    {
+     "key": "labMet",
+     "address": "https://www.medicines.org.uk/emc/product/1939/smpc",
+     "quote": "pain in conscious patients aged 6 years and older with trauma and associated pain"
+    },
+    {
+     "key": "labMet",
+     "address": "https://www.medicines.org.uk/emc/product/1939/smpc",
+     "quote": "One bottle of 3 ml PENTHROX as a single dose, administered using the device provided."
+    },
+    {
+     "key": "labMet",
+     "address": "https://www.medicines.org.uk/emc/product/1939/smpc",
+     "quote": "A second bottle should only be used where needed."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-woolley-roe",
+   "part": "one",
+   "text": "Two men were left paralyzed by spinal anesthetics given at one hospital on the same day.",
+   "sources": [
+    {
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "minor operations on 13th October, 1947"
+    },
+    {
+     "key": "roeCourt",
+     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
+     "quote": "paralysed from the waist downwards"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-beecher-paper",
+   "part": "disagree",
+   "text": "A history of the paper points out that he had not mentioned consent in his article on those tests.",
+   "sources": [
+    {
+     "key": "facsBeecher",
+     "address": "https://facs.org/for-medical-professionals/news-publications/news-and-articles/bulletin/2022/04/beechers-bombshell-and-the-complicated-history-of-informed-consent",
+     "quote": "Dr. Beecher made no mention of informed consent"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-dantrolene",
+   "part": "body",
+   "text": "He read about pigs with stiff muscles and sent the drug to [[person-harrison|Gaisford Harrison]] in Cape Town to try.",
+   "sources": [
+    {
+     "key": "pollockEllis",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/28272142/",
+     "quote": "after reading a scientific bulletin about muscle rigidity in pigs affected by porcine stress syndrome, contacting Gaisford Harrison and sending dantrolene to him for trial"
+    },
+    {
+     "key": "uctHarrison",
+     "address": "https://www.news.uct.ac.za/publications/mondaymonthly/archive/-edition/2003-10-06-edition-29/-article/2003-10-06-tribute-to-a-man-who-put-uct-on-the-world-stage",
+     "quote": "He returned to Cape Town to embark on a remarkable career in academic anaesthesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-fentanyl",
+   "part": "dose",
+   "text": "Before surgery in adults, 50 to 100 mcg into a muscle, 30 to 60 minutes ahead.",
+   "sources": [
+    {
+     "key": "labFen",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019115s042lbl.pdf",
+     "quote": "50 to 100 mcg (0.05 to 0.1 mg) (1 to 2 mL) may be administered intramuscularly 30 to 60 minutes prior to surgery."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-fentanyl",
+   "part": "body",
+   "text": "[[person-janssen|Paul Janssen]] made it in 1960.",
+   "sources": [
+    {
+     "key": "comer",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233332",
+     "quote": "Paul Janssen synthesized fentanyl in 1960 with the rationale"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-canada",
+   "part": "body",
+   "text": "The surgeon who helped him, Horace Nelson, had led tests of ether on animals and people in the city since January.",
+   "sources": [
+    {
+     "key": "craig14",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/24421244/",
+     "quote": "Dr. Horace Nelson, later reported on animal and human experiments with ether, which he had led in Montreal starting in January 1847"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-waters",
+   "part": "body",
+   "text": "[[person-apgar|Virginia Apgar]] was one of his trainees.",
+   "sources": [
+    {
+     "key": "mcgoldrick",
+     "address": "https://journalofethics.ama-assn.org/article/history-professionalism-anesthesiology/2015-03",
+     "quote": "including Virginia Apgar"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-zambia",
+   "part": "body",
+   "text": "A course of four years opened in 2011, with volunteer teachers from Britain and Canada.",
+   "sources": [
+    {
+     "key": "zambia2013",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/23412920/",
+     "quote": "a four-year postgraduate Masters in Medicine (Anesthesia) degree was offered beginning in 2011"
+    },
+    {
+     "key": "zambia2013",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/23412920/",
+     "quote": "A volunteer faculty of consultant anesthesiologists from the United Kingdom and Canada has provided teaching support"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-jackson",
+   "part": "why",
+   "text": "He said that he had been out of the room for about two minutes.",
+   "sources": [
+    {
+     "key": "murrayCourt",
+     "address": "https://hallapproved.com/ca/cases/appeals/2014/2653269/",
+     "quote": "he was away from Mr. Jackson for about two minutes"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-davy",
+   "part": "body",
+   "text": "A woodcarver’s son from Penzance, he was apprenticed to a surgeon there at 17.",
+   "sources": [
+    {
+     "key": "aaDavy",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Humphry-Davy-1778-1829",
+     "quote": "Born in Penzance, Humphry Davy was the son of a woodcarver."
+    },
+    {
+     "key": "aaDavy",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Humphry-Davy-1778-1829",
+     "quote": "he was apprenticed at the age of 17 to Penzance surgeon/apothecary John Borlaze"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-isoflurane",
+   "part": "dose",
+   "text": "To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes.",
+   "sources": [
+    {
+     "key": "labIso",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d30eb8d-a62e-475f-926b-78ba63bee9c8",
+     "quote": "Inspired concentrations of 1.5 to 3% isoflurane usually produce surgical anesthesia in 7 to 10 minutes."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-cedar-hill",
+   "part": "body",
+   "text": "Morning glories on the left go with the words “I awaken to glory”.",
+   "sources": [
+    {
+     "key": "ced1",
+     "address": "https://cedarhillfoundation.org/notable-monument/wells-monument/",
+     "quote": "the left sculpture depicts morning glories and is inscribed “I awaken to glory”"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-ephedrine",
+   "part": "body",
+   "text": "Ko Kuei Chen learned from his uncle that ma huang could relieve asthma.",
+   "sources": [
+    {
+     "key": "chenBio",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10166149",
+     "quote": "Ko Kuei Chen learned from his uncle Shounan Zhou that Ma Huang could relieve asthma."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-regional",
+   "part": "body",
+   "text": "Hildebrandt had a severe headache that night, and Bier lay in bed for nine days, because [[term-spinal-headache|the pressure in his head]] came back whenever he got up.",
+   "sources": [
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "Abend zu Bert legen und 9 Tage das Bett htiten~ well beim Aufstehen"
+    },
+    {
+     "key": "bier99",
+     "address": "https://zenodo.org/records/1428422/files/article.pdf",
+     "quote": "Um 12 Uhr traten heftige Kopfsehmerzen auf"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-pierce",
+   "part": "body",
+   "text": "He died on April 3, 2011.",
+   "sources": [
+    {
+     "key": "apsfPierce",
+     "address": "https://www.apsf.org/article/a-tribute-to-ellison-c-jeep-pierce-jr-md-the-beloved-founding-leader-of-the-apsf/",
+     "quote": "His passing on April 3, 2011, at age 82 was a tremendous loss"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-enflurane",
+   "part": "spec.gwp",
+   "text": "654",
+   "sources": [
+    {
+     "key": "gwpUba",
+     "address": "https://www.umweltbundesamt.de/system/files/document/2026-12_Global%20Warming%20Potential_GWP_AR4_AR5_AR6_Regulation2024-573_Homepage_english.pdf",
+     "quote": "HCFE-235ca2 (Enflurane) CHF2-O-CF2-CHFCl 583 654 654"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-ewing",
+   "part": "why",
+   "text": "Nobody was properly trained to use the catheter.",
+   "sources": [
+    {
+     "key": "ewingFai",
+     "address": "https://www.scotcourts.gov.uk/media/4cjcwbip/fai-gordon-ewing.pdf",
+     "quote": "no-one was adequately familiar with the device or properly trained in its use"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "hard-newborns-without-pain-relief",
+   "part": "body",
+   "text": "In 2020 Anand wrote that medicine had denied the pain of infants for over a century.",
+   "sources": [
+    {
+     "key": "anand2020",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8975229",
+     "quote": "the denial of infant pain that was entrenched in medical practice and experimental science for over a century"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-mexico",
+   "part": "body",
+   "text": "They had no record of the exact day, so they chose November 20.",
+   "sources": [
+    {
+     "key": "mexCollege",
+     "address": "https://www.medigraphic.com/pdfs/rma/cma-2013/cma132k.pdf",
+     "quote": "faltos de datos para designar la fecha exacta de fundación de la organización, tomamos el 20 de noviembre de 1934"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-india",
+   "part": "body",
+   "text": "Mahatma Gandhi was given chloroform by a doctor named Date in Pune in 1924, for the removal of his appendix.",
+   "sources": [
+    {
+     "key": "wfsaIndia",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-journey-of-anaesthesia-in-India.pdf",
+     "quote": "in 1924, when Mahatma Gandhi underwent appendicectomy at Sassoon Hospital, Pune, under chloroform anaesthesia administered by Dr. Date"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-chesterfield",
+   "part": "body",
+   "text": "Holywell House, once part of the hospital, is a listed building of the early 19th century.",
+   "sources": [
+    {
+     "key": "che4",
+     "address": "https://her.derbyshire.gov.uk/Monument/MDR23372",
+     "quote": "HOLYWELL HOUSE (NOW PART OF CHESTERFIELD AND NORTH DERBYSHIRE ROYAL HOSPITAL)"
+    },
+    {
+     "key": "che4",
+     "address": "https://her.derbyshire.gov.uk/Monument/MDR23372",
+     "quote": "Holywell House Medical Centre, Holywell Street, Chesterfield, an early 19th century building"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "event-1999-halothane-dental",
+   "part": "text",
+   "text": "A British committee advises that [[drug-halothane|halothane]] for children’s dental anesthesia be kept to [[case-dental-deaths|hospitals]].",
+   "sources": [
+    {
+     "key": "denholmFai",
+     "address": "https://www.scotcourts.gov.uk/media/xntppx1s/fai-darren-denholm.pdf",
+     "quote": "Committee on Safety of Medicines had, on 29 November 1999, advised that \"use of halothane in paediatric dental anaesthesia should be restricted to hospitals only\""
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-uganda",
+   "part": "body",
+   "text": "Most of them worked in Kampala and other towns.",
+   "sources": [
+    {
+     "key": "bulambaUganda",
+     "address": "https://nru.uncst.go.ug/bitstreams/431ce7cb-c825-4d10-a8ea-e4d9a66f5b08/download",
+     "quote": "with most providers located in Kampala and other urban centres"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-walker",
+   "part": "body",
+   "text": "Born in Wigtown, Scotland, she graduated in medicine in 1913 and served with the army medical corps in Malta.",
+   "sources": [
+    {
+     "key": "scieloWalker",
+     "address": "https://scielo.br/j/anp/a/tvsSmHLhT3TJy3JwSwNVCkF/?lang=en",
+     "quote": "Mary Broadfoot Walker was born in Croft-an-Righ, Wigtown, Scotland"
+    },
+    {
+     "key": "scieloWalker",
+     "address": "https://scielo.br/j/anp/a/tvsSmHLhT3TJy3JwSwNVCkF/?lang=en",
+     "quote": "she joined the Royal Army Medical Corps and served at the 63 rd General Hospital in Malta"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "idea-apgar",
+   "part": "body",
+   "text": "Scores at one and five minutes became the standard.",
+   "sources": [
+    {
+     "key": "apg",
+     "address": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
+     "quote": "Eventually, the one- and five-minute Apgar Score became standard."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-sevoflurane",
+   "part": "works",
+   "text": "Drugs of this kind strengthen GABA, which quiets nerve cells, block NMDA receptors, which excite them, or do both.",
+   "sources": [
+    {
+     "key": "labSev",
+     "address": "https://www.rxabbvie.com/pdf/ultanepi.pdf",
+     "quote": "anesthetic and sedation drugs that block NMDA receptors and/or potentiate GABA activity"
+    },
+    {
+     "key": "gabaRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11695389",
+     "quote": "Gamma aminobutyric acid (GABA) is the main inhibitory neurotransmitter in the central nervous system."
+    },
+    {
+     "key": "chau",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2989583",
+     "quote": "NMDA receptors are slow-acting excitatory receptors"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "job-nurse-anesthetists",
+   "part": "body",
+   "text": "The national association of nurse anesthetists grew out of its society of graduates.",
+   "sources": [
+    {
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "In 1923 Hodgins organized the Alumnae Association of the Lakeside School of Anesthesia, which became the nucleus for the American Association of Nurse Anesthetists."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-lipid-rescue",
+   "part": "why",
+   "text": "They suggested that it might one day treat this poisoning in people.",
+   "sources": [
+    {
+     "key": "weinb98",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9579517/",
+     "quote": "These results suggest a potential application for lipid infusion in treating cardiotoxicity resulting from bupivacaine."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "hard-nazi-rule",
+   "part": "body",
+   "text": "The humiliation went on in exile, and he killed himself.",
+   "sources": [
+    {
+     "key": "goerigPorten",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/25185861/",
+     "quote": "even in the so-called safe exile, degrading treatment and humiliation continued for Ernst von der Porten and his family"
+    },
+    {
+     "key": "goerigPorten",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/25185861/",
+     "quote": "He eventually evaded this situation by committing suicide"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-severinghaus",
+   "part": "body",
+   "text": "As a resident he had [[person-safar|Peter Safar]] try out [[drug-sux|succinylcholine]] on him, and to his surprise he stopped breathing for a time.",
+   "sources": [
+    {
+     "key": "sevSelf",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3850914",
+     "quote": "I persuaded my co-resident Peter Safar to test, on me, a small dose"
+    },
+    {
+     "key": "sevSelf",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3850914",
+     "quote": "min of unexpected apnea"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-tribromoethanol",
+   "part": "body",
+   "text": "The German chemists Richard Willstätter and Walther Duisberg made it in 1923.",
+   "sources": [
+    {
+     "key": "avertin",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+     "quote": "Als mögliches Narkotikum wurde Avertin 1923 von den Chemikern Richard Willstätter (1872-1942) und Walther Duisberg (1892-1964) synthetisiert."
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "developed German chemists Professor Richard Willstätter"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "hard-long-enslaved-patients",
+   "part": "one",
+   "text": "The third person operated on under ether by Crawford Long was an enslaved boy, and the record names his owner and not him.",
+   "sources": [
+    {
+     "key": "long1849",
+     "address": "https://archive.org/stream/southmed1849medi/southmed1849medi_djvu.txt",
+     "quote": "was on a negro boy, the property of Mrs. S. Hemphill, who resides nine miles from Jefferson"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-oliceridine",
+   "part": "spec.who",
+   "text": "Not on the 2025 list",
+   "sources": [
+    {
+     "key": "whoEml",
+     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
+     "quote": "Opioid analgesics"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-rupa-bai",
+   "part": "body",
+   "text": "She retired in about 1920, and an author who tried to trace her after that found nothing.",
+   "sources": [
+    {
+     "key": "ijaRupa",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2933491",
+     "quote": "All my efforts failed to trace her career after her retirement in about 1920 A.D"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-tribromoethanol",
+   "part": "body",
+   "text": "Hexobarbital, introduced in 1933, pushed it aside as an injected anesthetic, a year before [[drug-thiopental|thiopental]] reached patients.",
+   "sources": [
+    {
+     "key": "avertin",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+     "quote": "Als Injektionsnarkose war Avertin ohnehin schon durch das 1933 eingeführte Hexobarbital verdrängt worden"
+    },
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1934 Thiopentone (Pentothal / \"Truth Serum\") first used for induction"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "doc-letheon-circular",
+   "part": "body",
+   "text": "Morton then told the surgeons what it was.",
+   "sources": [
+    {
+     "key": "letheonCircular",
+     "address": "https://archive.org/stream/66950130R.nlm.nih.gov/66950130R_djvu.txt",
+     "quote": "In this he declared his willingness to make known to us the article employed"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "hard-prisoners-and-patients",
+   "part": "body",
+   "text": "In Germany and the lands it occupied, [[hard-nazi-rule|at least 15,750 people]] are known to have been victims of experiments under the Nazis.",
+   "sources": [
+    {
+     "key": "weindling16",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4822534",
+     "quote": "Human experiments were more extensive than often assumed with a minimum of 15,750 documented victims"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "doc-davy-researches",
+   "part": "body",
+   "text": "The gas eased the pain of his inflamed gum, and near the end he wrote that it “appears capable of destroying physical pain”.",
+   "sources": [
+    {
+     "key": "davyRes",
+     "address": "https://gutenberg.org/cache/epub/66955/pg66955-images.html",
+     "quote": "The pain always diminished after the first four or five inspirations"
+    },
+    {
+     "key": "davyRes",
+     "address": "https://gutenberg.org/cache/epub/66955/pg66955-images.html",
+     "quote": "As nitrous oxide in its extensive operation appears capable of destroying physical pain"
+    },
+    {
+     "key": "davyRes",
+     "address": "https://gutenberg.org/cache/epub/66955/pg66955-images.html",
+     "quote": "I experienced an extensive inflammation of the gum, accompanied with great pain"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-snow",
+   "part": "body",
+   "text": "[[doc-snow-ether|His book]] on ether came out in 1847.",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Publication of John Snow's On the Inhalation of the Vapour of Ether in Surgical Operations"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-heart",
+   "part": "body",
+   "text": "At the Mayo Clinic, John Kirklin’s team rebuilt the Gibbon machine and in March 1955 repaired a heart defect in a girl of five.",
+   "sources": [
+    {
+     "key": "mayoMoffitt",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/PIONEE1.pdf",
+     "quote": "was successfully used in March 1955 as Kirklin repaired a ventricular septal defect in a 5-year-old girl"
+    },
+    {
+     "key": "jeffGibbon",
+     "address": "https://library.jefferson.edu/archives/collections/highlights/Gibbon",
+     "quote": "The Mayo Clinic further developed the “Mayo Gibbon-type oxygenator”"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-papua-new-guinea",
+   "part": "body",
+   "text": "In September 1871 the Russian scientist Nikolai Miklouho-Maclay gave [[drug-chloroform|chloroform]] to his traveling companion, a Polynesian who was already dying.",
+   "sources": [
+    {
+     "key": "wfsaPng",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Development-of-anaesthesia-in-Papua-New-Guinea.pdf",
+     "quote": "Nikolai Miklouho-Maclay (1846-1888) was a Russian"
+    },
+    {
+     "key": "wfsaPng",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Development-of-anaesthesia-in-Papua-New-Guinea.pdf",
+     "quote": "He administered chloroform to a dying"
+    },
+    {
+     "key": "wfsaPng",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Development-of-anaesthesia-in-Papua-New-Guinea.pdf",
+     "quote": "Polynesian who was his travelling companion in"
+    },
+    {
+     "key": "wfsaPng",
+     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Development-of-anaesthesia-in-Papua-New-Guinea.pdf",
+     "quote": "September 1871. The patient died immediately"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "idea-aldrete",
+   "part": "body",
+   "text": "The model was the [[idea-apgar|Apgar score]] for newborn babies.",
+   "sources": [
+    {
+     "key": "pacuTools",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811074",
+     "quote": "inspired by the neonatal Apgar scoring system"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "field-animals",
+   "part": "body",
+   "text": "People got curare in surgery only in the 1940s.",
+   "sources": [
+    {
+     "key": "jonesVet",
+     "address": "https://revistas.um.es/analesvet/article/download/16901/16281/80661",
+     "quote": "In the early 1940’s"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "kit-cuff",
+   "part": "body",
+   "text": "[[person-guedel|Arthur Guedel]] and [[person-waters|Ralph Waters]] described it in 1928.",
+   "sources": [
+    {
+     "key": "lGuedel",
+     "address": "https://litfl.com/arthur-ernest-guedel/",
+     "quote": "describing their practical cuffed endotracheal tube."
+    },
+    {
+     "key": "lWaters",
+     "address": "https://litfl.com/ralph-m-waters/",
+     "quote": "described a cuffed intratracheal catheter for closed-circuit inhalational anaesthesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-epinephrine",
+   "part": "works",
+   "text": "[[drug-vasopressin|Vasopressin]] narrows them through a different receptor.",
+   "sources": [
+    {
+     "key": "labVaso",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1147beb-743e-4c62-8927-91192447f8b8",
+     "quote": "Vasopressin causes vasoconstriction by binding to V 1 receptors on vascular smooth muscle"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "place-morton-grave",
+   "part": "disagree",
+   "text": "A medical journal gives the first line as “inventor and revealer of inhalation anaesthesia”.",
+   "sources": [
+    {
+     "key": "morimr",
+     "address": "https://storage.imrpress.com/IMR/hmed/application/10.12968/hmed.2018.79.7.417.pdf",
+     "quote": "Inventor and revealer of inhalation anaesthesia: before whom, surgery was agony"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "hard-race-and-pain",
+   "part": "body",
+   "text": "In 2016 a study asked white medical students and residents about false ideas, such as that Black people have thicker skin.",
+   "sources": [
+    {
+     "key": "hoffman16",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/27044069/",
+     "quote": "half of a sample of white medical students and residents endorsed these beliefs"
+    },
+    {
+     "key": "hoffman16",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/27044069/",
+     "quote": "\"black people's skin is thicker than white people's skin\""
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "case-zion",
+   "part": "happened",
+   "text": "Her father, Sidney Zion, sued the hospital on behalf of her estate.",
+   "sources": [
+    {
+     "key": "zionApp",
+     "address": "https://static.case.law/ad2d/183/cases/0386-01.json",
+     "quote": "Sidney E. Zion, as Administrator of the Estate of Libby Zion, Deceased, Respondent, v. New York Hospital"
+    },
+    {
+     "key": "zionPenn",
+     "address": "https://pennstatelawreview.org/?p=4191",
+     "quote": "Sidney Zion and his Battle for Change"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-diazepam",
+   "part": "spec.maker",
+   "text": "Roche (Valium)",
+   "sources": [
+    {
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1959 Diazepam (Valium) synthesized (see 1960 & 1963) Leo Sternbach (Hoffmann-LaRoche)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-ibn-sina",
+   "part": "body",
+   "text": "His explanation of how opium works was wrong, since he thought that it cooled the nerves.",
+   "sources": [
+    {
+     "key": "canonOpium",
+     "address": "https://hrcak.srce.hr/file/156368",
+     "quote": "Opioids are drugs which prevent nerves to conduct painful sensory impulses due to its cooling effect"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "Source only says the physician explained opium's action by cooling the nerves under the humors theory. It never calls that explanation wrong; that judgment is added.",
+   "fixed": "Attributed the explanation to Ibn Sina and removed the judgment. Added the passage identifying his account."
+  },
+  {
+   "ref": "hard-executions",
+   "part": "body",
+   "text": "It says that an execution is not the practice of medicine in any form, and should not need an anesthesiologist or any other doctor.",
+   "sources": [
+    {
+     "key": "asaExec",
+     "address": "https://asahq.org/standards-and-practice-parameters/statement-on-physician-nonparticipation-in-legally-authorized-executions",
+     "quote": "capital punishment in any form is not the practice of medicine"
+    },
+    {
+     "key": "asaExec",
+     "address": "https://asahq.org/standards-and-practice-parameters/statement-on-physician-nonparticipation-in-legally-authorized-executions",
+     "quote": "legal execution should not necessitate participation by an anesthesiologist or any other physician"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-midazolam",
+   "part": "works",
+   "text": "Midazolam strengthens GABA, the main signal that quiets nerve cells.",
+   "sources": [
+    {
+     "key": "labMid",
+     "address": "https://www.medsafe.govt.nz/PROFS/Datasheet/m/MidazolaminjPfizer.pdf",
+     "quote": "The mechanism of action of midazolam includes potentiation of GABA activity."
+    },
+    {
+     "key": "gabaRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11695389",
+     "quote": "Gamma aminobutyric acid (GABA) is the main inhibitory neurotransmitter in the central nervous system."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "country-brazil",
+   "part": "body",
+   "text": "He also opened the first intensive care unit in the district of the capital, Brasília.",
+   "sources": [
+    {
+     "key": "magaVieira",
+     "address": "https://scielo.br/j/rba/a/zXpx5b5sRYXfvkLWvDnY77b/?lang=en",
+     "quote": "At that time, there was no ICU in the Federal District"
+    },
+    {
+     "key": "magaVieira",
+     "address": "https://scielo.br/j/rba/a/zXpx5b5sRYXfvkLWvDnY77b/?lang=en",
+     "quote": "Zairo set up an ICU with four beds"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "drug-bupivacaine",
+   "part": "body",
+   "text": "Bo af Ekenstam was a chemist there, and he published the chemistry in 1957.",
+   "sources": [
+    {
+     "key": "flaten",
+     "address": "https://tidsskriftet.no/node/61798/pdf",
+     "quote": "Local Anaesthetics I. N-Alkyl Pyrrolidine and N-Alkyl Piperidine Carboxyloxic Acid Amides."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "person-eger",
+   "part": "body",
+   "text": "It is the concentration of gas in the lungs that stops half of patients from moving when something painful is done to them.",
+   "sources": [
+    {
+     "key": "lEger",
+     "address": "https://litfl.com/edmond-i-eger-ii/",
+     "quote": "minimal alveolar concentration of anesthetic at 1 atmosphere that produces immobility in 50 per cent of those patients"
+    },
+    {
+     "key": "lEger",
+     "address": "https://litfl.com/edmond-i-eger-ii/",
+     "quote": "exposed to a noxious stimulus"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  }
+ ]
+}
