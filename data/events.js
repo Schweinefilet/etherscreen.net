@@ -12,7 +12,7 @@ const EVENTS = [
   { id: "1846-james-robinson-gives", on: "1846-12-19", kind: "First", text: "The dentist James Robinson gives [[drug-ether|ether]] in London and pulls a tooth.", sources: ["asa"] },
   { id: "1846-william-scott-in", on: "1846-12-21", kind: "First", text: "Robert Liston amputates a leg under [[drug-ether|ether]] at University College Hospital. William Scott had operated with ether in Dumfries two days earlier, as he reported in 1872.", sources: ["asa", "hekRobinson"] },
   { id: "1847-first-reported-ether", on: "1847-07-10", kind: "Death", text: "Alexis Montigny, a blacksmith in Auxerre, France, dies in the first reported death under [[drug-ether|ether]].", sources: ["asa"] },
-  { id: "1847-simpson", on: "1847-11-04", kind: "Drug", text: "[[person-simpson|James Young Simpson]] tries [[drug-chloroform|chloroform]] on himself.", sources: ["wawersik", "asa"] },
+  { id: "1847-simpson", on: "1847-11-04", kind: "Drug", text: "[[person-simpson|James Young Simpson]] tries [[drug-chloroform|chloroform]] on himself and some of his dinner guests in Edinburgh.", sources: ["wawersik", "asa"] },
   { id: "1848-greener", on: "1848-01-28", kind: "Death", text: "[[case-greener|Hannah Greener]], aged 15, dies under [[drug-chloroform|chloroform]].", sources: ["wawersik"] },
   { id: "1853-snow", on: "1853", kind: "First", text: "[[person-snow|John Snow]] gives [[drug-chloroform|chloroform]] to Queen Victoria.", sources: ["hektSnow", "asa"] },
   { id: "1884-koller", on: "1884-09-15", kind: "Drug", text: "[[person-koller|Carl Koller’s]] findings on [[drug-cocaine|cocaine]] and the eye are presented in Heidelberg.", sources: ["lKoller"] },

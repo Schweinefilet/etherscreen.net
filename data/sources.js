@@ -1115,7 +1115,6 @@ const SOURCES = {
   poznakMeth: ["Van Poznak and others, Methoxyflurane as an anesthetic for neurological surgery, Journal of Neurosurgery, 1960 (record)", "https://pubmed.ncbi.nlm.nih.gov/14434597/", "A"],
   savMiva: ["Savarese and others, The clinical neuromuscular pharmacology of mivacurium chloride, Anesthesiology, 1988", "https://pubmed.ncbi.nlm.nih.gov/2967039/", "A"],
   kalendaSuf: ["Kalenda and Scheijgrond, Anaesthesia with sulfentanil in arteriography, Der Anaesthesist, 1976", "https://pubmed.ncbi.nlm.nih.gov/7967/", "A"],
-  laurentPro: ["Laurent, Clinical observations on the use of prostigmin in the treatment of myasthenia gravis, BMJ, 1935 (record)", "https://pubmed.ncbi.nlm.nih.gov/20778906/", "A"],
   dobkinFor: ["Dobkin and others, Clinical and laboratory evaluation of a new inhalation anaesthetic, Forane, Canadian Anaesthetists’ Society Journal, 1971", "https://pubmed.ncbi.nlm.nih.gov/5578584/", "A"],
   eganRemi: ["Egan and others, The pharmacokinetics of remifentanil in healthy adult male volunteers, Anesthesiology, 1993", "https://pubmed.ncbi.nlm.nih.gov/7902032/", "A"],
   inhnEhrhart: ["International Network for the History of Neuropsychopharmacology, on Gustav Ehrhart and Hoechst", "https://inhn.org/inhn-projects/ebooks/default-title-5/default-title", "B"],
@@ -1140,5 +1139,10 @@ const SOURCES = {
   pandya21: ["Pandya and others, The Origins, Evolution, and Spread of Anesthesia Monitoring Standards, 2021", "https://pubmed.ncbi.nlm.nih.gov/32665466/", "B"],
   pagesReprint: ["Pagés, Metameric anesthesia, 1921, reprinted 1991 (record)", "https://pubmed.ncbi.nlm.nih.gov/1792403/", "A"],
   prioreschi03: ["Prioreschi, Medieval anesthesia, the spongia somnifera, Medical Hypotheses, 2003", "https://pubmed.ncbi.nlm.nih.gov/12888306/", "B"],
-  juvin00: ["Juvin and Desmonts, The ancestors of inhalational anesthesia, the Soporific Sponges, Anesthesiology, 2000 (record)", "https://pubmed.ncbi.nlm.nih.gov/10861170/", "B"]
+  juvin00: ["Juvin and Desmonts, The ancestors of inhalational anesthesia, the Soporific Sponges, Anesthesiology, 2000 (record)", "https://pubmed.ncbi.nlm.nih.gov/10861170/", "B"],
+  hpraRobinul: ["Robinul, withdrawn medicines, Health Products Regulatory Authority, Ireland", "https://www.hpra.ie/find-a-medicine/for-human-use/withdrawn-medicines/details/14638", "A"],
+  openDropFilm: ["Wellcome Collection, Open drop ether, training film, catalog record", "https://wellcomecollection.org/works/xe9csvw8", "B"],
+  patBofors: ["US patent 2,799,679, Ekenstam and Egnér for Bofors, 1957", "https://patents.google.com/patent/US2799679A/en", "A"],
+  oshaWag: ["OSHA, Anesthetic Gases, Guidelines for Workplace Exposures", "https://www.osha.gov/waste-anesthetic-gases/workplace-exposures-guidelines", "A"],
+  welliver09: ["Welliver and colleagues, Discovery, development, and clinical application of sugammadex sodium, Drug Des Devel Ther, 2009", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2761174", "B"]
 };

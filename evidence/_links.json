@@ -5591,11 +5591,6 @@
   "checked": "2026-12-26",
   "ok": true
  },
- "laurentPro": {
-  "url": "https://pubmed.ncbi.nlm.nih.gov/20778906/",
-  "checked": "2026-12-26",
-  "ok": true
- },
  "dobkinFor": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/5578584/",
   "checked": "2026-12-26",
@@ -5742,6 +5737,31 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/10861170/",
   "checked": "2026-12-26",
   "status": 203,
+  "ok": true
+ },
+ "hpraRobinul": {
+  "url": "https://www.hpra.ie/find-a-medicine/for-human-use/withdrawn-medicines/details/14638",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "openDropFilm": {
+  "url": "https://wellcomecollection.org/works/xe9csvw8",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "patBofors": {
+  "url": "https://patents.google.com/patent/US2799679A/en",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "oshaWag": {
+  "url": "https://www.osha.gov/waste-anesthetic-gases/workplace-exposures-guidelines",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "welliver09": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2761174",
+  "checked": "2026-12-26",
   "ok": true
  }
 }

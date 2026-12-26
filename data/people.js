@@ -50,7 +50,7 @@ const PEOPLE = [
 {
   id: "koller", name: "Carl Koller", life: "1857 to 1944", born: 1857, died: 1944, country: "Austria, then United States", base: "AT",
   one: "Carl Koller showed in 1884 that cocaine numbs the eye.",
-  body: "Koller met Sigmund Freud as a medical student in Vienna, and the two tested [[drug-cocaine|cocaine]] on themselves. Koller put it in a frog’s eye and then in his own, and found that the surface lost all feeling. He could not get to the congress in Heidelberg that September, so Josef Brettauer presented the work for him.\n\nIn January 1885 an antisemitic remark at the hospital led to a duel with a colleague. Koller moved to the United States in 1888 and later led eye care at Mount Sinai Hospital in New York. Ten years after that move [[person-bier|August Bier]] used cocaine for the first spinal anesthetic.",
+  body: "Koller met Sigmund Freud as a medical student in Vienna, and the two tested [[drug-cocaine|cocaine]] on themselves. In 1884, as a young doctor at the general hospital in Vienna, Koller put it in a frog’s eye and then in his own, and found that the surface lost all feeling. He could not get to the congress in Heidelberg that September, so Josef Brettauer presented the work for him.\n\nIn January 1885 an antisemitic remark at the hospital led to a duel with a colleague. Koller moved to the United States in 1888 and later led eye care at Mount Sinai Hospital in New York. Ten years after that move [[person-bier|August Bier]] used cocaine for the first spinal anesthetic.",
   sources: ["asa", "aaoKoller", "lKoller", "pbsKoller", "redmanCoc"]
 },
 {

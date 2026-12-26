@@ -71,6 +71,10 @@ export function setup(c) {
   /* Waveforms: line drawings made here from the descriptions in the data */
   const waves = () => page('Waveforms', '<p>Drawings of what the monitor shows, made in code from published descriptions. They are not recordings.</p>') + d.WAVEFORMS.map(w => box(w.name, `<svg class="wave" viewBox="0 0 640 150" role="img" aria-label="${esc(w.alt)}"><path class="grid" d="M0 130H640M0 30H640"/><path class="line" d="${w.path}"/></svg><div class="body"><p>${link(w.text)} <span class="src">[${w.sources.map((k, i) => `<a href="${esc(d.SOURCES[k][1])}" aria-label="${i + 1}, source: ${esc(d.SOURCES[k][0])}">${i + 1}</a>`).join(', ')}]</span></p></div>`, '', w.id)).join('');
 
+  // The open data: one JSON and one CSV file for each table. The same list makes the files and the page that explains them.
+  const tables = () => [...Object.entries(KINDS), ...Object.entries(ROWS)].filter(([k, K]) => k !== 'page' && d[K.list].length).map(([k, K]) => [K.file, k === 'term' ? 'Terms' : k === 'event' ? 'Timeline' : k === 'news' ? 'News' : k === 'country' ? 'Written histories of countries' : K.title, K]);
+  const downloads = () => `<ul class="links">${[...tables(), ['workforce', 'Who gives anesthesia, by country'], ['sources', 'Sources']].map(([f, t]) => `<li>${t}: <a href="/data/${f}.json">JSON</a>, <a href="/data/${f}.csv">CSV</a></li>`).join('')}</ul>`;
+
   const siteText = (id, title, html, desc) => ({ path: id, title, section: 'This site', desc, active: id, body: page(title, `<div class="body">${html}</div>`) });
 
   const nav = () => [
@@ -107,12 +111,12 @@ export function setup(c) {
     if (hasTrees) out.push({ path: 'trees', title: 'Family trees', section: 'Drugs', desc: 'Which anesthetic drug came from which.', active: 'trees', body: trees() });
     out.push({ path: 'compare', title: 'Compare', section: 'This site', desc: 'Two drugs, two people or two countries side by side.', active: 'compare', scripts: ['compare.js'], body: page('Compare', '<div class="f"><select id="ca" aria-label="First"></select><select id="cb" aria-label="Second"></select></div><div id="co"><noscript><p>This page needs JavaScript. The same facts are on each entry.</p></noscript></div>') });
     if (d.WAVEFORMS.length) out.push({ path: 'waveforms', title: 'Waveforms', section: 'Practice', desc: 'What the traces on the monitor look like and what they mean.', active: 'waveforms', body: waves() });
-    for (const s of d.SITE_PAGES ?? []) out.push(siteText(s.id, s.title, s.html.replace(/\{(\w+)\}/g, (_, k) => ({ entries: all.filter(e => e.kind !== 'page').length, sources: Object.keys(d.SOURCES).length, noted: all.filter(e => e.kind !== 'page' && c.ledger(e.kind, e.x.id)).length, drugs: d.DRUGS.length, dosed: d.DRUGS.filter(x => x.dose).length })[k] ?? '') + (s.id === 'changes' ? (d.CHANGES ?? []).map(x => `<p><b>${when(x.on)}</b><br>${link(x.text)}</p>`).join('') : ''), s.desc));
+    for (const s of d.SITE_PAGES ?? []) out.push(siteText(s.id, s.title, s.html.replace(/\{(\w+)\}/g, (_, k) => ({ entries: all.filter(e => e.kind !== 'page').length, sources: Object.keys(d.SOURCES).length, noted: all.filter(e => e.kind !== 'page' && c.ledger(e.kind, e.x.id)).length, drugs: d.DRUGS.length, dosed: d.DRUGS.filter(x => x.dose).length, downloads: downloads() })[k] ?? '') + (s.id === 'changes' ? (d.CHANGES ?? []).map(x => `<p id="${x.on}"><b>${when(x.on)}</b><br>${link(x.text)}</p>`).join('') : ''), s.desc));
     return out;
   };
 
   /* Files the scripts load when they need them, the feed and the open data */
-  const files = () => {
+  const files = made => {
     const f = {}, fold = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ø/gi, 'o').replace(/[‘’]/g, "'").toLowerCase();
     const common = new Set('the a an of in on at to for and or was were is are it its he she his her they their that this with by from as be had has have not but who which when after before into than then them no one two first more most other said'.split(' '));
     const keys = t => [...new Set(fold(bare(t)).match(/[a-z0-9]{3,}/g) ?? [])].filter(w => !common.has(w)).join(' ');
@@ -120,18 +124,20 @@ export function setup(c) {
       ...all.filter(e => e.kind !== 'page').map(({ kind, x, ref }) => [c.href(ref), x.name, KINDS[kind].title, bare(x.one), keys([x.spec?.aka, x.who, x.year, x.country, x.where, x.life].filter(Boolean).join(' ')), keys(partsOf(kind, x).map(p => p[1]).join(' '))]),
       ...d.TERMS.map(t => [`/terms/#${t.id}`, t.name, 'Terms', short(t.text, 120), '', keys(t.text)]),
       ...known.filter(p => !written[p.id]).map(p => [`/countries/${p.id}/`, p.name, 'Countries', `${p.value} doctors per 100,000 people`, '', '']),
-      ...d.PAGES_TEXT.map(x => [`/${x.id}/`, x.name, 'Pages', bare(x.one), '', keys(x.body)]), ...[...(hasTrees ? [['trees', 'Family trees']] : []), ['reports', 'Formulary reports'], ['graveyard', 'The graveyard'], ['timeline', 'Timeline'], ['waveforms', 'Waveforms'], ['about', 'About'], ['corrections', 'Corrections'], ['data', 'Open data'], ['compare', 'Compare']].map(([p, n]) => [`/${p}/`, n, 'Pages', '', '', '']),
-      ...d.EVENTS.map(e => ['/timeline/', when(e.on), 'Timeline', bare(e.text), '', keys(e.text)])
+      // Every page that is not an entry, a country or the front page, taken from what was built, so that none is missed and none is made up
+      ...made.filter(p => p.path && p.path !== '404' && !p.path.includes('/')).map(p => { const x = d.PAGES_TEXT.find(t => t.id === p.path); return [`/${p.path}/`, p.title, 'Pages', p.desc ?? '', '', x ? keys(x.body) : '']; }),
+      ...d.EVENTS.map(e => [`/timeline/#${e.id}`, when(e.on), 'Timeline', bare(e.text), '', keys(e.text)]),
+      ...news.map(n => [`/news/#${n.id}`, n.title, 'News', short(n.text, 120), String(n.date.slice(-4)), keys(n.text)])
     ];
     f['js/previews.json'] = Object.fromEntries([...all.filter(e => e.kind !== 'page').map(({ x, ref }) => [ref, bare(x.one)]), ...d.TERMS.map(t => ['term-' + t.id, short(t.text, 180)])]);
     f['js/compare.json'] = compareIndex();
     f['js/world.json'] = { width: d.WORLD.width, height: d.WORLD.height, places: Object.fromEntries(places.map(p => [p.code, { name: p.name, id: p.value !== undefined ? p.id : undefined, shape: p.shape, dot: p.dot, doctors: p.doctors, rate: p.rate, others: p.others, rate2016: p.rate2016, survey: p.survey, from: p.from }])) };
     f['js/home.json'] = { today: inFull.map(e => [e.on, link(e.text)]), drug: d.DRUGS.map(x => dayCard('drug', x)), person: d.PEOPLE.map(x => dayCard('person', x)), case: d.CASES.map(x => dayCard('case', x)), term: d.TERMS.map(x => dayCard('term', x)), all: all.filter(e => e.kind !== 'page').map(e => c.href(e.ref)) };
-    const iso = t => new Date(t).toISOString(), items = [...news.map(n => ({ id: `${c.SITE}/news/#${n.id}`, t: n.title, u: n.url, on: iso(n.date), s: bare(n.text) })), ...(d.CHANGES ?? []).map(x => ({ id: `${c.SITE}/changes/#${x.on}`, t: 'New on the site', u: `${c.SITE}/changes/`, on: iso(x.on), s: bare(x.text) }))].sort((x, y) => y.on.localeCompare(x.on)).slice(0, 40);
+    const iso = t => new Date(t).toISOString(), items = [...news.map(n => ({ id: `${c.SITE}/news/#${n.id}`, t: n.title, u: n.url, on: iso(n.date), s: bare(n.text) })), ...(d.CHANGES ?? []).map(x => ({ id: `${c.SITE}/changes/#${x.on}`, t: 'New on the site', u: `${c.SITE}/changes/#${x.on}`, on: iso(x.on), s: bare(x.text) }))].sort((x, y) => y.on.localeCompare(x.on)).slice(0, 40);
     f['feed.xml'] = `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>etherscreen.net</title><id>${c.SITE}/</id><link href="${c.SITE}/"/><link rel="self" href="${c.SITE}/feed.xml"/><updated>${items[0]?.on ?? iso(Date.now())}</updated><author><name>etherscreen.net</name></author>\n${items.map(i => `<entry><title>${esc(i.t)}</title><id>${esc(i.id)}</id><link href="${esc(i.u)}"/><updated>${i.on}</updated><summary>${esc(i.s)}</summary></entry>`).join('\n')}\n</feed>\n`;
     const csv = rows => { const h = [...new Set(rows.flatMap(r => Object.keys(r)))]; return [h.join(','), ...rows.map(r => h.map(k => { const v = r[k] === undefined ? '' : String(typeof r[k] === 'object' ? JSON.stringify(r[k]) : r[k]); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; }).join(','))].join('\n') + '\n'; };
     const clean = x => Object.fromEntries(Object.entries(x).filter(([, v]) => v !== undefined).map(([k, v]) => [k, typeof v === 'string' ? bare(v) : k === 'spec' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, bare(b)])) : v]));
-    for (const [k, K] of [...Object.entries(KINDS), ...Object.entries(ROWS)]) if (k !== 'page' && d[K.list].length) { const l = d[K.list].map(clean); f[`data/${K.file}.json`] = l; f[`data/${K.file}.csv`] = csv(l); }
+    for (const [file, , K] of tables()) { const l = d[K.list].map(clean); f[`data/${file}.json`] = l; f[`data/${file}.csv`] = csv(l); }
     const wf = known.map(p => ({ code: p.code, name: p.name, doctors: p.doctors, rate: p.rate, others: p.others, rate2016: p.rate2016, survey: p.survey, from: p.from })); f['data/workforce.json'] = wf; f['data/workforce.csv'] = csv(wf);
     const src = Object.entries(d.SOURCES).map(([key, s]) => ({ key, label: s[0], address: s[1], grade: s[2] })); f['data/sources.json'] = src; f['data/sources.csv'] = csv(src);
     return f;

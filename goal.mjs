@@ -2,6 +2,7 @@
 //   node goal.mjs              runs all 16 gates and exits 0 only when all pass
 //   node goal.mjs --only=2,12  runs some of them
 //   node goal.mjs --selftest   plants one fault per gate in a copy and shows that each is caught
+//   node goal.mjs --copy       only makes the built copy the gates read, and prints where it is. Pass it on as GOAL_COPY, and delete it after
 //   node goal.mjs --all        prints every problem instead of the first few
 import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync, cpSync, rmSync, mkdtempSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -266,7 +267,7 @@ async function selftest() {
   const base = mkdtempSync(join(tmpdir(), 'goal-')); let caught = 0;
   for (const n of Object.keys(FAULTS)) {
     const [what, plant, sign, , page] = FAULTS[n], copy = join(base, 'g' + n);
-    cpSync(ROOT, copy, { recursive: true, filter: f => !/\/\.git(\/|$)|node_modules/.test(f) });
+    cpSync(BASE, copy, { recursive: true });
     if (page) process.env.PAGES = page; else delete process.env.PAGES;
     if (n === '6') process.env.PAGES = PAGE;
     shared = {};
@@ -281,9 +282,23 @@ async function selftest() {
   process.exit(caught === 16 ? 0 : 1);
 }
 
-if (flag('selftest')) await selftest();
+// The gates read their own copy, built here from the working files. A preview or a second build that replaces dist/ in the middle of a run cannot take a page away from them.
+// GOAL_COPY names a copy that is already built, so that several runs can share one.
+function snapshot() {
+  if (process.env.GOAL_COPY) return process.env.GOAL_COPY;
+  const copy = mkdtempSync(join(tmpdir(), 'gates-'));
+  cpSync(ROOT, copy, { recursive: true, filter: f => !/\/(\.git|dist|node_modules|\.build-[^/]*)(\/|$)/.test(f.slice(ROOT.length)) });
+  const r = spawnSync(process.execPath, ['build.mjs'], { cwd: copy, encoding: 'utf8' });
+  process.on('exit', () => rmSync(copy, { recursive: true, force: true }));
+  if (r.status !== 0) { console.log('The build failed.\n' + r.stderr); process.exit(1); }
+  return copy;
+}
+const BASE = snapshot();
+
+if (flag('copy')) { process.removeAllListeners('exit'); console.log(BASE); }
+else if (flag('selftest')) await selftest();
 else {
-  const only = flag('only')?.split('=')[1]?.split(',') ?? Object.keys(GATES), res = await run(ROOT, only); let pass = 0;
+  const only = flag('only')?.split('=')[1]?.split(',') ?? Object.keys(GATES), res = await run(BASE, only); let pass = 0;
   for (const n of only) {
     const { bad, note, time } = res[n]; if (!bad.length) pass++;
     console.log(`${bad.length ? 'FAIL' : 'PASS'}  ${String(n).padStart(2)} ${GATES[n][0].padEnd(13)} ${bad.length ? `${bad.length} to fix. ` : ''}${note ?? ''}${time > 5000 ? ` (${Math.round(time / 1000)} s)` : ''}`);
