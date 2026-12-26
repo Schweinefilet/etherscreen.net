@@ -130,8 +130,8 @@ const DOCUMENTS = [
   id: "eger-mac", name: "Minimum Alveolar Anesthetic Concentration: A Standard of Anesthetic Potency", year: 1965, who: "Edmond Eger, Lawrence Saidman and Bernard Brandstater",
   link: "https://pubmed.ncbi.nlm.nih.gov/5844267/",
   one: "Edmond Eger and two colleagues proposed in this 1965 paper one measure for the strength of inhaled anesthetics.",
-  body: "The measure is the amount of gas in the lungs at which half of people do not move when cut. In 1963 [[person-eger|Eger]] and Giles Merkel had published a way to find equally strong doses of two gases. Doctors had judged depth until then by signs that changed from one gas to the next.\n\n[[idea-mac|MAC]] has been the standard measure since. It measures movement, and isoflurane was later found to stop movement by acting on the spinal cord and not the brain.",
-  sources: ["mac65", "macStat", "merkel63", "kissin23"]
+  body: "The measure is the amount of gas in the lungs at which half of people do not move when cut. In 1963 Merkel and [[person-eger|Eger]] had published a way to compare the strength of halothane and halopropane. Doctors had judged depth until then by signs that changed from one gas to the next.\n\n[[idea-mac|MAC]] has been the standard measure since. It measures movement, and isoflurane was later found to stop movement by acting on the spinal cord and not the brain.",
+  sources: ["mac65", "macStat", "merkel63", "kissin23", "ucsfEger"]
 },
 {
   id: "anand-fentanyl", name: "Randomised Trial of Fentanyl Anaesthesia in Preterm Babies Undergoing Surgery", year: 1987, who: "Kanwaljeet Anand and colleagues",

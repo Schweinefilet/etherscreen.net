@@ -41,7 +41,7 @@ const EVENTS = [
   { id: "1954-beecher-and-todd", on: "1954", kind: "Safety", text: "Beecher and Todd publish an anesthetic [[mortality|death rate]] of 1 in 1,560. It was six times as high in patients given [[drug-curare|curare]].", sources: ["bt", "miller"] },
   { id: "1956-halothane", on: "1956", kind: "Drug", text: "Doctors in Britain begin to use [[drug-halothane|halothane]], the first strong inhaled anesthetic that did not burn.", sources: ["natHalo"] },
   { id: "1960-melbourne", on: "1960", kind: "Safety", text: "Michael Denborough and Richard Lovell describe [[slang|malignant hyperthermia]] in the Lancet, after [[case-melbourne|a student]] says that ten of his relatives died under anesthesia.", sources: ["lDen"] },
-  { id: "1963-eger", on: "1963", kind: "Idea", text: "[[person-eger|Edmond Eger]] and Giles Merkel publish a way to compare the strength of inhaled drugs, which leads to [[slang|MAC]].", sources: ["lEger", "merkel63"] },
+  { id: "1963-eger", on: "1963", kind: "Idea", text: "Merkel and [[person-eger|Edmond Eger]] publish a way to compare the strength of [[drug-halothane|halothane]] and halopropane.", sources: ["lEger", "merkel63"] },
   { id: "1964-ketamine", on: "1964-08-03", kind: "Drug", text: "The first person receives an anesthetic dose of [[drug-ketamine|ketamine]].", sources: ["ket"] },
   { id: "1973-sudbury", on: "1973-05", kind: "Case", text: "Sudbury General admits the first patients to a new wing where [[case-sudbury|the gas pipes are mixed up]].", sources: ["cbcSudbury"] },
   { id: "1974-aoyagi", on: "1974", kind: "Kit", text: "[[person-aoyagi|Takuo Aoyagi]] publishes the principle of the [[kit-oximeter|pulse oximeter]].", sources: ["aoyagi"] },

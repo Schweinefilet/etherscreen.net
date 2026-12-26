@@ -139,7 +139,7 @@ const PEOPLE = [
 {
   id: "eger", name: "Edmond Eger II", life: "1930 to 2017", born: 1930, died: 2017, country: "United States", base: "US",
   one: "Edmond Eger gave anesthesia a standard way to compare the strength of inhaled drugs.",
-  body: "He was born in Chicago on September 3, 1930, and joined the University of California, San Francisco, in 1960. In 1963 he and Giles Merkel published a way to find doses of two inhaled drugs that are equally strong. In 1965 he and two colleagues proposed one measure for all of them, [[slang|MAC]], the minimum alveolar concentration. It is the amount of gas in the lungs that stops half of patients from moving.\n\nHe worked on early studies in people of [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]]. In his last two decades of research he tried to find out how inhaled anesthetics work. He died on August 26, 2017.",
+  body: "He was born in Chicago on September 3, 1930, and joined the University of California, San Francisco, in 1960. In 1963 he and Merkel published a way to compare the strength of [[drug-halothane|halothane]] and halopropane. In 1965 he and two colleagues proposed one measure for all of them, [[slang|MAC]], the minimum alveolar concentration. It is the amount of gas in the lungs that stops half of patients from moving.\n\nHe worked on early studies in people of [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]]. In his last two decades of research he tried to find out how inhaled anesthetics work. He died on August 26, 2017.",
   sources: ["lEger", "ucsfEger", "merkel63", "mac65"]
 },
 {
@@ -221,7 +221,7 @@ const PEOPLE = [
 },
 {
   id: "pages", name: "Fidel Pagés", life: "1886 to 1923", born: 1886, died: 1923, country: "Spain", base: "ES",
-  one: "Fidel Pagés published the first description of epidural anesthesia for operations on the trunk, in 1921.",
+  one: "In 1921 Fidel Pagés published the first account of epidural anesthesia in people at the level of the chest and lower back.",
   body: "Born into a wealthy family in Huesca, he became an army surgeon and served in North Africa. In peacetime he was a surgeon at the General Hospital of Madrid, and he founded a Spanish journal of surgery. One day, while giving a [[tech-spinal|spinal anesthetic]], he had the idea of stopping the needle before it pierced the membrane around the spinal fluid. The drug then numbed the nerves outside that membrane, and this is an [[tech-epidural|epidural]]. A first patient had a hernia repaired without discomfort.\n\nHis paper of 1921 appeared in Spanish and few people read it. He was 37 when he died in a car crash on the way home from a family vacation. [[person-dogliotti|Achille Dogliotti]] in Italy later described his own epidural and at first gave him no credit.",
   sources: ["chinnPages"]
 },
@@ -433,7 +433,7 @@ const PEOPLE = [
 {
   id: "laerdal", name: "Asmund Laerdal", life: "1913 to 1981", born: 1913, died: 1981, country: "Norway", base: "NO",
   one: "Asmund Laerdal, a toymaker in Stavanger, made the first Resusci Anne in 1960, the doll on which people learn mouth to mouth breathing.",
-  body: "He started a small printing business in 1940 and made children’s books, calendars and toys. His soft plastic doll Anne was toy of the year. In 1958 Norway’s civil defense asked him for a mask on which people could practice rescue breathing. He wanted to make a whole body, and the anesthesiologist Bjørn Lind told him whom to ask in America. In 1959 he took a model to [[person-safar|Peter Safar]] in Baltimore. The face came from the death mask of a young woman of Paris that was in his in-laws’ home.\n\nA spring was later added to the chest so that people could practice pressing the heart too. His company also made an improved version of [[person-ruben|Henning Ruben’s]] breathing bag.",
+  body: "He started a small printing business in 1940 and made children’s books, calendars and toys. His soft plastic doll Anne was toy of the year. In 1958 Norway’s civil defense asked him for a mask on which people could practice rescue breathing. He wanted to make a whole body, and the anesthesiologist Bjørn Lind told him whom to ask in America. In 1959 he took a model to [[person-safar|Peter Safar]] in Baltimore. The face came from the death mask of a young woman of Paris that was in his in-laws’ home.\n\nThe doll was later adapted for training in cardiopulmonary resuscitation (CPR). His company also made an improved version of [[person-ruben|Henning Ruben’s]] breathing bag.",
   disagree: "The memorial article gives his birth year as 1913, and the Science Museum in London gives 1916.",
   sources: ["safarLaerdal", "ntmLaerdal", "asa", "smgLaerdal"]
 },

@@ -118,7 +118,7 @@ const PLACES = [
   open: "Museum, contact it first",
   checked: "2026-12-25",
   one: "Geoffrey Kaye founded this museum of anesthesia in Melbourne in 1935.",
-  body: "[[person-kaye|Kaye]] used the collection to teach students at the University of Melbourne from 1946. In 1951 he set aside space for it in a part of his home, with a library. Today it belongs to the Australian and New Zealand College of Anaesthetists. It is kept in Ulimaroa, a historic house at the head office of the college.\n\nThe museum counts more than 9,000 objects, instruments, photographs and records. In 2023 about 2% of the collection was on display, on the ground floor. It was long called the Geoffrey Kaye Museum of Anaesthetic History. London has [[place-museum-of-anaesthesia|a museum of the same kind]].",
+  body: "[[person-kaye|Kaye]] used the collection to teach students at the University of Melbourne from 1946. In 1951 he set aside space for it in a part of his home, with a library. A 2023 assessment names the Australian and New Zealand College of Anaesthetists as the owner of the museum and its collection. It is kept in Ulimaroa, a historic house at the head office of the college.\n\nThe museum counts more than 9,000 objects, instruments, photographs and records. In 2023 about 2% of the collection was on display, on the ground floor. It was long called the Geoffrey Kaye Museum of Anaesthetic History. London has [[place-museum-of-anaesthesia|a museum of the same kind]].",
   sources: ["gk2", "gk1", "aaHer"]
 },
 {

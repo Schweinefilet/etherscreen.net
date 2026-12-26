@@ -64,6 +64,7 @@ const SOURCES = {
   dmNar: ["DailyMed, Naropin label", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23d2d448-a744-4877-9f2d-7e57c198da89", "A"],
   dcUlt: ["Drugs.com, Ultiva label", "https://www.drugs.com/pro/ultiva.html", "A"],
   dfZem: ["FDA approval record for Zemuron, by way of DrugFuture", "https://drugfuture.com/fda/zemuron.html", "A"],
+  fdaBya: ["FDA, Byfavo approval package, July 2, 2020", "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/212295Orig1s000Approv.pdf", "A"],
   dcBya: ["Drugs.com, Byfavo approval, July 2, 2020", "https://www.drugs.com/newdrugs/fda-approves-byfavo-remimazolam-induction-maintenance-procedural-sedation-5288.html", "C"],
   dcCyp: ["Drugs.com, Cypsedo approval history", "https://www.drugs.com/history/cypsedo.html", "C"],
   asaLabels: ["American Society of Anesthesiologists, statement on drug labels, 2025", "https://asahq.org/standards-and-practice-parameters/statement-on-labeling-of-pharmaceuticals-for-use-in-anesthesiology", "B"],

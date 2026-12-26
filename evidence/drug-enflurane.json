@@ -14,7 +14,7 @@
   {"part":"spec.made","text":"Ross Terrell, 1963","type":"claim","source":"spEnfl","quote":"It was synthesized by Ross Terrell in 1963.","checked":"2026-12-25"},
   {"part":"spec.route","text":"Inhaled","type":"claim","source":"spEnfl","quote":"It was the most widely used inhalation","checked":"2026-12-25"},
   {"part":"spec.left","text":"Seizure activity on the brain trace","type":"claim","source":"enfl","quote":"Because of its perceived proconvulsant effects, enflurane is not commonly used in clinical practice.","checked":"2026-12-25"},
-  {"part":"spec.approvals","text":"United States, 1972","type":"claim","source":"spEnfl","quote":"becoming available in the United States in 1972","checked":"2026-12-25"},
+  {"part":"spec.approvals","text":"United States, available by 1972. Approval date not found.","type":"claim","source":"spEnfl","quote":"becoming available in the United States in 1972","checked":"2026-12-25"},
   {"part":"spec.maker","text":"AbbVie (Canada, 2012)","type":"claim","source":"labEnf","quote":"AbbVie Corporation","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
   {"part":"spec.mac","text":"1.68%","type":"claim","source":"macTable","quote":"Enflurane 1.9 98 56.5 1.68","checked":"2026-12-25"},

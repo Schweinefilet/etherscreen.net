@@ -224,11 +224,11 @@ const DRUGS = [
   sources: ["labKet", "ket", "labPro", "labEto", "deepAna", "whoEml", "pc3821"]
 },
 {
-  id: "enflurane", name: "Enflurane", cls: "vol", year: 1972, yearIs: "approved", who: "Ross Terrell", status: "unknown",
+  id: "enflurane", name: "Enflurane", cls: "vol", year: 1972, yearIs: "available in the United States", who: "Ross Terrell", status: "unknown",
   one: "Enflurane was the most widely used inhaled anesthetic for much of the 1970s and 1980s.",
   body: "Ross Terrell made it in 1963, and it became available in the United States in 1972. It has the same atoms as [[drug-isoflurane|isoflurane]] in a different arrangement. It belongs to the same chemical group as [[drug-halothane|halothane]].\n\nAt high concentrations it changes the electrical activity of the brain in a way that resembles epilepsy. A 1984 paper reported grand mal seizures during ear surgery. The Canadian product monograph said not to use it in people with convulsive disorders. Doctors now rarely use it because of that reputation. After it came out, the maker of [[drug-fluroxene|fluroxene]] stopped production.",
   dose: "To start anesthesia, 2.0% to 4.5% in the inhaled gas. To maintain it, 0.5% to 3.0%.",
-  spec: { family: "Halogenated ether", made: "Ross Terrell, 1963", route: "Inhaled", left: "Seizure activity on the brain trace", approvals: "United States, 1972", maker: "AbbVie (Canada, 2012)", who: "Not on the 2025 list", mac: "1.68%", bloodGas: "1.91", gwp: "654", formula: "C3H2ClF5O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
+  spec: { family: "Halogenated ether", made: "Ross Terrell, 1963", route: "Inhaled", left: "Seizure activity on the brain trace", approvals: "United States, available by 1972. Approval date not found.", maker: "AbbVie (Canada, 2012)", who: "Not on the 2025 list", mac: "1.68%", bloodGas: "1.91", gwp: "654", formula: "C3H2ClF5O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
   sources: ["spEnfl", "chirality", "enfl", "dewolf", "labEnf", "fiserova", "whoEml", "macTable", "gwpUba", "pc3226", "mitra"]
 },
 {
@@ -397,12 +397,12 @@ const DRUGS = [
 },
 {
   id: "remimazolam", name: "Remimazolam", cls: "ben", year: 2020, yearIs: "approved in the US", who: "Glaxo Wellcome, Paion", status: "use",
-  one: "Remimazolam is a sedative for short procedures that the FDA approved in July 2020.",
+  one: "The FDA approved remimazolam in July 2020 for sedation in adults during short procedures.",
   body: "The team at Glaxo Wellcome that discovered [[drug-remifentanil|remifentanil]] began the work in the late 1990s. They wanted a sedative with a short and predictable effect. The company shelved the project for strategic reasons. Smaller firms took it up, and the German company Paion bought one of them, CeNeS, in 2008.\n\nIt behaves like [[drug-midazolam|midazolam]], but patients recover sooner. Japan and South Korea approved it for general anesthesia.",
   works: "Remimazolam binds to the benzodiazepine site on GABA-A receptors in the brain. Enzymes in the tissues break it down, and [[drug-flumazenil|flumazenil]] can reverse it.",
   dose: "To start sedation in most adults, 5 mg by vein over one minute. To keep it going, 2.5 mg over 15 seconds when needed. For adults with serious illness, 2.5 to 5 mg to start.",
-  spec: { family: "Ester benzodiazepine", approvals: "United States, July 2020", aka: "Byfavo, CNS 7056", made: "Glaxo Wellcome, late 1990s", firstPatient: "Healthy volunteers, 2008", maker: "Paion, and Acacia Pharma in the United States", who: "Not on the 2025 list", route: "Intravenous", formula: "C21H19BrN4O2", form: "Given as the besylate salt. The base is drawn. It is a single mirror image form, shown by the wedge." },
-  sources: ["dcBya", "remi", "labBya", "whoEml", "pc9867812"]
+  spec: { family: "Ester benzodiazepine", approvals: "United States, July 2, 2020", aka: "Byfavo, CNS 7056", made: "Glaxo Wellcome, late 1990s", firstPatient: "Healthy volunteers, 2008", maker: "Paion, and Acacia Pharma in the United States", who: "Not on the 2025 list", route: "Intravenous", formula: "C21H19BrN4O2", form: "Given as the besylate salt. The base is drawn. It is a single mirror image form, shown by the wedge." },
+  sources: ["fdaBya", "dcBya", "remi", "labBya", "whoEml", "pc9867812"]
 },
 {
   id: "suzetrigine", name: "Suzetrigine", cls: "oth", year: 2025, yearIs: "approved", who: "Vertex", status: "use",
@@ -485,7 +485,7 @@ const DRUGS = [
   body: "Bayer developed it, and Dundee and Clarke in Belfast were among the first to use it, in 1964. Bayer sold it as Epontol, first in West Germany in 1965. Enzymes in the blood break it down at once, so patients woke quickly.\n\nIt was dissolved in Cremophor, the same solvent as [[drug-althesin|Althesin]]. Some patients had allergic reactions that ranged from a rash to fatal shock, and doctors later traced them to the solvent. Propanidid was withdrawn in the 1970s and never sold in the United States. [[drug-propofol|Propofol]] began in the same solvent, was given a new one and survived. Mexico did the same with propanidid and has used it for about 20 years.",
   works: "Propanidid strengthens the GABA-A receptor, which quiets nerve cells.",
   dose: "In a 1975 study of cesarean births, 7 mg/kg to start anesthesia.",
-  spec: { family: "Eugenol derivative", made: "Farbenfabriken Bayer AG, 1950s", firstPatient: "1964", approvals: "West Germany 1965, Italy 1967, Japan 1970, never the United States", maker: "Bayer", route: "Intravenous", replacedBy: "Propofol and etomidate", left: "Severe allergic reactions to its solvent", aka: "Epontol, Fabontal", who: "Not on the 2025 list", formula: "C18H27NO5" },
+  spec: { family: "Eugenol derivative", made: "Farbenfabriken Bayer AG, 1950s", firstPatient: "1964", approvals: "Approval dates not found. Introduced in West Germany in 1965, Italy in 1967 and Japan in 1970. Never marketed in the United States.", maker: "Bayer", route: "Intravenous", replacedBy: "Propofol and etomidate", left: "Severe allergic reactions to its solvent", aka: "Epontol, Fabontal", who: "Not on the 2025 list", formula: "C18H27NO5" },
   sources: ["orguc", "asa", "baldo23", "mahom75", "whoEml", "pc15004"]
 },
 {

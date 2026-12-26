@@ -1,630 +1,660 @@
 {
  "scope": "m1",
- "seed": 667808,
- "drawn": "2026-12-26T01:51:25.320Z",
+ "seed": 184945,
+ "drawn": "2026-12-26T01:55:14.588Z",
  "rows": [
   {
    "row": 1,
-   "ref": "person-lundy",
+   "ref": "person-beecher",
    "part": "body",
-   "text": "In 1935 he set up a blood bank that Mayo historians call the first in the country.",
-   "reads": "In 1935 he set up a blood bank that Mayo historians call the first in the country.",
+   "text": "In the 1950s the United States Army paid for his studies of LSD.",
+   "reads": "In the 1950s the United States Army paid for his studies of LSD.",
    "sources": [
     {
-     "key": "ellisLundy",
-     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Developing-a-Specialty_-J.S.-Lundy-Three-Major-Contributions-to-Anesthesiology.pdf",
-     "quote": "in 1935, he established the nation’s first blood bank"
+     "key": "mashBeecher",
+     "address": "https://bibliography.maps.org/resources/download/14933",
+     "quote": "supported in full by a grant from the Medical Research and Development Board of the United States Army"
+    },
+    {
+     "key": "mashBeecher",
+     "address": "https://bibliography.maps.org/resources/download/14933",
+     "quote": "In 1956, Beecher and coinvestigators published a study on LSD"
     }
    ]
   },
   {
    "row": 2,
-   "ref": "term-end-tidal-carbon-dioxide",
-   "part": "text",
-   "text": "It stands in for the level deep in the lungs, and it can be read without a blood sample.",
-   "reads": "It stands in for the level deep in the lungs, and it can be read without a blood sample.",
+   "ref": "person-laerdal",
+   "part": "body",
+   "text": "He started a small printing business in 1940 and made children’s books, calendars and toys.",
+   "reads": "He started a small printing business in 1940 and made children’s books, calendars and toys.",
    "sources": [
     {
-     "key": "tTsui26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13282146",
-     "quote": "is commonly used as a non-invasive estimate of alveolar CO₂ tension."
+     "key": "safarLaerdal",
+     "address": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/C039B1E4C4DCE5472562E28735B4AA1D/S1049023X00043569a.pdf/in-memoriam-asmund-s-laerdal.pdf",
+     "quote": "started a small printing business in 1940"
     }
    ]
   },
   {
    "row": 3,
-   "ref": "person-cooper",
+   "ref": "drug-ethylene",
    "part": "body",
-   "text": "He came to Massachusetts General Hospital in 1972.",
-   "reads": "He came to Massachusetts General Hospital in 1972.",
+   "text": "It could cause [[case-explosion|fires and explosions]] in the operating room.",
+   "reads": "It could cause fires and explosions in the operating room.",
    "sources": [
     {
-     "key": "cooperStory",
-     "address": "https://psnet.ahrq.gov/perspective/getting-patient-safety-personal-story",
-     "quote": "When I landed in the Anesthesia Bioengineering Unit at the Massachusetts General Hospital in 1972"
+     "key": "strickland",
+     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Isabella-Coler-Herb-M.D._-An-Early-Leader-in-Anesthesiology.pdf",
+     "quote": "One very serious problem with ethylene anesthesia was its propensity to explode, with possible injury to the patient and others in the operating room"
+    },
+    {
+     "key": "fireMac",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8024925/",
+     "quote": "caused by ether, acetylene, ethylene and cyclopropane"
     }
    ]
   },
   {
    "row": 4,
-   "ref": "kit-wire-mask",
+   "ref": "drug-atropine",
    "part": "body",
-   "text": "Schimmelbusch died in 1895, aged about 35.",
-   "reads": "Schimmelbusch died in 1895, aged about 35.",
+   "text": "In 1962 A. T. Holt argued in the Lancet against giving it to every patient before surgery.",
+   "reads": "In 1962 A. T. Holt argued in the Lancet against giving it to every patient before surgery.",
    "sources": [
     {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "He unfortunately died from tuberculosis in 1895 at the early age of 35 years."
+     "key": "holt62",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13961445/",
+     "quote": "Lancet. 1962 Nov 10;2(7263):984-5."
+    },
+    {
+     "key": "holt62",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/13961445/",
+     "quote": "Premedication with atropine should not be routine. HOLT AT."
     }
    ]
   },
   {
    "row": 5,
-   "ref": "case-dental-deaths",
-   "part": "disagree",
-   "text": "The 2020 paper dates the move to January 1, 2001, but in September 2000 a minister had said that it would wait until 2002.",
-   "reads": "The 2020 paper dates the move to January 1, 2001, but in September 2000 a minister had said that it would wait until 2002.",
+   "ref": "person-wells",
+   "part": "body",
+   "text": "Later he experimented with [[drug-chloroform|chloroform]].",
+   "reads": "Later he experimented with chloroform.",
    "sources": [
     {
-     "key": "robertsDent",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6953638",
-     "quote": "January 2001, all general anaesthetics for dentistry could only be administered in a hospital"
-    },
-    {
-     "key": "hlDent00",
-     "address": "https://api.parliament.uk/historic-hansard/written-answers/2000/sep/27/dental-services-anaesthesia-and-sedation",
-     "quote": "General anaesthesia for dental treatment will not be restricted to hospitals until 2002, which will allow time for hospitals to prepare"
+     "key": "lhWells",
+     "address": "https://www.lindahall.org/about/news/scientist-of-the-day/horace-wells/",
+     "quote": "started experimenting with chloroform"
     }
    ]
   },
   {
    "row": 6,
-   "ref": "drug-etomidate",
-   "part": "spec.aka",
-   "text": "Amidate, Hypnomidate",
-   "reads": "Amidate, Hypnomidate",
+   "ref": "term-shunt",
+   "part": "text",
+   "text": "Blood that passes through parts of the lung with no air in them and comes out without picking up [[drug-oxygen|oxygen]].",
+   "reads": "Blood that passes through parts of the lung with no air in them and comes out without picking up oxygen.",
    "sources": [
     {
-     "key": "valkEto",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8505283",
-     "quote": "marketed in the USA as Amidate®"
+     "key": "tMontisci26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13234966",
+     "quote": "a significant intrapulmonary shunt occurs (blood flowing through unventilated alveoli)."
     }
    ]
   },
   {
    "row": 7,
-   "ref": "term-lipid-rescue",
-   "part": "text",
-   "text": "A first use in a patient was reported in 2006.",
-   "reads": "A first use in a patient was reported in 2006.",
+   "ref": "case-epidural-iv",
+   "part": "why",
+   "text": "A jury at the inquest in 2008 found that poor storage of drugs on the maternity unit had led to the death.",
+   "reads": "A jury at the inquest in 2008 found that poor storage of drugs on the maternity unit had led to the death.",
    "sources": [
     {
-     "key": "lipid",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4609208",
-     "quote": "reported the first clinical application of lipid emulsion therapy in treating LAST."
+     "key": "niSwindon",
+     "address": "https://4ni.co.uk/uk-national-news/71307/epidural-drug-death-mother-killed-unlawfully",
+     "quote": "The jury said sub-standard storage of drugs in the maternity unit"
     },
     {
-     "key": "rosenb06",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/16810015/",
-     "quote": "Successful use of a 20% lipid emulsion to resuscitate a patient after a presumed bupivacaine-related cardiac arrest"
+     "key": "niSwindon",
+     "address": "https://4ni.co.uk/uk-national-news/71307/epidural-drug-death-mother-killed-unlawfully",
+     "quote": "had led to the death"
     }
    ]
   },
   {
    "row": 8,
-   "ref": "drug-scopolamine",
+   "ref": "kit-brain-monitor",
    "part": "body",
-   "text": "The label of injected [[drug-lorazepam|lorazepam]] says that adding scopolamine brings no benefit.",
-   "reads": "The label of injected lorazepam says that adding scopolamine brings no benefit.",
+   "text": "Two patients in the BIS group were awake during surgery, and 11 in the other.",
+   "reads": "Two patients in the BIS group were awake during surgery, and 11 in the other.",
    "sources": [
     {
-     "key": "labLoraz",
-     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
-     "quote": "There is no added beneficial effect from the addition of scopolamine to injectable lorazepam"
+     "key": "bAware",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15172773/",
+     "quote": "There were two reports of awareness in the BIS-guided group and 11 reports in the routine care group"
     }
    ]
   },
   {
    "row": 9,
-   "ref": "person-laerdal",
-   "part": "body",
-   "text": "A spring was later added to the chest so that people could practice pressing the heart too.",
-   "reads": "A spring was later added to the chest so that people could practice pressing the heart too.",
+   "ref": "drug-scopolamine",
+   "part": "spec.route",
+   "text": "Skin patch",
+   "reads": "Skin patch",
    "sources": [
     {
-     "key": "safarLaerdal",
-     "address": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/C039B1E4C4DCE5472562E28735B4AA1D/S1049023X00043569a.pdf/in-memoriam-asmund-s-laerdal.pdf",
-     "quote": "mouth manikin received a cheststring which upgraded it"
+     "key": "labScop",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b877a694-a1d0-4280-937a-a06820b12a88",
+     "quote": "transdermal system"
     }
    ]
   },
   {
    "row": 10,
-   "ref": "drug-ether",
-   "part": "spec.aka",
-   "text": "Ethoxyethane, sulfuric ether",
-   "reads": "Ethoxyethane, sulfuric ether",
+   "ref": "doc-beecher-todd",
+   "part": "body",
+   "text": "[[person-beecher|Henry Beecher]] and Donald Todd looked back at 7,977 deaths from 1948 to 1952 and gave each a main cause.",
+   "reads": "Henry Beecher and Donald Todd looked back at 7,977 deaths from 1948 to 1952 and gave each a main cause.",
    "sources": [
     {
-     "key": "chirality",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11860141",
-     "quote": "Ethoxyethane (diethyl ether)"
-    },
-    {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "diethyl ether (then called sulfuric ether)"
+     "key": "bt",
+     "address": "https://psnet.ahrq.gov/issue/study-deaths-associated-anesthesia-and-surgery-based-study-599-548-anesthesias-ten",
+     "quote": "retrospectively reviewed 7977 deaths in 599,548 patients from 1948 to 1952 and determined the primary cause of death in each case"
     }
    ]
   },
   {
    "row": 11,
-   "ref": "drug-procaine",
+   "ref": "drug-carfentanil",
    "part": "body",
-   "text": "In 1908 [[person-bier|August Bier]] used procaine for intravenous regional anesthesia, numbing part of the body through a vein.",
-   "reads": "In 1908 August Bier used procaine for intravenous regional anesthesia, numbing part of the body through a vein.",
+   "text": "In 2002 Russian forces used a chemical aerosol to free hostages in a [[case-moscow|Moscow theater]].",
+   "reads": "In 2002 Russian forces used a chemical aerosol to free hostages in a Moscow theater.",
    "sources": [
     {
-     "key": "reigstadLocal",
-     "address": "https://tidsskriftet.no/2021/11/i-tidligere-tider/lokalbedovelsens-historie-fra-kokablader-til-effektiv-analgesi",
-     "quote": "August Bier ... i 1908 utførte den første intravenøse regionalanestesien med prokain"
+     "key": "riches",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/23002178/",
+     "quote": "On October 26, 2002, Russian Special Forces deployed a chemical aerosol against Chechen terrorists to rescue hostages in the Dubrovka theatre."
     }
    ]
   },
   {
    "row": 12,
-   "ref": "term-emergence",
-   "part": "text",
-   "text": "The last phase of an anesthetic, when the patient wakes up.",
-   "reads": "The last phase of an anesthetic, when the patient wakes up.",
+   "ref": "person-janssen",
+   "part": "body",
+   "text": "He qualified as a doctor at Ghent in 1951.",
+   "reads": "He qualified as a doctor at Ghent in 1951.",
    "sources": [
     {
-     "key": "toff",
-     "address": "https://www.ajustnhs.com/wp-content/uploads/2012/10/toff-aviation-anaesthesia-2010.pdf",
-     "quote": "anaesthesia (induction, maintenance, and emergence)"
-    },
-    {
-     "key": "tNguyen26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852415",
-     "quote": "Emergence from general anesthesia is characterized by a transition from unconsciousness to wakefulness"
+     "key": "hektJanssen",
+     "address": "https://hekint.org/2026/05/18/paul-janssen-fentanyl-innovator/",
+     "quote": "Paul studied medicine at Ghent University in Belgium (MD, 1951)"
     }
    ]
   },
   {
    "row": 13,
-   "ref": "person-lundy",
+   "ref": "drug-xenon",
    "part": "body",
-   "text": "[[person-waters|Ralph Waters]] came as a pupil in the summer of 1926.",
-   "reads": "Ralph Waters came as a pupil in the summer of 1926.",
+   "text": "In a trial at six centers, patients woke faster than after [[drug-isoflurane|isoflurane]] with [[drug-nitrous|nitrous oxide]].",
+   "reads": "In a trial at six centers, patients woke faster than after isoflurane with nitrous oxide.",
    "sources": [
     {
-     "key": "baconLundy",
-     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Labat-Lundy-Rovenstine-and-Mayo.pdf",
-     "quote": "Perhaps his most fascinating pupil at this time was Ralph Waters."
+     "key": "rossaint",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12502972/",
+     "quote": "A total of 224 patients in six centers were included in the protocol."
     },
     {
-     "key": "baconLundy",
-     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Labat-Lundy-Rovenstine-and-Mayo.pdf",
-     "quote": "Waters worked as a volunteer assistant in regional anesthesia from July 5, 1926 until September 15, 1926"
+     "key": "rossaint",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12502972/",
+     "quote": "with the advantage of a more rapid recovery when compared with anesthesia using isoflurane-nitrous oxide"
     }
    ]
   },
   {
    "row": 14,
-   "ref": "place-kiel",
-   "part": "body",
-   "text": "On August 24, 1898, he and his assistant, August Hildebrandt, tried [[tech-spinal|the method]] on each other.",
-   "reads": "On August 24, 1898, he and his assistant, August Hildebrandt, tried the method on each other.",
+   "ref": "place-old-operating-theatre",
+   "part": "one",
+   "text": "An operating room of 1822 survives under the roof of a church in London.",
+   "reads": "An operating room of 1822 survives under the roof of a church in London.",
    "sources": [
     {
-     "key": "oehmeBier",
-     "address": "https://www.aerzteblatt.de/archiv/13611",
-     "quote": "am 24. August 1898"
+     "key": "oot5",
+     "address": "https://oldoperatingtheatre.com/about/",
+     "quote": "The Museum is housed within the roof space of St Thomas’ Church"
     },
     {
-     "key": "kiel1",
-     "address": "https://lakartidningen.se/digitala-arkivet/digitala-arkivet-1998/spinalanestesin-firar-100-arsjubileum-i-ar-mannen-och-nalarna-som-ar-dess-histor/",
-     "quote": "Den 24 augusti 1898 prövade två kirurger i Kiel , August Bier och hans assistent August Hildebrandt"
+     "key": "oot5",
+     "address": "https://oldoperatingtheatre.com/about/",
+     "quote": "In 1822, the space was adapted to meet the growing demands of hospital care and was converted into a women’s operating theatre"
     }
    ]
   },
   {
    "row": 15,
-   "ref": "event-1985-the-anesthesia-patient",
-   "part": "text",
-   "text": "The Anesthesia Patient Safety Foundation starts work, with [[person-pierce|Ellison Pierce]] as its first president.",
-   "reads": "The Anesthesia Patient Safety Foundation starts work, with Ellison Pierce as its first president.",
+   "ref": "culture-stamps",
+   "part": "body",
+   "text": "The stamp cost 2 cents and was printed in rose carmine.",
+   "reads": "The stamp cost 2 cents and was printed in rose carmine.",
    "sources": [
     {
-     "key": "apsfHist",
-     "address": "https://www.apsf.org/about-apsf/apsf-history/",
-     "quote": "The APSF was launched in late 1985 as an independent"
-    },
-    {
-     "key": "apsfPierce",
-     "address": "https://www.apsf.org/article/a-tribute-to-ellison-c-jeep-pierce-jr-md-the-beloved-founding-leader-of-the-apsf/",
-     "quote": "he created and was the first president of the organization that has been the beacon for patient safety"
+     "key": "baus",
+     "address": "https://www.baus.org.uk/museum/1450/crawford_long_usa",
+     "quote": "The face value is 2 cents. It is printed in rose carmine"
     }
    ]
   },
   {
    "row": 16,
-   "ref": "person-pages",
-   "part": "one",
-   "text": "Fidel Pagés published the first description of epidural anesthesia for operations on the trunk, in 1921.",
-   "reads": "Fidel Pagés published the first description of epidural anesthesia for operations on the trunk, in 1921.",
+   "ref": "term-induction",
+   "part": "text",
+   "text": "The start of a general anesthetic, with a drug into a vein or a gas through a mask, until the patient is asleep.",
+   "reads": "The start of a general anesthetic, with a drug into a vein or a gas through a mask, until the patient is asleep.",
    "sources": [
     {
-     "key": "chinnPages",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840793",
-     "quote": "This remarkable manuscript was the first description of thoracolumbar epidural anesthesia in human patients"
-    },
-    {
-     "key": "chinnPages",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840793",
-     "quote": "in 1921, Pagés"
+     "key": "medGa",
+     "address": "https://medlineplus.gov/ency/article/007410.htm",
+     "quote": "Some medicines are given into your vein. You may be asked to breathe in (inhale) a special gas through a mask."
     }
    ]
   },
   {
    "row": 17,
-   "ref": "drug-midazolam",
+   "ref": "kit-oximeter",
    "part": "body",
-   "text": "The FDA approved it in 1985.",
-   "reads": "The FDA approved it in 1985.",
+   "text": "The American company Nellcor began to sell its N-100 in 1983.",
+   "reads": "The American company Nellcor began to sell its N-100 in 1983.",
    "sources": [
     {
-     "key": "apsfMid",
-     "address": "https://www.apsf.org/article/dangers-of-midazolam-tell-your-friends/",
-     "quote": "the F.D.A.’s approval of Midazolam in 1985 was appropriate"
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "The model N-100 was marketed by Nellcor in 1983 with an extensive advertising campaign."
     }
    ]
   },
   {
    "row": 18,
-   "ref": "drug-trichloroethylene",
-   "part": "spec.who",
-   "text": "Not on the 2025 list",
-   "reads": "Not on the 2025 list",
+   "ref": "drug-bupivacaine",
+   "part": "spec.approvals",
+   "text": "United States, 1972",
+   "reads": "United States, 1972",
    "sources": [
     {
-     "key": "whoEml",
-     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
-     "quote": "Inhalational medicines"
+     "key": "labBup",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4373",
+     "quote": "Initial U.S. Approval: 1972"
     }
    ]
   },
   {
    "row": 19,
-   "ref": "term-monitored-anesthesia-care",
-   "part": "text",
-   "text": "It is shortened to MAC, and so is a [[term-mac|measure of how strong a gas is]].",
-   "reads": "It is shortened to MAC, and so is a measure of how strong a gas is.",
+   "ref": "case-zion",
+   "part": "happened",
+   "text": "Her father, Sidney Zion, sued the hospital on behalf of her estate.",
+   "reads": "Her father, Sidney Zion, sued the hospital on behalf of her estate.",
    "sources": [
     {
-     "key": "tRaphael26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13232847",
-     "quote": "Monitored anesthesia care (MAC)"
+     "key": "zionApp",
+     "address": "https://static.case.law/ad2d/183/cases/0386-01.json",
+     "quote": "Sidney E. Zion, as Administrator of the Estate of Libby Zion, Deceased, Respondent, v. New York Hospital"
+    },
+    {
+     "key": "zionPenn",
+     "address": "https://pennstatelawreview.org/?p=4191",
+     "quote": "Sidney Zion and his Battle for Change"
     }
    ]
   },
   {
    "row": 20,
-   "ref": "place-mutter-museum",
+   "ref": "person-marin",
    "part": "body",
-   "text": "Mütter gave the College of Physicians of Philadelphia 1,700 objects and $30,000.",
-   "reads": "Mütter gave the College of Physicians of Philadelphia 1,700 objects and $30,000.",
+   "text": "His first patient came in 1932, when a surgeon told him to turn the dial of an [[drug-ether|ether]] mask to the numbers he called out.",
+   "reads": "His first patient came in 1932, when a surgeon told him to turn the dial of an ether mask to the numbers he called out.",
    "sources": [
     {
-     "key": "mut4",
-     "address": "https://muttermuseum.org/about/",
-     "quote": "accepting his donation of 1,700 objects and $30,000"
+     "key": "redMarin",
+     "address": "https://www.redalyc.org/pdf/1951/195120019013.pdf",
+     "quote": "ocurrió en 1932"
+    },
+    {
+     "key": "redMarin",
+     "address": "https://www.redalyc.org/pdf/1951/195120019013.pdf",
+     "quote": "taught him hastily the anesthetic technique of providing ether with the Ombredanne"
+    },
+    {
+     "key": "redMarin",
+     "address": "https://www.redalyc.org/pdf/1951/195120019013.pdf",
+     "quote": "Marin 1, and you move the dial to 1"
     }
    ]
   },
   {
    "row": 21,
-   "ref": "tech-general",
-   "part": "body",
-   "text": "Blood pressure, pulse and breathing are watched the whole time.",
-   "reads": "Blood pressure, pulse and breathing are watched the whole time.",
+   "ref": "drug-desflurane",
+   "part": "spec.maker",
+   "text": "Made for Baxter",
+   "reads": "Made for Baxter",
    "sources": [
     {
-     "key": "medGa",
-     "address": "https://medlineplus.gov/ency/article/007410.htm",
-     "quote": "Your blood pressure, pulse, and breathing will be monitored continuously."
+     "key": "labDes",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020118s027lbl.pdf",
+     "quote": "Manufactured for Baxter Healthcare Corporation"
     }
    ]
   },
   {
    "row": 22,
-   "ref": "drug-fluroxene",
-   "part": "one",
-   "text": "Fluroxene was the first inhaled anesthetic that contained fluorine, three years before halothane reached patients.",
-   "reads": "Fluroxene was the first inhaled anesthetic that contained fluorine, three years before halothane reached patients.",
+   "ref": "person-janssen",
+   "part": "body",
+   "text": "In 1968 the FDA approved it only in a mixture with droperidol, called Innovar.",
+   "reads": "In 1968 the FDA approved it only in a mixture with droperidol, called Innovar.",
    "sources": [
     {
-     "key": "fiserova",
-     "address": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1475355/",
-     "quote": "was introduced in 1953 as the first fluorinated inhalation anesthetic"
+     "key": "comer",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233332",
+     "quote": "approved initially in the United States only as a combination medication with droperidol"
     },
     {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "1956 Halothane first used clinically"
+     "key": "hektJanssen",
+     "address": "https://hekint.org/2026/05/18/paul-janssen-fentanyl-innovator/",
+     "quote": "resulted in the FDA's approval of Innovar (1968), which was a medication combination of droperidol and fentanyl"
     }
    ]
   },
   {
    "row": 23,
-   "ref": "drug-remimazolam",
-   "part": "spec.approvals",
-   "text": "United States, July 2020",
-   "reads": "United States, July 2020",
+   "ref": "drug-tsusensan",
+   "part": "spec.aka",
+   "text": "Tsusensan",
+   "reads": "Tsusensan",
    "sources": [
     {
-     "key": "dcBya",
-     "address": "https://www.drugs.com/newdrugs/fda-approves-byfavo-remimazolam-induction-maintenance-procedural-sedation-5288.html",
-     "quote": "Dublin, Ireland – 2 July 2020"
+     "key": "matsukiName",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/26742420/",
+     "quote": "Mafutsusan, another name Tsusensan"
     }
    ]
   },
   {
    "row": 24,
-   "ref": "doc-eger-mac",
-   "part": "one",
-   "text": "Edmond Eger and two colleagues proposed in this 1965 paper one measure for the strength of inhaled anesthetics.",
-   "reads": "Edmond Eger and two colleagues proposed in this 1965 paper one measure for the strength of inhaled anesthetics.",
+   "ref": "drug-oxygen",
+   "part": "body",
+   "text": "Reports in 1781 described the use of oxygen to revive newborns in Paris, where the obstetrician François Chaussier had built a machine to make the gas.",
+   "reads": "Reports in 1781 described the use of oxygen to revive newborns in Paris, where the obstetrician François Chaussier had built a machine to make the gas.",
    "sources": [
     {
-     "key": "mac65",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/5844267/",
-     "quote": "Minimum alveolar anesthetic concentration: a standard of anesthetic potency."
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1781 First reports of oxygen being used for the resuscitation of newborn babies"
     },
     {
-     "key": "mac65",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/5844267/",
-     "quote": "Eger EI 2nd, Saidman LJ, Brandstater B."
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "French obstetrician François Chaussier in Paris after inventing his own machine to produce oxygen"
     }
    ]
   },
   {
    "row": 25,
-   "ref": "term-context-sensitive-half-time",
-   "part": "text",
-   "text": "Hughes and colleagues coined the term in 1992.",
-   "reads": "Hughes and colleagues coined the term in 1992.",
+   "ref": "person-morton",
+   "part": "body",
+   "text": "He sold it as [[slang|Letheon]], a name first known from his advertisement of December 9.",
+   "reads": "He sold it as Letheon, a name first known from his advertisement of December 9.",
    "sources": [
     {
-     "key": "tRadke14",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4199218",
-     "quote": "In their 1992 landmark study, Hughes et al. coined the term “context sensitive half-time”"
+     "key": "haridasLetheon",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/34120708/",
+     "quote": "Letheon was the commercial name that Boston dentist William T. G. Morton chose"
+    },
+    {
+     "key": "haridasLetheon",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/34120708/",
+     "quote": "December 9, 1846, the publication date of the earliest known reference to the name"
     }
    ]
   },
   {
    "row": 26,
-   "ref": "case-execution-drugs",
-   "part": "happened",
-   "text": "In January 2011 Hospira, the only American maker, said that it would stop making the drug.",
-   "reads": "In January 2011 Hospira, the only American maker, said that it would stop making the drug.",
+   "ref": "idea-mac",
+   "part": "body",
+   "text": "The gas is measured at the end of a breath out, which reflects the level in the lungs and, in turn, in the brain and spinal cord.",
+   "reads": "The gas is measured at the end of a breath out, which reflects the level in the lungs and, in turn, in the brain and spinal cord.",
    "sources": [
     {
-     "key": "dpi",
-     "address": "https://deathpenaltyinfo.org/update-on-lethal-injection-as-sole-u-s-manufacturer-of-key-drug-ceases-production.md",
-     "quote": "On January 21, Hospira Inc., the sole U.S. manufacturer of sodium thiopental, announced that it will no longer produce"
-    },
-    {
-     "key": "dpi",
-     "address": "https://deathpenaltyinfo.org/update-on-lethal-injection-as-sole-u-s-manufacturer-of-key-drug-ceases-production.md",
-     "quote": "date: '2011-01-27"
+     "key": "macStat",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/30422569/",
+     "quote": "MAC uses the measurement of end-tidal anesthetic as a measure of the level of anesthetic within the alveoli"
     }
    ]
   },
   {
    "row": 27,
-   "ref": "case-propofol-infusion",
-   "part": "happened",
-   "text": "The youngest was 4 weeks old and the oldest 6 years, and all five had infections of the airways.",
-   "reads": "The youngest was 4 weeks old and the oldest 6 years, and all five had infections of the airways.",
+   "ref": "doc-weinberg-lipid",
+   "part": "one",
+   "text": "Guy Weinberg’s study found that rats given a fat solution can stand more of the local anesthetic bupivacaine before the heart stops.",
+   "reads": "Guy Weinberg’s study found that rats given a fat solution can stand more of the local anesthetic bupivacaine before the heart stops.",
    "sources": [
     {
-     "key": "parke92",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/1393073/",
-     "quote": "Five children with upper respiratory tract infections aged between 4 weeks and 6 years."
+     "key": "weinb98",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9579517/",
+     "quote": "Lipid infusion shifts the dose-response to bupivacaine-induced asystole in rats."
     }
    ]
   },
   {
    "row": 28,
-   "ref": "drug-carfentanil",
+   "ref": "person-hodgins",
    "part": "body",
-   "text": "Their paper blames 125 deaths on the aerosol together with poor medical care.",
-   "reads": "Their paper blames 125 deaths on the aerosol together with poor medical care.",
+   "text": "In 1915 she spent several months at the American Ambulance Hospital in Paris, where her team showed its way of giving anesthetics to men in shock.",
+   "reads": "In 1915 she spent several months at the American Ambulance Hospital in Paris, where her team showed its way of giving anesthetics to men in shock.",
    "sources": [
     {
-     "key": "riches",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/23002178/",
-     "quote": "caused 125 deaths through a combination of the aerosol and inadequate medical care"
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "Here they demonstrated the superiority of their anesthetic technique for patients in shock or who had been gassed."
+    },
+    {
+     "key": "echHodgins",
+     "address": "https://case.edu/ech/articles/h/hodgins-agatha-c",
+     "quote": "In 1915 Hodgins served for several months at the WORLD WAR I American Ambulance Hospital in Paris, France"
     }
    ]
   },
   {
    "row": 29,
-   "ref": "person-wells",
-   "part": "disagree",
-   "text": "The Linda Hall Library says the fall of 1844.",
-   "reads": "The Linda Hall Library says the fall of 1844.",
+   "ref": "drug-prilocaine",
+   "part": "body",
+   "text": "An Italian hospital has used prilocaine for [[tech-spinal|spinal anesthesia]] in 3,291 day patients.",
+   "reads": "An Italian hospital has used prilocaine for spinal anesthesia in 3,291 day patients.",
    "sources": [
     {
-     "key": "lhWells",
-     "address": "https://www.lindahall.org/about/news/scientist-of-the-day/horace-wells/",
-     "quote": "Although their partnership fell apart in the fall of 1844"
+     "key": "priloSpinal",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10589922",
+     "quote": "We analyzed all 3291 patients treated from July 2011 to June 2019"
     }
    ]
   },
   {
    "row": 30,
-   "ref": "culture-sherlock-holmes",
+   "ref": "place-brompton-hospital",
    "part": "body",
-   "text": "Watson, a doctor, warns him that it may do lasting harm.",
-   "reads": "Watson, a doctor, warns him that it may do lasting harm.",
+   "text": "In 1928 he gave the anesthetic when the surgeon Tudor Edwards removed a lobe of a lung.",
+   "reads": "In 1928 he gave the anesthetic when the surgeon Tudor Edwards removed a lobe of a lung.",
    "sources": [
     {
-     "key": "sign",
-     "address": "https://www.gutenberg.org/cache/epub/2097/pg2097.txt",
-     "quote": "it is a pathological and morbid process, which involves increased tissue-change and may at last leave a permanent weakness"
-    },
-    {
-     "key": "sign",
-     "address": "https://www.gutenberg.org/cache/epub/2097/pg2097.txt",
-     "quote": "but as a medical man"
+     "key": "bro2",
+     "address": "https://www.rbht.nhs.uk/sites/default/files/Misc/Panel%20displays%20-%20merged-compressed.pdf",
+     "quote": "Tudor Edwards was the first to remove a lobe of the lung in 1928, helped by anaesthetist Ivan Magill"
     }
    ]
   },
   {
    "row": 31,
-   "ref": "drug-lorazepam",
-   "part": "dose",
-   "text": "Before surgery in adults, 0.05 mg/kg into a muscle, up to 4 mg.",
-   "reads": "Before surgery in adults, 0.05 mg/kg into a muscle, up to 4 mg.",
+   "ref": "drug-rapacuronium",
+   "part": "works",
+   "text": "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
+   "reads": "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
    "sources": [
     {
-     "key": "labLoraz",
-     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
-     "quote": "the usual recommended dose of lorazepam for intramuscular injection is 0.05 mg/kg up to a maximum of 4 mg."
+     "key": "rapaPK",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12403643/",
+     "quote": "Rapacuronium is an aminosteroidal nondepolarising neuromuscular blocking agent"
     }
    ]
   },
   {
    "row": 32,
-   "ref": "person-oduro",
-   "part": "one",
-   "text": "Kofi Oduro was the first Ghanaian to earn a fellowship in anesthesia, a specialist qualification.",
-   "reads": "Kofi Oduro was the first Ghanaian to earn a fellowship in anesthesia, a specialist qualification.",
+   "ref": "person-mahfouz",
+   "part": "disagree",
+   "text": "The Royal College of Physicians dates his move to Kasr el-Aini to 1903, and a study of his books puts his years as anesthetist there at 1904 to 1906.",
+   "reads": "The Royal College of Physicians dates his move to Kasr el-Aini to 1903, and a study of his books puts his years as anesthetist there at 1904 to 1906.",
    "sources": [
     {
-     "key": "ampoGhana",
-     "address": "https://journal.gcps.edu.gh/index.php/pmjg/article/download/46/38",
-     "quote": "the first Ghanaian with a postgraduate Fellowship in anaesthesia"
+     "key": "rcpMahfouz",
+     "address": "https://history.rcplondon.ac.uk/inspiring-physicians/naguib-mahfouz",
+     "quote": "in 1903, he was transferred to the Kasr-el-Aini Hospital"
+    },
+    {
+     "key": "takrouri",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11126501/",
+     "quote": "first staff anesthetist at Kasr El-Ainy Hospital (KEAH) in Cairo between the years 1904-1906"
     }
    ]
   },
   {
    "row": 33,
-   "ref": "person-hickman",
+   "ref": "drug-remifentanil",
    "part": "body",
-   "text": "He sent his pamphlet to [[person-davy|Humphry Davy]], president of the Royal Society.",
-   "reads": "He sent his pamphlet to Humphry Davy, president of the Royal Society.",
+   "text": "Trials disagree on whether it causes more nausea than [[drug-fentanyl|fentanyl]] or less.",
+   "reads": "Trials disagree on whether it causes more nausea than fentanyl or less.",
    "sources": [
     {
-     "key": "aaHickman",
-     "address": "https://anaesthetists.org/Home/Heritage-centre/Learning/Biographies/Henry-Hill-Hickman-1800-1830",
-     "quote": "He also published a pamphlet and sent it to the President of the Royal Society, Humphry Davy."
+     "key": "remif",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417946",
+     "quote": "patients in the remifentanil group had greater incidences of both PONV and rescue antiemetic treatment"
+    },
+    {
+     "key": "remif",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3417946",
+     "quote": "the fentanyl group experienced a higher frequency of postoperative nausea and vomiting"
     }
    ]
   },
   {
    "row": 34,
-   "ref": "case-logsdail",
-   "part": "why",
-   "text": "A [[kit-capnograph|capnograph]] shows carbon dioxide in the breath, and a tube in the gullet usually gives no trace.",
-   "reads": "A capnograph shows carbon dioxide in the breath, and a tube in the gullet usually gives no trace.",
+   "ref": "drug-sufentanil",
+   "part": "works",
+   "text": "Sufentanil switches on the mu opioid receptor, which dulls pain and slows breathing.",
+   "reads": "Sufentanil switches on the mu opioid receptor, which dulls pain and slows breathing.",
    "sources": [
     {
-     "key": "pumaGuide",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892",
-     "quote": "oesophageal intubation is typically associated with the absence of any detected carbon dioxide"
+     "key": "rosowSuf",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6230606/",
+     "quote": "It is a pure mu receptor agonist and produces the typical spectrum of opioid effects."
+    },
+    {
+     "key": "rosowSuf",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6230606/",
+     "quote": "The major side effects are truncal rigidity and prolonged respiratory depression."
     }
    ]
   },
   {
    "row": 35,
-   "ref": "doc-letheon-circular",
-   "part": "body",
-   "text": "Morton then told the surgeons what it was.",
-   "reads": "Morton then told the surgeons what it was.",
+   "ref": "drug-gallamine",
+   "part": "one",
+   "text": "Gallamine was the first synthetic drug to relax muscles the way [[drug-curare|curare]] does and succeed in surgery.",
+   "reads": "Gallamine was the first synthetic drug to relax muscles the way curare does and succeed in surgery.",
    "sources": [
     {
-     "key": "letheonCircular",
-     "address": "https://archive.org/stream/66950130R.nlm.nih.gov/66950130R_djvu.txt",
-     "quote": "In this he declared his willingness to make known to us the article employed"
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "Gallamine triethiodide (Flaxedil), the first successful synthetic competitive muscle relaxant, synthesized"
+    },
+    {
+     "key": "flaxFirst",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/31090608/",
+     "quote": "the First Synthetic Nondepolarizing Muscle Relaxant Used Clinically"
     }
    ]
   },
   {
    "row": 36,
-   "ref": "place-cedar-hill",
-   "part": "body",
-   "text": "The city has [[place-wells-hartford|more memorials to Wells]].",
-   "reads": "The city has more memorials to Wells.",
+   "ref": "case-zion",
+   "part": "disagree",
+   "text": "The jury in the family’s lawsuit found her half to blame for not telling the doctors about [[drug-cocaine|cocaine]] and other drugs, and the judge set aside the part that tied her death to cocaine.",
+   "reads": "The jury in the family’s lawsuit found her half to blame for not telling the doctors about cocaine and other drugs, and the judge set aside the part that tied her death to cocaine.",
    "sources": [
     {
-     "key": "hstage",
-     "address": "https://www.hartfordstage.org/stagenotes/ether-dome/tour",
-     "quote": "This bronze plaque created by Enoch S. Woods in honor of Horace Wells was erected in 1894"
+     "key": "zionPenn",
+     "address": "https://pennstatelawreview.org/?p=4191",
+     "quote": "the jury announced that Libby was 50 percent at fault by not telling doctors she had taken cocaine and a host of other prescription drugs"
+    },
+    {
+     "key": "zionPenn",
+     "address": "https://pennstatelawreview.org/?p=4191",
+     "quote": "He set aside the part of the verdict ruling that Libby’s death was due to cocaine"
     }
    ]
   },
   {
    "row": 37,
-   "ref": "culture-sherlock-holmes",
+   "ref": "drug-tribromoethanol",
    "part": "body",
-   "text": "His creator, Arthur Conan Doyle, was a doctor himself.",
-   "reads": "His creator, Arthur Conan Doyle, was a doctor himself.",
+   "text": "Butzengeiger and the pharmacologist Walther Straub advised giving it only as a base, with other anesthetics such as [[drug-ether|ether]] on top.",
+   "reads": "Butzengeiger and the pharmacologist Walther Straub advised giving it only as a base, with other anesthetics such as ether on top.",
    "sources": [
     {
-     "key": "shsm",
-     "address": "https://blog.sciencemuseum.org.uk/the-addictive-history-of-medicine-the-curious-case-of-the-7-percent-solution",
-     "quote": "not surprising considering Conan Doyle was a doctor himself"
+     "key": "avertin",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+     "quote": "empfahl aber zusammen mit dem Pharmakologen Walther Straub (1874-1944) nur die basisnarkotische Anwendung."
+    },
+    {
+     "key": "avertin",
+     "address": "https://www.ai-online.info/images/ai-ausgabe/2017/05-2017/2017_5_268-273_Zur%20Geschichte%20des%201927%20eingefuehrten%20Narkotikums%20Avertin.pdf",
+     "quote": "eine Reduzierung des zusätzlich zu verabreichenden Äthers"
     }
    ]
   },
   {
    "row": 38,
-   "ref": "place-kaye-museum",
-   "part": "body",
-   "text": "Today it belongs to the Australian and New Zealand College of Anaesthetists.",
-   "reads": "Today it belongs to the Australian and New Zealand College of Anaesthetists.",
+   "ref": "drug-nitrous",
+   "part": "one",
+   "text": "On December 11, 1844, the dentist Horace Wells had a molar pulled under nitrous oxide.",
+   "reads": "On December 11, 1844, the dentist Horace Wells had a molar pulled under nitrous oxide.",
    "sources": [
     {
-     "key": "gk1",
-     "address": "https://www.anzca.edu.au/resources/museum/significance-assessment-april-2023.pdf",
-     "quote": "is owned and managed by the Australian and New Zealand College of Anaesthetists"
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "1844 N20 (nitrous oxide) used to extract a molar tooth from Horace Wells on December 11 (a dentist in Hartford"
     }
    ]
   },
   {
    "row": 39,
-   "ref": "term-residual-block",
-   "part": "text",
-   "text": "Muscle weakness that is still there after surgery because the muscle relaxant has not worn off.",
-   "reads": "Muscle weakness that is still there after surgery because the muscle relaxant has not worn off.",
+   "ref": "drug-bupivacaine",
+   "part": "body",
+   "text": "[[drug-ropivacaine|Ropivacaine]], a close relative, seems to be less toxic to the heart.",
+   "reads": "Ropivacaine, a close relative, seems to be less toxic to the heart.",
    "sources": [
     {
-     "key": "tBlum24",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10856567",
-     "quote": "is the unwanted presence of signs and symptoms of muscle weakness in the perioperative period and outside of the OR"
+     "key": "ropi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3106379",
+     "quote": "ropivacaine seems to be less neurotoxic and cardiotoxic than bupivacaine"
     }
    ]
   },
   {
    "row": 40,
-   "ref": "person-schleich",
-   "part": "one",
-   "text": "Carl Ludwig Schleich numbed patients for surgery by injecting salt water with a little cocaine, and was sent out of a surgeons’ congress in 1892.",
-   "reads": "Carl Ludwig Schleich numbed patients for surgery by injecting salt water with a little cocaine, and was sent out of a surgeons’ congress in 1892.",
+   "ref": "culture-william-james",
+   "part": "body",
+   "text": "As the gas wore off the insight faded, and he was left staring at a few disjointed words.",
+   "reads": "As the gas wore off the insight faded, and he was left staring at a few disjointed words.",
    "sources": [
     {
-     "key": "ndbSchleich",
-     "address": "https://www.deutsche-biographie.de/sfz48722.html",
-     "quote": "lokalen Infiltrationsanästhesie durch Einspritzung einer Kochsalzlösung mit Kokainzusatz in das Operationsgebiet"
-    },
-    {
-     "key": "goerigSchleich",
-     "address": "https://www.ai-online.info/images/ai-ausgabe/2022/0708-2022/AI_07-08-2022_Sonderbeitrag_Goerig.pdf",
-     "quote": "verwies er ihn des Saales"
+     "key": "wjws",
+     "address": "https://en.wikisource.org/wiki/Subjective_Effects_of_Nitrous_Oxide",
+     "quote": "only as sobriety returns, the feeling of insight fades, and one is left staring vacantly at a few disjointed words and phrases"
     }
    ]
   }
