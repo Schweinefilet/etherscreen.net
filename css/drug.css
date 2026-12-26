@@ -31,7 +31,7 @@
 .figs th:first-child{width:23%}.figs th:nth-child(2){width:45%}
 .figs th,.figs td{padding:3px 8px}.figs td:first-child{font-weight:bold}.figs td:first-child span{font-weight:normal}
 .figs thead th{background:light-dark(#bfd5cf,#28504a)}
-.figs .group th{width:auto;border-top:1px solid var(--mute);background:light-dark(#d8e4f1,#1d3349)}
+.figs .group th{width:auto;border-top:1px solid var(--mute);background:light-dark(#dae8e3,#1d3a35)}
 .figs td:nth-child(3){color:var(--mute);font-size:13px}
 .kin{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 24px}
 .kin ul.d li{padding:0;break-inside:avoid;font-size:13px;align-items:center}.kin a{display:inline-block;padding:3px 0;min-height:24px}
