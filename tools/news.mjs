@@ -173,7 +173,7 @@ export function wrong(item, page, d) {
   if (/\b(mice|mouse|rats?|pigs?|in vitro|cell line)\b/i.test(page.title) && !/\b(mice|mouse|rats?|pigs?|cells?)\b/i.test(text)) bad.push('the study was not in people and the text does not say so');
   return bad;
 }
-const waits = (item, page) => { const t = [item.title, page.title, ...item.sentences.map(s => s.text)].join(' '), m = t.replace(/\b(randomi[sz]ed|clinical) trials?\b/gi, '').match(WAITS); return m ? `it has the word “${m[0]}” in it` : item.waits ? 'Claude marked it as one about a person, a death or the law' : null; };
+const waits = (item, page) => { const t = [item.title, page.title, ...item.sentences.map(s => s.text)].join(' '), m = t.replace(/\b(randomi[sz]ed|clinical) trials?\b/gi, '').match(WAITS); return m ? `it has the word “${m[0]}” in it` : item.waits ? 'it was marked as one about a person, a death or the law' : null; };
 
 /* Write */
 const RULES = `You write the short news items of etherscreen.net, a dry reference site about the history of anesthesiology. Its readers are anesthesiologists, nurse anesthetists, trainees and students.
@@ -236,8 +236,10 @@ export function put(item, page, d, root = ROOT) {
 /* Publish */
 const node = (...a) => { const r = spawnSync(process.execPath, a, { cwd: ROOT, encoding: 'utf8' }); if (r.status !== 0) throw new Error(`node ${a.join(' ')} failed:\n${(r.stdout + r.stderr).slice(-1500)}`); };
 const issue = (title, body, labels = ['news-trouble']) => { if (listAll(`issues?state=open&labels=${labels[0]}`).some(i => i.title === title)) return; gh('issues', { method: 'POST', body: { title, body, labels, assignees: [REPO.split('/')[0]] } }); console.log(`Opened an issue: ${title}`); };
-function commit(message) { git('add', '-A', 'data/news', 'evidence'); git('-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'commit', '-q', '-m', message); }
-function toLive() { for (let i = 0; i < 3; i++) { try { git('push', '-q', 'origin', 'HEAD:refs/heads/live'); return; } catch (e) { if (i === 2) throw e; git('fetch', '-q', 'origin', 'live'); git('-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'rebase', '-q', 'origin/live'); node('check.mjs'); node('build.mjs'); } } }
+// Every commit is the owner’s, by the owner’s decision of December 25, 2026. GitHub gives a workflow the account’s name and number.
+const owner = () => { const { GITHUB_REPOSITORY_OWNER: name, GITHUB_REPOSITORY_OWNER_ID: id } = process.env; if (!name || !id) throw new Error('GitHub did not say whose repository this is'); return ['-c', `user.name=${name}`, '-c', `user.email=${id}+${name}@users.noreply.github.com`, '-c', 'commit.gpgsign=false']; };
+function commit(message) { git('add', '-A', 'data/news', 'evidence'); git(...owner(), 'commit', '-q', '-m', message); }
+function toLive() { for (let i = 0; i < 3; i++) { try { git('push', '-q', 'origin', 'HEAD:refs/heads/live'); return; } catch (e) { if (i === 2) throw e; git('fetch', '-q', 'origin', 'live'); git(...owner(), 'rebase', '-q', 'origin/live'); node('check.mjs'); node('build.mjs'); } } }
 const GATES = '--only=1,2,3,8,12,16';
 
 function publish(dir) {
@@ -270,7 +272,7 @@ function sync() {
   if (!git('rev-list', '--count', 'origin/goal..origin/live').match(/[1-9]/)) return console.log('goal has everything that is on live');
   try {
     git('checkout', '-q', '-B', 'news-sync', 'origin/goal');
-    git('-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com', 'merge', '-q', '--no-edit', '-m', 'Bring the news on the site into goal', 'origin/live');
+    git(...owner(), 'merge', '-q', '--no-edit', '-m', 'Bring the news on the site into goal', 'origin/live');
     git('push', '-q', 'origin', 'HEAD:refs/heads/goal'); console.log('Brought live into goal');
   } catch (e) { try { git('merge', '--abort'); } catch {} issue('The news on the site could not be brought into goal', `Merge \`live\` into \`goal\` by hand before the next release.\n\n${String(e.message).slice(0, 500)}`); }
 }

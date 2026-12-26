@@ -99,7 +99,7 @@ const b=JSON.parse(fs.readFileSync(0,'utf8'));if(path==='pulls'){if(s.refuse){co
       run(at, 'git', 'add', '-A'); if (run(at, 'git', 'status', '--porcelain')) run(at, 'git', 'commit', '-q', '-m', 'as it is'); run(at, 'git', 'checkout', '-q', '-B', 'live');
       rmSync(remote, { recursive: true, force: true }); run(box, 'git', 'init', '-q', '--bare', remote); run(at, 'git', 'remote', 'set-url', 'origin', remote); run(at, 'git', 'push', '-q', 'origin', 'live', 'live:goal'); return at;
     };
-    const go = (at, ...a) => { const r = spawnSync(process.execPath, ['tools/news.mjs', ...a], { cwd: at, encoding: 'utf8', env: { ...process.env, PATH: `${bin}:${process.env.PATH}`, GITHUB_REPOSITORY: 'me/site' } }); return { code: r.status, out: r.stdout + r.stderr }; };
+    const go = (at, ...a) => { const r = spawnSync(process.execPath, ['tools/news.mjs', ...a], { cwd: at, encoding: 'utf8', env: { ...process.env, PATH: `${bin}:${process.env.PATH}`, GITHUB_REPOSITORY: 'me/site', GITHUB_REPOSITORY_OWNER: 'me', GITHUB_REPOSITORY_OWNER_ID: '7' } }); return { code: r.status, out: r.stdout + r.stderr }; };
     const files = (at, item, more = {}) => { const w = join(box, 'work'); mkdirSync(w, { recursive: true }); writeFileSync(join(w, 'found.json'), JSON.stringify({ pages, notes: [], stale: [], ...more })); const verdict = { waits: false, lines: ['title', ...item.sentences.map((_, i) => `sentence ${i + 1}`)].map(l => line(l)) }; writeFileSync(join(w, 'draft.json'), JSON.stringify({ item, verdict })); return w; };
     const show = () => JSON.parse(readFileSync(state, 'utf8')), set = s => writeFileSync(state, JSON.stringify({ pulls: [], issues: [], ...s })), heads = () => run(remote, 'git', 'for-each-ref', '--format=%(refname:short) %(objectname)').split('\n').map(l => l.split(' ')), head = b => heads().find(h => h[0] === b)?.[1];
     const past = { number: 1, state: 'closed', merged_at: at(16), created_at: at(20), head: { ref: 'news/old' }, body: '' };
@@ -107,6 +107,8 @@ const b=JSON.parse(fs.readFileSync(0,'utf8'));if(path==='pulls'){if(s.refuse){co
     let c = start('one'), was = head('live'); set({});
     let r = go(c, 'publish', files(c, good.trial)); const branch = heads().find(h => h[0].startsWith('news/'))?.[0];
     say(r.code === 0 && branch && show().pulls.length === 1 && head('live') === was, `on trial it opens a pull request and leaves the site alone${r.code ? `\n${r.out}` : ''}`);
+    const whose = b => run(remote, 'git', 'log', '-1', '--format=%an <%ae> %cn <%ce>%n%B', b), mine = t => t.startsWith('me <7+me@users.noreply.github.com> me <7+me@users.noreply.github.com>\n') && !/claude|anthropic|\[bot\]|co-authored-by|generated with/i.test(t);
+    say(mine(whose(branch)) && !/claude|anthropic/i.test(show().pulls[0].title + show().pulls[0].body), 'the commit and the pull request carry only the owner’s name');
     say(/Merge/.test(show().pulls[0]?.body) && show().pulls[0]?.body.includes(`News-source: ${TRIAL.url}`), 'the pull request shows the quotes and the source');
     c = start('two'); set({ pulls: [{ ...past, merged_at: null, body: `News-source: ${TRIAL.url}` }] }); r = go(c, 'publish', files(c, good.trial));
     say(r.code === 1 && /proposed before/.test(r.out), 'an item that was turned down is not proposed again');
@@ -115,6 +117,7 @@ const b=JSON.parse(fs.readFileSync(0,'utf8'));if(path==='pulls'){if(s.refuse){co
     c = start('four'); was = head('live'); set({ pulls: [past] }); r = go(c, 'publish', files(c, good.trial)); const id = run(remote, 'git', 'ls-tree', '--name-only', 'live', 'data/news/').match(/data\/news\/(.+)\.json/)?.[1];
     say(r.code === 0 && head('live') !== was && id && !show().pulls[1], `after the trial it publishes by itself${r.code ? `\n${r.out}` : ''}`);
     say(run(remote, 'git', 'merge-base', '--is-ancestor', 'live', 'goal') === '', 'and brings it into goal');
+    say(mine(whose('live')) && mine(whose('goal')), 'a commit it publishes by itself carries only the owner’s name');
     const home = existsSync(join(c, 'dist/index.html')) ? readFileSync(join(c, 'dist/index.html'), 'utf8') : ''; say(home.includes(good.trial.title) && home.includes('/drugs/remimazolam/'), 'the item is on the home page, with a link to the drug');
     run(c, 'git', 'checkout', '-q', '-B', 'live', 'origin/live'); r = go(c, 'undo', id); say(r.code === 0 && !run(remote, 'git', 'ls-tree', '--name-only', 'live', 'data/news/').includes(id) && run(remote, 'git', 'log', '-1', '--format=%B', 'live').includes('News-source: '), `undo takes it off again${r.code ? `\n${r.out}` : ''}`);
     c = start('five'); was = head('live'); set({ pulls: [past] }); r = go(c, 'publish', files(c, { ...good.alert, waits: true }));
