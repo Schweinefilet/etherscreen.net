@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"Positive end-expiratory pressure, a little pressure left in the lungs when a breath ends.","type":"claim","source":"tTaffache26","quote":"Positive end-expiratory pressure (PEEP) can reduce lung collapse","checked":"2026-12-25"},
-  {"part":"text","text":"It keeps small air sacs from closing.","type":"claim","source":"tLee26b","quote":"is used to reopen collapsed alveolar units and maintain lung aeration","checked":"2026-12-25"}
+  {"part":"text","text":"Positive end-expiratory pressure, a little pressure left in the lungs when a breath ends.","type":"claim","source":"tTaffache26","quote":"Positive end-expiratory pressure (PEEP) can reduce lung collapse","checked":"2026-12-26","also":[{"source":"cfr868","quote":"used to elevate pressure in a patient's lungs above atmospheric pressure at the end of exhalation","checked":"2026-12-26"}]},
+  {"part":"text","text":"It keeps small air sacs from closing.","type":"claim","source":"tLee26b","quote":"is used to reopen collapsed alveolar units and maintain lung aeration","checked":"2026-12-26"}
 ]

@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"The part of each breath that fills the airways and never reaches the place where gas is exchanged.","type":"claim","source":"tPortela26","quote":"airway dead space (VDaw), which fills the conducting airways, and alveolar tidal volume (VTalv), which reaches the alveoli where gas exchange occurs.","checked":"2026-12-25"},
-  {"part":"text","text":"Christian Bohr described it in 1891.","type":"claim","source":"tCipulli26","quote":"Dead space was first described in 1891 by Bohr","checked":"2026-12-25"}
+  {"part":"text","text":"The part of each breath that takes no part in the exchange of gas, such as the air that only fills the airways.","type":"claim","source":"tPortela26","quote":"airway dead space (VDaw), which fills the conducting airways, and alveolar tidal volume (VTalv), which reaches the alveoli where gas exchange occurs.","checked":"2026-12-26","also":[{"source":"tCipulli26","quote":"The portion of each breath that does not participate in gas exchange is termed dead space.","checked":"2026-12-26"}]},
+  {"part":"text","text":"Christian Bohr described it in 1891.","type":"claim","source":"tCipulli26","quote":"Dead space was first described in 1891 by Bohr","checked":"2026-12-26"}
 ]

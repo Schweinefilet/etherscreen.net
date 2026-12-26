@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"A child wakes from an anesthetic thrashing and beyond comfort, and does not know where they are.","type":"claim","source":"tGarioud26","quote":"characterized by agitation, inconsolability, and altered awareness","checked":"2026-12-25"},
-  {"part":"text","text":"It passes.","type":"claim","source":"tGarioud26","quote":"Emergence delirium is a transient but distressing postoperative condition in children","checked":"2026-12-25"}
+  {"part":"text","text":"A child wakes from an anesthetic agitated and beyond comfort, and does not know where they are.","type":"claim","source":"tGarioud26","quote":"characterized by agitation, inconsolability, and altered awareness","checked":"2026-12-26","also":[{"source":"tGarioud26","quote":"characterized by agitation and disorientation","checked":"2026-12-26"}]},
+  {"part":"text","text":"It passes.","type":"claim","source":"tGarioud26","quote":"Emergence delirium is a transient but distressing postoperative condition in children","checked":"2026-12-26"}
 ]

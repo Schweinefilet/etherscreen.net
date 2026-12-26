@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"A patient does not wake when the anesthetic has been turned off.","type":"claim","source":"tNguyen26","quote":"Delayed emergence refers to failure to regain expected responsiveness after cessation of anesthesia","checked":"2026-12-25"},
-  {"part":"text","text":"Leftover drugs are the usual suspect, and body chemistry and the surgery itself are the others.","type":"claim","source":"tNguyen26","quote":"is commonly attributed to residual anesthetic effects, metabolic disturbances, or surgical complications.","checked":"2026-12-25"}
+  {"part":"text","text":"A patient does not wake as expected after the anesthetic has been stopped.","type":"claim","source":"tNguyen26","quote":"Delayed emergence refers to failure to regain expected responsiveness after cessation of anesthesia","checked":"2026-12-26"},
+  {"part":"text","text":"Leftover drugs are the usual suspect, and body chemistry and the surgery itself are the others.","type":"claim","source":"tNguyen26","quote":"is commonly attributed to residual anesthetic effects, metabolic disturbances, or surgical complications.","checked":"2026-12-26"}
 ]

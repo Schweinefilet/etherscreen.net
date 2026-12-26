@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"A common description of the job, borrowed from other work.","type":"claim","source":"toff","quote":"hours of boredom punctuated by moments of sheer terror","checked":"2026-12-25"},
-  {"part":"text","text":"It was said of war by 1909 and of flying by 1962.","type":"claim","source":"quote","quote":"months of intolerable boredom interspersed with moments of agonising fear","checked":"2026-12-25","also":[{"source":"quote","quote":"Veteran pilots define flying as endless hours of boredom punctuated by moments of terror.","checked":"2026-12-25"}]}
+  {"part":"text","text":"A tongue-in-cheek description of the job, shared with flying.","type":"claim","source":"toff","quote":"hours of boredom punctuated by moments of sheer terror","checked":"2026-12-26","also":[{"source":"toff","quote":"tongue-in-cheek description of both","checked":"2026-12-26"}]},
+  {"part":"text","text":"It was said of war by 1909 and of flying by 1962.","type":"claim","source":"quote","quote":"months of intolerable boredom interspersed with moments of agonising fear","checked":"2026-12-26","also":[{"source":"quote","quote":"Veteran pilots define flying as endless hours of boredom punctuated by moments of terror.","checked":"2026-12-26"}]}
 ]

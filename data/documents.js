@@ -165,8 +165,8 @@ const DOCUMENTS = [
   id: "haynes-checklist", name: "A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population", year: 2009, who: "A. B. Haynes, A. A. Gawande and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/19144931/",
   one: "A 2009 study in eight hospitals around the world reported fewer deaths after surgical teams began to use a checklist.",
-  body: "The hospitals were in Toronto, New Delhi, Amman, Auckland, Manila, Ifakara, London and Seattle. Researchers followed 3,733 patients before the [[kit-checklist|19-item checklist]] came in and 3,955 after. Complications fell from 11 to 7 percent. One item on the list is a [[kit-oximeter|pulse oximeter]].\n\nThe study compared patients before and after, and its authors wrote only that the checklist was “associated with” the change.",
-  disagree: "When Ontario told all its hospitals to use checklists, deaths went from 0.71 to 0.65 percent, which was not a clear fall.",
+  body: "The hospitals were in Toronto, New Delhi, Amman, Auckland, Manila, Ifakara, London and Seattle. Researchers followed 3,733 patients aged 16 or older before the [[kit-checklist|19-item checklist]] came in and 3,955 after, all having surgery other than on the heart. Complications fell from 11 to 7 percent. One item on the list is a [[kit-oximeter|pulse oximeter]].\n\nThe study compared patients before and after, and its authors wrote only that the checklist was “associated with” the change.",
+  disagree: "After a policy in Ontario encouraged all hospitals to use checklists, deaths went from 0.71 to 0.65 percent, which was not a clear fall.",
   sources: ["haynes09", "checkTen", "urbach14"]
 },
 {
@@ -179,8 +179,8 @@ const DOCUMENTS = [
 {
   id: "sleeping-sponge", name: "The Soporific Sponges (XIth-XVIIth centuries)", year: 2000, who: "P. Juvin and J. M. Desmonts",
   link: "https://pubmed.ncbi.nlm.nih.gov/10861170/",
-  one: "Medieval books of surgery and medicine gave recipes for a sponge that was meant to put a patient to sleep before an operation.",
-  body: "Such sponges belong to the 11th to 17th centuries and went under the Latin name spongia somnifera. One is in a work on surgery by Theodoric, who lived in Italy in the later 13th century and gave a “Dominus Hugo” as his source. [[person-snow|John Snow]] printed it in English in his book of 1858 on [[drug-chloroform|chloroform]].",
+  one: "Medieval writers gave recipes for a sponge that was meant to put a patient to sleep before an operation.",
+  body: "Such sponges belong to the 11th to 17th centuries and went under the name spongia somnifera. One is in a work on surgery by Theodoric, who lived in Italy in the later 13th century and gave a “Dominus Hugo” as his source. [[person-snow|John Snow]] printed it in English in his book of 1858 on [[drug-chloroform|chloroform]].",
   disagree: "Plinio Prioreschi reviewed the writings in 2003 and found evidence that the sponge did not work and none that medieval patients had general anesthesia. In 2000 Juvin and Desmonts described a technique that had been recommended everywhere and then suddenly dropped.",
   sources: ["juvin00", "snow58", "prioreschi03"]
 }

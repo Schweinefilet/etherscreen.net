@@ -213,3 +213,27 @@ Seed 184945 had ten misses, all corrected. A fresh reader has sample nine, seed 
 ### Review nine, M1
 
 Seed 422814 had ten misses. Corrected the definitions of scavenging and baricity, removed an inference about a mask, corrected adverse event wording and strengthened support for molecular drawings. Two independent passes covered the 23 places and all 72 events. Fixed ownership and location statements, publication and announcement dates and the comparison group in the Beecher and Todd study, including on the related pages. No change to the threshold. Next is sample ten, seed 649597. Last full run 12/16, gates 4, 5, 8 and 15 open.
+
+## December 25 and 26, 2026, the claim read
+
+Dates in review file names are UTC. The local date is December 25.
+
+- Every claim on the site was read once against its source, in ten batches, with one written standard. Three helpers read at a time and each edit was looked over before it went in. All 86 drugs, 74 people, 16 kit, 30 cases, 17 techniques, 15 ideas, 23 places, 26 documents, 19 culture entries, the first 16 countries, the 231 events, the terms and the news are done. The 14 countries added last were written straight from their sources and get their own reading.
+- Batches 4 to 10 changed about 560 sentences or quotes. The common faults: a sentence that says a little more than its page, a quote that is true but does not show the point, a figure without its group or year.
+- The cuts between 266ec31 and 99719a9 were compared one by one. Each true fact was put back with a source where one was found, among them how scavenging works. Not put back, because no page was found: Gebauer’s full name, Max Sadove’s first name, “American” for the eye surgeons who tried tetracaine, Lillehei’s link from child to adult.
+- 159 events and 30 country pages added. `event` stands at 231 of 250.
+- M2: search now lists only pages that exist, with the section pages in it. The data page lists every download. The feed and the return links are repaired.
+- `goal.mjs` reads its own built copy. The live preview rebuilds `dist` while the gates run, and files went missing under them. `--copy` prints where the copy is. No gate got easier.
+- The case on the Sudbury hospital is called “The gas lines in Sudbury”. The old title described another accident.
+
+Points that rest on thin support, for the list of least trusted pages:
+
+- Gordh’s date of death and the founding of the Wood Library-Museum rest on Wikipedia.
+- The death mask behind Resusci Anne rests on one memorial article.
+- Scott Smith rests mostly on a podcast page.
+- The Swindon case rests on two news reports that differ.
+- Approval dates for vecuronium, etomidate and midazolam rest on a commercial copy of FDA data.
+- Several first uses, and some technique entries, rest only on the timeline of the Australian society.
+- “A low MAC means a strong drug” rests on WikiDoc, and minute ventilation partly on a veterinary page.
+- Benzocaine has two years in its sources, 1888 and 1890. Eger’s book has 1974 and 1975.
+- Ethiopia’s population figure is the source’s own and looks high.

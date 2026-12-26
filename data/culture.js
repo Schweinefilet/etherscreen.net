@@ -12,7 +12,7 @@ const CULTURE = [
   type: "Photograph",
   one: "Albert Southworth and Josiah Hawes photographed surgeons with ether in Boston in 1847.",
   body: "The surgeon John Collins Warren had asked them for a picture of a real operation. It was taken in the operating room of Massachusetts General Hospital, now called the [[place-ether-dome|Ether Dome]]. In the picture at the Getty Museum a man holds a sponge with [[drug-ether|ether]] near the patient’s head, and the patient still wears his socks. The doctors’ heads are blurred because they moved during the long exposure.\n\nFor decades that picture had captions that place it at the first public operation, on October 16, 1846. It shows a later operation, and no photograph of that day is known. Harvard lists another plate as a scene acted out afterward. The Russell Museum in Boston says that the man at the patient’s head in one picture is [[person-morton|William Morton]].",
-  sources: ["gac", "fst", "harv1", "rusdome"]
+  sources: ["gac", "linda", "fst", "harv1", "rusdome"]
 },
 {
   id: "gross-and-agnew-clinics", name: "The Gross Clinic and The Agnew Clinic", year: 1875,
@@ -54,7 +54,7 @@ const CULTURE = [
   id: "tv-medical-dramas", name: "Hospital dramas on television", year: 2015,
   type: "Television",
   one: "Researchers have checked how television hospital dramas show breathing tubes and the restarting of hearts.",
-  body: "In 2009 the journal Resuscitation printed a note from two authors in Canada on how patients are positioned for [[term-intubation|intubation]] in a television drama.\n\nA study in 2015 looked at 91 episodes of Grey’s Anatomy and House from 2010 and 2011. Cardiopulmonary resuscitation came up 46 times, and about 70% of the patients survived it at first. The study put that at nearly twice the real rate. The authors wrote that such scenes may misinform viewers. The steps of resuscitation go back to the anesthesiologist [[person-safar|Peter Safar]].",
+  body: "In 2009 the journal Resuscitation printed a note from two authors in Canada on how patients are positioned for [[term-intubation|intubation]] in a television drama.\n\nA study in 2015 looked at 91 episodes of Grey’s Anatomy and House from 2010 and 2011. Cardiopulmonary resuscitation came up 46 times, and about 70% of the patients survived it at first. The study put that at nearly twice the real rate. The authors wrote that such scenes may misinform viewers. The anesthesiologist [[person-safar|Peter Safar]] pioneered the airway, breathing and circulation steps of resuscitation.",
   sources: ["er1", "cprtv", "pittSafar"]
 },
 {
@@ -76,7 +76,7 @@ const CULTURE = [
   type: "Word",
   one: "Oliver Wendell Holmes suggested the name anesthesia to William Morton in 1846.",
   body: "Holmes, a doctor and poet, wrote to [[person-morton|Morton]] a little over a month after the [[drug-ether|ether]] operation in Boston. “The state should, I think, be called anaesthesia”, he wrote. He said that the naturalist Linnaeus and the doctor Cullen had already used the word. The letter itself was probably lost, and it is known from a pamphlet of 1847 and a biography of Morton.\n\nThe word was much older in English. A medical dictionary explained it in 1684, and a general one in 1708. The longer word anesthesiology came in 1902.",
-  sources: ["hol1", "hol2", "wordpm", "seifert"]
+  sources: ["hol1", "hol2", "umassL", "wordpm", "seifert"]
 },
 {
   id: "ether-dome-play", name: "Ether Dome, the play", year: 2011,
@@ -89,7 +89,7 @@ const CULTURE = [
   id: "sherlock-holmes", name: "Sherlock Holmes and cocaine", year: 1890,
   type: "Novel",
   one: "The Sign of the Four, published in 1890, opens with Sherlock Holmes injecting cocaine.",
-  body: "“Which is it to-day?” asks his friend Watson, “morphine or cocaine?” Holmes uses it when he has no case to work on. Watson, a doctor, warns him that it may do lasting harm. His creator, Arthur Conan Doyle, was a doctor himself.\n\n[[drug-cocaine|Cocaine]] was a new wonder drug at the time. It became widely known in 1884, when [[person-koller|Carl Koller]] of Vienna found that it worked as a local anesthetic.",
+  body: "“Which is it to-day?” asks his friend Watson, “morphine or cocaine?” Holmes uses it when he has no case to work on. Watson, a doctor, warns him that it may do lasting harm. His creator, Arthur Conan Doyle, was a doctor himself.\n\n[[drug-cocaine|Cocaine]] was believed to be a new wonder drug at the time. It became widely known in 1884, when [[person-koller|Carl Koller]] of Vienna found that it worked as a local anesthetic.",
   sources: ["shht", "sign", "shsm"]
 },
 {

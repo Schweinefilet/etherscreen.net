@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"Helmut Legerlotz of Berlin gets an American patent that covers [[drug-phenylephrine|phenylephrine]].","type":"claim","source":"patPhenyl","quote":"Patented Oct. 24, 1933 BETA ALKYL AMINO COMPOUNDS OF MONO HYDROXY PHENYL ETHANOLS","checked":"2026-12-26","also":[{"source":"patPhenyl","quote":"Helmut Legerlotz, Berlin, Germany","checked":"2026-12-26"}]}
+  {"part":"text","text":"Helmut Legerlotz of Berlin gets an American patent that covers [[drug-phenylephrine|phenylephrine]].","type":"claim","source":"patPhenyl","quote":"Patented Oct. 24, 1933 BETA ALKYL AMINO COMPOUNDS OF MONO HYDROXY PHENYL ETHANOLS","checked":"2026-12-26","also":[{"source":"patPhenyl","quote":"Helmut Legerlotz, Berlin, Germany","checked":"2026-12-26"},{"source":"patPhenyl","quote":"hydrochloride of meta hydroxy methyl amino acetophenone","checked":"2026-12-26"}]}
 ]

@@ -5950,5 +5950,199 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040694",
   "checked": "2026-12-26",
   "ok": true
+ },
+ "cfr868": {
+  "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-868",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "circlePar": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3821269",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "bronchoStat": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31536291/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "tidalStat": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29494108/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "dvmMinute": {
+  "url": "https://www.dvm360.com/view/respiratory-monitoring-under-anesthesia-proceedings",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "asaMacCare": {
+  "url": "https://asahq.org/standards-and-practice-parameters/statement-on-distinguishing-monitored-anesthesia-care-from-moderate-sedation-analgesia",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "uvaNpo": {
+  "url": "https://blog.radiology.virginia.edu/npo-definition/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "geMac": {
+  "url": "https://clinicalview.gehealthcare.com/article/minimum-alveolar-concentration-mac-essential-measure-patient-safety",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "wikidocMac": {
+  "url": "https://wikidoc.org/index.php/Minimum_alveolar_concentration",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "lSwan": {
+  "url": "https://litfl.com/jeremy-swan/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "foldesAuto": {
+  "url": "https://montefioreeinstein.org/documents/Francis-Foldes.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "newson06": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16800227/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "newson75": {
+  "url": "https://www.general-anaesthesia.com/new-zealand.html",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "nzsaHist": {
+  "url": "https://anaesthesia.nz/history/history-of-anaesthesia/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mexInhal": {
+  "url": "https://www.scielo.org.mx/pdf/rma/v47n3/0484-7903-rma-47-03-205.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mexCollege": {
+  "url": "https://www.medigraphic.com/pdfs/rma/cma-2013/cma132k.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mexSociety": {
+  "url": "https://www.scielo.org.mx/pdf/rma/v44n4/0484-7903-rma-44-04-288.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "berthelsenDk": {
+  "url": "https://content.ugeskriftet.dk/sites/default/files/scientific_article_files/2014-04/artikel_10144.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "secherNordic": {
+  "url": "https://www.general-anaesthesia.com/nordic-anaesthesia.html",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "stromskag": {
+  "url": "https://tidsskriftet.no/2002/03/merkesteiner-i-norsk-medisin/anestesien-kommer-til-norge",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "leonardsen23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37788178/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "fapespEther": {
+  "url": "https://revistapesquisa.fapesp.br/en/the-defeat-of-pain/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "machadoSma": {
+  "url": "https://bjan-sba.org/article/5e498ba90aec5119028b473e/pdf/rba-42-2-173.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "sbaPatury": {
+  "url": "https://bjan-sba.org/article/5e498bda0aec5119028b4821/pdf/rba-45-3-213.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "chinaCensus": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356099",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "chinaNurses": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8350062",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "craig14": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24421244/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "tenedios18": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29381592/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "casAbout": {
+  "url": "https://www.cas.ca/en/about-cas",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "wawersikDe": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1878238/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "petermann05": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15770556/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "franco91": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1876731/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "unzueta02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12136457/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "hervas00": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10902452/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "franco07": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17695948/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "aaHistory": {
+  "url": "https://anaesthetists.org/Home/About-us/Our-history",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "downstateHist": {
+  "url": "https://www.downstate.edu/education-training/fellowship-residency-programs/anesthesiology/history.html",
+  "checked": "2026-12-26",
+  "ok": true
  }
 }

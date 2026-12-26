@@ -1,4 +1,4 @@
 [
-  {"part":"text","text":"A loop of tubing that lets a patient breathe the same gas again once the carbon dioxide has been removed.","type":"claim","source":"tPeyton23","quote":"circle breathing system with fresh carbon dioxide absorber to eliminate carbon dioxide rebreathing","checked":"2026-12-25"},
-  {"part":"text","text":"Brian Sword built the first in 1930.","type":"claim","source":"machHist","quote":"Brian C. Sword designed an anesthetic machine in 1930, which incorporated the first closed-circle circuit with carbon dioxide absorption","checked":"2026-12-25"}
+  {"part":"text","text":"A loop of tubing that lets a patient breathe the same gas again once the carbon dioxide has been removed.","type":"claim","source":"circlePar","quote":"When the components are arranged as a circle, it is termed a circle system.","checked":"2026-12-26","also":[{"source":"circlePar","quote":"all the exhaled gases without carbon dioxide are returned to the patient","checked":"2026-12-26"}]},
+  {"part":"text","text":"Brian Sword designed an anesthetic machine with the first closed circle in 1930.","type":"claim","source":"machHist","quote":"Brian C. Sword designed an anesthetic machine in 1930, which incorporated the first closed-circle circuit with carbon dioxide absorption","checked":"2026-12-26"}
 ]
