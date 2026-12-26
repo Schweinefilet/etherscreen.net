@@ -313,3 +313,7 @@ Seed 377600 had one miss in 40, a condition left out of Hickman’s letter. Fixe
 
 - At the owner’s ask `goal` was joined into `main`, which is now where the work goes, and `live` stays the public site. Older notes here that say `goal` mean `main`.
 - At the owner’s ask the history was rewritten so that every commit is the owner’s. No file changed. The commit ids in these notes are the new ones, and the tags m0, m1 and m2 sit on the same steps as before.
+
+## December 26, 2026, new favicon
+
+- At the owner’s ask `favicon.svg` was replaced by a plainer “e” and released to `live`. `tools/make-icons.py` still draws the old one and would write over it, and `apple-touch-icon.png` is still the old design.
