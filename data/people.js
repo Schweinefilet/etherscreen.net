@@ -109,7 +109,7 @@ const PEOPLE = [
   id: "smith", name: "Scott Smith", life: "Dates not found", country: "United States", base: "US",
   order: 1911,
   one: "Scott Smith was paralyzed with curare while awake in 1946 to find out whether it also dulls the mind.",
-  body: "Doctors had begun to use [[drug-curare|curare]] in surgery four years before. The question was whether the drug also acted on the brain. On January 10, 1946, colleagues gave Smith enough to stop every muscle, and put a tube in his windpipe. He stayed fully conscious. When they lifted his eyelids he saw double, because his eyes could not move. He could feel pain. They recorded his brain waves to confirm that he was awake. The paralysis was then reversed with [[drug-neostigmine|neostigmine]].\n\nThe paper appeared in January 1947, in the journal Anesthesiology. It meant that a paralyzed patient needs another drug to be asleep. Decades later Smith still remembered the panic.",
+  body: "Four years earlier doctors in Montreal had used [[drug-curare|curare]] in surgery. The question was whether the drug also acted on the brain. On January 10, 1946, colleagues gave Smith enough to stop every muscle, and put a tube in his windpipe. He stayed fully conscious. When they lifted his eyelids he saw double, because his eyes could not move. He could feel pain. They recorded his brain waves to confirm that he was awake. The paralysis was then reversed with [[drug-neostigmine|neostigmine]].\n\nThe paper appeared in January 1947, in the journal Anesthesiology. It meant that a paralyzed patient needs another drug to be asleep. Decades later Smith still remembered the panic.",
   sources: ["cur", "asa", "smith"]
 },
 {
@@ -342,7 +342,7 @@ const PEOPLE = [
 {
   id: "colton", name: "Gardner Quincy Colton", life: "1814 to 1898", born: 1814, died: 1898, country: "United States", base: "US",
   one: "Gardner Quincy Colton toured with nitrous oxide as a stage show and later built a chain of dental offices on it.",
-  body: "The twelfth child in his family, he learned to make chairs before he studied medicine in New York. On December 10, 1844, the dentist [[person-wells|Horace Wells]] came to his show in Hartford. The next day Colton gave Wells [[drug-nitrous|nitrous oxide]] while another dentist pulled one of his teeth.\n\nIn 1849 he went to California, where he looked for gold and treated the miners. In 1863 he established the gas in dentistry. He opened an office at the Cooper Institute in New York and within a few years had a record of 20,000 anesthetics. His association had recorded about 194,000 by 1897. He believed that the gas should be given pure, without oxygen, and in 1868 the surgeon Edmund Andrews recommended adding it.",
+  body: "The twelfth child in his family, he learned to make chairs before he studied medicine in New York. On December 10, 1844, the dentist [[person-wells|Horace Wells]] came to his show in Hartford. The next day Colton gave Wells [[drug-nitrous|nitrous oxide]] while another dentist pulled one of his teeth.\n\nIn 1849 he went to California, where he looked for gold and treated the miners. In 1863 he established the gas in dentistry. He opened an office at the Cooper Institute in New York and within a few years had a record of 20,000 anesthetics. His association had recorded about 194,000 by 1897. Colton believed that dentists needed pure nitrous oxide, but in 1868 the surgeon Edmund Andrews recommended adding oxygen for dental work.",
   sources: ["coltonObit", "asa", "n2o"]
 },
 {

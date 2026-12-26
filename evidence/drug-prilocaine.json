@@ -13,7 +13,7 @@
   {"part":"dose","text":"In dentistry, 1 to 2 mL of a 4 percent solution is usually enough.","type":"claim","source":"priloLab","quote":"initial dosages of 1 to 2 mL of 4% Citanest Plain Dental Injection will usually provide adequate infiltration or major nerve block anesthesia","checked":"2026-12-25"},
   {"part":"dose","text":"Healthy adults of 150 pounds or more should get no more than 600 mg at once.","type":"claim","source":"priloLab","quote":"In patients weighing ≥150 lbs, no more than 600 mg (8 cartridges) of prilocaine HCl should be administered as a single injection.","checked":"2026-12-25"},
   {"part":"spec.family","text":"Amide local anesthetic","type":"claim","source":"priloLab","quote":"Since amide-type local anesthetics are metabolized by the liver, prilocaine should be used with caution","checked":"2026-12-25"},
-  {"part":"spec.made","text":"Nils Löfgren and C. Tegner, 1959","type":"claim","source":"asa","quote":"Nils Löfgren & C Tegner","checked":"2026-12-25"},
+  {"part":"spec.made","text":"Nils Löfgren and C. Tegner, 1959","type":"claim","source":"asa","quote":"1959 Prilocaine (Citanest) synthesized Nils Löfgren & C Tegner","checked":"2026-12-26"},
   {"part":"spec.firstPatient","text":"1960, by Wielding","type":"claim","source":"asa","quote":"First used clinically by S Wielding in 1960","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, November 18, 1965","type":"claim","source":"priloFda","quote":"11/18/1965 ORIG-1 Approval","checked":"2026-12-25"},
   {"part":"spec.maker","text":"Dentsply (2018 label)","type":"claim","source":"priloLab","quote":"Manufactured for Dentsply Pharmaceutical, York, PA 17404","checked":"2026-12-25"},

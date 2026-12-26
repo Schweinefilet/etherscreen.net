@@ -13,7 +13,7 @@
   {"part":"body","text":"The FDA lists it as discontinued and says that safety was not the reason.","type":"claim","source":"etidoFda","quote":"product was not discontinued or withdrawn for safety or effectiveness reasons","checked":"2026-12-25"},
   {"part":"works","text":"Etidocaine is an amide local anesthetic, and it blocks the nerves that move muscles completely.","type":"claim","source":"etidoBlood","quote":"an amide-type of local anesthetic with prolonged duration of action","checked":"2026-12-25","also":[{"source":"etidoMotor","quote":"All subjects given etidocaine developed complete motor blockade","checked":"2026-12-25"}]},
   {"part":"spec.family","text":"Amide local anesthetic","type":"claim","source":"etidoBlood","quote":"an amide-type of local anesthetic with prolonged duration of action","checked":"2026-12-25"},
-  {"part":"spec.made","text":"B. H. Takman, United States, 1971","type":"claim","source":"asa","quote":"B H Takman, USA.","checked":"2026-12-25"},
+  {"part":"spec.made","text":"B. H. Takman, United States, 1971","type":"claim","source":"asa","quote":"1971 Etidocaine synthesized B H Takman, USA.","checked":"2026-12-26"},
   {"part":"spec.firstPatient","text":"By Peere Lund, date not given","type":"claim","source":"asa","quote":"It was first used clinically by Peere C Lund","checked":"2026-12-25"},
   {"part":"spec.approvals","text":"United States, August 30, 1976","type":"claim","source":"etidoFda","quote":"08/30/1976 ORIG-1 Approval","checked":"2026-12-25"},
   {"part":"spec.maker","text":"AstraZeneca (Duranest)","type":"claim","source":"etidoFda","quote":"ASTRAZENECA","checked":"2026-12-25"},

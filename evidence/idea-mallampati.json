@@ -1,6 +1,6 @@
 [
-  {"part":"one","text":"The Mallampati score guesses from a look into the open mouth how hard it will be to place a breathing tube.","type":"claim","source":"asa","quote":"Mallampati anatomical score to predict difficult intubation published","checked":"2026-12-25"},
-  {"part":"body","text":"Rao Mallampati, an anesthesiologist in Boston, published it in 1985.","type":"claim","source":"asa","quote":"1985 Mallampati anatomical score to predict difficult intubation published Dr S Rao Mallampati, Boston.","checked":"2026-12-25"},
+  {"part":"one","text":"The Mallampati score predicts how hard it will be to place a breathing tube.","type":"claim","source":"asa","quote":"Mallampati anatomical score to predict difficult intubation published","checked":"2026-12-26"},
+  {"part":"body","text":"S. Rao Mallampati of Boston published it in 1985.","type":"claim","source":"asa","quote":"1985 Mallampati anatomical score to predict difficult intubation published Dr S Rao Mallampati, Boston.","checked":"2026-12-26"},
   {"part":"body","text":"It had three levels at first.","type":"claim","source":"asa","quote":"The initial score had only 3 levels","checked":"2026-12-25"},
   {"part":"body","text":"Samsoon and Young added a fourth in 1987.","type":"claim","source":"asa","quote":"the 4th level was added by Drs G L T Samsoon & J R B Young in 1987","checked":"2026-12-25"},
   {"part":"body","text":"That modified version is the one most studied.","type":"claim","source":"roth18","quote":"we found six studies for the Mallampati test, 105 for the modified Mallampati test","checked":"2026-12-25"},

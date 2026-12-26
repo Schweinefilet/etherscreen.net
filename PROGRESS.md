@@ -2,7 +2,13 @@
 
 The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
-## Where it stands, December 25, 2026
+## Current handoff, December 26, 2026
+
+M1, sample seven drawn with seed 667808. Read the latest log below before using older counts. The sixth review fixes are in 93f5653. Checked the ASA timeline around 223 claims. Where the source gives only initials, a workplace, an animal study or the year of a report, the revised entries keep those limits. Added the missing years to quotes. On mobile the document links now wrap beside their section labels. The 26 documents are already in data/documents.js. Do not add docs.txt again.
+
+Next, log the independent review of draw-m1.json. Resolve every miss and look for similar slips. With at most one wrong, tag M1. Then check the existing M2 work before its own review. Only the goal branch is authorized.
+
+## Historical snapshot, December 25, 2026
 
 M0 is done and tagged `m0`. M1 waits only for its review: the first four samples of 40 claims had 5, 5, 4 and 6 wrong. Each time all were fixed and relatives were looked for. After the fourth, every sentence not yet read by a reviewer was read against the words round its quote, and all faults found were fixed. A fifth sample had 3 wrong, all fixed, so M1 is still open and needs a sixth. Drugs, people, kit, cases, techniques, ideas, places, culture and terms are over their targets. They still need links in, waveforms, family trees and their own reviews. The job, countries, fields, hard history, documents, myths and pictures are not in yet, and events need 128 more.
 
@@ -130,7 +136,7 @@ Drafts, tools and notes that are not in git lie in `~/.etherscreen-tools/handoff
 
 - Entries from M4, M5 and M8 were read once against their sources by the reader described in the repair log, but have no milestone review yet.
 
-## The next three steps
+## December 25 plan, superseded by current handoff
 
 1. Finish the search for relatives of the fifth review’s misses, then draw a sixth M1 sample of 40 for a fresh reader. With at most one wrong, tag `m1`, then review M2 to M5 the same way.
 2. Read and add the drafts of events, countries and documents, finish those three lists, then write myths, the job, hard history and the eleven Fields pages.

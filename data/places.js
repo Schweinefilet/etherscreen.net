@@ -47,7 +47,7 @@ const PLACES = [
   open: "Statue outdoors in a public park",
   checked: "2026-12-25",
   one: "Hartford has a statue, a plaque and a church window for the dentist Horace Wells.",
-  body: "[[person-wells|Wells]] had a tooth pulled under [[drug-nitrous|nitrous oxide]] in the city in December 1844. His bronze statue stands in Bushnell Park. Truman Howe Bartlett made it, and it was cast in Paris in 1874 and dedicated on July 22, 1875. The base calls Wells “the discoverer of anaesthesia” and gives the date December 1844.\n\nA plaque of 1894 marks the site of his main office, at 805 Main Street. Center Church has a window to his memory, which his son, Charles, ordered and Tiffany Studios made in 1903. His grave is in [[place-cedar-hill|Cedar Hill Cemetery]].",
+  body: "In December 1844 [[person-wells|Wells]], a Hartford dentist, had a tooth pulled under [[drug-nitrous|nitrous oxide]]. His bronze statue stands in Bushnell Park. Truman Howe Bartlett made it, and it was cast in Paris in 1874 and dedicated on July 22, 1875. The base calls Wells “the discoverer of anaesthesia” and gives the date December 1844.\n\nA plaque of 1894 marks the site of his main office, at 805 Main Street. Center Church has a window to his memory, which his son, Charles, ordered and Tiffany Studios made in 1903. His grave is in [[place-cedar-hill|Cedar Hill Cemetery]].",
   sources: ["bushn", "hstage", "asa", "ced2"]
 },
 {
