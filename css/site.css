@@ -1149,8 +1149,25 @@ summary {
     margin: 4px 0 14px;
   }
 }
+.theme button {
+  font: inherit;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 8px;
+  background: none;
+  border: 0;
+  color: #fff;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.theme [aria-pressed='true'] {
+  color: var(--hot);
+  font-weight: bold;
+  text-decoration: none;
+}
 @media print {
-  :root {
+  :root,
+  :root[data-theme] {
     color-scheme: light;
   }
   body {

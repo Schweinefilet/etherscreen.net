@@ -7,6 +7,8 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 - The site has 543 pages, and all 16 gates passed at the last run.
 - `live` is at 6109cd7, released at the owner’s ask on December 26, 2026. It holds the clean-up below, which changes nothing a reader sees. All 542 public addresses answered afterward.
 
+**The footer has a switch for Auto, Light and Dark**, at the owner’s ask. It is on `main` and not yet released. Auto follows the reader’s device. The choice is kept in the reader’s own browser (localStorage, no cookie), and a short script in the head of each page sets it before the page is drawn. Paper is always light. All 16 gates passed with it.
+
 **The repo was cleaned up for editing by hand**, at the owner’s ask.
 
 - Data: every long text in `data/` has one sentence on each line and an empty line between paragraphs. `load()` in `tools/lib.mjs` puts it back into running text.
@@ -24,7 +26,7 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 - The daily news check waits for its key (`NEEDS-OWNER.md`). A real answer from Claude has not been tried yet.
 - Waveforms have no page yet. The local script tools/make-waves.mjs is the owner’s and is not in git.
 - `tools/make-icons.py` still draws the old `favicon.svg` and would write over the new one. `apple-touch-icon.png` is still the old design.
-- The ether page is just under the limit of 150 KB in gate 11. Anything added to it or to the shared files needs something taken out. The gate reads about 158 KB when the browser fetches the tab icon inside the count, so run it by itself before you believe a failure.
+- The ether page is just under the limit of 150 KB in gate 11, and the theme switch used up most of what was left. Anything added to it or to the shared files needs something taken out. The gate reads about 158 KB when the browser fetches the tab icon inside the count, so run it by itself before you believe a failure.
 
 ## Decisions of the owner
 

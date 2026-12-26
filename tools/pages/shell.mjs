@@ -122,6 +122,15 @@ export function setup({ d, SITE }, { hasTrees }) {
   const footerRow = ([name, items]) =>
     `<p><b>${name}</b> ${items.map(([t, url]) => `<a href="/${url}/">${t}</a>`).join(' | ')}</p>`;
 
+  // Light or dark by hand. The first line runs before the page is drawn, so a stored choice does not flash. js/site.js does the rest and shows the buttons.
+  const stored =
+    "<script>try{let t=localStorage.theme;if(t=='light'||t=='dark')document.documentElement.dataset.theme=t}catch{}</script>";
+  const theme = html(
+    '<div class="theme" role="group" aria-label="Theme" hidden><b>Theme</b>',
+    ['Auto', 'Light', 'Dark'].map(t => `<button value="${t.toLowerCase()}">${t}</button>`),
+    '</div>'
+  );
+
   // p is a page as the other files make it: path, title, desc, body, and where needed css, scripts, ld and crumb
   return function shell(p, pic) {
     const url = `${SITE}/${p.path ? p.path + '/' : ''}`,
@@ -138,6 +147,7 @@ ${p.path === '404' ? '<meta name="robots" content="noindex">' : sharing(p, url, 
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#16302d">
 <link rel="alternate" type="application/atom+xml" title="etherscreen.net" href="/feed.xml">
+${stored}
 <link rel="preload" href="/fonts/archivo-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">${p.css ? `<link rel="stylesheet" href="/css/${p.css}">` : ''}
 ${jsonLd(p, url)}
@@ -159,7 +169,7 @@ ${menus.map(m => menu(p, m)).join('\n')}
 <main id="main">
 ${p.body}
 </main>
-<footer>${menus.map(footerRow).join('')}<p>History and reference only. It is not medical advice. Check any dose against the current label. <a href="/disclaimer/">Read more</a></p></footer>
+<footer>${menus.map(footerRow).join('')}${theme}<p>History and reference only. It is not medical advice. Check any dose against the current label. <a href="/disclaimer/">Read more</a></p></footer>
 </div>
 <script src="/js/site.js" defer></script><script src="/js/drape.js" defer></script>${(p.scripts ?? []).map(s => `<script src="/js/${s}" defer></script>`).join('')}
 </body>

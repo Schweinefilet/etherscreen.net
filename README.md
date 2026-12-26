@@ -30,7 +30,7 @@ Work goes on the branch `main`. The public site builds from `live`, and only the
 | The menus, the footer, the site name | `tools/pages/shell.mjs` |
 | How a page is put together | `tools/pages/`, one file for each kind of page |
 | Colors, type, spacing | `css/site.css`, and `css/drug.css` for what only the drug pages have |
-| Search, menus on a phone, sorting, link previews | `js/site.js` |
+| Search, menus on a phone, sorting, link previews, the light and dark switch | `js/site.js` |
 | The access map, Compare, the front page of the day | `js/map.js`, `js/compare.js`, `js/home.js` |
 | The words around a drug figure | `data/number-text.js` |
 | The numbers in the charts and on the map | `data/figures.js`, `data/workforce.js` |

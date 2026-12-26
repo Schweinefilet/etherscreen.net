@@ -83,6 +83,34 @@
     h.focus();
   };
 
+  /* Light or dark. Auto follows the reader's device. The choice stays in this browser. */
+  const themes = $('.theme'),
+    root = document.documentElement;
+  const showTheme = () => {
+    let t;
+    try {
+      t = localStorage.theme;
+    } catch {
+      t = root.dataset.theme;
+    }
+    if (t !== 'light' && t !== 'dark') t = 'auto';
+    if (t === 'auto') delete root.dataset.theme;
+    else root.dataset.theme = t;
+    themes.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.value === t));
+  };
+  themes.onclick = e => {
+    const t = e.target.value;
+    if (!t) return;
+    root.dataset.theme = t;
+    try {
+      localStorage.theme = t;
+    } catch {}
+    showTheme();
+  };
+  addEventListener('pageshow', showTheme); // also after the back button
+  showTheme();
+  themes.hidden = false;
+
   /* Search. The index loads when the box is first used. */
   const q = $('#q'),
     results = $('#results'),
