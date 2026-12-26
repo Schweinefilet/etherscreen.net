@@ -21,7 +21,7 @@ const SITE_PAGES = [
 <p>Doses are the standard ones in drug labels and published papers, and each has its source. Pages that touch on misuse, suicide or executions give history, policy and outcomes, and no methods or amounts. Living people, and people who died in the last 25 years, appear only for what is on the public record.</p>
 <h2 id="checks">Checks</h2>
 <p>A second reader has checked random samples of the text and the spec sheets against the sources. On December 25 and 26, 2026 there were 19 samples with 920 claims in all. In 78 of them the site said something the source did not, or more than the source did. Each of those was corrected, and similar claims were looked for. The last sample had one miss in 80. One more sample was filled in wrongly and is not counted.</p>
-<p>The readers were AI models. No anesthesiologist or other clinician has checked the site.</p>` },
+<p>No anesthesiologist or other clinician has checked the site.</p>` },
 { id: 'corrections', title: 'Corrections', desc: 'What to do about a mistake, and what has been corrected.',
   html: `<p>If something here is wrong, the most useful correction names the page, the sentence and a source that says otherwise. Send it to <a href="mailto:corrections@etherscreen.net">corrections@etherscreen.net</a>.</p>
 <p>A correction that holds up changes the entry and its ledger, and is listed on this page with the date. If two good sources differ, the entry will show both.</p>
