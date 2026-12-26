@@ -320,9 +320,16 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "dcCyp": {
-  "url": "https://www.drugs.com/history/cypsedo.html",
-  "checked": "2026-12-25",
+ "cypLetter": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220482Orig1s000ltr.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "hu26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13469199/",
+  "checked": "2026-12-26",
+  "status": 200,
   "ok": true
  },
  "asaLabels": {
@@ -371,9 +378,16 @@
   "checked": "2026-12-25",
   "ok": true
  },
- "xtalks": {
-  "url": "https://xtalks.com/fda-approves-cypsedo-cipepofol-a-new-iv-anesthetic-for-surgery-4890/",
-  "checked": "2026-12-25",
+ "labCyp": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220482Orig1s000lbl.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "fdaNovel26": {
+  "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+  "checked": "2026-12-26",
+  "status": 200,
   "ok": true
  },
  "des": {
