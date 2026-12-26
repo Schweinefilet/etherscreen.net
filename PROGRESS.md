@@ -11,6 +11,7 @@ The import and its ledger did not change. `data/number-text.js` holds the reader
 - The drug pages have their own stylesheet, `css/drug.css`, so the other pages do not carry it. The build strips comments and indents from both stylesheets. Preview cards are looked up by the address of the link.
 - At the owner’s ask the about page says who made the site in one line, and the lines on how entries were written and on the charts are gone.
 - At the owner’s ask the syringe label on a drug page shows the class and the year, as on the home page, in place of Date and Initials. A line runs under the headings of the Summary.
+- At the owner’s ask the heading row and the group rows of the tables have background colors of their own. The ether page is just under the 150 KB limit, so anything added to it or to the shared files needs something taken out.
 - The gates stand at 16 of 16. The branch `drug-layout` waits for the owner’s word before it is merged or released.
 
 ## Drug numbers, corrected file, December 26, 2026
