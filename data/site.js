@@ -3,10 +3,11 @@ const SITE_PAGES = [
 { id: 'about', title: 'About', desc: 'What this site is and how it is put together.',
   html: `<p>etherscreen.net is a reference site about anesthesiology: the drugs, the people, the techniques and the cases that changed the work. It is named after <a href="/kit/screen/">the drape at the head of the operating table</a>.</p>
 <p>It has {entries} entries and {sources} sources. It is selective. A subject gets an entry when it changed how patients are cared for, or explains something that did.</p>
-<p>Claude and Codex have helped research and write the entries. {noted} have numbered notes, and a record is kept of the passage behind each note. No anesthesiologist has reviewed the site yet.</p>
+<p>Keith Duong makes this site. Claude and Codex have helped research and write the entries. {noted} have numbered notes, and a record is kept of the passage behind each note. No anesthesiologist has reviewed the site yet.</p>
 <p>{dosed} of the {drugs} drug pages give a standard dose so far.</p>
 <p>Code draws the maps and charts.</p>
 <p>The site sets no cookies, runs no analytics and loads nothing from other servers.</p>
+<p>To report a mistake, write to <a href="mailto:corrections@etherscreen.net">corrections@etherscreen.net</a>.</p>
 <p>See <a href="/method/">how entries are made</a>, <a href="/corrections/">corrections</a> and the <a href="/disclaimer/">disclaimer</a>.</p>` },
 { id: 'method', title: 'How entries are made', desc: 'How a sentence gets on the site, how sources are graded and what is left out.',
   html: `<h2>Sentences and sources</h2>
@@ -18,10 +19,11 @@ const SITE_PAGES = [
 <p>When good sources contradict each other the entry says so in a box of its own. “Not found” in a spec sheet means that we looked and came up empty. A row that is missing has not been looked up, or does not apply to that drug.</p>
 <h2>What is left out</h2>
 <p>Doses are the standard ones in drug labels and published papers, and each has its source. Pages that touch on misuse, suicide or executions give history, policy and outcomes, and no methods or amounts. Living people, and people who died in the last 25 years, appear only for what is on the public record.</p>
-<h2>Checks</h2>
-<p>The review plan calls for a second reader to check a random sample against the original sources. A mismatch calls for a check of similar claims elsewhere.</p>` },
+<h2 id="checks">Checks</h2>
+<p>A second reader has checked random samples of the text and the spec sheets against the sources. On December 25 and 26, 2026 there were 19 samples with 920 claims in all. In 78 of them the site said something the source did not, or more than the source did. Each of those was corrected, and similar claims were looked for. The last sample had one miss in 80. One more sample was filled in wrongly and is not counted.</p>
+<p>The readers were AI models. No anesthesiologist or other clinician has checked the site.</p>` },
 { id: 'corrections', title: 'Corrections', desc: 'What to do about a mistake, and what has been corrected.',
-  html: `<p>If something here is wrong, the most useful correction names the page, the sentence and a source that says otherwise. There is no contact address yet.</p>
+  html: `<p>If something here is wrong, the most useful correction names the page, the sentence and a source that says otherwise. Send it to <a href="mailto:corrections@etherscreen.net">corrections@etherscreen.net</a>.</p>
 <p>A correction that holds up changes the entry and its ledger, and is listed on this page with the date. If two good sources differ, the entry will show both.</p>
 <h2>Corrected so far</h2>
 <p><b>December 2026.</b> The map figures for Japan and Tanzania now come from national records, because the survey figures did not match them. The dates for the <a href="/kit/screen/">ether screen</a> were moved back by ten years when older descriptions turned up.</p>` },

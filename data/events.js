@@ -72,7 +72,7 @@ const EVENTS = [
   { id: "2025-suzetrigine", on: "2025-01-30", kind: "Drug", text: "The FDA approves [[drug-suzetrigine|suzetrigine]], a pain tablet that is not an opioid.", sources: ["fdaJour"] },
   { id: "2025-halothane", on: "2025", kind: "Withdrawn", text: "The WHO takes [[drug-halothane|halothane]] off its list of essential medicines.", sources: ["emlHalo"] },
   { id: "2026-desflurane", on: "2026-01-01", kind: "Withdrawn", text: "The EU restricts [[drug-desflurane|desflurane]] to cases of medical need.", sources: ["desg", "des"] },
-  { id: "2026-cipepofol", on: "2026-05-29", kind: "Drug", text: "The FDA approves [[drug-cipepofol|cipepofol]].", sources: ["dcCyp"] },
+  { id: "2026-cipepofol", on: "2026-05-29", kind: "Drug", text: "The FDA approves [[drug-cipepofol|cipepofol]].", sources: ["fdaNovel26"] },
   { id: "1802-gillray", on: "1802-05-23", kind: "Idea", text: "James Gillray’s [[culture-gillray-laughing-gas|print of a gas lecture]] at the Royal Institution is published in London.", sources: ["smgGil"] },
   { id: "1814-colton-born", on: "1814-02-07", kind: "Birth", text: "Gardner Quincy Colton, whose stage show with [[drug-nitrous|nitrous oxide]] gave [[person-wells|Horace Wells]] the idea of using it on teeth, is born in Vermont.", sources: ["coltonObit", "lhWells"] },
   { id: "1841-serturner-dies", on: "1841-02-20", kind: "Death", text: "[[person-serturner|Friedrich Sertürner]], the first to isolate [[drug-morphine|morphine]] from opium, dies.", sources: ["morphineLetters", "klockSerturner"] },

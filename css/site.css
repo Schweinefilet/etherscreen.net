@@ -177,6 +177,8 @@ nav>a[aria-current],.m.here>button{color:var(--hot)}
 .peek{position:absolute;z-index:7;max-width:320px;background:#0c1a19;color:#fff;border:1px solid #47736b;padding:7px 10px;font-size:13px;pointer-events:none}
 .body h2{margin:18px 0 6px}
 .body p{margin:0 0 12px}
+/* The pages about the site have no side column, so on a wide screen their text runs in two */
+@media screen and (min-width:900px){.halves{columns:2;column-gap:28px}.halves p{break-inside:avoid}.halves h2{break-after:avoid}.halves>:first-child{margin-top:0}}
 .pn a,.d a{overflow-wrap:anywhere}
 .pn span:last-child{text-align:right}
 dd{overflow-wrap:anywhere}

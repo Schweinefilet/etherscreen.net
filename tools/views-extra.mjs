@@ -30,11 +30,11 @@ export function setup(c) {
     const md = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`, hits = inFull.filter(e => e.on.slice(5) === md);
     if (hits.length) return hits.map(e => `<p><b>${e.on.slice(0, 4)}</b> ${link(e.text)}</p>`).join('');
     const ago = e => { const [, m, dd] = e.on.split('-').map(Number); let t = Date.UTC(now.getFullYear(), m - 1, dd); if (t > now) t = Date.UTC(now.getFullYear() - 1, m - 1, dd); return now - t; };
-    return `<p class="mute">Nothing logged for ${MONTHS[now.getMonth()]} ${now.getDate()}. The last two:</p>` + [...inFull].sort((x, y) => ago(x) - ago(y)).slice(0, 2).map(e => `<p><b>${when(e.on)}</b><br>${link(e.text)}</p>`).join('');
+    return [...inFull].sort((x, y) => ago(x) - ago(y)).slice(0, 2).map(e => `<p><b>${when(e.on)}</b><br>${link(e.text)}</p>`).join('');
   };
   const dayCard = (k, x) => k === 'term' ? `<p><b>${x.name}</b></p><p>${link(x.text)}</p>`
     : k === 'drug' ? `${c.syringe(x.cls, x.name, d.CLASSES[x.cls][0], x.year)}<p><b>${link(x.one)}</b></p><p>${link(x.body.split('\n\n')[0])}</p><p class="more"><a href="/drugs/${x.id}/">Open the entry</a></p>`
-    : k === 'case' ? `<p>${a('case-' + x.id)} <span class="mute">${x.where}, ${x.year}</span></p><p>${link(x.happened.split('\n\n')[0])}</p>`
+    : k === 'case' ? `<p>${a('case-' + x.id)} <span class="mute">${x.where}, ${x.year}</span></p><p><b>${link(x.one)}</b></p><p>${link(x.happened.split('\n\n')[0])}</p>`
     : `<p><b>${a('person-' + x.id)}</b> <span class="mute">${x.life}</span></p><p>${link(x.one)}</p><p>${link(x.body.split('\n\n')[0])}</p>`;
   const news = [...d.NEWS].sort((x, y) => Date.parse(y.date) - Date.parse(x.date)), fresh = news.filter(n => Date.now() - Date.parse(n.date) < YEAR);
   const newsList = l => l.map(n => `<p id="${n.id}"><a href="${esc(n.url)}">${n.title}</a><br>${link(n.text)} <span class="mute">${n.from}, ${n.date}</span></p>`).join('');
@@ -75,7 +75,7 @@ export function setup(c) {
   const tables = () => [...Object.entries(KINDS), ...Object.entries(ROWS)].filter(([k, K]) => k !== 'page' && d[K.list].length).map(([k, K]) => [K.file, k === 'term' ? 'Terms' : k === 'event' ? 'Timeline' : k === 'news' ? 'News' : k === 'country' ? 'Written histories of countries' : K.title, K]);
   const downloads = () => `<ul class="links">${[...tables(), ['workforce', 'Who gives anesthesia, by country'], ['sources', 'Sources']].map(([f, t]) => `<li>${t}: <a href="/data/${f}.json">JSON</a>, <a href="/data/${f}.csv">CSV</a></li>`).join('')}</ul>`;
 
-  const siteText = (id, title, html, desc) => ({ path: id, title, section: 'This site', desc, active: id, body: page(title, `<div class="body">${html}</div>`) });
+  const siteText = (id, title, html, desc) => ({ path: id, title, section: 'This site', desc, active: id, body: page(title, `<div class="body${['about', 'method', 'corrections', 'disclaimer'].includes(id) ? ' halves' : ''}">${html}</div>`) });
 
   const nav = () => [
     ['Drugs', [['Drug database', 'drugs'], ...(hasTrees ? [['Family trees', 'trees']] : []), ['Formulary reports', 'reports'], ['The graveyard', 'graveyard'], ['Label color code', 'labels']]],
