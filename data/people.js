@@ -115,7 +115,7 @@ const PEOPLE = [
 {
   id: "ibsen", name: "Bjørn Ibsen", life: "1915 to 2007", born: 1915, died: 2007, country: "Denmark", base: "DK",
   one: "Bjørn Ibsen treated polio patients in [[country-denmark|Copenhagen]] in 1952 with a tube in the windpipe and air pushed in by hand.",
-  body: "He trained in anesthesiology at the Massachusetts General Hospital in Boston in 1949. There he learned to breathe for patients with a bag squeezed by hand. In 1952 polio filled the [[place-blegdam-hospital|Blegdam Hospital]], and its chief physician sent for him. About 80% of the patients who could not breathe or swallow well were dying. Ibsen argued that carbon dioxide was building up in them.\n\nHis first patient was [[case-ebert|Vivi Ebert]], aged 12. He used a [[kit-cuff|cuffed tube]] and a bag, and she lived. About 1,500 students then squeezed bags for the other patients. In December 1953 he opened the first intensive care unit, at another hospital in Copenhagen.",
+  body: "He trained in anesthesiology at the Massachusetts General Hospital in Boston in 1949. There he learned to breathe for patients with a bag squeezed by hand. In 1952 polio filled the [[place-blegdam-hospital|Blegdam Hospital]], and its chief physician sent for him. About 80% of the patients who could not breathe or swallow well were dying. Ibsen argued that carbon dioxide was building up in them.\n\nIbsen treated [[case-ebert|Vivi Ebert]], aged 12. He used a [[kit-cuff|cuffed tube]] and a bag, and she lived. About 1,500 students then squeezed bags for the other patients. In December 1953 he opened the first intensive care unit, at another hospital in Copenhagen.",
   sources: ["ibs", "ibsen24", "berthelsen03"]
 },
 {

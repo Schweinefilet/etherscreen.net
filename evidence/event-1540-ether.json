@@ -1,3 +1,3 @@
 [
-  {"part":"text","text":"Valerius Cordus records how to make [[drug-ether|ether]].","type":"claim","source":"asa","quote":"1540 Diethyl ether synthesis ... recorded & called oleum dulce vitrioli Valerius Cordus","checked":"2026-12-25"}
+  {"part":"text","text":"Valerius Cordus records how to make [[drug-ether|ether]].","type":"claim","source":"asa","quote":"1540 Diethyl ether synthesis","checked":"2026-12-25","also":[{"source":"asa","quote":"recorded & called oleum dulce vitrioli Valerius Cordus","checked":"2026-12-25"}]}
 ]

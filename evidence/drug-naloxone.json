@@ -16,7 +16,7 @@
   {"part":"spec.approvals","text":"United States, 1971","type":"claim","source":"britchNal","quote":"The FDA approved naloxone in 1971","checked":"2026-12-26","also":[{"source":"naltHist","quote":"was approved by the Food and Drug Administration (FDA) for opioid overdose reversal in 1971","checked":"2026-12-26"}]},
   {"part":"spec.aka","text":"Narcan","type":"claim","source":"dmNarcan","quote":"NARCAN- naloxone hydrochloride nasal spray","checked":"2026-12-26"},
   {"part":"spec.made","text":"Jack Fishman and Mozes Lewenstein, patented in 1961","type":"claim","source":"naltHist","quote":"first synthesized and subsequently patented in 1961 by Drs. Jack Fischman and Mozez Lewenstein","checked":"2026-12-26"},
-  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"naloxone ... 400 micrograms (hydrochloride) in 1 mL","checked":"2026-12-26"},
+  {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"naloxone","checked":"2026-12-26","also":[{"source":"whoEml","quote":"400 micrograms (hydrochloride) in 1 mL","checked":"2026-12-26"}]},
   {"part":"spec.route","text":"Into a vein, a muscle or under the skin","type":"claim","source":"labNal","quote":"may be administered intravenously, intramuscularly, or subcutaneously.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C19H21NO4","type":"claim","source":"pc5284596","quote":"MolecularFormula: C19H21NO4","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labNal","quote":"Naloxone Hydrochloride, USP is chemically designated","checked":"2026-12-26","also":[{"source":"pc5284596","quote":"MolecularFormula: C19H21NO4","checked":"2026-12-26"}]}

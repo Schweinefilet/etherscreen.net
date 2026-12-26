@@ -11,7 +11,7 @@
   {"part":"dose","text":"As a drip, 0.5 to 1.4 mcg/kg per minute, adjusted to the blood pressure, and never more than 200 mcg per minute.","type":"claim","source":"labPhenyl","quote":"0.5 mcg/kg/min to 1.4 mcg/kg/min by intravenous continuous infusion, titrated to blood pressure goal. Do not exceed 200 mcg/min.","checked":"2026-12-26"},
   {"part":"spec.family","text":"Synthetic sympathomimetic","type":"claim","source":"labPhenyl","quote":"Phenylephrine is a synthetic sympathomimetic agent in sterile form for parenteral injection.","checked":"2026-12-26"},
   {"part":"spec.approvals","text":"United States, 2012","type":"claim","source":"labPhenyl","quote":"Initial U.S. Approval: 2012","checked":"2026-12-26"},
-  {"part":"spec.maker","text":"Hikma holds the first approval","type":"claim","source":"fdaPhenyl","quote":"HIKMA","checked":"2026-12-26"},
+  {"part":"spec.maker","text":"Hikma (FDA application 203826)","type":"claim","source":"fdaPhenyl","quote":"New Drug Application (NDA) : 203826 Company: HIKMA","checked":"2026-12-26"},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labPhenyl","quote":"for intravenous use","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Neosynephrine","type":"claim","source":"neosynNz","quote":"Each Neosynephrine ampoule contains 10 mg of phenylephrine hydrochloride","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},

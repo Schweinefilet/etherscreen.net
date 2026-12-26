@@ -20,7 +20,7 @@ const JOB = [
 },
 {
   id: "subspecialties", name: "Subspecialties",
-  one: "Anesthesiology split off its own branches, first intensive care and pain, later the heart, children and childbirth.",
+  one: "Anesthesiologists can train further in intensive care, pain medicine or anesthesia for heart and chest surgery, children or childbirth.",
   body: "Intensive care grew out of the operating room. [[person-ibsen|Bjørn Ibsen]], a Danish anesthesiologist, opened a unit for all kinds of very sick patients in Copenhagen in December 1953. Some of the first clinics for pain gave nerve blocks. Emery Rovenstine and [[person-lundy|John Lundy]] ran early ones, before [[person-bonica|John Bonica]].\n\nA doctor in the United States who wants to go further now takes a fellowship after the main training. There are accredited ones for the heart and chest, critical care, childbirth, pain and children. Regional anesthesia joined them in 2016. The Mayo Clinic in Rochester and Virginia Mason in Seattle probably had the first organized programs in it, both from 1982. There were 36 fellows for every 100 graduating residents in 2008, and 59 in 2022. Those training for children stayed at about 10 or 11 in 100. In 2023 every kind had more places than applicants.\n\nSee also [[job-training|the training]].",
   sources: ["berthelsenIcu", "senBonica", "fellows24", "shapiroRa"]
 },

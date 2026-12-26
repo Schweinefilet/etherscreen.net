@@ -4,7 +4,7 @@ The memory of the work described in GOAL.md. Read this first, then `BACKLOG.md`.
 
 ## Current handoff, December 26, 2026
 
-Ten pictures in cfb6b4f. Source excerpts are in evidence/_pictures.json. The Ether Dome photograph was resized. Left out the Morton replica because the museum credit and the federal rights statement do not clearly agree. Next comes the independent site sample. The untracked tools/make-waves.mjs predates this work.
+Ten pictures in cfb6b4f. Source excerpts are in evidence/_pictures.json. The Ether Dome photograph was resized. Left out the Morton replica because the museum credit and the federal rights statement do not clearly agree. Site sample 78652 had seven misses. Corrected unsupported details in three fields, a job, a drug and a biography. Split 144 abbreviated quotations into verified passages and kept the original OCR in the screen quote. The reviewer used saved copies of the pages. Next comes the second sample. The untracked tools/make-waves.mjs predates this work.
 
 
 M1, sample seven drawn with seed 667808. Read the latest log below before using older counts. The sixth review fixes are in 51580f9. Checked the ASA timeline around 223 claims. Where the source gives only initials, a workplace, an animal study or the year of a report, the revised entries keep those limits. Added the missing years to quotes. On mobile the document links now wrap beside their section labels. The 26 documents are already in data/documents.js. Do not add docs.txt again.
