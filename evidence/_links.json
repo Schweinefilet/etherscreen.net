@@ -6465,5 +6465,106 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/19690263/",
   "checked": "2026-12-26",
   "ok": true
+ },
+ "wall06": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16731734/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "wall20": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32328679/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "nprAnarcha": {
+  "url": "https://www.npr.org/transcripts/513764158",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "womenJournal": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35839828/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "clioNurse": {
+  "url": "https://nursingclio.org/2021/08/03/the-handmaids-of-surgery-the-role-of-nurse-anesthetists/",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "bissing19": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30096082/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "abaCapital": {
+  "url": "https://www.theaba.org/wp-content/uploads/pdfs/Capital_Punishment.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "asaExec": {
+  "url": "https://asahq.org/standards-and-practice-parameters/statement-on-physician-nonparticipation-in-legally-authorized-executions",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "moralesCase": {
+  "url": "https://clearinghouse.net/case/9823/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "farber01": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11712878/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "todd93": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8445817/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "hoffman16": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27044069/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "obDisp23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37165125/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "sjoding20": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808260/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "gaw12": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22250147/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "weindling16": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4822534",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "rockoff24": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39443041/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "torres23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36578616/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "goerigEditors": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20842476/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "goerigPorten": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25185861/",
+  "checked": "2026-12-26",
+  "ok": true
  }
 }
