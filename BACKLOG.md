@@ -258,15 +258,15 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | culture | Michael Crichton or Frankenstein | written culture-coma |  |
 | culture | Poppies and the ASA lighthouse seal | written culture-asa-seal |  |
 | culture | Twilight sleep in the magazines | written culture-twilight-sleep-magazines |  |
-| hard | Long’s enslaved patient | open | |
-| hard | Surgery on enslaved women without ether | open | |
-| hard | Beecher’s 1966 paper and his own past | open | |
-| hard | Women pushed out | open | |
-| hard | Executions and the profession’s refusal | open | |
-| hard | Newborns operated on without pain relief | open | |
-| hard | Unequal pain treatment by race | open | |
-| hard | Prisoners and patients as subjects | open | |
-| hard | Anesthesiologists under Nazi rule | open | |
+| hard | Long’s enslaved patient | written hard-long-enslaved-patients | |
+| hard | Surgery on enslaved women without ether | written hard-sims | |
+| hard | Beecher’s 1966 paper and his own past | written hard-beecher-two-sides | |
+| hard | Women pushed out | written hard-women-pushed-out | |
+| hard | Executions and the profession’s refusal | written hard-executions | |
+| hard | Newborns operated on without pain relief | written hard-newborns-without-pain-relief | |
+| hard | Unequal pain treatment by race | written hard-race-and-pain | |
+| hard | Prisoners and patients as subjects | written hard-prisoners-and-patients | |
+| hard | Anesthesiologists under Nazi rule | written hard-nazi-rule | |
 | term | Induction | written term-induction |  |
 | term | Maintenance | written term-maintenance |  |
 | term | Preoxygenation | written term-preoxygenation |  |
