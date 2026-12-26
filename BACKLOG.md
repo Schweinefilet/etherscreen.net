@@ -148,8 +148,8 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | idea | Mallampati | written idea-mallampati |  |
 | idea | The Apgar score | written idea-apgar |  |
 | idea | The Aldrete score | written idea-aldrete |  |
-| field | Childbirth | open | |
-| field | Children | open | |
+| field | Childbirth | written field-childbirth | |
+| field | Children | written field-children | |
 | field | The heart | open | |
 | field | Regional anesthesia | open | |
 | field | Pain medicine | open | |
@@ -159,16 +159,16 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | field | Animals | open | |
 | field | The poor world | open | |
 | field | The climate | open | |
-| job | The patient’s side start to finish | open | |
-| job | What the person at the head of the table does | open | |
-| job | Training country by country | open | |
-| job | Subspecialties | open | |
-| job | Nurse anesthetists | open | |
-| job | Anesthesiologist assistants | open | |
-| job | Clinical officers | open | |
-| job | Hours handoffs and fatigue | open | |
-| job | Addiction in the profession | open | |
-| job | Who may do it | open | |
+| job | The patient’s side start to finish | written job-patient-side | |
+| job | What the person at the head of the table does | written job-at-the-head-of-the-table | |
+| job | Training country by country | written job-training | |
+| job | Subspecialties | written job-subspecialties | |
+| job | Nurse anesthetists | written job-nurse-anesthetists | |
+| job | Anesthesiologist assistants | written job-anesthesiologist-assistants | |
+| job | Clinical officers | written job-clinical-officers | |
+| job | Hours handoffs and fatigue | written job-hours-and-handoffs | |
+| job | Addiction in the profession | written job-addiction | |
+| job | Who may do it | written job-who-may-do-it | |
 | place | The Ether Dome | written place-ether-dome |  |
 | place | The Ether Monument | written place-ether-monument |  |
 | place | The Wood Library-Museum | written place-wood-library-museum |  |

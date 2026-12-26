@@ -6150,11 +6150,6 @@
   "checked": "2026-12-26",
   "ok": true
  },
- "townsend63": {
-  "url": "https://www.law.cornell.edu/supremecourt/text/372/293",
-  "checked": "2026-12-26",
-  "ok": true
- },
  "howell02": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/12183305/",
   "checked": "2026-12-26",
@@ -6243,6 +6238,231 @@
  },
  "mask18": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/29672337/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "mendelson46": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20993766/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "statMendelson": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30969586/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "animSomuah18": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29781504/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "butwick18": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30646335/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "hawkins11": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21173646/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "shinTwilight": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41645480/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "thompsonPain": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30266831/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "ellisDick": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19516215/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "pabisPain": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20608214/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "byersCue": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15028913/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "apricot17": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28363725/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "poca00": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10861140/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "anand92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1530752/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "parents16": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27272603/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "robsonVig": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22023512/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "brownLeigh": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21917056/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "brownRegional": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21676069/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "ayre80": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29882229/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "fears20": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32228525/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "slagle18": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29035894/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "slagle02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11981153/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "euTraining23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36514804/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "shapiroRa": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32001624/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "fellows24": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38264926/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "koch15": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25695581/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "chalmers36": {
+  "url": "https://scocal.stanford.edu/opinion/chalmers-francis-v-nelson-24857",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "asaCaa": {
+  "url": "https://asahq.org/standards-and-practice-parameters/statement-on-certified-anesthesiologist-assistants-description-and-practice",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "caseMsa": {
+  "url": "https://case.edu/medicine/msa-program/cleveland/program-overview",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "malawi14": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4559113",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "sierra26": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41708170/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "tanz23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37723465/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "howard03": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12766642/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "anzFatigue": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29966116/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "jones18": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29318277/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "handicap22": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35665794/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "warner13": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24302092/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "alexander00": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11020740/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "lefebvre17": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27900672/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "fitzsimons08": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18633044/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "life988": {
+  "url": "https://988lifeline.org/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "dulisse10": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20679649/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "lewis14": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25019298/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "silberLdi": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12524701/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "berthelsenIcu": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17313910/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "skipper09": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19690263/",
   "checked": "2026-12-26",
   "ok": true
  }
