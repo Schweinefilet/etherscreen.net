@@ -1153,5 +1153,9 @@ const SOURCES = {
   nurseSa: ["The development and evaluation of a nurse anaesthesia model for practice in South Africa, International Journal of Nursing Sciences, 2022", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9305006", "B"],
   guluUganda: ["Anaesthetic practices at Gulu Regional Referral Hospital in Northern Uganda, Human Resources for Health, 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995501", "A"],
   kybeleGhana: ["Evolution of a Nurse Anesthesia Training School in Ghana, Frontiers in Public Health, 2017", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390021", "B"],
-  safeVap: ["Boumphrey and Marshall, Understanding vaporizers, Continuing Education in Anaesthesia, Critical Care & Pain, 2011 (PDF)", "https://e-safe-anaesthesia.org/e_library/05/Understanding_vaporizers.pdf", "B"]
+  safeVap: ["Boumphrey and Marshall, Understanding vaporizers, Continuing Education in Anaesthesia, Critical Care & Pain, 2011 (PDF)", "https://e-safe-anaesthesia.org/e_library/05/Understanding_vaporizers.pdf", "B"],
+  azevedoBias: ["Azevedo Neto and others, Biased versus Partial Agonism in the Search for Safer Opioid Analgesics, Molecules, 2020", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7504468", "B"],
+  trevCrl: ["Trevena, news release on the FDA letter, SEC filing, November 2, 2018", "https://www.sec.gov/Archives/edgar/data/0001429560/000110465918065733/a18-39511_1ex99d1.htm", "A"],
+  dibuTox: ["Dias and others, Revisiting dibucaine, Indian Journal of Anaesthesia, 2017", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530745", "B"],
+  lundPropito: ["Lund and Cwik, Propitocaine (Citanest) and Methemoglobinemia, Anesthesiology, 1965", "https://pubmed.ncbi.nlm.nih.gov/14313465/", "A"]
 };

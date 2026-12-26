@@ -5816,5 +5816,26 @@
   "url": "https://e-safe-anaesthesia.org/e_library/05/Understanding_vaporizers.pdf",
   "checked": "2026-12-26",
   "ok": true
+ },
+ "azevedoBias": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7504468",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "trevCrl": {
+  "url": "https://www.sec.gov/Archives/edgar/data/0001429560/000110465918065733/a18-39511_1ex99d1.htm",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "dibuTox": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530745",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "lundPropito": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14313465/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
  }
 }

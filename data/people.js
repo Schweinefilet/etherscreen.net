@@ -7,12 +7,12 @@ const PEOPLE = [
   id: "hanaoka", name: "Hanaoka Seishu", life: "1760 to 1835", born: 1760, died: 1835, country: "Japan", base: "JP",
   one: "Hanaoka Seishu removed a breast tumor under general anesthesia on October 13, 1804.",
   body: "He was born on October 23, 1760, the son of a doctor. From 1782 he studied medicine in Kyoto for three years, and then he went back to his village, Hirayama. There he worked on an anesthetic that patients could drink. He called it [[drug-tsusensan|Mafutsusan]], and it held six herbs. His mother, Otsugi, and his wife, Kae, both offered to try it first.\n\nThe operation of 1804 came 38 years before [[person-long|Crawford Long]] used [[drug-ether|ether]] in Georgia.",
-  sources: ["jsaHistory", "kotler", "rscWilkinson", "izuo1804"]
+  sources: ["jsaHistory", "kotler", "rscWilkinson", "izuo1804", "siLong"]
 },
 {
   id: "long", name: "Crawford Long", life: "1815 to 1878", born: 1815, died: 1878, country: "United States", base: "US",
   one: "Crawford Long gave ether for surgery in 1842 and published his account in 1849.",
-  body: "He was born in Danielsville, Georgia, and studied medicine in Lexington, Kentucky, and then in Philadelphia. In 1841 he took over a country practice in Jefferson, Georgia. He and his friend James Venable had both sniffed [[drug-ether|ether]] for fun at parties. On March 30, 1842, he removed a tumor from Venable’s neck while Venable was under ether.\n\n[[person-morton|William Morton]] gave his public demonstration in Boston four years later. Long waited seven years to publish. He died on June 16, 1878, shortly after he had helped to deliver a baby.",
+  body: "He was born in Danielsville, Georgia, and studied medicine in Lexington, Kentucky, and then in Philadelphia. In 1841 he took over a country practice in Jefferson, Georgia. He and James Venable had both breathed [[drug-ether|ether]] for fun, at parties called ether frolics. On March 30, 1842, he removed a tumor from Venable’s neck while Venable was under ether.\n\n[[person-morton|William Morton]] gave his public demonstration in Boston four years later. Long waited seven years to publish. He died on June 16, 1878, shortly after he had helped to deliver a baby.",
   sources: ["siLong", "georgiaLong", "changEther"]
 },
 {
@@ -38,20 +38,20 @@ const PEOPLE = [
 {
   id: "snow", name: "John Snow", life: "1813 to 1858", born: 1813, died: 1858, country: "England", base: "GB",
   one: "John Snow gave anesthetics in London and showed that cholera spreads through water.",
-  body: "He was the son of a laborer in York. He was apprenticed to a surgeon and apothecary in Newcastle. In December 1846 he saw [[drug-ether|ether]] used in London, days after it first came to England. He made an inhaler of his own in August 1847. His book on ether came out in 1847. He described five stages of anesthesia.\n\nHe gave [[drug-chloroform|chloroform]] to Queen Victoria at the birth of Prince Leopold in 1853, and looked after her again when Princess Beatrice was born in 1857. In 1854 cholera killed about 600 people in Soho. Snow mapped the cases and found that nearly all the deaths were close to one water pump. He persuaded the local authorities to take the handle off the pump. He died of a stroke in June 1858, at 45. He also gave [[drug-ethyl-chloride|ethyl chloride]] in 1851.",
+  body: "He was the son of a laborer in York. He was apprenticed to a surgeon and apothecary in Newcastle. In December 1846 he saw [[drug-ether|ether]] used in London, days after it first came to England. He made an inhaler of his own in August 1847. His book on ether came out in 1847. He described five stages of anesthesia.\n\nHe gave [[drug-chloroform|chloroform]] to Queen Victoria at the birth of Prince Leopold in 1853, and gave her an anesthetic again when Princess Beatrice was born in 1857. In 1854 cholera killed about 600 people in Soho. Snow mapped the cases and found that nearly all the deaths were close to one water pump. He persuaded the local authorities to take the handle off the pump. He died of a stroke in June 1858, at 45. He also gave [[drug-ethyl-chloride|ethyl chloride]] in 1851.",
   sources: ["hektSnow", "asa", "ec1903"]
 },
 {
   id: "magaw", name: "Alice Magaw", life: "1860 to 1928", born: 1860, died: 1928, country: "United States", base: "US",
   one: "Alice Magaw was a nurse who gave the anesthetics for the Mayo brothers.",
-  body: "She trained as a nurse at the Chicago Women’s Hospital and graduated in 1889. From 1893 to 1900 she was the only anesthetist for Charles and William Mayo in Rochester, Minnesota. She gave [[drug-ether|ether]] by the open drop method. She described it in five papers between 1899 and 1906.\n\nThe Mayo Clinic credits her with 14,000 anesthetics and no death from any of them. Charles Mayo called her the Mother of Anesthesia. In 1899 [[person-herb|Isabella Herb]] became the first physician to give anesthetics at the clinic. In 1908 Magaw married George Kessel, a surgeon in Cresco, Iowa.",
+  body: "She trained as a nurse at the Chicago Women’s Hospital and graduated in 1889. From 1893 to 1900 she was the only anesthetist for Charles and William Mayo in Rochester, Minnesota. She gave [[drug-ether|ether]] by the open drop method. She described it in five papers between 1899 and 1906.\n\nThe Mayo Clinic credits her with 14,000 anesthetics and no death from any of them. Charles Mayo called her the Mother of Anesthesia. In 1899 [[person-herb|Isabella Herb]] joined the clinic as its first physician anesthetist. In 1908 Magaw married George Kessel, a surgeon in Cresco, Iowa.",
   sources: ["mayoMagaw", "strickland"]
 },
 {
   id: "koller", name: "Carl Koller", life: "1857 to 1944", born: 1857, died: 1944, country: "Austria, then United States", base: "AT",
   one: "Carl Koller showed in 1884 that cocaine numbs the eye.",
   body: "Koller met Sigmund Freud as a medical student in Vienna, and the two tested [[drug-cocaine|cocaine]] on themselves. In 1884, as a young doctor at the general hospital in Vienna, Koller put it in a frog’s eye and then in his own, and found that the surface lost all feeling. He could not get to the congress in Heidelberg that September, so Josef Brettauer presented the work for him.\n\nIn January 1885 an antisemitic remark at the hospital led to a duel with a colleague. Koller moved to the United States in 1888 and later led eye care at Mount Sinai Hospital in New York. Ten years after that move [[person-bier|August Bier]] used cocaine for the first spinal anesthetic.",
-  sources: ["asa", "aaoKoller", "lKoller", "pbsKoller", "redmanCoc"]
+  sources: ["asa", "aaoKoller", "lKoller", "pbsKoller", "redmanCoc", "lBier"]
 },
 {
   id: "bier", name: "August Bier", life: "1861 to 1949", born: 1861, died: 1949, country: "Germany", base: "DE",
@@ -70,19 +70,19 @@ const PEOPLE = [
 {
   id: "waters", name: "Ralph Waters", life: "1883 to 1979", born: 1883, died: 1979, country: "United States", base: "US",
   one: "Ralph Waters set up a separate department of anesthesiology at the University of Wisconsin in 1927.",
-  body: "His training program in Madison took three years. [[person-apgar|Virginia Apgar]] was one of his trainees. [[person-gordh|Torsten Gordh]] was another, and went on to run the first trials of [[drug-lidocaine|lidocaine]] in Stockholm. At least 27 of the department’s former trainees became heads of departments themselves.\n\nWaters first gave [[drug-cyclopropane|cyclopropane]] to a patient in August 1930. On March 8, 1934, he used [[drug-thiopental|thiopental]] to start an anesthetic. In 1947 he tried to bring back [[drug-chloroform|chloroform]] and failed. After a letter from Chauncey Leake in November 1931 he tried [[drug-divinyl-ether|divinyl ether]] on a few dogs, and the heart of one stopped.",
-  sources: ["mcgoldrick", "lakar", "gavrusCyclo", "asa", "wawersik", "mazurek"]
+  body: "His training program in Madison took three years. [[person-apgar|Virginia Apgar]] was one of his trainees. [[person-gordh|Torsten Gordh]] was another, and later led trials of [[drug-lidocaine|lidocaine]] in medical students and patients. At least 27 of the department’s former trainees became heads of departments themselves.\n\nWaters first gave [[drug-cyclopropane|cyclopropane]] to a patient in August 1930. On March 8, 1934, he used [[drug-thiopental|thiopental]] to start an anesthetic. In 1947 he tried to bring back [[drug-chloroform|chloroform]] and failed. After a letter from Chauncey Leake in November 1931 he tried [[drug-divinyl-ether|divinyl ether]] on a few dogs, and the heart of one stopped.",
+  sources: ["mcgoldrick", "reigstadLocal", "lakar", "gavrusCyclo", "asa", "wawersik", "mazurek"]
 },
 {
   id: "guedel", name: "Arthur Guedel", life: "1883 to 1956", born: 1883, died: 1956, country: "United States", base: "US",
   one: "Arthur Guedel charted the signs of ether depth and designed an airway that carries his name.",
-  body: "Guedel grew up in Cambridge City, Indiana, and left school at 13 to help support his family. In the First World War he was an Army doctor in France, in charge of anesthesia at six hospitals. He went round them each week by motorcycle. In 1920 he published his signs, which tell from the eyes how deep a patient is under [[drug-ether|ether]].\n\nWith [[person-waters|Ralph Waters]] he developed the [[kit-cuff|cuffed tube]]. He introduced the rubber airway in 1933.",
+  body: "Guedel was born in Cambridge City, Indiana, and left school at 13 to help support his family. In the First World War he was an Army doctor in France, in charge of anesthesia at six hospitals. He went round them each week by motorcycle. In 1920 he published his signs, which tell how deep a patient is under [[drug-ether|ether]], in part from the eyes.\n\nWith [[person-waters|Ralph Waters]] he developed the [[kit-cuff|cuffed tube]]. He introduced the rubber airway in 1933.",
   sources: ["lGuedel", "ucsfGuedel", "lWaters"]
 },
 {
   id: "magill", name: "Ivan Magill", life: "1888 to 1986", born: 1888, died: 1986, country: "Northern Ireland, then England", base: "GB",
   one: "Ivan Magill developed breathing tubes for facial surgery after the First World War.",
-  body: "He was born in Larne, in County Antrim, and graduated in Belfast in 1913. In 1919 he joined a hospital for facial and jaw injuries at Sidcup, in Kent. The drugs they had were [[drug-chloroform|chloroform]], [[drug-ether|ether]], [[drug-ethyl-chloride|ethyl chloride]] and nitrous oxide. The surgeon Harold Gillies asked him to find a way to get the anesthetic gas out of the patient’s airway. Magill chose rubber tubes, because rubber did not injure the throat.\n\nHe published a description of forceps for guiding the tubes in 1920 and a laryngoscope in 1926. His breathing circuit was on every British anesthetic machine for more than 50 years. For chest surgery he came to prefer a mix with [[drug-cyclopropane|cyclopropane]] in it, unless the surgeon needed electric cautery, and he called cyclopropane a godsend. He was knighted in 1960. He gave his last anesthetic at 84.",
+  body: "He was born in Larne, in County Antrim, and graduated in Belfast in 1913. In 1919 he joined a hospital for facial and jaw injuries at Sidcup, in Kent. The drugs they had were [[drug-chloroform|chloroform]], [[drug-ether|ether]], [[drug-ethyl-chloride|ethyl chloride]] and nitrous oxide. The surgeon Harold Gillies asked him to find a way to get the anesthetic out of the patient again, so that Gillies was not anesthetized too. Magill chose rubber tubes, because rubber did not injure the throat.\n\nHe published a description of forceps for guiding the tubes in 1920 and a laryngoscope in 1926. His breathing circuit was on every British anesthetic machine for more than 50 years. For chest surgery he came to prefer a mix with [[drug-cyclopropane|cyclopropane]] in it, unless the surgeon needed electric cautery, and he called cyclopropane a godsend. He was knighted in 1960. He gave his last anesthetic at 84.",
   sources: ["mclachlan"]
 },
 {
@@ -95,7 +95,7 @@ const PEOPLE = [
 {
   id: "macintosh", name: "Robert Macintosh", life: "1897 to 1989", born: 1897, died: 1989, country: "New Zealand, then England", base: "GB",
   one: "Robert Macintosh became professor of anesthetics at Oxford in 1937.",
-  body: "He was born in Timaru, New Zealand, and came to Britain in the First World War. He was a pilot, and he was shot down over France in 1917. He tried several times to escape from the Germans. Lord Nuffield insisted on the Oxford chair, and the university did not want it. In the Second World War he advised the air force and the navy, and he helped to test life jackets.\n\n[[person-magill|Ivan Magill]] had published a laryngoscope for anesthetists in 1926. Macintosh gave his a [[kit-blade|curved blade]]. His book on spinal anesthesia warned of the danger behind [[case-woolley-roe|the Woolley and Roe case]]. He was knighted in 1955.",
+  body: "He was born in Timaru, New Zealand, and came to Britain in the First World War. He was a pilot, and he was shot down over France in 1917. He tried several times to escape. Lord Nuffield insisted on the Oxford chair, and the university did not want it. In the Second World War he advised the air force and the navy, and he helped to test life jackets.\n\n[[person-magill|Ivan Magill]] had published a laryngoscope for anesthetists in 1926. Macintosh gave his a [[kit-blade|curved blade]]. His book on spinal anesthesia warned of the danger behind [[case-woolley-roe|the Woolley and Roe case]]. He was knighted in 1955.",
   sources: ["aaMac", "lMac", "mclachlan", "roeCourt"]
 },
 {
@@ -109,14 +109,14 @@ const PEOPLE = [
   id: "smith", name: "Scott Smith", life: "Dates not found", country: "United States", base: "US",
   order: 1911,
   one: "Scott Smith was paralyzed with curare while awake in 1946 to find out whether it also dulls the mind.",
-  body: "Four years earlier doctors in Montreal had used [[drug-curare|curare]] in surgery. The question was whether the drug also acted on the brain. On January 10, 1946, colleagues gave Smith enough to stop every muscle, and put a tube in his windpipe. He stayed fully conscious. When they lifted his eyelids he saw double, because his eyes could not move. He could feel pain. They recorded his brain waves to confirm that he was awake. The paralysis was then reversed with [[drug-neostigmine|neostigmine]].\n\nThe paper appeared in January 1947, in the journal Anesthesiology. It meant that a paralyzed patient needs another drug to be asleep. Decades later Smith still remembered the panic.",
+  body: "Four years earlier doctors in Montreal had used [[drug-curare|curare]] in surgery. The question was whether the drug also acted on the brain. On January 10, 1946, colleagues gave Smith curare until he lost all voluntary movement, and put a tube in his windpipe. He stayed fully conscious. When they lifted his eyelids he saw double, because his eyes could not move. He could feel pain. They recorded his brain waves to confirm that he was awake. The paralysis was then reversed with [[drug-neostigmine|neostigmine]].\n\nThe paper appeared in January 1947, in the journal Anesthesiology. After it was published, doctors recognized that drugs that paralyze do not put a patient to sleep. Decades later Smith still remembered the panic.",
   sources: ["cur", "asa", "smith"]
 },
 {
   id: "ibsen", name: "Bjørn Ibsen", life: "1915 to 2007", born: 1915, died: 2007, country: "Denmark", base: "DK",
   one: "Bjørn Ibsen treated polio patients in Copenhagen in 1952 with a tube in the windpipe and air pushed in by hand.",
   body: "He trained in anesthesiology at the Massachusetts General Hospital in Boston in 1949. There he learned to breathe for patients with a bag squeezed by hand. In 1952 polio filled the Blegdam Hospital, and its chief physician sent for him. About 80% of the patients who could not breathe or swallow well were dying. Ibsen argued that carbon dioxide was building up in them.\n\nHis first patient was [[case-ebert|Vivi Ebert]], aged 12. He used a [[kit-cuff|cuffed tube]] and a bag, and she lived. About 1,500 students then squeezed bags for the other patients. In December 1953 he opened the first intensive care unit, at another hospital in Copenhagen.",
-  sources: ["ibsen24", "ibs", "berthelsen03"]
+  sources: ["ibs", "ibsen24", "berthelsen03"]
 },
 {
   id: "janssen", name: "Paul Janssen", life: "1926 to 2003", born: 1926, died: 2003, country: "Belgium", base: "BE",
@@ -128,25 +128,25 @@ const PEOPLE = [
   id: "harrison", name: "Gaisford Harrison", life: "1926 to 2003", born: 1926, died: 2003, country: "South Africa", base: "ZA",
   one: "Gaisford Harrison found that dantrolene treats malignant hyperthermia in pigs.",
   body: "He finished his training in Britain in 1955 and spent his career at the University of Cape Town. Some of his Landrace pigs developed [[slang|malignant hyperthermia]] under anesthesia. They gave researchers the first animal in which to study the condition. He then tried [[drug-dantrolene|dantrolene]]. His university says that in the pigs it cut deaths from 70% or 80% of attacks to almost none.\n\nHe also studied [[mortality|deaths under anesthesia]] over 30 years and recorded how much safer it became. He led the department from 1981 until he retired in 1987. See also [[case-melbourne|the student in Melbourne]], whose case was the first to be described.",
-  sources: ["uctHarrison", "mhausDen"]
+  sources: ["uctHarrison", "lDen", "mhausDen"]
 },
 {
   id: "pierce", name: "Ellison “Jeep” Pierce", life: "Died 2011, aged 82", born: 1928, died: 2011, country: "United States", base: "US",
   one: "Ellison Pierce founded the Anesthesia Patient Safety Foundation and was its first president.",
-  body: "He said that he became interested in patient safety in 1962. The 18-year-old daughter of a friend died under anesthesia for dental surgery, because the breathing tube had gone into her gullet and nobody saw it in time. In the 1970s he led anesthesia at the New England Deaconess Hospital.\n\nOn April 22, 1982, the ABC program 20/20 reported on [[mortality|deaths under anesthesia]]. The American Society of Anesthesiologists then set up a committee on patient safety. The idea for a foundation came to him after a symposium in Boston on preventable deaths. Malpractice insurers later opened their files to a study of closed claims. He died on April 3, 2011. The foundation later published the history of [[drug-sugammadex|sugammadex]] that this site cites.",
-  sources: ["apsfPierce", "apsfSug"]
+  body: "He said that he became interested in patient safety in 1962. The 18-year-old daughter of a friend died under anesthesia for dental surgery, because the breathing tube had gone into her gullet and nobody saw it in time. In the 1970s he led anesthesia at the New England Deaconess Hospital. It was one of four departments in Jeffrey Cooper’s first studies of [[doc-cooper-mishaps|critical incidents]] in anesthesia.\n\nOn April 22, 1982, the ABC program 20/20 reported on [[mortality|deaths under anesthesia]]. The American Society of Anesthesiologists then set up a committee on patient safety. The idea for a foundation came to him after a symposium in Boston on preventable deaths. Malpractice insurers later opened their files to a study of closed claims. He died on April 3, 2011.",
+  sources: ["apsfPierce"]
 },
 {
   id: "eger", name: "Edmond Eger II", life: "1930 to 2017", born: 1930, died: 2017, country: "United States", base: "US",
   one: "Edmond Eger gave anesthesia a standard way to compare the strength of inhaled drugs.",
-  body: "He was born in Chicago on September 3, 1930, and joined the University of California, San Francisco, in 1960. In 1963 he and Merkel published a way to compare the strength of [[drug-halothane|halothane]] and halopropane. In 1965 he and two colleagues proposed one measure for all of them, [[slang|MAC]], the minimum alveolar concentration. It is the amount of gas in the lungs that stops half of patients from moving.\n\nHe worked on early studies in people of [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]]. In his last two decades of research he tried to find out how inhaled anesthetics work. He died on August 26, 2017.",
+  body: "He was born in Chicago on September 3, 1930, and joined the University of California, San Francisco, in 1960. In 1963 he and Merkel published a way to compare the strength of [[drug-halothane|halothane]] and halopropane. In 1965 he and two colleagues proposed one measure for all of them, [[slang|MAC]], the minimum alveolar concentration. It is the concentration of gas in the lungs that stops half of patients from moving when something painful is done to them.\n\nHe worked on early studies in people of [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]]. In his last two decades of research he tried to find out how inhaled anesthetics work. He died on August 26, 2017.",
   sources: ["lEger", "ucsfEger", "merkel63", "mac65"]
 },
 {
   id: "aoyagi", name: "Takuo Aoyagi", life: "1936 to 2020", born: 1936, died: 2020, country: "Japan", base: "JP",
   one: "Takuo Aoyagi worked out the principle of the pulse oximeter in Japan.",
-  body: "He worked in research at the Tokyo company Nihon Kohden. He wanted to measure how much blood the heart pumps, without a needle in an artery. The pulse disturbed his readings, so he found a way to cancel it. That led him to a way to read the oxygen in arterial blood from the pulse itself. He published it in Japanese in 1974. Nihon Kohden sold it as an ear oximeter.\n\nAnother company, Nellcor, made the [[kit-oximeter|pulse oximeter]] common after 1983. The American standard of 1986 encouraged pulse oximetry and the [[kit-capnograph|capnograph]], and the version of 1989 required the oximeter. Aoyagi died on April 18, 2020.",
-  sources: ["aoyagi", "apsfCap"]
+  body: "He worked in research at the Tokyo company Nihon Kohden. He wanted to measure how much blood the heart pumps, without a needle in an artery. The pulse disturbed his readings, so he found a way to cancel it. That led him to a way to read the oxygen in arterial blood from the pulse itself. He published it in Japanese in 1974. An ear oximeter was built on the idea, and in 1987 his team at Nihon Kohden brought out later models.\n\nAnother company, Nellcor, made the [[kit-oximeter|pulse oximeter]] common after 1983. The American standard of 1986 encouraged pulse oximetry and the [[kit-capnograph|capnograph]], and the version of 1989 required the oximeter. Aoyagi died on April 18, 2020.",
+  sources: ["aoyagi", "apsfStd", "apsfCap"]
 },
 {
   id: "glen", name: "John (Iain) Glen", life: "Dates not found", born: 1940, country: "Scotland", base: "GB",
@@ -157,7 +157,7 @@ const PEOPLE = [
 {
   id: "brain", name: "Archie Brain", life: "Born 1942", born: 1942, country: "Britain, born in Japan", base: "GB",
   one: "Archie Brain invented the laryngeal mask.",
-  body: "He was born in Kobe, Japan, to parents who were diplomats. He worked in the Netherlands and the Seychelles before he returned to Britain in 1980. To learn the shape of the throat, he put plaster against specimens from post mortems. He finished the first [[kit-lma|laryngeal mask]] at his home in London in 1981. He kept the first masks in his car for six weeks before he dared to use one.\n\nThe manufacturer Portex was not interested. A businessman, whom Brain remembers meeting in about 1983, backed him, and the mask went on sale in Britain in 1988. Unlike the [[kit-cuff|cuffed tube]], it does not go into the windpipe. Since the 1980s it has been used more than 350 million times around the world.",
+  body: "He was born in Kobe, Japan, to parents who were diplomats. He worked in the Netherlands and the Seychelles before he returned to Britain in 1980. To learn the shape of the throat, he put plaster against specimens from post mortems. He finished his first prototype of the [[kit-lma|laryngeal mask]] at his home in London in 1981. He kept the first masks in his car for six weeks before he dared to use one.\n\nThe manufacturer Portex was not interested. A businessman, whom Brain remembers meeting in about 1983, backed him, and the mask went on sale in Britain in 1988. Unlike the [[kit-cuff|cuffed tube]], it does not go into the windpipe. Since the 1980s it has been used more than 350 million times around the world.",
   sources: ["brainOral", "lBrain"]
 },
 {
@@ -170,14 +170,14 @@ const PEOPLE = [
 {
   id: "ibn-sina", name: "Ibn Sina (Avicenna)", life: "980 to 1037", born: 980, died: 1037, country: "Persia", base: "IR",
   one: "Ibn Sina wrote recipes for dulling pain before surgery into a textbook that Europe used for centuries.",
-  body: "The book was the Canon of Medicine, and the plants he named include mandrake, henbane and [[drug-morphine|opium]]. It also describes a tube passed through the mouth and an opening made in the windpipe for patients who were struggling to breathe. He warned that opium is dangerous when the bowel is blocked, because it stops the bowel from moving. He listed three ways to relieve pain and preferred the first, which was to remove its cause. His explanation of how opium works was wrong, since he thought that it cooled the nerves.\n\nHe also wrote of a sponge soaked in a herbal potion and held under the nose until the patient was [[tech-general|unconscious]].",
+  body: "The book was the Canon of Medicine, and the plants he named include mandrake, henbane and [[drug-morphine|opium]]. It also describes a tube passed through the mouth and an opening made in the windpipe for patients who were struggling to breathe. He warned that opium is dangerous when the bowel is blocked, because it stops the bowel from moving. He listed three ways to relieve pain and preferred the first, which was to remove its cause. His explanation of how opium works was wrong, since he thought that it cooled the nerves.\n\nHe also wrote that Arabic physicians held a sponge soaked in a herbal potion under the nose to make a patient [[tech-general|unconscious]].",
   disagree: "The sponge has more than one claimant, and a review from Iran gives it to the earlier physician Rhazes.",
   sources: ["azizCanon", "canonAnalgesics", "canonOpium", "deHert1846", "iranAnesth"]
 },
 {
   id: "serturner", name: "Friedrich Sertürner", life: "1783 to 1841", born: 1783, died: 1841, country: "Germany", base: "DE",
   one: "Friedrich Sertürner separated morphine from opium in a pharmacy in Paderborn in 1804, soon after his apprenticeship.",
-  body: "Opium varied in strength, so the same amount could do too little or could poison. The young pharmacist ran 57 experiments and tried what he found on dogs and mice. His paper of 1806 was careless about quantities and got little notice. In 1817 he published again and described a trial of [[drug-morphine|morphine]] on himself and three friends, who had to be made to vomit to save their lives. The French chemist Gay-Lussac read that paper and had it translated.\n\nFrench chemists later disputed that he was first, and in 1831 the academy in Paris decided for him and gave him a prize. His work opened a new class of drugs, the alkaloids, and one of these is [[drug-curare|tubocurarine]].",
+  body: "Opium varied in strength, so the same amount could do too little or could poison. The young pharmacist ran 57 experiments and tried what he found on dogs and mice. His paper of 1806 was careless about quantities and got little notice. In 1817 he published again and described a trial of [[drug-morphine|morphine]] on himself and three friends, and all four had to vomit to save their lives. The French chemist Gay-Lussac read that paper and had it translated.\n\nFrench chemists later disputed that he was first, and in 1831 the academy in Paris decided for him and gave him a prize. His work opened a new class of drugs, the alkaloids, and one of these is [[drug-curare|tubocurarine]].",
   disagree: "The year has been given as anything from 1803 to 1816.",
   sources: ["meyerMorphin", "klockSerturner", "bowmanBlock"]
 },
@@ -196,7 +196,7 @@ const PEOPLE = [
 {
   id: "braun", name: "Heinrich Braun", life: "1862 to 1934", born: 1862, died: 1934, country: "Germany", base: "DE",
   one: "Heinrich Braun found that adding adrenaline to a local anesthetic made it last longer and made it less poisonous.",
-  body: "He was born in Rawicz, now in Poland, lost his parents early and went to boarding school in Dresden at nine. Music nearly became his profession. As a surgeon in Leipzig he built a machine that gave ether, chloroform or a mixture of the two, and showed it in Berlin in 1901. Then he worked on numbing single nerves, first for operations on the jaw. From 1904 he tested [[drug-procaine|procaine]] in patients as a replacement for [[drug-cocaine|cocaine]], which was more poisonous.\n\nHis textbook on local anesthesia came out in 1905 and reached nine more editions by 1951. In 1906 he took over the hospital in Zwickau, and he designed its new buildings himself. The hospital was later named after him.",
+  body: "He was born in Rawicz, now in Poland, lost his parents early and went to boarding school in Dresden at nine. Music nearly became his profession. As a surgeon in Leipzig he built a machine that gave ether, chloroform or a mixture of the two, and showed it in Berlin in 1901. Then he worked on numbing single nerves, first for operations on the jaw. In 1904 he first tested [[drug-procaine|procaine]] in patients as a replacement for [[drug-cocaine|cocaine]], which was very poisonous.\n\nHis textbook on local anesthesia came out in 1905 and reached nine more editions by 1951. In 1906 he took over the hospital in Zwickau, and he designed its new buildings himself. The hospital was later named after him.",
   sources: ["hofmannDiss", "zmBraun"]
 },
 {
