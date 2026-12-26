@@ -1,660 +1,670 @@
 {
  "scope": "m1",
- "seed": 178512,
- "drawn": "2026-12-26T02:53:55.517Z",
+ "seed": 377600,
+ "drawn": "2026-12-26T02:54:09.764Z",
  "rows": [
   {
    "row": 1,
-   "ref": "doc-harvard-monitoring",
-   "part": "body",
-   "text": "The cost of malpractice cases started the work.",
-   "reads": "The cost of malpractice cases started the work.",
+   "ref": "drug-isoflurane",
+   "part": "works",
+   "text": "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells.",
+   "reads": "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells.",
    "sources": [
     {
-     "key": "pandya21",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/32665466/",
-     "quote": "were faced with a challenge: mounting medical malpractice costs"
+     "key": "chau",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2989583",
+     "quote": "TREK-1 was activated by chloroform, diethyl ether, halothane and isoflurane"
+    },
+    {
+     "key": "chau",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2989583",
+     "quote": "It has been known for a long time that GAs hyperpolarize neurons by acting on the potassium currents"
     }
    ]
   },
   {
    "row": 2,
-   "ref": "person-jackson",
+   "ref": "kit-brain-monitor",
    "part": "body",
-   "text": "Morton said Jackson had given him only general information.",
-   "reads": "Morton said Jackson had given him only general information.",
+   "text": "Patients reported [[idea-awareness|awareness]] twice with BIS and 11 times with routine care.",
+   "reads": "Patients reported awareness twice with BIS and 11 times with routine care.",
    "sources": [
     {
-     "key": "pilgrimJackson",
-     "address": "https://www.pilgrimhall.org/the-ether-war/",
-     "quote": "Jackson offered him only very general information on the properties of ether"
+     "key": "bAware",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15172773/",
+     "quote": "There were two reports of awareness in the BIS-guided group and 11 reports in the routine care group"
     }
    ]
   },
   {
    "row": 3,
-   "ref": "term-context-sensitive-half-time",
-   "part": "text",
-   "text": "For [[drug-remifentanil|remifentanil]] it is about three minutes.",
-   "reads": "For remifentanil it is about three minutes.",
+   "ref": "culture-ether-daguerreotypes",
+   "part": "body",
+   "text": "The doctors’ heads are blurred because they moved during the long exposure.",
+   "reads": "The doctors’ heads are blurred because they moved during the long exposure.",
    "sources": [
     {
-     "key": "tKim14",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4021143",
-     "quote": "the context-sensitive half-time of bolus remifentanil is only 3.2 min"
+     "key": "gac",
+     "address": "https://artsandculture.google.com/asset/early-operation-using-ether-for-anesthesia-southworth-hawes/5AGzvXMm37XXmA",
+     "quote": "The doctors' heads all moved during the long exposure, causing blurring"
     }
    ]
   },
   {
    "row": 4,
-   "ref": "person-lundy",
-   "part": "body",
-   "text": "In 1934 he began a trial of [[drug-thiopental|thiopental]], three months after Waters first gave it.",
-   "reads": "In 1934 he began a trial of thiopental, three months after Waters first gave it.",
+   "ref": "term-diffusion-hypoxia",
+   "part": "text",
+   "text": "A short dip in [[drug-oxygen|oxygen]] when [[drug-nitrous|nitrous oxide]] is switched off, because the gas pours out of the blood into the lungs and thins what is there.",
+   "reads": "A short dip in oxygen when nitrous oxide is switched off, because the gas pours out of the blood into the lungs and thins what is there.",
    "sources": [
     {
-     "key": "asa",
-     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
-     "quote": "Three months later, Dr John Silas Lundy at the Mayo Clinic commenced a clinical trial"
+     "key": "tVlasica26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761820",
+     "quote": "prevents postdiffusion hypoxia"
+    },
+    {
+     "key": "tVlasica26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761820",
+     "quote": "the absorbed nitrous oxide from the circulation is eliminated into the alveoli, potentially causing transient dilution of alveolar oxygen."
     }
    ]
   },
   {
    "row": 5,
-   "ref": "drug-remimazolam",
-   "part": "spec.aka",
-   "text": "Byfavo, CNS 7056",
-   "reads": "Byfavo, CNS 7056",
+   "ref": "drug-lidocaine",
+   "part": "disagree",
+   "text": "Holmdahl writes that the substance with a weak numbing effect was isogramine, not gramine.",
+   "reads": "Holmdahl writes that the substance with a weak numbing effect was isogramine, not gramine.",
    "sources": [
     {
-     "key": "dcBya",
-     "address": "https://www.drugs.com/newdrugs/fda-approves-byfavo-remimazolam-induction-maintenance-procedural-sedation-5288.html",
-     "quote": "the US Food and Drug Administration (FDA) has approved Byfavo"
-    },
-    {
-     "key": "remi",
-     "address": "https://www.frontiersin.org/articles/10.3389/fphar.2021.690875/full",
-     "quote": "Alternative names for remimazolam include, GW502056, CNS 7056"
+     "key": "holmdahl",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9932112/",
+     "quote": "Erdtman synthetized isogramine and found it to have weak anesthetic properties."
     }
    ]
   },
   {
    "row": 6,
-   "ref": "drug-nitrous",
-   "part": "spec.mac",
-   "text": "104%",
-   "reads": "104%",
+   "ref": "event-2018-wildnil",
+   "part": "text",
+   "text": "The FDA’s approval of Wildnil, a [[drug-carfentanil|carfentanil]] injection for animals, ends at the request of its sponsor, Wildlife Laboratories.",
+   "reads": "The FDA’s approval of Wildnil, a carfentanil injection for animals, ends at the request of its sponsor, Wildlife Laboratories.",
    "sources": [
     {
-     "key": "n2o",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4819505",
-     "quote": "The MAC 50 is 104 % for N 2 O"
+     "key": "wildnil",
+     "address": "https://www.federalregister.gov/documents/2018/03/30/2018-06357/new-animal-drugs-withdrawal-of-approval-of-new-animal-drug-applications",
+     "quote": "Withdrawal of approval is effective April 9, 2018"
+    },
+    {
+     "key": "wildnil",
+     "address": "https://www.federalregister.gov/documents/2018/03/30/2018-06357/new-animal-drugs-withdrawal-of-approval-of-new-animal-drug-applications",
+     "quote": "WILDNIL (carfentanil citrate) Injection"
+    },
+    {
+     "key": "wildnil",
+     "address": "https://www.federalregister.gov/documents/2018/03/30/2018-06357/new-animal-drugs-withdrawal-of-approval-of-new-animal-drug-applications",
+     "quote": "This action is being taken at the sponsors' request because these products are no longer manufactured or marketed"
+    },
+    {
+     "key": "wildnil",
+     "address": "https://www.federalregister.gov/documents/2018/03/30/2018-06357/new-animal-drugs-withdrawal-of-approval-of-new-animal-drug-applications",
+     "quote": "Wildlife Laboratories, Inc."
+    },
+    {
+     "key": "wildnil",
+     "address": "https://www.federalregister.gov/documents/2018/03/30/2018-06357/new-animal-drugs-withdrawal-of-approval-of-new-animal-drug-applications",
+     "quote": "is withdrawing approval of three new animal drug applications"
     }
    ]
   },
   {
    "row": 7,
-   "ref": "term-emergence-delirium",
-   "part": "text",
-   "text": "A child wakes from an anesthetic agitated and beyond comfort, and does not know where they are.",
-   "reads": "A child wakes from an anesthetic agitated and beyond comfort, and does not know where they are.",
+   "ref": "country-egypt",
+   "part": "body",
+   "text": "A woman whom Mahfouz was giving an anesthetic died in obstructed labor, and he left the work for obstetrics.",
+   "reads": "A woman whom Mahfouz was giving an anesthetic died in obstructed labor, and he left the work for obstetrics.",
    "sources": [
     {
-     "key": "tGarioud26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13551259",
-     "quote": "characterized by agitation, inconsolability, and altered awareness"
-    },
-    {
-     "key": "tGarioud26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13551259",
-     "quote": "characterized by agitation and disorientation"
+     "key": "takrouri",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11126501/",
+     "quote": "a fatal case of obstructed labor whom he has been giving anesthesia to"
     }
    ]
   },
   {
    "row": 8,
-   "ref": "drug-cocaine",
-   "part": "body",
-   "text": "In 1898 [[person-bier|August Bier]] used cocaine for spinal anesthesia.",
-   "reads": "In 1898 August Bier used cocaine for spinal anesthesia.",
+   "ref": "place-ether-monument",
+   "part": "one",
+   "text": "A monument in the Boston Public Garden celebrates the use of ether as an anesthetic.",
+   "reads": "A monument in the Boston Public Garden celebrates the use of ether as an anesthetic.",
    "sources": [
     {
-     "key": "redmanCoc",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4335732",
-     "quote": "successful use of cocaine as a spinal anesthetic by Dr. August Bier in 1898"
+     "key": "friends",
+     "address": "https://friendsofthepublicgarden.org/tour/ether-monument/",
+     "quote": "This forty-foot-tall monument commemorates a medical breakthrough: the use of ether as an anesthetic"
+    },
+    {
+     "key": "friends",
+     "address": "https://friendsofthepublicgarden.org/tour/ether-monument/",
+     "quote": "The Ether Monument is the oldest monument in the Boston Public Garden"
     }
    ]
   },
   {
    "row": 9,
-   "ref": "drug-naloxone",
+   "ref": "person-aoyagi",
    "part": "body",
-   "text": "Earlier drugs that reversed opioids could slow the breathing themselves.",
-   "reads": "Earlier drugs that reversed opioids could slow the breathing themselves.",
+   "text": "That led him to a way to read the oxygen in arterial blood from the pulse itself.",
+   "reads": "That led him to a way to read the oxygen in arterial blood from the pulse itself.",
    "sources": [
     {
-     "key": "britchNal",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986509",
-     "quote": "when administered alone, these drugs could also cause respiratory depression"
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "the pulsatile component of light transmission through living tissues is caused by light absorption of arterial blood"
     }
    ]
   },
   {
    "row": 10,
-   "ref": "case-woolley-roe",
-   "part": "why",
-   "text": "Graham looked at each one for cracks before he used it.",
-   "reads": "Graham looked at each one for cracks before he used it.",
+   "ref": "person-brain",
+   "part": "one",
+   "text": "Archie Brain invented the laryngeal mask.",
+   "reads": "Archie Brain invented the laryngeal mask.",
    "sources": [
     {
-     "key": "roeCourt",
-     "address": "https://vlex.co.uk/vid/woolley-v-ministry-of-792853413",
-     "quote": "examined each ampoule for cracks"
+     "key": "brainOral",
+     "address": "https://anaesthetists.org/Home/Heritage-centre/Collection/Oral-Histories/Dr-Archie-Brain-The-Laryngeal-Mask",
+     "quote": "In 1981, Dr Archie Brain completed his first prototype of the Laryngeal Mask at his home in London."
     }
    ]
   },
   {
    "row": 11,
-   "ref": "country-nepal",
+   "ref": "person-safar",
    "part": "body",
-   "text": "That year the Institute of Medicine in Kathmandu and the University of Calgary in Canada started a diploma course in anesthesia for doctors.",
-   "reads": "That year the Institute of Medicine in Kathmandu and the University of Calgary in Canada started a diploma course in anesthesia for doctors.",
+   "text": "He was born in Vienna, the son of two doctors.",
+   "reads": "He was born in Vienna, the son of two doctors.",
    "sources": [
     {
-     "key": "nepal1991",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/1989728/",
-     "quote": "In 1985 a diploma program in anaesthesia was established in Kathmandu, Nepal"
-    },
-    {
-     "key": "nepal1991",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/1989728/",
-     "quote": "a joint venture between the Institute of Medicine in Kathmandu and the University of Calgary"
-    },
-    {
-     "key": "nepal1991",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/1989728/",
-     "quote": "University of Calgary, Canada"
+     "key": "metroSafar",
+     "address": "https://www.metrotimes.com/arts/the-breath-of-life-dr-peter-safar-2177805/",
+     "quote": "The son of two doctors, born in Vienna, Austria, in 1924"
     }
    ]
   },
   {
    "row": 12,
-   "ref": "drug-morphine",
-   "part": "body",
-   "text": "The patients had spinal anesthesia with [[drug-bupivacaine|bupivacaine]].",
-   "reads": "The patients had spinal anesthesia with bupivacaine.",
+   "ref": "case-pearl-harbor",
+   "part": "changed",
+   "text": "Halford and his civilian colleagues favored open drop [[drug-ether|ether]] for war surgery.",
+   "reads": "Halford and his civilian colleagues favored open drop ether for war surgery.",
    "sources": [
     {
-     "key": "sibilla1997",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/15321310/",
-     "quote": "given with bupivacaine during spinal anaesthesia for elective caesarean section"
+     "key": "bennetts",
+     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
+     "quote": "considered that open drop ether was the best anaesthetic for war surgery."
+    },
+    {
+     "key": "bennetts",
+     "address": "https://sofia.medicalistes.fr/spip/IMG/pdf/Thiopentone_at_Pearl_Harbor.pdf",
+     "quote": "Dr Halford and his civilian colleagues"
     }
    ]
   },
   {
    "row": 13,
-   "ref": "drug-naloxone",
-   "part": "dose",
-   "text": "For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.",
-   "reads": "For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.",
+   "ref": "event-1942-griffith",
+   "part": "text",
+   "text": "[[person-griffith|Griffith and Johnson]] use [[drug-curare|curare]] during an operation.",
+   "reads": "Griffith and Johnson use curare during an operation.",
    "sources": [
     {
-     "key": "labNal",
-     "address": "https://labeling.pfizer.com/showlabeling.aspx?id=4542",
-     "quote": "naloxone hydrochloride should be injected in increments of 0.1 to 0.2 mg intravenously at two to three minute intervals"
+     "key": "casGriffith",
+     "address": "https://www.cas.ca/en/about-cas/history/important-contributors/contributors/dr-harold-randall-griffith,-md,-cm,-oc",
+     "quote": "he and his resident Dr Enid Johnson on January 23, 1942 used curare for the first time during anesthesia"
     }
    ]
   },
   {
    "row": 14,
-   "ref": "person-frias",
+   "ref": "drug-suzetrigine",
    "part": "body",
-   "text": "Two years later, dynamite detonators went off in his hands and took the ends of his right thumb and index finger, which ended his hope of becoming a surgeon.",
-   "reads": "Two years later, dynamite detonators went off in his hands and took the ends of his right thumb and index finger, which ended his hope of becoming a surgeon.",
+   "text": "The most common side effects were itching and muscle spasms.",
+   "reads": "The most common side effects were itching and muscle spasms.",
    "sources": [
     {
-     "key": "alvarezFrias",
-     "address": "https://revistachilenadeanestesia.cl/PII/revchilanestv48n05.02.pdf",
-     "quote": "éstos le estallaron en las manos, por lo que perdió las primeras falanges de sus dedos pulgar e índice de la mano derecha"
-    },
-    {
-     "key": "alvarezFrias",
-     "address": "https://revistachilenadeanestesia.cl/PII/revchilanestv48n05.02.pdf",
-     "quote": "Esto fue un gran golpe porque vio truncado su deseo de ser cirujano."
-    },
-    {
-     "key": "alvarezFrias",
-     "address": "https://revistachilenadeanestesia.cl/PII/revchilanestv48n05.02.pdf",
-     "quote": "detonadores de dinamita"
-    },
-    {
-     "key": "alvarezFrias",
-     "address": "https://revistachilenadeanestesia.cl/PII/revchilanestv48n05.02.pdf",
-     "quote": "En 1926 atendió a un minero"
+     "key": "fdaJour",
+     "address": "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain",
+     "quote": "The most common adverse reactions in study participants who received Journavx were itching, muscle spasms"
     }
    ]
   },
   {
    "row": 15,
-   "ref": "place-morton-grave",
-   "part": "body",
-   "text": "He died poor.",
-   "reads": "He died poor.",
+   "ref": "term-shunt",
+   "part": "text",
+   "text": "This can happen during [[tech-one-lung|one-lung ventilation]].",
+   "reads": "This can happen during one-lung ventilation.",
    "sources": [
     {
-     "key": "mor2",
-     "address": "https://digirepo.nlm.nih.gov/pdf/nlm:nlmuid-101495446-bk",
-     "quote": "He died financially poor."
+     "key": "tMontisci26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13234966",
+     "quote": "When OLV is initiated and perfusion to the non-ventilated lung is restored post-CPB, a significant intrapulmonary shunt occurs"
+    },
+    {
+     "key": "tMontisci26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13234966",
+     "quote": "one-lung ventilation (OLV)"
     }
    ]
   },
   {
    "row": 16,
-   "ref": "event-1953-apgar",
-   "part": "text",
-   "text": "[[person-apgar|Virginia Apgar]] publishes the score for newborns that has her name.",
-   "reads": "Virginia Apgar publishes the score for newborns that has her name.",
+   "ref": "doc-pages-metameric",
+   "part": "body",
+   "text": "He describes the sounds that the needle makes as it passes through a ligament of the spine and then the dura.",
+   "reads": "He describes the sounds that the needle makes as it passes through a ligament of the spine and then the dura.",
    "sources": [
     {
-     "key": "apg",
-     "address": "https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_virginia_apgar.html",
-     "quote": "The score was presented in 1952 at a scientific meeting, and first published in 1953."
+     "key": "chinnPages",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840793",
+     "quote": "He described the different sounds that are produced as the needle traverses the ligamentum flavum and then the dura mater"
     }
    ]
   },
   {
    "row": 17,
-   "ref": "drug-glycopyrrolate",
+   "ref": "drug-edrophonium",
    "part": "body",
-   "text": "The molecule carries a permanent electric charge and enters the brain less easily than atropine or [[drug-scopolamine|scopolamine]].",
-   "reads": "The molecule carries a permanent electric charge and enters the brain less easily than atropine or scopolamine.",
+   "text": "It also needed less [[drug-atropine|atropine]] to keep the heart from slowing.",
+   "reads": "It also needed less atropine to keep the heart from slowing.",
    "sources": [
     {
-     "key": "labGlyco",
-     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
-     "quote": "its passage across lipid membranes, such as the blood-brain barrier is limited in contrast to atropine sulfate and scopolamine hydrobromide."
-    },
-    {
-     "key": "labGlyco",
-     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
-     "quote": "Glycopyrrolate is a quaternary ammonium salt"
+     "key": "cronnelly82",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7125261/",
+     "quote": "requires less atropine to prevent bradycardia."
     }
    ]
   },
   {
    "row": 18,
-   "ref": "drug-droperidol",
-   "part": "one",
-   "text": "Droperidol calms patients and prevents vomiting, and its sales fell 90 percent within a year of a warning in December 2001.",
-   "reads": "Droperidol calms patients and prevents vomiting, and its sales fell 90 percent within a year of a warning in December 2001.",
+   "ref": "tech-hypnosis",
+   "part": "body",
+   "text": "Mesmerism is seen as an early form of hypnosis, which is now used in surgery as a help beside other treatment.",
+   "reads": "Mesmerism is seen as an early form of hypnosis, which is now used in surgery as a help beside other treatment.",
    "sources": [
     {
-     "key": "edDrop",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7390553",
-     "quote": "On December 4, 2001, the FDA issued a boxed warning"
+     "key": "hypnoBreast",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5011203",
+     "quote": "techniques allowing it to be used as complementary treatment"
     },
     {
-     "key": "labDrop",
-     "address": "https://www.drugs.com/pro/droperidol.html",
-     "quote": "Droperidol produces marked tranquilization and sedation."
-    },
-    {
-     "key": "labDrop",
-     "address": "https://www.drugs.com/pro/droperidol.html",
-     "quote": "is indicated to reduce the incidence of nausea and vomiting associated with surgical and diagnostic procedures."
-    },
-    {
-     "key": "edDrop",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7390553",
-     "quote": "Sales of droperidol fell 90% within one year of the release of the boxed warning."
+     "key": "hypnoRev",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040694",
+     "quote": "the proto-form of hypnosis, mesmerism"
     }
    ]
   },
   {
    "row": 19,
-   "ref": "term-spinal-headache",
-   "part": "text",
-   "text": "Sitting makes it worse and lying flat eases it.",
-   "reads": "Sitting makes it worse and lying flat eases it.",
+   "ref": "country-iran",
+   "part": "body",
+   "text": "The national society began in 1976.",
+   "reads": "The national society began in 1976.",
    "sources": [
     {
-     "key": "tTilahun26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13897967",
-     "quote": "PDPH worsens when sitting or during movement and improves by lying in flat position."
+     "key": "salimiIran",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12464840",
+     "quote": "The Iranian Society of Anesthesiology began its activities in 1976"
     }
    ]
   },
   {
    "row": 20,
-   "ref": "drug-dexmedetomidine",
+   "ref": "kit-bougie",
    "part": "body",
-   "text": "It has little effect on breathing, but it can slow the heart and lower the blood pressure.",
-   "reads": "It has little effect on breathing, but it can slow the heart and lower the blood pressure.",
+   "text": "The rod can also injure the windpipe.",
+   "reads": "The rod can also injure the windpipe.",
    "sources": [
     {
-     "key": "weerink17",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/28105598/",
-     "quote": "minimal depression of respiratory function"
-    },
-    {
-     "key": "weerink17",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/28105598/",
-     "quote": "Hemodynamic effects, which include transient hypertension, bradycardia, and hypotension"
+     "key": "bougieInjury",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/27246946/",
+     "quote": "Tracheal injury using a gum elastic bougie within a RAE endotracheal tube."
     }
    ]
   },
   {
    "row": 21,
-   "ref": "drug-mepivacaine",
+   "ref": "tech-hypothermia",
    "part": "body",
-   "text": "It suits dentistry because it numbs within about two minutes.",
-   "reads": "It suits dentistry because it numbs within about two minutes.",
+   "text": "His first patient on it, a child of one, died on the table.",
+   "reads": "His first patient on it, a child of one, died on the table.",
    "sources": [
     {
-     "key": "reigstadLocal",
-     "address": "https://tidsskriftet.no/2021/11/i-tidligere-tider/lokalbedovelsens-historie-fra-kokablader-til-effektiv-analgesi",
-     "quote": "Mepivakain fra 1960 har anslagstid på bare 2 minutter og egner seg i dental praksis"
+     "key": "asa",
+     "address": "https://asa.org.au/wp-content/uploads/2024/09/Copy-of-Anaesthesia-History-Timeline-2024-Feb-29.pdf",
+     "quote": "The infant died on the operating table"
     }
    ]
   },
   {
    "row": 22,
-   "ref": "myth-queen-victoria-church",
-   "part": "disagree",
-   "text": "A study of 2016 found that anesthesia became more common at the maternity hospital in Edinburgh after the pamphlet, and took this as a sign that there had been real opposition.",
-   "reads": "A study of 2016 found that anesthesia became more common at the maternity hospital in Edinburgh after the pamphlet, and took this as a sign that there had been real opposition.",
+   "ref": "term-monitored-anesthesia-care",
+   "part": "text",
+   "text": "In the United States it is the most common way to be sedated for a look into the gut.",
+   "reads": "In the United States it is the most common way to be sedated for a look into the gut.",
    "sources": [
     {
-     "key": "mckenzie16",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/27378711/",
-     "quote": "This analysis supports the existence of opposition to obstetric anaesthesia and the success of Simpson's pamphlet in overcoming it"
+     "key": "tRaphael26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13232847",
+     "quote": "is currently the dominant method of endoscopic sedation for gastroenterologists in the United States"
     }
    ]
   },
   {
    "row": 23,
-   "ref": "country-canada",
-   "part": "body",
-   "text": "Nurses were tried as anesthetists in Canada in the 20th century, but it did not last.",
-   "reads": "Nurses were tried as anesthetists in Canada in the 20th century, but it did not last.",
+   "ref": "drug-desflurane",
+   "part": "spec.gwp",
+   "text": "2,590",
+   "reads": "2,590",
    "sources": [
     {
-     "key": "tenedios18",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/29381592/",
-     "quote": "nurse anaesthesia in the 20th century was attempted in all the other G7 countries (except Japan), it has been successful only in France"
+     "key": "gwpUba",
+     "address": "https://www.umweltbundesamt.de/system/files/document/2026-12_Global%20Warming%20Potential_GWP_AR4_AR5_AR6_Regulation2024-573_Homepage_english.pdf",
+     "quote": "HFE-236ea2 (Desflurane) CHF2-O-CHF-CF3 989 1 790 2 590 2 590"
     }
    ]
   },
   {
    "row": 24,
-   "ref": "term-isolated-forearm",
-   "part": "text",
-   "text": "A test for [[term-awareness|awareness]] that asks whether a patient who should be asleep can still follow a command.",
-   "reads": "A test for awareness that asks whether a patient who should be asleep can still follow a command.",
+   "ref": "drug-naloxone",
+   "part": "dose",
+   "text": "For an opioid overdose in an adult, 0.4 to 2 mg by vein to start, repeated every 2 to 3 minutes if needed.",
+   "reads": "For an opioid overdose in an adult, 0.4 to 2 mg by vein to start, repeated every 2 to 3 minutes if needed.",
    "sources": [
     {
-     "key": "tBergerEstilita26",
-     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13562248",
-     "quote": "used the isolated forearm technique (IFT) to assess responsiveness to command during intended anesthesia"
+     "key": "labNal",
+     "address": "https://labeling.pfizer.com/showlabeling.aspx?id=4542",
+     "quote": "An initial dose of 0.4 mg to 2 mg of naloxone hydrochloride may be administered intravenously."
+    },
+    {
+     "key": "labNal",
+     "address": "https://labeling.pfizer.com/showlabeling.aspx?id=4542",
+     "quote": "it may be repeated at 2 to 3 minute intervals."
     }
    ]
   },
   {
    "row": 25,
-   "ref": "culture-word-anesthesia",
-   "part": "body",
-   "text": "The word was much older in English.",
-   "reads": "The word was much older in English.",
+   "ref": "case-lipid-rescue",
+   "part": "happened",
+   "text": "He recovered fully.",
+   "reads": "He recovered fully.",
    "sources": [
     {
-     "key": "wordpm",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/28654424/",
-     "quote": "The earliest identified English definition of the word anaisthesia was discovered in the first edition (1684) of A Physical Dictionary"
+     "key": "lipid",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4609208",
+     "quote": "He subsequently recovered completely with no neurological deficit or cardiovascular sequelae."
     }
    ]
   },
   {
    "row": 26,
-   "ref": "drug-methadone",
-   "part": "spec.family",
-   "text": "Opioid, a diphenylmethane",
-   "reads": "Opioid, a diphenylmethane",
+   "ref": "person-safar",
+   "part": "body",
+   "text": "In 1958 he opened an intensive care unit in Baltimore that a colleague called the first of the modern kind.",
+   "reads": "In 1958 he opened an intensive care unit in Baltimore that a colleague called the first of the modern kind.",
    "sources": [
     {
-     "key": "indro",
-     "address": "https://indro-online.de/?p=2524",
-     "quote": "discovered a number of basically substituted diphenylmethanes acting both analgesically and spasmolytically."
+     "key": "apSafar",
+     "address": "https://archive.seattletimes.com/archive/20030805/cpr05/dr-peter-safar-creator-of-abcs-of-cpr-dies",
+     "quote": "Dr. Safar established the first intensive-care unit in 1958 at Baltimore City Hospital, Kochanek said."
+    },
+    {
+     "key": "apSafar",
+     "address": "https://archive.seattletimes.com/archive/20030805/cpr05/dr-peter-safar-creator-of-abcs-of-cpr-dies",
+     "quote": "Dr. Safar established the modern ICU that most people are familiar with today"
     }
    ]
   },
   {
    "row": 27,
-   "ref": "event-1858-snow-dies",
-   "part": "text",
-   "text": "[[person-snow|John Snow]] dies in London.",
-   "reads": "John Snow dies in London.",
+   "ref": "tech-acupuncture",
+   "part": "one",
+   "text": "Surgeons in China in the 1960s and 1970s operated on patients who had acupuncture in place of an anesthetic.",
+   "reads": "Surgeons in China in the 1960s and 1970s operated on patients who had acupuncture in place of an anesthetic.",
    "sources": [
     {
-     "key": "snowg3",
-     "address": "https://waymarking.com/waymarks/wmN2K8_John_Snow_Brompton_Cemetery_London_UK",
-     "quote": "To John Snow MD Born at York March 15th 1813 Died in London June 16th 1858"
+     "key": "acuMed",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6416101",
+     "quote": "throughout the 1960s and 1970s"
     }
    ]
   },
   {
    "row": 28,
-   "ref": "person-ibn-sina",
+   "ref": "drug-prilocaine",
    "part": "body",
-   "text": "His explanation of how opium works was wrong, since he thought that it cooled the nerves.",
-   "reads": "His explanation of how opium works was wrong, since he thought that it cooled the nerves.",
+   "text": "In 1985 a cream of prilocaine and lidocaine, called EMLA, was reported to numb the skin of volunteers.",
+   "reads": "In 1985 a cream of prilocaine and lidocaine, called EMLA, was reported to numb the skin of volunteers.",
    "sources": [
     {
-     "key": "canonOpium",
-     "address": "https://hrcak.srce.hr/file/156368",
-     "quote": "Opioids are drugs which prevent nerves to conduct painful sensory impulses due to its cooling effect"
+     "key": "emla85",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/4041328/",
+     "quote": "EMLA cream (a eutectic mixture of lignocaine and prilocaine in their base form) were studied in volunteers"
+    },
+    {
+     "key": "emla85",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/4041328/",
+     "quote": "EMLA cream 2.5% and 5% produced analgesia of the area tested"
     }
    ]
   },
   {
    "row": 29,
-   "ref": "drug-althesin",
-   "part": "spec.who",
-   "text": "Not on the 2025 list",
-   "reads": "Not on the 2025 list",
+   "ref": "doc-hickman-letter",
+   "part": "body",
+   "text": "Hickman would not advise a patient to risk it, but said that he would try it himself.",
+   "reads": "Hickman would not advise a patient to risk it, but said that he would try it himself.",
    "sources": [
     {
-     "key": "whoEml",
-     "address": "https://www.iccp-portal.org/sites/default/files/2025-09/B09474-eng.pdf",
-     "quote": "Injectable medicines"
+     "key": "hickmanLetter",
+     "address": "https://gutenberg.org/cache/epub/58071/pg58071-images.html",
+     "quote": "I could not conscientiously ... recommend a patient to risk his life"
+    },
+    {
+     "key": "hickmanLetter",
+     "address": "https://gutenberg.org/cache/epub/58071/pg58071-images.html",
+     "quote": "I certainly should not hesitate a moment to become the subject of it"
     }
    ]
   },
   {
    "row": 30,
-   "ref": "person-gray",
+   "ref": "myth-queen-victoria-church",
    "part": "body",
-   "text": "In 1947 he became head of the university’s new department of anesthetics.",
-   "reads": "In 1947 he became head of the university’s new department of anesthetics.",
+   "text": "Biographers and later writers took it from there, and the tale grew.",
+   "reads": "Biographers and later writers took it from there, and the tale grew.",
    "sources": [
     {
-     "key": "rcpGray",
-     "address": "https://history.rcplondon.ac.uk/inspiring-physicians/thomas-cecil-gray",
-     "quote": "In 1947 he was appointed reader and head of the newly established academic department of anaesthetics."
+     "key": "mckenzie16",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/27378711/",
+     "quote": "Starting with the earliest biographies of James Young Simpson, the topic of religious opposition to obstetric anaesthesia in 1847 was gradually embellished"
     }
    ]
   },
   {
    "row": 31,
-   "ref": "drug-physostigmine",
-   "part": "body",
-   "text": "The beans were used in trials by ordeal in Old Calabar, and missionaries who came in 1846 put the deaths at about 120 a year.",
-   "reads": "The beans were used in trials by ordeal in Old Calabar, and missionaries who came in 1846 put the deaths at about 120 a year.",
+   "ref": "event-1875-wells-statue",
+   "part": "text",
+   "text": "A statue of [[person-wells|Horace Wells]] is unveiled in [[place-wells-hartford|Hartford]].",
+   "reads": "A statue of Horace Wells is unveiled in Hartford.",
    "sources": [
     {
-     "key": "proud",
-     "address": "https://read.qxmd.com/read/16958557/the-early-toxicology-of-physostigmine-a-tale-of-beans-great-men-and-egos",
-     "quote": "referred to as the ordeal bean of Old Calabar."
+     "key": "hstage",
+     "address": "https://www.hartfordstage.org/stagenotes/ether-dome/tour",
+     "quote": "the statue was unveiled and dedicated on July 22, 1875"
     },
     {
-     "key": "proud",
-     "address": "https://read.qxmd.com/read/16958557/the-early-toxicology-of-physostigmine-a-tale-of-beans-great-men-and-egos",
-     "quote": "Missionaries who arrived in Calabar in 1846 estimated that chop nut caused some 120 deaths annually"
+     "key": "hstage",
+     "address": "https://www.hartfordstage.org/stagenotes/ether-dome/tour",
+     "quote": "HORACE WELLS THE DISCOVERER OF ANAESTHESIA"
+    },
+    {
+     "key": "hstage",
+     "address": "https://www.hartfordstage.org/stagenotes/ether-dome/tour",
+     "quote": "Bushnell Park"
     }
    ]
   },
   {
    "row": 32,
-   "ref": "country-colombia",
+   "ref": "drug-naloxone",
    "part": "body",
-   "text": "In 1891 the student Teodoro Castrillón argued that in Bogotá, close to 8,000 feet above the sea, [[drug-chloroform|chloroform]] and ether should be mixed with air or oxygen.",
-   "reads": "In 1891 the student Teodoro Castrillón argued that in Bogotá, close to 8,000 feet above the sea, chloroform and ether should be mixed with air or oxygen.",
+   "text": "The label for [[drug-fentanyl|fentanyl]] names it as an antidote to an overdose.",
+   "reads": "The label for fentanyl names it as an antidote to an overdose.",
    "sources": [
     {
-     "key": "wfsaColombia",
-     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf",
-     "quote": "Hospital Teodoro Castrillón calculated the partial pressure of"
-    },
-    {
-     "key": "wfsaColombia",
-     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf",
-     "quote": "Bogotá should be mixed with air or oxygen in the vaporizing apparatus"
-    },
-    {
-     "key": "wfsaColombia",
-     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf",
-     "quote": "since, at that city’s altitude—close to 8000 feet"
-    },
-    {
-     "key": "wfsaColombia",
-     "address": "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf",
-     "quote": "In 1891, a medical student at the Military"
+     "key": "labFen",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019115s042lbl.pdf",
+     "quote": "Opioid antagonists, such as naloxone, are specific antidotes to respiratory depression resulting from opioid overdose."
     }
    ]
   },
   {
    "row": 33,
-   "ref": "news-ftc-moves-to-break-up",
-   "part": "text",
-   "text": "An order ends the company’s exclusive contracts at five hospitals in Dallas and five in Houston.",
-   "reads": "An order ends the company’s exclusive contracts at five hospitals in Dallas and five in Houston.",
+   "ref": "culture-first-operation-with-ether",
+   "part": "body",
+   "text": "It shows [[person-morton|William Morton]] giving [[drug-ether|ether]] while the surgeon John Collins Warren operates on a man’s neck.",
+   "reads": "It shows William Morton giving ether while the surgeon John Collins Warren operates on a man’s neck.",
    "sources": [
     {
-     "key": "beckerFtc",
-     "address": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
-     "quote": "USAP has significantly reduced its footprint in Houston and Dallas by divesting its exclusive contracts with 10 hospitals."
+     "key": "umassL",
+     "address": "https://libraryguides.umassmed.edu/ether_painting",
+     "quote": "William Thomas Morton , dentist and physician, served as anesthesiologist while Dr. John Collins Warren"
     },
     {
-     "key": "statFtc",
-     "address": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/",
-     "quote": "contracts with five hospitals in Houston and five hospitals in Dallas"
+     "key": "umassL",
+     "address": "https://libraryguides.umassmed.edu/ether_painting",
+     "quote": "performed surgery on a patient’s neck"
     }
    ]
   },
   {
    "row": 34,
-   "ref": "drug-ethylene",
-   "part": "spec.route",
-   "text": "Inhaled",
-   "reads": "Inhaled",
+   "ref": "place-nuffield-oxford",
+   "part": "body",
+   "text": "In 1936 Lord Nuffield offered the university a large gift, and he wanted part of it to pay for a professor of anesthetics.",
+   "reads": "In 1936 Lord Nuffield offered the university a large gift, and he wanted part of it to pay for a professor of anesthetics.",
    "sources": [
     {
-     "key": "strickland",
-     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/05/Isabella-Coler-Herb-M.D._-An-Early-Leader-in-Anesthesiology.pdf",
-     "quote": "I administered ethylene-oxygen to four patients"
+     "key": "ndsm",
+     "address": "https://collection.sciencemuseumgroup.org.uk/people/cp120895",
+     "quote": "1936 - Lord Nuffield bestows large benefaction on University of Oxford, including request for Anaesthetics' clinical chair."
     }
    ]
   },
   {
    "row": 35,
-   "ref": "country-nepal",
+   "ref": "drug-edrophonium",
    "part": "body",
-   "text": "It lasted one year.",
-   "reads": "It lasted one year.",
+   "text": "A 2026 paper from Vienna says that the FDA discontinued the myasthenia test in 2018 over safety and false positive results, and that the drug is hard to get in many countries.",
+   "reads": "A 2026 paper from Vienna says that the FDA discontinued the myasthenia test in 2018 over safety and false positive results, and that the drug is hard to get in many countries.",
    "sources": [
     {
-     "key": "nepal2006",
-     "address": "https://pubmed.ncbi.nlm.nih.gov/16575030/",
-     "quote": "a one-year DA training program began in 1985"
+     "key": "viennaEdro",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12888114",
+     "quote": "following the discontinuation of the test by the U.S. Food and Drug Administration (FDA) in 2018 due to concerns regarding safety and false-positive results"
+    },
+    {
+     "key": "viennaEdro",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12888114",
+     "quote": "restricted availability of the drug in many countries"
     }
    ]
   },
   {
    "row": 36,
-   "ref": "person-apgar",
+   "ref": "person-anand",
    "part": "body",
-   "text": "She trained in anesthesia at the University of Wisconsin, under [[person-waters|Ralph Waters]], and at Bellevue Hospital.",
-   "reads": "She trained in anesthesia at the University of Wisconsin, under Ralph Waters, and at Bellevue Hospital.",
+   "text": "In 2000 the American and Canadian pediatric societies stated that newborns do feel pain and that it should be treated.",
+   "reads": "In 2000 the American and Canadian pediatric societies stated that newborns do feel pain and that it should be treated.",
    "sources": [
     {
-     "key": "apc",
-     "address": "https://www.cuimc.columbia.edu/news/virginia-apgars-legacy-continues-50-years-after-her-death",
-     "quote": "She turned to anesthesiology and trained at the University of Wisconsin and Bellevue Hospital."
+     "key": "anand2020",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8975229",
+     "quote": "the American Academy of Pediatrics and the Canadian Paediatric Society released a statement to increase awareness that neonates do experience pain"
     },
     {
-     "key": "mcgoldrick",
-     "address": "https://journalofethics.ama-assn.org/article/history-professionalism-anesthesiology/2015-03",
-     "quote": "including Virginia Apgar"
+     "key": "anand2020",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8975229",
+     "quote": "By the year 2000, professional bodies could no longer ignore the accumulating evidence for neonatal pain."
     }
    ]
   },
   {
    "row": 37,
-   "ref": "kit-tuohy-needle",
+   "ref": "person-aoyagi",
    "part": "body",
-   "text": "The needle, used with an [[kit-epidural-catheter|epidural catheter]], made continuous epidural anesthesia in labor possible.",
-   "reads": "The needle, used with an epidural catheter, made continuous epidural anesthesia in labor possible.",
+   "text": "Aoyagi died on April 18, 2020.",
+   "reads": "Aoyagi died on April 18, 2020.",
    "sources": [
     {
-     "key": "martiniTuohy",
-     "address": "https://history.mayoclinic.org/wp-content/uploads/2024/01/EDWARD1.pdf",
-     "quote": "a needle designed by Ralph Huber and Edward Tuohy made continuous epidural anesthesia for labor possible"
+     "key": "aoyagi",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327306",
+     "quote": "Dr. Aoyagi passed away on April 18, 2020"
     }
    ]
   },
   {
    "row": 38,
-   "ref": "culture-awake",
+   "ref": "person-harrison",
    "part": "body",
-   "text": "It also said that [[term-awareness|awareness]] can be very distressing for a patient.",
-   "reads": "It also said that awareness can be very distressing for a patient.",
+   "text": "Some of his Landrace pigs developed [[slang|malignant hyperthermia]] under anesthesia.",
+   "reads": "Some of his Landrace pigs developed malignant hyperthermia under anesthesia.",
    "sources": [
     {
-     "key": "awk3",
-     "address": "https://m.scoop.co.nz/stories/GE0711/S00150.htm",
-     "quote": "Awareness if it should occur can be very distressing for a patient who knows they should be asleep"
+     "key": "uctHarrison",
+     "address": "https://www.news.uct.ac.za/publications/mondaymonthly/archive/-edition/2003-10-06-edition-29/-article/2003-10-06-tribute-to-a-man-who-put-uct-on-the-world-stage",
+     "quote": "describing his observations on the development of malignant hyperthermia in the Landrace swine"
     }
    ]
   },
   {
    "row": 39,
-   "ref": "country-new-zealand",
-   "part": "body",
-   "text": "[[person-macintosh|Robert Macintosh]], later professor of anesthetics at Oxford, was born in Timaru.",
-   "reads": "Robert Macintosh, later professor of anesthetics at Oxford, was born in Timaru.",
+   "ref": "event-1848-wells-dies",
+   "part": "text",
+   "text": "[[person-wells|Horace Wells]] dies in a New York prison cell at 33, and since 1908 he has lain at [[place-cedar-hill|Cedar Hill]] in Hartford.",
+   "reads": "Horace Wells dies in a New York prison cell at 33, and since 1908 he has lain at Cedar Hill in Hartford.",
    "sources": [
     {
-     "key": "lMac",
-     "address": "https://litfl.com/robert-reynolds-macintosh/",
-     "quote": "in Timaru, New Zealand"
+     "key": "lhWells",
+     "address": "https://www.lindahall.org/about/news/scientist-of-the-day/horace-wells/",
+     "quote": "Horace Wells, an American dentist, died in a New York City prison cell on January 24, 1848, at the age of thirty-three"
     },
     {
-     "key": "aaMac",
-     "address": "https://anaesthetists.org/Home/Heritage-centre/Biographies/Robert-Reynolds-Macintosh-1897-1989",
-     "quote": "appointed Nuffield Professor of Anaesthetics in Oxford in 1937"
+     "key": "ced2",
+     "address": "https://cedarhillfoundation.org/?p=1090",
+     "quote": "Horace, the discoverer of anesthesia, and his wife Elizabeth were originally buried in Hartford’s Old North Cemetery and were moved here in 1908"
+    },
+    {
+     "key": "ced2",
+     "address": "https://cedarhillfoundation.org/?p=1090",
+     "quote": "erected at Cedar Hill Cemetery"
     }
    ]
   },
   {
    "row": 40,
-   "ref": "drug-mivacurium",
+   "ref": "person-sun",
    "part": "body",
-   "text": "About one person in 2,500 inherits two copies of a gene for a weak form of the enzyme, and is extremely sensitive to the drug.",
-   "reads": "About one person in 2,500 inherits two copies of a gene for a weak form of the enzyme, and is extremely sensitive to the drug.",
+   "text": "By the end of that year he had given 169 general anesthetics, some of them with [[drug-thiopental|thiopental]].",
+   "reads": "By the end of that year he had given 169 general anesthetics, some of them with thiopental.",
    "sources": [
     {
-     "key": "mivaLab",
-     "address": "https://www.drugs.com/pro/mivacron.html",
-     "quote": "patients homozygous for the atypical plasma cholinesterase gene (one in 2500 patients) are extremely sensitive"
+     "key": "akpirSun",
+     "address": "https://dergipark.org.tr/en/download/article-file/643448",
+     "quote": "Sadi Sun, 1949 yılı sonuna kadar, 169 genel anestezi uyguladığını, 40 vakada pentothale"
     }
    ]
   }
