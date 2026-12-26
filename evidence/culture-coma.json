@@ -7,5 +7,6 @@
   {"part":"body","text":"He had a medical degree from Harvard, but he had chosen to write.","type":"claim","source":"tcmC","quote":"after receiving his M.D. degree from the Harvard Medical School, he decided to become a full-time writer of fiction","checked":"2026-12-25"},
   {"part":"body","text":"In the film the trail leads to the chief anesthesiologist and a trade in organs for transplant.","type":"claim","source":"tcmC","quote":"implicates the hospital's chief anesthesiologist (Richard Widmark) in a black market organ transplant operation","checked":"2026-12-25"},
   {"part":"body","text":"The victims are kept alive for their body parts.","type":"claim","source":"sfeC","quote":"deliberately put into irreversible coma by using poisoned anaesthetic, as living repositories of body parts","checked":"2026-12-25"},
-  {"part":"body","text":"Another thriller about death under anesthesia is [[culture-green-for-danger|Green for Danger]].","type":"claim","source":"tcmG","quote":"dies while under anesthesia at a local hospital","checked":"2026-12-25"}
+  {"part":"body","text":"Another thriller about death under anesthesia is [[culture-green-for-danger|Green for Danger]].","type":"claim","source":"tcmG","quote":"dies while under anesthesia at a local hospital","checked":"2026-12-25"},
+  {"part":"body","text":"See also [[culture-tv-medical-dramas|television]].","para":true,"type":"voice"}
 ]

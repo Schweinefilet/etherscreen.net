@@ -12,5 +12,6 @@
   {"part":"body","text":"Even so, 41 percent of the patients suffered longer-term harm.","type":"claim","source":"nap5b","quote":"41% (95% CI 33-50%) suffered longer-term adverse effect","checked":"2026-12-26"},
   {"part":"body","text":"Distress and lasting harm were particularly likely when the patient had felt paralyzed.","type":"claim","source":"nap5b","quote":"particularly likely when the patient experienced paralysis (with or without pain)","checked":"2026-12-26"},
   {"part":"body","text":"Among 4,183 closed American malpractice claims, 79 were about awareness.","para":true,"type":"claim","source":"claimsAware","quote":"Awareness claims accounted for 79 (1.9%) of 4,183 claims in the database","checked":"2026-12-26","also":[{"source":"claimsAware","quote":"database of the American Society of Anesthesiologists Closed Claims Project","checked":"2026-12-26"}]},
-  {"part":"body","text":"Monitors for it are described on the page about the [[kit-brain-monitor|brain monitor]], and the wider question under [[idea-consciousness|consciousness]].","type":"voice"}
+  {"part":"body","text":"Monitors for it are described on the page about the [[kit-brain-monitor|brain monitor]], and the wider question under [[idea-consciousness|consciousness]].","type":"voice"},
+  {"part":"body","text":"See also [[job-patient-side|an anesthetic from the patient’s side]] and [[culture-awake|the film Awake]].","para":true,"type":"voice"}
 ]

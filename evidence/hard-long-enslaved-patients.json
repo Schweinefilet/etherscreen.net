@@ -17,5 +17,7 @@
   {"part":"body","text":"Her husband watched, and both of them gave statements of their own.","type":"claim","source":"long1849","quote":"certificates of the lady from whom the tumours were removed and of her husband, who was present and witnessed the operations","checked":"2026-12-26"},
   {"part":"body","text":"Long wrote that he had held back from publishing because he wanted enough cases to be sure.","type":"claim","source":"long1849","quote":"to try etherization in a sufficient number of cases to fully satisfy my mind","checked":"2026-12-26"},
   {"part":"body","text":"These boys were among them.","type":"claim","source":"long1849","quote":"was on a negro boy, the property of Mrs. S. Hemphill","checked":"2026-12-26","also":[{"source":"long1849","quote":"I amputated two fingers of a negro boy","checked":"2026-12-26"}]},
-  {"part":"body","text":"Long is remembered for [[place-crawford-long-museum|a discovery]], and their part in it is easy to miss.","type":"voice"}
+  {"part":"body","text":"Long is remembered for [[place-crawford-long-museum|a discovery]], and their part in it is easy to miss.","type":"voice"},
+  {"part":"body","text":"See also [[hard-sims|J. Marion Sims]].","para":true,"type":"voice"},
+  {"part":"body","text":"See also [[hard-race-and-pain|race and pain]].","para":true,"type":"voice"}
 ]

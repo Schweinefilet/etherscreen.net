@@ -27,7 +27,7 @@ const MYTHS = [
 {
   id: "truth-serum", name: "Truth serum",
   one: "No drug makes people tell the truth, though [[drug-scopolamine|scopolamine]] and [[drug-thiopental|thiopental]] have both been used in the hope that they would.",
-  body: "Women who were given scopolamine in childbirth, in what was called [[culture-twilight-sleep-magazines|twilight sleep]], sometimes spoke very freely. In 1922 Robert House, an obstetrician in Dallas, tried it on two prisoners. Both denied their crimes under the drug, and both were later found not guilty. House concluded that nobody could lie under scopolamine, and the newspapers took it up.\n\nBarbiturates such as thiopental came later. Critics have said since the 1920s that such drugs make people talkative and also open to suggestion, so that they pick up what the questioner wants to hear.",
+  body: "Women who were given scopolamine in childbirth, in what was called [[culture-twilight-sleep-magazines|twilight sleep]], sometimes spoke very freely. In 1922 Robert House, an obstetrician in Dallas, tried it on two prisoners. Both denied their crimes under the drug, and both were later found not guilty. House concluded that nobody could lie under scopolamine, and the newspapers took it up.\n\nBarbiturates such as thiopental came later. Critics have said since the 1920s that such drugs make people talkative and also open to suggestion, so that they pick up what the questioner wants to hear.\n\nSee also [[myth-you-will-tell-your-secrets|telling secrets under anesthesia]].",
   sources: ["sciamTruth", "ciaTruth"]
 },
 {

@@ -8,5 +8,6 @@
   {"part":"body","text":"Before him, the stone says, surgery was agony “in all time”.","type":"claim","source":"mor2","quote":"Before whom, in all time, surgery was agony.","checked":"2026-12-25"},
   {"part":"body","text":"It ends with the words “since whom science has control of pain”.","type":"claim","source":"mor2","quote":"Since whom science has control of pain.","checked":"2026-12-25"},
   {"part":"body","text":"In Hartford, the base of a statue gives [[person-wells|Horace Wells]] the title “the discoverer of anaesthesia”.","type":"claim","source":"hstage","quote":"HORACE WELLS THE DISCOVERER OF ANAESTHESIA.","checked":"2026-12-25"},
+  {"part":"body","text":"See also [[culture-great-moment|the film The Great Moment]].","para":true,"type":"voice"},
   {"part":"disagree","text":"A medical journal gives the first line as “inventor and revealer of inhalation anaesthesia”.","type":"claim","source":"morimr","quote":"Inventor and revealer of inhalation anaesthesia: before whom, surgery was agony","checked":"2026-12-25"}
 ]

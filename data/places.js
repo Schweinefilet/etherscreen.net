@@ -7,7 +7,7 @@ const PLACES = [
   open: "When the hospital is not using the room",
   checked: "2026-12-25",
   one: "The Ether Dome is the old operating room in Boston where ether was shown in public in 1846.",
-  body: "The architect Charles Bulfinch put the room under a dome at the top of the hospital. Surgeons worked there from 1821 until 1867. [[person-morton|William Morton]] gave [[drug-ether|ether]] to a patient at the hospital on October 16, 1846. Later the room was at different times a dormitory for nurses, a dining hall and a storage area. It became a National Historic Landmark in 1965.\n\nThe hospital still uses it for meetings and lectures. The steel tiers of seats date from about 1930. A mural of the ether operation was painted there in 2000 and 2001 by Warren and Lucia Prosperi. In 1823 Boston was given an Egyptian mummy, and the city passed it on to the hospital, whose trustees took it as an ornament for the operating room.",
+  body: "The architect Charles Bulfinch put the room under a dome at the top of the hospital. Surgeons worked there from 1821 until 1867. [[person-morton|William Morton]] gave [[drug-ether|ether]] to a patient at the hospital on [[culture-first-operation-with-ether|October 16, 1846]]. Later the room was at different times a dormitory for nurses, a dining hall and a storage area. It became a National Historic Landmark in 1965.\n\nThe hospital still uses it for meetings and lectures. The steel tiers of seats date from about 1930. A mural of the ether operation was painted there in 2000 and 2001 by Warren and Lucia Prosperi. In 1823 Boston was given an Egyptian mummy, and the city passed it on to the hospital, whose trustees took it as an ornament for the operating room.\n\nSee also [[place-old-operating-theatre|the old operating theatre in London]] and [[culture-ether-daguerreotypes|the ether daguerreotypes]].",
   sources: ["npsEtherT", "rusdome", "changEther", "mghlib"]
 },
 {
@@ -17,7 +17,7 @@ const PLACES = [
   open: "Outdoors in a public park",
   checked: "2026-12-25",
   one: "A monument in the Boston Public Garden celebrates the use of ether as an anesthetic.",
-  body: "It was a gift to the city from Thomas Lee, who died before it was finished. The dedication was on June 27, 1868. The surgeon Henry J. Bigelow of Massachusetts General Hospital gave the address. It is the oldest monument in the garden, and it stands 40 feet tall.\n\nThe two figures at the top are the Good Samaritan and the injured stranger he helped. John Quincy Adams Ward was the sculptor. One of the reliefs below shows an operation under [[drug-ether|ether]]. Poppies and oak leaves are carved on the capitals. The monument was restored in 2006, and its fountain with it. The words on its sides have [[culture-ether-monument-words|an entry of their own]].",
+  body: "It was a gift to the city from Thomas Lee, who died before it was finished. The dedication was on June 27, 1868. The surgeon [[doc-bigelow-insensibility|Henry J. Bigelow]] of Massachusetts General Hospital gave the address. It is the oldest monument in the garden, and it stands 40 feet tall.\n\nThe two figures at the top are the Good Samaritan and the injured stranger he helped. John Quincy Adams Ward was the sculptor. One of the reliefs below shows an operation under [[drug-ether|ether]]. Poppies and oak leaves are carved on the capitals. The monument was restored in 2006, and its fountain with it. The words on its sides have [[culture-ether-monument-words|an entry of their own]].\n\nSee also [[place-morton-grave|Morton’s grave]].",
   sources: ["friends", "nlmMon"]
 },
 {
@@ -27,7 +27,7 @@ const PLACES = [
   open: "Contact the museum first",
   checked: "2026-12-25",
   one: "The Wood Library-Museum holds one of the largest collections in the world on anesthesiology.",
-  body: "Paul Meyer Wood, a doctor and an officer of what is now the American Society of Anesthesiologists, began it with his own books. In 1933 he gave the collection to the society, which asked him to keep it at his home. It moved to Schaumburg, Illinois, in 2014.\n\nThe library has more than 13,000 books, and a rare book room on the start of surgical anesthesia. The museum keeps instruments, anesthesia machines, drug packages and memorabilia. The main emphasis is on the time since the 1840s, when [[person-long|Crawford Long]] and [[person-morton|William Morton]] gave ether. The papers of [[person-waters|Ralph Waters]] are among its manuscripts.",
+  body: "Paul Meyer Wood, a doctor and an officer of what is now the American Society of Anesthesiologists, began it with his own books. In 1933 he gave the collection to the society, which asked him to keep it at his home. It moved to Schaumburg, Illinois, in 2014.\n\nThe library has more than 13,000 books, and a rare book room on the start of surgical anesthesia. The museum keeps instruments, anesthesia machines, drug packages and memorabilia. The main emphasis is on the time since the 1840s, when [[person-long|Crawford Long]] and [[person-morton|William Morton]] gave ether. The papers of [[person-waters|Ralph Waters]] are among its manuscripts.\n\nSee also [[place-museum-of-anaesthesia|the museum in London]].",
   sources: ["woodnlm", "wikW", "siLong", "changEther"]
 },
 {
@@ -47,7 +47,7 @@ const PLACES = [
   open: "Statue outdoors in a public park",
   checked: "2026-12-25",
   one: "Hartford has a statue, a plaque and a church window for the dentist Horace Wells.",
-  body: "In December 1844 [[person-wells|Wells]], a Hartford dentist, had a tooth pulled under [[drug-nitrous|nitrous oxide]]. His bronze statue stands in Bushnell Park. Truman Howe Bartlett made it, and it was cast in Paris in 1874 and dedicated on July 22, 1875. The base calls Wells “the discoverer of anaesthesia” and gives the date December 1844.\n\nA plaque of 1894 marks the site of his main office, at 805 Main Street. Center Church has a window to his memory, which his son, Charles, ordered and Tiffany Studios made in 1903. His grave is in [[place-cedar-hill|Cedar Hill Cemetery]].",
+  body: "In December 1844 [[person-wells|Wells]], a Hartford dentist, had a tooth pulled under [[drug-nitrous|nitrous oxide]]. His bronze statue stands in Bushnell Park. Truman Howe Bartlett made it, and it was cast in Paris in 1874 and dedicated on July 22, 1875. The base calls Wells “the discoverer of anaesthesia” and gives the date December 1844.\n\nA plaque of 1894 marks the site of his main office, at 805 Main Street. Center Church has a window to his memory, which his son, Charles, ordered and Tiffany Studios made in 1903. His grave is in [[place-cedar-hill|Cedar Hill Cemetery]].\n\nSee also [[culture-ether-dome-play|the play Ether Dome]].",
   sources: ["bushn", "hstage", "asa", "ced2"]
 },
 {
@@ -67,7 +67,7 @@ const PLACES = [
   open: "Outdoors on a public street",
   checked: "2026-12-25",
   one: "A copy of a water pump in Soho marks the cholera outbreak that John Snow mapped in 1854.",
-  body: "[[person-snow|Snow]] also gave anesthetics in many London hospitals, and gave [[drug-chloroform|chloroform]] to Queen Victoria. He found that nearly all the deaths in Soho were close to one pump. He persuaded the local authorities to take its handle off.\n\nThe first pump is gone. A copy without a handle was unveiled on July 20, 1992, some distance from the old spot. In 2018 it was moved to the place where the real pump had stood. It is next to a pub named after Snow.",
+  body: "[[person-snow|Snow]] also gave anesthetics in many London hospitals, and gave [[drug-chloroform|chloroform]] to Queen Victoria. He found that nearly all the deaths in Soho were close to one pump. He persuaded the local authorities to take its handle off.\n\nThe first pump is gone. A copy without a handle was unveiled on July 20, 1992, some distance from the old spot. In 2018 it was moved to the place where the real pump had stood. It is next to a pub named after Snow.\n\nSee also [[place-snow-grave|Snow’s grave]].",
   sources: ["snowucla", "hektSnow", "asa", "snowhim"]
 },
 {
@@ -98,7 +98,7 @@ const PLACES = [
   open: "Demolished, university building on the site",
   checked: "2026-12-25",
   one: "At Blegdam Hospital in Copenhagen, students kept polio patients breathing by hand in 1952.",
-  body: "The city built it in 1879 for infectious diseases, with the wards in separate pavilions. It became known around the world for the way it treated patients in the polio epidemic of 1952. The chief physician, Dr. Lassen, called in the anesthetist [[person-ibsen|Bjørn Ibsen]]. [[case-ebert|Vivi Ebert]], aged 12, was the polio patient on whom he showed the method, with a tube in the windpipe and a bag squeezed by hand. About 1,500 students took turns squeezing the bags.\n\nThe hospital was torn down in the 1970s. The demolition made room for the Panum Institute.",
+  body: "The city built it in 1879 for infectious diseases, with the wards in separate pavilions. It became known around the world for the way it treated patients in the polio epidemic of 1952. The chief physician, Dr. Lassen, called in the anesthetist [[person-ibsen|Bjørn Ibsen]]. [[case-ebert|Vivi Ebert]], aged 12, was the polio patient on whom he showed the method, with a tube in the windpipe and a bag squeezed by hand. About 1,500 students took turns squeezing the bags.\n\nThe hospital was torn down in the 1970s. The demolition made room for the Panum Institute.\n\nSee also [[case-copenhagen-ward|the ward in Copenhagen]].",
   sources: ["ibsen24", "lexB", "ibs"]
 },
 {
@@ -108,7 +108,7 @@ const PLACES = [
   open: "Museum, open to visitors",
   checked: "2026-12-25",
   one: "The Association of Anaesthetists runs a museum of its craft at its head office in London.",
-  body: "Its first objects came from A. Charles King, who collected old anesthetic equipment. He gave them to the association in 1953. There are now nearly 5,000 objects, 1,000 archive documents and 7,000 library items. They run from the 1840s, the years of [[drug-ether|ether]] and [[drug-chloroform|chloroform]], to modern equipment. Some are about war and childbirth.\n\nVisitors find a permanent display and one that changes. Drawers and flip books hold lives of anesthetists and details of the large machines.",
+  body: "Its first objects came from A. Charles King, who collected old anesthetic equipment. He gave them to the association in 1953. There are now nearly 5,000 objects, 1,000 archive documents and 7,000 library items. They run from the 1840s, the years of [[drug-ether|ether]] and [[drug-chloroform|chloroform]], to modern equipment. Some are about war and childbirth.\n\nVisitors find a permanent display and one that changes. Drawers and flip books hold lives of anesthetists and details of the large machines.\n\nSee also [[place-old-operating-theatre|the old operating theatre]] and [[place-science-museum|the Science Museum]].",
   sources: ["aaHer", "changEther", "embSimpson"]
 },
 {
@@ -118,7 +118,7 @@ const PLACES = [
   open: "Museum, contact it first",
   checked: "2026-12-25",
   one: "Geoffrey Kaye founded this museum of anesthesia in Melbourne in 1935.",
-  body: "[[person-kaye|Kaye]] used the collection to teach students at the University of Melbourne from 1946. In 1951 he set aside space for it in a part of his home, with a library. A 2023 assessment names the Australian and New Zealand College of Anaesthetists as the owner of the museum and its collection. It is kept in Ulimaroa, a historic house at the head office of the college.\n\nThe museum counts more than 9,000 objects, instruments, photographs and records. In 2023 about 2% of the collection was on display, on the ground floor. The 2023 assessment calls it the Geoffrey Kaye Museum of Anaesthetic History. London has [[place-museum-of-anaesthesia|a museum of the same kind]].",
+  body: "[[person-kaye|Kaye]] used the collection to teach students at the University of Melbourne from 1946. In 1951 he set aside space for it in a part of his home, with a library. A 2023 assessment names the Australian and New Zealand College of Anaesthetists as the owner of the museum and its collection. It is kept in Ulimaroa, a historic house at the head office of the college.\n\nThe museum counts more than 9,000 objects, instruments, photographs and records. In 2023 about 2% of the collection was on display, on the ground floor. The 2023 assessment calls it the Geoffrey Kaye Museum of Anaesthetic History. London has [[place-museum-of-anaesthesia|a museum of the same kind]].\n\nSee also [[place-wood-library-museum|the Wood Library-Museum]].",
   sources: ["gk2", "gk1", "aaHer"]
 },
 {
@@ -128,7 +128,7 @@ const PLACES = [
   open: "Plaque on the street front, the house is not a museum",
   checked: "2026-12-25",
   one: "James Young Simpson lived at 52 Queen Street and tried chloroform there in 1847.",
-  body: "[[person-simpson|Simpson]] had the house from 1845 until his death in 1870. He tested drugs on himself with two assistants, George Keith and James Matthews Duncan. When they breathed in [[drug-chloroform|chloroform]], they soon fell to the floor. The house was listed in category A in 1966. It was much rebuilt inside, but the old stair is still there.\n\nA plaque on the house recalls the discovery. The Church of Scotland’s social care service uses the building to help people with drug problems.",
+  body: "[[person-simpson|Simpson]] had the house from 1845 until his death in 1870. He tested drugs on himself with two assistants, George Keith and James Matthews Duncan. When they breathed in [[drug-chloroform|chloroform]], they soon fell to the floor. The house was listed in category A in 1966. It was much rebuilt inside, but the old stair is still there.\n\nA plaque on the house recalls the discovery. The Church of Scotland’s social care service uses the building to help people with drug problems.\n\nSee also [[doc-simpson-chloroform|Simpson’s pamphlet]].",
   disagree: "The official listing dates the house to about 1790. The Gazetteer for Scotland says about 1786.",
   sources: ["hesQ", "rcpe", "wawersik", "simpcan", "simpov"]
 },
@@ -209,7 +209,7 @@ const PLACES = [
   open: "Cemetery, outdoors",
   checked: "2026-12-25",
   one: "Citizens of Boston put up the monument on William Morton’s grave at Mount Auburn Cemetery.",
-  body: "[[person-morton|Morton]] had shown [[drug-ether|ether]] in public in 1846. He died poor. An appeal went out for money for a simple monument and for his family. The doctor Jacob Bigelow wrote the words on the stone.\n\nThey call Morton “inventor and revealer of anaesthetic inhalation”. Before him, the stone says, surgery was agony “in all time”. It ends with the words “since whom science has control of pain”. In Hartford, the base of a statue gives [[person-wells|Horace Wells]] the title “the discoverer of anaesthesia”.",
+  body: "[[person-morton|Morton]] had shown [[drug-ether|ether]] in public in 1846. He died poor. An appeal went out for money for a simple monument and for his family. The doctor Jacob Bigelow wrote the words on the stone.\n\nThey call Morton “inventor and revealer of anaesthetic inhalation”. Before him, the stone says, surgery was agony “in all time”. It ends with the words “since whom science has control of pain”. In Hartford, the base of a statue gives [[person-wells|Horace Wells]] the title “the discoverer of anaesthesia”.\n\nSee also [[culture-great-moment|the film The Great Moment]].",
   disagree: "A medical journal gives the first line as “inventor and revealer of inhalation anaesthesia”.",
   sources: ["mor2", "changEther", "mor1", "hstage", "morimr"]
 },
@@ -219,7 +219,7 @@ const PLACES = [
   lon: "-0.1707",
   open: "Working hospital, the old building is private apartments",
   checked: "2026-12-25",
-  one: "Ivan Magill worked out ways to give anesthetics for chest surgery at the Brompton Hospital in London.",
+  one: "Ivan Magill worked out ways to give anesthetics for [[tech-one-lung|chest surgery]] at the Brompton Hospital in London.",
   body: "The hospital was founded in 1841 for consumption and other diseases of the chest. [[person-magill|Magill]] made it one of his two main places of work, with the Westminster Hospital. In 1928 he gave the anesthetic when the surgeon Tudor Edwards removed a lobe of a lung. In 1936 he called [[drug-cyclopropane|cyclopropane]] a “godsend in surgery of the chest”.\n\nThe old building north of Fulham Road was sold at the end of the 1990s and became apartments. Its name is now The Bromptons, and its gardens are private. The south block stayed in use for outpatients.",
   sources: ["mclachlan", "brgard", "bro2", "brlost"]
 },

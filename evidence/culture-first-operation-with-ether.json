@@ -7,5 +7,6 @@
   {"part":"body","text":"He left out Samuel Parkman and George Hayward, two surgeons who very probably were in the room.","type":"claim","source":"umassL","quote":"he did not include two surgeons who were very likely present during the procedure - Samuel Parkman and George Hayward","checked":"2026-12-26"},
   {"part":"body","text":"The painting hangs in the library of UMass Chan Medical School in Massachusetts.","para":true,"type":"claim","source":"umassL","quote":"The painting is now on display at UMass Chan Medical School 's Lamar Soutter Library","checked":"2026-12-26"},
   {"part":"body","text":"It comes from the Boston Medical Library.","type":"claim","source":"umassL","quote":"Through the generosity of the Boston Medical Library","checked":"2026-12-26"},
-  {"part":"body","text":"A newer mural of the same scene is in the [[place-ether-dome|Ether Dome]].","type":"claim","source":"rusdome","quote":"Artists Warren and Lucia Prosperi created this mural between 2000 and 2001, painting on site.","checked":"2026-12-26"}
+  {"part":"body","text":"A newer mural of the same scene is in the [[place-ether-dome|Ether Dome]].","type":"claim","source":"rusdome","quote":"Artists Warren and Lucia Prosperi created this mural between 2000 and 2001, painting on site.","checked":"2026-12-26"},
+  {"part":"body","text":"See also [[culture-ether-daguerreotypes|the ether daguerreotypes]].","para":true,"type":"voice"}
 ]

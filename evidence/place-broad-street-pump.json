@@ -6,5 +6,6 @@
   {"part":"body","text":"The first pump is gone.","para":true,"type":"claim","source":"snowucla","quote":"The original Broad Street pump is no longer present","checked":"2026-12-26"},
   {"part":"body","text":"A copy without a handle was unveiled on July 20, 1992, some distance from the old spot.","type":"claim","source":"snowucla","quote":"the replica of the Broad Street pump, unveiled on July 20, 1992","checked":"2026-12-26","also":[{"source":"snowucla","quote":"The original replica of the handle-free pump installed in 1992 was some distance from the pink granite curbstone","checked":"2026-12-26"}]},
   {"part":"body","text":"In 2018 it was moved to the place where the real pump had stood.","type":"claim","source":"snowucla","quote":"On July 20, 2018, the 26-year anniversary of the placement of the original replica, the pump was reinstalled in its historical location.","checked":"2026-12-26"},
-  {"part":"body","text":"It is next to a pub named after Snow.","type":"claim","source":"snowhim","quote":"moved back to its original site, next to John Snow Pub","checked":"2026-12-26"}
+  {"part":"body","text":"It is next to a pub named after Snow.","type":"claim","source":"snowhim","quote":"moved back to its original site, next to John Snow Pub","checked":"2026-12-26"},
+  {"part":"body","text":"See also [[place-snow-grave|Snow’s grave]].","para":true,"type":"voice"}
 ]

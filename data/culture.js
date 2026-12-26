@@ -4,7 +4,7 @@ const CULTURE = [
   id: "first-operation-with-ether", name: "The First Operation with Ether", year: 1893,
   type: "Painting",
   one: "Robert Cutler Hinckley worked from 1882 to 1893 on a painting of the ether operation of 1846.",
-  body: "It shows [[person-morton|William Morton]] giving [[drug-ether|ether]] while the surgeon John Collins Warren operates on a patient’s neck. The canvas is 96 inches high and 115 inches wide. There is still a dispute about the people he put in the room. Four of the men he painted were very probably absent. He left out Samuel Parkman and George Hayward, two surgeons who very probably were in the room.\n\nThe painting hangs in the library of UMass Chan Medical School in Massachusetts. It comes from the Boston Medical Library. A newer mural of the same scene is in the [[place-ether-dome|Ether Dome]].",
+  body: "It shows [[person-morton|William Morton]] giving [[drug-ether|ether]] while the surgeon John Collins Warren operates on a patient’s neck. The canvas is 96 inches high and 115 inches wide. There is still a dispute about the people he put in the room. Four of the men he painted were very probably absent. He left out Samuel Parkman and George Hayward, two surgeons who very probably were in the room.\n\nThe painting hangs in the library of UMass Chan Medical School in Massachusetts. It comes from the Boston Medical Library. A newer mural of the same scene is in the [[place-ether-dome|Ether Dome]].\n\nSee also [[culture-ether-daguerreotypes|the ether daguerreotypes]].",
   sources: ["umassL", "rusdome"]
 },
 {
@@ -17,7 +17,7 @@ const CULTURE = [
 {
   id: "gross-and-agnew-clinics", name: "The Gross Clinic and The Agnew Clinic", year: 1875,
   type: "Paintings",
-  one: "Thomas Eakins painted two operations in Philadelphia, in 1875 and 1889, and both patients are under anesthesia.",
+  one: "Thomas Eakins painted two operations in [[place-mutter-museum|Philadelphia]], in 1875 and 1889, and both patients are under anesthesia.",
   body: "In the first, the surgeon Samuel Gross stands with a bloody hand while his assistants cut into a patient’s thigh. One of them holds a cloth over the patient’s face. Eakins made the picture for the Centennial Exhibition of 1876, but the art jury turned it down. It was shown in a model army hospital instead.\n\nThe medical class of 1889 at the University of Pennsylvania ordered the second, of the surgeon D. Hayes Agnew. Gross’s team works in street clothes, and Agnew’s wears clean white gowns. Agnew’s patient breathes [[drug-ether|ether]] from a cone.",
   disagree: "Two sources in Philadelphia say that the cloth in the first painting holds [[drug-chloroform|chloroform]]. A doctor writing for PBS says ether.",
   sources: ["pafa", "phEnc", "pbsE", "pmaG", "penn"]
@@ -26,21 +26,21 @@ const CULTURE = [
   id: "awake", name: "Awake", year: 2007,
   type: "Film",
   one: "The thriller Awake is about a man who wakes during heart surgery and cannot move.",
-  body: "Hayden Christensen plays the patient, and Jessica Alba is also in the film. The New Zealand Society of Anaesthetists answered it in November 2007. Its president said that the film sensationalized something very rare. The society gave a figure of one patient in 1,400 from a recent study. It also said that [[term-awareness|awareness]] can be very distressing for a patient.\n\nIt described awareness as remembering things from an operation done under [[tech-general|a full general anesthetic]].",
+  body: "Hayden Christensen plays the patient, and Jessica Alba is also in the film. The New Zealand Society of Anaesthetists answered it in November 2007. Its president said that the film sensationalized something very rare. The society gave a figure of one patient in 1,400 from a recent study. It also said that [[term-awareness|awareness]] can be very distressing for a patient.\n\nIt described awareness as remembering things from an operation done under [[tech-general|a full general anesthetic]].\n\nSee also [[case-awareness-campaign|the campaign on awareness]].",
   sources: ["awk3"]
 },
 {
   id: "coma", name: "Coma", year: 1977,
   type: "Novel and film",
   one: "In Robin Cook’s novel Coma, patients go in for small operations and never wake up.",
-  body: "Susan Wheeler, a medical student in Boston, finds that her hospital has more of these comas than others do. The book came out in April 1977. Carbon monoxide let in during [[tech-general|the anesthetic]] comes under suspicion.\n\nMichael Crichton wrote and directed the film of 1978. He had a medical degree from Harvard, but he had chosen to write. In the film the trail leads to the chief anesthesiologist and a trade in organs for transplant. The victims are kept alive for their body parts. Another thriller about death under anesthesia is [[culture-green-for-danger|Green for Danger]].",
+  body: "Susan Wheeler, a medical student in Boston, finds that her hospital has more of these comas than others do. The book came out in April 1977. Carbon monoxide let in during [[tech-general|the anesthetic]] comes under suspicion.\n\nMichael Crichton wrote and directed the film of 1978. He had a medical degree from Harvard, but he had chosen to write. In the film the trail leads to the chief anesthesiologist and a trade in organs for transplant. The victims are kept alive for their body parts. Another thriller about death under anesthesia is [[culture-green-for-danger|Green for Danger]].\n\nSee also [[culture-tv-medical-dramas|television]].",
   sources: ["coma1", "sfeC", "tcmC", "tcmG"]
 },
 {
   id: "green-for-danger", name: "Green for Danger", year: 1946,
   type: "Film",
   one: "A patient dies on the operating table in this British film, and the doctors and nurses who were there are suspects.",
-  body: "Sidney Gilliat directed it, and it is a film of 1946 taken from a novel by Christianna Brand. The dead man is a postman hurt by a flying bomb, and Trevor Howard plays the anesthetist. Gilliat said that the [[tech-general|anesthetics]] had drawn him to the story more than the detective had. He liked the flow meters, the hissing gas cylinders and the rubber bags. The title refers to the colors on the gas cylinders of anesthetists.\n\nThe British censor banned the film at first, and later passed it with one cut. He feared that wounded soldiers who saw it would be afraid of being murdered by a nurse. The hospital in the novel was a military one, and the hospital in the film is not. A later thriller with a crime in the operating room is [[culture-coma|Coma]].",
+  body: "Sidney Gilliat directed it, and it is a film of 1946 taken from a novel by Christianna Brand. The dead man is a postman hurt by a flying bomb, and Trevor Howard plays the anesthetist. Gilliat said that the [[tech-general|anesthetics]] had drawn him to the story more than the detective had. He liked the flow meters, the hissing gas cylinders and the rubber bags. The title refers to the colors on the gas cylinders of anesthetists.\n\nThe British censor banned the film at first, and later passed it with one cut. He feared that wounded soldiers who saw it would be afraid of being murdered by a nurse. The hospital in the novel was a military one, and the hospital in the film is not. A later thriller with a crime in the operating room is [[culture-coma|Coma]].\n\nSee also [[culture-tv-medical-dramas|television]].",
   sources: ["bfiG", "tcmG", "wikGFDf", "sfeC"]
 },
 {
@@ -74,7 +74,7 @@ const CULTURE = [
 {
   id: "word-anesthesia", name: "The word anesthesia", year: 1846,
   type: "Word",
-  one: "Oliver Wendell Holmes suggested the name anesthesia to William Morton in 1846.",
+  one: "[[doc-holmes-letter|Oliver Wendell Holmes]] suggested the name anesthesia to William Morton in 1846.",
   body: "Holmes, a doctor and poet, wrote to [[person-morton|Morton]] a little over a month after the [[drug-ether|ether]] operation in Boston. “The state should, I think, be called anaesthesia”, he wrote. He said that the naturalist Linnaeus and the doctor Cullen had already used the word. The letter itself was probably lost, and it is known from a pamphlet of 1847 and a biography of Morton.\n\nThe word was much older in English. A medical dictionary explained it in 1684, and a general one in 1708. The longer word anesthesiology came in 1902.",
   sources: ["hol1", "hol2", "umassL", "wordpm", "seifert"]
 },
@@ -96,7 +96,7 @@ const CULTURE = [
   id: "gillray-laughing-gas", name: "Gillray’s print of laughing gas", year: 1802,
   type: "Print",
   one: "James Gillray made fun of a lecture on gases at the Royal Institution in a print of May 23, 1802.",
-  body: "A gentleman, Sir John Coxe Hippisley, is breathing [[drug-nitrous|nitrous oxide]] before an audience in London. An explosion bursts his breeches. Next to the lecturer stands [[person-davy|Humphry Davy]] with a pair of bellows. Politicians, diplomats and learned women look on, amused or disgusted.\n\nThe Science Museum says that this was one of the public attacks that led to the end of research on the gas. Two years earlier Davy had written that it might be used in surgery.",
+  body: "A gentleman, Sir John Coxe Hippisley, is breathing [[drug-nitrous|nitrous oxide]] before an audience in London. An explosion bursts his breeches. Next to the lecturer stands [[person-davy|Humphry Davy]] with a pair of bellows. Politicians, diplomats and learned women look on, amused or disgusted.\n\nThe [[place-science-museum|Science Museum]] says that this was one of the public attacks that led to the end of research on the gas. Two years earlier [[doc-davy-researches|Davy had written]] that it might be used in surgery.",
   disagree: "The Science Museum says that the doctor Thomas Garnett is giving the gas. The Wellcome Collection cites a scholar who identified the lecturer as Thomas Young.",
   sources: ["smgGil", "welG", "davyRes", "aaDavy"]
 },

@@ -10,5 +10,6 @@
   {"part":"body","text":"The Mayo Clinic in Rochester and Virginia Mason in Seattle probably had the first organized programs in it, both from 1982.","type":"claim","source":"shapiroRa","quote":"Mayo Clinic Rochester and Virginia Mason Medical Center likely had the first structured RA/APM fellowships","checked":"2026-12-26","also":[{"source":"shapiroRa","quote":"both starting in 1982","checked":"2026-12-26"}]},
   {"part":"body","text":"There were 36 fellows for every 100 graduating residents in 2008, and 59 in 2022.","type":"claim","source":"fellows24","quote":"increased from 0.36 in 2008 (2007 residency graduates) to 0.59 in 2022 (2021 residency graduates)","checked":"2026-12-26"},
   {"part":"body","text":"Those training for children stayed at about 10 or 11 in 100.","type":"claim","source":"fellows24","quote":"the ratio of Pediatric Anesthesiology fellows to graduating residents remained relatively stable from 0.10 to 0.11","checked":"2026-12-26"},
-  {"part":"body","text":"In 2023 every kind had more places than applicants.","type":"claim","source":"fellows24","quote":"all ACGME-accredited fellowships had more positions available than applicants in 2023","checked":"2026-12-26"}
+  {"part":"body","text":"In 2023 every kind had more places than applicants.","type":"claim","source":"fellows24","quote":"all ACGME-accredited fellowships had more positions available than applicants in 2023","checked":"2026-12-26"},
+  {"part":"body","text":"See also [[job-training|the training]].","para":true,"type":"voice"}
 ]

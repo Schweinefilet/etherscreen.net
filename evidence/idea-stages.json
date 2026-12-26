@@ -1,7 +1,7 @@
 [
   {"part":"one","text":"Doctors divided the deepening effect of [[drug-ether|ether]] into stages, which they read from signs such as breathing and the eyes.","type":"claim","source":"lGuedel","quote":"classify the depth of inhalational anaesthesia using observable clinical signs including respiration, eye movement, pupil size and reflex activity","checked":"2026-12-26"},
   {"part":"body","text":"In 1847 [[person-snow|John Snow]] and Francis Plomley made the first attempts to describe the stages of [[drug-ether|ether]].","type":"claim","source":"asa","quote":"1847 First attempt at describing \"stages\" of anaesthesia Drs John Snow & Francis Plomley","checked":"2026-12-26"},
-  {"part":"body","text":"Snow’s book of that year announced them on its cover.","type":"claim","source":"asa","quote":"Containing a Description of the Various Stages of Etherization","checked":"2026-12-26"},
+  {"part":"body","text":"[[doc-snow-ether|Snow’s book]] of that year announced them on its cover.","type":"claim","source":"asa","quote":"Containing a Description of the Various Stages of Etherization","checked":"2026-12-26"},
   {"part":"body","text":"Four stages came to be accepted.","para":true,"type":"claim","source":"ucsfGuedel","quote":"Four stages of anesthesia were accepted","checked":"2026-12-26"},
   {"part":"body","text":"The first runs from the start until the patient loses consciousness.","type":"claim","source":"ucsfGuedel","quote":"Stage I: Induction, the start of administration until loss of consciousness","checked":"2026-12-26"},
   {"part":"body","text":"The second is a time of struggling, breath-holding and delirium.","type":"claim","source":"ucsfGuedel","quote":"Stage II: Struggling, breath-holding, delirium","checked":"2026-12-26"},

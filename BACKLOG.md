@@ -113,7 +113,7 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | case | The execution drug shortage | written case-execution-drugs |  |
 | case | A wrong-route injection | written case-epidural-iv |  |
 | case | An operating room fire | written case-frostick |  |
-| case | The first lipid rescue | written case-lipid-rescue |  |
+| case | A success like the first lipid rescue | written case-lipid-rescue |  |
 | case | The Bristol heart surgery inquiry | written case-bristol |  |
 | case | Libby Lee and other cases with a coroner’s record | written case-ewing |  |
 | tech | General anesthesia | written tech-general |  |
@@ -150,15 +150,15 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | idea | The Aldrete score | written idea-aldrete |  |
 | field | Childbirth | written field-childbirth | |
 | field | Children | written field-children | |
-| field | The heart | open | |
-| field | Regional anesthesia | open | |
-| field | Pain medicine | open | |
-| field | Intensive care | open | |
-| field | War | open | |
-| field | Dentistry | open | |
-| field | Animals | open | |
-| field | The poor world | open | |
-| field | The climate | open | |
+| field | The heart | written field-heart | |
+| field | Regional anesthesia | written field-regional | |
+| field | Pain medicine | written field-pain | |
+| field | Intensive care | written field-intensive-care | |
+| field | War | written field-war | |
+| field | Dentistry | written field-dentistry | |
+| field | Animals | written field-animals | |
+| field | The poor world | written field-poor-world | |
+| field | The climate | written field-climate | |
 | job | The patient’s side start to finish | written job-patient-side | |
 | job | What the person at the head of the table does | written job-at-the-head-of-the-table | |
 | job | Training country by country | written job-training | |
@@ -221,22 +221,22 @@ Leads, not facts. `node goal.mjs --only=4` reads this table. A state is `open`, 
 | doc | Haynes 2009 on the checklist | written doc-haynes-checklist |  |
 | doc | Hyoscine or the sleeping sponge recipes | written doc-sleeping-sponge |  |
 | doc | Pagés 1921 | written doc-pages-metameric |  |
-| myth | Pearl Harbor | done | |
-| myth | Redheads | done | |
-| myth | Counting backward | done | |
-| myth | They give you gas | done | |
-| myth | Truth serum | done | |
-| myth | It is sleep | done | |
-| myth | The anesthesiologist leaves | done | |
-| myth | The epidural and back pain | done | |
-| myth | Chewing gum or eating before surgery | done | |
-| myth | Queen Victoria silenced the church | done | |
-| myth | You will tell your secrets | done | |
-| myth | Allergy to local anesthetic | done | |
-| myth | Shellfish or egg allergy and propofol | done | |
-| myth | Anesthesia damages the old brain | done | |
-| myth | Children and one anesthetic | done | |
-| myth | Anesthesiologists are not doctors | done | |
+| myth | Pearl Harbor | written myth-pearl-harbor | |
+| myth | Redheads | written myth-redheads | |
+| myth | Counting backward | written myth-counting-backward | |
+| myth | They give you gas | written myth-they-give-you-gas | |
+| myth | Truth serum | written myth-truth-serum | |
+| myth | It is sleep | written myth-it-is-sleep | |
+| myth | The anesthesiologist leaves | written myth-the-anesthesiologist-leaves | |
+| myth | The epidural and back pain | written myth-epidural-back-pain | |
+| myth | Chewing gum or eating before surgery | written myth-chewing-gum | |
+| myth | Queen Victoria silenced the church | written myth-queen-victoria-church | |
+| myth | You will tell your secrets | written myth-you-will-tell-your-secrets | |
+| myth | Allergy to local anesthetic | written myth-allergy-to-local-anesthetic | |
+| myth | Shellfish or egg allergy and propofol | written myth-egg-allergy-propofol | |
+| myth | Anesthesia damages the old brain | written myth-anesthesia-and-the-old-brain | |
+| myth | Children and one anesthetic | written myth-children-and-one-anesthetic | |
+| myth | Anesthesiologists are not doctors | written myth-anesthesiologists-are-not-doctors | |
 | culture | Hinckley’s painting The First Operation with Ether | written culture-first-operation-with-ether |  |
 | culture | The Southworth and Hawes daguerreotype | written culture-ether-daguerreotypes |  |
 | culture | The Gross Clinic and the Agnew Clinic | written culture-gross-and-agnew-clinics |  |

@@ -18,5 +18,6 @@
   {"part":"changed","text":"A third patient objected to the mask, and the doctor sniffed the gas and found the mistake.","type":"claim","source":"apsfJapan","quote":"objected to the mask and refused","checked":"2026-12-26","also":[{"source":"apsfJapan","quote":"sniffed the gas to see if there was an odor","checked":"2026-12-26"}]},
   {"part":"changed","text":"Japan adopted a national standard for hospital gas pipes in 1990.","type":"claim","source":"apsfJapan","quote":"its 1990 adoption, sets standards for medical gas pipelines","checked":"2026-12-26"},
   {"part":"changed","text":"[[case-murphey|Charlene Murphey]] died after a mix-up of drugs.","type":"claim","source":"nprVandy","quote":"a fatal dose of vecuronium, a powerful paralyzer","checked":"2026-12-26"},
+  {"part":"changed","text":"See also [[culture-green-for-danger|the film Green for Danger]].","para":true,"type":"voice"},
   {"part":"disagree","text":"Time magazine reported in 1977 that 14 people had died in Sudbury.","type":"claim","source":"timeNorristown","quote":"14 deaths resulted from a similar incident in Sudbury, Ont.","checked":"2026-12-26"}
 ]

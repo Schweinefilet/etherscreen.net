@@ -14,5 +14,6 @@
   {"part":"why","text":"It was rarely used, yet it lay ready on a general emergency trolley.","type":"claim","source":"ewingFai","quote":"a device rarely used and designed for airway exchange in specialised elective procedures was readily available on a general emergency airway trolley","checked":"2026-12-25"},
   {"part":"changed","text":"The judge thought that the parts had probably failed because they had been used many times.","type":"claim","source":"ewingFai","quote":"It is likely that these failures were as a result of repeated use of the equipment.","checked":"2026-12-25"},
   {"part":"changed","text":"By 2010 disposable tubes were in routine use.","type":"claim","source":"ewingFai","quote":"Disposable tubes are now used routinely.","checked":"2026-12-25","also":[{"source":"ewingFai","quote":"7 April 2010","checked":"2026-12-25"}]},
-  {"part":"changed","text":"The judge asked for her findings to go to the Royal College of Anaesthetists.","type":"claim","source":"ewingFai","quote":"determination be sent to the Royal College of Anaesthetists for any further action","checked":"2026-12-25"}
+  {"part":"changed","text":"The judge asked for her findings to go to the Royal College of Anaesthetists.","type":"claim","source":"ewingFai","quote":"determination be sent to the Royal College of Anaesthetists for any further action","checked":"2026-12-25"},
+  {"part":"changed","text":"See also [[tech-awake-intubation|awake intubation]].","para":true,"type":"voice"}
 ]

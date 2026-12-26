@@ -9,5 +9,6 @@
   {"part":"body","text":"He said that he had explained the telegraph to Samuel Morse aboard a ship in 1832.","type":"claim","source":"pilgrimJackson","quote":"recalled explaining to Morse, while both were passengers onboard ship in 1832, how to apply electricity to telegraphic use","checked":"2026-12-26"},
   {"part":"body","text":"Others on the ship backed Morse.","type":"claim","source":"pilgrimJackson","quote":"Morse’s recollection of the conversations, confirmed by others present on the ship","checked":"2026-12-26"},
   {"part":"body","text":"He was state geologist of Maine, Rhode Island and New Hampshire.","type":"claim","source":"landaJackson","quote":"He served as State Geologist in Maine, Rhode Island, and New Hampshire from 1837 to 1844","checked":"2026-12-26"},
-  {"part":"body","text":"He was committed to an asylum in 1873 and died there.","type":"claim","source":"landaJackson","quote":"Jackson was committed to a Massachusetts insane asylum in 1873 and died there seven years later.","checked":"2026-12-26"}
+  {"part":"body","text":"He was committed to an asylum in 1873 and died there.","type":"claim","source":"landaJackson","quote":"Jackson was committed to a Massachusetts insane asylum in 1873 and died there seven years later.","checked":"2026-12-26"},
+  {"part":"body","text":"See also [[doc-patent-4848|the patent]].","para":true,"type":"voice"}
 ]

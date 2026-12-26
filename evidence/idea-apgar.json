@@ -13,5 +13,6 @@
   {"part":"body","text":"American pediatricians and obstetricians said in 2015 that it cannot predict how one child will do.","type":"claim","source":"aap15","quote":"does not predict individual neonatal mortality or neurologic outcome","checked":"2026-12-26"},
   {"part":"body","text":"The wording for healthy skin, “pink”, has been criticized as made for white babies.","type":"claim","source":"apgRace","quote":"the wording for healthy skin tones, “pink,” is white-centric, inaccurate, and far overdue for change","checked":"2026-12-26"},
   {"part":"body","text":"In 1970 it inspired the [[idea-aldrete|Aldrete score]] for patients waking from anesthesia.","type":"claim","source":"pacuTools","quote":"developed by Aldrete (Aldrete and Kroulik 1970 ) in 1970, inspired by the neonatal Apgar scoring system","checked":"2026-12-26"},
+  {"part":"body","text":"See also [[doc-apgar-proposal|Apgar’s paper]].","para":true,"type":"voice"},
   {"part":"disagree","text":"Columbia says she wrote the first version on a cafeteria sign, and the Australian Society of Anaesthetists says on a table napkin.","type":"claim","source":"apc","quote":"She grabbed the nearest piece of paper—a “Please bus your own trays” sign","checked":"2026-12-26","also":[{"source":"asa","quote":"She proceded to write her response on a table napkin","checked":"2026-12-26"}]}
 ]

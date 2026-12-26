@@ -11,7 +11,7 @@ const DOCUMENTS = [
   id: "long-first-use", name: "An Account of the First Use of Sulphuric Ether by Inhalation as an Anæsthetic in Surgical Operations", year: 1849, who: "C. W. Long",
   link: "https://archive.org/details/southmed1849medi",
   one: "In December 1849 C. W. Long wrote that he had used ether for surgery since March 1842.",
-  body: "[[person-long|Long]] had noticed that friends who fell while under [[drug-ether|ether]] at parties felt no pain. He then removed a small growth from the neck of James Venable, who breathed ether from a towel. Sworn statements from Venable and from witnesses back up the account.\n\nHis third patient was a Black boy whom he calls the property of a Mrs. Hemphill. He also amputated two fingers of a Black boy, one with ether and one without. The boy suffered in one operation and not in the other. Long wrote that he had waited because he wanted more cases, to be sure that the relief was not imagined. While he waited, [[person-morton|Morton]], Jackson and Wells began to dispute the discovery.",
+  body: "[[person-long|Long]] had noticed that friends who fell while under [[drug-ether|ether]] at parties felt no pain. He then removed a small growth from the neck of James Venable, who breathed ether from a towel. Sworn statements from Venable and from witnesses back up the account.\n\nHis third patient was a Black boy whom he calls the property of a Mrs. Hemphill. He also amputated two fingers of a Black boy, one with ether and one without. The boy suffered in one operation and not in the other. Long wrote that he had waited because he wanted more cases, to be sure that the relief was not imagined. While he waited, [[person-morton|Morton]], Jackson and Wells began to dispute the discovery.\n\nSee also [[hard-long-enslaved-patients|the enslaved patients of Crawford Long]].",
   sources: ["long1849", "long2"]
 },
 {
@@ -25,14 +25,14 @@ const DOCUMENTS = [
   id: "letheon-circular", name: "Circular: Morton’s Letheon", year: 1846, who: "William T. G. Morton",
   link: "https://archive.org/details/66950130R.nlm.nih.gov",
   one: "Morton’s circular advertised his patented vapor to dentists and surgeons and threatened to sue anyone who used it without a license.",
-  body: "This printed pamphlet from Boston is mostly made of other men’s words. It reprints accounts by Bigelow, Warren and Hayward of operations under [[drug-ether|ether]]. Even patients could be taken to court, it says, if they were treated by someone without a license.\n\nWarren’s report in it tells how his hospital stopped using the vapor for a time, because [[person-morton|Morton]] wanted a patent and its contents were secret. Morton then told the surgeons what it was. The name Letheon is first known from an advertisement of December 9, 1846. In October 1847 a dental supply firm announced that Morton had stopped selling rights to it.",
+  body: "This printed pamphlet from Boston is mostly made of other men’s words. It reprints accounts by [[doc-bigelow-insensibility|Bigelow]], Warren and Hayward of operations under [[drug-ether|ether]]. Even patients could be taken to court, it says, if they were treated by someone without a license.\n\nWarren’s report in it tells how his hospital stopped using the vapor for a time, because [[person-morton|Morton]] wanted a patent and its contents were secret. Morton then told the surgeons what it was. The name Letheon is first known from an advertisement of December 9, 1846. In October 1847 a dental supply firm announced that Morton had stopped selling rights to it.",
   sources: ["letheonRecord", "letheonCircular", "haridasLetheon", "stocktonLetheon"]
 },
 {
   id: "holmes-letter", name: "Oliver Wendell Holmes’s Letter on the Word Anaesthesia", year: 1846, who: "Oliver Wendell Holmes",
   link: "https://archive.org/details/61840210R.nlm.nih.gov",
   one: "Oliver Wendell Holmes’s letter of November 21, 1846, proposed the word anaesthesia to William Morton.",
-  body: "“Every body wants to have a hand in a great discovery”, it begins. Holmes offered [[person-morton|Morton]] “a hint or two as to names” for the state and for the substance that caused it. He gave the adjective “anaesthetic” too. He advised Morton to ask a scholar before he chose words that would be repeated by “every civilized race of mankind”.\n\nMorton named his product Letheon. The [[culture-word-anesthesia|word anesthesia]] was older and stood in an English medical dictionary of 1684. The original letter was probably lost. Two printed versions survive, from 1847 and 12 years later, and what is known does not show which is correct.",
+  body: "“Every body wants to have a hand in a great discovery”, it begins. Holmes offered [[person-morton|Morton]] “a hint or two as to names” for the state and for the substance that caused it. He gave the adjective “anaesthetic” too. He advised Morton to ask a scholar before he chose words that would be repeated by “every civilized race of mankind”.\n\nMorton named his product Letheon. The [[culture-word-anesthesia|word anesthesia]] was older and stood in an English medical dictionary of 1684. The original letter was probably lost. Two printed versions survive, from 1847 and 12 years later, and what is known does not show which is correct.\n\nSee also [[culture-ether-monument-words|the words on the Ether Monument]].",
   sources: ["warrenLetheon", "hol1", "wordpm"]
 },
 {
@@ -74,7 +74,7 @@ const DOCUMENTS = [
   id: "koller-cocaine", name: "On the Use of Cocaine for Producing Anæsthesia on the Eye", year: 1884, who: "Carl Koller",
   link: "https://zenodo.org/records/1587966",
   one: "Carl Koller’s paper showed that cocaine drops make the surface of the eye numb.",
-  body: "[[person-koller|Koller]] read it to a medical society in Vienna, and The Lancet printed an English translation in December 1884. An earlier note had been read for him at a meeting of eye doctors in Heidelberg that September, to secure his claim to be first. He started from a known fact, that [[drug-cocaine|cocaine]] numbs the tongue. He tested it on animals, then on his own eye and those of colleagues, and then on many other people.\n\nHe credited his colleague Sigmund Freud with bringing the drug to notice in Vienna. In 1898 [[person-bier|August Bier]] used cocaine for a spinal anesthetic.",
+  body: "[[person-koller|Koller]] read it to a medical society in Vienna, and The Lancet printed an English translation in December 1884. An earlier note had been read for him at a meeting of eye doctors in Heidelberg that September, to secure his claim to be first. He started from a known fact, that [[drug-cocaine|cocaine]] numbs the tongue. He tested it on animals, then on his own eye and those of colleagues, and then on many other people.\n\nHe credited his colleague Sigmund Freud with bringing the drug to notice in Vienna. In 1898 [[person-bier|August Bier]] used cocaine for a spinal anesthetic.\n\nSee also [[culture-sherlock-holmes|Sherlock Holmes]].",
   sources: ["kollerLancet", "asa", "kollerRecord", "lKoller", "redmanCoc"]
 },
 {
@@ -144,7 +144,7 @@ const DOCUMENTS = [
   id: "cooper-mishaps", name: "Preventable Anesthesia Mishaps: A Study of Human Factors", year: 1978, who: "Jeffrey Cooper and colleagues",
   link: "https://pubmed.ncbi.nlm.nih.gov/727541/",
   one: "Preventable Anesthesia Mishaps, a paper of December 1978, found human error behind most of the incidents it studied.",
-  body: "[[person-cooper|Jeffrey Cooper]], an engineer, and three colleagues interviewed anesthesiologists at one teaching hospital. The 47 interviews gave them 359 incidents that could have been prevented. Breathing tubes came apart, gas flows were changed by accident and syringes were mixed up. Equipment failure alone made up 14 percent, but poor design played a part in many human errors.\n\nThe method came from a listener at one of Cooper’s talks, who suggested collecting accounts of such incidents. In 1984 Cooper, [[person-pierce|Ellison Pierce]] and Richard Kitz organized an international meeting on preventing them.",
+  body: "[[person-cooper|Jeffrey Cooper]], an engineer, and three colleagues interviewed anesthesiologists at one teaching hospital. The 47 interviews gave them 359 incidents that could have been prevented. Breathing tubes came apart, gas flows were changed by accident and syringes were mixed up. Equipment failure alone made up 14 percent, but poor design played a part in many human errors.\n\nThe method came from a listener at one of Cooper’s talks, who suggested collecting accounts of such incidents. In 1984 Cooper, [[person-pierce|Ellison Pierce]] and Richard Kitz organized an international meeting on preventing them.\n\nSee also [[job-hours-and-handoffs|hours and handoffs]] and [[doc-haynes-checklist|the checklist study of 2009]].",
   sources: ["cooper78", "cooperStory"]
 },
 {
@@ -180,7 +180,7 @@ const DOCUMENTS = [
   id: "sleeping-sponge", name: "The Soporific Sponges (XIth-XVIIth centuries)", year: 2000, who: "P. Juvin and J. M. Desmonts",
   link: "https://pubmed.ncbi.nlm.nih.gov/10861170/",
   one: "Medieval writers gave recipes for a sponge that was meant to put a patient to sleep before an operation.",
-  body: "Such sponges belong to the 11th to 17th centuries and went under the name spongia somnifera. One is in a work on surgery by Theodoric, who lived in Italy in the later 13th century and gave a “Dominus Hugo” as his source. [[person-snow|John Snow]] printed it in English in his book of 1858 on [[drug-chloroform|chloroform]].",
+  body: "Such sponges belong to the 11th to 17th centuries and went under the name spongia somnifera. One is in a work on surgery by Theodoric, who lived in Italy in the later 13th century and gave a “Dominus Hugo” as his source. [[person-snow|John Snow]] printed it in English in his book of 1858 on [[drug-chloroform|chloroform]].\n\nSee also [[person-ibn-sina|Ibn Sina]].",
   disagree: "Plinio Prioreschi reviewed the writings in 2003 and found evidence that the sponge did not work and none that medieval patients had general anesthesia. In 2000 Juvin and Desmonts described a technique that had been recommended everywhere and then suddenly dropped.",
   sources: ["juvin00", "snow58", "prioreschi03"]
 }

@@ -1,5 +1,5 @@
 [
-  {"part":"one","text":"Takuo Aoyagi worked out the principle of the pulse oximeter in Japan.","type":"claim","source":"aoyagi","quote":"Dr. Takuo Aoyagi invented pulse oximetry in 1974.","checked":"2026-12-26"},
+  {"part":"one","text":"Takuo Aoyagi worked out the principle of the pulse oximeter in [[country-japan|Japan]].","type":"claim","source":"aoyagi","quote":"Dr. Takuo Aoyagi invented pulse oximetry in 1974.","checked":"2026-12-26"},
   {"part":"body","text":"He worked in research at the Tokyo company Nihon Kohden.","type":"claim","source":"aoyagi","quote":"Entered in Nihon Kohden Corporation, Tokyo City, where he engaged in the study of","checked":"2026-12-26"},
   {"part":"body","text":"He wanted to measure how much blood the heart pumps, without a needle in an artery.","type":"claim","source":"aoyagi","quote":"Dr. Aoyagi was interested in measuring cardiac output noninvasively by the dye dilution method","checked":"2026-12-26"},
   {"part":"body","text":"The pulse disturbed his readings, so he found a way to cancel it.","type":"claim","source":"aoyagi","quote":"he invented a method to eliminate this noise","checked":"2026-12-26"},

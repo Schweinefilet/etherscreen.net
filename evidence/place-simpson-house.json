@@ -7,6 +7,7 @@
   {"part":"body","text":"It was much rebuilt inside, but the old stair is still there.","type":"claim","source":"hesQ","quote":"No 52 massively rebuilt in Jacobethan taste; retains original stair with decorative cast-iron banisters","checked":"2026-12-26"},
   {"part":"body","text":"A plaque on the house recalls the discovery.","para":true,"type":"claim","source":"rcpe","quote":"Today, a plaque on this house on Queen Street commemorates the site","checked":"2026-12-26"},
   {"part":"body","text":"The Church of Scotland’s social care service uses the building to help people with drug problems.","type":"claim","source":"simpov","quote":"now part of Cross Reach, the Social Care arm of the Church of Scotland, and offers services to those affected by substance misuse","checked":"2026-12-26"},
+  {"part":"body","text":"See also [[doc-simpson-chloroform|Simpson’s pamphlet]].","para":true,"type":"voice"},
   {"part":"disagree","text":"The official listing dates the house to about 1790.","type":"claim","source":"hesQ","quote":"Circa 1790; attic and rear extension of No 52","checked":"2026-12-26"},
   {"part":"disagree","text":"The Gazetteer for Scotland says about 1786.","type":"claim","source":"simpcan","quote":"The house was built around 1786.","checked":"2026-12-26"}
 ]

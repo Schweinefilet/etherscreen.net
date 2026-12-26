@@ -8,6 +8,7 @@
   {"part":"body","text":"Before he died he offered a book to the jailer, who was afraid to take it, and he burned it.","type":"claim","source":"sanguozhi29","quote":"佗臨死，出一卷書與獄吏，曰：「此可以活人。」吏畏法不受，佗亦不強，索火燒之","checked":"2026-12-26"},
   {"part":"body","text":"No record of what was in the powder has been found.","para":true,"type":"claim","source":"zhaoMafeisan","quote":"no written record of ingredients of the original Mafeisan has been found anywhere so far","checked":"2026-12-26"},
   {"part":"body","text":"In Japan [[person-hanaoka|Hanaoka Seishu]] knew the story when he made [[drug-tsusensan|his own anesthetic]].","type":"claim","source":"jsaHistory","quote":"Hanaoka knew about Hua Tuo’s use of an anesthetic called Mafeisan in the 3rd century in China","checked":"2026-12-26"},
+  {"part":"body","text":"See also [[doc-sleeping-sponge|the sleeping sponge]].","para":true,"type":"voice"},
   {"part":"disagree","text":"Some Chinese writers doubt that the powder, or even Hua Tuo, existed.","type":"claim","source":"zhaoMafeisan","quote":"There has been controversy over the existence of Mafeisan and even Hua Tuo in Chinese literature","checked":"2026-12-26"},
   {"part":"disagree","text":"His dates also differ, and one history puts him at about 111 to 207.","type":"claim","source":"deHert1846","quote":"The Chinese physician and surgeon Hua Tuo (ca. 111–207 AD)","checked":"2026-12-26"}
 ]

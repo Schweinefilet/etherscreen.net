@@ -6,5 +6,6 @@
   {"part":"body","text":"It is the concentration of gas in the lungs that stops half of patients from moving when something painful is done to them.","type":"claim","source":"lEger","quote":"minimal alveolar concentration of anesthetic at 1 atmosphere that produces immobility in 50 per cent of those patients","checked":"2026-12-26","also":[{"source":"lEger","quote":"exposed to a noxious stimulus","checked":"2026-12-26"}]},
   {"part":"body","text":"He worked on early studies in people of [[drug-isoflurane|isoflurane]], [[drug-sevoflurane|sevoflurane]] and [[drug-desflurane|desflurane]].","para":true,"type":"claim","source":"lEger","quote":"early human pharmacological studies of drugs, such as isoflurane, sevoflurane and desflurane","checked":"2026-12-26"},
   {"part":"body","text":"In his last two decades of research he tried to find out how inhaled anesthetics work.","type":"claim","source":"ucsfEger","quote":"Dr. Eger spent his final two decades as an investigator pursuing an answer to how inhaled anesthetics work.","checked":"2026-12-26"},
-  {"part":"body","text":"He died on August 26, 2017.","type":"claim","source":"lEger","quote":"Died on August 26, 2017","checked":"2026-12-26"}
+  {"part":"body","text":"He died on August 26, 2017.","type":"claim","source":"lEger","quote":"Died on August 26, 2017","checked":"2026-12-26"},
+  {"part":"body","text":"See also [[person-severinghaus|John Severinghaus]] and [[doc-eger-mac|the paper that defined MAC]].","para":true,"type":"voice"}
 ]
