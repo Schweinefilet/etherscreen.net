@@ -14,6 +14,7 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 - `tools/` holds the workshop:
   - `tools/lib.mjs` says what the sections are and holds the style rules
   - `tools/read.mjs` opens a source and keeps its text, `tools/fulltext.mjs` searches old books, and `tools/entry.mjs` checks, writes and verifies entries
+  - `tools/news.mjs` is the daily news check, and `tools/news-test.mjs` tries to fool it
   - `tools/links.mjs` asks every source whether it still answers, and `tools/online.mjs` runs that and the quote check in one go on a machine that can open websites
   - `tools/ENTRY-FORM.md` describes the form for writing entries and `tools/RESEARCH-BRIEF.md` is the brief for a research helper
   - `tools/views.mjs`, `tools/views-extra.mjs` and `tools/card.mjs` draw the pages and the preview cards. A card is the page’s title on `tools/card-cloth.png`, with letters from `tools/glyphs.json`, made by `tools/make-glyphs.mjs`
@@ -29,6 +30,18 @@ The full brief is `GOAL.md`. The state of the work is in `PROGRESS.md`, the lead
 1. Write it in the form that `tools/ENTRY-FORM.md` describes, in a scratch file.
 2. `node tools/entry.mjs check file` opens every source and looks for each quote. `node tools/entry.mjs add file` does that and then writes the entry and its ledger.
 3. Run `node check.mjs`, `node build.mjs` and `node goal.mjs`.
+
+## The daily news check
+
+`.github/workflows/news.yml` runs every morning on GitHub’s computers. It reads three FDA feeds, PubMed and the Anesthesia Patient Safety Foundation, and works from `live`. Claude gets the text of the pages it kept, with no tools and no access to the repository, and may write one item or none. `tools/news.mjs` then refuses an item with a quote that is not on the page, a number, name or drug that its quotes do not hold, a dropped “not” or “may”, a dose, or advice. A second Claude reads each sentence against its quotes. What is left is checked once more in a part that never sees Claude’s key, built, and run through the gates that need no browser.
+
+- For two weeks from the first item, and until the owner has said yes to one, every item is a pull request to `live`. Merge puts it on the site. Close turns it down for good.
+- After that it publishes by itself. Anything with a person, a death, the law or misuse in it still waits.
+- Each item is its own file in `data/news/` with its ledger in `evidence/`. `node tools/news.mjs undo <name>` takes one off, and so does Run workflow with the name in the undo box.
+- It then merges `live` into `goal`. So fetch before you push, and never write its items into `data/news.js`.
+- GitHub reads the clock from the workflow file on `main`. Change that file in both places.
+- It stops at three items in seven days, and while three wait for a yes.
+- `node tools/news.mjs test` tries it on saved pages and on items made to fool it.
 
 ## Checks
 

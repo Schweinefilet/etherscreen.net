@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync, cpSync
 import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
-import { KINDS, ROWS, ROOT, load, entries, ledger, cites, partsOf, joinRows, sentences, bare, words, style, opening, linksIn, textOf, slug } from './tools/lib.mjs';
+import { KINDS, ROWS, ROOT, load, autoNews, entries, ledger, cites, partsOf, joinRows, sentences, bare, words, style, opening, linksIn, textOf, slug } from './tools/lib.mjs';
 import { cached, holds } from './tools/read.mjs';
 
 const DAY = 864e5, args = process.argv.slice(2), flag = n => args.find(a => a.startsWith(`--${n}`));
@@ -132,7 +132,7 @@ const GATES = {
       const [p, hash] = u.split('#'), path = p.split('?')[0], at = path === '' ? f : path.startsWith('/') ? (path.endsWith('/') ? path + 'index.html' : path) : null;
       if (!at || !files.has(at)) bad.push(`${f}: dead link ${u}`); else if (hash && at.endsWith('.html') && !html(at).has(hash)) bad.push(`${f}: nothing called ${u}`);
     }
-    const log = json(root, 'evidence/_links.json') ?? {}; const tally = {};
+    const log = { ...Object.fromEntries(autoNews(root).map(a => [a.key, { url: a.source[1], ...a.asked }])), ...json(root, 'evidence/_links.json') }; const tally = {};
     for (const [k, s] of Object.entries(d.SOURCES)) {
       const l = log[k];
       if (!l || l.url !== s[1]) bad.push(`source ${k}: never checked`);

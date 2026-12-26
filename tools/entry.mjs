@@ -120,7 +120,10 @@ const ident = k => /^[a-zA-Z_]\w*$/.test(k) ? k : q(k);
 const lit = v => Array.isArray(v) ? `[${v.map(lit).join(', ')}]` : v && typeof v === 'object' ? `{ ${Object.entries(v).map(([k, x]) => `${ident(k)}: ${lit(x)}`).join(', ')} }` : q(v);
 const SHORT = new Set(['id', 'name', 'cls', 'year', 'yearIs', 'who', 'status', 'life', 'born', 'died', 'country', 'base', 'where', 'cause', 'field']);
 const BLANK = { term: 'Terms and slang. Shown in alphabetical order.', event: 'The timeline. "on" is a year, a year and month, or a full date.' };
+// What the daily news check wrote stays in its own files.
+const auto = autoNews(), autoIds = new Set(auto.map(a => a.item.id)), autoKeys = new Set(auto.map(a => a.key));
 export function save(kind, list) {
+  if (kind === 'news') list = list.filter(x => !autoIds.has(x.id));
   const K = KINDS[kind] ?? ROWS[kind], file = join(ROOT, 'data', K.file + '.js');
   let head = `// ${BLANK[kind] ?? K.title + '.'} Change entries with tools/entry.mjs, which keeps the evidence in step.\n`, tail = '';
   if (existsSync(file)) {
@@ -136,7 +139,7 @@ export function save(kind, list) {
 }
 export function saveSources(S) {
   const file = join(ROOT, 'data', 'sources.js'), old = readFileSync(file, 'utf8');
-  writeFileSync(file, old.slice(0, old.indexOf('const SOURCES')) + 'const SOURCES = {\n' + Object.entries(S).map(([k, s]) => `  ${ident(k)}: ${lit([...s])}`).join(',\n') + '\n};\n');
+  writeFileSync(file, old.slice(0, old.indexOf('const SOURCES')) + 'const SOURCES = {\n' + Object.entries(S).filter(([k]) => !autoKeys.has(k)).map(([k, s]) => `  ${ident(k)}: ${lit([...s])}`).join(',\n') + '\n};\n');
 }
 const rowsOut = it => Object.entries(it.parts).flatMap(([part, rows]) => rows.map(r => ({ part, text: r.text, ...(r.para && { para: true }), ...(r.head && { head: r.head }), type: r.type, ...(r.source && { source: r.source, quote: r.quote, checked: r.checked, ...(r.unmatched && { unmatched: true }) }), ...(r.also && { also: r.also }) })));
 

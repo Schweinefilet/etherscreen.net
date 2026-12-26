@@ -35,6 +35,9 @@ export const ROWS = {
 };
 const EXTRA = { sources: ['SOURCES'], drugs: ['CLASSES', 'STATUS'], figures: ['FIGURES'], world: ['WORLD'], workforce: ['WORKFORCE'], pictures: ['PICTURES'], causes: ['CAUSES'], waveforms: ['WAVEFORMS'], news: ['WANTED'], site: ['SITE_PAGES', 'CHANGES'], structures: ['STRUCTURES'] };
 
+// News that the daily check adds. One file per item, with its source, so that two items never touch the same lines. See tools/news.mjs.
+export const autoNews = (root = ROOT) => { const at = join(root, 'data', 'news'); return existsSync(at) ? readdirSync(at).filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(readFileSync(join(at, f), 'utf8'))) : []; };
+
 export function load(root = ROOT) {
   const have = readdirSync(join(root, 'data')).filter(f => f.endsWith('.js')).map(f => f.slice(0, -3));
   const code = have.map(f => readFileSync(join(root, 'data', f + '.js'), 'utf8')).join('\n;\n');
@@ -42,6 +45,7 @@ export function load(root = ROOT) {
   const d = vm.runInNewContext(`${code}\n;({${names.map(n => `${n}: typeof ${n} === 'undefined' ? undefined : ${n}`).join(',')}})`);
   for (const k of [...Object.values(KINDS), ...Object.values(ROWS)]) d[k.list] ??= [];
   d.PICTURES ??= []; d.CAUSES ??= {}; d.WANTED ??= []; d.WAVEFORMS ??= []; d.SITE_PAGES ??= []; d.CHANGES ??= []; d.STRUCTURES ??= {};
+  for (const { item, key, source } of autoNews(root)) { d.NEWS.push(item); d.SOURCES[key] ??= source; }
   const searched = join(root, 'evidence', '_searches.json'); d.SEARCHED = existsSync(searched) ? JSON.parse(readFileSync(searched, 'utf8')) : {};
   return d;
 }
