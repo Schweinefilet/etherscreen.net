@@ -1157,5 +1157,21 @@ const SOURCES = {
   azevedoBias: ["Azevedo Neto and others, Biased versus Partial Agonism in the Search for Safer Opioid Analgesics, Molecules, 2020", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7504468", "B"],
   trevCrl: ["Trevena, news release on the FDA letter, SEC filing, November 2, 2018", "https://www.sec.gov/Archives/edgar/data/0001429560/000110465918065733/a18-39511_1ex99d1.htm", "A"],
   dibuTox: ["Dias and others, Revisiting dibucaine, Indian Journal of Anaesthesia, 2017", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530745", "B"],
-  lundPropito: ["Lund and Cwik, Propitocaine (Citanest) and Methemoglobinemia, Anesthesiology, 1965", "https://pubmed.ncbi.nlm.nih.gov/14313465/", "A"]
+  lundPropito: ["Lund and Cwik, Propitocaine (Citanest) and Methemoglobinemia, Anesthesiology, 1965", "https://pubmed.ncbi.nlm.nih.gov/14313465/", "A"],
+  mlMH: ["MedlinePlus Genetics, Malignant hyperthermia, National Library of Medicine", "https://medlineplus.gov/genetics/condition/malignant-hyperthermia/", "B"],
+  wfsaLebanon: ["Shreim, Aouad and Yazbeck, While Some Must Sleep: The Story of Anaesthesia in Lebanon, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-While-some-must-sleep-The-story-of-anaesthesia-in-Lebanon.pdf", "B"],
+  wfsaColombia: ["Blanco Ferreira, History of Anaesthesiology in Colombia, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf", "B"],
+  wfsaChile: ["Varas and Alvarez, Francisco Javier Villanueva: The First Administration of General Anaesthesia in Chile, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-Francisco-Javier-Villanueva-The-first-administration-of-general-anaesthesia-in-Chile.pdf", "B"],
+  wfsaPng: ["Karu and colleagues, Development of Anaesthesia in Papua New Guinea, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-Development-of-anaesthesia-in-Papua-New-Guinea.pdf", "B"],
+  wfsaAustralia: ["Cooper, The Development and Heritage of Anaesthesia in Australia, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-and-heritage-of-anaesthesia-in-Australia.pdf", "B"],
+  wfsaKorea: ["Shin, The Development of Anaesthesia in Korea: A Historical Review, World Federation of Societies of Anaesthesiologists, 2025 (PDF)", "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-of-anaesthesia-in-Korea-A-historical-review.pdf", "B"],
+  holmaasEthiopia: ["Holmaas and colleagues, Establishing a sustainable training programme in anaesthesia in Ethiopia, Acta Anaesthesiologica Scandinavica, 2022", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9541354", "A"],
+  patelEthiopia: ["Patel and colleagues, Distributed Learning: Revitalizing Anesthesiology Training in Resource-Limited Ethiopia, Frontiers in Public Health, 2017", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5378771", "A"],
+  salimiIran: ["Salimi, Sadr and Daneshfard, The History of Anesthesia and Anesthesiologists in Iran, Tanaffos, 2024", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12464840", "B"],
+  nepal2006: ["Shrestha and Rana, Training and development of anesthesia in Nepal, 1985 to 2005, Canadian Journal of Anesthesia, 2006", "https://pubmed.ncbi.nlm.nih.gov/16575030/", "A"],
+  nepal1991: ["Maltby and colleagues, Anaesthesia training and development in Nepal 1985-1990, Canadian Journal of Anaesthesia, 1991", "https://pubmed.ncbi.nlm.nih.gov/1989728/", "A"],
+  nepal1993: ["Tweed and colleagues, Anaesthesia services and the education of anaesthetists in Nepal, Canadian Journal of Anaesthesia, 1993", "https://pubmed.ncbi.nlm.nih.gov/8222042/", "A"],
+  zambia2017: ["Janowicz and colleagues, Development of Education and Research in Anesthesia at the University Teaching Hospital in Lusaka, Anesthesia and Analgesia, 2017", "https://pubmed.ncbi.nlm.nih.gov/28537981/", "A"],
+  zambia2013: ["Kinnear and colleagues, A new partnership for anesthesia training in Zambia, Canadian Journal of Anesthesia, 2013", "https://pubmed.ncbi.nlm.nih.gov/23412920/", "A"],
+  taskZambia: ["Anaesthetic task sharing in Zambia and Somaliland, interview study, BMJ Open, 2024", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11086413", "A"]
 };

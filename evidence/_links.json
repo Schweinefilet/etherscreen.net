@@ -5837,5 +5837,104 @@
   "checked": "2026-12-26",
   "status": 203,
   "ok": true
+ },
+ "mlMH": {
+  "url": "https://medlineplus.gov/genetics/condition/malignant-hyperthermia/",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "wfsaLebanon": {
+  "url": "https://resources.wfsahq.org/wp-content/uploads/UIA40-While-some-must-sleep-The-story-of-anaesthesia-in-Lebanon.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "wfsaColombia": {
+  "url": "https://resources.wfsahq.org/wp-content/uploads/UIA40-History-of-anaesthesiology-in-Colombia.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "wfsaChile": {
+  "url": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Francisco-Javier-Villanueva-The-first-administration-of-general-anaesthesia-in-Chile.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "wfsaPng": {
+  "url": "https://resources.wfsahq.org/wp-content/uploads/UIA40-Development-of-anaesthesia-in-Papua-New-Guinea.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "wfsaAustralia": {
+  "url": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-and-heritage-of-anaesthesia-in-Australia.pdf",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "wfsaKorea": {
+  "url": "https://resources.wfsahq.org/wp-content/uploads/UIA40-The-development-of-anaesthesia-in-Korea-A-historical-review.pdf",
+  "checked": "2026-12-26",
+  "ok": true
+ },
+ "holmaasEthiopia": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9541354",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "patelEthiopia": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5378771",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "salimiIran": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12464840",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
+ },
+ "nepal2006": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16575030/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "nepal1991": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1989728/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "nepal1993": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8222042/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "zambia2017": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28537981/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "zambia2013": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23412920/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "zambia2010": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20039762/",
+  "checked": "2026-12-26",
+  "status": 203,
+  "ok": true
+ },
+ "taskZambia": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11086413",
+  "checked": "2026-12-26",
+  "status": 200,
+  "ok": true
  }
 }
