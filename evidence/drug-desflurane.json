@@ -13,7 +13,7 @@
   {"part":"spec.bloodGas","text":"0.424","type":"claim","source":"labDes","quote":"Blood/Gas 0.424","checked":"2026-12-26"},
   {"part":"spec.route","text":"Inhaled","type":"claim","source":"labDes","quote":"SUPRANE is contraindicated as an inhalation agent for the induction of anesthesia in pediatric patients","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Suprane","type":"claim","source":"labDes","quote":"The minimum alveolar concentration (MAC) of SUPRANE decreases with increasing patient age.","checked":"2026-12-26"},
-  {"part":"spec.family","text":"Halogenated ether","type":"claim","source":"labDes","quote":"1,2,2,2-tetrafluoroethyl difluoromethyl ether","checked":"2026-12-26"},
+  {"part":"spec.family","text":"Halogenated ether, isoflurane with fluorine in place of chlorine","type":"claim","source":"labDes","quote":"1,2,2,2-tetrafluoroethyl difluoromethyl ether","checked":"2026-12-26","also":[{"source":"targHalo","quote":"(i.e., F in I-653, Cl in isoflurane, and Br in I-537)","checked":"2026-12-26"}]},
   {"part":"spec.firstPatient","text":"Earliest found: volunteers, reported in January 1990","type":"claim","source":"jonesDes","quote":"desflurane possesses these characteristics in healthy young volunteers","checked":"2026-12-26","also":[{"source":"jonesDes","quote":"1990 Jan","checked":"2026-12-26"}]},
   {"part":"spec.maker","text":"Made for Baxter","type":"claim","source":"labDes","quote":"Manufactured for Baxter Healthcare Corporation","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-26"},

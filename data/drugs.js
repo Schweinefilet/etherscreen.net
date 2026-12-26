@@ -94,13 +94,14 @@ const DRUGS = [
 {
   id: "procaine", name: "Procaine", cls: "loc", year: 1905, yearIs: "first clinical use", who: "Alfred Einhorn, Heinrich Braun", status: "lim",
   origin: "Germany",
+  from: "cocaine",
   one: "Procaine was the local anesthetic sold as Novocain.",
   body: "In 1898 the chemist Alfred Einhorn began looking for an alternative to [[drug-cocaine|cocaine]]. He developed procaine from [[drug-benzocaine|benzocaine]]. The German surgeon [[person-braun|Heinrich Braun]] first used it in patients in 1905.\n\nIn 1908 [[person-bier|August Bier]] used procaine for intravenous regional anesthesia, numbing part of the body [[tech-bier-block|through a vein]]. The technique still bears his name. The effect wore off quickly and the drug was unstable. Procaine remained the leading local anesthetic until [[drug-lidocaine|lidocaine]] went on sale in 1948.\n\nSee also [[myth-allergy-to-local-anesthetic|allergy to local anesthetics]].",
   works: "Procaine stops nerves from starting and passing on their signals.",
   dose: "For numbing a small area, 350 to 600 mg was considered a safe total for a single dose. The usual total in one treatment was not to go over 1,000 mg.",
   disagree: "A dissertation from Hamburg puts Braun’s first trials in patients in 1904. The Australian Society of Anaesthetists dates the development of procaine to 1899. The Royal Society of Chemistry puts its discovery in 1904. Astor and Ole Reigstad date the synthesis to 1905.",
-  spec: { family: "Ester local anesthetic", made: "Disputed. Given as 1899, 1904 and 1905", firstPatient: "First clinical use by Heinrich Braun, 1905", route: "Injection", aka: "Novocain, Novocaine", replacedBy: "[[drug-lidocaine|Lidocaine]] in most uses", maker: "Hospira (2007 label)", who: "Not on the 2025 list", formula: "C13H20N2O2", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss", "holmdahl", "procainDE", "whoEml", "pc4914"]
+  spec: { family: "Ester local anesthetic, from the study of cocaine", made: "Disputed. Given as 1899, 1904 and 1905", firstPatient: "First clinical use by Heinrich Braun, 1905", route: "Injection", aka: "Novocain, Novocaine", replacedBy: "[[drug-lidocaine|Lidocaine]] in most uses", maker: "Hospira (2007 label)", who: "Not on the 2025 list", formula: "C13H20N2O2", form: "Given as the hydrochloride salt. The base is drawn." },
+  sources: ["reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss", "holmdahl", "procainDE", "whoEml", "pc4914", "biscop00"]
 },
 {
   id: "cyclopropane", name: "Cyclopropane", cls: "vol", year: 1930, yearIs: "Waters’s first patient", who: "Ralph Waters", status: "gone",
@@ -141,6 +142,7 @@ const DRUGS = [
 },
 {
   id: "neostigmine", name: "Neostigmine", cls: "rev", year: 1931, yearIs: "first described", who: "John Aeschlimann, Marc Reinert", status: "use",
+  from: "physostigmine",
   one: "Neostigmine undoes muscle relaxants at the end of an operation.",
   body: "John Aeschlimann and Marc Reinert made 45 relatives of physostigmine, and number 32 became neostigmine. [[drug-physostigmine|Physostigmine]] comes from a seed once known as the ordeal bean of Old Calabar. In 1934 [[person-walker|Mary Walker]] reported that injections of physostigmine helped a patient with myasthenia gravis for a short time. Her mentor Philip Hamill said that Prostigmin, a brand of neostigmine, did the same.\n\nIn the 1940s it was seldom given to reverse [[drug-curare|tubocurarine]]. A 2024 review found that [[drug-sugammadex|sugammadex]] works better. A study published in 1982 found [[drug-edrophonium|edrophonium]] much quicker.\n\nSee also [[kit-nerve-stimulator|the nerve stimulator]].",
   works: "Neostigmine blocks the enzymes that break down acetylcholine, the messenger between nerve and muscle. The extra acetylcholine also slows the heart, so a second drug such as [[drug-atropine|atropine]] or [[drug-glycopyrrolate|glycopyrrolate]] is given with it.",
@@ -190,6 +192,7 @@ const DRUGS = [
 },
 {
   id: "bupivacaine", name: "Bupivacaine", cls: "loc", year: 1957, yearIs: "chemistry published", who: "Bo af Ekenstam", status: "use",
+  from: "mepivacaine",
   one: "Bupivacaine is a long-acting [[field-regional|local anesthetic]] from the Swedish firm Bofors.",
   body: "Bo af Ekenstam was a chemist there, and he published the chemistry in 1957. He took the substance to his own dentist and asked to have it used for a root canal. The drug company Astra took it over.\n\nIn the bloodstream it can stop the heart, as [[case-albright|an editorial in 1979]] warned. In 1998 [[doc-weinberg-lipid|Guy Weinberg]]’s group showed in rats that a [[drug-lipid-emulsion|fat emulsion]] could prevent the collapse or make resuscitation work better. In 2006 doctors reported the first use of it to treat a patient poisoned by local anesthetics. [[drug-ropivacaine|Ropivacaine]], a close relative, seems to be less toxic to the heart.",
   works: "Bupivacaine stops nerves from starting and passing on their signals.",
@@ -271,6 +274,7 @@ const DRUGS = [
 },
 {
   id: "midazolam", name: "Midazolam", cls: "ben", year: 1973, yearIs: "first made", who: "Armin Walser, Hoffmann-La Roche", status: "use",
+  from: "diazepam",
   one: "Midazolam is a sedative that leaves patients with little memory of a procedure.",
   body: "Armin Walser, a Swiss chemist at Hoffmann-La Roche, wanted an injectable replacement for Valium. He says that his group found it in 1973. It was made to dissolve in water. The FDA approved it in 1985.\n\nDeaths were reported in the first years, and in 1989 a California anesthesiologist urged smaller doses for older patients. [[drug-remimazolam|Remimazolam]] is a newer relative that wears off faster. A nurse looking for it in 2017 took [[drug-vecuronium|vecuronium]] by mistake, and [[case-murphey|Charlene Murphey]] died.\n\nSee also [[hard-executions|drugs and executions]].",
   works: "Midazolam strengthens GABA, the main signal that quiets nerve cells. For patients on a ventilator there is also [[drug-dexmedetomidine|dexmedetomidine]], which sedates in another way.",
@@ -290,6 +294,7 @@ const DRUGS = [
 },
 {
   id: "vecuronium", name: "Vecuronium", cls: "rel", year: 1980, yearIs: "first patients reported", who: "D. S. Savage, Organon", status: "use",
+  from: "pancuronium",
   one: "Vecuronium is pancuronium with one methyl group removed.",
   body: "[[drug-pancuronium|Pancuronium]] also blocked signals of the vagus nerve, and it raised the pulse. D. S. Savage and two colleagues found vecuronium among its relatives. In cats it left the vagus nerve alone until the dose was about sixty times what relaxes the muscles. J. F. Crul and L. D. J. Booij reported its first use in patients in 1980. Eighteen people received it under the name Org NC 45. At the doses tested, no fast pulse and no change in blood pressure was seen. Repeated doses did not build up.\n\n[[drug-sugammadex|Sugammadex]] can reverse it.",
   works: "Vecuronium takes the place of acetylcholine at the receptors where nerve meets muscle, and the muscle does not contract.",
@@ -299,6 +304,7 @@ const DRUGS = [
 },
 {
   id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1981, yearIs: "released", who: "Ross Terrell", status: "use",
+  from: "enflurane",
   one: "Isoflurane was held back for years by a cancer report that turned out to be wrong.",
   body: "It was first made in 1965, two years after [[drug-enflurane|enflurane]]. It did no harm to organs in tests, and its makers planned to release it in 1975. Shortly before that, Thomas Corbett reported liver tumors in mice that had been given it. More studies showed that the cause was a contaminant in the food of the mice, polybrominated biphenyls. The drug was released in 1981.\n\n[[person-eger|Edmond Eger]] worked on early studies of it in people. Its smell limits how fast a patient can be put to sleep with it, unlike [[drug-sevoflurane|sevoflurane]].",
   works: "Isoflurane opens a potassium channel called TREK-1, which quiets nerve cells. It appears to share a site of action with [[drug-halothane|halothane]]. [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.",
@@ -336,23 +342,26 @@ const DRUGS = [
 },
 {
   id: "desflurane", name: "Desflurane", cls: "vol", year: 1992, yearIs: "approved in the United States", who: "Edmond Eger and others", status: "lim",
+  from: "isoflurane",
   one: "Desflurane has been restricted in the European Union since January 1, 2026.",
   body: "The United States approved it in 1992. [[person-eger|Edmond Eger]] worked on early studies of it in people. It [[idea-uptake|dissolves very little in blood]], so patients wake quickly. It boils at 22.8°C, close to room temperature, and needs a vaporizer of its own. The US label rules out [[term-induction|induction]] in children because of the frequency of serious airway problems, while [[drug-sevoflurane|sevoflurane]] is suitable for it.\n\nA kilogram of it warms the planet as much as 2.5 tonnes of carbon dioxide. A European regulation now allows it only when there is a medical reason.\n\nSee also [[myth-redheads|the myth about redheads]].",
   dose: "To keep an adult asleep, 2.5% to 8.5% of the gas breathed.",
-  spec: { approvals: "United States, 1992", bloodGas: "0.424", route: "Inhaled", aka: "Suprane", family: "Halogenated ether", firstPatient: "Earliest found: volunteers, reported in January 1990", maker: "Made for Baxter", who: "Not on the 2025 list", mac: "5.72%", gwp: "2,590", left: "Limited in the European Union because it warms the climate", formula: "C3H2F6O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
-  sources: ["desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113"]
+  spec: { approvals: "United States, 1992", bloodGas: "0.424", route: "Inhaled", aka: "Suprane", family: "Halogenated ether, isoflurane with fluorine in place of chlorine", firstPatient: "Earliest found: volunteers, reported in January 1990", maker: "Made for Baxter", who: "Not on the 2025 list", mac: "5.72%", gwp: "2,590", left: "Limited in the European Union because it warms the climate", formula: "C3H2F6O", form: "A mixture of two mirror image forms, so the drawing shows no wedges." },
+  sources: ["desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113", "targHalo"]
 },
 {
   id: "rocuronium", name: "Rocuronium", cls: "rel", year: 1994, yearIs: "approved", who: "Organon", status: "use",
+  from: "vecuronium",
   one: "Rocuronium is a muscle relaxant that the FDA approved on March 17, 1994.",
   body: "Organon got the approval, under the name Zemuron. In 1988 W. C. Bowman’s group in Glasgow reported on weaker versions of [[drug-pancuronium|pancuronium]] and [[drug-vecuronium|vecuronium]] in cats. The weaker ones started to work faster. In a study of 99 patients and five relaxants, only [[drug-sux|succinylcholine]] was faster than rocuronium.\n\nA Cochrane review pooled 50 trials with 4,151 people. Succinylcholine gave better conditions for placing a breathing tube. The difference disappeared at a higher dose of rocuronium. Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.",
   works: "Rocuronium blocks the receptors that acetylcholine would use to make a muscle contract.",
   dose: "To place a breathing tube, 0.6 mg/kg by vein. Under an opioid and nitrous oxide, that gives about 31 minutes of relaxation, with a range from 15 to 85. For a rapid sequence induction, 0.6 to 1.2 mg/kg.",
-  spec: { family: "Aminosteroid", approvals: "United States, March 17, 1994", maker: "Organon", route: "Intravenous", aka: "Zemuron", firstPatient: "Earliest found: Wierda and colleagues, April 1990", who: "Not on the 2025 list", formula: "C32H53N2O4+", form: "Given as the bromide salt. The positive ion is drawn." },
-  sources: ["dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml", "pc441290"]
+  spec: { family: "Aminosteroid, a relative of vecuronium", approvals: "United States, March 17, 1994", maker: "Organon", route: "Intravenous", aka: "Zemuron", firstPatient: "Earliest found: Wierda and colleagues, April 1990", who: "Not on the 2025 list", formula: "C32H53N2O4+", form: "Given as the bromide salt. The positive ion is drawn." },
+  sources: ["dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml", "pc441290", "tianRoc"]
 },
 {
   id: "remifentanil", name: "Remifentanil", cls: "opi", year: 1996, yearIs: "approved", who: "Glaxo Wellcome", status: "use",
+  from: "fentanyl",
   one: "Remifentanil is an opioid whose pain relief fades within 5 to 10 minutes of stopping it.",
   body: "A team at Glaxo Wellcome discovered it, and the FDA approved it in 1996. Enzymes in the blood and tissues break it down. Other opioids depend on an organ to remove them. After it is stopped, the level in the blood halves in about 3.2 minutes in healthy adults.\n\nThe pain relief [[idea-half-time|ends as fast]] as the drug does, so the label calls for another painkiller before it is stopped. Postoperative nausea and vomiting were more common with remifentanil than with [[drug-fentanyl|fentanyl]] in a gynecologic study, but the reverse was true in children having eye surgery. The same team went on to start the work that led to [[drug-remimazolam|remimazolam]]. It belongs to the same chemical family as fentanyl, [[drug-sufentanil|sufentanil]] and [[drug-alfentanil|alfentanil]].",
   works: "Remifentanil switches on opioid receptors, which dulls pain and slows breathing.",
@@ -362,6 +371,7 @@ const DRUGS = [
 },
 {
   id: "ropivacaine", name: "Ropivacaine", cls: "loc", year: 1996, yearIs: "approved", who: "Bo af Ekenstam", status: "use",
+  from: "bupivacaine",
   one: "Ropivacaine is a local anesthetic that seems to be less toxic to the heart than bupivacaine.",
   body: "Bo af Ekenstam made it at Bofors in Sweden along with [[drug-bupivacaine|bupivacaine]]. Astra took the other two drugs of the family but did not want this one. A Norwegian firm, Apothekernes Laboratorium, got the rights in the early 1980s. It asked for the name propivacaine, and the WHO chose ropivacaine.\n\nThe discovery that bupivacaine could [[case-albright|poison the heart]] spurred its development. It is one of two mirror-image forms of the molecule, where bupivacaine is a mixture of both. It also weakens the muscles less. The United States approved it in 1996. In 2006 doctors in Dresden reported that a woman of 84 recovered from an accidental overdose of it after they gave her [[drug-lipid-emulsion|lipid emulsion]].",
   works: "Ropivacaine keeps sodium out of nerve cells, so they cannot pass on their signals.",
@@ -371,12 +381,13 @@ const DRUGS = [
 },
 {
   id: "rapacuronium", name: "Rapacuronium", cls: "rel", year: 1999, yearIs: "approved", who: "Organon", status: "gone",
+  from: "pancuronium",
   one: "Rapacuronium was [[case-rapacuronium|withdrawn]] in 2001 after patients died of spasm of the airways.",
   body: "It was sold in the United States as Raplon. It was proposed as a replacement for [[drug-sux|succinylcholine]] when a breathing tube has to go in quickly. Some patients had bronchospasm, in which the muscle around the airways tightens, and some of them died. The company said in a letter dated March 27, 2001, that it was taking back every batch. In 2012 the FDA announced that it was withdrawing the approval.\n\nA group at Columbia University looked for the cause. In 2003 they reported that the drug binds one type of receptor in the airways, M2, more tightly than another, M3. They proposed that this makes the nerves release more acetylcholine, which tightens the airway muscle. US regulations list the drug, like [[drug-methoxyflurane|methoxyflurane]], among those withdrawn for reasons of safety or effectiveness.",
   works: "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
   dose: "For placing a breathing tube, 1.5 mg/kg in a trial published in 1999.",
-  spec: { family: "Aminosteroid", approvals: "United States, August 1999", maker: "Organon", left: "Bronchospasm", aka: "Raplon", firstPatient: "Earliest found: Wierda and colleagues, September 1993", who: "Not on the 2025 list", formula: "C37H61N2O4+", form: "Given as the bromide salt. The positive ion is drawn." },
-  sources: ["frRapa", "rapaMech", "bartkowski", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "wierdaRap", "whoEml", "pc5311399"]
+  spec: { family: "Aminosteroid, similar to pancuronium", approvals: "United States, August 1999", maker: "Organon", left: "Bronchospasm", aka: "Raplon", firstPatient: "Earliest found: Wierda and colleagues, September 1993", who: "Not on the 2025 list", formula: "C37H61N2O4+", form: "Given as the bromide salt. The positive ion is drawn." },
+  sources: ["frRapa", "rapaMech", "bartkowski", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "wierdaRap", "whoEml", "pc5311399", "delboyRapa"]
 },
 {
   id: "dexmedetomidine", name: "Dexmedetomidine", cls: "oth", year: 1999, yearIs: "approved", who: "Abbott", status: "use",
@@ -398,10 +409,11 @@ const DRUGS = [
 },
 {
   id: "remimazolam", name: "Remimazolam", cls: "ben", year: 2020, yearIs: "approved in the US", who: "Glaxo Wellcome, Paion", status: "use",
+  from: "midazolam",
   one: "The FDA approved remimazolam in July 2020 for sedation in adults during short procedures.",
   body: "The team at Glaxo Wellcome that discovered [[drug-remifentanil|remifentanil]] began the work in the late 1990s. They wanted a sedative with a short and predictable effect. The company shelved the project for strategic reasons. Smaller firms took it up, and the German company Paion bought one of them, CeNeS, in 2008.\n\nIt behaves like [[drug-midazolam|midazolam]], but patients recover sooner. Japan and [[country-south-korea|South Korea]] approved it for general anesthesia.",
   works: "Remimazolam binds to the benzodiazepine site on GABA-A receptors in the brain. Enzymes in the tissues break it down, and [[drug-flumazenil|flumazenil]] can reverse it.",
-  dose: "To start sedation in most adults, 5 mg by vein over one minute. To keep it going, 2.5 mg over 15 seconds when needed. For adults with serious illness, 2.5 to 5 mg to start.",
+  dose: "To start sedation in most adults, 5 mg by vein over one minute. To keep it going, 2.5 mg over 15 seconds when needed, at least 2 minutes after the last dose. For adults with serious illness, 2.5 to 5 mg to start, then 1.25 to 2.5 mg.",
   spec: { family: "Ester benzodiazepine", approvals: "United States, July 2, 2020", aka: "Byfavo, CNS 7056", made: "Glaxo Wellcome, late 1990s", firstPatient: "Healthy volunteers, 2008", maker: "Paion, and Acacia Pharma in the United States", who: "Not on the 2025 list", route: "Intravenous", formula: "C21H19BrN4O2", form: "Given as the besylate salt. The base is drawn. It is a single mirror image form, shown by the wedge." },
   sources: ["fdaBya", "remi", "labBya", "dcBya", "whoEml", "pc9867812"]
 },
@@ -416,6 +428,7 @@ const DRUGS = [
 },
 {
   id: "cipepofol", name: "Cipepofol", cls: "ind", year: 2026, yearIs: "approved in the US", who: "Haisco", status: "use",
+  from: "propofol",
   one: "Cipepofol is a relative of propofol that hurts less at the injection site.",
   body: "Haisco Pharmaceutical Group of Chengdu, [[country-china|China]], developed it. China approved it in 2020. The FDA followed on May 29, 2026, under the name Cypsedo. It is approved in the United States for starting general anesthesia in adults who are having surgery. Like propofol, it acts on the [[idea-gaba|GABA-A receptor]] in the brain.\n\nA trial published in 2024 compared it with [[drug-propofol|propofol]] in 251 people. General anesthesia was induced in 97.0% of those given cipepofol and 97.6% of those given propofol. Pain at the injection site affected 18% with cipepofol and 77% with propofol. An earlier trial of 129 people, who also received [[drug-rocuronium|rocuronium]] and [[drug-remifentanil|remifentanil]], found 8% and 21%.",
   works: "Cipepofol strengthens the effect of GABA, which quiets nerve cells, as [[drug-propofol|propofol]] does.",
@@ -473,6 +486,7 @@ const DRUGS = [
 },
 {
   id: "methohexital", name: "Methohexital", cls: "ind", year: 1957, yearIs: "first report", who: "S. M. Chernish, V. K. Stoelting", status: "use",
+  from: "thiopental",
   one: "Methohexital is a fast barbiturate that still puts patients to sleep for electroconvulsive therapy.",
   body: "S. M. Chernish’s group at Lilly in Indianapolis developed it in 1956. Stoelting published a preliminary report the next year, when the drug was only a number, 25398. In clinical trials it was stronger than [[drug-thiopental|thiopental]] and patients recovered sooner.\n\nIn [[country-united-kingdom|Britain]] it led to a long court case. The [[field-dentistry|dentist]] Stanley Drummond-Jackson gave his patients repeated injections of it, and in 1969 the BMJ printed an article condemning the method. He sued for libel at his own expense, and the case was settled after 38 days.\n\nAs newer drugs such as [[drug-etomidate|etomidate]] and [[drug-propofol|propofol]] arrived, barbiturates were used less in anesthesia. It kept a place in electroconvulsive therapy, where seizures last longer with it than with propofol.",
   works: "Methohexital is a barbiturate, and one dose wears off as the drug moves to other parts of the body.",
@@ -733,6 +747,7 @@ const DRUGS = [
 },
 {
   id: "carfentanil", name: "Carfentanil", cls: "opi", year: 1986, yearIs: "first veterinary use", who: "Wildlife Laboratories", status: "unknown",
+  from: "fentanyl",
   one: "Carfentanil is an opioid for large animals and was never meant for people.",
   body: "Veterinarians have used this relative of [[drug-fentanyl|fentanyl]] since 1986, mainly to make big animals lie still. It is too strong for people, and it has no approved use as a medicine for them.\n\nIn 2002 Russian forces used a chemical aerosol to free hostages in a [[case-moscow|Moscow theater]]. British chemists later examined clothing from two survivors and urine from a third. They found traces of carfentanil and [[drug-remifentanil|remifentanil]]. Their paper blames 125 deaths on the aerosol together with poor medical care.\n\nThe drug later turned up in the illegal supply and was tied to hundreds of deaths and poisonings, notably in North America. In February 2017 China announced controls on it from March 1. That December the WHO backed its expert committee, which had asked for the strictest international control. Veterinary groups feared that it would be harder to get for large animals. In 2018 the FDA withdrew approval of the American product, Wildnil, at its maker’s request.",
   works: "Carfentanil binds tightly to mu opioid receptors, and less tightly to two related kinds.",
@@ -750,6 +765,7 @@ const DRUGS = [
 },
 {
   id: "tetracaine", name: "Tetracaine", cls: "loc", year: 1933, yearIs: "first clinical use", who: "Otto Eisleb", status: "use",
+  from: "procaine",
   one: "In 1928 the German chemist Otto Eisleb made tetracaine, a relative of [[drug-procaine|procaine]] that is used for spinal anesthesia of two to three hours.",
   body: "Doctors first used it in 1933. The American patent of 1932 says that it numbs strongly without irritating. Eisleb later made [[drug-meperidine|meperidine]] with the pharmacologist Otto Schaumann.\n\nTetracaine became a drug for [[tech-spinal|spinal anesthesia]], an injection into the fluid around the spinal nerves. In 1992 two doctors used it on the surface of the eye for cataract surgery. The WHO lists it as eye drops.\n\nA trial published in 1997 compared spinal tetracaine with and without [[drug-phenylephrine|phenylephrine]]. Pain or odd feelings in the legs or buttocks followed in 10 patients who got both drugs and in one who got tetracaine without it.",
   works: "Tetracaine steadies the membrane of a nerve cell, so that the nerve’s signal neither starts nor travels. Enzymes in the blood break it down.",
@@ -768,6 +784,7 @@ const DRUGS = [
 },
 {
   id: "chloroprocaine", name: "Chloroprocaine", cls: "loc", year: 1952, yearIs: "first clinical report", who: "F. F. Foldes, P. G. McNall", status: "use",
+  from: "procaine",
   one: "Chloroprocaine is a short-acting local anesthetic that an enzyme in the blood quickly destroys.",
   body: "F. F. Foldes and P. G. McNall described it in 1952. Its molecule is [[drug-procaine|procaine]] with one chlorine atom in place of a hydrogen. A preservative, sodium bisulfite, was added after 1956.\n\nAround 1980 doctors reported nerve damage in several women who had an epidural during labor. A large dose meant for the [[tech-epidural|epidural space]] outside the spinal sac had apparently entered the fluid inside it by accident. Doctors then gave up the drug for spinal anesthesia. Whether the drug or the preservative did the harm was still not settled in a review from 2014.\n\nIt came back in this century for short operations, because spinal [[drug-lidocaine|lidocaine]] often left patients with nerve symptoms for a while. In 2005 a hospital in Seattle reported its first ten months of use. The FDA approved a version made for spinal use in 2017.",
   works: "Chloroprocaine keeps a nerve from starting its signal or passing it on.",
@@ -777,21 +794,23 @@ const DRUGS = [
 },
 {
   id: "mepivacaine", name: "Mepivacaine", cls: "loc", year: 1957, yearIs: "first clinical use", who: "Bo af Ekenstam, Börje Egnér", status: "use",
+  from: "lidocaine",
   one: "Bo af Ekenstam and Börje Egnér made mepivacaine in Sweden in 1957, and patients got it the same year.",
   body: "Ekenstam also made its close relative [[drug-bupivacaine|bupivacaine]]. Astra took over both, but neither was ever more successful than its own [[drug-lidocaine|lidocaine]]. The FDA approved it in 1960. It suits dentistry because it numbs within about two minutes.\n\nSome babies died after their mothers got mepivacaine during birth, in a block beside the cervix or of a nerve in the pelvis. The label warns of slow heartbeat, weak breathing and seizures in the baby.\n\nAn American label says that it is not intended for [[tech-spinal|spinal anesthesia]], but doctors have also used it for that. A review of 14 trials found that patients moved again sooner and left earlier than after bupivacaine.\n\nSee also [[drug-etidocaine|etidocaine]].",
   works: "Mepivacaine keeps a nerve from starting its signal or passing it on.",
   dose: "For a block of the nerves in the neck, to the arm or between the ribs in an adult, 5 to 40 mL of a 1 percent solution. A healthy adult of normal size who is not sedated should usually get no more than 400 mg in one procedure.",
-  spec: { family: "Amide local anesthetic", made: "Bo af Ekenstam and Börje Egnér, Sweden, 1957", firstPatient: "1957, by Dhunér", approvals: "United States, May 17, 1960", maker: "Hospira (Carbocaine)", route: "Injection near nerves, epidural", aka: "Carbocaine, Polocaine", who: "Not on the 2025 list", formula: "C15H22N2O", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["asa", "flaten", "mepiFda", "reigstadLocal", "mepiLab", "mepiTns", "mepiSpinal", "whoEml", "pc4062"]
+  spec: { family: "Amide local anesthetic, related to lidocaine", made: "Bo af Ekenstam and Börje Egnér, Sweden, 1957", firstPatient: "1957, by Dhunér", approvals: "United States, May 17, 1960", maker: "Hospira (Carbocaine)", route: "Injection near nerves, epidural", aka: "Carbocaine, Polocaine", who: "Not on the 2025 list", formula: "C15H22N2O", form: "Given as the hydrochloride salt. The base is drawn." },
+  sources: ["asa", "flaten", "mepiFda", "reigstadLocal", "mepiLab", "mepiTns", "mepiSpinal", "whoEml", "pc4062", "fregert79"]
 },
 {
   id: "prilocaine", name: "Prilocaine", cls: "loc", year: 1960, yearIs: "first clinical use", who: "Nils Löfgren, C. Tegner", status: "use",
+  from: "lidocaine",
   one: "Nils Löfgren, who had helped make [[drug-lidocaine|lidocaine]], also helped develop prilocaine, which can turn a patient’s blood brown.",
   body: "Löfgren and C. Tegner made it in 1959, and patients got it the next year. Astra sold it for dentistry and for [[tech-bier-block|numbing a whole arm]] through a vein.\n\nThe body turns prilocaine into a substance called ortho-toluidine. That substance changes hemoglobin, which carries oxygen in the blood, into a form that cannot hold oxygen. Doctors described the trouble, called methemoglobinemia, in a paper from 1965. Three women in Wisconsin got it from the same oral surgeon’s injections in 1993. A review in 2009 advised against prilocaine for babies under six months and for pregnant women.\n\nIn 1985 a cream of prilocaine and lidocaine, called EMLA, was reported to numb the skin of volunteers. An Italian hospital has used prilocaine for [[tech-spinal|spinal anesthesia]] in 3,291 day patients.",
   works: "Prilocaine steadies the membrane of a nerve cell and stops the flow of ions that carries the nerve’s signal.",
   dose: "In dentistry, 1 to 2 mL of a 4 percent solution is usually enough. Healthy adults of 150 pounds or more should get no more than 600 mg at once.",
-  spec: { family: "Amide local anesthetic", made: "Nils Löfgren and C. Tegner, 1959", firstPatient: "1960, by Wielding", approvals: "United States, November 18, 1965", maker: "Novocol, for Dentsply (2018 label)", route: "Injection near nerves, on the skin in a cream", aka: "Citanest, propitocaine, L-67", who: "Not on the 2025 list", formula: "C13H20N2O", form: "Given as the hydrochloride salt. The base is drawn." },
-  sources: ["reigstadLocal", "lakar", "priloCdc", "asa", "priloLab", "priloMeth", "guayMeth", "emla85", "priloSpinal", "priloFda", "lundPropito", "whoEml", "pc4906"]
+  spec: { family: "Amide local anesthetic, related to lidocaine", made: "Nils Löfgren and C. Tegner, 1959", firstPatient: "1960, by Wielding", approvals: "United States, November 18, 1965", maker: "Novocol, for Dentsply (2018 label)", route: "Injection near nerves, on the skin in a cream", aka: "Citanest, propitocaine, L-67", who: "Not on the 2025 list", formula: "C13H20N2O", form: "Given as the hydrochloride salt. The base is drawn." },
+  sources: ["reigstadLocal", "lakar", "priloCdc", "asa", "priloLab", "priloMeth", "guayMeth", "emla85", "priloSpinal", "priloFda", "lundPropito", "whoEml", "pc4906", "fregert79"]
 },
 {
   id: "articaine", name: "Articaine", cls: "loc", year: 1976, yearIs: "introduced in Germany", who: "Not found", status: "use",

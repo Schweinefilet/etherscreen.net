@@ -58,8 +58,8 @@ export function setup(c) {
   const hasTrees = d.DRUGS.some(x => x.from);
   const trees = () => {
     const D = d.DRUGS, kids = id => D.filter(x => x.from === id), node = x => `<li>${a('drug-' + x.id)} <span class="mute">${x.year}${x.status === 'gone' ? ', gone' : ''}</span>${kids(x.id).length ? `<ul>${kids(x.id).map(node).join('')}</ul>` : ''}</li>`;
-    const groups = [['Inhaled agents', ['vol']], ['Muscle relaxants', ['rel', 'rev']], ['Opioids', ['opi', 'oan']], ['Local anesthetics', ['loc']], ['Induction agents and sedatives', ['ind', 'ben']]];
-    return page('Family trees', '<p>Which molecule came from which. A branch means the entry has a source for the descent.</p>') + groups.map(([t, cls]) => { const roots = D.filter(x => cls.includes(x.cls) && (!x.from || !cls.includes(byRef['drug-' + x.from]?.x.cls))), fam = roots.filter(x => kids(x.id).length), lone = roots.filter(x => !kids(x.id).length); return box(t, `<ul class="tree">${fam.map(node).join('')}</ul>${lone.length ? `<p class="mute">With no relative on this site: ${lone.map(x => a('drug-' + x.id)).join(', ')}.</p>` : ''}`); }).join('');
+    const groups = [['Inhaled agents', ['vol']], ['Muscle relaxants and the drugs that undo them', ['rel', 'rev']], ['Opioids', ['opi', 'oan']], ['Local anesthetics', ['loc']], ['Induction agents and sedatives', ['ind', 'ben']]];
+    return page('Family trees', '<p>A drug set under another is a later version or a close relative of it. The page of the later drug, or of the older one, says how, with a source.</p>') + groups.map(([t, cls]) => { const roots = D.filter(x => cls.includes(x.cls) && (!x.from || !cls.includes(byRef['drug-' + x.from]?.x.cls))), fam = roots.filter(x => kids(x.id).length), lone = roots.filter(x => !kids(x.id).length); return box(t, `<ul class="tree">${fam.map(node).join('')}</ul>${lone.length ? `<p class="mute">Not placed in a tree: ${lone.map(x => a('drug-' + x.id)).join(', ')}.</p>` : ''}`); }).join('');
   };
 
   const compareIndex = () => Object.fromEntries([

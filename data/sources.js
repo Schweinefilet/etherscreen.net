@@ -1424,5 +1424,10 @@ const SOURCES = {
   greenDilemma: ["Gonzalez-Pizarro and others, The green anaesthesia dilemma, Current Opinion in Anaesthesiology, 2023", "https://pubmed.ncbi.nlm.nih.gov/36745081/", "B"],
   varug21: ["Varughese and Ahmed, Environmental and occupational considerations of anesthesia, Anesthesia and Analgesia, 2021", "https://pubmed.ncbi.nlm.nih.gov/33857027/", "A"],
   langbein99: ["Langbein and others, Volatile anaesthetics and the atmosphere, British Journal of Anaesthesia, 1999", "https://pubmed.ncbi.nlm.nih.gov/10325839/", "A"],
-  koch20: ["Koch and Pecher, New challenges for anesthesia due to the climate change, Der Anaesthesist, 2020", "https://pubmed.ncbi.nlm.nih.gov/32346776/", "B"]
+  koch20: ["Koch and Pecher, New challenges for anesthesia due to the climate change, Der Anaesthesist, 2020", "https://pubmed.ncbi.nlm.nih.gov/32346776/", "B"],
+  tianRoc: ["Tian and others, Pre- and postjunctional effects of a new vecuronium analogue, Org 9426, British Journal of Anaesthesia, 1992", "https://pubmed.ncbi.nlm.nih.gov/1356399/", "A"],
+  delboyRapa: ["Delboy and others, The hemodynamic effects of rapacuronium, Anesthesia and Analgesia, 2002", "https://pubmed.ncbi.nlm.nih.gov/11973169/", "A"],
+  targHalo: ["Targ and others, Halogenation and anesthetic potency, Anesthesia and Analgesia, 1989", "https://pubmed.ncbi.nlm.nih.gov/2719290/", "A"],
+  fregert79: ["Fregert and others, Contact allergy to lidocaine, Contact Dermatitis, 1979", "https://pubmed.ncbi.nlm.nih.gov/455966/", "A"],
+  biscop00: ["Biscoping and Bachmann-Mennenga, Local anesthetics from ester to isomer, 2000", "https://pubmed.ncbi.nlm.nih.gov/10858837/", "B"]
 };

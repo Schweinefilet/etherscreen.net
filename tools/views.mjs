@@ -67,7 +67,7 @@ export function setup(d, { links, ledger, SITE }) {
   const X = extra.setup(ctx);
 
   const facts = {
-    drug: (x, f) => [['Class', classTag(x.cls)], ['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], ['Who', x.who], ['Status', statusTag(x.status)], ['Came from', x.from ? a('drug-' + x.from) : undefined]],
+    drug: (x, f) => [['Class', classTag(x.cls)], ['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], ['Who', x.who], ['Status', statusTag(x.status)], ['Older relative', x.from ? a('drug-' + x.from) : undefined]],
     person: x => [['Life', x.life], ['Country', x.country], ['Teachers', x.teachers?.map(t => a('person-' + t)).join(', ')], ['Students', d.PEOPLE.filter(p => p.teachers?.includes(x.id)).map(p => a('person-' + p.id)).join(', ')]],
     kit: x => [['Year', `${x.year} <span class="yr">${x.yearIs}</span>`], ['Who', x.who]],
     case: x => [['Year', x.year], ['Where', x.where], ['Cause', d.CAUSES[x.cause]], ['Field', x.field && byRef['field-' + x.field] ? a('field-' + x.field) : undefined]],
