@@ -20,6 +20,12 @@ export function setup(c) {
     written = Object.fromEntries(d.COUNTRIES.map(x => [x.id, x])),
     rank = p => rated.indexOf(p) + 1;
   const change = p => (p.rate !== undefined && p.rate2016 > 0 ? (p.survey ?? p.rate) / p.rate2016 : undefined);
+  const percent = p => {
+    const ratio = change(p);
+    if (ratio === undefined) return '';
+    const delta = (ratio - 1) * 100;
+    return `${delta > 0 ? '+' : ''}${Number(delta.toFixed(1))}%`;
+  };
   const hasChange = known.some(p => change(p) !== undefined);
 
   const to = (k, words) => `<a href="${esc(d.SOURCES[k][1])}">${esc(words)}</a>`,
@@ -40,6 +46,7 @@ export function setup(c) {
         'In the 2016 survey',
         p.rate === undefined || p.rate2016 === undefined ? undefined : `${p.rate2016} per 100,000 people`
       ],
+      ['Change since 2016', change(p) === undefined ? undefined : percent(p) + (p.from ? ' between surveys' : '')],
       [
         'Second source',
         p.second ? `${link(p.second.text)} ${to(p.second.source, d.SOURCES[p.second.source][0])}` : undefined
@@ -112,17 +119,16 @@ export function setup(c) {
 
   const countryList = () => {
     const rows = known.map(p => {
-      const k = change(p),
-        percent = k !== undefined ? `${k >= 1 ? '+' : ''}${Math.round((k - 1) * 100)}%` : '';
       return [
         written[p.id] ? `<b>${toCountry(p)}</b>` : toCountry(p),
         p.value + (p.rate === undefined ? ' (2016)' : ''),
         p.others ?? 'Not reported',
-        ...(hasChange ? [percent] : [])
+        ...(hasChange ? [percent(p)] : [])
       ];
     });
     const intro = html(
       `<p>${PER}. `,
+      hasChange && 'Change compares the two surveys. Japan and Tanzania use national figures in the Doctors column. ',
       d.COUNTRIES.length > 0 && 'Names in bold have a written history. ',
       '<a href="/access/">See the map</a>.</p>'
     );
@@ -184,12 +190,13 @@ export function setup(c) {
       toCountry(p),
       p.rate === undefined ? 'No newer figure' : p.rate + (p.survey === undefined ? '' : ` (survey: ${p.survey})`),
       p.others ?? 'Not reported',
-      p.rate2016 ?? ''
+      p.rate2016 ?? '',
+      ...(hasChange ? [percent(p)] : [])
     ]);
     return html(
       '<details class="map-table"><summary>Every country in a table</summary>',
       '<div class="scroll" tabindex="0" role="region" aria-label="Table of countries">',
-      table(['Country', 'Doctors', 'Nurses and others', '2016 survey'], rows, ''),
+      table(['Country', 'Doctors', 'Nurses and others', '2016 survey', ...(hasChange ? ['Change'] : [])], rows, ''),
       '</div></details>'
     );
   };

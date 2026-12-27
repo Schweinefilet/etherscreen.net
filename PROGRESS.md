@@ -2,6 +2,14 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Access map comparison restored, December 27, 2026 UTC
+
+The Global Anesthesia Workforce Map has 142 pairs for the 153 places on the site. The physician rate rose in 69 and fell in 73. Five places have only the newer rate and six only the older one. All existing rates and national counts are unchanged. The change uses the survey figures for Japan and Tanzania, including where the site gives a different national figure. Percentages use the published densities and round only at display.
+
+The live table service returned HTTP 503 on the repeat visit. I checked the full cached table against the journal supplements. For 140 pairs the 2016 count divided by population in units of 100,000 in Law et al., supplemental table 2, gives the published rate to two decimals. North Macedonia and South Korea come from the original WFSA tables 4 and 6. The later survey's comparison baseline takes precedence where the original paper differs. The US count, for example, was corrected to 47,500. No values were added for blank cells in the map table.
+
+`evidence/_workforce.json` holds the first five cells of each paired row (place, newer count and rate, older count and rate), plus the supplement URL and excerpt. `check.mjs` compares both rates to the ledger. Verified the map and tables in Chrome at 320, 768 and 1280 pixels and checked the 153 country pages and both downloads. All 16 gates passed before a final wording change to the map tally. Rechecked the map after it. No release.
+
 ## Access map, December 27, 2026 UTC
 
 The 147 newer rates and six 2016 rates cover different places. The map offered a comparison of zero places and the Countries table had an empty column. Both now show the change only when a place has both survey rates and a positive baseline. The build calculates the ratio once, using the survey figure where a national count differs. No records changed. A historical comparison still needs sourced 2016 rates for the same places.

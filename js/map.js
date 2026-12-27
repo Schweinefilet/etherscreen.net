@@ -40,15 +40,15 @@ fetch('/js/world.json')
         value: p => p.change,
         steps: [
           [0.5, 'Less than half'],
-          [0.8, 'Down by a fifth or more'],
-          [1, 'Down a little'],
-          [1.25, 'Up by less than a quarter'],
-          [2, 'Up to double'],
+          [0.8, 'Down more than 20% to 50%'],
+          [1, 'Down 20% or less'],
+          [1.25, 'Up less than 25%'],
+          [2, 'Up 25% to under 100%'],
           [Infinity, 'Double or more']
         ],
-        brief: v => `${v >= 1 ? 'Up' : 'Down'} ${Math.abs(Math.round((v - 1) * 100))}%`,
-        lead: 'Doctors per 100,000 people in the 2024 survey against the 2016 survey.',
-        tally: l => `${l.filter(v => v > 1).length} of ${l.length} places with both figures went up.`
+        brief: v => (v === 1 ? 'No change' : `${v > 1 ? 'Up' : 'Down'} ${+Math.abs((v - 1) * 100).toFixed(1)}%`),
+        lead: 'Doctors who give anesthesia per 100,000 people in the 2016 and 2024 surveys.',
+        tally: l => `${l.filter(v => v > 1).length} of ${l.length} places with both figures had a higher rate in the 2024 survey.`
       }
     };
     // The HTML and the map data may have been cached at different times.
@@ -63,6 +63,13 @@ fetch('/js/world.json')
       return v === undefined ? 'No figure' : view.brief(v);
     };
     const details = p => {
+      if (view === VIEWS.change) {
+        if (p.change === undefined) return 'No comparison available.';
+        return (
+          `2016 survey: ${p.rate2016} per 100,000. 2024 survey: ${p.survey ?? p.rate} per 100,000. ${brief(p)}.` +
+          (p.from ? ` The Doctors view uses ${p.from}.` : '')
+        );
+      }
       if (doctors(p) === undefined)
         return p.others === undefined
           ? 'The survey has no figure.'
@@ -271,7 +278,7 @@ fetch('/js/world.json')
     $('mw').onchange = e => {
       view = VIEWS[e.target.value];
       paint();
-      if (picked) mark('picked', picked);
+      if (picked) pick(picked);
     };
     const open = () => {
       const c = (new URLSearchParams(location.search).get('c') ?? '').toUpperCase();

@@ -1,7 +1,7 @@
 // Run: node check.mjs
 // Checks the data files: links resolve, sources exist, every field an entry needs is there, house rules hold.
 import { problems as numberProblems, textProblems, rows, citations } from './tools/numbers.mjs';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { count } from './tools/structure.mjs';
 import { KINDS, ROWS, ROOT, load, entries, slug, style, linksIn, partsOf } from './tools/lib.mjs';
@@ -163,7 +163,17 @@ for (const w of d.WAVEFORMS) {
 cite('access', d.FIGURES.accessSources);
 cite('deaths', d.FIGURES.deaths.sources);
 cite('labels', d.FIGURES.labelSources);
+// The first five columns of the published table end with the two count and density pairs.
+const surveyRows = JSON.parse(readFileSync(join(ROOT, 'evidence/_workforce.json'), 'utf8'));
+for (const [code, row] of Object.entries(surveyRows)) {
+  const w = d.WORKFORCE[code];
+  const [, current, , previous] = row.quote.split(/\s+/).slice(-4).map(Number);
+  if (row.source !== 'gaws' || !row.checked || !w || current !== (w.survey ?? w.rate) || previous !== w.rate2016)
+    bad('workforce ' + code, 'survey rates differ from the published table');
+}
 for (const [c, w] of Object.entries(d.WORKFORCE)) {
+  if (w.rate !== undefined && w.rate2016 !== undefined && !surveyRows[c])
+    bad('workforce ' + c, 'missing survey comparison evidence');
   if (!d.WORLD.places[c]) bad('workforce ' + c, 'not on the map');
   for (const k of ['doctors', 'rate', 'others', 'rate2016', 'survey'])
     if (w[k] !== undefined && typeof w[k] !== 'number') bad('workforce ' + c, `bad ${k}`);
