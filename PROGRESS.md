@@ -107,3 +107,4 @@ Isolated from main at 69f60ba. No existing names or aliases matched. Keep human 
 * Add tranexamic acid across trauma, joint and heart surgery.
 * Add oxytocin and its role in childbirth.
 * Add esmolol and the copper beta blocker label.
+* Add nicardipine and striped hypotensive labels.

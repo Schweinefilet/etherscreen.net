@@ -20,6 +20,7 @@ const CLASSES = {
   ben: ['Benzodiazepine', '#ff9a3c'],
   ban: ['Benzodiazepine antagonist', 'repeating-linear-gradient(135deg,#ff9a3c 0 9px,#fff 9px 18px)'],
   vas: ['Vasopressor', '#c9a4de'],
+  hyp: ['Hypotensive agent', 'repeating-linear-gradient(135deg,#c9a4de 0 9px,#fff 9px 18px)'],
   bet: ['Beta blocker', '#d49b6c'],
   ach: ['Anticholinergic', '#a4d65e'],
   eme: ['Antiemetic', '#f6b49a'],
@@ -3397,9 +3398,52 @@ const DRUGS = [
     Esmolol preserved blood pressure better.
 
     Esmolol also prolongs the muscle block from [[drug-sux|succinylcholine]] and [[drug-mivacurium|mivacurium]].
+    A trial in 2000 tested esmolol and [[drug-nicardipine|nicardipine]] separately and together at intubation.
   `,
   works: "It blocks mainly beta 1 receptors in heart muscle and slows the heart.",
   dose: "For immediate control of a fast heart rate or high blood pressure during or after surgery, 1 mg/kg over 30 seconds, followed if needed by 150 micrograms/kg/min.",
-  sources: ["rx4", "esmInt", "pc59768"]
+  sources: ["nicEsm", "rx4", "esmInt", "pc59768"]
+},
+{
+  id: "nicardipine",
+  name: "Nicardipine",
+  cls: "hyp",
+  year: 1988,
+  yearIs: "approved in the US",
+  who: "N. A. Halpern",
+  status: "use",
+  spec: {
+    family: "Dihydropyridine calcium channel blocker",
+    approvals: "United States, 1988",
+    route: "Intravenous infusion",
+    maker: "Baxter, packager",
+    aka: "Cardene IV",
+    form: "The injection contains the hydrochloride. The drawing shows the base.",
+    formula: "C26H29N3O6"
+  },
+  one: "An infusion of nicardipine starts to lower blood pressure within minutes.",
+  body: `
+    In 1991 the IV Nicardipine Study Group reported a trial in 122 patients with high blood pressure after surgery.
+    Seventeen had had [[field-heart|heart surgery]].
+    The researchers counted a fall of at least 15% as a response.
+    By that measure 94% responded to nicardipine and 12% to placebo.
+
+    In 1992 N.
+    A.
+    Halpern and colleagues compared nicardipine with sodium nitroprusside.
+    Nicardipine controlled the pressure in 14 minutes, against 30.4 minutes for nitroprusside.
+    In 2000 J.
+    L.
+    Atlee and colleagues tested nicardipine and [[drug-esmolol|esmolol]] at intubation, when a tube goes into the windpipe.
+  `,
+  works: "Nicardipine blocks calcium entry into muscle cells. It acts more strongly on the walls of blood vessels than on heart muscle.",
+  dose: "For short term control of high blood pressure in adults not taking oral nicardipine, the initial intravenous infusion is 5 mg/hour.",
+  sources: [
+    "rx5",
+    "nicPost",
+    "nicTrial",
+    "nicEsm",
+    "pc4474"
+  ]
 }
 ];

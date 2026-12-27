@@ -11462,6 +11462,176 @@ const NUMBERS = {
       "name": "Esmolol",
       "class": "Beta blocker",
       "route": "Intravenous"
+    },
+    {
+      "id": "nicardipine",
+      "fields": {
+        "onset": {
+          "value": "Within minutes",
+          "unit": "-",
+          "studied": "Blood pressure during constant infusion",
+          "source": "rx5",
+          "quote": "With constant infusion, blood pressure begins to fall within minutes."
+        },
+        "duration": {
+          "value": "Half the effect wears off in about 30 minutes",
+          "unit": "-",
+          "studied": "After stopping the infusion",
+          "source": "rx5",
+          "quote": "Drug Discontinuation and Transition to an Oral Antihypertensive Agent Discontinuation of infusion is followed by a 50% offset of action in about 30 minutes."
+        },
+        "half_life": {
+          "value": "14.4 hours, terminal",
+          "unit": "-",
+          "studied": "Detectable only after prolonged infusions",
+          "source": "rx5",
+          "quote": "and a slow terminal phase (γ-half-life of 14.4 hours) that can only be detected after long-term infusions.",
+          "compare": {
+            "n": 14.4,
+            "unit": "hours",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "clearance": {
+          "value": "0.4",
+          "unit": "L/h/kg",
+          "studied": "Plasma",
+          "source": "rx5",
+          "quote": "Total plasma clearance (Cl) is 0.4 L/hr•kg, and the apparent volume of distribution (V d ) using a non-compartment model is 8.3 L/kg.",
+          "compare": {
+            "n": 0.4,
+            "unit": "L/h/kg",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "volume_of_distribution": {
+          "value": "8.3",
+          "unit": "L/kg",
+          "studied": "Apparent volume",
+          "source": "rx5",
+          "quote": "Total plasma clearance (Cl) is 0.4 L/hr•kg, and the apparent volume of distribution (V d ) using a non-compartment model is 8.3 L/kg.",
+          "compare": {
+            "n": 8.3,
+            "unit": "L/kg",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "protein_binding": {
+          "value": "Over 95%",
+          "unit": "-",
+          "studied": "Human plasma",
+          "source": "rx5",
+          "quote": "Nicardipine is highly protein bound (>95%) in human plasma over a wide concentration range."
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found for this use in the Cardene IV label."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "Liver enzymes CYP2C8, CYP2D6 and CYP3A4",
+          "unit": "-",
+          "studied": "Intravenous",
+          "source": "rx5",
+          "quote": "Metabolism and Excretion CARDENE I.V. has been shown to be rapidly and extensively metabolized by the hepatic cytochrome P450 enzymes, CYP2C8, 2D6, and 3A4."
+        },
+        "elimination": {
+          "value": "49% of radioactivity in urine and 43% in feces within 96 hours",
+          "unit": "-",
+          "studied": "Labeled intravenous drug with oral nicardipine",
+          "source": "rx5",
+          "quote": "30 mg dose given every 8 hours, 49% of the radioactivity was recovered in the urine and 43% in the feces within 96 hours."
+        },
+        "target": {
+          "value": "Calcium channels in muscle",
+          "unit": "-",
+          "studied": "Heart and blood vessels",
+          "source": "rx5",
+          "quote": "12 CLINICAL PHARMACOLOGY 12.1 Mechanism of Action Nicardipine inhibits the transmembrane influx of calcium ions into cardiac muscle and smooth muscle without changing serum calcium",
+          "also": [
+            {
+              "source": "rx5",
+              "quote": "The contractile processes of cardiac muscle and vascular smooth muscle are dependent upon the movement of extracellular calcium ions into these cells through specific ion"
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "Heart rate rose by 5 beats a minute on average",
+          "unit": "-",
+          "studied": "Postoperative hypertension trial",
+          "source": "nicPost",
+          "quote": "A reflex mean increase in heart rate of 5 bpm was seen in patients treated with IV nicardipine.",
+          "direction": "organ"
+        },
+        "lungs": {
+          "value": "Fluid in the lungs reported",
+          "unit": "-",
+          "studied": "Treatment during preterm labor",
+          "source": "rx5",
+          "quote": "Adverse events in women treated with intravenous nicardipine during pre-term labor include pulmonary edema, dyspnea, hypoxia, hypotension, tachycardia, headache, and phlebitis at site of injection.",
+          "direction": "organ"
+        },
+        "brain": {
+          "value": "Headache in 15%",
+          "unit": "-",
+          "studied": "Cardene IV label",
+          "source": "rx5",
+          "quote": "( 5.5 ) ADVERSE REACTIONS Most common adverse reactions: are headache (15%), hypotension (6%), tachycardia (4%) and nausea/vomiting (5%).",
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "Longer half-life in severe liver disease",
+          "unit": "-",
+          "studied": "Oral nicardipine",
+          "source": "rx5",
+          "quote": "In a clinical study with oral nicardipine in patients with severe liver disease, plasma concentrations were elevated and the half-life was prolonged [see Warnings and",
+          "direction": "drug"
+        },
+        "kidney": {
+          "value": "Lower systemic clearance",
+          "unit": "-",
+          "studied": "Moderate kidney impairment",
+          "source": "rx5",
+          "quote": "Renal Function When CARDENE I.V. was given to mild to moderate hypertensive patients with moderate degrees of renal impairment, significant reduction in glomerular filtration rate",
+          "also": [
+            {
+              "source": "rx5",
+              "quote": "A significantly lower systemic clearance and higher area under the curve (AUC) were observed."
+            }
+          ],
+          "direction": "drug"
+        },
+        "uterus": {
+          "value": "Crosses the placenta",
+          "unit": "-",
+          "studied": "Pregnancy",
+          "source": "rx5",
+          "quote": "Fetal/Neonatal Adverse Reactions Nicardipine crosses the placenta.",
+          "direction": "pregnancy"
+        }
+      },
+      "plain": "An infusion of nicardipine starts to lower blood pressure within minutes.",
+      "name": "Nicardipine",
+      "class": "Hypotensive agent",
+      "route": "Intravenous infusion"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -11597,6 +11767,8 @@ const NUMBERS = {
     "rx1",
     "rx2",
     "rx3",
-    "rx4"
+    "rx4",
+    "rx5",
+    "nicPost"
   ]
 };

@@ -1233,5 +1233,14 @@ const EVENTS = [
   sources: [
     "rx4"
   ]
+},
+{
+  id: "1988-nicardipine",
+  on: "1988",
+  kind: "Drug",
+  text: "The United States approves [[drug-nicardipine|nicardipine]].",
+  sources: [
+    "rx5"
+  ]
 }
 ];

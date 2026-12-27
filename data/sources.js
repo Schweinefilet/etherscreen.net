@@ -1561,5 +1561,10 @@ const SOURCES = {
   labelCopper: ["Shamrock, syringe labels coded to ASTM colors", "https://www.shamrocklabels.com/wp-content/uploads/2017/08/Central-Service-Catalog-.pdf", "C"],
   "rx4": ["DailyMed, brevibloc (esmolol hydrochloride) label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=220a07b8-5c68-41a3-8705-fd91f14c50b4","A"],
   "esmInt": ["Fentanyl and esmolol at laryngoscopy","https://pubmed.ncbi.nlm.nih.gov/2566391/","A"],
-  "pc59768": ["PubChem, Esmolol, record 59768","https://pubchem.ncbi.nlm.nih.gov/compound/59768","B"]
+  "pc59768": ["PubChem, Esmolol, record 59768","https://pubchem.ncbi.nlm.nih.gov/compound/59768","B"],
+  "rx5": ["DailyMed, cardene iv (nicardipine hydrochloride) label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5499cfac-9147-4d5d-a8cb-f8d64f1481af","A"],
+  "nicPost": ["Intravenous nicardipine for postoperative hypertension","https://pubmed.ncbi.nlm.nih.gov/1989801/","A"],
+  "nicTrial": ["Nicardipine and nitroprusside after surgery, 1992","https://pubmed.ncbi.nlm.nih.gov/1458938/","A"],
+  "nicEsm": ["Esmolol and nicardipine at intubation, 2000","https://pubmed.ncbi.nlm.nih.gov/10648307/","A"],
+  "pc4474": ["PubChem, Nicardipine, record 4474","https://pubchem.ncbi.nlm.nih.gov/compound/4474","B"]
 };
