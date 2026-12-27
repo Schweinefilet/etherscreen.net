@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "b8fc700374ac",
+  fingerprint: "efecd76eb0f0",
   values: {
     "propofol.duration": "Awakening within 10 to 15 minutes after a long infusion at the minimum effective concentration",
     "ketamine.half_life": "186 minutes, terminal half-life",
@@ -45,6 +45,9 @@ const NUMBER_TEXT = {
     "articaine.half_life": "43.8 minutes with epinephrine 1:100,000 and 44.4 minutes with epinephrine 1:200,000",
   },
   notes: {
+    "magnesium-sulfate.pka": "No pKa found for this use in the US magnesium sulfate in dextrose label.",
+    "magnesium-sulfate.metabolism": "No metabolism found for this use in the US magnesium sulfate in dextrose label.",
+    "magnesium-sulfate.liver": "No liver finding found for this use in the US magnesium sulfate in dextrose label.",
     "buprenorphine.volume_of_distribution": "No volume of distribution found for this use in the US injection label or the Bullingham study.",
     "buprenorphine.protein_binding": "No protein binding found for this use in the US injection label or the Bullingham study.",
     "buprenorphine.pka": "No pKa found for this use in the US injection label or the Bullingham study.",

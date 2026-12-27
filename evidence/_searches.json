@@ -288,5 +288,23 @@
    "on": "2026-12-27",
    "where": "Buprenorphine kinetics, 1980, DailyMed, buprenorphine hydrochloride label, Buprenorphine and morphine after surgery in Thailand, Naloxone reversal of buprenorphine respiratory depression, 2006, PubChem, Buprenorphine, record 644073, WHO 24th list and the Australian Society timeline"
   }
+ },
+ "drug-magnesium-sulfate": {
+  "made": {
+   "on": "2026-12-27",
+   "where": "DailyMed, magnesium sulfate in dextrose label, Tzivoni and colleagues, magnesium sulfate for torsade de pointes, 1988, Magpie Trial Collaborative Group, magnesium sulfate in preeclampsia, 2002, WHO Model List of Essential Medicines, 24th list, 2025 (PDF), PubChem, Magnesium sulfate, record 24083, Population pharmacokinetics of magnesium sulfate in preeclampsia, 2020, WHO 24th list and the Australian Society timeline"
+  },
+  "firstPatient": {
+   "on": "2026-12-27",
+   "where": "DailyMed, magnesium sulfate in dextrose label, Tzivoni and colleagues, magnesium sulfate for torsade de pointes, 1988, Magpie Trial Collaborative Group, magnesium sulfate in preeclampsia, 2002, WHO Model List of Essential Medicines, 24th list, 2025 (PDF), PubChem, Magnesium sulfate, record 24083, Population pharmacokinetics of magnesium sulfate in preeclampsia, 2020, WHO 24th list and the Australian Society timeline"
+  },
+  "origin": {
+   "on": "2026-12-27",
+   "where": "DailyMed, magnesium sulfate in dextrose label, Tzivoni and colleagues, magnesium sulfate for torsade de pointes, 1988, Magpie Trial Collaborative Group, magnesium sulfate in preeclampsia, 2002, WHO Model List of Essential Medicines, 24th list, 2025 (PDF), PubChem, Magnesium sulfate, record 24083, Population pharmacokinetics of magnesium sulfate in preeclampsia, 2020, WHO 24th list and the Australian Society timeline"
+  },
+  "aka": {
+   "on": "2026-12-27",
+   "where": "DailyMed, magnesium sulfate in dextrose label, Tzivoni and colleagues, magnesium sulfate for torsade de pointes, 1988, Magpie Trial Collaborative Group, magnesium sulfate in preeclampsia, 2002, WHO Model List of Essential Medicines, 24th list, 2025 (PDF), PubChem, Magnesium sulfate, record 24083, Population pharmacokinetics of magnesium sulfate in preeclampsia, 2020, WHO 24th list and the Australian Society timeline"
+  }
  }
 }

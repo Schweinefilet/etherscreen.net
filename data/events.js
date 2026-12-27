@@ -1260,5 +1260,14 @@ const EVENTS = [
   sources: [
     "bupPK"
   ]
+},
+{
+  id: "1941-magnesium-sulfate",
+  on: "1941",
+  kind: "Drug",
+  text: "The United States approves [[drug-magnesium-sulfate|magnesium sulfate]].",
+  sources: [
+    "rx8"
+  ]
 }
 ];

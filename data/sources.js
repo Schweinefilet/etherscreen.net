@@ -1574,5 +1574,10 @@ const SOURCES = {
   "rx7": ["DailyMed, buprenorphine hydrochloride label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69ec3405-78ee-4cb4-9180-9bea937a8dcd","A"],
   "bupPost": ["Buprenorphine and morphine after surgery in Thailand","https://pubmed.ncbi.nlm.nih.gov/6481272/","A"],
   "bupRev": ["Naloxone reversal of buprenorphine respiratory depression, 2006","https://pubmed.ncbi.nlm.nih.gov/16809994/","A"],
-  "pc644073": ["PubChem, Buprenorphine, record 644073","https://pubchem.ncbi.nlm.nih.gov/compound/644073","B"]
+  "pc644073": ["PubChem, Buprenorphine, record 644073","https://pubchem.ncbi.nlm.nih.gov/compound/644073","B"],
+  "rx8": ["DailyMed, magnesium sulfate in dextrose label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bbaebd0-3f4c-467d-96fd-69cfad5a3fd3","A"],
+  "torsadesMg": ["Tzivoni and colleagues, magnesium sulfate for torsade de pointes, 1988","https://pubmed.ncbi.nlm.nih.gov/3338130/","A"],
+  "magpieTrial": ["Magpie Trial Collaborative Group, magnesium sulfate in preeclampsia, 2002","https://pubmed.ncbi.nlm.nih.gov/12057549/","A"],
+  "pc24083": ["PubChem, Magnesium sulfate, record 24083","https://pubchem.ncbi.nlm.nih.gov/compound/24083","B"],
+  "mgPK": ["Population pharmacokinetics of magnesium sulfate in preeclampsia, 2020","https://pubmed.ncbi.nlm.nih.gov/32642964/","A"]
 };

@@ -110,3 +110,4 @@ Isolated from main at 69f60ba. No existing names or aliases matched. Keep human 
 * Add nicardipine and striped hypotensive labels.
 * Compare ketorolac with morphine in postoperative pain.
 * Add surgical studies of buprenorphine and link naloxone.
+* Add magnesium sulfate and link six relaxants and childbirth.

@@ -11969,6 +11969,166 @@ const NUMBERS = {
       "name": "Buprenorphine",
       "class": "Opioid",
       "route": "Intravenous or intramuscular for pain"
+    },
+    {
+      "id": "magnesium-sulfate",
+      "fields": {
+        "onset": {
+          "value": "Immediate",
+          "unit": "-",
+          "studied": "Intravenous anticonvulsant effect",
+          "source": "rx8",
+          "quote": "12.2 Pharmacodynamics With intravenous administration of magnesium sulfate the onset of anticonvulsant action is immediate and lasts about 30 minutes."
+        },
+        "duration": {
+          "value": "About 30 minutes",
+          "unit": "-",
+          "studied": "Intravenous anticonvulsant effect",
+          "source": "rx8",
+          "quote": "12.2 Pharmacodynamics With intravenous administration of magnesium sulfate the onset of anticonvulsant action is immediate and lasts about 30 minutes."
+        },
+        "half_life": {
+          "value": "About 4 to 5 hours",
+          "unit": "-",
+          "studied": "Women with preeclampsia",
+          "source": "rx8",
+          "quote": "Elimination The average half-life and systemic clearance of magnesium sulfate in preeclamptic women is approximately 4 to 5 hours and 4 to 5 liters per"
+        },
+        "clearance": {
+          "value": "4 to 5",
+          "unit": "L/h",
+          "studied": "Women with preeclampsia, US label",
+          "source": "rx8",
+          "quote": "to 5 hours and 4 to 5 liters per hour, respectively."
+        },
+        "volume_of_distribution": {
+          "value": "13.3",
+          "unit": "L",
+          "studied": "Model of 109 patients with preeclampsia",
+          "source": "mgPK",
+          "quote": "The model estimate of the population CL was 1.38 L/h; for V, it was 13.3 L; and the baseline magnesium concentration was 0.77 mmol/L (1.87",
+          "also": [
+            {
+              "source": "mgPK",
+              "quote": "population PK parameters of MgSO4 [clearance (CL), volume of distribution (V), half-life] and to develop a PK model with baseline patient demographic, clinical, and laboratory"
+            },
+            {
+              "source": "mgPK",
+              "quote": "RESULTS: The study population consisted of 109 patients."
+            }
+          ],
+          "compare": {
+            "n": 13.3,
+            "unit": "L",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "protein_binding": {
+          "value": "30% to albumin",
+          "unit": "-",
+          "studied": "Magnesium",
+          "source": "rx8",
+          "quote": "Magnesium is 30% bound to albumin.",
+          "compare": {
+            "n": 30,
+            "unit": "%",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found for this use in the US magnesium sulfate in dextrose label."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "No metabolism found for this use in the US magnesium sulfate in dextrose label."
+          ]
+        },
+        "elimination": {
+          "value": "Kidneys only",
+          "unit": "-",
+          "studied": "Magnesium",
+          "source": "rx8",
+          "quote": "Excretion: Magnesium is excreted solely by the kidney at a rate proportional to the serum concentration and glomerular filtration."
+        },
+        "target": {
+          "value": "Release of acetylcholine at the muscle end plate",
+          "unit": "-",
+          "studied": "Motor nerves",
+          "source": "rx8",
+          "quote": "neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "Slow heart rate reported",
+          "unit": "-",
+          "studied": "US label",
+          "source": "rx8",
+          "quote": "Cardiovascular: hypotension, circulatory collapse, cardiac depression including bradycardia Central Nervous System: central nervous system depression leading to respiratory paralysis, visual disturbances, flushing, sweating, hypothermia Metabolic:",
+          "direction": "organ"
+        },
+        "lungs": {
+          "value": "Breathing can slow with toxicity",
+          "unit": "-",
+          "studied": "Magnesium toxicity",
+          "source": "rx8",
+          "quote": "Neonates of women receiving Magnesium Sulfate in 5% Dextrose Injection (especially with prolonged maternal use) are at risk for magnesium toxicity including hyporeflexia, hypotonia, and",
+          "direction": "organ"
+        },
+        "brain": {
+          "value": "Depresses the central nervous system",
+          "unit": "-",
+          "studied": "US label",
+          "source": "rx8",
+          "quote": "Magnesium has a depressant effect on the central nervous system [see Drug Interactions (7)] .",
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "not found",
+          "note": [
+            "No liver finding found for this use in the US magnesium sulfate in dextrose label."
+          ],
+          "direction": "organ"
+        },
+        "kidney": {
+          "value": "Excretion varies with the filtration rate",
+          "unit": "-",
+          "studied": "Magnesium",
+          "source": "rx8",
+          "quote": "Excretion: Magnesium is excreted solely by the kidney at a rate proportional to the serum concentration and glomerular filtration.",
+          "direction": "drug"
+        },
+        "uterus": {
+          "value": "Eclampsia in 0.8% versus 1.9% on placebo",
+          "unit": "-",
+          "studied": "Magpie trial",
+          "source": "magpieTrial",
+          "quote": "CI 40-71) than those allocated placebo (40, 0.8%, vs 96, 1.9%; 11 fewer women with eclampsia per 1000 women).",
+          "direction": "pregnancy"
+        }
+      },
+      "plain": "Magnesium sulfate prevents seizures in preeclampsia and can prolong the paralysis from muscle relaxants.",
+      "name": "Magnesium sulfate",
+      "class": "Other",
+      "route": "Intravenous infusion"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -12109,6 +12269,9 @@ const NUMBERS = {
     "nicPost",
     "rx6",
     "rx7",
-    "bupPK"
+    "bupPK",
+    "rx8",
+    "mgPK",
+    "magpieTrial"
   ]
 };

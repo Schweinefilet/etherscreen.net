@@ -629,6 +629,7 @@ const DRUGS = [
     In about one patient in 2,500 the enzyme that breaks it down is faulty, and the paralysis lasts far longer.
     Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it.
     [[drug-rapacuronium|Rapacuronium]] was meant to do the same job, but it was [[case-rapacuronium|withdrawn]] in 2001.
+    [[drug-magnesium-sulfate|Magnesium sulfate]] can prolong the paralysis.
   `,
   works: `
     Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle, and no new signal gets through while enough of it stays there.
@@ -647,7 +648,7 @@ const DRUGS = [
     formula: "C14H30N2O4+2",
     form: "Given as the chloride salt. The positive ion is drawn."
   },
-  sources: ["labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "asa", "whoEml", "pc5314"]
+  sources: ["rx8", "labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "asa", "whoEml", "pc5314"]
 },
 {
   id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "first patients",
@@ -888,6 +889,7 @@ const DRUGS = [
     A single group of atoms distinguishes it from [[drug-vecuronium|vecuronium]].
     Vecuronium lacks a methyl group and wears off sooner.
     It entered practice in the 1980s.
+    The paralysis can last longer with [[drug-magnesium-sulfate|magnesium sulfate]].
   `,
   works: "Pancuronium blocks the receptors through which nerves tell muscles to contract.",
   dose: `
@@ -905,7 +907,7 @@ const DRUGS = [
     formula: "C35H60N2O4+2",
     form: "Given as the bromide salt. The positive ion is drawn."
   },
-  sources: ["miller", "bairdPilot", "labPan", "pavulonIE", "whoEml", "pc441289"]
+  sources: ["rx8", "miller", "bairdPilot", "labPan", "pavulonIE", "whoEml", "pc441289"]
 },
 {
   id: "naloxone", name: "Naloxone", cls: "oan", year: 1971, yearIs: "approved in the US",
@@ -1103,6 +1105,7 @@ const DRUGS = [
     Repeated doses did not build up.
 
     [[drug-sugammadex|Sugammadex]] can reverse it.
+    The block can last longer with [[drug-magnesium-sulfate|magnesium sulfate]].
   `,
   works: "Vecuronium takes the place of acetylcholine at the receptors where nerve meets muscle, and the muscle does not contract.",
   dose: `
@@ -1121,7 +1124,7 @@ const DRUGS = [
     formula: "C34H57N2O4+",
     form: "Given as the bromide salt. The positive ion is drawn."
   },
-  sources: ["miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765"]
+  sources: ["rx8", "miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765"]
 },
 {
   id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1971, yearIs: "first clinical report",
@@ -1184,6 +1187,7 @@ const DRUGS = [
     A report on anesthetized people came out in 1981.
     The block wore off quickly by itself, and [[drug-neostigmine|neostigmine]] could reverse it.
     [[drug-sugammadex|Sugammadex]] does not work on it, because that drug binds only steroid relaxants.
+    The block can last longer with [[drug-magnesium-sulfate|magnesium sulfate]].
   `,
   works: "Atracurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: `
@@ -1205,7 +1209,7 @@ const DRUGS = [
       The molecule’s symmetry limits it to ten possible isomers.
     `
   },
-  sources: [
+  sources: ["rx8", 
     "fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "payneAtr", "neoSug", "miller", "obTracrium",
     "whoEml", "pc47319"
   ]
@@ -1353,6 +1357,7 @@ const DRUGS = [
     Succinylcholine gave better conditions for placing a breathing tube.
     The difference disappeared at a higher dose of rocuronium.
     Succinylcholine also wears off sooner, but [[drug-sugammadex|sugammadex]] can now reverse rocuronium quickly.
+    [[drug-magnesium-sulfate|Magnesium sulfate]] can prolong the block.
   `,
   works: "Rocuronium blocks the receptors that acetylcholine would use to make a muscle contract.",
   dose: `
@@ -1371,7 +1376,7 @@ const DRUGS = [
     formula: "C32H53N2O4+",
     form: "Given as the bromide salt. The positive ion is drawn."
   },
-  sources: [
+  sources: ["rx8", 
     "dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml", "pc441290",
     "tianRoc"
   ]
@@ -2757,6 +2762,7 @@ const DRUGS = [
     A larger trial of 1,006 patients, published in 2019, was stopped early and found no significant difference in deaths at 90 days.
 
     See also [[drug-gantacurium|gantacurium]].
+    [[drug-magnesium-sulfate|Magnesium sulfate]] can prolong its action.
   `,
   works: `
     It competes with acetylcholine for the receptors on muscle.
@@ -2775,7 +2781,7 @@ const DRUGS = [
     formula: "C53H72N2O12+2",
     form: "Given as the besylate salt. The positive ion is drawn. It is a single isomer, shown by the wedges."
   },
-  sources: [
+  sources: ["rx8", 
     "cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial", "meretojaCis",
     "whoEml", "pc62887"
   ]
@@ -3507,6 +3513,46 @@ const DRUGS = [
     "bupPost",
     "bupRev",
     "pc644073"
+  ]
+},
+{
+  id: "magnesium-sulfate",
+  name: "Magnesium sulfate",
+  cls: "oth",
+  year: 1941,
+  yearIs: "approved in the US",
+  who: "Magpie Trial Collaboration Group",
+  status: "use",
+  spec: {
+    family: "Magnesium salt",
+    approvals: "United States, 1941",
+    route: "Intravenous infusion",
+    maker: "Baxter, packager",
+    who: "Listed in 2025",
+    form: "The injection uses the heptahydrate. The drawing omits the seven water molecules.",
+    formula: "MgO4S"
+  },
+  one: "Magnesium sulfate prevents seizures in preeclampsia and can prolong the paralysis from muscle relaxants.",
+  body: `
+    In 1988 D.
+    Tzivoni and colleagues reported on 12 patients with torsade de pointes, a fast heart rhythm with a prolonged QT interval.
+    The rhythm stopped after magnesium sulfate in all 12.
+    In five other patients with a similar rhythm but a normal QT interval it did not work.
+
+    In 2002 the Magpie trial reported on women with preeclampsia before or just after [[field-childbirth|childbirth]] in 33 countries.
+    Eclampsia occurred in 0.8% of those assigned magnesium sulfate and 1.9% of those assigned placebo.
+
+    The relaxants whose action magnesium can prolong include [[drug-sux|succinylcholine]], [[drug-atracurium|atracurium]], [[drug-cisatracurium|cisatracurium]], [[drug-pancuronium|pancuronium]], [[drug-rocuronium|rocuronium]] and [[drug-vecuronium|vecuronium]].
+  `,
+  works: "Magnesium reduces the amount of acetylcholine a motor nerve releases where it meets a muscle.",
+  dose: "For preeclampsia or eclampsia, the label gives 4 to 6 g by vein over 15 minutes, then 1 to 2 g per hour.",
+  sources: [
+    "rx8",
+    "torsadesMg",
+    "magpieTrial",
+    "whoEml",
+    "pc24083",
+    "mgPK"
   ]
 }
 ];

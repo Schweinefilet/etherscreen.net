@@ -93,8 +93,9 @@ const FIELDS = [
 
     See also [[myth-epidural-back-pain|the myth about epidurals and back pain]].
     After delivery, [[drug-oxytocin|oxytocin]] makes the uterus contract to control bleeding.
+    In the Magpie trial, [[drug-magnesium-sulfate|magnesium sulfate]] cut the risk of eclampsia by 58% in women with preeclampsia.
   `,
-  sources: ["rx3", 
+  sources: ["magpieTrial", "rx3", 
     "embSimpson", "asa", "stromskag", "lhBulletin", "fannyMay", "fannyAug", "wawersik", "mckenzie16",
     "farr80", "hektSnow", "twilight", "atlT", "thompsonPain", "shinTwilight", "ellisDick", "smgInhaler",
     "gliwa", "timeHingson", "vilaCurbelo", "sphereMarx", "animSomuah18", "butwick18", "mendelson46",
