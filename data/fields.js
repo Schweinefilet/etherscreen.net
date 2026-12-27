@@ -92,8 +92,9 @@ const FIELDS = [
     It is no longer used for that decision.
 
     See also [[myth-epidural-back-pain|the myth about epidurals and back pain]].
+    After delivery, [[drug-oxytocin|oxytocin]] makes the uterus contract to control bleeding.
   `,
-  sources: [
+  sources: ["rx3", 
     "embSimpson", "asa", "stromskag", "lhBulletin", "fannyMay", "fannyAug", "wawersik", "mckenzie16",
     "farr80", "hektSnow", "twilight", "atlT", "thompsonPain", "shinTwilight", "ellisDick", "smgInhaler",
     "gliwa", "timeHingson", "vilaCurbelo", "sphereMarx", "animSomuah18", "butwick18", "mendelson46",

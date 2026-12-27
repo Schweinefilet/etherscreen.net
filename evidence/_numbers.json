@@ -11152,6 +11152,153 @@
       "name": "Tranexamic acid",
       "class": "Other",
       "route": "Intravenous"
+    },
+    {
+      "id": "oxytocin",
+      "fields": {
+        "onset": {
+          "value": "Almost immediate by vein, 3 to 5 minutes into a muscle",
+          "unit": "-",
+          "studied": "Uterine response",
+          "source": "rx3",
+          "quote": "Following intravenous administration of oxytocin, uterine response occurs almost immediately and subsides within 1 hour.",
+          "also": [
+            {
+              "source": "rx3",
+              "quote": "Following intramuscular injection of the drug, uterine response occurs within 3 to 5 minutes and persists for 2 to 3 hours."
+            }
+          ]
+        },
+        "duration": {
+          "value": "Within an hour the response subsides after intravenous use. It lasts 2 to 3 hours after intramuscular use",
+          "unit": "-",
+          "studied": "Uterine response",
+          "source": "rx3",
+          "quote": "Following intravenous administration of oxytocin, uterine response occurs almost immediately and subsides within 1 hour.",
+          "also": [
+            {
+              "source": "rx3",
+              "quote": "Following intramuscular injection of the drug, uterine response occurs within 3 to 5 minutes and persists for 2 to 3 hours."
+            }
+          ]
+        },
+        "half_life": {
+          "value": "About 1 to 6 minutes, shorter in late pregnancy and lactation",
+          "unit": "-",
+          "studied": "Plasma",
+          "source": "rx3",
+          "quote": "Oxytocin has a plasma half-life of about 1 to 6 minutes which is decreased in late pregnancy and during lactation."
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No clearance found for this use in the Pitocin label."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume of distribution found for this use in the Pitocin label."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No protein binding found for this use in the Pitocin label."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found for this use in the Pitocin label."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "No metabolism found for this use in the Pitocin label."
+          ]
+        },
+        "elimination": {
+          "value": "Mainly by the kidneys and liver",
+          "unit": "-",
+          "studied": "Plasma",
+          "source": "rx3",
+          "quote": "Its rapid removal from plasma is accomplished largely by the kidney and the liver."
+        },
+        "target": {
+          "value": "Oxytocin receptors in the uterus",
+          "unit": "-",
+          "studied": "Uterine muscle",
+          "source": "rx3",
+          "quote": "Oxytocin has specific receptors in the myometrium and the receptor concentration increases greatly during pregnancy, reaching a maximum in early labor at term."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "Abnormal rhythm reported",
+          "unit": "-",
+          "studied": "Mothers",
+          "source": "rx3",
+          "quote": "ventricular contractions Postpartum hemorrhage Pelvic hematoma Cardiac arrhythmia Subarachnoid hemorrhage Fatal afibrinogenemia Hypertensive episodes Nausea Rupture of the uterus Vomiting Excessive dosage or hypersensitivity to",
+          "direction": "organ"
+        },
+        "lungs": {
+          "value": "not found",
+          "note": [
+            "No lung effect found for this use in the Pitocin label."
+          ],
+          "direction": "organ"
+        },
+        "brain": {
+          "value": "Seizures and coma reported with water intoxication",
+          "unit": "-",
+          "studied": "Prolonged infusion",
+          "source": "rx3",
+          "quote": "Severe water intoxication with convulsions and coma has occurred, associated with a slow oxytocin infusion over a 24-hour period.",
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "Helps remove oxytocin from plasma",
+          "unit": "-",
+          "studied": "Pitocin label",
+          "source": "rx3",
+          "quote": "Its rapid removal from plasma is accomplished largely by the kidney and the liver.",
+          "direction": "drug"
+        },
+        "kidney": {
+          "value": "Only small amounts pass unchanged into urine",
+          "unit": "-",
+          "studied": "Pitocin label",
+          "source": "rx3",
+          "quote": "Only small amounts are excreted in urine unchanged.",
+          "direction": "drug"
+        },
+        "uterus": {
+          "value": "Receptor concentration peaks early in labor at term",
+          "unit": "-",
+          "studied": "Pregnancy",
+          "source": "rx3",
+          "quote": "Oxytocin has specific receptors in the myometrium and the receptor concentration increases greatly during pregnancy, reaching a maximum in early labor at term.",
+          "direction": "pregnancy"
+        }
+      },
+      "plain": "Oxytocin makes the uterus contract during labor and helps control bleeding after delivery.",
+      "name": "Oxytocin",
+      "class": "Other",
+      "route": "Intravenous infusion or intramuscular injection"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -11285,6 +11432,7 @@
     "dexUK",
     "dexPK",
     "rx1",
-    "rx2"
+    "rx2",
+    "rx3"
   ]
 }

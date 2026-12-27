@@ -1553,5 +1553,9 @@ const SOURCES = {
   "crashTwo": ["CRASH-2 collaborators, tranexamic acid in bleeding trauma patients, 2010","https://pubmed.ncbi.nlm.nih.gov/20554319/","A"],
   "txJoint": ["Tranexamic acid in hip and knee replacement, BMJ, 2014","https://pubmed.ncbi.nlm.nih.gov/25116268/","A"],
   "txWoman": ["WOMAN trial, tranexamic acid for postpartum hemorrhage, 2017","https://pubmed.ncbi.nlm.nih.gov/28456509/","A"],
-  "pc5526": ["PubChem, Tranexamic acid, record 5526","https://pubchem.ncbi.nlm.nih.gov/compound/5526","B"]
+  "pc5526": ["PubChem, Tranexamic acid, record 5526","https://pubchem.ncbi.nlm.nih.gov/compound/5526","B"],
+  "rx3": ["DailyMed, pitocin (oxytocin) label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad","A"],
+  "oxVas": ["Electrophoretic studies of oxytocin and vasopressin","https://pubmed.ncbi.nlm.nih.gov/13117882/","A"],
+  "oxSeq": ["Du Vigneaud and colleagues, the sequence of oxytocin","https://pubmed.ncbi.nlm.nih.gov/13129273/","A"],
+  "pc439302": ["PubChem, Oxytocin, record 439302","https://pubchem.ncbi.nlm.nih.gov/compound/439302","B"]
 };

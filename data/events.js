@@ -1215,5 +1215,14 @@ const EVENTS = [
   sources: [
     "rx2"
   ]
+},
+{
+  id: "1953-oxytocin",
+  on: "1953",
+  kind: "Drug",
+  text: "Du Vigneaud, Ressler and Trippett publish the amino acid sequence of [[drug-oxytocin|oxytocin]].",
+  sources: [
+    "oxSeq"
+  ]
 }
 ];

@@ -2067,9 +2067,9 @@ const DRUGS = [
       The drug itself is drawn, and the drawing does not separate them.
     `
   },
-  sources: ["apfel04", 
-    "sangerEm", "labOnd", "asa", "leeser91", "alon92", "apsfDrop", "labMtd", "labCpz", "labZof", "whoEml",
-    "pc4595"
+  sources: [
+    "apfel04", "sangerEm", "labOnd", "asa", "leeser91", "alon92", "apsfDrop", "labMtd", "labCpz", "labZof",
+    "whoEml", "pc4595"
   ]
 },
 {
@@ -3257,13 +3257,8 @@ const DRUGS = [
   sources: ["ket", "greif58", "pc6468"]
 },
 {
-  id: "esketamine",
-  name: "Esketamine",
-  cls: "ind",
-  year: 2005,
-  yearIs: "brain blood flow study",
-  who: "J. W. Långsjö",
-  status: "use",
+  id: "esketamine", name: "Esketamine", cls: "ind", year: 2005, yearIs: "brain blood flow study",
+  who: "J. W. Långsjö", status: "use",
   from: "ketamine",
   spec: {
     family: "Arylcycloalkylamine",
@@ -3273,11 +3268,12 @@ const DRUGS = [
     form: "The injection contains the hydrochloride. The drawing shows the base.",
     formula: "C13H16ClNO"
   },
-  one: "A vial of ordinary [[drug-ketamine|ketamine]] contains two mirror images of the same molecule. Esketamine is the S form on its own.",
+  one: `
+    A vial of ordinary [[drug-ketamine|ketamine]] contains two mirror images of the same molecule.
+    Esketamine is the S form on its own.
+  `,
   body: `
-    In 2005 J.
-    W.
-    Långsjö and colleagues measured blood flow in the brains of eight healthy men.
+    In 2005 J. W. Långsjö and colleagues measured blood flow in the brains of eight healthy men.
     They scanned each man awake and again during an infusion of esketamine.
     Under [[tech-general|general anesthesia]], blood flow to the whole brain rose by 36.4%.
     The brain used no more oxygen or glucose than before.
@@ -3287,22 +3283,11 @@ const DRUGS = [
   `,
   works: "Esketamine relieves pain mainly by blocking receptors called NMDA receptors.",
   dose: "To start general anesthesia in adults, 0.5 to 1 mg/kg by vein or 2 to 4 mg/kg into a muscle.",
-  sources: [
-    "ket",
-    "rx0",
-    "eskFlow",
-    "eskUK",
-    "pc182137"
-  ]
+  sources: ["ket", "rx0", "eskFlow", "eskUK", "pc182137"]
 },
 {
-  id: "dexamethasone",
-  name: "Dexamethasone",
-  cls: "eme",
-  year: 2004,
-  yearIs: "trial of six interventions",
-  who: "C. C. Apfel",
-  status: "use",
+  id: "dexamethasone", name: "Dexamethasone", cls: "eme", year: 2004, yearIs: "trial of six interventions",
+  who: "C. C. Apfel", status: "use",
   spec: {
     family: "Glucocorticoid",
     route: "Intravenous or intramuscular",
@@ -3313,37 +3298,25 @@ const DRUGS = [
   },
   one: "A steroid, dexamethasone, cut the risk of nausea and vomiting after surgery by about a quarter in a large trial.",
   body: `
-    In 2004 C.
-    C.
-    Apfel and colleagues reported on 5,199 patients at high risk of sickness after surgery.
+    In 2004 C. C. Apfel and colleagues reported on 5,199 patients at high risk of sickness after surgery.
     The trial tested six ways to prevent it.
     For 4,123 of the patients the researchers drew from 64 possible combinations.
     They counted nausea and vomiting in the first 24 hours.
 
     Dexamethasone, [[drug-ondansetron|ondansetron]] and [[drug-droperidol|droperidol]] each cut the risk by about 26%.
     The effects were independent of one another.
-    Even the choice of anesthetic mattered.
-    [[drug-propofol|Propofol]] cut the risk by 19% compared with an inhaled anesthetic.
+    Even the choice of anesthetic mattered. [[drug-propofol|Propofol]] cut the risk by 19% compared with an inhaled anesthetic.
   `,
-  works: "Dexamethasone binds to the glucocorticoid receptor. This reduces the production of proteins that promote inflammation.",
+  works: `
+    Dexamethasone binds to the glucocorticoid receptor.
+    This reduces the production of proteins that promote inflammation.
+  `,
   dose: "To prevent nausea and vomiting after surgery, 4 mg in the Apfel trial.",
-  sources: [
-    "apfel04",
-    "dexUK",
-    "dexPK",
-    "rx1",
-    "whoEml",
-    "pc5743"
-  ]
+  sources: ["apfel04", "dexUK", "dexPK", "rx1", "whoEml", "pc5743"]
 },
 {
-  id: "tranexamic-acid",
-  name: "Tranexamic acid",
-  cls: "oth",
-  year: 1986,
-  yearIs: "approved in the US",
-  who: "CRASH-2 collaborators",
-  status: "use",
+  id: "tranexamic-acid", name: "Tranexamic acid", cls: "oth", year: 1986, yearIs: "approved in the US",
+  who: "CRASH-2 collaborators", status: "use",
   spec: {
     family: "Synthetic derivative of lysine",
     route: "Intravenous",
@@ -3361,21 +3334,40 @@ const DRUGS = [
 
     In 2010 the CRASH-2 investigators reported on 20,211 adults with serious bleeding or a risk of it after injury.
     Of those given tranexamic acid, 4.9% died of bleeding, against 5.7% on placebo.
-    In 2014 J.
-    Poeran and colleagues reviewed records from 510 American hospitals.
+    In 2014 J. Poeran and colleagues reviewed records from 510 American hospitals.
     After hip or knee replacement, patients who received the drug had fewer transfusions.
     The WOMAN trial also found fewer deaths from bleeding after [[field-childbirth|childbirth]].
   `,
-  works: "Tranexamic acid binds to plasminogen and displaces it from fibrin. This slows the dissolution of the clot.",
+  works: `
+    Tranexamic acid binds to plasminogen and displaces it from fibrin.
+    This slows the dissolution of the clot.
+  `,
   dose: "For adults with or at risk of serious bleeding after injury, the CRASH-2 trial used 1 g over 10 minutes, then 1 g over 8 hours.",
-  sources: [
-    "rx2",
-    "bart08",
-    "crashTwo",
-    "txJoint",
-    "txWoman",
-    "whoEml",
-    "pc5526"
-  ]
+  sources: ["rx2", "bart08", "crashTwo", "txJoint", "txWoman", "whoEml", "pc5526"]
+},
+{
+  id: "oxytocin", name: "Oxytocin", cls: "oth", year: 1953, yearIs: "amino acid sequence published",
+  who: "V. du Vigneaud, C. Ressler, S. Trippett", status: "use",
+  spec: {
+    family: "Peptide hormone",
+    origin: "Pituitary gland",
+    route: "Intravenous infusion or intramuscular injection",
+    maker: "Made for Par Health USA",
+    aka: "Pitocin",
+    who: "Listed in 2025",
+    formula: "C43H66N12O12S2"
+  },
+  one: "Oxytocin makes the uterus contract during [[field-childbirth|labor]] and helps control bleeding after delivery.",
+  body: `
+    In November 1953 S. P. Taylor, V. du Vigneaud and H. G. Kunkel published a study of oxytocin and [[drug-vasopressin|vasopressin]].
+    In December du Vigneaud, C. Ressler and S. Trippett reported the order of the amino acids in oxytocin and proposed a structure for it.
+
+    The pituitary gland contains oxytocin.
+    Pitocin is synthetic, to keep vasopressin and other small peptides out of the preparation.
+    The number of oxytocin receptors in the muscle of the uterus rises during pregnancy and peaks early in labor at term.
+  `,
+  works: "Oxytocin raises the calcium level inside the muscle cells of the uterus, making them contract.",
+  dose: "To control uterine bleeding after childbirth, 10 units into a muscle after delivery of the placenta.",
+  sources: ["rx3", "oxVas", "oxSeq", "whoEml", "pc439302"]
 }
 ];

@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "fb6eaea45d82",
+  fingerprint: "9646c90f0e40",
   values: {
     "propofol.duration": "Awakening within 10 to 15 minutes after a long infusion at the minimum effective concentration",
     "ketamine.half_life": "186 minutes, terminal half-life",
@@ -45,6 +45,12 @@ const NUMBER_TEXT = {
     "articaine.half_life": "43.8 minutes with epinephrine 1:100,000 and 44.4 minutes with epinephrine 1:200,000",
   },
   notes: {
+    "oxytocin.clearance": "No clearance found for this use in the Pitocin label.",
+    "oxytocin.volume_of_distribution": "No volume of distribution found for this use in the Pitocin label.",
+    "oxytocin.protein_binding": "No protein binding found for this use in the Pitocin label.",
+    "oxytocin.pka": "No pKa found for this use in the Pitocin label.",
+    "oxytocin.metabolism": "No metabolism found for this use in the Pitocin label.",
+    "oxytocin.lungs": "No lung effect found for this use in the Pitocin label.",
     "tranexamic-acid.onset": "No onset found for this use in the Cyklokapron label.",
     "tranexamic-acid.pka": "No pKa found for this use in the Cyklokapron label.",
     "tranexamic-acid.metabolism": "No metabolism found for this use in the Cyklokapron label.",
