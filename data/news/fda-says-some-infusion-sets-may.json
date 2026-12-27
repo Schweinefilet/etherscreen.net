@@ -1,0 +1,23 @@
+{
+ "item": {
+  "id": "fda-says-some-infusion-sets-may",
+  "title": "FDA says some infusion sets may impair large volume pump performance",
+  "url": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+  "from": "FDA",
+  "date": "Dec 17, 2026",
+  "text": "The FDA warned of potential over-infusion, under-infusion, and missed or delayed treatment when large volume pumps are used with certain intravenous infusion sets. Components that restrict flow, such as filters, Y-sites and valves, may reduce delivery accuracy and delay occlusion alarms.",
+  "sources": [
+   "news5631ddb8"
+  ]
+ },
+ "key": "news5631ddb8",
+ "source": [
+  "FDA, Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets, December 17, 2026",
+  "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+  "A"
+ ],
+ "asked": {
+  "checked": "2026-12-26",
+  "ok": true
+ }
+}
