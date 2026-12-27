@@ -112,3 +112,4 @@ Isolated from main at 69f60ba. No existing names or aliases matched. Keep human 
 * Add surgical studies of buprenorphine and link naloxone.
 * Add magnesium sulfate and link six relaxants and childbirth.
 * Trace decamethonium and the search for a related relaxant.
+* Add Fourneau’s amylocaine and link the early spinal anesthetics.

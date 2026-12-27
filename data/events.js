@@ -1279,5 +1279,14 @@ const EVENTS = [
     "asa",
     "dorkins"
   ]
+},
+{
+  id: "1903-amylocaine",
+  on: "1903",
+  kind: "Drug",
+  text: "Ernest Fourneau patents [[drug-amylocaine|amylocaine]] as Stovaine.",
+  sources: [
+    "drakeCoc"
+  ]
 }
 ];

@@ -256,6 +256,7 @@ const DRUGS = [
     The label lists cocaine as a Schedule II controlled substance.
 
     See also [[culture-sherlock-holmes|Sherlock Holmes]].
+    Ernest Fourneau based [[drug-amylocaine|amylocaine]] on the structure of cocaine.
   `,
   works: "Cocaine blocks the sodium channels of nerves, so they cannot pass on their signals.",
   dose: `
@@ -280,7 +281,7 @@ const DRUGS = [
     form: "Given as the hydrochloride salt. The base is drawn.",
     left: "Procaine overtook it as a local anesthetic"
   },
-  sources: [
+  sources: ["stovHist", 
     "asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc", "whoEml", "pc446220"
   ]
 },
@@ -301,6 +302,7 @@ const DRUGS = [
     Procaine remained the leading local anesthetic until [[drug-lidocaine|lidocaine]] went on sale in 1948.
 
     See also [[myth-allergy-to-local-anesthetic|allergy to local anesthetics]].
+    Procaine and [[drug-amylocaine|Stovaine]] helped spread the use of spinal anesthesia.
   `,
   works: "Procaine stops nerves from starting and passing on their signals.",
   dose: `
@@ -326,7 +328,7 @@ const DRUGS = [
     form: "Given as the hydrochloride salt. The base is drawn.",
     left: "Short effect, and unstable"
   },
-  sources: [
+  sources: ["brownRegional", 
     "reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss", "holmdahl", "biscop00",
     "procainDE", "whoEml", "pc4914"
   ]
@@ -3590,6 +3592,44 @@ const DRUGS = [
     "dorkins",
     "asa",
     "pc2968"
+  ]
+},
+{
+  id: "amylocaine",
+  name: "Amylocaine",
+  cls: "loc",
+  year: 1903,
+  yearIs: "patented",
+  who: "Ernest Fourneau",
+  status: "gone",
+  from: "cocaine",
+  spec: {
+    family: "Benzoate local anesthetic",
+    route: "Spinal",
+    maker: "May & Baker, Dagenham",
+    origin: "Based on cocaine",
+    aka: "Stovaine",
+    formula: "C14H21NO2"
+  },
+  one: "Ernest Fourneau used the structure of [[drug-cocaine|cocaine]] to design a local anesthetic called Stovaine.",
+  body: `
+    Fourneau patented amylocaine under that name in 1903.
+    It went on sale in France in 1904.
+    Alfred Einhorn made [[drug-procaine|procaine]] the next year.
+    The two drugs helped spread the use of [[tech-spinal|spinal anesthesia]].
+
+    In 1907 Albert Barker of University College Hospital in London reported on a heavy solution of Stovaine for spinal anesthesia.
+    His three papers covered 300 patients.
+    Doctors reported heart failure during long operations with amylocaine.
+  `,
+  works: "Amylocaine belongs to the local anesthetics. Drugs of this class block sodium channels to interrupt pain signals.",
+  sources: [
+    "stovHist",
+    "drakeCoc",
+    "brownRegional",
+    "asa",
+    "benzoChannel",
+    "pc10767"
   ]
 }
 ];
