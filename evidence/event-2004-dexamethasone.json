@@ -1,0 +1,3 @@
+[
+  {"part":"text","text":"Apfel and colleagues report that [[drug-dexamethasone|dexamethasone]] and [[drug-ondansetron|ondansetron]] each reduce sickness after surgery.","type":"claim","source":"apfel04","quote":"2004 Jun 10;350(24):2441-51. doi: 10.1056/NEJMoa032196.","checked":"2026-12-27","also":[{"source":"apfel04","quote":"Apfel CC(1), Korttila K, Abdalla M, Kerger H, Turan A, Vedder I, Zernak C, Danner K, Jokela R, Pocock SJ, Trenkler S, Kredel M, Biedler","checked":"2026-12-27"},{"source":"apfel04","quote":"RESULTS: Ondansetron, dexamethasone, and droperidol each reduced the risk of postoperative nausea and vomiting by about 26 percent.","checked":"2026-12-27"}]}
+]

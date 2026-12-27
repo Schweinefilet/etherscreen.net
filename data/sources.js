@@ -1543,5 +1543,10 @@ const SOURCES = {
   "rx0": ["DailyMed, spravato (esketamine hydrochloride) solution label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed","A"],
   "eskFlow": ["Långsjö and colleagues, cerebral blood flow under S-ketamine, 2005","https://pubmed.ncbi.nlm.nih.gov/16052107/","A"],
   "eskUK": ["Esketamine injection, UK product information","https://www.medicines.org.uk/emc/product/13194/smpc","A"],
-  "pc182137": ["PubChem, Esketamine, record 182137","https://pubchem.ncbi.nlm.nih.gov/compound/182137","B"]
+  "pc182137": ["PubChem, Esketamine, record 182137","https://pubchem.ncbi.nlm.nih.gov/compound/182137","B"],
+  "apfel04": ["Apfel and colleagues, six interventions for postoperative nausea, 2004","https://pubmed.ncbi.nlm.nih.gov/15190136/","A"],
+  "dexUK": ["Dexamethasone injection, UK product information","https://www.medicines.org.uk/emc/product/4659/smpc","A"],
+  "dexPK": ["Dexamethasone in horses, review of receptor action in the introduction","https://pmc.ncbi.nlm.nih.gov/articles/PMC13593757/","B"],
+  "rx1": ["DailyMed, dexamethasone sodium phosphate label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4680d517-ed5a-4137-819c-122ee962a464","A"],
+  "pc5743": ["PubChem, Dexamethasone, record 5743","https://pubchem.ncbi.nlm.nih.gov/compound/5743","B"]
 };

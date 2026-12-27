@@ -10857,6 +10857,152 @@
       "name": "Esketamine",
       "class": "Induction agent",
       "route": "Intravenous or intramuscular for anesthesia"
+    },
+    {
+      "id": "dexamethasone",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No onset found for this use in the UK and US injection labels."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No duration found for this use in the UK and US injection labels."
+          ]
+        },
+        "half_life": {
+          "value": "About 190 minutes in plasma",
+          "unit": "-",
+          "studied": "UK injection label",
+          "source": "dexUK",
+          "quote": "The biological half-life of dexamethasone in plasma is about 190 minutes.",
+          "compare": {
+            "n": 190,
+            "unit": "minutes",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No clearance found for this use in the UK and US injection labels."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume of distribution found for this use in the UK and US injection labels."
+          ]
+        },
+        "protein_binding": {
+          "value": "About 77%",
+          "unit": "-",
+          "studied": "Plasma",
+          "source": "dexUK",
+          "quote": "Binding of dexamethasone to plasma proteins is less than for most other corticosteroids and is estimated to be about 77%.",
+          "compare": {
+            "n": 77,
+            "unit": "%",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found for this use in the UK and US injection labels."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "No metabolism found for this use in the UK and US injection labels."
+          ]
+        },
+        "elimination": {
+          "value": "Up to 65% in urine in 24 hours",
+          "unit": "-",
+          "studied": "UK injection label",
+          "source": "dexUK",
+          "quote": "Up to 65% of a dose is excreted in the urine in 24 hours, the rate of excretion being increased following concomitant administration of phenytoin."
+        },
+        "target": {
+          "value": "Glucocorticoid receptor",
+          "unit": "-",
+          "studied": "Steroid action",
+          "source": "dexPK",
+          "quote": "It acts by specifically binding to glucocorticoid receptors (GR), subsequently inhibiting the production of proinflammatory cytokines and thereby exerting potent anti-inflammatory and immunosuppressive effects."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "Heart failure reported in susceptible patients",
+          "unit": "-",
+          "studied": "Corticosteroid treatment",
+          "source": "dexUK",
+          "quote": "Fluid and electrolyte disturbances: Sodium retention, fluid retention, congestive heart failure in susceptible patients, potassium loss, hypokalaemic alkalosis, hypertension, increased calcium excretion (see 'Special warnings",
+          "direction": "organ"
+        },
+        "lungs": {
+          "value": "Reports of pulmonary embolism",
+          "unit": "-",
+          "studied": "Corticosteroid treatment",
+          "source": "dexUK",
+          "quote": "Multiple myeloma patients treated with lenalidomide or thalidomide in combination with dexamethasone have an increased risk of thromboembolic events including deep vein thrombosis and pulmonary",
+          "direction": "organ"
+        },
+        "brain": {
+          "value": "not found",
+          "note": [
+            "No brain effect found for this use in the UK and US injection labels."
+          ],
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "Stronger steroid effects with cirrhosis",
+          "unit": "-",
+          "studied": "Patients with cirrhosis",
+          "source": "rx1",
+          "quote": "There is an enhanced effect of corticosteroids in patients with hypothyroidism and in those with cirrhosis.",
+          "direction": "drug"
+        },
+        "kidney": {
+          "value": "Up to 65% excreted in urine within a day",
+          "unit": "-",
+          "studied": "UK injection label",
+          "source": "dexUK",
+          "quote": "Up to 65% of a dose is excreted in the urine in 24 hours, the rate of excretion being increased following concomitant administration of phenytoin.",
+          "direction": "drug"
+        },
+        "uterus": {
+          "value": "Readily crosses the placenta",
+          "unit": "-",
+          "studied": "Pregnancy",
+          "source": "dexUK",
+          "quote": "placenta varies between individual drugs, however, dexamethasone readily crosses the placenta.",
+          "direction": "pregnancy"
+        }
+      },
+      "plain": "A steroid, dexamethasone, cut the risk of nausea and vomiting after surgery by about a quarter in a large trial.",
+      "name": "Dexamethasone",
+      "class": "Antiemetic",
+      "route": "Intravenous or intramuscular"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -10986,6 +11132,9 @@
     "kopacz-2000-anesth-analg",
     "rx0",
     "eskUK",
-    "eskFlow"
+    "eskFlow",
+    "dexUK",
+    "dexPK",
+    "rx1"
   ]
 }

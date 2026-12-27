@@ -1197,5 +1197,14 @@ const EVENTS = [
   sources: [
     "eskFlow"
   ]
+},
+{
+  id: "2004-dexamethasone",
+  on: "2004",
+  kind: "Drug",
+  text: "Apfel and colleagues report that [[drug-dexamethasone|dexamethasone]] and [[drug-ondansetron|ondansetron]] each reduce sickness after surgery.",
+  sources: [
+    "apfel04"
+  ]
 }
 ];

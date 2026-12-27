@@ -2046,6 +2046,7 @@ const DRUGS = [
     Before the patent ran out, it sold for a billion dollars a year.
     Like droperidol and [[drug-methadone|methadone]], it can disturb the rhythm of the heart.
     Before it there were older drugs such as [[drug-chlorpromazine|chlorpromazine]].
+    A trial in 2004 found a similar reduction in sickness with [[drug-dexamethasone|dexamethasone]].
   `,
   works: "Ondansetron blocks one type of serotonin receptor, 5-HT3, on the nerves that signal nausea.",
   dose: `
@@ -2066,7 +2067,7 @@ const DRUGS = [
       The drug itself is drawn, and the drawing does not separate them.
     `
   },
-  sources: [
+  sources: ["apfel04", 
     "sangerEm", "labOnd", "asa", "leeser91", "alon92", "apsfDrop", "labMtd", "labCpz", "labZof", "whoEml",
     "pc4595"
   ]
@@ -3292,6 +3293,47 @@ const DRUGS = [
     "eskFlow",
     "eskUK",
     "pc182137"
+  ]
+},
+{
+  id: "dexamethasone",
+  name: "Dexamethasone",
+  cls: "eme",
+  year: 2004,
+  yearIs: "trial of six interventions",
+  who: "C. C. Apfel",
+  status: "use",
+  spec: {
+    family: "Glucocorticoid",
+    route: "Intravenous or intramuscular",
+    approvals: "United Kingdom, 2006 for the hameln injection",
+    who: "Listed in 2025",
+    form: "The injection contains dexamethasone sodium phosphate. The drawing shows dexamethasone.",
+    formula: "C22H29FO5"
+  },
+  one: "A steroid, dexamethasone, cut the risk of nausea and vomiting after surgery by about a quarter in a large trial.",
+  body: `
+    In 2004 C.
+    C.
+    Apfel and colleagues reported on 5,199 patients at high risk of sickness after surgery.
+    The trial tested six ways to prevent it.
+    For 4,123 of the patients the researchers drew from 64 possible combinations.
+    They counted nausea and vomiting in the first 24 hours.
+
+    Dexamethasone, [[drug-ondansetron|ondansetron]] and [[drug-droperidol|droperidol]] each cut the risk by about 26%.
+    The effects were independent of one another.
+    Even the choice of anesthetic mattered.
+    [[drug-propofol|Propofol]] cut the risk by 19% compared with an inhaled anesthetic.
+  `,
+  works: "Dexamethasone binds to the glucocorticoid receptor. This reduces the production of proteins that promote inflammation.",
+  dose: "To prevent nausea and vomiting after surgery, 4 mg in the Apfel trial.",
+  sources: [
+    "apfel04",
+    "dexUK",
+    "dexPK",
+    "rx1",
+    "whoEml",
+    "pc5743"
   ]
 }
 ];
