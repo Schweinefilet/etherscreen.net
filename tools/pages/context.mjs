@@ -89,11 +89,11 @@ export function context(d, { links, ledger, SITE }) {
     `<span class="lab${striped(cls)}" style="background:${d.CLASSES[cls][1]}">${d.CLASSES[cls][0]}</span>`;
   const label = (cls, name, under) =>
     `<div class="syr${striped(cls)}" style="background:${d.CLASSES[cls][1]}">${name}${under}</div>`;
-  // The syringe label of a drug. On the drug's own page the name on it is the title of the page.
+  // The syringe label of a drug. On the drug's own page the name on it is the title of the page, elsewhere it leads there.
   const syringe = (x, title = false) =>
     label(
       x.cls,
-      title ? `<h1 tabindex="-1">${x.name}</h1>` : `<b>${x.name}</b>`,
+      title ? `<h1 tabindex="-1">${x.name}</h1>` : `<b><a href="${href('drug-' + x.id)}">${x.name}</a></b>`,
       `<span><i>${d.CLASSES[x.cls][0]}</i><i>${x.year}</i></span>`
     );
 

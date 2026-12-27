@@ -2,6 +2,10 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Link on the drug of the day, December 27, 2026
+
+At the owner’s ask, the drug’s name on the label on the front page now opens its entry (`syringe` in `tools/pages/context.mjs`). It is underlined on hover and keyboard focus. Clicked it in Chrome at 320 and 1280 pixels, and all 98 cards lead to a page that exists. Gates 6, 9, 10 and 11 stopped on a detached browser frame in the first run and passed in a rerun. The other 12 passed the first time. No release.
+
 ## Drug batch instructions, December 26, 2026
 
 Added [the owner’s 16 rules](docs/drug-batches.md) verbatim. No site changes. Before the next drug batch, resolve rule 15 with the instruction in AGENTS.md to work and push on main.

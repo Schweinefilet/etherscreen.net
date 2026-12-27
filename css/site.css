@@ -536,6 +536,14 @@ tbody tr:hover {
   padding: 10px;
   overflow-wrap: anywhere;
 }
+.syr b a {
+  color: inherit;
+  text-decoration: none;
+}
+.syr b a:hover,
+.syr b a:focus-visible {
+  text-decoration: underline;
+}
 .syr span {
   display: flex;
   justify-content: space-between;
