@@ -6,6 +6,12 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 
 `live` is at ebc1532, released at the owner’s ask. It holds everything below. All 16 gates passed on that commit. All 555 pages and the scripts, styles and data files on the public site were the same as the build afterward.
 
+## The cloth tries again, December 27, 2026
+
+On the owner’s phone some reloads showed the still picture in place of the live cloth. `js/drape.js` had one try per visit, and any hiccup kept the picture. At the owner’s ask it now tries up to three more times, rebuilds after the browser takes the WebGL context away, gives its graphics memory back when the reader leaves, and comes back with the back button. Touch devices draw at two pixels to a point at most, not three. The look, the pose and the feel are unchanged.
+
+Forced each failure in Chromium at 390 pixels: a lost context, a refused one, a failed picture and a failed `drape.json`. Each came back, and a phone that always refuses keeps the picture. Not tried on a real phone, so the cause there is inferred.
+
 ## Link on the drug of the day, December 27, 2026
 
 At the owner’s ask, the drug’s name on the label on the front page now opens its entry (`syringe` in `tools/pages/context.mjs`). It is underlined on hover and keyboard focus. Clicked it in Chrome at 320 and 1280 pixels, and all 98 cards lead to a page that exists. Gates 6, 9, 10 and 11 stopped on a detached browser frame in the first run and passed in a rerun. The other 12 passed the first time.

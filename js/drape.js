@@ -1,8 +1,8 @@
 // The cloth in the header, live. The page shows a path traced picture of it (img/drape.webp). This file lays the same cloth, in the same pose, over
 // that picture, lets a hand move it, and traces new light and shade while it moves. At rest the two look alike.
-// Without WebGL 2, with reduced motion or with forced colors, the picture stays and nothing here runs.
+// Without WebGL 2, with reduced motion or with forced colors, the picture stays. When something fails on the way it tries again a few times.
 {
-const box = document.querySelector('.screen'), calm = matchMedia('(prefers-reduced-motion: reduce)'), forced = matchMedia('(forced-colors: active)');
+const box = document.querySelector('.screen'), calm = matchMedia('(prefers-reduced-motion: reduce)'), forced = matchMedia('(forced-colors: active)'), coarse = matchMedia('(pointer: coarse)'); // a phone gets two pixels to a point, not three, to save graphics memory
 const STEP = 6, EDGE = 6, OVER = 90, HANG = 360, TALL = 372, ATLAS = 412; // pixels between points, spare columns at each side, room under the header
 
 /* The pose, from js/drape.json */
@@ -178,14 +178,24 @@ const KEEP = HEAD + `in vec2 uv; uniform sampler2D scene, now; out vec4 o; void 
 // The cloth's shadow on the page behind it.
 const SHADOW = HEAD + `in vec2 uv; uniform sampler2D scene; uniform vec2 room; out vec4 o; void main(){ float s = 0.; for(int i=0;i<20;i++){ float r = sqrt((float(i)+.5)/20.)*9., a = 2.399963*float(i); s += texture(scene, uv+vec2(-4.+r*cos(a), 6.+r*sin(a))/room).a; } o = vec4(0, 0, 0, s/20.*.5); }`;
 
-const start = async () => {
-  const canvas = document.createElement('canvas'), gl = canvas.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true, powerPreference: 'low-power' });
-  if (!gl || !gl.getExtension('EXT_color_buffer_float')) return;
-  canvas.setAttribute('aria-hidden', 'true');
-  const url = getComputedStyle(box, '::before').backgroundImage.match(/url\("?(.+?)"?\)/)?.[1]; if (!url) return;
+// The picture and the pose, loaded once and kept for a rebuild. A failed load is forgotten, so that the next try asks again.
+let loaded = null, greeted = false;
+const load = () => loaded ??= (async () => {
+  const url = getComputedStyle(box, '::before').backgroundImage.match(/url\("?(.+?)"?\)/)?.[1]; if (!url) throw Error('no picture');
   const picture = new Image(); picture.src = url;
   const [pose] = await Promise.all([fetch('/js/drape.json').then(r => r.json()), picture.decode(), document.fonts.ready]);
-  pose.depth = unpack(pose.z); const offU = unpack(pose.u), offV = unpack(pose.v);
+  pose.depth = unpack(pose.z); return { picture, pose, offU: unpack(pose.u), offV: unpack(pose.v) };
+})().catch(e => { loaded = null; throw e; });
+
+// Builds one live cloth. It lasts until `signal` aborts, which also hands the graphics memory back. `lost` is called when the browser takes the context away.
+const start = async (signal, lost) => {
+  const { picture, pose, offU, offV } = await load(); if (signal.aborted) return;
+  const canvas = document.createElement('canvas'), gl = canvas.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true, powerPreference: 'low-power' });
+  if (!gl) throw Error('no WebGL 2 context');
+  const release = gl.getExtension('WEBGL_lose_context'); signal.addEventListener('abort', () => release?.loseContext());
+  canvas.addEventListener('webglcontextlost', lost, { signal });
+  if (!gl.getExtension('EXT_color_buffer_float')) throw Error('no float targets');
+  canvas.setAttribute('aria-hidden', 'true');
 
   const program = (vs, fs) => {
     const P = gl.createProgram();
@@ -227,7 +237,7 @@ const start = async () => {
     gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.bindTexture(gl.TEXTURE_2D, ink); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, c); 
   };
   const fit = () => {
-    const w = box.clientWidth, d = Math.min(devicePixelRatio || 1, 3, 4096 / w); if (!w || w === wide && d === dpr) return; wide = w; dpr = d;
+    const w = box.clientWidth, d = Math.min(devicePixelRatio || 1, coarse.matches ? 2 : 3, 4096 / w); if (!w || w === wide && d === dpr) return; wide = w; dpr = d;
     canvas.width = Math.round(w * d); canvas.height = Math.round((HANG + OVER) * d); canvas.style.height = HANG + OVER + 'px';
     for (const f of spare) f(); held = null; cloth = sheet(pose, w);
     net = texture(cloth.nx, cloth.ny, gl.RGBA32F, gl.RGBA, gl.FLOAT, gl.NEAREST, cloth.delta()); ink = texture(0, 0, 0, 0, 0, gl.LINEAR);
@@ -251,23 +261,44 @@ const start = async () => {
   };
   const wake = () => { if (!frame && !document.hidden) { clock = performance.now(); frame = requestAnimationFrame(tick); } };
   const spot = e => { const r = box.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-  box.addEventListener('pointerdown', e => { if (e.button) return; const [x, y] = spot(e); held = { x, y, id: e.pointerId, moved: false }; if (!e.target.closest('a')) { cloth.grab(x, y); cloth.pull(0, 0); held.on = true; box.classList.add('held'); wake(); } });
+  box.addEventListener('pointerdown', e => { if (e.button) return; const [x, y] = spot(e); held = { x, y, id: e.pointerId, moved: false }; if (!e.target.closest('a')) { cloth.grab(x, y); cloth.pull(0, 0); held.on = true; box.classList.add('held'); wake(); } }, { signal });
   addEventListener('pointermove', e => {
     if (held && e.pointerId === held.id) {
       const [x, y] = spot(e); if (!held.on && Math.hypot(x - held.x, y - held.y) > 5) { cloth.grab(held.x, held.y); held.on = true; box.classList.add('held'); }
       if (held.on) { if (Math.hypot(x - held.x, y - held.y) > 5) held.moved = true; cloth.pull(x - held.x, y - held.y); wake(); }
     } else if (box.contains(e.target)) { const [x, y] = spot(e); if (last) { const dx = x - last[0], dy = y - last[1]; if (dx || dy) { cloth.brush(x, y, dx, dy); wake(); } } last = [x, y]; } else last = null;
-  }, { passive: true });
+  }, { passive: true, signal });
   let dragged = false; const drop = e => { if (!held || e.pointerId !== held.id) return; dragged = held.moved; setTimeout(() => { dragged = false; }); held = last = null; cloth.drop(); box.classList.remove('held'); wake(); };
-  addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
-  box.addEventListener('click', e => { if (dragged) { e.preventDefault(); e.stopPropagation(); } }, true); // a pull on the name is not a click on it
-  box.addEventListener('dragstart', e => e.preventDefault());
+  addEventListener('pointerup', drop, { signal }); addEventListener('pointercancel', drop, { signal });
+  box.addEventListener('click', e => { if (dragged) { e.preventDefault(); e.stopPropagation(); } }, { capture: true, signal }); // a pull on the name is not a click on it
+  box.addEventListener('dragstart', e => e.preventDefault(), { signal });
 
-  const stop = () => { cancelAnimationFrame(frame); frame = 0; seen.disconnect(); canvas.remove(); box.classList.remove('live', 'held'); };
-  canvas.addEventListener('webglcontextlost', stop); calm.addEventListener('change', stop); forced.addEventListener('change', stop);
-  const seen = new ResizeObserver(() => { fit(); });
-  fit(); box.prepend(canvas); seen.observe(box); new MutationObserver(() => { write(); draw(1); }).observe(box.querySelector('.top'), { childList: true, subtree: true, characterData: true });
-  requestAnimationFrame(() => box.classList.add('live')); gust = 0; wake();
+  const seen = new ResizeObserver(() => { fit(); }), words = new MutationObserver(() => { write(); draw(1); });
+  signal.addEventListener('abort', () => { cancelAnimationFrame(frame); frame = 0; seen.disconnect(); words.disconnect(); canvas.remove(); box.classList.remove('live', 'held'); });
+  fit(); if (!cloth || gl.isContextLost()) throw Error('the context was lost while starting');
+  box.prepend(canvas); seen.observe(box); words.observe(box.querySelector('.top'), { childList: true, subtree: true, characterData: true });
+  requestAnimationFrame(() => { if (!signal.aborted) box.classList.add('live'); }); if (!greeted) { greeted = true; gust = 0; } wake();
 };
-if (box && !calm.matches && !forced.matches) start().catch(e => { box.classList.remove('live'); console.warn('The header stays a picture:', e.message); });
+
+/* Keeping it alive. Phones refuse or take back a context when graphics memory is short, and often give one a moment later. */
+const WAITS = [300, 1500, 5000]; // milliseconds before each new try, then the picture stays
+let life = null, tries = 0, timer = 0, due = false;
+const end = () => { clearTimeout(timer); due = false; life?.abort(); life = null; };
+const begin = () => {
+  end(); if (calm.matches || forced.matches || !window.WebGL2RenderingContext) return;
+  const mine = life = new AbortController();
+  const again = why => {
+    if (mine.signal.aborted) return; end();
+    if (tries === WAITS.length) { console.warn('The header stays a picture:', why); return; }
+    timer = setTimeout(() => { if (document.hidden) due = true; else begin(); }, WAITS[tries++]);
+  };
+  start(mine.signal, () => again('the context was lost')).then(() => { if (!mine.signal.aborted) timer = setTimeout(() => { tries = 0; }, 60000); }, e => again(e.message)); // a minute without trouble earns the tries back
+};
+if (box) {
+  begin();
+  document.addEventListener('visibilitychange', () => { if (due && !document.hidden) begin(); });
+  addEventListener('pagehide', end); // so that the next page does not have to wait for this one's memory
+  addEventListener('pageshow', e => { if (e.persisted) { tries = 0; begin(); } });
+  calm.addEventListener('change', begin); forced.addEventListener('change', begin);
+}
 }
