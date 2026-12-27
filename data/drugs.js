@@ -20,6 +20,7 @@ const CLASSES = {
   ben: ['Benzodiazepine', '#ff9a3c'],
   ban: ['Benzodiazepine antagonist', 'repeating-linear-gradient(135deg,#ff9a3c 0 9px,#fff 9px 18px)'],
   vas: ['Vasopressor', '#c9a4de'],
+  bet: ['Beta blocker', '#d49b6c'],
   ach: ['Anticholinergic', '#a4d65e'],
   eme: ['Antiemetic', '#f6b49a'],
   loc: ['Local anesthetic', '#c3c7c9'],
@@ -2709,6 +2710,7 @@ const DRUGS = [
     A related relaxant, [[drug-cisatracurium|cisatracurium]], does not need the enzyme.
 
     See also [[drug-gantacurium|gantacurium]].
+    The beta blocker [[drug-esmolol|esmolol]] can prolong the block.
   `,
   works: "Mivacurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: "For healthy adults, 0.07 to 0.25 mg/kg by vein. The block then lasts about 13 to 23 minutes.",
@@ -2729,8 +2731,8 @@ const DRUGS = [
     `
   },
   sources: [
-    "miva88", "mivaUk", "mivaHist", "miva89", "mivaLab", "mivaLong", "mivaFr", "cisLab", "savMiva", "mivaFda",
-    "whoEml", "pc5281042"
+    "rx4", "miva88", "mivaUk", "mivaHist", "miva89", "mivaLab", "mivaLong", "mivaFr", "cisLab", "savMiva",
+    "mivaFda", "whoEml", "pc5281042"
   ]
 },
 {
@@ -3369,5 +3371,35 @@ const DRUGS = [
   works: "Oxytocin raises the calcium level inside the muscle cells of the uterus, making them contract.",
   dose: "To control uterine bleeding after childbirth, 10 units into a muscle after delivery of the placenta.",
   sources: ["rx3", "oxVas", "oxSeq", "whoEml", "pc439302"]
+},
+{
+  id: "esmolol", name: "Esmolol", cls: "bet", year: 1986, yearIs: "approved in the US", who: "J. P. Ebert",
+  status: "use",
+  spec: {
+    family: "Selective beta 1 blocker",
+    route: "Intravenous",
+    approvals: "United States, 1986",
+    aka: "Brevibloc",
+    maker: "Baxter, packager",
+    form: `
+      The injection contains the hydrochloride.
+      The drawing shows the base without separating its two mirror forms.
+    `,
+    formula: "C16H25NO4"
+  },
+  one: "Red blood cells break down esmolol, a beta blocker with a half-life of about nine minutes.",
+  body: `
+    Esmolol won approval in the [[country-united-states|United States]] in 1986.
+    In 1989 J. P. Ebert and colleagues compared esmolol, [[drug-fentanyl|fentanyl]] and a placebo in 60 surgical patients.
+    They measured the response to looking at the larynx for 30 seconds and then putting a tube into the windpipe.
+    Esmolol limited the rise in heart rate.
+    Fentanyl brought the rate below its starting point.
+    Esmolol preserved blood pressure better.
+
+    Esmolol also prolongs the muscle block from [[drug-sux|succinylcholine]] and [[drug-mivacurium|mivacurium]].
+  `,
+  works: "It blocks mainly beta 1 receptors in heart muscle and slows the heart.",
+  dose: "For immediate control of a fast heart rate or high blood pressure during or after surgery, 1 mg/kg over 30 seconds, followed if needed by 150 micrograms/kg/min.",
+  sources: ["rx4", "esmInt", "pc59768"]
 }
 ];

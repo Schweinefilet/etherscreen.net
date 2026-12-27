@@ -11299,6 +11299,169 @@
       "name": "Oxytocin",
       "class": "Other",
       "route": "Intravenous infusion or intramuscular injection"
+    },
+    {
+      "id": "esmolol",
+      "fields": {
+        "onset": {
+          "value": "Rapid",
+          "unit": "-",
+          "studied": "Intravenous",
+          "source": "rx4",
+          "quote": "-selective (cardioselective) adrenergic receptor blocking agent with rapid onset, a very short duration of action, and no significant intrinsic sympathomimetic or membrane stabilizing activity at"
+        },
+        "duration": {
+          "value": "Substantial recovery 10 to 20 minutes after infusion stops",
+          "unit": "-",
+          "studied": "Beta blockade",
+          "source": "rx4",
+          "quote": "After termination of infusion, substantial recovery from beta blockade is observed in 10‑20 minutes."
+        },
+        "half_life": {
+          "value": "About 9 minutes",
+          "unit": "-",
+          "studied": "After intravenous infusion",
+          "source": "rx4",
+          "quote": "Its elimination half-life after intravenous infusion is approximately 9 minutes.",
+          "compare": {
+            "n": 9,
+            "unit": "minutes",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "clearance": {
+          "value": "20",
+          "unit": "L/kg/h",
+          "studied": "Total body clearance, approximate",
+          "source": "rx4",
+          "quote": "Total body clearance in man was found to be about 20 L/kg/hr, which is greater than cardiac output; thus the metabolism of esmolol is not",
+          "compare": {
+            "n": 20,
+            "unit": "L/kg/h",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume of distribution found for this use in the Brevibloc label."
+          ]
+        },
+        "protein_binding": {
+          "value": "55%",
+          "unit": "-",
+          "studied": "Human plasma",
+          "source": "rx4",
+          "quote": "BREVIBLOC injection has been shown to be 55% bound to human plasma protein, while the acid metabolite is only 10% bound.",
+          "compare": {
+            "n": 55,
+            "unit": "%",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found for this use in the Brevibloc label."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "Enzymes in red blood cells split the ester bond",
+          "unit": "-",
+          "studied": "Human blood",
+          "source": "rx4",
+          "quote": "of the ester linkage, chiefly by the esterases in the cytosol of red blood cells and not by plasma cholinesterases or red cell membrane acetylcholinesterase."
+        },
+        "elimination": {
+          "value": "Less than 2% unchanged in urine",
+          "unit": "-",
+          "studied": "Brevibloc label",
+          "source": "rx4",
+          "quote": "Consistent with the high rate of blood-based metabolism of esmolol, less than 2% of the drug is excreted unchanged in the urine."
+        },
+        "target": {
+          "value": "Mainly beta 1 receptors",
+          "unit": "-",
+          "studied": "Heart muscle",
+          "source": "rx4",
+          "quote": "BREVIBLOC injection inhibits the beta 1 receptors located chiefly in cardiac muscle, but this preferential effect is not absolute and at higher doses it begins"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "Slows the heart at rest and during exercise",
+          "unit": "-",
+          "studied": "Healthy volunteers",
+          "source": "rx4",
+          "quote": "beta blocking activity of BREVIBLOC injection, showing reduction in heart rate at rest and during exercise, and attenuation of isoproterenol-induced increases in heart rate.",
+          "direction": "organ"
+        },
+        "lungs": {
+          "value": "No significant increase in airway resistance versus placebo",
+          "unit": "-",
+          "studied": "Ten patients with mild asthma",
+          "source": "rx4",
+          "quote": "The relative cardioselectivity of BREVIBLOC injection was demonstrated in 10 mildly asthmatic patients.",
+          "also": [
+            {
+              "source": "rx4",
+              "quote": "Infusions of BREVIBLOC injection 100, 200 and 300 mcg/kg/min produced no significant increases in specific airway resistance compared to placebo."
+            }
+          ],
+          "direction": "organ"
+        },
+        "brain": {
+          "value": "Dizziness with low blood pressure",
+          "unit": "-",
+          "studied": "Patients with low blood pressure",
+          "source": "rx4",
+          "quote": "The hypotension was symptomatic (mainly hyperhidrosis or dizziness) in about 12% of patients, and therapy was discontinued in about 11% of patients, about half of",
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "Red blood cells break down esmolol even with liver impairment",
+          "unit": "-",
+          "studied": "Hepatic impairment section",
+          "source": "rx4",
+          "quote": "BREVIBLOC injection is metabolized by red-blood cell esterases [see Clinical Pharmacology (12) ].",
+          "direction": "drug"
+        },
+        "kidney": {
+          "value": "Similar plasma levels with and without kidney failure",
+          "unit": "-",
+          "studied": "Dialysis patients and controls after four hours",
+          "source": "rx4",
+          "quote": "of esmolol are similar in subjects with normal renal function and in patients with ESRD on dialysis.",
+          "direction": "drug"
+        },
+        "uterus": {
+          "value": "Slow fetal heart rate reported",
+          "unit": "-",
+          "studied": "Late pregnancy or delivery",
+          "source": "rx4",
+          "quote": "delivery has been reported to cause fetal bradycardia, which continued after termination of drug infusion.",
+          "direction": "pregnancy"
+        }
+      },
+      "plain": "Red blood cells break down esmolol, a beta blocker with a half-life of about nine minutes.",
+      "name": "Esmolol",
+      "class": "Beta blocker",
+      "route": "Intravenous"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -11433,6 +11596,7 @@
     "dexPK",
     "rx1",
     "rx2",
-    "rx3"
+    "rx3",
+    "rx4"
   ]
 }

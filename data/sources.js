@@ -1557,5 +1557,9 @@ const SOURCES = {
   "rx3": ["DailyMed, pitocin (oxytocin) label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad","A"],
   "oxVas": ["Electrophoretic studies of oxytocin and vasopressin","https://pubmed.ncbi.nlm.nih.gov/13117882/","A"],
   "oxSeq": ["Du Vigneaud and colleagues, the sequence of oxytocin","https://pubmed.ncbi.nlm.nih.gov/13129273/","A"],
-  "pc439302": ["PubChem, Oxytocin, record 439302","https://pubchem.ncbi.nlm.nih.gov/compound/439302","B"]
+  "pc439302": ["PubChem, Oxytocin, record 439302","https://pubchem.ncbi.nlm.nih.gov/compound/439302","B"],
+  labelCopper: ["Shamrock, syringe labels coded to ASTM colors", "https://www.shamrocklabels.com/wp-content/uploads/2017/08/Central-Service-Catalog-.pdf", "C"],
+  "rx4": ["DailyMed, brevibloc (esmolol hydrochloride) label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=220a07b8-5c68-41a3-8705-fd91f14c50b4","A"],
+  "esmInt": ["Fentanyl and esmolol at laryngoscopy","https://pubmed.ncbi.nlm.nih.gov/2566391/","A"],
+  "pc59768": ["PubChem, Esmolol, record 59768","https://pubchem.ncbi.nlm.nih.gov/compound/59768","B"]
 };

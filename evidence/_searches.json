@@ -200,5 +200,23 @@
    "on": "2026-12-27",
    "where": "DailyMed, pitocin (oxytocin) label, Electrophoretic studies of oxytocin and vasopressin, Du Vigneaud and colleagues, the sequence of oxytocin, WHO Model List of Essential Medicines, 24th list, 2025 (PDF), PubChem, Oxytocin, record 439302, WHO 24th list and the Australian Society timeline"
   }
+ },
+ "drug-esmolol": {
+  "made": {
+   "on": "2026-12-27",
+   "where": "DailyMed, brevibloc (esmolol hydrochloride) label, Fentanyl and esmolol at laryngoscopy, PubChem, Esmolol, record 59768, WHO 24th list and the Australian Society timeline"
+  },
+  "firstPatient": {
+   "on": "2026-12-27",
+   "where": "DailyMed, brevibloc (esmolol hydrochloride) label, Fentanyl and esmolol at laryngoscopy, PubChem, Esmolol, record 59768, WHO 24th list and the Australian Society timeline"
+  },
+  "who": {
+   "on": "2026-12-27",
+   "where": "DailyMed, brevibloc (esmolol hydrochloride) label, Fentanyl and esmolol at laryngoscopy, PubChem, Esmolol, record 59768, WHO 24th list and the Australian Society timeline"
+  },
+  "origin": {
+   "on": "2026-12-27",
+   "where": "DailyMed, brevibloc (esmolol hydrochloride) label, Fentanyl and esmolol at laryngoscopy, PubChem, Esmolol, record 59768, WHO 24th list and the Australian Society timeline"
+  }
  }
 }

@@ -1224,5 +1224,14 @@ const EVENTS = [
   sources: [
     "oxSeq"
   ]
+},
+{
+  id: "1986-esmolol",
+  on: "1986",
+  kind: "Drug",
+  text: "The United States approves the beta blocker [[drug-esmolol|esmolol]].",
+  sources: [
+    "rx4"
+  ]
 }
 ];
