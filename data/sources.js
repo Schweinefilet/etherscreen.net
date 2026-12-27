@@ -1579,5 +1579,6 @@ const SOURCES = {
   "torsadesMg": ["Tzivoni and colleagues, magnesium sulfate for torsade de pointes, 1988","https://pubmed.ncbi.nlm.nih.gov/3338130/","A"],
   "magpieTrial": ["Magpie Trial Collaborative Group, magnesium sulfate in preeclampsia, 2002","https://pubmed.ncbi.nlm.nih.gov/12057549/","A"],
   "pc24083": ["PubChem, Magnesium sulfate, record 24083","https://pubchem.ncbi.nlm.nih.gov/compound/24083","B"],
-  "mgPK": ["Population pharmacokinetics of magnesium sulfate in preeclampsia, 2020","https://pubmed.ncbi.nlm.nih.gov/32642964/","A"]
+  "mgPK": ["Population pharmacokinetics of magnesium sulfate in preeclampsia, 2020","https://pubmed.ncbi.nlm.nih.gov/32642964/","A"],
+  "pc2968": ["PubChem, Decamethonium, record 2968","https://pubchem.ncbi.nlm.nih.gov/compound/2968","B"]
 };

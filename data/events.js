@@ -1269,5 +1269,15 @@ const EVENTS = [
   sources: [
     "rx8"
   ]
+},
+{
+  id: "1948-decamethonium",
+  on: "1948",
+  kind: "Drug",
+  text: "Two groups describe the muscle relaxant [[drug-decamethonium|decamethonium]].",
+  sources: [
+    "asa",
+    "dorkins"
+  ]
 }
 ];

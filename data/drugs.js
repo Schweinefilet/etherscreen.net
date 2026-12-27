@@ -618,6 +618,7 @@ const DRUGS = [
 {
   id: "sux", name: "Succinylcholine", cls: "rel", year: 1951, yearIs: "first clinical trials",
   who: "Daniel Bovet, Stephen Thesleff and others", status: "use",
+  from: "decamethonium",
   one: "Injected into a vein, the muscle relaxant succinylcholine starts within a minute and lasts about five.",
   body: `
     Reid Hunt tested it on animals in 1906, but he had already given them curare, so he did not see that it paralyzed.
@@ -630,6 +631,7 @@ const DRUGS = [
     Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it.
     [[drug-rapacuronium|Rapacuronium]] was meant to do the same job, but it was [[case-rapacuronium|withdrawn]] in 2001.
     [[drug-magnesium-sulfate|Magnesium sulfate]] can prolong the paralysis.
+    Researchers studied it because its two nitrogen atoms have the same spacing as those in [[drug-decamethonium|decamethonium]].
   `,
   works: `
     Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle, and no new signal gets through while enough of it stays there.
@@ -3553,6 +3555,41 @@ const DRUGS = [
     "whoEml",
     "pc24083",
     "mgPK"
+  ]
+},
+{
+  id: "decamethonium",
+  name: "Decamethonium",
+  cls: "rel",
+  year: 1948,
+  yearIs: "described",
+  who: "Richard Barlow, Harry Ing, William Paton, Eleanor Zaimis",
+  status: "gone",
+  spec: {
+    family: "Depolarizing muscle relaxant",
+    firstPatient: "Clinical use reported in 1949",
+    replacedBy: "[[drug-sux|Succinylcholine]]",
+    form: "The drawing shows the ion with two positive charges.",
+    formula: "C16H38N2+2"
+  },
+  one: "The success of decamethonium helped turn researchers toward another muscle relaxant, [[drug-sux|succinylcholine]].",
+  body: `
+    Two British groups described decamethonium in 1948.
+    Richard Barlow and Harry Ing worked at Oxford.
+    William Paton and Eleanor Zaimis worked at the National Institute of Medical Research.
+    Organe and colleagues reported trials in people in 1949.
+
+    Ing showed his students what decamethonium and [[drug-curare|tubocurarine]] had in common.
+    Ten atoms separated their two charged nitrogen atoms.
+    The same spacing made succinylcholine a promising candidate.
+    Its short action counted against it at first.
+    Researchers wanted a drug that lasted a long time.
+  `,
+  works: "Decamethonium opens ion channels where the nerve meets the muscle and then blocks them.",
+  sources: [
+    "dorkins",
+    "asa",
+    "pc2968"
   ]
 }
 ];
