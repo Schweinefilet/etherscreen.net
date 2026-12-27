@@ -2,9 +2,13 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Release, December 27, 2026
+
+`live` is at ebc1532, released at the owner’s ask. It holds everything below. All 16 gates passed on that commit. All 555 pages and the scripts, styles and data files on the public site were the same as the build afterward.
+
 ## Link on the drug of the day, December 27, 2026
 
-At the owner’s ask, the drug’s name on the label on the front page now opens its entry (`syringe` in `tools/pages/context.mjs`). It is underlined on hover and keyboard focus. Clicked it in Chrome at 320 and 1280 pixels, and all 98 cards lead to a page that exists. Gates 6, 9, 10 and 11 stopped on a detached browser frame in the first run and passed in a rerun. The other 12 passed the first time. No release.
+At the owner’s ask, the drug’s name on the label on the front page now opens its entry (`syringe` in `tools/pages/context.mjs`). It is underlined on hover and keyboard focus. Clicked it in Chrome at 320 and 1280 pixels, and all 98 cards lead to a page that exists. Gates 6, 9, 10 and 11 stopped on a detached browser frame in the first run and passed in a rerun. The other 12 passed the first time.
 
 ## Drug batch instructions, December 26, 2026
 
@@ -37,7 +41,7 @@ The first source review found one error in 40. The ketorolac kidney exclusion is
 ## Previous state, December 26, 2026
 
 - The site had 543 pages, and all 16 gates passed at the last run.
-- `live` is at 9cb08dd, released at the owner’s ask on December 26, 2026. It holds everything below, except that the “Same class” list is still on the six pages of the class Other. All 542 public addresses answered afterward, each the same as the build.
+- `live` was at 9cb08dd, released at the owner’s ask on December 26, 2026. It holds everything below, except that the “Same class” list is still on the six pages of the class Other. All 542 public addresses answered afterward, each the same as the build.
 
 **Three changes at the owner’s ask**, December 26, 2026.
 
