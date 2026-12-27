@@ -10718,7 +10718,7 @@
           ]
         },
         "half_life": {
-          "value": "7 to 12 hours, terminal",
+          "value": "7 to 12 hours, terminal, after nasal spray",
           "unit": "-",
           "studied": "Nasal spray",
           "source": "rx0",
@@ -10728,7 +10728,11 @@
               "source": "rx0",
               "quote": "Elimination After C max was reached following intranasal administration, the decline in plasma esketamine concentrations was biphasic, with rapid decline for the initial 2 to"
             }
-          ]
+          ],
+          "compare": {
+            "comparable": "no",
+            "why": "No single value reported"
+          }
         },
         "clearance": {
           "value": "About 89 L/h",
@@ -10737,10 +10741,8 @@
           "source": "rx0",
           "quote": "The mean clearance of esketamine is approximately 89 L/hour following intravenous administration.",
           "compare": {
-            "n": 89,
-            "unit": "L/h",
-            "converted": false,
-            "comparable": "yes"
+            "comparable": "no",
+            "why": "Reported for the whole body, without a weight basis"
           }
         },
         "volume_of_distribution": {
@@ -10750,10 +10752,8 @@
           "source": "rx0",
           "quote": "Distribution The mean steady-state volume of distribution of esketamine administered by the intravenous route is 709 L.",
           "compare": {
-            "n": 709,
-            "unit": "L",
-            "converted": false,
-            "comparable": "yes"
+            "comparable": "no",
+            "why": "Reported for the whole body, without a weight basis"
           }
         },
         "protein_binding": {
@@ -10761,7 +10761,11 @@
           "unit": "-",
           "studied": "US label",
           "source": "rx0",
-          "quote": "Protein binding of esketamine was approximately 43% to 45%."
+          "quote": "Protein binding of esketamine was approximately 43% to 45%.",
+          "compare": {
+            "comparable": "no",
+            "why": "No single value reported"
+          }
         },
         "pka": {
           "value": "not found",
@@ -10837,11 +10841,11 @@
           "direction": "drug"
         },
         "kidney": {
-          "value": "Less than 1% passes unchanged into urine",
+          "value": "No clinical experience with the nasal spray in patients on dialysis",
           "unit": "-",
-          "studied": "Nasal spray",
+          "studied": "US label",
           "source": "rx0",
-          "quote": "Excretion Less than 1% of a dose of nasal esketamine is excreted as unchanged drug in urine.",
+          "quote": "There is no clinical experience with SPRAVATO nasal spray in patients on renal dialysis or with severe (Child-Pugh class C) hepatic impairment.",
           "direction": "drug"
         },
         "uterus": {
@@ -10853,7 +10857,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "A vial of ordinary ketamine contains two mirror images of the same molecule. Esketamine is the S form on its own.",
+      "plain": "The clearance and distribution figures are for intravenous esketamine. The half-life is for the nasal spray.",
       "name": "Esketamine",
       "class": "Induction agent",
       "route": "Intravenous or intramuscular for anesthesia"
@@ -10879,24 +10883,60 @@
           "studied": "UK injection label",
           "source": "dexUK",
           "quote": "The biological half-life of dexamethasone in plasma is about 190 minutes.",
+          "disagree": [
+            {
+              "source": "dex2",
+              "quote": "The mean serum elimination half-life of dexamethasone in adults is approximately 250 minutes (+ 80 minutes)."
+            }
+          ],
           "compare": {
-            "n": 190,
-            "unit": "minutes",
-            "converted": false,
+            "n": 3.17,
+            "unit": "hours",
+            "converted": true,
             "comparable": "yes"
           }
         },
         "clearance": {
-          "value": "not found",
-          "note": [
-            "No clearance found for this use in the UK and US injection labels."
-          ]
+          "value": "12",
+          "unit": "L/h",
+          "studied": "Intravenous, normalized to 70 kg",
+          "source": "dexPK3",
+          "quote": "± 2.8 (10.2–10.8) 4.6 ± 1.2 65.7 ± 17.3 (27.0–98) 12 ± 4 (5–21) 0.21 ± 0.03 Dexamethasone Oral 76 ± 10 (61–86) 8.4 ±",
+          "also": [
+            {
+              "source": "dexPK3",
+              "quote": "Drug Route F (%) C max (μg/L/1 mg-dose) t max (h) t 1/2 (h) Vd (L) * CL (L/h) * k e (h −1 )"
+            },
+            {
+              "source": "dexPK3",
+              "quote": "and total clearance (CL) parameters were normalized to 70 kg body weight; IV: intravenous; F: oral availability (% of the administered dose systemically available); C"
+            }
+          ],
+          "compare": {
+            "comparable": "no",
+            "why": "Normalized to a reference weight"
+          }
         },
         "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "No volume of distribution found for this use in the UK and US injection labels."
-          ]
+          "value": "65.7",
+          "unit": "L",
+          "studied": "Intravenous, normalized to 70 kg",
+          "source": "dexPK3",
+          "quote": "± 2.8 (10.2–10.8) 4.6 ± 1.2 65.7 ± 17.3 (27.0–98) 12 ± 4 (5–21) 0.21 ± 0.03 Dexamethasone Oral 76 ± 10 (61–86) 8.4 ±",
+          "also": [
+            {
+              "source": "dexPK3",
+              "quote": "Drug Route F (%) C max (μg/L/1 mg-dose) t max (h) t 1/2 (h) Vd (L) * CL (L/h) * k e (h −1 )"
+            },
+            {
+              "source": "dexPK3",
+              "quote": "and total clearance (CL) parameters were normalized to 70 kg body weight; IV: intravenous; F: oral availability (% of the administered dose systemically available); C"
+            }
+          ],
+          "compare": {
+            "comparable": "no",
+            "why": "Normalized to a reference weight"
+          }
         },
         "protein_binding": {
           "value": "About 77%",
@@ -10906,7 +10946,7 @@
           "quote": "Binding of dexamethasone to plasma proteins is less than for most other corticosteroids and is estimated to be about 77%.",
           "compare": {
             "n": 77,
-            "unit": "%",
+            "unit": "percent bound",
             "converted": false,
             "comparable": "yes"
           }
@@ -10930,10 +10970,11 @@
           ]
         },
         "metabolism": {
-          "value": "not found",
-          "note": [
-            "No metabolism found for this use in the UK and US injection labels."
-          ]
+          "value": "Liver CYP3A4 forms hydroxylated products",
+          "unit": "-",
+          "studied": "Human liver",
+          "source": "dexPK3",
+          "quote": "in vitro and in vivo, with CYP3A4 responsible for the formation of 6-hydroxylated products [ 15 ]."
         },
         "elimination": {
           "value": "Up to 65% in urine in 24 hours",
@@ -10960,34 +11001,41 @@
           "direction": "organ"
         },
         "lungs": {
-          "value": "Reports of pulmonary embolism",
+          "value": "Higher risk of blood clots in the lungs",
           "unit": "-",
-          "studied": "Corticosteroid treatment",
+          "studied": "Multiple myeloma treated with dexamethasone and lenalidomide or thalidomide",
           "source": "dexUK",
           "quote": "Multiple myeloma patients treated with lenalidomide or thalidomide in combination with dexamethasone have an increased risk of thromboembolic events including deep vein thrombosis and pulmonary",
-          "direction": "organ"
-        },
-        "brain": {
-          "value": "not found",
-          "note": [
-            "No brain effect found for this use in the UK and US injection labels."
+          "also": [
+            {
+              "source": "dexUK",
+              "quote": "events including deep vein thrombosis and pulmonary embolism."
+            }
           ],
           "direction": "organ"
         },
-        "liver": {
-          "value": "Stronger steroid effects with cirrhosis",
+        "brain": {
+          "value": "Headache and vertigo reported",
           "unit": "-",
-          "studied": "Patients with cirrhosis",
-          "source": "rx1",
-          "quote": "There is an enhanced effect of corticosteroids in patients with hypothyroidism and in those with cirrhosis.",
+          "studied": "Systemic steroid treatment",
+          "source": "dexUK",
+          "quote": "papilloedema (pseudotumour cerebri) usually after treatment, vertigo, headache, cerebral palsy in pre-term infants, epidural lipomatosis Psychiatric: A wide range of psychiatric reactions including affective disorders",
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "Longer elimination half-life",
+          "unit": "-",
+          "studied": "Severe liver disease",
+          "source": "dex2",
+          "quote": "The elimination half-life is prolonged in severe liver disease.",
           "direction": "drug"
         },
         "kidney": {
-          "value": "Up to 65% excreted in urine within a day",
+          "value": "Little change in elimination",
           "unit": "-",
-          "studied": "UK injection label",
-          "source": "dexUK",
-          "quote": "Up to 65% of a dose is excreted in the urine in 24 hours, the rate of excretion being increased following concomitant administration of phenytoin.",
+          "studied": "Kidney impairment",
+          "source": "dex2",
+          "quote": "Renal dysfunction does not substantially affect the elimination of dexamethasone.",
           "direction": "drug"
         },
         "uterus": {
@@ -10999,7 +11047,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "A steroid, dexamethasone, cut the risk of nausea and vomiting after surgery by about a quarter in a large trial.",
+      "plain": "The clearance and distribution figures refer to intravenous dexamethasone.",
       "name": "Dexamethasone",
       "class": "Antiemetic",
       "route": "Intravenous or intramuscular"
@@ -11014,7 +11062,7 @@
           ]
         },
         "duration": {
-          "value": "Up to 7 or 8 hours in serum, about 17 hours in tissues",
+          "value": "Clot breakdown inhibited for up to 7 or 8 hours in serum and about 17 hours in tissues",
           "unit": "-",
           "studied": "Concentration that inhibits clot breakdown",
           "source": "rx2",
@@ -11038,14 +11086,22 @@
           "unit": "mL/min",
           "studied": "Plasma and kidney",
           "source": "rx2",
-          "quote": "Overall renal clearance is equal to overall plasma clearance (110 to 116 mL/min), and more than 95% of the dose is excreted in the urine"
+          "quote": "Overall renal clearance is equal to overall plasma clearance (110 to 116 mL/min), and more than 95% of the dose is excreted in the urine",
+          "compare": {
+            "comparable": "no",
+            "why": "Reported for the whole body, without a weight basis"
+          }
         },
         "volume_of_distribution": {
           "value": "About 9 to 12 L",
           "unit": "-",
           "studied": "Initial distribution",
           "source": "rx2",
-          "quote": "12.3 Pharmacokinetics Distribution The initial volume of distribution is about 9 to 12 liters."
+          "quote": "12.3 Pharmacokinetics Distribution The initial volume of distribution is about 9 to 12 liters.",
+          "compare": {
+            "comparable": "no",
+            "why": "Reported for the whole body, without a weight basis"
+          }
         },
         "protein_binding": {
           "value": "About 3%",
@@ -11055,7 +11111,7 @@
           "quote": "The plasma protein binding of tranexamic acid is about 3% at therapeutic plasma levels and seems to be fully accounted for by its binding to",
           "compare": {
             "n": 3,
-            "unit": "%",
+            "unit": "percent bound",
             "converted": false,
             "comparable": "yes"
           }
@@ -11127,7 +11183,7 @@
         "liver": {
           "value": "not found",
           "note": [
-            "No liver finding found for this use in the Cyklokapron label."
+            "No liver data found for this use in the Cyklokapron label."
           ],
           "direction": "organ"
         },
@@ -11148,7 +11204,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "Tranexamic acid slows the breakdown of the threads of fibrin that hold a blood clot together.",
+      "plain": "More than 95% of the drug passes unchanged into urine.",
       "name": "Tranexamic acid",
       "class": "Other",
       "route": "Intravenous"
@@ -11187,25 +11243,54 @@
           "unit": "-",
           "studied": "Plasma",
           "source": "rx3",
-          "quote": "Oxytocin has a plasma half-life of about 1 to 6 minutes which is decreased in late pregnancy and during lactation."
+          "quote": "Oxytocin has a plasma half-life of about 1 to 6 minutes which is decreased in late pregnancy and during lactation.",
+          "disagree": [
+            {
+              "source": "oxUK",
+              "quote": "Elimination Plasma half-life of oxytocin ranges from 3 to 20 min."
+            }
+          ],
+          "compare": {
+            "comparable": "no",
+            "why": "No single value reported"
+          }
         },
         "clearance": {
-          "value": "not found",
-          "note": [
-            "No clearance found for this use in the Pitocin label."
-          ]
+          "value": "20",
+          "unit": "mL/kg/min",
+          "studied": "Metabolic clearance in pregnancy",
+          "source": "oxUK",
+          "quote": "The metabolic clearance rate amounts to 20 mL/kg/ min in the pregnant woman.",
+          "compare": {
+            "n": 20,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "No volume of distribution found for this use in the Pitocin label."
-          ]
+          "value": "0.17",
+          "unit": "L/kg",
+          "studied": "Steady state in six healthy men after intravenous injection",
+          "source": "oxUK",
+          "quote": "Distribution The steady-state volume of distribution determined in 6 healthy men after i.v. injection is 12.2 L or 0.17 L/kg.",
+          "compare": {
+            "n": 0.17,
+            "unit": "L/kg",
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "No protein binding found for this use in the Pitocin label."
-          ]
+          "value": "Negligible",
+          "unit": "-",
+          "studied": "Plasma",
+          "source": "oxUK",
+          "quote": "Plasma protein binding is negligible for oxytocin.",
+          "compare": {
+            "comparable": "no",
+            "why": "No single value reported"
+          }
         },
         "pka": {
           "value": "not found",
@@ -11226,9 +11311,16 @@
           ]
         },
         "metabolism": {
-          "value": "not found",
-          "note": [
-            "No metabolism found for this use in the Pitocin label."
+          "value": "Oxytocinase in plasma breaks it down",
+          "unit": "-",
+          "studied": "Pregnancy",
+          "source": "oxUK",
+          "quote": "Biotransformation/Metabolism Oxytocinase is a glycoprotein aminopeptidase that is produced during pregnancy and appears in the plasma.",
+          "also": [
+            {
+              "source": "oxUK",
+              "quote": "It is capable of degrading oxytocin."
+            }
           ]
         },
         "elimination": {
@@ -11256,10 +11348,11 @@
           "direction": "organ"
         },
         "lungs": {
-          "value": "not found",
-          "note": [
-            "No lung effect found for this use in the Pitocin label."
-          ],
+          "value": "Fluid in the lungs reported",
+          "unit": "-",
+          "studied": "UK infusion label",
+          "source": "oxUK",
+          "quote": "and mediastinal disorders Not known: acute pulmonary oedema General disorders and administration site conditions Not known: Flushing Blood and lymphatic system disorders Not known: disseminated",
           "direction": "organ"
         },
         "brain": {
@@ -11271,19 +11364,31 @@
           "direction": "organ"
         },
         "liver": {
-          "value": "Helps remove oxytocin from plasma",
+          "value": "Little change in clearance expected, no direct studies",
           "unit": "-",
-          "studied": "Pitocin label",
-          "source": "rx3",
-          "quote": "Its rapid removal from plasma is accomplished largely by the kidney and the liver.",
+          "studied": "Liver impairment",
+          "source": "oxUK",
+          "quote": "Hepatic impairment No studies have been performed in hepatically impaired patients.",
+          "also": [
+            {
+              "source": "oxUK",
+              "quote": "Therefore, biotransformation of oxytocin in impaired hepatic function may not result in substantial changes in metabolic clearance of oxytocin."
+            }
+          ],
           "direction": "drug"
         },
         "kidney": {
-          "value": "Only small amounts pass unchanged into urine",
+          "value": "Possible accumulation and longer action, no direct studies",
           "unit": "-",
-          "studied": "Pitocin label",
-          "source": "rx3",
-          "quote": "Only small amounts are excreted in urine unchanged.",
+          "studied": "Kidney impairment",
+          "source": "oxUK",
+          "quote": "Renal impairment No studies have been performed in renally impaired patients.",
+          "also": [
+            {
+              "source": "oxUK",
+              "quote": "because of anti-diuretic properties, the possible accumulation of oxytocin can result in prolonged action."
+            }
+          ],
           "direction": "drug"
         },
         "uterus": {
@@ -11295,7 +11400,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "Oxytocin makes the uterus contract during labor and helps control bleeding after delivery.",
+      "plain": "The uterus responds faster to an intravenous injection than to an intramuscular one.",
       "name": "Oxytocin",
       "class": "Other",
       "route": "Intravenous infusion or intramuscular injection"
@@ -11324,9 +11429,9 @@
           "source": "rx4",
           "quote": "Its elimination half-life after intravenous infusion is approximately 9 minutes.",
           "compare": {
-            "n": 9,
-            "unit": "minutes",
-            "converted": false,
+            "n": 0.15,
+            "unit": "hours",
+            "converted": true,
             "comparable": "yes"
           }
         },
@@ -11336,18 +11441,31 @@
           "studied": "Total body clearance, approximate",
           "source": "rx4",
           "quote": "Total body clearance in man was found to be about 20 L/kg/hr, which is greater than cardiac output; thus the metabolism of esmolol is not",
+          "disagree": [
+            {
+              "source": "esmUK",
+              "quote": "The total clearance is 285 ml/kg/minute; this is independent of the circulation of the liver or any other organ."
+            }
+          ],
           "compare": {
-            "n": 20,
-            "unit": "L/kg/h",
-            "converted": false,
+            "n": 333.33,
+            "unit": "mL/kg/min",
+            "converted": true,
             "comparable": "yes"
           }
         },
         "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "No volume of distribution found for this use in the Brevibloc label."
-          ]
+          "value": "3.4",
+          "unit": "L/kg",
+          "studied": "UK injection label",
+          "source": "esmUK",
+          "quote": "The volume of distribution is 3.4 l/kg.",
+          "compare": {
+            "n": 3.4,
+            "unit": "L/kg",
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "protein_binding": {
           "value": "55%",
@@ -11357,7 +11475,7 @@
           "quote": "BREVIBLOC injection has been shown to be 55% bound to human plasma protein, while the acid metabolite is only 10% bound.",
           "compare": {
             "n": 55,
-            "unit": "%",
+            "unit": "percent bound",
             "converted": false,
             "comparable": "yes"
           }
@@ -11458,7 +11576,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "Red blood cells break down esmolol, a beta blocker with a half-life of about nine minutes.",
+      "plain": "Red blood cells break down esmolol. Very little leaves the body unchanged in urine.",
       "name": "Esmolol",
       "class": "Beta blocker",
       "route": "Intravenous"
@@ -11500,9 +11618,9 @@
           "source": "rx5",
           "quote": "Total plasma clearance (Cl) is 0.4 L/hr•kg, and the apparent volume of distribution (V d ) using a non-compartment model is 8.3 L/kg.",
           "compare": {
-            "n": 0.4,
-            "unit": "L/h/kg",
-            "converted": false,
+            "n": 6.67,
+            "unit": "mL/kg/min",
+            "converted": true,
             "comparable": "yes"
           }
         },
@@ -11524,7 +11642,11 @@
           "unit": "-",
           "studied": "Human plasma",
           "source": "rx5",
-          "quote": "Nicardipine is highly protein bound (>95%) in human plasma over a wide concentration range."
+          "quote": "Nicardipine is highly protein bound (>95%) in human plasma over a wide concentration range.",
+          "compare": {
+            "comparable": "no",
+            "why": "No single value reported"
+          }
         },
         "pka": {
           "value": "not found",
@@ -11628,7 +11750,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "An infusion of nicardipine starts to lower blood pressure within minutes.",
+      "plain": "The slow final phase of elimination was measurable only after long infusions.",
       "name": "Nicardipine",
       "class": "Hypotensive agent",
       "route": "Intravenous infusion"
@@ -11655,7 +11777,11 @@
           "unit": "-",
           "studied": "Mixture of both mirror forms",
           "source": "rx6",
-          "quote": "In other studies, the half-life for the racemate has been reported to lie within the range of 5 to 6 hours."
+          "quote": "In other studies, the half-life for the racemate has been reported to lie within the range of 5 to 6 hours.",
+          "compare": {
+            "comparable": "no",
+            "why": "No single value reported"
+          }
         },
         "clearance": {
           "value": "0.023",
@@ -11674,9 +11800,9 @@
             }
           ],
           "compare": {
-            "n": 0.023,
-            "unit": "L/h/kg",
-            "converted": false,
+            "n": 0.383,
+            "unit": "mL/kg/min",
+            "converted": true,
             "comparable": "yes"
           }
         },
@@ -11693,10 +11819,8 @@
             }
           ],
           "compare": {
-            "n": 13,
-            "unit": "L",
-            "converted": false,
-            "comparable": "yes"
+            "comparable": "no",
+            "why": "Reported for the whole body, without a weight basis"
           }
         },
         "protein_binding": {
@@ -11707,7 +11831,7 @@
           "quote": "Drug Interactions Ketorolac is highly bound to human plasma protein (mean 99.2%).",
           "compare": {
             "n": 99.2,
-            "unit": "%",
+            "unit": "percent bound",
             "converted": false,
             "comparable": "yes"
           }
@@ -11785,11 +11909,17 @@
           "direction": "organ"
         },
         "liver": {
-          "value": "Main site of metabolism",
+          "value": "No significant difference in half-life from healthy volunteers",
           "unit": "-",
-          "studied": "Injection label",
+          "studied": "Seven patients with liver disease",
           "source": "rx6",
-          "quote": "Metabolism Ketorolac tromethamine is largely metabolized in the liver.",
+          "quote": "Hepatic Insufficiency There was no significant difference in estimates of half-life, AUC ∞ and C max , in 7 patients with liver disease compared to",
+          "also": [
+            {
+              "source": "rx6",
+              "quote": "patients with liver disease compared to healthy volunteers (see PRECAUTIONS – Hepatic Effects and Table 2 )."
+            }
+          ],
           "direction": "drug"
         },
         "kidney": {
@@ -11809,7 +11939,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "Ketorolac relieves pain after surgery without the sedative action of an opioid.",
+      "plain": "The two mirror forms of ketorolac leave the body at different rates.",
       "name": "Ketorolac",
       "class": "Other",
       "route": "Intravenous or intramuscular"
@@ -11855,19 +11985,35 @@
           "unit": "-",
           "studied": "Same surgical patients in both states",
           "source": "bupPK",
-          "quote": "Comparison of the kinetics of the same patient, awake and anesthetized, showed that the clearance was significantly lower in the anesthetized state."
+          "quote": "Comparison of the kinetics of the same patient, awake and anesthetized, showed that the clearance was significantly lower in the anesthetized state.",
+          "compare": {
+            "comparable": "no",
+            "why": "No single value reported"
+          }
         },
         "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "No volume of distribution found for this use in the US injection label or the Bullingham study."
-          ]
+          "value": "1900",
+          "unit": "L",
+          "studied": "Apparent volume, prolonged release injection",
+          "source": "buUK",
+          "quote": "Distribution The apparent volume of distribution for buprenorphine is approximately 1900 L.",
+          "compare": {
+            "comparable": "no",
+            "why": "Reported for the whole body, without a weight basis"
+          }
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "No protein binding found for this use in the US injection label or the Bullingham study."
-          ]
+          "value": "About 96%",
+          "unit": "-",
+          "studied": "Mainly alpha and beta globulins",
+          "source": "buUK",
+          "quote": "Buprenorphine is approximately 96% protein-bound, primarily to alpha and beta globulin.",
+          "compare": {
+            "n": 96,
+            "unit": "percent bound",
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "pka": {
           "value": "not found",
@@ -11941,11 +12087,11 @@
           "direction": "organ"
         },
         "liver": {
-          "value": "Clearance depends on liver blood flow",
+          "value": "Effects may be stronger or last longer",
           "unit": "-",
-          "studied": "Injection label",
+          "studied": "Liver impairment",
           "source": "rx7",
-          "quote": "Its clearance is related to hepatic blood flow.",
+          "quote": "and/or extended in those individuals with impaired hepatic function or those receiving other agents known to decrease hepatic clearance.",
           "direction": "drug"
         },
         "kidney": {
@@ -11965,7 +12111,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "The body cleared buprenorphine more slowly under anesthesia than when the same patients were awake.",
+      "plain": "The half-life comes from a study of adults after surgery. The volume of distribution comes from a prolonged release preparation.",
       "name": "Buprenorphine",
       "class": "Opioid",
       "route": "Intravenous or intramuscular for pain"
@@ -11974,14 +12120,14 @@
       "id": "magnesium-sulfate",
       "fields": {
         "onset": {
-          "value": "Immediate",
+          "value": "Immediate for seizure control",
           "unit": "-",
           "studied": "Intravenous anticonvulsant effect",
           "source": "rx8",
           "quote": "12.2 Pharmacodynamics With intravenous administration of magnesium sulfate the onset of anticonvulsant action is immediate and lasts about 30 minutes."
         },
         "duration": {
-          "value": "About 30 minutes",
+          "value": "About 30 minutes for seizure control",
           "unit": "-",
           "studied": "Intravenous anticonvulsant effect",
           "source": "rx8",
@@ -11992,14 +12138,32 @@
           "unit": "-",
           "studied": "Women with preeclampsia",
           "source": "rx8",
-          "quote": "Elimination The average half-life and systemic clearance of magnesium sulfate in preeclamptic women is approximately 4 to 5 hours and 4 to 5 liters per"
+          "quote": "Elimination The average half-life and systemic clearance of magnesium sulfate in preeclamptic women is approximately 4 to 5 hours and 4 to 5 liters per",
+          "compare": {
+            "comparable": "no",
+            "why": "No single value reported"
+          }
         },
         "clearance": {
           "value": "4 to 5",
           "unit": "L/h",
           "studied": "Women with preeclampsia, US label",
           "source": "rx8",
-          "quote": "to 5 hours and 4 to 5 liters per hour, respectively."
+          "quote": "to 5 hours and 4 to 5 liters per hour, respectively.",
+          "disagree": [
+            {
+              "source": "mgPK",
+              "quote": "The model estimate of the population CL was 1.38 L/h; for V, it was 13.3 L; and the baseline magnesium concentration was 0.77 mmol/L (1.87"
+            },
+            {
+              "source": "mgPK",
+              "quote": "RESULTS: The study population consisted of 109 patients."
+            }
+          ],
+          "compare": {
+            "comparable": "no",
+            "why": "Reported for the whole body, without a weight basis"
+          }
         },
         "volume_of_distribution": {
           "value": "13.3",
@@ -12018,10 +12182,8 @@
             }
           ],
           "compare": {
-            "n": 13.3,
-            "unit": "L",
-            "converted": false,
-            "comparable": "yes"
+            "comparable": "no",
+            "why": "Reported for the whole body, without a weight basis"
           }
         },
         "protein_binding": {
@@ -12032,7 +12194,7 @@
           "quote": "Magnesium is 30% bound to albumin.",
           "compare": {
             "n": 30,
-            "unit": "%",
+            "unit": "percent bound",
             "converted": false,
             "comparable": "yes"
           }
@@ -12090,7 +12252,7 @@
           "unit": "-",
           "studied": "Magnesium toxicity",
           "source": "rx8",
-          "quote": "Neonates of women receiving Magnesium Sulfate in 5% Dextrose Injection (especially with prolonged maternal use) are at risk for magnesium toxicity including hyporeflexia, hypotonia, and",
+          "quote": "at risk for magnesium toxicity including respiratory depression, acute renal failure and rarely, pulmonary edema.",
           "direction": "organ"
         },
         "brain": {
@@ -12104,16 +12266,22 @@
         "liver": {
           "value": "not found",
           "note": [
-            "No liver finding found for this use in the US magnesium sulfate in dextrose label."
+            "No liver data found for this use in the US magnesium sulfate in dextrose label."
           ],
           "direction": "organ"
         },
         "kidney": {
-          "value": "Excretion varies with the filtration rate",
+          "value": "Greater risk of toxic effects",
           "unit": "-",
-          "studied": "Magnesium",
+          "studied": "Severe kidney impairment",
           "source": "rx8",
-          "quote": "Excretion: Magnesium is excreted solely by the kidney at a rate proportional to the serum concentration and glomerular filtration.",
+          "quote": "magnesium is excreted by the body solely by the kidneys [see Use in Specific Populations (8.6)] .",
+          "also": [
+            {
+              "source": "rx8",
+              "quote": "USE IN SPECIFIC POPULATIONS Patients with severe renal impairment and/or a urine output less than 100 mL every 4 hours are at greater risk for"
+            }
+          ],
           "direction": "drug"
         },
         "uterus": {
@@ -12125,7 +12293,7 @@
           "direction": "pregnancy"
         }
       },
-      "plain": "Magnesium sulfate prevents seizures in preeclampsia and can prolong the paralysis from muscle relaxants.",
+      "plain": "The half-life and clearance come from women with preeclampsia.",
       "name": "Magnesium sulfate",
       "class": "Other",
       "route": "Intravenous infusion"
@@ -12272,6 +12440,11 @@
     "bupPK",
     "rx8",
     "mgPK",
-    "magpieTrial"
+    "magpieTrial",
+    "dex2",
+    "dexPK3",
+    "oxUK",
+    "esmUK",
+    "buUK"
   ]
 }

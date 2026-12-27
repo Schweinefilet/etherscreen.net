@@ -82,10 +82,10 @@ const DRUGS = [
     The hypodermic needle and syringe brought morphine into wide use nearly 50 years after its isolation.
     It became the standard for comparing new opioids for pain after surgery.
     [[drug-hydromorphone|Hydromorphone]], made from it, came to the United States in 1932 and was wrongly promoted as less addictive.
+    In 1987 a trial compared it with a nonopioid, [[drug-ketorolac|ketorolac]].
     In 1997 a team from Ferrara reported a trial of morphine and [[drug-fentanyl|fentanyl]] for cesarean sections.
     The patients had spinal anesthesia with [[drug-bupivacaine|bupivacaine]].
     The two opioids gave similar pain relief during surgery, but morphine gave better relief afterward.
-    In 1987 a trial compared it with a nonopioid, [[drug-ketorolac|ketorolac]].
   `,
   works: `
     Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord.
@@ -249,6 +249,7 @@ const DRUGS = [
     The patient reported no pain.
     In 1898 [[person-bier|August Bier]] used cocaine for spinal anesthesia.
 
+    Ernest Fourneau based [[drug-amylocaine|amylocaine]] on the structure of cocaine.
     [[drug-procaine|Procaine]] later overtook cocaine as a [[field-regional|local anesthetic]].
     In nasal surgery, cocaine both numbs the lining of the nose and narrows nearby blood vessels.
     The surgeon sees more clearly through a scope because there is less bleeding.
@@ -256,7 +257,6 @@ const DRUGS = [
     The label lists cocaine as a Schedule II controlled substance.
 
     See also [[culture-sherlock-holmes|Sherlock Holmes]].
-    Ernest Fourneau based [[drug-amylocaine|amylocaine]] on the structure of cocaine.
   `,
   works: "Cocaine blocks the sodium channels of nerves, so they cannot pass on their signals.",
   dose: `
@@ -281,8 +281,9 @@ const DRUGS = [
     form: "Given as the hydrochloride salt. The base is drawn.",
     left: "Procaine overtook it as a local anesthetic"
   },
-  sources: ["stovHist", 
-    "asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc", "whoEml", "pc446220"
+  sources: [
+    "stovHist", "asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc", "whoEml",
+    "pc446220"
   ]
 },
 {
@@ -296,13 +297,13 @@ const DRUGS = [
     He developed procaine from [[drug-benzocaine|benzocaine]].
     The German surgeon [[person-braun|Heinrich Braun]] first used it in patients in 1905.
 
+    Procaine and [[drug-amylocaine|Stovaine]] helped spread the use of spinal anesthesia.
     In 1908 [[person-bier|August Bier]] used procaine for intravenous regional anesthesia, numbing part of the body [[tech-bier-block|through a vein]].
     The technique still bears his name.
     The effect wore off quickly and the drug was unstable.
     Procaine remained the leading local anesthetic until [[drug-lidocaine|lidocaine]] went on sale in 1948.
 
     See also [[myth-allergy-to-local-anesthetic|allergy to local anesthetics]].
-    Procaine and [[drug-amylocaine|Stovaine]] helped spread the use of spinal anesthesia.
   `,
   works: "Procaine stops nerves from starting and passing on their signals.",
   dose: `
@@ -328,9 +329,9 @@ const DRUGS = [
     form: "Given as the hydrochloride salt. The base is drawn.",
     left: "Short effect, and unstable"
   },
-  sources: ["brownRegional", 
-    "reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss", "holmdahl", "biscop00",
-    "procainDE", "whoEml", "pc4914"
+  sources: [
+    "brownRegional", "reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss",
+    "holmdahl", "biscop00", "procainDE", "whoEml", "pc4914"
   ]
 },
 {
@@ -623,6 +624,7 @@ const DRUGS = [
   from: "decamethonium",
   one: "Injected into a vein, the muscle relaxant succinylcholine starts within a minute and lasts about five.",
   body: `
+    Researchers studied it because its two nitrogen atoms have the same spacing as those in [[drug-decamethonium|decamethonium]].
     Reid Hunt tested it on animals in 1906, but he had already given them curare, so he did not see that it paralyzed.
     Daniel Bovet observed the paralysis in 1949, and he won a Nobel Prize in 1957.
     In 1951 doctors in Austria and Sweden reported early trials in patients.
@@ -633,7 +635,6 @@ const DRUGS = [
     Outside hospitals [[drug-rocuronium|rocuronium]] is replacing it.
     [[drug-rapacuronium|Rapacuronium]] was meant to do the same job, but it was [[case-rapacuronium|withdrawn]] in 2001.
     [[drug-magnesium-sulfate|Magnesium sulfate]] can prolong the paralysis.
-    Researchers studied it because its two nitrogen atoms have the same spacing as those in [[drug-decamethonium|decamethonium]].
   `,
   works: `
     Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle, and no new signal gets through while enough of it stays there.
@@ -815,6 +816,7 @@ const DRUGS = [
   one: "Ketamine puts patients to sleep, relieves pain and raises the blood pressure.",
   body: `
     It replaced a related drug, [[drug-phencyclidine|phencyclidine]], which could leave patients delirious for a long time.
+    The S form is also sold separately as [[drug-esketamine|esketamine]].
     The chemist Calvin Stevens made ketamine for Parke-Davis in 1962.
     The first person received it on August 3, 1964.
     Edward Domino’s wife suggested the word dissociative for the state it causes.
@@ -823,7 +825,6 @@ const DRUGS = [
     It became a common anesthetic on battlefields.
     [[drug-propofol|Propofol]] lowers the blood pressure, [[drug-etomidate|etomidate]] hardly changes it, and ketamine raises it.
     Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].
-    The S form is also sold separately as [[drug-esketamine|esketamine]].
   `,
   works: "Ketamine blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: "To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute. Into a muscle, 6.5 to 13 mg/kg.",
@@ -945,8 +946,8 @@ const DRUGS = [
     formula: "C19H21NO4",
     form: "Given as the hydrochloride salt. The base is drawn."
   },
-  sources: ["bupRev", 
-    "naltHist", "britchNal", "asa", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml",
+  sources: [
+    "bupRev", "naltHist", "britchNal", "asa", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml",
     "pc5284596"
   ]
 },
@@ -1128,7 +1129,9 @@ const DRUGS = [
     formula: "C34H57N2O4+",
     form: "Given as the bromide salt. The positive ion is drawn."
   },
-  sources: ["rx8", "miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765"]
+  sources: [
+    "rx8", "miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765"
+  ]
 },
 {
   id: "isoflurane", name: "Isoflurane", cls: "vol", year: 1971, yearIs: "first clinical report",
@@ -1213,9 +1216,9 @@ const DRUGS = [
       The molecule’s symmetry limits it to ten possible isomers.
     `
   },
-  sources: ["rx8", 
-    "fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "payneAtr", "neoSug", "miller", "obTracrium",
-    "whoEml", "pc47319"
+  sources: [
+    "rx8", "fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "payneAtr", "neoSug", "miller",
+    "obTracrium", "whoEml", "pc47319"
   ]
 },
 {
@@ -1380,9 +1383,9 @@ const DRUGS = [
     formula: "C32H53N2O4+",
     form: "Given as the bromide salt. The positive ion is drawn."
   },
-  sources: ["rx8", 
-    "dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml", "pc441290",
-    "tianRoc"
+  sources: [
+    "rx8", "dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml",
+    "pc441290", "tianRoc"
   ]
 },
 {
@@ -2785,9 +2788,9 @@ const DRUGS = [
     formula: "C53H72N2O12+2",
     form: "Given as the besylate salt. The positive ion is drawn. It is a single isomer, shown by the wedges."
   },
-  sources: ["rx8", 
-    "cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial", "meretojaCis",
-    "whoEml", "pc62887"
+  sources: [
+    "rx8", "cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial",
+    "meretojaCis", "whoEml", "pc62887"
   ]
 },
 {
@@ -3247,29 +3250,30 @@ const DRUGS = [
   ]
 },
 {
-  id: "phencyclidine", name: "Phencyclidine", cls: "ind", year: 1956, yearIs: "first made",
+  id: "phencyclidine", name: "Phencyclidine", cls: "ind", year: 1956, yearIs: "made at Parke Davis",
   who: "Parke Davis", status: "gone",
   spec: {
     family: "Arylcyclohexylamine",
-    made: "Parke Davis, 1956",
     maker: "Parke Davis",
     left: "Prolonged delirium on waking",
     replacedBy: "[[drug-ketamine|Ketamine]]",
+    aka: "PCP, Sernyl",
     formula: "C17H25N"
   },
   one: "Phencyclidine was the parent drug of [[drug-ketamine|ketamine]].",
   body: `
-    Chemists at Parke Davis first made it in 1956.
+    Chemists at Parke Davis made it in 1956.
     It produced [[tech-general|anesthesia]] in monkeys.
     In 1958 Greifenstein and his colleagues published a study of it as an anesthetic.
     It worked in people, but patients could wake in a state of confusion that lasted a long time.
 
-    The company wanted a shorter acting relative that would cause less confusion on waking.
+    Researchers wanted a shorter acting relative that would cause less confusion on waking.
     In 1962 Calvin Stevens, a consultant to Parke Davis, made one called CI-581.
     It was ketamine.
   `,
   works: "Phencyclidine and ketamine both reduce the response of nerve cells to N-methyl-aspartate.",
-  sources: ["ket", "greif58", "pc6468"]
+  disagree: "Li and Vlisides date the first synthesis to 1956, but Journey and Bentley date the discovery to 1926.",
+  sources: ["pcpRev", "ket", "greif58", "pc6468"]
 },
 {
   id: "esketamine", name: "Esketamine", cls: "ind", year: 2005, yearIs: "brain blood flow study",
@@ -3277,14 +3281,15 @@ const DRUGS = [
   from: "ketamine",
   spec: {
     family: "Arylcycloalkylamine",
-    approvals: "United Kingdom, 2024, injection",
+    approvals: "Netherlands, 1999 and United Kingdom, 2024 for the injection",
     route: "Intravenous or intramuscular for anesthesia",
-    aka: "S-ketamine, Spravato for the nasal spray",
+    aka: "S-ketamine, Ketanest-S, Spravato for the nasal spray",
     form: "The injection contains the hydrochloride. The drawing shows the base.",
+    maker: "Pfizer holds the Dutch license for Ketanest-S",
     formula: "C13H16ClNO"
   },
   one: `
-    A vial of ordinary [[drug-ketamine|ketamine]] contains two mirror images of the same molecule.
+    Standard [[drug-ketamine|ketamine]] contains two mirror images of the same molecule.
     Esketamine is the S form on its own.
   `,
   body: `
@@ -3296,9 +3301,9 @@ const DRUGS = [
     The [[country-united-kingdom|United Kingdom]] authorized an injectable form in February 2024.
     It can prolong the action of the muscle relaxants [[drug-pancuronium|pancuronium]] and [[drug-sux|succinylcholine]].
   `,
-  works: "Esketamine relieves pain mainly by blocking receptors called NMDA receptors.",
+  works: "Esketamine relieves pain mainly by blocking NMDA receptors.",
   dose: "To start general anesthesia in adults, 0.5 to 1 mg/kg by vein or 2 to 4 mg/kg into a muscle.",
-  sources: ["ket", "rx0", "eskFlow", "eskUK", "pc182137"]
+  sources: ["eskNL", "ket", "rx0", "eskFlow", "eskUK", "pc182137"]
 },
 {
   id: "dexamethasone", name: "Dexamethasone", cls: "eme", year: 2004, yearIs: "trial of six interventions",
@@ -3309,6 +3314,8 @@ const DRUGS = [
     approvals: "United Kingdom, 2006 for the hameln injection",
     who: "Listed in 2025",
     form: "The injection contains dexamethasone sodium phosphate. The drawing shows dexamethasone.",
+    aka: "Decadron",
+    maker: "Sagent Pharmaceuticals, packager",
     formula: "C22H29FO5"
   },
   one: "A steroid, dexamethasone, cut the risk of nausea and vomiting after surgery by about a quarter in a large trial.",
@@ -3327,7 +3334,7 @@ const DRUGS = [
     This reduces the production of proteins that promote inflammation.
   `,
   dose: "To prevent nausea and vomiting after surgery, 4 mg in the Apfel trial.",
-  sources: ["apfel04", "dexUK", "dexPK", "rx1", "whoEml", "pc5743"]
+  sources: ["decName", "apfel04", "dexUK", "dexPK", "rx1", "whoEml", "pc5743"]
 },
 {
   id: "tranexamic-acid", name: "Tranexamic acid", cls: "oth", year: 1986, yearIs: "approved in the US",
@@ -3336,14 +3343,15 @@ const DRUGS = [
     family: "Synthetic derivative of lysine",
     route: "Intravenous",
     approvals: "United States, 1986",
-    aka: "Cyklokapron",
+    aka: "TXA, Cyklokapron, Transamin",
     maker: "Pfizer, Cyklokapron",
     who: "Listed in 2025",
-    form: "The drug is the trans form. The drawing does not distinguish the two sides of the ring.",
+    form: "The drug is the trans form. The drawing does not specify the stereochemistry.",
     formula: "C8H15NO2"
   },
   one: "Tranexamic acid slows the breakdown of the threads of fibrin that hold a blood clot together.",
   body: `
+    Tranexamic acid came from Shosuke Okamoto’s laboratory in the early 1960s.
     The [[country-united-states|United States]] approved the injection in 1986.
     In 2008 a trial in [[field-heart|heart surgery]] compared it with aprotinin and aminocaproic acid.
 
@@ -3358,7 +3366,9 @@ const DRUGS = [
     This slows the dissolution of the clot.
   `,
   dose: "For adults with or at risk of serious bleeding after injury, the CRASH-2 trial used 1 g over 10 minutes, then 1 g over 8 hours.",
-  sources: ["rx2", "bart08", "crashTwo", "txJoint", "txWoman", "whoEml", "pc5526"]
+  sources: [
+    "txaName", "txHist", "rx2", "bart08", "crashTwo", "txJoint", "txWoman", "whoEml", "pc5526", "txJapan"
+  ]
 },
 {
   id: "oxytocin", name: "Oxytocin", cls: "oth", year: 1953, yearIs: "amino acid sequence published",
@@ -3370,10 +3380,13 @@ const DRUGS = [
     maker: "Made for Par Health USA",
     aka: "Pitocin",
     who: "Listed in 2025",
+    approvals: "United Kingdom, 2017 for the Panpharma infusion",
+    made: "Vincent du Vigneaud",
     formula: "C43H66N12O12S2"
   },
   one: "Oxytocin makes the uterus contract during [[field-childbirth|labor]] and helps control bleeding after delivery.",
   body: `
+    Oxytocin was the first peptide hormone whose amino acid sequence was known.
     In November 1953 S. P. Taylor, V. du Vigneaud and H. G. Kunkel published a study of oxytocin and [[drug-vasopressin|vasopressin]].
     In December du Vigneaud, C. Ressler and S. Trippett reported the order of the amino acids in oxytocin and proposed a structure for it.
 
@@ -3383,7 +3396,7 @@ const DRUGS = [
   `,
   works: "Oxytocin raises the calcium level inside the muscle cells of the uterus, making them contract.",
   dose: "To control uterine bleeding after childbirth, 10 units into a muscle after delivery of the placenta.",
-  sources: ["rx3", "oxVas", "oxSeq", "whoEml", "pc439302"]
+  sources: ["oxyNobel", "oxUK", "rx3", "oxVas", "oxSeq", "whoEml", "pc439302"]
 },
 {
   id: "esmolol", name: "Esmolol", cls: "bet", year: 1986, yearIs: "approved in the US", who: "J. P. Ebert",
@@ -3431,7 +3444,7 @@ const DRUGS = [
   one: "An infusion of nicardipine starts to lower blood pressure within minutes.",
   body: `
     In 1991 the IV Nicardipine Study Group reported a trial in 122 patients with high blood pressure after surgery.
-    Seventeen had had [[field-heart|heart surgery]].
+    The trial included 17 patients after [[field-heart|heart surgery]].
     The researchers counted a fall of at least 15% as a response.
     By that measure 94% responded to nicardipine and 12% to placebo.
 
@@ -3443,7 +3456,7 @@ const DRUGS = [
     Nicardipine blocks calcium entry into muscle cells.
     It acts more strongly on the walls of blood vessels than on heart muscle.
   `,
-  dose: "For short term control of high blood pressure in adults not taking oral nicardipine, the initial intravenous infusion is 5 mg/hour.",
+  dose: "For short-term control of high blood pressure in adults when oral treatment is not feasible and the patient is not taking oral nicardipine, the initial intravenous infusion is 5 mg/hour.",
   sources: ["rx5", "nicPost", "nicTrial", "nicEsm", "pc4474"]
 },
 {
@@ -3457,6 +3470,7 @@ const DRUGS = [
       The injection contains the tromethamine salt.
       The drawing shows ketorolac without distinguishing the mirror forms.
     `,
+    aka: "Toradol",
     formula: "C15H13NO3"
   },
   one: "Ketorolac relieves [[field-pain|pain]] after surgery without the sedative action of an opioid.",
@@ -3465,7 +3479,7 @@ const DRUGS = [
     The 155 patients had moderate to severe pain after surgery.
     Each received one injection into a muscle.
     The researchers recorded pain scores after half an hour and then hourly for six hours.
-    They also asked about relief at each assessment.
+    They also rated pain relief at each assessment.
 
     Ketorolac comes as a mixture of two mirror images.
     The S form accounts for its biological activity.
@@ -3476,57 +3490,44 @@ const DRUGS = [
     Its mechanism is not fully understood.
   `,
   dose: `
-    For a single intravenous dose in adults under 65, 30 mg.
-    The single dose is 15 mg at 65 or older, with kidney impairment or below 50 kg body weight.
+    For one intravenous injection in adults under 65 weighing at least 50 kg with normal kidney function, 30 mg.
+    The single dose is 15 mg at 65 or older, below 50 kg or with kidney impairment short of advanced disease.
   `,
-  sources: ["ketPost", "rx6", "pc3826"]
+  sources: ["torName", "ketPost", "rx6", "pc3826"]
 },
 {
-  id: "buprenorphine",
-  name: "Buprenorphine",
-  cls: "opi",
-  year: 1980,
-  yearIs: "study in surgical patients",
-  who: "R. E. Bullingham",
-  status: "use",
+  id: "buprenorphine", name: "Buprenorphine", cls: "opi", year: 1980, yearIs: "study in surgical patients",
+  who: "R. E. Bullingham", status: "use",
   spec: {
     family: "Partial mu opioid agonist",
     route: "Intravenous or intramuscular for pain",
     maker: "Gland Pharma, packager",
     form: "The injection contains the hydrochloride. The drawing shows the base.",
+    who: "Listed as an alternative to methadone in 2025",
+    aka: "Buprenex",
     formula: "C29H41NO4"
   },
   one: "The body cleared buprenorphine more slowly under anesthesia than when the same patients were awake.",
   body: `
-    In 1980 R.
-    E.
-    Bullingham and colleagues measured this opioid in blood plasma from 24 surgical patients.
+    In 1976 G. Rolly and L. Versichelen reported using buprenorphine for pain in 30 patients just after surgery.
+    In 1980 R. E. Bullingham and colleagues measured this opioid in blood plasma from 24 surgical patients.
     The concentration fell in three stages.
     The half-life in the first was two minutes and in the last about three hours.
 
-    In 1984 S.
-    Pausawasdi and colleagues compared it with [[drug-morphine|morphine]] for pain just after surgery in Thai patients.
+    In 1984 S. Pausawasdi and colleagues compared it with [[drug-morphine|morphine]] for pain just after surgery in Thai patients.
     In 2006 E. van Dorp and colleagues reported that [[drug-naloxone|naloxone]] could reverse the slowing of breathing caused by buprenorphine.
     The slowing can outlast the reversal.
   `,
-  works: "Buprenorphine partly activates the mu opioid receptor and blocks the kappa receptor. In laboratory tests it leaves its receptor very slowly.",
+  works: `
+    Buprenorphine partly activates the mu opioid receptor and blocks the kappa receptor.
+    In laboratory tests it leaves its receptor very slowly.
+  `,
   dose: "For severe pain requiring an opioid when alternatives are inadequate, the initial adult dose is 0.3 mg by deep intramuscular injection or by vein over at least two minutes.",
-  sources: [
-    "bupPK",
-    "rx7",
-    "bupPost",
-    "bupRev",
-    "pc644073"
-  ]
+  sources: ["bupName", "whoEml", "bupFirst", "bupPK", "rx7", "bupPost", "bupRev", "pc644073"]
 },
 {
-  id: "magnesium-sulfate",
-  name: "Magnesium sulfate",
-  cls: "oth",
-  year: 1941,
-  yearIs: "approved in the US",
-  who: "Magpie Trial Collaboration Group",
-  status: "use",
+  id: "magnesium-sulfate", name: "Magnesium sulfate", cls: "oth", year: 1941, yearIs: "approved in the US",
+  who: "Magpie Trial Collaboration Group", status: "use",
   spec: {
     family: "Magnesium salt",
     approvals: "United States, 1941",
@@ -3538,8 +3539,7 @@ const DRUGS = [
   },
   one: "Magnesium sulfate prevents seizures in preeclampsia and can prolong the paralysis from muscle relaxants.",
   body: `
-    In 1988 D.
-    Tzivoni and colleagues reported on 12 patients with torsade de pointes, a fast heart rhythm with a prolonged QT interval.
+    In 1988 D. Tzivoni and colleagues reported on 12 patients with torsade de pointes, a fast heart rhythm with a prolonged QT interval.
     The rhythm stopped after magnesium sulfate in all 12.
     In five other patients with a similar rhythm but a normal QT interval it did not work.
 
@@ -3549,29 +3549,18 @@ const DRUGS = [
     The relaxants whose action magnesium can prolong include [[drug-sux|succinylcholine]], [[drug-atracurium|atracurium]], [[drug-cisatracurium|cisatracurium]], [[drug-pancuronium|pancuronium]], [[drug-rocuronium|rocuronium]] and [[drug-vecuronium|vecuronium]].
   `,
   works: "Magnesium reduces the amount of acetylcholine a motor nerve releases where it meets a muscle.",
-  dose: "For preeclampsia or eclampsia, the label gives 4 to 6 g by vein over 15 minutes, then 1 to 2 g per hour.",
-  sources: [
-    "rx8",
-    "torsadesMg",
-    "magpieTrial",
-    "whoEml",
-    "pc24083",
-    "mgPK"
-  ]
+  dose: "For preeclampsia or eclampsia without severe kidney impairment or low urine output, the label gives 4 to 6 g by vein over 15 minutes, then 1 to 2 g per hour.",
+  sources: ["rx8", "torsadesMg", "magpieTrial", "whoEml", "pc24083", "mgPK"]
 },
 {
-  id: "decamethonium",
-  name: "Decamethonium",
-  cls: "rel",
-  year: 1948,
-  yearIs: "described",
-  who: "Richard Barlow, Harry Ing, William Paton, Eleanor Zaimis",
-  status: "gone",
+  id: "decamethonium", name: "Decamethonium", cls: "rel", year: 1948, yearIs: "described",
+  who: "Richard Barlow, Harry Ing, William Paton, Eleanor Zaimis", status: "gone",
   spec: {
     family: "Depolarizing muscle relaxant",
     firstPatient: "Clinical use reported in 1949",
     replacedBy: "[[drug-sux|Succinylcholine]]",
     form: "The drawing shows the ion with two positive charges.",
+    aka: "C10, decamethonium iodide",
     formula: "C16H38N2+2"
   },
   one: "The success of decamethonium helped turn researchers toward another muscle relaxant, [[drug-sux|succinylcholine]].",
@@ -3588,19 +3577,10 @@ const DRUGS = [
     Researchers wanted a drug that lasted a long time.
   `,
   works: "Decamethonium opens ion channels where the nerve meets the muscle and then blocks them.",
-  sources: [
-    "dorkins",
-    "asa",
-    "pc2968"
-  ]
+  sources: ["cTen", "dorkins", "asa", "pc2968"]
 },
 {
-  id: "amylocaine",
-  name: "Amylocaine",
-  cls: "loc",
-  year: 1903,
-  yearIs: "patented",
-  who: "Ernest Fourneau",
+  id: "amylocaine", name: "Amylocaine", cls: "loc", year: 1903, yearIs: "patented", who: "Ernest Fourneau",
   status: "gone",
   from: "cocaine",
   spec: {
@@ -3622,14 +3602,10 @@ const DRUGS = [
     His three papers covered 300 patients.
     Doctors reported heart failure during long operations with amylocaine.
   `,
-  works: "Amylocaine belongs to the local anesthetics. Drugs of this class block sodium channels to interrupt pain signals.",
-  sources: [
-    "stovHist",
-    "drakeCoc",
-    "brownRegional",
-    "asa",
-    "benzoChannel",
-    "pc10767"
-  ]
+  works: `
+    Amylocaine belongs to the local anesthetics.
+    Drugs of this class block sodium channels to interrupt pain signals.
+  `,
+  sources: ["stovHist", "drakeCoc", "brownRegional", "asa", "benzoChannel", "pc10767"]
 }
 ];

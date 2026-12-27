@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "efecd76eb0f0",
+  fingerprint: "e5be937ef45c",
   values: {
     "propofol.duration": "Awakening within 10 to 15 minutes after a long infusion at the minimum effective concentration",
     "ketamine.half_life": "186 minutes, terminal half-life",
@@ -47,31 +47,19 @@ const NUMBER_TEXT = {
   notes: {
     "magnesium-sulfate.pka": "No pKa found for this use in the US magnesium sulfate in dextrose label.",
     "magnesium-sulfate.metabolism": "No metabolism found for this use in the US magnesium sulfate in dextrose label.",
-    "magnesium-sulfate.liver": "No liver finding found for this use in the US magnesium sulfate in dextrose label.",
-    "buprenorphine.volume_of_distribution": "No volume of distribution found for this use in the US injection label or the Bullingham study.",
-    "buprenorphine.protein_binding": "No protein binding found for this use in the US injection label or the Bullingham study.",
+    "magnesium-sulfate.liver": "No liver data found for this use in the US magnesium sulfate in dextrose label.",
     "buprenorphine.pka": "No pKa found for this use in the US injection label or the Bullingham study.",
 
     "nicardipine.pka": "No pKa found for this use in the Cardene IV label.",
-    "esmolol.volume_of_distribution": "No volume of distribution found for this use in the Brevibloc label.",
     "esmolol.pka": "No pKa found for this use in the Brevibloc label.",
-    "oxytocin.clearance": "No clearance found for this use in the Pitocin label.",
-    "oxytocin.volume_of_distribution": "No volume of distribution found for this use in the Pitocin label.",
-    "oxytocin.protein_binding": "No protein binding found for this use in the Pitocin label.",
     "oxytocin.pka": "No pKa found for this use in the Pitocin label.",
-    "oxytocin.metabolism": "No metabolism found for this use in the Pitocin label.",
-    "oxytocin.lungs": "No lung effect found for this use in the Pitocin label.",
     "tranexamic-acid.onset": "No onset found for this use in the Cyklokapron label.",
     "tranexamic-acid.pka": "No pKa found for this use in the Cyklokapron label.",
     "tranexamic-acid.metabolism": "No metabolism found for this use in the Cyklokapron label.",
-    "tranexamic-acid.liver": "No liver finding found for this use in the Cyklokapron label.",
+    "tranexamic-acid.liver": "No liver data found for this use in the Cyklokapron label.",
     "dexamethasone.onset": "No onset found for this use in the UK and US injection labels.",
     "dexamethasone.duration": "No duration found for this use in the UK and US injection labels.",
-    "dexamethasone.clearance": "No clearance found for this use in the UK and US injection labels.",
-    "dexamethasone.volume_of_distribution": "No volume of distribution found for this use in the UK and US injection labels.",
     "dexamethasone.pka": "No pKa found for this use in the UK and US injection labels.",
-    "dexamethasone.metabolism": "No metabolism found for this use in the UK and US injection labels.",
-    "dexamethasone.brain": "No brain effect found for this use in the UK and US injection labels.",
     "esketamine.onset": "No onset found for this use in the UK injection and US nasal spray labels.",
     "esketamine.duration": "No duration found for this use in the UK injection and US nasal spray labels.",
     "esketamine.pka": "No pKa found for this use in the UK injection and US nasal spray labels.",
@@ -696,6 +684,10 @@ const NUMBER_TEXT = {
     "chlorpromazine.duration": "paediatric patients 6 months to 12 years of age, nausea and vomiting"
   },
   rows: {
+    "oxytocin.onset": [{"route":"Intravenous","value":"Almost immediate"},{"route":"Intramuscular","value":"3 to 5 minutes"}],
+    "oxytocin.duration": [{"route":"Intravenous","value":"Subsides within an hour"},{"route":"Intramuscular","value":"2 to 3 hours"}],
+    "buprenorphine.onset": [{"route":"Intramuscular","value":"As early as 15 minutes"},{"route":"Intravenous","value":"Sooner than after intramuscular injection"}],
+    "buprenorphine.duration": [{"route":"Intramuscular","value":"6 hours or longer"}],
     "ketamine.bioavailability": [{"route":"Intramuscular","value":"93 percent"},{"route":"By mouth","value":"17 percent"}],
     "sux.onset": [{"route":"Intravenous","value":"about 1 minute to block"},{"route":"Intramuscular","value":"2 to 3 minutes to block"}],
     "fentanyl.onset": [{"route":"Intravenous","value":"almost immediate"},{"route":"Intramuscular","value":"7 to 8 minutes","studied":""}],
@@ -723,6 +715,10 @@ const NUMBER_TEXT = {
     "prilocaine.duration": "Infiltration"
   },
   other: {
+    "magnesium-sulfate.clearance": "A model of 109 patients with preeclampsia gave 1.38 L/h.",
+    "esmolol.clearance": "The UK label gives 285 mL/kg/min.",
+    "oxytocin.half_life": "The UK infusion label gives 3 to 20 minutes.",
+    "dexamethasone.half_life": "Another UK injection label gives a mean serum elimination half-life of about 250 minutes in adults.",
     "etomidate.half_life": "Sources disagree. A review gives an elimination half-life of 2.9 to 5.5 hours, and de Ruiter 1981 a beta-phase half-life of 208.8 minutes. These are not the same quantity.",
     "etomidate.pka": "Sources disagree. Two reviews give 4.2 and 4.5.",
     "sux.half_life": "Sources disagree. Hoshi 1993 reports 12 to 17 seconds from arterial sampling in 14 anesthetized patients. Torda 1997 reports 47 seconds from effect modeling.",

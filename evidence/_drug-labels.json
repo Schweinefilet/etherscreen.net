@@ -1,0 +1,27 @@
+[
+  {
+    "source": "asaLabels",
+    "quote": "(6) Vasopressors and hypotensive agents; (7) Local anesthetics; (8) Anti-cholinergic agents; and (9) Beta-blockers.",
+    "checked": "2026-12-27",
+    "classes": [
+      "bet",
+      "hyp"
+    ]
+  },
+  {
+    "source": "anzcaLabels",
+    "quote": "Hypotensive agents Violet with white diagonal stripes",
+    "checked": "2026-12-27",
+    "classes": [
+      "hyp"
+    ]
+  },
+  {
+    "source": "labelCopper",
+    "quote": "BETA BLOCKERS MISCELLANEOUS MISCELLANEOUS COPPER BAR",
+    "checked": "2026-12-27",
+    "classes": [
+      "bet"
+    ]
+  }
+]

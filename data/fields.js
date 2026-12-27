@@ -79,6 +79,9 @@ const FIELDS = [
     [[drug-ephedrine|Ephedrine]] was long the drug used to raise it, until reports that it could upset the acid balance of the fetus.
     [[drug-phenylephrine|Phenylephrine]] took its place.
 
+    In the Magpie trial, [[drug-magnesium-sulfate|magnesium sulfate]] cut the risk of eclampsia by 58% in women with preeclampsia.
+    After delivery, [[drug-oxytocin|oxytocin]] makes the uterus contract to control bleeding.
+
     Deaths became rarer.
     American researchers counted 86 deaths of mothers linked to anesthesia from 1991 to 2002, or 1.2 for every million live births.
     That was 59% below the rate from 1979 to 1990.
@@ -92,14 +95,13 @@ const FIELDS = [
     It is no longer used for that decision.
 
     See also [[myth-epidural-back-pain|the myth about epidurals and back pain]].
-    After delivery, [[drug-oxytocin|oxytocin]] makes the uterus contract to control bleeding.
-    In the Magpie trial, [[drug-magnesium-sulfate|magnesium sulfate]] cut the risk of eclampsia by 58% in women with preeclampsia.
   `,
-  sources: ["magpieTrial", "rx3", 
-    "embSimpson", "asa", "stromskag", "lhBulletin", "fannyMay", "fannyAug", "wawersik", "mckenzie16",
-    "farr80", "hektSnow", "twilight", "atlT", "thompsonPain", "shinTwilight", "ellisDick", "smgInhaler",
-    "gliwa", "timeHingson", "vilaCurbelo", "sphereMarx", "animSomuah18", "butwick18", "mendelson46",
-    "statMendelson", "csaBupi", "chloroRev", "nap5a", "tBabul26", "csPressors", "hawkins11", "apg", "apgStat"
+  sources: [
+    "magpieTrial", "rx3", "embSimpson", "asa", "stromskag", "lhBulletin", "fannyMay", "fannyAug", "wawersik",
+    "mckenzie16", "farr80", "hektSnow", "twilight", "atlT", "thompsonPain", "shinTwilight", "ellisDick",
+    "smgInhaler", "gliwa", "timeHingson", "vilaCurbelo", "sphereMarx", "animSomuah18", "butwick18",
+    "mendelson46", "statMendelson", "csaBupi", "chloroRev", "nap5a", "tBabul26", "csPressors", "hawkins11",
+    "apg", "apgStat"
   ]
 },
 {

@@ -28,6 +28,7 @@ const ABBREVIATIONS = {
   ofa: 'opioid free anesthesia',
   olv: 'one lung ventilation',
   pacu: 'recovery room',
+  pcp: 'phencyclidine',
   pdph: 'spinal headache',
   peds: 'children',
   ponv: 'nausea vomiting',
@@ -37,6 +38,7 @@ const ABBREVIATIONS = {
   srna: 'nurse anesthetists',
   tiva: 'total intravenous anesthesia',
   tof: 'train of four',
+  txa: 'tranexamic acid',
   usg: 'ultrasound guidance',
   vl: 'video laryngoscope'
 };

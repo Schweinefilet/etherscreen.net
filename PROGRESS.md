@@ -2,9 +2,19 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
-## Now, December 26, 2026
+## Twelve drugs on new-drugs, December 27, 2026 UTC
 
-- The site has 543 pages, and all 16 gates passed at the last run.
+This branch starts at 69f60ba. All twelve names and aliases were absent. The build now has 555 pages, 98 drugs and 243 events. All 16 gates passed. No change to main or live.
+
+Nine entries add a standard dose and figures. The import contains 63 drugs. All 54 earlier records match the original ledger and their earlier public exports. Phencyclidine, decamethonium and amylocaine are historical in human anesthesia. They have no numbers. No recreational amounts or routes were sought for phencyclidine. No grade A standard historical dose was established for the other two.
+
+Each entry names the event its year refers to. A publication year does not establish first use. The two accounts of phencyclidine’s early history are shown separately. The trees page now accounts for every class and keeps unrelated drugs outside the branches. The two new classes use copper and striped violet. The study populations and routes matter, including for nasal esketamine and prolonged release buprenorphine.
+
+The first source review found one error in 40. The ketorolac kidney exclusion is now explicit. The second draw found none in 40. All 588 new excerpts matched. Neither review is a clinical signoff. See [verification and missing fields](docs/new-drugs.md) and [the two samples](reviews/new-drugs.md).
+
+## Previous state, December 26, 2026
+
+- The site had 543 pages, and all 16 gates passed at the last run.
 - `live` is at 9cb08dd, released at the owner’s ask on December 26, 2026. It holds everything below, except that the “Same class” list is still on the six pages of the class Other. All 542 public addresses answered afterward, each the same as the build.
 
 **Three changes at the owner’s ask**, December 26, 2026.
@@ -96,20 +106,3 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 | 8 | Missing fields, narrow history | 087a8a5 |
 | 9 | No About, corrections or method | dced840 |
 | 10 | No pictures | cfb6b4f |
-
-## Twelve drugs on new-drugs
-
-Isolated from main at 69f60ba. No existing names or aliases matched. Keep human anesthesia as the scope of Gone. Historical entries have no current dose or numbers. Record study years as such when first use is uncertain.
-
-* Phencyclidine. Parke Davis and the clinical study of 1958. Linked ketamine to its parent.
-* Add esketamine and distinguish injection from nasal spray measurements.
-* Add dexamethasone with the Apfel trial and injection labels.
-* Add tranexamic acid across trauma, joint and heart surgery.
-* Add oxytocin and its role in childbirth.
-* Add esmolol and the copper beta blocker label.
-* Add nicardipine and striped hypotensive labels.
-* Compare ketorolac with morphine in postoperative pain.
-* Add surgical studies of buprenorphine and link naloxone.
-* Add magnesium sulfate and link six relaxants and childbirth.
-* Trace decamethonium and the search for a related relaxant.
-* Add Fourneau’s amylocaine and link the early spinal anesthetics.

@@ -96,7 +96,11 @@ export function setup(c) {
     ['Muscle relaxants and the drugs that undo them', ['rel', 'rev']],
     ['Opioids', ['opi', 'oan']],
     ['Local anesthetics', ['loc']],
-    ['Induction agents and sedatives', ['ind', 'ben']]
+    ['Induction agents and sedatives', ['ind', 'ben', 'ban']],
+    ['Drugs for blood pressure and heart rate', ['vas', 'bet', 'hyp']],
+    ['Antiemetics', ['eme']],
+    ['Anticholinergics', ['ach']],
+    ['Other drugs', ['oth', 'old']]
   ];
   const kids = x => D.filter(y => y.from === x.id);
   const branch = x =>

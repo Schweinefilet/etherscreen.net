@@ -7864,5 +7864,311 @@
   "checked": "2026-12-26",
   "status": 203,
   "ok": true
+ },
+ "greif58": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13583607/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc6468": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6468",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx0": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "eskFlow": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16052107/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "eskUK": {
+  "url": "https://www.medicines.org.uk/emc/product/13194/smpc",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc182137": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/182137",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "apfel04": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15190136/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "dexUK": {
+  "url": "https://www.medicines.org.uk/emc/product/4659/smpc",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "dexPK": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13593757/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx1": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4680d517-ed5a-4137-819c-122ee962a464",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc5743": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5743",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx2": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "crashTwo": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20554319/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "txJoint": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25116268/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "txWoman": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28456509/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc5526": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5526",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx3": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "oxVas": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13117882/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "oxSeq": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13129273/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc439302": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/439302",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "labelCopper": {
+  "url": "https://www.shamrocklabels.com/wp-content/uploads/2017/08/Central-Service-Catalog-.pdf",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx4": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=220a07b8-5c68-41a3-8705-fd91f14c50b4",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "esmInt": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2566391/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc59768": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/59768",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx5": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5499cfac-9147-4d5d-a8cb-f8d64f1481af",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "nicPost": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1989801/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "nicTrial": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1458938/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "nicEsm": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10648307/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc4474": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4474",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "ketPost": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3568540/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx6": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62591551-a644-4b2c-a0de-982e906fabc3",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc3826": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3826",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "bupPK": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7438685/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx7": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69ec3405-78ee-4cb4-9180-9bea937a8dcd",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "bupPost": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6481272/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "bupRev": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16809994/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc644073": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/644073",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "rx8": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bbaebd0-3f4c-467d-96fd-69cfad5a3fd3",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "torsadesMg": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3338130/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "magpieTrial": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12057549/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc24083": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/24083",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "mgPK": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32642964/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc2968": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2968",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "stovHist": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17982958/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pc10767": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/compound/10767",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "pcpRev": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29939642/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "cTen": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15399824/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "eskNL": {
+  "url": "https://www.geneesmiddeleninformatiebank.nl/smpc/h24776_smpc.pdf",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "txHist": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25559460/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "txJapan": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14570069/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "bupFirst": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1015212/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "oxUK": {
+  "url": "https://www.medicines.org.uk/emc/product/13359/smpc",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "buUK": {
+  "url": "https://www.medicines.org.uk/emc/product/9705/smpc",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "dex2": {
+  "url": "https://www.medicines.org.uk/emc/product/15403/smpc",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "dexPK3": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10672071/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "esmUK": {
+  "url": "https://www.medicines.org.uk/emc/product/3057/smpc",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "decName": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6896724/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "torName": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19524375/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "bupName": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35951872/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "txaName": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37258083/",
+  "checked": "2026-12-27",
+  "ok": true
+ },
+ "oxyNobel": {
+  "url": "https://www.nobelprize.org/prizes/chemistry/1955/vigneaud/facts/",
+  "checked": "2026-12-27",
+  "status": 200,
+  "ok": true
  }
 }
