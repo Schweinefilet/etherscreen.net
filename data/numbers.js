@@ -11813,6 +11813,162 @@ const NUMBERS = {
       "name": "Ketorolac",
       "class": "Other",
       "route": "Intravenous or intramuscular"
+    },
+    {
+      "id": "buprenorphine",
+      "fields": {
+        "onset": {
+          "value": "As early as 15 minutes into a muscle, sooner by vein",
+          "unit": "-",
+          "studied": "Injection label",
+          "source": "rx7",
+          "quote": "Pharmacological effects occur as soon as 15 minutes after intramuscular injection and persist for 6 hours or longer.",
+          "also": [
+            {
+              "source": "rx7",
+              "quote": "When used intravenously, the times to onset and peak effect are shortened."
+            }
+          ]
+        },
+        "duration": {
+          "value": "6 hours or longer after intramuscular injection",
+          "unit": "-",
+          "studied": "Intramuscular",
+          "source": "rx7",
+          "quote": "Pharmacological effects occur as soon as 15 minutes after intramuscular injection and persist for 6 hours or longer."
+        },
+        "half_life": {
+          "value": "Mean 2.2 hours, range 1.2 to 7.2 hours",
+          "unit": "-",
+          "studied": "Postoperative adults, intravenous",
+          "source": "rx7",
+          "quote": "Elimination In postoperative adults, pharmacokinetic studies have shown elimination half-lives ranging from 1.2-7.2 hours (mean 2.2 hours) after intravenous administration of 0.3mg of buprenorphine.",
+          "compare": {
+            "n": 2.2,
+            "unit": "hours",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "clearance": {
+          "value": "Lower under anesthesia than awake",
+          "unit": "-",
+          "studied": "Same surgical patients in both states",
+          "source": "bupPK",
+          "quote": "Comparison of the kinetics of the same patient, awake and anesthetized, showed that the clearance was significantly lower in the anesthetized state."
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume of distribution found for this use in the US injection label or the Bullingham study."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No protein binding found for this use in the US injection label or the Bullingham study."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found for this use in the US injection label or the Bullingham study."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "To norbuprenorphine, mainly by CYP3A4, and by glucuronidation",
+          "unit": "-",
+          "studied": "Injection label",
+          "source": "rx7",
+          "quote": "Metabolism Buprenorphine undergoes both N-dealkylation to norbuprenorphine and glucuronidation.",
+          "also": [
+            {
+              "source": "rx7",
+              "quote": "The N-dealkylation pathway is mediated primarily by CYP3A4."
+            }
+          ]
+        },
+        "elimination": {
+          "value": "Substantial kidney excretion",
+          "unit": "-",
+          "studied": "Injection label",
+          "source": "rx7",
+          "quote": "Buprenorphine is known to be substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with"
+        },
+        "target": {
+          "value": "Partial agonist at mu, antagonist at kappa",
+          "unit": "-",
+          "studied": "Opioid receptors",
+          "source": "rx7",
+          "quote": "PHARMACOLOGY Mechanism of Action Buprenorphine is a partial agonist at the mu-opioid receptor and an antagonist at the kappa- opioid receptor."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "Fast and slow heart rates reported",
+          "unit": "-",
+          "studied": "Injection label",
+          "source": "rx7",
+          "quote": "Cardiovascular: hypertension, tachycardia, bradycardia.",
+          "direction": "organ"
+        },
+        "lungs": {
+          "value": "Slows breathing through an action on the brain stem",
+          "unit": "-",
+          "studied": "Injection label",
+          "source": "rx7",
+          "quote": "Buprenorphine produces respiratory depression by direct action on brain stem respiratory centers.",
+          "direction": "organ"
+        },
+        "brain": {
+          "value": "Sedation in about two thirds",
+          "unit": "-",
+          "studied": "Clinical studies in 1,133 patients",
+          "source": "rx7",
+          "quote": "in clinical studies involving 1,133 patients was sedation which occurred in approximately two-thirds of the patients.",
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "Clearance depends on liver blood flow",
+          "unit": "-",
+          "studied": "Injection label",
+          "source": "rx7",
+          "quote": "Its clearance is related to hepatic blood flow.",
+          "direction": "drug"
+        },
+        "kidney": {
+          "value": "Impaired function may increase the risk of adverse reactions",
+          "unit": "-",
+          "studied": "Kidney impairment",
+          "source": "rx7",
+          "quote": "substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with impaired renal function.",
+          "direction": "drug"
+        },
+        "uterus": {
+          "value": "Safety during labor and delivery has not been established",
+          "unit": "-",
+          "studied": "Injection label",
+          "source": "rx7",
+          "quote": "Labor and Delivery The safety of buprenorphine hydrochloride given during labor and delivery has not been established.",
+          "direction": "pregnancy"
+        }
+      },
+      "plain": "The body cleared buprenorphine more slowly under anesthesia than when the same patients were awake.",
+      "name": "Buprenorphine",
+      "class": "Opioid",
+      "route": "Intravenous or intramuscular for pain"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -11951,6 +12107,8 @@ const NUMBERS = {
     "rx4",
     "rx5",
     "nicPost",
-    "rx6"
+    "rx6",
+    "rx7",
+    "bupPK"
   ]
 };

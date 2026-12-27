@@ -922,6 +922,7 @@ const DRUGS = [
     The label for [[drug-fentanyl|fentanyl]] names it as an antidote to an overdose.
     The label for [[drug-morphine|morphine]] says to keep it within reach.
     Canada dropped the need for a prescription in March 2016.
+    The slowing of breathing from [[drug-buprenorphine|buprenorphine]] can outlast its reversal by naloxone.
   `,
   works: "Naloxone competes with opioids for their receptors in the brain and spinal cord.",
   dose: `
@@ -938,7 +939,7 @@ const DRUGS = [
     formula: "C19H21NO4",
     form: "Given as the hydrochloride salt. The base is drawn."
   },
-  sources: [
+  sources: ["bupRev", 
     "naltHist", "britchNal", "asa", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml",
     "pc5284596"
   ]
@@ -3469,5 +3470,43 @@ const DRUGS = [
     The single dose is 15 mg at 65 or older, with kidney impairment or below 50 kg body weight.
   `,
   sources: ["ketPost", "rx6", "pc3826"]
+},
+{
+  id: "buprenorphine",
+  name: "Buprenorphine",
+  cls: "opi",
+  year: 1980,
+  yearIs: "study in surgical patients",
+  who: "R. E. Bullingham",
+  status: "use",
+  spec: {
+    family: "Partial mu opioid agonist",
+    route: "Intravenous or intramuscular for pain",
+    maker: "Gland Pharma, packager",
+    form: "The injection contains the hydrochloride. The drawing shows the base.",
+    formula: "C29H41NO4"
+  },
+  one: "The body cleared buprenorphine more slowly under anesthesia than when the same patients were awake.",
+  body: `
+    In 1980 R.
+    E.
+    Bullingham and colleagues measured this opioid in blood plasma from 24 surgical patients.
+    The concentration fell in three stages.
+    The half-life in the first was two minutes and in the last about three hours.
+
+    In 1984 S.
+    Pausawasdi and colleagues compared it with [[drug-morphine|morphine]] for pain just after surgery in Thai patients.
+    In 2006 E. van Dorp and colleagues reported that [[drug-naloxone|naloxone]] could reverse the slowing of breathing caused by buprenorphine.
+    The slowing can outlast the reversal.
+  `,
+  works: "Buprenorphine partly activates the mu opioid receptor and blocks the kappa receptor. In laboratory tests it leaves its receptor very slowly.",
+  dose: "For severe pain requiring an opioid when alternatives are inadequate, the initial adult dose is 0.3 mg by deep intramuscular injection or by vein over at least two minutes.",
+  sources: [
+    "bupPK",
+    "rx7",
+    "bupPost",
+    "bupRev",
+    "pc644073"
+  ]
 }
 ];

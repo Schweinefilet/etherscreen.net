@@ -1251,5 +1251,14 @@ const EVENTS = [
   sources: [
     "ketPost"
   ]
+},
+{
+  id: "1980-buprenorphine",
+  on: "1980",
+  kind: "Drug",
+  text: "Bullingham and colleagues compare the clearance of [[drug-buprenorphine|buprenorphine]] in the same patients awake and under anesthesia.",
+  sources: [
+    "bupPK"
+  ]
 }
 ];

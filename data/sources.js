@@ -1569,5 +1569,10 @@ const SOURCES = {
   "pc4474": ["PubChem, Nicardipine, record 4474","https://pubchem.ncbi.nlm.nih.gov/compound/4474","B"],
   "ketPost": ["Ketorolac and morphine for postoperative pain","https://pubmed.ncbi.nlm.nih.gov/3568540/","A"],
   "rx6": ["DailyMed, ketorolac tromethamine label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62591551-a644-4b2c-a0de-982e906fabc3","A"],
-  "pc3826": ["PubChem, Ketorolac, record 3826","https://pubchem.ncbi.nlm.nih.gov/compound/3826","B"]
+  "pc3826": ["PubChem, Ketorolac, record 3826","https://pubchem.ncbi.nlm.nih.gov/compound/3826","B"],
+  "bupPK": ["Buprenorphine kinetics, 1980","https://pubmed.ncbi.nlm.nih.gov/7438685/","A"],
+  "rx7": ["DailyMed, buprenorphine hydrochloride label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69ec3405-78ee-4cb4-9180-9bea937a8dcd","A"],
+  "bupPost": ["Buprenorphine and morphine after surgery in Thailand","https://pubmed.ncbi.nlm.nih.gov/6481272/","A"],
+  "bupRev": ["Naloxone reversal of buprenorphine respiratory depression, 2006","https://pubmed.ncbi.nlm.nih.gov/16809994/","A"],
+  "pc644073": ["PubChem, Buprenorphine, record 644073","https://pubchem.ncbi.nlm.nih.gov/compound/644073","B"]
 };
