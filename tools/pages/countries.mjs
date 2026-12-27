@@ -19,8 +19,8 @@ export function setup(c) {
     rated = [...known].sort((x, y) => y.value - x.value),
     written = Object.fromEntries(d.COUNTRIES.map(x => [x.id, x])),
     rank = p => rated.indexOf(p) + 1;
-  const change = p =>
-    p.rate !== undefined && p.rate2016 !== undefined && p.rate2016 > 0 ? p.rate / p.rate2016 : undefined;
+  const change = p => (p.rate !== undefined && p.rate2016 > 0 ? (p.survey ?? p.rate) / p.rate2016 : undefined);
+  const hasChange = known.some(p => change(p) !== undefined);
 
   const to = (k, words) => `<a href="${esc(d.SOURCES[k][1])}">${esc(words)}</a>`,
     toCountry = p => `<a href="/countries/${p.id}/">${p.name}</a>`,
@@ -113,12 +113,12 @@ export function setup(c) {
   const countryList = () => {
     const rows = known.map(p => {
       const k = change(p),
-        percent = k ? `${k >= 1 ? '+' : ''}${Math.round((k - 1) * 100)}%` : '';
+        percent = k !== undefined ? `${k >= 1 ? '+' : ''}${Math.round((k - 1) * 100)}%` : '';
       return [
         written[p.id] ? `<b>${toCountry(p)}</b>` : toCountry(p),
         p.value + (p.rate === undefined ? ' (2016)' : ''),
         p.others ?? 'Not reported',
-        percent
+        ...(hasChange ? [percent] : [])
       ];
     });
     const intro = html(
@@ -138,7 +138,7 @@ export function setup(c) {
         'Countries',
         intro +
           table(
-            ['Country', 'Doctors', 'Nurses and others', 'Change since 2016'],
+            ['Country', 'Doctors', 'Nurses and others', ...(hasChange ? ['Change since 2016'] : [])],
             rows,
             'stack rows labeled sort',
             true,
@@ -162,7 +162,7 @@ export function setup(c) {
       '<select id="mw" aria-label="What the map shows">',
       '<option value="doctors">Doctors</option>',
       '<option value="everyone">Everyone who gives anesthesia</option>',
-      '<option value="change">Change since 2016</option>',
+      hasChange && '<option value="change">Change since 2016</option>',
       '</select>',
       '<span class="map-zoom">',
       '<button id="mi" aria-label="Zoom in">+</button>',
@@ -222,7 +222,12 @@ export function setup(c) {
     places: Object.fromEntries(
       places.map(p => [
         p.code,
-        { name: p.name, id: p.value !== undefined ? p.id : undefined, ...pick(p, ['shape', 'dot', ...FIGURES]) }
+        {
+          name: p.name,
+          id: p.value !== undefined ? p.id : undefined,
+          change: change(p),
+          ...pick(p, ['shape', 'dot', ...FIGURES])
+        }
       ])
     )
   });

@@ -37,7 +37,7 @@ fetch('/js/world.json')
         tally: l => `${l.filter(v => v < 5).length} of ${l.length} places are under 5.`
       },
       change: {
-        value: p => (p.rate !== undefined && p.rate2016 ? round(p.rate / p.rate2016) : undefined),
+        value: p => p.change,
         steps: [
           [0.5, 'Less than half'],
           [0.8, 'Down by a fifth or more'],
@@ -51,6 +51,8 @@ fetch('/js/world.json')
         tally: l => `${l.filter(v => v > 1).length} of ${l.length} places with both figures went up.`
       }
     };
+    // The HTML and the map data may have been cached at different times.
+    if (!places.some(p => p.change !== undefined)) $('mw').querySelector('option[value="change"]')?.remove();
     let view = VIEWS.doctors;
     const step = p => {
       const v = view.value(p);

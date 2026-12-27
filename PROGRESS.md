@@ -2,6 +2,12 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Access map, December 27, 2026 UTC
+
+The 147 newer rates and six 2016 rates cover different places. The map offered a comparison of zero places and the Countries table had an empty column. Both now show the change only when a place has both survey rates and a positive baseline. The build calculates the ratio once, using the survey figure where a national count differs. No records changed. A historical comparison still needs sourced 2016 rates for the same places.
+
+Checked both views and Kenya in Chrome at 320 and 1280 pixels. An in-memory test with paired rates restored the option and column. No release.
+
 ## Twelve drugs on new-drugs, December 27, 2026 UTC
 
 This branch starts at 69f60ba. All twelve names and aliases were absent. The build now has 555 pages, 98 drugs and 243 events. All 16 gates passed. No change to main or live.
