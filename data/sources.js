@@ -1537,5 +1537,7 @@ const SOURCES = {
   wang94: ["Wang and Wang, Binding of benzocaine in batrachotoxin-modified Na+ channels. State-dependent interactions, J Gen Physiol, 1994", "https://pubmed.ncbi.nlm.nih.gov/8195785/", "A"],
   "fentanyl-citrate-inj-fda-12-2023": ["Fentanyl Citrate Injection, USP (Rising Pharma Holdings / Akorn), FDA full prescribing information, revised 12/2023", "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/016619s054lbl.pdf", "A"],
   "kerkkamp-1990-reg-anesth": ["Kerkkamp HE, Gielen MJ, Edstrom HH. Comparison of 0.75% ropivacaine with epinephrine and 0.75% bupivacaine with epinephrine in lumbar epidural anesthesia. Reg Anesth 1990;15(4):204-7 (PubMed abstract, PMID 2073486)", "https://pubmed.ncbi.nlm.nih.gov/2073486/", "A"],
-  "kopacz-2000-anesth-analg": ["Kopacz DJ, Allen HW, Thompson GE. A comparison of epidural levobupivacaine 0.75% with racemic bupivacaine for lower abdominal surgery. Anesth Analg 2000;90(3):642-8, doi 10.1097/00000539-200003000-00026 (PubMed abstract, PMID 10702451)", "https://pubmed.ncbi.nlm.nih.gov/10702451/", "A"]
+  "kopacz-2000-anesth-analg": ["Kopacz DJ, Allen HW, Thompson GE. A comparison of epidural levobupivacaine 0.75% with racemic bupivacaine for lower abdominal surgery. Anesth Analg 2000;90(3):642-8, doi 10.1097/00000539-200003000-00026 (PubMed abstract, PMID 10702451)", "https://pubmed.ncbi.nlm.nih.gov/10702451/", "A"],
+  "greif58": ["Greifenstein and colleagues, study of an arylcyclohexylamine, 1958","https://pubmed.ncbi.nlm.nih.gov/13583607/","A"],
+  "pc6468": ["PubChem, Phencyclidine, record 6468","https://pubchem.ncbi.nlm.nih.gov/compound/6468","B"]
 };

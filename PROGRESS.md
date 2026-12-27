@@ -96,3 +96,9 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 | 8 | Missing fields, narrow history | 087a8a5 |
 | 9 | No About, corrections or method | dced840 |
 | 10 | No pictures | cfb6b4f |
+
+## Twelve drugs on new-drugs
+
+Isolated from main at 69f60ba. No existing names or aliases matched. Keep human anesthesia as the scope of Gone. Historical entries have no current dose or numbers. Record study years as such when first use is uncertain.
+
+* Phencyclidine. Parke Davis and the clinical study of 1958. Linked ketamine to its parent.

@@ -803,9 +803,10 @@ const DRUGS = [
 {
   id: "ketamine", name: "Ketamine", cls: "ind", year: 1964, yearIs: "first patient",
   who: "Calvin Stevens, Edward Domino, Guenter Corssen", status: "use",
+  from: "phencyclidine",
   one: "Ketamine puts patients to sleep, relieves pain and raises the blood pressure.",
   body: `
-    It replaced a related drug, phencyclidine, which could leave patients delirious for a long time.
+    It replaced a related drug, [[drug-phencyclidine|phencyclidine]], which could leave patients delirious for a long time.
     The chemist Calvin Stevens made ketamine for Parke-Davis in 1962.
     The first person received it on August 3, 1964.
     Edward Domino’s wife suggested the word dissociative for the state it causes.
@@ -3227,5 +3228,30 @@ const DRUGS = [
     "etidoMotor", "asa", "etido74", "etidoCs", "etidoFda", "etidoPain", "etidoBlood", "csaBupi", "bupHist",
     "whoEml", "pc37497"
   ]
+},
+{
+  id: "phencyclidine", name: "Phencyclidine", cls: "ind", year: 1956, yearIs: "first made",
+  who: "Parke Davis", status: "gone",
+  spec: {
+    family: "Arylcyclohexylamine",
+    made: "Parke Davis, 1956",
+    maker: "Parke Davis",
+    left: "Prolonged delirium on waking",
+    replacedBy: "[[drug-ketamine|Ketamine]]",
+    formula: "C17H25N"
+  },
+  one: "Phencyclidine was the parent drug of [[drug-ketamine|ketamine]].",
+  body: `
+    Chemists at Parke Davis first made it in 1956.
+    It produced [[tech-general|anesthesia]] in monkeys.
+    In 1958 Greifenstein and his colleagues published a study of it as an anesthetic.
+    It worked in people, but patients could wake in a state of confusion that lasted a long time.
+
+    The company wanted a shorter acting relative that would cause less confusion on waking.
+    In 1962 Calvin Stevens, a consultant to Parke Davis, made one called CI-581.
+    It was ketamine.
+  `,
+  works: "Phencyclidine and ketamine both reduce the response of nerve cells to N-methyl-aspartate.",
+  sources: ["ket", "greif58", "pc6468"]
 }
 ];

@@ -1179,5 +1179,14 @@ const EVENTS = [
   id: "1845-long-daughter", on: "1845-12-27", kind: "First",
   text: "[[person-long|Crawford Long]] gives his wife [[drug-ether|ether]] at the birth of their daughter Frances, by the daughter’s account.",
   sources: ["asa"]
+},
+{
+  id: "1956-phencyclidine",
+  on: "1956",
+  kind: "Drug",
+  text: "Chemists at Parke Davis make [[drug-phencyclidine|phencyclidine]].",
+  sources: [
+    "ket"
+  ]
 }
 ];
