@@ -1206,5 +1206,14 @@ const EVENTS = [
   sources: [
     "apfel04"
   ]
+},
+{
+  id: "1986-tranexamic-acid",
+  on: "1986",
+  kind: "Drug",
+  text: "The United States approves [[drug-tranexamic-acid|tranexamic acid]].",
+  sources: [
+    "rx2"
+  ]
 }
 ];

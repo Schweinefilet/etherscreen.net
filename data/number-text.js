@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "c9a7c43a0014",
+  fingerprint: "fb6eaea45d82",
   values: {
     "propofol.duration": "Awakening within 10 to 15 minutes after a long infusion at the minimum effective concentration",
     "ketamine.half_life": "186 minutes, terminal half-life",
@@ -45,6 +45,10 @@ const NUMBER_TEXT = {
     "articaine.half_life": "43.8 minutes with epinephrine 1:100,000 and 44.4 minutes with epinephrine 1:200,000",
   },
   notes: {
+    "tranexamic-acid.onset": "No onset found for this use in the Cyklokapron label.",
+    "tranexamic-acid.pka": "No pKa found for this use in the Cyklokapron label.",
+    "tranexamic-acid.metabolism": "No metabolism found for this use in the Cyklokapron label.",
+    "tranexamic-acid.liver": "No liver finding found for this use in the Cyklokapron label.",
     "dexamethasone.onset": "No onset found for this use in the UK and US injection labels.",
     "dexamethasone.duration": "No duration found for this use in the UK and US injection labels.",
     "dexamethasone.clearance": "No clearance found for this use in the UK and US injection labels.",

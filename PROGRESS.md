@@ -104,3 +104,4 @@ Isolated from main at 69f60ba. No existing names or aliases matched. Keep human 
 * Phencyclidine. Parke Davis and the clinical study of 1958. Linked ketamine to its parent.
 * Add esketamine and distinguish injection from nasal spray measurements.
 * Add dexamethasone with the Apfel trial and injection labels.
+* Add tranexamic acid across trauma, joint and heart surgery.

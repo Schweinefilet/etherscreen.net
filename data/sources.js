@@ -1548,5 +1548,10 @@ const SOURCES = {
   "dexUK": ["Dexamethasone injection, UK product information","https://www.medicines.org.uk/emc/product/4659/smpc","A"],
   "dexPK": ["Dexamethasone in horses, review of receptor action in the introduction","https://pmc.ncbi.nlm.nih.gov/articles/PMC13593757/","B"],
   "rx1": ["DailyMed, dexamethasone sodium phosphate label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4680d517-ed5a-4137-819c-122ee962a464","A"],
-  "pc5743": ["PubChem, Dexamethasone, record 5743","https://pubchem.ncbi.nlm.nih.gov/compound/5743","B"]
+  "pc5743": ["PubChem, Dexamethasone, record 5743","https://pubchem.ncbi.nlm.nih.gov/compound/5743","B"],
+  "rx2": ["DailyMed, cyklokapron (tranexamic acid) label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5","A"],
+  "crashTwo": ["CRASH-2 collaborators, tranexamic acid in bleeding trauma patients, 2010","https://pubmed.ncbi.nlm.nih.gov/20554319/","A"],
+  "txJoint": ["Tranexamic acid in hip and knee replacement, BMJ, 2014","https://pubmed.ncbi.nlm.nih.gov/25116268/","A"],
+  "txWoman": ["WOMAN trial, tranexamic acid for postpartum hemorrhage, 2017","https://pubmed.ncbi.nlm.nih.gov/28456509/","A"],
+  "pc5526": ["PubChem, Tranexamic acid, record 5526","https://pubchem.ncbi.nlm.nih.gov/compound/5526","B"]
 };

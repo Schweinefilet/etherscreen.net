@@ -3335,5 +3335,47 @@ const DRUGS = [
     "whoEml",
     "pc5743"
   ]
+},
+{
+  id: "tranexamic-acid",
+  name: "Tranexamic acid",
+  cls: "oth",
+  year: 1986,
+  yearIs: "approved in the US",
+  who: "CRASH-2 collaborators",
+  status: "use",
+  spec: {
+    family: "Synthetic derivative of lysine",
+    route: "Intravenous",
+    approvals: "United States, 1986",
+    aka: "Cyklokapron",
+    maker: "Pfizer, Cyklokapron",
+    who: "Listed in 2025",
+    form: "The drug is the trans form. The drawing does not distinguish the two sides of the ring.",
+    formula: "C8H15NO2"
+  },
+  one: "Tranexamic acid slows the breakdown of the threads of fibrin that hold a blood clot together.",
+  body: `
+    The [[country-united-states|United States]] approved the injection in 1986.
+    In 2008 a trial in [[field-heart|heart surgery]] compared it with aprotinin and aminocaproic acid.
+
+    In 2010 the CRASH-2 investigators reported on 20,211 adults with serious bleeding or a risk of it after injury.
+    Of those given tranexamic acid, 4.9% died of bleeding, against 5.7% on placebo.
+    In 2014 J.
+    Poeran and colleagues reviewed records from 510 American hospitals.
+    After hip or knee replacement, patients who received the drug had fewer transfusions.
+    The WOMAN trial also found fewer deaths from bleeding after [[field-childbirth|childbirth]].
+  `,
+  works: "Tranexamic acid binds to plasminogen and displaces it from fibrin. This slows the dissolution of the clot.",
+  dose: "For adults with or at risk of serious bleeding after injury, the CRASH-2 trial used 1 g over 10 minutes, then 1 g over 8 hours.",
+  sources: [
+    "rx2",
+    "bart08",
+    "crashTwo",
+    "txJoint",
+    "txWoman",
+    "whoEml",
+    "pc5526"
+  ]
 }
 ];

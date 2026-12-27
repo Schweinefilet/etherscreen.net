@@ -11003,6 +11003,155 @@ const NUMBERS = {
       "name": "Dexamethasone",
       "class": "Antiemetic",
       "route": "Intravenous or intramuscular"
+    },
+    {
+      "id": "tranexamic-acid",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No onset found for this use in the Cyklokapron label."
+          ]
+        },
+        "duration": {
+          "value": "Up to 7 or 8 hours in serum, about 17 hours in tissues",
+          "unit": "-",
+          "studied": "Concentration that inhibits clot breakdown",
+          "source": "rx2",
+          "quote": "An antifibrinolytic concentration of tranexamic acid remains in different tissues for about 17 hours, and in the serum, up to 7 or 8 hours."
+        },
+        "half_life": {
+          "value": "About 2 hours, terminal",
+          "unit": "-",
+          "studied": "Intravenous",
+          "source": "rx2",
+          "quote": "curve shows a triexponential decay with a half-life of about 2 hours for the terminal elimination phase.",
+          "compare": {
+            "n": 2,
+            "unit": "hours",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "clearance": {
+          "value": "110 to 116",
+          "unit": "mL/min",
+          "studied": "Plasma and kidney",
+          "source": "rx2",
+          "quote": "Overall renal clearance is equal to overall plasma clearance (110 to 116 mL/min), and more than 95% of the dose is excreted in the urine"
+        },
+        "volume_of_distribution": {
+          "value": "About 9 to 12 L",
+          "unit": "-",
+          "studied": "Initial distribution",
+          "source": "rx2",
+          "quote": "12.3 Pharmacokinetics Distribution The initial volume of distribution is about 9 to 12 liters."
+        },
+        "protein_binding": {
+          "value": "About 3%",
+          "unit": "-",
+          "studied": "Therapeutic plasma levels",
+          "source": "rx2",
+          "quote": "The plasma protein binding of tranexamic acid is about 3% at therapeutic plasma levels and seems to be fully accounted for by its binding to",
+          "compare": {
+            "n": 3,
+            "unit": "%",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found for this use in the Cyklokapron label."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "No metabolism found for this use in the Cyklokapron label."
+          ]
+        },
+        "elimination": {
+          "value": "Over 95% unchanged in urine",
+          "unit": "-",
+          "studied": "Intravenous",
+          "source": "rx2",
+          "quote": "(110 to 116 mL/min), and more than 95% of the dose is excreted in the urine as unchanged drug."
+        },
+        "target": {
+          "value": "Plasminogen",
+          "unit": "-",
+          "studied": "Clot breakdown",
+          "source": "rx2",
+          "quote": "The antifibrinolytic effects of tranexamic acid are mediated by reversible interactions at multiple binding sites within plasminogen."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "Abnormal rhythm reported after injection into spinal fluid by mistake",
+          "unit": "-",
+          "studied": "Medication errors",
+          "source": "rx2",
+          "quote": "Serious, including fatal, adverse reactions including seizures and cardiac arrythmias have occurred when CYKLOKAPRON was inadvertently administered intrathecally via the neuraxial route.",
+          "direction": "organ"
+        },
+        "lungs": {
+          "value": "Blood clots in the lungs reported",
+          "unit": "-",
+          "studied": "Cyklokapron label",
+          "source": "rx2",
+          "quote": "Thromboembolic events (e.g., deep vein thrombosis, pulmonary embolism, cerebral thrombosis, acute renal cortical necrosis, and central retinal artery, vein obstruction and cases associated with concomitant",
+          "direction": "organ"
+        },
+        "brain": {
+          "value": "Can cause seizures",
+          "unit": "-",
+          "studied": "Cyklokapron label",
+          "source": "rx2",
+          "quote": "5.3 Seizures CYKLOKAPRON may cause seizures, including focal and generalized seizures.",
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "not found",
+          "note": [
+            "No liver finding found for this use in the Cyklokapron label."
+          ],
+          "direction": "organ"
+        },
+        "kidney": {
+          "value": "Blood levels rise with kidney impairment",
+          "unit": "-",
+          "studied": "Patients with kidney impairment",
+          "source": "rx2",
+          "quote": "Specific Populations Patients with Renal Impairment The blood levels of tranexamic acid are increased in patients with renal insufficiency.",
+          "direction": "drug"
+        },
+        "uterus": {
+          "value": "Crosses the placenta",
+          "unit": "-",
+          "studied": "Pregnancy",
+          "source": "rx2",
+          "quote": "Data Human Data Tranexamic acid passes through the placenta.",
+          "direction": "pregnancy"
+        }
+      },
+      "plain": "Tranexamic acid slows the breakdown of the threads of fibrin that hold a blood clot together.",
+      "name": "Tranexamic acid",
+      "class": "Other",
+      "route": "Intravenous"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -11135,6 +11284,7 @@ const NUMBERS = {
     "eskFlow",
     "dexUK",
     "dexPK",
-    "rx1"
+    "rx1",
+    "rx2"
   ]
 };
