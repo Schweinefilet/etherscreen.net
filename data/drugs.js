@@ -815,6 +815,7 @@ const DRUGS = [
     It became a common anesthetic on battlefields.
     [[drug-propofol|Propofol]] lowers the blood pressure, [[drug-etomidate|etomidate]] hardly changes it, and ketamine raises it.
     Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].
+    The S form is also sold separately as [[drug-esketamine|esketamine]].
   `,
   works: "Ketamine blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: "To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute. Into a muscle, 6.5 to 13 mg/kg.",
@@ -834,7 +835,7 @@ const DRUGS = [
       It is a mixture of two mirror image forms, so the drawing shows no wedges.
     `
   },
-  sources: ["labKet", "ket", "labPro", "labEto", "deepAna", "chau", "whoEml", "pc3821"]
+  sources: ["eskUK", "rx0", "labKet", "ket", "labPro", "labEto", "deepAna", "chau", "whoEml", "pc3821"]
 },
 {
   id: "enflurane", name: "Enflurane", cls: "vol", year: 1972, yearIs: "available in the US",
@@ -3253,5 +3254,44 @@ const DRUGS = [
   `,
   works: "Phencyclidine and ketamine both reduce the response of nerve cells to N-methyl-aspartate.",
   sources: ["ket", "greif58", "pc6468"]
+},
+{
+  id: "esketamine",
+  name: "Esketamine",
+  cls: "ind",
+  year: 2005,
+  yearIs: "brain blood flow study",
+  who: "J. W. Långsjö",
+  status: "use",
+  from: "ketamine",
+  spec: {
+    family: "Arylcycloalkylamine",
+    approvals: "United Kingdom, 2024, injection",
+    route: "Intravenous or intramuscular for anesthesia",
+    aka: "S-ketamine, Spravato for the nasal spray",
+    form: "The injection contains the hydrochloride. The drawing shows the base.",
+    formula: "C13H16ClNO"
+  },
+  one: "A vial of ordinary [[drug-ketamine|ketamine]] contains two mirror images of the same molecule. Esketamine is the S form on its own.",
+  body: `
+    In 2005 J.
+    W.
+    Långsjö and colleagues measured blood flow in the brains of eight healthy men.
+    They scanned each man awake and again during an infusion of esketamine.
+    Under [[tech-general|general anesthesia]], blood flow to the whole brain rose by 36.4%.
+    The brain used no more oxygen or glucose than before.
+
+    The [[country-united-kingdom|United Kingdom]] authorized an injectable form in February 2024.
+    It can prolong the action of the muscle relaxants [[drug-pancuronium|pancuronium]] and [[drug-sux|succinylcholine]].
+  `,
+  works: "Esketamine relieves pain mainly by blocking receptors called NMDA receptors.",
+  dose: "To start general anesthesia in adults, 0.5 to 1 mg/kg by vein or 2 to 4 mg/kg into a muscle.",
+  sources: [
+    "ket",
+    "rx0",
+    "eskFlow",
+    "eskUK",
+    "pc182137"
+  ]
 }
 ];

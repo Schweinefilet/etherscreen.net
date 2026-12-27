@@ -102,3 +102,4 @@ The Wood Library-Museum, the Royal College of Anaesthetists (rcoa.ac.uk), link.s
 Isolated from main at 69f60ba. No existing names or aliases matched. Keep human anesthesia as the scope of Gone. Historical entries have no current dose or numbers. Record study years as such when first use is uncertain.
 
 * Phencyclidine. Parke Davis and the clinical study of 1958. Linked ketamine to its parent.
+* Add esketamine and distinguish injection from nasal spray measurements.

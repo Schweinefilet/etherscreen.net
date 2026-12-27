@@ -1539,5 +1539,9 @@ const SOURCES = {
   "kerkkamp-1990-reg-anesth": ["Kerkkamp HE, Gielen MJ, Edstrom HH. Comparison of 0.75% ropivacaine with epinephrine and 0.75% bupivacaine with epinephrine in lumbar epidural anesthesia. Reg Anesth 1990;15(4):204-7 (PubMed abstract, PMID 2073486)", "https://pubmed.ncbi.nlm.nih.gov/2073486/", "A"],
   "kopacz-2000-anesth-analg": ["Kopacz DJ, Allen HW, Thompson GE. A comparison of epidural levobupivacaine 0.75% with racemic bupivacaine for lower abdominal surgery. Anesth Analg 2000;90(3):642-8, doi 10.1097/00000539-200003000-00026 (PubMed abstract, PMID 10702451)", "https://pubmed.ncbi.nlm.nih.gov/10702451/", "A"],
   "greif58": ["Greifenstein and colleagues, study of an arylcyclohexylamine, 1958","https://pubmed.ncbi.nlm.nih.gov/13583607/","A"],
-  "pc6468": ["PubChem, Phencyclidine, record 6468","https://pubchem.ncbi.nlm.nih.gov/compound/6468","B"]
+  "pc6468": ["PubChem, Phencyclidine, record 6468","https://pubchem.ncbi.nlm.nih.gov/compound/6468","B"],
+  "rx0": ["DailyMed, spravato (esketamine hydrochloride) solution label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed","A"],
+  "eskFlow": ["Långsjö and colleagues, cerebral blood flow under S-ketamine, 2005","https://pubmed.ncbi.nlm.nih.gov/16052107/","A"],
+  "eskUK": ["Esketamine injection, UK product information","https://www.medicines.org.uk/emc/product/13194/smpc","A"],
+  "pc182137": ["PubChem, Esketamine, record 182137","https://pubchem.ncbi.nlm.nih.gov/compound/182137","B"]
 };

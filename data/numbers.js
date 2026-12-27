@@ -1,5 +1,5 @@
 const NUMBERS = {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "drugs": [
     {
       "id": "propofol",
@@ -10701,10 +10701,167 @@ const NUMBERS = {
           "direction": "pregnancy"
         }
       }
+    },
+    {
+      "id": "esketamine",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No onset found for this use in the UK injection and US nasal spray labels."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No duration found for this use in the UK injection and US nasal spray labels."
+          ]
+        },
+        "half_life": {
+          "value": "7 to 12 hours, terminal",
+          "unit": "-",
+          "studied": "Nasal spray",
+          "source": "rx0",
+          "quote": "2 to 4 hours and a mean terminal half-life (t 1/2 ) that ranged from 7 to 12 hours.",
+          "also": [
+            {
+              "source": "rx0",
+              "quote": "Elimination After C max was reached following intranasal administration, the decline in plasma esketamine concentrations was biphasic, with rapid decline for the initial 2 to"
+            }
+          ]
+        },
+        "clearance": {
+          "value": "About 89 L/h",
+          "unit": "-",
+          "studied": "Intravenous, mean",
+          "source": "rx0",
+          "quote": "The mean clearance of esketamine is approximately 89 L/hour following intravenous administration.",
+          "compare": {
+            "n": 89,
+            "unit": "L/h",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "volume_of_distribution": {
+          "value": "709 L",
+          "unit": "-",
+          "studied": "Intravenous, steady state",
+          "source": "rx0",
+          "quote": "Distribution The mean steady-state volume of distribution of esketamine administered by the intravenous route is 709 L.",
+          "compare": {
+            "n": 709,
+            "unit": "L",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "protein_binding": {
+          "value": "43 to 45%",
+          "unit": "-",
+          "studied": "US label",
+          "source": "rx0",
+          "quote": "Protein binding of esketamine was approximately 43% to 45%."
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found for this use in the UK injection and US nasal spray labels."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "Mainly to noresketamine by CYP2B6 and CYP3A4",
+          "unit": "-",
+          "studied": "US label",
+          "source": "rx0",
+          "quote": "Metabolism Esketamine is primarily metabolized to noresketamine metabolite via cytochrome P450 (CYP) enzymes CYP2B6 and CYP3A4 and to a lesser extent CYP2C9 and CYP2C19."
+        },
+        "elimination": {
+          "value": "Less than 1% unchanged in urine",
+          "unit": "-",
+          "studied": "Nasal spray",
+          "source": "rx0",
+          "quote": "Excretion Less than 1% of a dose of nasal esketamine is excreted as unchanged drug in urine."
+        },
+        "target": {
+          "value": "NMDA receptor",
+          "unit": "-",
+          "studied": "Pain relief",
+          "source": "eskUK",
+          "quote": "The analgesic effect is attributed primarily to the blockade of N methyl D aspartate (NMDA) receptors by esketamine."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "Heart rate and blood pressure rise",
+          "unit": "-",
+          "studied": "Anesthesia",
+          "source": "eskUK",
+          "quote": "Due to a sympathomimetic effect, esketamine produces an increase in blood pressure and heart rate, resulting in an increase in myocardial oxygen consumption and in",
+          "direction": "organ"
+        },
+        "lungs": {
+          "value": "Widens the airways",
+          "unit": "-",
+          "studied": "UK injection label",
+          "source": "eskUK",
+          "quote": "Esketamine has a bronchodilative effect which makes it a suitable option for use in asthmatic patients and during artificial ventilation of patients with status asthmaticus.",
+          "direction": "organ"
+        },
+        "brain": {
+          "value": "Whole brain blood flow rose by 36.4%",
+          "unit": "-",
+          "studied": "Eight healthy men under anesthesia",
+          "source": "eskFlow",
+          "quote": "Anesthetic S-ketamine increased whole brain CBF by 36.4% (P = 0.006) but had no effect on whole brain CMRO2 or GMR.",
+          "direction": "organ"
+        },
+        "liver": {
+          "value": "Action may last longer with liver impairment",
+          "unit": "-",
+          "studied": "Patients with liver disease",
+          "source": "eskUK",
+          "quote": "A prolonged duration of action may occur in patients with cirrhosis or other types of liver impairment.",
+          "direction": "drug"
+        },
+        "kidney": {
+          "value": "Less than 1% passes unchanged into urine",
+          "unit": "-",
+          "studied": "Nasal spray",
+          "source": "rx0",
+          "quote": "Excretion Less than 1% of a dose of nasal esketamine is excreted as unchanged drug in urine.",
+          "direction": "drug"
+        },
+        "uterus": {
+          "value": "Breathing in the newborn may slow",
+          "unit": "-",
+          "studied": "Use during delivery",
+          "source": "eskUK",
+          "quote": "Esketamine crosses the placental barrier and may cause respiratory depression in the neonate if used during delivery.",
+          "direction": "pregnancy"
+        }
+      },
+      "plain": "A vial of ordinary ketamine contains two mirror images of the same molecule. Esketamine is the S form on its own.",
+      "name": "Esketamine",
+      "class": "Induction agent",
+      "route": "Intravenous or intramuscular for anesthesia"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
   "sources": [
+    "8122251",
     "labPro",
     "dmPro",
     "mazoit99",
@@ -10827,6 +10984,8 @@ const NUMBERS = {
     "fentanyl-citrate-inj-fda-12-2023",
     "kerkkamp-1990-reg-anesth",
     "kopacz-2000-anesth-analg",
-    "8122251"
+    "rx0",
+    "eskUK",
+    "eskFlow"
   ]
 };

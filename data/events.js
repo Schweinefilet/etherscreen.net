@@ -1188,5 +1188,14 @@ const EVENTS = [
   sources: [
     "ket"
   ]
+},
+{
+  id: "2005-esketamine",
+  on: "2005",
+  kind: "Drug",
+  text: "Långsjö and colleagues report increased blood flow to the brain under [[drug-esketamine|esketamine]] anesthesia.",
+  sources: [
+    "eskFlow"
+  ]
 }
 ];
