@@ -1242,5 +1242,14 @@ const EVENTS = [
   sources: [
     "rx5"
   ]
+},
+{
+  id: "1987-ketorolac",
+  on: "1987",
+  kind: "Drug",
+  text: "O’Hara and colleagues compare [[drug-ketorolac|ketorolac]] with [[drug-morphine|morphine]] for pain after surgery.",
+  sources: [
+    "ketPost"
+  ]
 }
 ];

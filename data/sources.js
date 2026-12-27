@@ -1566,5 +1566,8 @@ const SOURCES = {
   "nicPost": ["Intravenous nicardipine for postoperative hypertension","https://pubmed.ncbi.nlm.nih.gov/1989801/","A"],
   "nicTrial": ["Nicardipine and nitroprusside after surgery, 1992","https://pubmed.ncbi.nlm.nih.gov/1458938/","A"],
   "nicEsm": ["Esmolol and nicardipine at intubation, 2000","https://pubmed.ncbi.nlm.nih.gov/10648307/","A"],
-  "pc4474": ["PubChem, Nicardipine, record 4474","https://pubchem.ncbi.nlm.nih.gov/compound/4474","B"]
+  "pc4474": ["PubChem, Nicardipine, record 4474","https://pubchem.ncbi.nlm.nih.gov/compound/4474","B"],
+  "ketPost": ["Ketorolac and morphine for postoperative pain","https://pubmed.ncbi.nlm.nih.gov/3568540/","A"],
+  "rx6": ["DailyMed, ketorolac tromethamine label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62591551-a644-4b2c-a0de-982e906fabc3","A"],
+  "pc3826": ["PubChem, Ketorolac, record 3826","https://pubchem.ncbi.nlm.nih.gov/compound/3826","B"]
 };

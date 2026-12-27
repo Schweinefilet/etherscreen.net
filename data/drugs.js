@@ -85,6 +85,7 @@ const DRUGS = [
     In 1997 a team from Ferrara reported a trial of morphine and [[drug-fentanyl|fentanyl]] for cesarean sections.
     The patients had spinal anesthesia with [[drug-bupivacaine|bupivacaine]].
     The two opioids gave similar pain relief during surgery, but morphine gave better relief afterward.
+    In 1987 a trial compared it with a nonopioid, [[drug-ketorolac|ketorolac]].
   `,
   works: `
     Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord.
@@ -109,8 +110,8 @@ const DRUGS = [
     form: "Given as the sulfate salt. The base is drawn."
   },
   sources: [
-    "asa", "morphineLetters", "morphinePast", "reisfield", "sibilla1997", "labMor", "labNal", "who25",
-    "pc5288826"
+    "ketPost", "asa", "morphineLetters", "morphinePast", "reisfield", "sibilla1997", "labMor", "labNal",
+    "who25", "pc5288826"
   ]
 },
 {
@@ -3405,13 +3406,8 @@ const DRUGS = [
   sources: ["nicEsm", "rx4", "esmInt", "pc59768"]
 },
 {
-  id: "nicardipine",
-  name: "Nicardipine",
-  cls: "hyp",
-  year: 1988,
-  yearIs: "approved in the US",
-  who: "N. A. Halpern",
-  status: "use",
+  id: "nicardipine", name: "Nicardipine", cls: "hyp", year: 1988, yearIs: "approved in the US",
+  who: "N. A. Halpern", status: "use",
   spec: {
     family: "Dihydropyridine calcium channel blocker",
     approvals: "United States, 1988",
@@ -3428,22 +3424,50 @@ const DRUGS = [
     The researchers counted a fall of at least 15% as a response.
     By that measure 94% responded to nicardipine and 12% to placebo.
 
-    In 1992 N.
-    A.
-    Halpern and colleagues compared nicardipine with sodium nitroprusside.
+    In 1992 N. A. Halpern and colleagues compared nicardipine with sodium nitroprusside.
     Nicardipine controlled the pressure in 14 minutes, against 30.4 minutes for nitroprusside.
-    In 2000 J.
-    L.
-    Atlee and colleagues tested nicardipine and [[drug-esmolol|esmolol]] at intubation, when a tube goes into the windpipe.
+    In 2000 J. L. Atlee and colleagues tested nicardipine and [[drug-esmolol|esmolol]] at intubation, when a tube goes into the windpipe.
   `,
-  works: "Nicardipine blocks calcium entry into muscle cells. It acts more strongly on the walls of blood vessels than on heart muscle.",
+  works: `
+    Nicardipine blocks calcium entry into muscle cells.
+    It acts more strongly on the walls of blood vessels than on heart muscle.
+  `,
   dose: "For short term control of high blood pressure in adults not taking oral nicardipine, the initial intravenous infusion is 5 mg/hour.",
-  sources: [
-    "rx5",
-    "nicPost",
-    "nicTrial",
-    "nicEsm",
-    "pc4474"
-  ]
+  sources: ["rx5", "nicPost", "nicTrial", "nicEsm", "pc4474"]
+},
+{
+  id: "ketorolac", name: "Ketorolac", cls: "oth", year: 1987, yearIs: "postoperative trial",
+  who: "D. A. O’Hara", status: "use",
+  spec: {
+    family: "Nonsteroidal anti-inflammatory drug",
+    route: "Intravenous or intramuscular",
+    maker: "Sagent Pharmaceuticals, packager",
+    form: `
+      The injection contains the tromethamine salt.
+      The drawing shows ketorolac without distinguishing the mirror forms.
+    `,
+    formula: "C15H13NO3"
+  },
+  one: "Ketorolac relieves [[field-pain|pain]] after surgery without the sedative action of an opioid.",
+  body: `
+    D. A. O’Hara and colleagues compared ketorolac with [[drug-morphine|morphine]] in 1987.
+    The 155 patients had moderate to severe pain after surgery.
+    Each received one injection into a muscle.
+    The researchers recorded pain scores after half an hour and then hourly for six hours.
+    They also asked about relief at each assessment.
+
+    Ketorolac comes as a mixture of two mirror images.
+    The S form accounts for its biological activity.
+    Its half-life is about two and a half hours, half that of the R form.
+  `,
+  works: `
+    Ketorolac may relieve pain by inhibiting the enzyme that makes prostaglandins.
+    Its mechanism is not fully understood.
+  `,
+  dose: `
+    For a single intravenous dose in adults under 65, 30 mg.
+    The single dose is 15 mg at 65 or older, with kidney impairment or below 50 kg body weight.
+  `,
+  sources: ["ketPost", "rx6", "pc3826"]
 }
 ];

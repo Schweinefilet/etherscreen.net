@@ -236,5 +236,31 @@
    "on": "2026-12-27",
    "where": "DailyMed, cardene iv (nicardipine hydrochloride) label, Intravenous nicardipine for postoperative hypertension, Nicardipine and nitroprusside after surgery, 1992, Esmolol and nicardipine at intubation, 2000, PubChem, Nicardipine, record 4474, WHO 24th list and the Australian Society timeline"
   }
+ },
+ "drug-ketorolac": {
+  "made": {
+   "on": "2026-12-27",
+   "where": "Ketorolac and morphine for postoperative pain, DailyMed, ketorolac tromethamine label, PubChem, Ketorolac, record 3826, WHO 24th list and the Australian Society timeline"
+  },
+  "firstPatient": {
+   "on": "2026-12-27",
+   "where": "Ketorolac and morphine for postoperative pain, DailyMed, ketorolac tromethamine label, PubChem, Ketorolac, record 3826, WHO 24th list and the Australian Society timeline"
+  },
+  "approvals": {
+   "on": "2026-12-27",
+   "where": "Ketorolac and morphine for postoperative pain, DailyMed, ketorolac tromethamine label, PubChem, Ketorolac, record 3826, WHO 24th list and the Australian Society timeline"
+  },
+  "who": {
+   "on": "2026-12-27",
+   "where": "Ketorolac and morphine for postoperative pain, DailyMed, ketorolac tromethamine label, PubChem, Ketorolac, record 3826, WHO 24th list and the Australian Society timeline"
+  },
+  "origin": {
+   "on": "2026-12-27",
+   "where": "Ketorolac and morphine for postoperative pain, DailyMed, ketorolac tromethamine label, PubChem, Ketorolac, record 3826, WHO 24th list and the Australian Society timeline"
+  },
+  "aka": {
+   "on": "2026-12-27",
+   "where": "Ketorolac and morphine for postoperative pain, DailyMed, ketorolac tromethamine label, PubChem, Ketorolac, record 3826, WHO 24th list and the Australian Society timeline"
+  }
  }
 }
