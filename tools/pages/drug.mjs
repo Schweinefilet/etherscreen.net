@@ -180,7 +180,11 @@ export function setup(c) {
         doseCell(),
         study ? ' class="dose"' : ` class="dose${bare(x.dose).length > 400 ? ' long' : ''}" id="dose"`
       );
-    const [onset, duration, halfLife, target] = ['onset', 'duration', 'half_life', 'target'].map(figureCell);
+    const [onset, duration, halfLife, target] = [
+      n?.fields.iv_bolus_onset ? 'iv_bolus_onset' : 'onset',
+      n?.fields.iv_bolus_duration ? 'iv_bolus_duration' : 'duration',
+      'half_life', 'target'
+    ].map(figureCell);
 
     // Group adjacent rows before rendering so shared footnotes stay together.
     const content = {};
@@ -337,7 +341,7 @@ export function setup(c) {
     content.works = html(content.works, mechanism(study.filter(c => c.level), answer));
     for (const claim of study) {
       const { section, label, level, group } = claim;
-      if (level || group) continue;
+      if (level || group || ['early-fall', 'long-fall'].includes(claim.id)) continue;
       const body = answer(claim);
       const fold = section === 'practice' || (section === 'reasoning' && label);
       const item = fold ? more(esc(label), body) : label ? cell(esc(label), body) : body;
@@ -352,6 +356,8 @@ export function setup(c) {
     };
     content.glance = strip(target, onset, content.glance);
     content.effects = strip(content.effects, duration);
+    const curves = ['early-fall', 'long-fall'].map(id => study.find(c => c.id === id));
+    if (curves.every(Boolean)) content.numbers += declineGraph(curves, answer);
     if (halfLife) content.numbers = html(halfLife, content.numbers);
     if (dose) content.dose = dose;
     content.related = related;
@@ -386,4 +392,29 @@ export function setup(c) {
       '</div></div>'
     );
   };
+}
+
+// Drawing coordinates only. Both curves start at their own end-of-administration level.
+function declineGraph(curves, answer) {
+  return `<fieldset class="decline">
+    <legend>Propofol after administration stops</legend>
+    <p>Qualitative drawing. Both axes are relative and unitless. Each line starts at its own initial level. The lines cannot predict a waking time.</p>
+    <label><input type="radio" name="trace" checked> Both lines</label>
+    <label><input type="radio" name="trace" value="bolus"> Bolus (solid)</label>
+    <label><input type="radio" name="trace" value="infusion"> Prolonged infusion (dashed)</label>
+    <svg viewBox="0 0 300 182" role="img" aria-labelledby="curve-title" aria-describedby="curve-text">
+      <title id="curve-title">Relative plasma propofol over time after a bolus or prolonged infusion</title>
+      <desc id="curve-text">The solid line falls sharply at first. The dashed line can fall more slowly. The table explains both patterns.</desc>
+      <text x="5" y="16">Plasma concentration (relative)</text>
+      <text x="3" y="42">High</text><text x="3" y="144">Low</text>
+      <path d="M44 29V145H294" fill="none" stroke="currentColor"/>
+      <path class="bolus" d="M45 36C62 121 105 127 288 136" stroke="currentColor" fill="none" stroke-width="3"/>
+      <path class="infusion" d="M45 36C96 91 174 99 288 111" stroke="var(--link)" fill="none" stroke-width="3" stroke-dasharray="8 4"/>
+      <text x="43" y="166">Stop</text><text x="165" y="166" text-anchor="middle">Time (relative)</text>
+      <text x="294" y="166" text-anchor="end">Later</text>
+    </svg>
+    <table><caption>How plasma levels change after stopping</caption>
+    <thead><tr><th scope="col">Setting</th><th scope="col">Pattern</th></tr></thead>
+    <tbody>${curves.map(c => `<tr><th scope="row">${esc(c.label)}</th><td>${answer(c)}</td></tr>`).join('')}</tbody>
+    </table></fieldset>`;
 }

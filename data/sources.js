@@ -228,6 +228,8 @@ const SOURCES = {
   smgMorton: ["Science Museum Group, William Thomas Green Morton", "https://collection.sciencemuseumgroup.org.uk/people/cp38794/william-thomas-green-morton", "B"],
   apsfCrime: ["Anesthesia Patient Safety Foundation, statement on criminalization of medical error, 2022", "https://www.apsf.org/article/apsfs-statement-about-criminalization-of-medical-error-and-call-to-action-against-preventable-adverse-events/", "B"],
   labKet: ["US label, Ketalar (ketamine), revised June 2022", "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/016812s051lbl.pdf", "A"],
+  ukProBolus: ["UK propofol product information, section 5.1, September 2024", "https://www.medicines.org.uk/emc/product/15152/smpc", "A"],
+  terminal04: ["Toutain and Bousquet-Mélou, Plasma terminal half-life, 2004, abstract", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15601438&format=json&resultType=core", "B"],
   labPro: ["US label, Diprivan (propofol), revised August 2022", "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2022/019627s069lbl.pdf", "A"],
   labSux: ["US label, Quelicin (succinylcholine, Pfizer), revised August 2026", "https://labeling.pfizer.com/ShowLabeling.aspx?id=4621", "A"],
   labEto: ["US label, etomidate, revised April 2017", "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/018227s032lbl.pdf", "A"],

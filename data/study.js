@@ -1,5 +1,9 @@
 const STUDY = {
   propofol: [
+    { id: "wake", section: "numbers", label: "Why waking can come first", text: "Even with much of the drug still in muscle and fat, a patient can wake because metabolism keeps the returning drug below the level needed for unconsciousness.", source: "oaPropofol" },
+    { id: "early-fall", section: "numbers", label: "After a single IV bolus", text: "Plasma levels fall rapidly at first as drug moves into tissues and metabolism clears it from the blood.", source: "dmPro" },
+    { id: "long-fall", section: "numbers", label: "After a prolonged infusion", text: "After 10 days of intensive care sedation, drug stored in tissues can slow the fall in plasma levels and delay waking.", source: "dmPro" },
+    { id: "late-phase", section: "numbers", label: "Terminal elimination half-life", text: "This is the time for plasma concentration to halve in the final phase, which differs from the time to eliminate half the dose.", source: "terminal04" },
     { id: "class", section: "glance", label: "Class and uses", text: "IV anesthetic for induction, maintenance and sedation.", source: "dmPro" },
     { id: "offset", section: "glance", label: "Waking after one dose", text: "Rapid redistribution out of the brain.", source: "oaPropofol" },
     { id: "pain", section: "glance", label: "Analgesia", text: "None.", source: "sedationReview" },

@@ -1,4 +1,14 @@
 {
+ "terminal04": {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:15601438&format=json&resultType=core",
+  "checked": "2026-12-28",
+  "ok": true
+ },
+ "ukProBolus": {
+  "url": "https://www.medicines.org.uk/emc/product/15152/smpc",
+  "checked": "2026-12-28",
+  "ok": true
+ },
  "8122251": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/8122251/",
   "checked": "2026-12-26",

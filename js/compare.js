@@ -64,6 +64,9 @@ fetch('/js/compare.json')
           (m || n) &&
           (!m ||
             !n ||
+            !m.endpoint ||
+            m.endpoint !== n.endpoint ||
+            !m.unit ||
             m.mode === 'no' ||
             n.mode === 'no' ||
             m.unit !== n.unit ||

@@ -2,6 +2,14 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Propofol timing, December 28, 2026
+
+Separated the seven timing and distribution fields. The FDA Diprivan label and DailyMed agree about onset, blood-brain equilibration and the conditional awakening and terminal figures. The UK product information (ukProBolus, section 5.1) explicitly ties its duration to one bolus. OpenAnesthesia gives a broader duration in its summary without that qualifier, so the bolus row uses the UK figure. The terminal range and steady-state volume each retain the 10-day context. Removed the 48-hour midpoint and the conversion from free fraction to protein binding.
+
+Checked the label text, UK product information, OpenAnesthesia and the Mazoit, Hughes and Toutain abstracts against the propofol number quotes and the new study ledger rows. No new clinical review. The drawing compares relative plasma decline from the end of administration. It has no calculated values. Timing is descriptive throughout Numbers and Compare. Other drugs need individual source checks before assigning more specific endpoints.
+
+All 16 gates passed with the still header and five browser pages (propofol, Mafutsusan, Numbers, its half-life address and Compare) at three widths in light and dark. Study and PK tests passed. Checked that the CSV and JSON exports retain the same context.
+
 ## Page weight, December 28, 2026
 
 The owner raised the entry page limit to 250 KB. Gate 11 still excludes photographs and rejects external requests.

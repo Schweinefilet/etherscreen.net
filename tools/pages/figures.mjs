@@ -1,8 +1,8 @@
 // The words of a drug figure: its name, its value in the style of the site, the route and who was studied.
 // The figures are in data/numbers.js as they were imported. data/number-text.js holds the ones that no rule here puts right.
-import { list, columns, unitDose } from '../numbers.mjs';
+import { list, columns, timing, unitDose } from '../numbers.mjs';
 
-const LABEL = { mac: 'MAC', blood_gas: 'Blood gas partition', pka: 'pKa', ...columns };
+const LABEL = { mac: 'MAC', blood_gas: 'Blood gas partition', pka: 'pKa', ...columns, ...timing };
 export const label = k => LABEL[k] ?? (k[0].toUpperCase() + k.slice(1)).replaceAll('_', ' ');
 export const inLine = k => (['pka', 'mac'].includes(k) ? label(k) : label(k).toLowerCase());
 // The page prints the import in the site's own style: American spelling, % and one form for each unit. The import keeps the words of its sources, and so do the downloads.
@@ -94,7 +94,7 @@ export const figure = v => {
   return !unit ? value : value + (/half-life/.test(unit) && !/\d$/.test(value) ? ', ' : ' ') + unit;
 };
 // A figure as it stands on a page. data/number-text.js has the ones that no rule puts right.
-export const said = (T, key, v) => T.values?.[key] ?? tidy(figure(v));
+export const said = (T, key, v) => [T.values?.[key] ?? tidy(figure(v)), v.context].filter(Boolean).join(' ');
 // The route a figure's own text names. Onset and duration fall back on the routes of the drug.
 const ROUTES = [
   ['Intravenous', /intravenous|by vein|\bIV\b/i],

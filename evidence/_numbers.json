@@ -6,45 +6,77 @@
       "name": "Propofol",
       "class": "Induction agent",
       "route": "Intravenous",
-      "plain": "Propofol is the white liquid that sends most patients to sleep for an operation. It works in under a minute and wears off fast.",
+      "plain": "Read each time with its endpoint and the way propofol was given.",
       "fields": {
-        "onset": {
-          "value": "within 40 seconds",
-          "unit": "from start of injection",
+        "iv_bolus_onset": {
+          "value": "usually within 40",
+          "unit": "seconds",
           "studied": "adults, therapeutic induction dose",
           "source": "labPro",
-          "quote": "Intravenous injection of a therapeutic dose of propofol induces anesthesia, with minimal excitation, usually within 40 seconds from the start of injection"
+          "quote": "Intravenous injection of a therapeutic dose of propofol induces anesthesia, with minimal excitation, usually within 40 seconds from the start of injection",
+          "context": "from the start of injection"
+        },
+        "iv_bolus_duration": {
+          "value": "4 to 6",
+          "unit": "minutes",
+          "studied": "Single IV bolus, UK product information",
+          "source": "ukProBolus",
+          "quote": "The duration of action after a single bolus administration is short due to the rapid metabolism and excretion (4-6 minutes)."
         },
         "brain_equilibration": {
-          "value": "about 1 to 3 minutes",
-          "unit": "blood-brain half-time",
+          "value": "about 1 to 3",
+          "unit": "minutes",
           "studied": "adults",
           "source": "labPro",
           "quote": "the half-time of the blood-brain equilibration is approximately 1 to 3 minutes, accounting for the rate of induction of anesthesia"
         },
-        "duration": {
-          "value": "awakening within 10 to 15 minutes",
-          "unit": "after long-term infusion, minimum effective concentration",
+        "redistribution": {
+          "value": "Drug moves from the brain into tissues such as muscle and fat.",
+          "unit": "-",
+          "studied": "Recovery after a single induction bolus",
+          "source": "oaPropofol",
+          "quote": "It undergoes rapid redistribution from the brain and other highly perfused tissues into less well perfused tissues (e.g., muscle, fat).",
+          "also": [
+            {
+              "source": "oaPropofol",
+              "quote": "This explains the rapid recovery from a single bolus dose for the induction of anesthesia."
+            }
+          ]
+        },
+        "infusion_awakening": {
+          "value": "awakening can occur within 10 to 15",
+          "unit": "minutes",
           "studied": "adults, by daily titration to the minimum effective concentration, even after long-term administration",
           "source": "dmPro",
           "quote": "rapid awakening within 10 minutes to 15 minutes can occur even after long-term administration",
-          "note": [
-            "not lined up against the other drugs: time to awakening after a long infusion, not after one dose"
-          ]
+          "also": [
+            {
+              "source": "dmPro",
+              "quote": "By daily titration of DIPRIVAN dosage to achieve only the minimum effective therapeutic concentration"
+            }
+          ],
+          "context": "after a long infusion with daily adjustment to the minimum effective concentration"
         },
-        "half_life": {
-          "value": "1 to 3 days",
-          "unit": "terminal half-life after a 10-day infusion",
-          "studied": "healthy adults",
+        "terminal_half_life": {
+          "value": "1 to 3",
+          "unit": "days",
+          "studied": "Adults after a 10-day infusion",
           "source": "dmPro",
           "quote": "The terminal half-life of propofol after a 10-day infusion is 1 day to 3 days.",
-          "compare": {
-            "n": 48,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "no",
-            "why": "terminal half-life after a 10-day infusion"
-          }
+          "context": "after a 10-day infusion"
+        },
+        "context_sensitive_half_time": {
+          "value": "Time for plasma concentration to fall by 50% after stopping an infusion of a given duration.",
+          "unit": "-",
+          "studied": "Model definition, no individual waking time",
+          "source": "hughes92",
+          "quote": "The time required for the plasma drug concentration to decline by 50% after terminating each infusion",
+          "also": [
+            {
+              "source": "hughes92",
+              "quote": "was designated the \"context-sensitive half-time,\" where \"context\" refers to infusion duration."
+            }
+          ]
         },
         "clearance": {
           "value": "23 to 50",
@@ -61,30 +93,25 @@
         },
         "volume_of_distribution": {
           "value": "approaching 60",
-          "unit": "L/kg at steady state, 10-day infusion",
+          "unit": "L/kg",
           "studied": "healthy adults",
           "source": "dmPro",
           "quote": "Propofol has a steady-state volume of distribution (10-day infusion) approaching 60 L/kg in healthy adults.",
           "compare": {
-            "n": 60,
-            "unit": "L/kg",
-            "converted": false,
             "comparable": "no",
             "why": "steady state after a 10-day infusion"
-          }
+          },
+          "context": "at steady state after a 10-day infusion"
         },
         "protein_binding": {
-          "value": "free fraction in blood 1.2 to 1.7 percent",
+          "value": "free fraction in blood 1.2 to 1.7 percent. Red cells bind 50%, serum proteins 48%",
           "unit": "percent",
           "studied": "human serum and erythrocytes in vitro",
           "source": "mazoit99",
           "quote": "Propofol free fraction in blood was 1.2-1.7% at total concentrations ranging from 2.80 to 179 microM",
           "compare": {
-            "n": 98.5,
-            "unit": "percent bound",
-            "converted": true,
             "comparable": "no",
-            "why": "a free fraction in whole blood, which counts binding to red cells; the same paper puts 50 percent on erythrocytes and 48 percent on serum proteins"
+            "why": "whole blood includes red cell binding"
           },
           "also": [
             {
@@ -130,7 +157,13 @@
           "unit": "-",
           "studied": "adults",
           "source": "dmPro",
-          "quote": "A glucuronide conjugate accounts for about 50% of the administered dose."
+          "quote": "A glucuronide conjugate accounts for about 50% of the administered dose.",
+          "also": [
+            {
+              "source": "dmPro",
+              "quote": "It is chiefly eliminated by hepatic conjugation to inactive metabolites which are excreted by the kidney."
+            }
+          ]
         },
         "target": {
           "value": "GABA-A receptor, positive modulation",
@@ -12302,6 +12335,9 @@
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
   "sources": [
     "8122251",
+    "ukProBolus",
+    "oaPropofol",
+    "hughes92",
     "labPro",
     "dmPro",
     "mazoit99",

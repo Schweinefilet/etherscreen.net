@@ -163,6 +163,12 @@ PAGES=drugs/propofol/index.html,drugs/tsusensan/index.html OLD=1 node goal.mjs
 
 ## Drug numbers
 
+Propofol uses the endpoint keys in `timing` in `tools/numbers.mjs`. Its former onset, duration and half_life keys have changed. Keep the time unit in `unit` and the conditions in `context`. All three views append that context to the figure, including after a wording change. The import check requires context for infusion awakening and terminal half-life. Preserve the matching quotes in `evidence/_numbers.json`.
+
+Numbers keeps the old half-life address in name order. The Timing column and the separate Compare rows are descriptive. Other drugs retain the half-life their sources report, including any qualifications and disagreements. A converted sorting value in an older export does not establish comparability. Only clearance, steady-state distribution volume and protein binding are candidates for ranking, subject to the unit, study and class checks in `tools/pages/numbers.mjs`.
+
+The two study claims `early-fall` and `long-fall` supply the table below the propofol drawing. The paths have no calibration. Radio buttons isolate either line with CSS. Run `node tools/pk-test.mjs` after building to exercise both the controls and the three views.
+
 `node tools/numbers.mjs import file` replaces `data/numbers.js` and `evidence/_numbers.json` and adds new addresses to `data/sources.js`. It reports the keys it ignores and lists differences from the facts of a drug in `NEEDS-OWNER.md`. Run `node tools/links.mjs` for the new addresses. `check.mjs` then asks for `data/number-text.js` to be read again. The open data files keep the original figures, units and quotations. In numbers, only the studied text may describe what subjects received.
 
 ## The daily news check

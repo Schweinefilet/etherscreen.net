@@ -30,6 +30,7 @@ th button {
 .versus th[scope='row'] {
   width: 9em;
 }
+.versus th,
 .versus td {
   overflow-wrap: anywhere;
 }
@@ -78,7 +79,7 @@ th button {
     content: 'Drug';
   }
   .drug-figures td:nth-child(2)::before {
-    content: 'Half-life';
+    content: 'Timing';
   }
   .drug-figures td:nth-child(3)::before {
     content: 'Clearance';

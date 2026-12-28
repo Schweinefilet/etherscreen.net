@@ -6,7 +6,7 @@ import { cached, holds } from './read.mjs';
 import { ROOT, load, style } from './lib.mjs';
 
 export const list = x => (x == null ? [] : [x].flat());
-export const missing = v => !v || ['not found', 'does not apply'].includes(v.value);
+export const missing = v => !v || v.value == null || String(v.value).trim() === '' || ['not found', 'does not apply'].includes(v.value);
 export const citations = v => [
   ...(missing(v) ? [] : [v]),
   ...list(v.also),
@@ -15,6 +15,17 @@ export const citations = v => [
 ];
 export const rows = x =>
   ['fields', 'organs'].flatMap(group => Object.entries(x[group]).map(([key, v]) => ({ group, key, v })));
+// Legacy half_life values include metabolites and unspecified phases. Never infer an endpoint from a unit.
+export const timing = {
+  iv_bolus_onset: 'Single IV bolus onset',
+  iv_bolus_duration: 'Single IV bolus clinical duration',
+  brain_equilibration: 'Blood-brain equilibration half-time',
+  redistribution: 'Redistribution',
+  infusion_awakening: 'Awakening after infusion',
+  terminal_half_life: 'Terminal elimination half-life',
+  context_sensitive_half_time: 'Context-sensitive half-time',
+  half_life: 'Reported half-life'
+};
 export const columns = {
   half_life: 'Half-life',
   clearance: 'Clearance',
@@ -42,7 +53,7 @@ export const fingerprint = n =>
   createHash('sha256')
     .update(
       JSON.stringify(
-        n.drugs.map(x => [x.id, rows(x).map(({ key, v }) => [key, v.value, v.studied, v.note, v.disagree])])
+        n.drugs.map(x => [x.id, rows(x).map(({ key, v }) => [key, v.value, v.unit, v.context, v.studied, v.note, v.disagree])])
       )
     )
     .digest('hex')
@@ -106,7 +117,11 @@ export function problems({ NUMBERS: n, DRUGS, SOURCES }) {
       if (!present(v.unit)) fail('missing unit');
       if (!present(v.studied)) fail('missing study group');
       if (['onset', 'duration'].includes(key) && !present(v.route || x.route)) fail('missing route');
+      if (['terminal_half_life', 'infusion_awakening'].includes(key) && !present(v.context))
+        fail('missing administration context');
       const c = v.compare;
+      if (Object.hasOwn(timing, key) && key !== 'half_life' && c && c.comparable !== 'no')
+        fail('timing endpoints are descriptive');
       if (c) {
         if (!['yes', 'no', 'within class'].includes(c.comparable)) fail('unknown comparison');
         if (c.comparable !== 'no' && !Number.isFinite(c.n)) fail('comparable value needs a number');
@@ -117,6 +132,7 @@ export function problems({ NUMBERS: n, DRUGS, SOURCES }) {
       for (const text of [
         v.value,
         v.route,
+        v.context,
         c?.why,
         ...citations(v)
           .slice(1)
@@ -181,7 +197,7 @@ export function importNumbers(input) {
     x.class ??= d.CLASSES[drug.cls][0];
     x.route ??= drug.spec?.route;
     for (const { group, key, v } of rows(x)) {
-      const item = pick(v, 'value unit studied route source quote direction note compare also disagree', 'value');
+      const item = pick(v, 'value unit context studied route source quote direction note compare also disagree', 'value');
       if (item.note)
         item.note = list(item.note).map(t =>
           typeof t === 'string' ? t : pick(t, 'text note value source quote', 'note')

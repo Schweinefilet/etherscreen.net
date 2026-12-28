@@ -4,9 +4,8 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "e5be937ef45c",
+  fingerprint: "6d2120be6f3d",
   values: {
-    "propofol.duration": "Awakening within 10 to 15 minutes after a long infusion at the minimum effective concentration",
     "ketamine.half_life": "186 minutes, terminal half-life",
     "midazolam.half_life": "1.8 to 6.4 hours, mean about 3 hours",
     "sugammadex.onset": "Faster than neostigmine to a train-of-four ratio of 0.9",
@@ -40,7 +39,6 @@ const NUMBER_TEXT = {
     "methadone.pka": "8.25 in water at 20 °C",
     "hydromorphone.onset": "Analgesia within 5 minutes after an intravenous bolus",
     "chlorpromazine.half_life": "11.05 hours after an intravenous bolus",
-    "propofol.brain_equilibration": "About 1 to 3 minutes, blood-brain half-time",
     "prilocaine.half_life": "Approximately 10 to 150 minutes, mean 70",
     "articaine.half_life": "43.8 minutes with epinephrine 1:100,000 and 44.4 minutes with epinephrine 1:200,000",
   },
@@ -63,7 +61,6 @@ const NUMBER_TEXT = {
     "esketamine.onset": "No onset found for this use in the UK injection and US nasal spray labels.",
     "esketamine.duration": "No duration found for this use in the UK injection and US nasal spray labels.",
     "esketamine.pka": "No pKa found for this use in the UK injection and US nasal spray labels.",
-    "propofol.duration": "This is the time to awakening after a long infusion, not after one dose.",
     "propofol.lungs": "",
     "etomidate.lungs": "The label also reports a slight rise in arterial carbon dioxide.",
     "ketamine.onset": "This is the figure for injection into a muscle, not into a vein.",
@@ -352,8 +349,6 @@ const NUMBER_TEXT = {
     "prilocaine.half_life": "After gel on the gums, absorption from the pocket goes on after dosing, so the terminal half-life is longer than the figure by vein."
   },
   studied: {
-    "propofol.pka": "",
-    "propofol.target": "",
     "etomidate.half_life": "",
     "etomidate.pka": "",
     "etomidate.metabolism": "",
