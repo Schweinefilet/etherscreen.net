@@ -2,6 +2,12 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Propofol effects and mechanism, December 28, 2026
+
+The study template now has effect states, setting-specific indications, three levels of mechanism diagrams and additional organ parameters. Critical warnings stay outside the selector and the clinical pearls. Only propofol opts in. The US Diprivan label supplies the population limits. All 67 excerpts in the study ledger matched the opened text after whitespace normalization. No new clinician review or release.
+
+All 16 gates passed with browser coverage limited to propofol and Mafutsusan at three widths in both color schemes, using the still header. All 254 old links passed. Also checked keyboard switching and citation links, the 320 pixel diagram, print visibility and reading without scripts. The drug exports and Compare JSON were unchanged. The study page weighed 149 KB with the Archivo subset described in README. Check weight again before adding more material. The next step for medical review is to check the effect classifications and study populations with a clinician.
+
 ## Propofol study page, December 28, 2026
 
 Propofol opts into the reading order described in README. Other drugs keep their reference layout. The new study ledger records source checks only. There is no new clinician review. Gate 6 used to expect a single uninterrupted paragraph even when the material had moved. It now checks the original against the ledger and each moved passage in its assigned section. Gate 2 also reads the study ledger. The next drug can use the same fields after source checks. No release.

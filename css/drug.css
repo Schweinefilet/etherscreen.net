@@ -398,3 +398,44 @@
     display: none;
   }
 }
+.study .key {
+  grid-column: 1 / -1;
+  color: var(--mute);
+}
+.levels select {
+  font: inherit;
+  min-height: 44px;
+  padding: 0 6px;
+  margin: 6px 0;
+}
+.study [data-level] {
+  margin: 10px 0;
+}
+.study [data-level] ol {
+  padding-left: 26px;
+}
+.study [data-level] li {
+  border-left: 3px solid var(--mute);
+  margin-bottom: 6px;
+  padding: 4px 10px;
+}
+.study #reasoning summary {
+  padding: 12px 0;
+  min-height: 44px;
+}
+@media print {
+  .levels {
+    display: none;
+  }
+}
+/* Subset of the two headings. Other drug names can fall back to the full face. */
+@font-face {
+  font-family: ArchivoStudy;
+  src: url(/fonts/archivo-study.woff2) format('woff2');
+  font-weight: 800;
+  font-display: swap;
+}
+.study-page .name b,
+.study-page .syr h1 {
+  font-family: ArchivoStudy, Archivo, Arial Black, sans-serif;
+}

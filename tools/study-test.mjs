@@ -25,6 +25,7 @@ try {
     for (const width of [320, 768, 1280]) {
       await page.setViewport({ width, height: 760 });
       await page.goto(url);
+      await page.reload();
       assert.deepEqual(await page.evaluate(lookAtLayout), []);
       assert.equal(await page.$eval('link[rel=canonical]', a => new URL(a.href).pathname), '/drugs/' + id + '/');
       assert.ok(await page.$('#history'));
@@ -38,6 +39,40 @@ try {
       );
       if (study) {
         assert.deepEqual(await page.$$eval('.reading > [id]', list => list.map(e => e.id)), expected);
+        const visibleLevel = () => page.$$eval('[data-level]', figures =>
+          figures.filter(el => el.getClientRects().length).map(el => el.dataset.level)
+        );
+        assert.deepEqual(await visibleLevel(), ['student']);
+        const warnings = () => page.$$eval('#study-risks, #study-watch, #study-allergy, #dose, #study-perfusion',
+          els => els.filter(el => el.getClientRects().length).map(el => el.innerText));
+        const initial = await warnings();
+        assert.equal(initial.length, 5);
+        await page.focus('.levels select');
+        for (const [key, level] of [['ArrowDown', 'advanced'], ['Home', 'intro'], ['ArrowDown', 'student']]) {
+          await page.keyboard.press(key);
+          assert.deepEqual(await visibleLevel(), [level]);
+          assert.equal(await page.evaluate(() => document.activeElement.value), level);
+          assert.deepEqual(await warnings(), initial);
+          assert.deepEqual(await page.evaluate(lookAtLayout), []);
+          assert.ok(await page.$$eval('[data-level]:not([hidden]) li', steps =>
+            steps.length >= 3 && steps.every(step => step.scrollWidth <= step.clientWidth &&
+              step.getBoundingClientRect().right <= innerWidth && !!step.querySelector('.fn a'))));
+        }
+        const section = selector => page.$eval(selector, el => el.innerText);
+        assert.match(await section('#study-pain'), /None/);
+        assert.match(await section('#study-analgesia'), /Absent.*surgical analgesia/);
+        assert.match(await section('#study-respiration'), /stop/);
+        assert.match(await section('#study-risks'), /Hypotension, apnea/);
+        assert.match(await section('#organs'), /Apnea over 60 seconds in 12%/);
+        assert.match(await section('#study-resistance'), /23% below baseline/);
+        assert.match(await section('#study-acute'), /Unknown/);
+        assert.doesNotMatch(await section('#works'), /dexmedetomidine/);
+        assert.match(await section('#alternatives'), /dexmedetomidine/);
+        await enter('#reasoning summary');
+        assert.ok(await page.$eval('#study-pulse', el => el.closest("details").open));
+        await page.goto(url + '#study-advanced1');
+        await page.waitForSelector('#study-advanced1', { visible: true });
+        assert.deepEqual(await visibleLevel(), ['advanced']);
         assert.match(await page.$eval('#dose', el => el.innerText), /No anesthesiologist has reviewed this dose/);
         assert.match(await page.$eval('#sources', el => el.innerText), /No clinician review/);
         assert.ok(

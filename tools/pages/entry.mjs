@@ -153,7 +153,7 @@ export function setup(c, countries) {
       section: K.title,
       desc: short(x.one.length > 60 ? x.one : x.one + ' ' + x[K.parts[0]]),
       body: kind === 'drug' ? drugPage(x, parts) : columns(kind, x, parts),
-      ...(kind === 'drug' && { css: 'drug.css' }),
+      ...(kind === 'drug' && { css: 'drug.css', study: !!d.STUDY?.[x.id] }),
       ld: [
         {
           '@context': 'https://schema.org',

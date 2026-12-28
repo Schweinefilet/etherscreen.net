@@ -74,6 +74,28 @@ export const sections = {
   sources: 'Sources and review status'
 };
 
+export const levels = { intro: 'Introductory', student: 'Medical student', advanced: 'Advanced' };
+export const effectStates = ['Present', 'Absent', 'Variable', 'Unknown', 'Inapplicable'];
+
+// The ordered list itself is the text equivalent. Only the connecting arrows are decorative.
+function mechanism(steps, answer) {
+  if (!steps.length) return '';
+  return html(
+    '<label class="levels" hidden>Explanation level <select>',
+    Object.entries(levels).map(([key, name]) =>
+      `<option value="${key}"${key === 'student' ? ' selected' : ''}>${name}</option>`
+    ),
+    '</select></label>',
+    Object.entries(levels).map(([key, name]) => html(
+      `<figure data-level="${key}"><figcaption>${name} mechanism diagram</figcaption><ol>`,
+      steps.filter(step => step.level === key).map((step, i) =>
+        `<li>${i ? '<span aria-hidden="true">↓ </span>' : ''}<strong>${esc(step.label)}</strong>${answer(step)}</li>`
+      ),
+      '</ol></figure>'
+    ))
+  );
+}
+
 export function setup(c) {
   const { d, SPEC, SEARCHED, byRef, into, link, a, statusTag, classTag, syringe, picture, molecule, eventsOf } = c;
   const T = d.NUMBER_TEXT;
@@ -208,13 +230,20 @@ export function setup(c) {
     };
     const organs = () => {
       const shown = applies('organs');
+      const parameters = study?.filter(item => item.section === 'organs' && item.group) ?? [];
       const group = ([direction, title]) => {
         const l = shown.filter(([, v]) => v.direction === direction && !missing(v));
+        const extra = parameters.filter(item => item.group === direction);
         return (
-          l.length > 0 &&
+          (l.length > 0 || extra.length > 0) &&
           html(
             `<tbody><tr class="group"><th colspan="3" scope="rowgroup">${title}</th></tr>`,
             l.map(([k, v]) => figureRows(n, k, v, T).map(r => row(label(k), '', r))),
+            extra.map(({ id, label, direction, text, observation, context, source }) => html(
+              `<tr id="study-${id}"><td>${esc(label)}</td><td><b>${esc(direction)}.</b> ${esc(text)}`,
+              observation && ` <strong>${esc(observation)}</strong>`,
+              `${f.mark([source])}</td><td>${esc(context)}</td></tr>`
+            )),
             '</tbody>'
           )
         );
@@ -222,7 +251,7 @@ export function setup(c) {
       const groups = html(Object.entries(DIRECTIONS).map(group)),
         rest = under(shown);
       return html(
-        groups && table('organs', ['Organ', 'Effect', 'Studied in'], groups),
+        groups && table('organs', [parameters.length ? 'Organ or parameter' : 'Organ', 'Effect', 'Studied in'], groups),
         rest && `<div class="under">${rest}</div>`
       );
     };
@@ -303,10 +332,19 @@ export function setup(c) {
     }
 
     const evidence = c.ledger('study', x.id) ?? [];
-    for (const { id, section, label, text, source } of study) {
-      const answer = `<p id="study-${id}">${esc(text)}${f.mark([source])}</p>`;
-      const item = section === 'practice' ? more(esc(label), answer) : label ? cell(esc(label), answer) : answer;
+    const answer = ({ id, text, source, status }) =>
+      `<p id="study-${id}">${status ? `<strong>${esc(status)}.</strong> ` : ''}${esc(text)}${f.mark([source])}</p>`;
+    content.works = html(content.works, mechanism(study.filter(c => c.level), answer));
+    for (const claim of study) {
+      const { section, label, level, group } = claim;
+      if (level || group) continue;
+      const body = answer(claim);
+      const fold = section === 'practice' || (section === 'reasoning' && label);
+      const item = fold ? more(esc(label), body) : label ? cell(esc(label), body) : body;
       content[section] = html(content[section], item);
+    }
+    if (study.some(c => c.status)) {
+      content.effects = html(content.effects, '<p class="key">Absent means no reliable clinical effect. Variable means the effect can differ. Unknown means evidence is insufficient. Inapplicable means the question does not apply.</p>');
     }
     const strip = (...cells) => {
       const items = html(cells);

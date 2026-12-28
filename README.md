@@ -96,6 +96,21 @@ Made by a program, so do not edit them by hand:
 
 The pilot is /drugs/propofol/. The keys of `sections` in `tools/pages/drug.mjs` are stable URL fragments in reading order. A drug without an entry in `data/study.js` keeps its compact page. The study layout omits sections with no material. Both use the original Facts, dose, numbers, organ rows, history and related links. The study data stays separate from Compare, Drug numbers, search and the public drug JSON and CSV.
 
+### Teaching fields
+
+- Use `status` on an effect for Present, Absent, Variable, Unknown or Inapplicable. Use a separate claim for each clinical setting in Indications and identify the label and population.
+- For a mechanism diagram, add ordered `works` claims with a step label and a `level` of `intro`, `student` or `advanced`. Supply all three sequences. The numbered text doubles as the drawing. The selector defaults to medical student. With scripts off all three appear. Put warnings and shared caveats outside the sequences.
+- Organ parameters use `label`, `direction`, `text` for the explanation, optional `observation` for a reported measurement, and `context`. Choose `group` from `organ` for a drug effect, `drug` for altered handling or `pregnancy`. Copy status, direction, observation and context into the matching evidence row where used.
+- A labeled `reasoning` claim becomes an expandable clinical pearl. Leave critical warnings visible outside these folds.
+
+The study pages preload a subset of the existing Archivo face for the masthead and drug name. Other letters fall back to the full face. When adding a study drug, check page weight and regenerate the subset if needed. The current file was made with FontTools and Brotli outside the build.
+
+```
+pyftsubset fonts/archivo-800.woff2 --text='etherscreen.netPropofol' --flavor=woff2 --output-file=fonts/archivo-study.woff2
+```
+
+### Adding claims
+
 1. In `STUDY`, use the permanent drug id as key. Each array item has a unique lowercase `id` (letters, digits, hyphens), a `section`, a short plain-text `text` and one `source` key from `data/sources.js`. The optional `label` is required for high yield (`glance`) and for the prompt in `practice`. The answer and its footnote are in the HTML even when folded. The claim address is #study-ID. Use the id `reversal` for the summary claim linked from toxicity. Reserve identity, dose, related and sources for the generator.
 2. Open the current primary or authoritative source. Verify the wording, including the heading, population, route and timing. Omit unsupported claims. In the corresponding study ledger (see `evidence/study-propofol.json`), put the claim id in `part`, use type `claim`, repeat the exact text and source key and supply an exact quote of at most 25 words and the actual verification date as `checked` in YYYY-MM-DD format. Extra excerpts from that source go in `also`. The page reports these dates for the new notes alone. No date, automated check or commit establishes clinician review. Document the reviewer, date and precise scope before changing a review notice.
 3. To move an existing cited sentence, set `section` on its ordinary drug ledger row. Only body or works rows can move, to adverse, alternatives or chemistry. Keep the original text and citations. Keep adjacent sentences together when one depends on another. Leave doses solely in the original dose field with grade A evidence and retain the review warning. Check moved rows again after entry edits.

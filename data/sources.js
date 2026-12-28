@@ -2,6 +2,8 @@
 // Shape: key: [what the reader sees, address, grade]
 // Grades: A a primary paper, court, coroner, regulator or archive. B a scholarly history, review, museum or society. C journalism. D encyclopedias, blogs and forums.
 const SOURCES = {
+  collins00: ["Collins and colleagues, Tracheal intubation of outpatients with and without muscle relaxants, 2000 (abstract)", "https://europepmc.org/article/MED/10831199", "A"],
+  price92: ["Price and colleagues, Systemic vascular resistance during induction, 1992 (abstract)", "https://europepmc.org/article/MED/1389822", "A"],
   oaPropofol: ["OpenAnesthesia, Propofol, 2023", "https://www.openanesthesia.org/keywords/propofol/", "B"],
   asaPropofol: ["American Society of Anesthesiologists, Statement on Safe Use of Propofol", "https://www.asahq.org/standards-and-practice-parameters/statement-on-safe-use-of-propofol", "B"],
   sedationReview: ["Tobias and Leder, Procedural sedation, 2011", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227310/", "B"],

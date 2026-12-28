@@ -3,7 +3,7 @@
 import { problems as numberProblems, textProblems, rows, citations } from './tools/numbers.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { sections } from './tools/pages/drug.mjs';
+import { sections, levels, effectStates } from './tools/pages/drug.mjs';
 import { count } from './tools/structure.mjs';
 import { KINDS, ROWS, ROOT, load, ledger, entries, slug, style, linksIn, partsOf } from './tools/lib.mjs';
 
@@ -193,18 +193,32 @@ for (const [id, claims] of Object.entries(d.STUDY ?? {})) {
   if (!d.DRUGS.some(x => x.id === id)) bad(ref, 'unknown drug');
   const evidence = ledger(ROOT, 'study', id) ?? [];
   const ids = new Set();
-  for (const { id: key, section, label, text, source } of claims) {
+  const steps = claims.filter(c => c.level);
+  if (steps.length) for (const level of Object.keys(levels))
+    if (!steps.some(c => c.level === level)) bad(ref, 'missing explanation for ' + level);
+  for (const claim of claims) {
+    const { id: key, section, label, text, source, level, status, group, direction, context, observation } = claim;
+    if (level && (section !== 'works' || !label || !Object.hasOwn(levels, level)))
+      bad(ref, 'invalid mechanism step ' + key);
+    if (status && (section !== 'effects' || !label || !effectStates.includes(status)))
+      bad(ref, 'invalid effect ' + key);
+    if (group || direction || context || observation) {
+      if (section !== 'organs' || !label || !direction || !context || !['organ', 'drug', 'pregnancy'].includes(group))
+        bad(ref, 'incomplete organ parameter ' + key);
+    }
     if (typeof key !== 'string' || !/^[a-z][a-z0-9-]*$/.test(key) || ids.has(key))
       bad(ref, 'invalid or repeated id ' + key);
     ids.add(key);
     if (!Object.hasOwn(sections, section) || ['identity', 'sources', 'dose', 'related'].includes(section))
       bad(ref, 'unknown or reserved section ' + section);
     if (!text || (!label && ['practice', 'glance'].includes(section))) bad(ref, 'empty claim ' + key);
-    for (const issue of style([label, text].filter(Boolean).join(' '))) bad(ref, issue);
+    for (const issue of style([label, text, context, observation, direction].filter(Boolean).join(' '))) bad(ref, issue);
     cite(ref, [source]);
     const row = evidence.find(r => r.part === key);
     if (!['A', 'B'].includes(d.SOURCES[source]?.[2])) bad(ref, 'study claim needs an A or B source');
     if (row?.also?.some(c => c.source !== source)) bad(ref, 'give a separate source its own claim');
+    for (const field of ['status', 'direction', 'context', 'observation'])
+      if (row?.[field] !== claim[field]) bad(ref, 'check ' + field + ' evidence for ' + key);
     if (!row?.quote || !row.checked || row.text !== text || row.source !== source)
       bad(ref, 'check the evidence for ' + key);
   }

@@ -8185,5 +8185,29 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227310/",
   "checked": "2026-12-28",
   "ok": true
+ },
+ "collins00": {
+  "url": "https://europepmc.org/article/MED/10831199",
+  "checked": "2026-12-28",
+  "status": 200,
+  "ok": true
+ },
+ "price92": {
+  "url": "https://europepmc.org/article/MED/1389822",
+  "checked": "2026-12-28",
+  "status": 200,
+  "ok": true
+ },
+ "news5631ddb8": {
+  "url": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+  "checked": "2026-12-28",
+  "status": 200,
+  "ok": true
+ },
+ "news7b2c6610": {
+  "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
+  "checked": "2026-12-28",
+  "status": 200,
+  "ok": true
  }
 }

@@ -148,11 +148,11 @@ ${p.path === '404' ? '<meta name="robots" content="noindex">' : sharing(p, url, 
 <meta name="theme-color" content="#16302d">
 <link rel="alternate" type="application/atom+xml" title="etherscreen.net" href="/feed.xml">
 ${stored}
-<link rel="preload" href="/fonts/archivo-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-${p.study ? 'study' : '800'}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">${p.css ? `<link rel="stylesheet" href="/css/${p.css}">` : ''}
 ${jsonLd(p, url)}
 </head>
-<body>
+<body${p.study ? ' class="study-page"' : ''}>
 <a class="skip" href="#main" id="skip">Skip to content</a>
 <header class="screen">
 <div class="w">
