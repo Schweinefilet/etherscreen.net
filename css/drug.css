@@ -345,3 +345,56 @@
     content: 'Studied in';
   }
 }
+
+.study .notes li {
+  line-height: 24px;
+}
+.facts a + .fn {
+  margin-left: 14px;
+}
+.study .contents a {
+  display: block;
+  padding: 11px 9px;
+  min-height: 44px;
+}
+.study .contents summary,
+.study #practice summary {
+  padding: 12px 9px;
+  min-height: 44px;
+}
+@media screen and (min-width: 821px) {
+  .study {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 212px;
+    gap: 12px;
+    align-items: start;
+  }
+  .study .contents {
+    position: sticky;
+    top: 8px;
+    grid-column: 2;
+    grid-row: 1;
+    max-height: calc(100vh - 16px);
+    overflow: auto;
+  }
+  .study .contents a {
+    padding: 5px 9px;
+    min-height: 26px;
+  }
+}
+.study .glance {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+  gap: 8px 14px;
+}
+.study .glance:not(.solo) > div {
+  padding: 0;
+}
+.study .glance:not(.solo) h3 {
+  margin-right: 0;
+}
+@media print {
+  .study .contents {
+    display: none;
+  }
+}

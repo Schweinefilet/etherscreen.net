@@ -115,6 +115,7 @@ export const ROWS = {
   news: { file: 'news', list: 'NEWS', target: 0 }
 };
 const EXTRA = {
+  study: ['STUDY'],
   numbers: ['NUMBERS'],
   'number-text': ['NUMBER_TEXT'],
   sources: ['SOURCES'],
@@ -218,6 +219,16 @@ export const partsOf = (kind, x) =>
     ['disagree', x.disagree],
     ...Object.entries(x.spec ?? {}).map(([k, v]) => ['spec.' + k, v])
   ].filter(p => p[1]);
+export function drugPassages(rows, fallback) {
+  const groups = [];
+  for (const r of rows) {
+    const id = r.section ?? fallback;
+    if (groups.at(-1)?.id !== id) groups.push({ id, claims: [] });
+    groups.at(-1).claims.push(r);
+  }
+  return groups;
+}
+
 // Sentences are joined by a space, paragraphs by a blank line. Headings start with "## " and need no row.
 export const joinRows = rows =>
   rows.map((r, i) => (i === 0 ? '' : r.para ? '\n\n' : ' ') + (r.head ? `## ${r.head}\n\n` : '') + r.text).join('');

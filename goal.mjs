@@ -29,6 +29,7 @@ import {
   cites,
   partsOf,
   joinRows,
+  drugPassages,
   sentences,
   bare,
   words,
@@ -78,6 +79,12 @@ const flat = t => bare(t).replace(/^## /gm, '').replace(/\s+/g, ' ');
 
 // The ledger of everything that has one: [name, rows, [[part, text]], isEntry]
 const booked = (root, d) => [
+  ...Object.entries(d.STUDY ?? {}).map(([id, claims]) => [
+    'study-' + id,
+    ledger(root, 'study', id),
+    claims.map(c => [c.id, c.text]),
+    false
+  ]),
   ...entries(d).map(({ kind, x, ref }) => [ref, ledger(root, kind, x.id), partsOf(kind, x), true]),
   ...['term', 'event', 'news'].flatMap(k =>
     d[ROWS[k].list].map(x => {
@@ -322,10 +329,26 @@ const GATES = {
           continue;
         }
         const t = unhtml(h);
-        for (const [part, s] of partsOf(kind, x))
-          if (!part.startsWith('spec.'))
+        const study = kind === 'drug' && d.STUDY?.[x.id];
+        const rows = study ? ledger(root, kind, x.id) : [];
+        for (const [part, s] of partsOf(kind, x)) {
+          if (part.startsWith('spec.')) continue;
+          // A moved passage splits a paragraph. Require the complete original text in
+          // the ledger, and each contiguous run in its assigned section of the page.
+          const passages = rows.filter(r => r.part === part);
+          if (passages.some(r => r.section)) {
+            if (joinRows(passages) !== s) bad.push(`${ref}: missing text in ${part}`);
+            for (const group of drugPassages(passages, part === 'body' ? 'history' : part)) {
+              const section = h.split(`id="${group.id}">`)[1]?.split('</section>')[0] ?? '';
+              if (!unhtml(section).includes(flat(joinRows(group.claims))))
+                bad.push(`${ref}: missing passage in ${group.id}`);
+            }
+          } else
             for (const para of s.split('\n\n'))
               if (!t.includes(flat(para))) bad.push(`${ref}: its page is missing "${flat(para).slice(0, 50)}"`);
+        }
+        for (const claim of study || [])
+          if (!t.includes(claim.text)) bad.push(`${ref}: missing study claim ${claim.id}`);
         if (!unhtml(h.match(/<title>(.*?)<\/title>/)?.[0] ?? '').includes(x.name)) bad.push(`${ref}: title`);
         if (!/<meta name="description" content="[^"]{20,}"/.test(h)) bad.push(`${ref}: description`);
         if (!h.includes(`<link rel="canonical" href="https://etherscreen.net/${dirname(f)}/"`))

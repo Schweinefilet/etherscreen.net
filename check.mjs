@@ -3,8 +3,9 @@
 import { problems as numberProblems, textProblems, rows, citations } from './tools/numbers.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { sections } from './tools/pages/drug.mjs';
 import { count } from './tools/structure.mjs';
-import { KINDS, ROWS, ROOT, load, entries, slug, style, linksIn, partsOf } from './tools/lib.mjs';
+import { KINDS, ROWS, ROOT, load, ledger, entries, slug, style, linksIn, partsOf } from './tools/lib.mjs';
 
 const d = load(),
   problems = [],
@@ -187,6 +188,36 @@ for (const c of [...d.FIGURES.compare, ...d.FIGURES.compareHome])
   if (d.WORKFORCE[c]?.rate === undefined) bad('figures', `no rate for ${c}`);
 problems.push(...numberProblems(d), ...textProblems(d).map(t => 'number-text: ' + t));
 for (const x of d.NUMBERS.drugs) for (const { v } of rows(x)) for (const a of citations(v)) used.add(a.source);
+for (const [id, claims] of Object.entries(d.STUDY ?? {})) {
+  const ref = 'study-' + id;
+  if (!d.DRUGS.some(x => x.id === id)) bad(ref, 'unknown drug');
+  const evidence = ledger(ROOT, 'study', id) ?? [];
+  const ids = new Set();
+  for (const { id: key, section, label, text, source } of claims) {
+    if (typeof key !== 'string' || !/^[a-z][a-z0-9-]*$/.test(key) || ids.has(key))
+      bad(ref, 'invalid or repeated id ' + key);
+    ids.add(key);
+    if (!Object.hasOwn(sections, section) || ['identity', 'sources', 'dose', 'related'].includes(section))
+      bad(ref, 'unknown or reserved section ' + section);
+    if (!text || (!label && ['practice', 'glance'].includes(section))) bad(ref, 'empty claim ' + key);
+    for (const issue of style([label, text].filter(Boolean).join(' '))) bad(ref, issue);
+    cite(ref, [source]);
+    const row = evidence.find(r => r.part === key);
+    if (!['A', 'B'].includes(d.SOURCES[source]?.[2])) bad(ref, 'study claim needs an A or B source');
+    if (row?.also?.some(c => c.source !== source)) bad(ref, 'give a separate source its own claim');
+    if (!row?.quote || !row.checked || row.text !== text || row.source !== source)
+      bad(ref, 'check the evidence for ' + key);
+  }
+  if (evidence.length !== ids.size) bad(ref, 'unexpected evidence rows');
+}
+for (const drug of d.DRUGS)
+  for (const row of ledger(ROOT, 'drug', drug.id) ?? [])
+    if (
+      row.section &&
+      (!['body', 'works'].includes(row.part) || !['chemistry', 'adverse', 'alternatives'].includes(row.section))
+    )
+      bad(drug.id, 'invalid passage destination ' + row.section);
+
 cite('Drug numbers bibliography', d.NUMBERS.sources);
 if (d.SOURCES.gaws16) used.add('gaws16');
 const byUrl = {};

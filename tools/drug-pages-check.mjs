@@ -3,9 +3,9 @@
 // Needs Chrome, as tools/browser.mjs does. Prints one line for each check and exits 1 if one fails.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, load } from './lib.mjs';
+import { ROOT, load, bare, ledger, drugPassages, joinRows } from './lib.mjs';
 import { list, missing } from './numbers.mjs';
-import { mergeFacts } from './pages/drug.mjs';
+import { mergeFacts, sections } from './pages/drug.mjs';
 import { figureRows, figure, label } from './pages/figures.mjs';
 import { launch, serve, lookAtLayout } from './browser.mjs';
 
@@ -83,6 +83,7 @@ const read = () => {
     links: [
       ...new Set([...main.querySelectorAll('a[href]')].map(a => a.getAttribute('href')).filter(h => !h.startsWith('#')))
     ],
+    related: [...main.querySelectorAll('#related a')].map(a => a.getAttribute('href')),
     sources: Object.values(src).concat([...main.querySelectorAll('.srcs .links a')].map(a => a.getAttribute('href'))),
     back: [...main.querySelectorAll('.notes li')].map(li => li.querySelectorAll('.back').length)
   };
@@ -202,12 +203,15 @@ newWeb.close();
 const ORDER = ['glance', 'works', 'disagree', 'numbers', 'organs', 'history', 'related', 'sources'];
 const wrong = ids.flatMap(id => {
   const s = got[id].shape,
-    want = ORDER.filter(k => s.ord.includes(k));
+    study = d.STUDY?.[id],
+    want = (study ? Object.keys(sections) : ORDER).filter(k => s.ord.includes(k));
   return [
     !s.ok && 'old layout',
     s.ord.join() !== want.join() && 'order ' + s.ord,
     s.bar && 'a bar of links',
-    s.ord.includes('glance') && s.summary !== 'Summary' && 'the strip is called ' + s.summary,
+    s.ord.includes('glance') &&
+      s.summary !== (study ? sections.glance : 'Summary') &&
+      'the strip is called ' + s.summary,
     s.empty && 'an empty box',
     !s.doseSeen && 'a folded dose',
     !s.notice && 'a dose without its notice',
@@ -243,6 +247,19 @@ for (const x of d.DRUGS) {
       `${x.id}. ${what}: "${squash(from)}" ${[to].flat().filter(Boolean).length ? `is now "${squash([to].flat().filter(Boolean).join('" and "'))}"` : 'left out'}`
     );
   };
+  if (d.STUDY?.[x.id]) {
+    const rows = ledger(ROOT, 'drug', x.id);
+    for (const part of ['works', 'body']) {
+      const original = rows.filter(r => r.part === part);
+      if (!original.some(r => r.section)) continue;
+      const passages = drugPassages(original, part).map(group => bare(joinRows(group.claims)));
+      for (const paragraph of bare(joinRows(original)).split('\n\n'))
+        if (!has(paragraph)) swap(paragraph, passages, 'redistributed ' + part);
+    }
+    // The number folded away changes when cases, myths and techniques get their own list.
+    if (o.related.every(link => w.related.includes(link)))
+      for (const u of o.units) if (u.box === 'Related' && /^\d+ more$/.test(u.t)) known.add(u.t);
+  }
   for (const [row, said, k] of mergeFacts(x).merged) {
     merged.push(
       `${x.id}. ${row} "${said}" is in ${k}: "${squash(x.spec[k].replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, '$1'))}"`

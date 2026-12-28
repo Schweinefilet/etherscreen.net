@@ -2,6 +2,9 @@
 // Shape: key: [what the reader sees, address, grade]
 // Grades: A a primary paper, court, coroner, regulator or archive. B a scholarly history, review, museum or society. C journalism. D encyclopedias, blogs and forums.
 const SOURCES = {
+  oaPropofol: ["OpenAnesthesia, Propofol, 2023", "https://www.openanesthesia.org/keywords/propofol/", "B"],
+  asaPropofol: ["American Society of Anesthesiologists, Statement on Safe Use of Propofol", "https://www.asahq.org/standards-and-practice-parameters/statement-on-safe-use-of-propofol", "B"],
+  sedationReview: ["Tobias and Leder, Procedural sedation, 2011", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227310/", "B"],
   "8122251": ["PubMed 8122251", "https://pubmed.ncbi.nlm.nih.gov/8122251/", "A"],
   cse23: ["Roofthooft, Rawal and Van de Velde, Current status of the combined spinal-epidural technique in obstetrics and surgery, 2023", "https://www.binasss.sa.cr/bibliotecas/bhm/jun23/57.pdf", "B"],
   needlePatent: ["Guess, Dietz and Hottinger, Reflection enhancement of a biopsy needle, US patent 4,401,124", "https://patents.google.com/patent/US4401124A/en", "A"],

@@ -1,6 +1,5 @@
-// The page of a drug, from top to bottom: text and facts, summary with the dose, how it works, disagreements,
-// numbers, organs, history, related, sources.
-import { KINDS, bare, cites } from '../lib.mjs';
+// Keep the original citation allocation order even when a passage moves on the page.
+import { KINDS, bare, cites, linksIn, drugPassages } from '../lib.mjs';
 import { citations, missing } from '../numbers.mjs';
 import { box, html, when, esc } from './html.mjs';
 import { label, inLine, tidy, routeOf, DIRECTIONS, figureRows } from './figures.mjs';
@@ -50,12 +49,38 @@ const eight = (l, row) => {
   return ul(l.slice(0, 8)) + (l.length > 8 ? more(`${l.length - 8} more`, ul(l.slice(8))) : '');
 };
 
+export const sections = {
+  identity: 'Identity and structure',
+  glance: 'High yield',
+  effects: 'Effect profile',
+  indications: 'Indications',
+  works: 'Mechanism',
+  disagree: 'Where the sources disagree',
+  organs: 'Organ effects',
+  numbers: 'Pharmacokinetics',
+  dose: 'Dosing',
+  adverse: 'Adverse effects',
+  precautions: 'Contraindications and precautions',
+  interactions: 'Interactions',
+  populations: 'Special populations',
+  toxicity: 'Toxicity and reversal',
+  monitoring: 'Monitoring',
+  reasoning: 'Clinical reasoning and pearls',
+  alternatives: 'Alternatives',
+  practice: 'Practice',
+  chemistry: 'Chemistry and formulation',
+  history: 'History',
+  related: 'Related cases, myths and techniques',
+  sources: 'Sources and review status'
+};
+
 export function setup(c) {
   const { d, SPEC, SEARCHED, byRef, into, link, a, statusTag, classTag, syringe, picture, molecule, eventsOf } = c;
   const T = d.NUMBER_TEXT;
 
   // f holds the footnotes and rows(part) the rows of the ledger. Footnotes are numbered in the order they are drawn.
   return function drugPage(x, { ref, f, rows, prev, next }) {
+    const study = d.STUDY?.[x.id];
     const n = d.NUMBERS.drugs.find(a => a.id === x.id),
       doseName = x.status === 'gone' ? 'Dose when it was in use' : 'Standard dose',
       noteOn = k => esc(tidy(T.notes[x.id + '.' + k])),
@@ -106,7 +131,7 @@ export function setup(c) {
       `${factsBox}</div>`
     );
 
-    /* Summary. The dose stands only here. The rest repeats what the numbers say, word for word. */
+    /* Summary and dose */
     const cell = (name, inner, more = '') => `<div${more}><h3>${name}</h3>${inner}</div>`;
     const doseCell = () => {
       const saysRoute =
@@ -126,24 +151,24 @@ export function setup(c) {
       };
       return cell(label(k), html(figureRows(n, k, v, T).map(line)));
     };
-    const glance = [
-      x.dose && cell(doseName, doseCell(), ` class="dose${bare(x.dose).length > 400 ? ' long' : ''}" id="dose"`),
-      ...['onset', 'duration', 'half_life', 'target'].map(figureCell)
-    ].filter(Boolean);
-    const summary =
-      glance.length > 0 &&
-      box('Summary', `<div class="glance${glance.length === 1 ? ' solo' : ''}">${html(glance)}</div>`, '', 'glance');
+    const dose =
+      x.dose &&
+      cell(
+        doseName,
+        doseCell(),
+        study ? ' class="dose"' : ` class="dose${bare(x.dose).length > 400 ? ' long' : ''}" id="dose"`
+      );
+    const [onset, duration, halfLife, target] = ['onset', 'duration', 'half_life', 'target'].map(figureCell);
 
-    /* The short texts share a row on a wide screen, each as wide as its length asks for */
-    const text = (id, title, inner) => {
-      const length = inner.replace(/<[^>]+>/g, '').length;
-      return box(title, inner, '', id).replace('<section', `<section style="flex-grow:${length}"`);
+    // Group adjacent rows before rendering so shared footnotes stay together.
+    const content = {};
+    const distribute = (part, fallback) => {
+      const groups = study ? drugPassages(rows(part), fallback) : [];
+      if (!groups.length && x[part]) content[fallback] = f.prose(rows(part), x[part]);
+      for (const { id, claims } of groups) content[id] = html(content[id], f.prose(claims));
     };
-    const short = html(
-      x.works && text('works', 'How it works', f.prose(rows('works'), x.works)),
-      x.disagree && text('disagree', 'Where the sources disagree', f.prose(rows('disagree'), x.disagree))
-    );
-    const texts = short && `<div class="texts">${short}</div>`;
+    distribute('works', 'works');
+    if (x.disagree) content.disagree = f.prose(rows('disagree'), x.disagree);
 
     /* Numbers and organs */
     const row = (name, route, r) =>
@@ -202,18 +227,23 @@ export function setup(c) {
       );
     };
 
+    if (n) {
+      content.numbers = numbers();
+      content.organs = organs();
+    }
+
     /* History */
     const dates = eventsOf(ref),
       date = e => `<p class="date"><b><a href="/timeline/#${e.id}">${when(e.on)}</a></b> ${bare(e.text)}</p>`;
-    const history = () =>
-      html(
-        `<div class="body story">${f.prose(rows('body'), x.body)}`,
-        x.picture && picture(x.picture),
-        dates.length > 0 && '<h3>On the timeline</h3>',
-        dates.slice(0, 8).map(date),
-        dates.length > 8 && more(`${dates.length - 8} more`, html(dates.slice(8).map(date))),
-        '</div>'
-      );
+    distribute('body', 'history');
+    content.history = html(
+      `<div class="body story">${content.history}`,
+      x.picture && picture(x.picture),
+      dates.length > 0 && '<h3>On the timeline</h3>',
+      dates.slice(0, 8).map(date),
+      dates.length > 8 && more(`${dates.length - 8} more`, html(dates.slice(8).map(date))),
+      '</div>'
+    );
 
     /* Related */
     // "Other" is no class, so the drugs in it are not listed as relatives
@@ -221,9 +251,15 @@ export function setup(c) {
       back = into[ref] ?? [];
     const sameClass = o => `<li>${a('drug-' + o.id)}<span>${o.year}</span></li>`,
       linksHere = b => `<li>${a(b)}<span>${KINDS[byRef[b].kind].title}</span></li>`;
+    const topic = b => ['case', 'myth', 'tech'].includes(byRef[b]?.kind);
+    const topics = !study
+      ? []
+      : [...new Set([...linksIn(x.body), ...linksIn(x.one), ...linksIn(x.works), ...back].filter(topic))];
+    const remaining = !study ? back : back.filter(b => !topic(b));
     const kin = [
+      topics.length > 0 && `<div><h3>Further reading</h3>${eight(topics, linksHere)}</div>`,
       others.length > 0 && `<div><h3>Same class</h3>${eight(others, sameClass)}</div>`,
-      back.length > 0 && `<div><h3>What links here</h3>${eight(back, linksHere)}</div>`,
+      remaining.length > 0 && `<div><h3>What links here</h3>${eight(remaining, linksHere)}</div>`,
       html(
         '<div><h3>Next in the database</h3>',
         prev && `<p>Previous: ${a('drug-' + prev.id)}</p>`,
@@ -234,18 +270,82 @@ export function setup(c) {
     ].filter(Boolean);
     const related = `<div class="kin${kin.length < 3 ? ' no' : ''}">${html(kin)}</div>`;
 
-    const section = (id, title, inner, cls = '') => inner && box(title, inner, cls, id);
+    // Drugs without study data keep the compact reference layout.
+    if (!study) {
+      const glance = [dose, onset, duration, halfLife, target].filter(Boolean);
+      const summary =
+        glance.length > 0 &&
+        box('Summary', `<div class="glance${glance.length === 1 ? ' solo' : ''}">${html(glance)}</div>`, '', 'glance');
+      /* The short texts share a row on a wide screen, each as wide as its length asks for */
+      const text = (id, title, inner) => {
+        const length = inner.replace(/<[^>]+>/g, '').length;
+        return box(title, inner, '', id).replace('<section', `<section style="flex-grow:${length}"`);
+      };
+      const short = html(
+        x.works && text('works', 'How it works', content.works),
+        x.disagree && text('disagree', 'Where the sources disagree', content.disagree)
+      );
+      const texts = short && `<div class="texts">${short}</div>`;
+
+      const section = (id, title, inner, cls = '') => inner && box(title, inner, cls, id);
+      return html(
+        '<div class="drug">',
+        lead,
+        summary,
+        texts,
+        n && section('numbers', 'Numbers', content.numbers),
+        n && section('organs', 'Organs', content.organs),
+        section('history', 'History', content.history),
+        section('related', 'Related', related),
+        section('sources', 'Sources', f.list(true) + f.rest(x.sources), 'srcs'),
+        '</div>'
+      );
+    }
+
+    const evidence = c.ledger('study', x.id) ?? [];
+    for (const { id, section, label, text, source } of study) {
+      const answer = `<p id="study-${id}">${esc(text)}${f.mark([source])}</p>`;
+      const item = section === 'practice' ? more(esc(label), answer) : label ? cell(esc(label), answer) : answer;
+      content[section] = html(content[section], item);
+    }
+    const strip = (...cells) => {
+      const items = html(cells);
+      return items && `<div class="glance">${items}</div>`;
+    };
+    content.glance = strip(target, onset, content.glance);
+    content.effects = strip(content.effects, duration);
+    if (halfLife) content.numbers = html(halfLife, content.numbers);
+    if (dose) content.dose = dose;
+    content.related = related;
+
+    if (content.toxicity && study.some(c => c.id === 'reversal'))
+      content.toxicity += '<a href="#study-reversal">Reversal</a>';
+    const datesChecked = [...new Set(evidence.flatMap(cites).map(r => r.checked))].sort();
+    const verified = datesChecked.length
+      ? `<p>Study notes only. Sources checked ${datesChecked.map(esc).join(', ')}.</p>`
+      : '';
+    content.sources = html(
+      verified,
+      '<p>No clinician review is documented for the study notes or dosing.</p>',
+      f.list(true),
+      f.rest(x.sources)
+    );
+
+    const titles = { ...sections };
+    if (!topics.length) titles.related = 'Related';
+    if (dose && !content.glance) content.dose = `<div id="glance">${dose}</div>`;
+    const shown = Object.keys(titles).filter(id => id === 'identity' || content[id]);
+    const links = html(shown.map(id => `<a href="#${id}">${titles[id]}</a>`));
     return html(
-      '<div class="drug">',
-      lead,
-      summary,
-      texts,
-      n && section('numbers', 'Numbers', numbers()),
-      n && section('organs', 'Organs', organs()),
-      section('history', 'History', history()),
-      section('related', 'Related', related),
-      section('sources', 'Sources', f.list(true) + f.rest(x.sources), 'srcs'),
-      '</div>'
+      '<div class="drug study">',
+      `<details class="contents box"><summary>Jump to section</summary>${links}</details>`,
+      '<div class="reading">',
+      shown.map(id =>
+        id === 'identity'
+          ? `<div id="identity">${lead}</div>`
+          : box(titles[id], content[id], id === 'sources' ? 'srcs' : '', id)
+      ),
+      '</div></div>'
     );
   };
 }

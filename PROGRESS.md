@@ -2,6 +2,12 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Propofol study page, December 28, 2026
+
+Propofol opts into the reading order described in README. Other drugs keep their reference layout. The new study ledger records source checks only. There is no new clinician review. Gate 6 used to expect a single uninterrupted paragraph even when the material had moved. It now checks the original against the ledger and each moved passage in its assigned section. Gate 2 also reads the study ledger. The next drug can use the same fields after source checks. No release.
+
+The 16 gates passed with browser coverage limited to propofol and Mafutsusan. The old addresses were also tested. The 98-drug comparison against 062d4c5 lost no text, numbers or links. Its height checks still fail. Propofol grew from 2879 to 4741 pixels at 1280 and 6279 to 8292 at 390. Ketamine stayed the same against this baseline, so it misses the earlier 35% reduction target. Leave room in the page weight budget before adding more study notes.
+
 ## Release, December 27, 2026
 
 `live` is at ebc1532, released at the owner’s ask. It holds everything below. All 16 gates passed on that commit. All 555 pages and the scripts, styles and data files on the public site were the same as the build afterward.

@@ -92,6 +92,23 @@ Made by a program, so do not edit them by hand:
 | `data/news/` | The daily news check |
 | `data/old-links.json` | Kept from the first version of the site, for its old # addresses |
 
+## Drug study pages
+
+The pilot is /drugs/propofol/. The keys of `sections` in `tools/pages/drug.mjs` are stable URL fragments in reading order. A drug without an entry in `data/study.js` keeps its compact page. The study layout omits sections with no material. Both use the original Facts, dose, numbers, organ rows, history and related links. The study data stays separate from Compare, Drug numbers, search and the public drug JSON and CSV.
+
+1. In `STUDY`, use the permanent drug id as key. Each array item has a unique lowercase `id` (letters, digits, hyphens), a `section`, a short plain-text `text` and one `source` key from `data/sources.js`. The optional `label` is required for high yield (`glance`) and for the prompt in `practice`. The answer and its footnote are in the HTML even when folded. The claim address is #study-ID. Use the id `reversal` for the summary claim linked from toxicity. Reserve identity, dose, related and sources for the generator.
+2. Open the current primary or authoritative source. Verify the wording, including the heading, population, route and timing. Omit unsupported claims. In the corresponding study ledger (see `evidence/study-propofol.json`), put the claim id in `part`, use type `claim`, repeat the exact text and source key and supply an exact quote of at most 25 words and the actual verification date as `checked` in YYYY-MM-DD format. Extra excerpts from that source go in `also`. The page reports these dates for the new notes alone. No date, automated check or commit establishes clinician review. Document the reviewer, date and precise scope before changing a review notice.
+3. To move an existing cited sentence, set `section` on its ordinary drug ledger row. Only body or works rows can move, to adverse, alternatives or chemistry. Keep the original text and citations. Keep adjacent sentences together when one depends on another. Leave doses solely in the original dose field with grade A evidence and retain the review warning. Check moved rows again after entry edits.
+4. Run the checks below from the repo root with the browser dependencies described below. Read any sync output against the quotes. Check the mobile menu, keyboard, source returns, print and the older drug with no dose. Compare the generated drug exports and Compare data against a baseline. The last command limits the browser checks to two pages. Omit PAGES for the full run.
+
+```
+node tools/entry.mjs sync
+node check.mjs
+node build.mjs
+node tools/study-test.mjs
+PAGES=drugs/propofol/index.html,drugs/tsusensan/index.html OLD=1 node goal.mjs
+```
+
 ## The rest of the repo
 
 - `evidence/` holds the sources and quotes behind each sentence. It is not published.

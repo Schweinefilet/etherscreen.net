@@ -8170,5 +8170,20 @@
   "checked": "2026-12-27",
   "status": 200,
   "ok": true
+ },
+ "asaPropofol": {
+  "url": "https://www.asahq.org/standards-and-practice-parameters/statement-on-safe-use-of-propofol",
+  "checked": "2026-12-28",
+  "ok": true
+ },
+ "oaPropofol": {
+  "url": "https://www.openanesthesia.org/keywords/propofol/",
+  "checked": "2026-12-28",
+  "ok": true
+ },
+ "sedationReview": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227310/",
+  "checked": "2026-12-28",
+  "ok": true
  }
 }
