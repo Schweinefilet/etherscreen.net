@@ -1,14 +1,42 @@
 // Run after node build.mjs. Uses the same Chrome and test dependencies as the browser gates.
 import assert from 'node:assert/strict';
 import { join } from 'node:path';
-import { ROOT } from './lib.mjs';
+import { safetyProblems } from './study-safety.mjs';
+import { ROOT, load, ledger } from './lib.mjs';
 import { launch, serve, lookAtLayout } from './browser.mjs';
+
+const { SOURCES, STUDY } = load();
+const notes = ledger(ROOT, 'study', 'propofol');
+const doses = ledger(ROOT, 'drug', 'propofol').filter(r => r.part === 'dose');
+assert.deepEqual(safetyProblems(notes, doses, SOURCES), []);
+for (const remove of [
+  row => delete row.checked,
+  row => delete row.source,
+  row => delete row.quote,
+  row => delete row.also[0].checked,
+  row => delete row.heading,
+  row => delete row.note,
+  row => { row.source = 'oaPropofol'; }
+]) {
+  const copy = structuredClone(doses);
+  remove(copy[0]);
+  assert.ok(safetyProblems(notes, copy, SOURCES).length);
+}
+assert.ok(safetyProblems([{ ...notes[0], checked: undefined }], doses, SOURCES).length);
+const originalAmounts = [
+  '2 to 2.5 mg/kg', '1 to 1.5 mg/kg', '2.5 to 3.5 mg/kg',
+  '100 to 200 mcg/kg per minute', '50 to 100 mcg/kg per minute', '125 to 300 mcg/kg per minute',
+  '25 to 75 mcg/kg per minute', '80% of the usual dose', '5 to 50 mcg/kg per minute'
+];
+originalAmounts.forEach((amount, i) => assert.ok(doses[i].text.includes(amount)));
+assert.match(doses[8].text, /no more than 4 mg\/kg per hour unless the benefit outweighs the risk/);
+assert.equal(doses.length, 10);
 
 const browser = await launch();
 const web = await serve(join(ROOT, 'dist'));
 const base = `http://127.0.0.1:${web.port}/drugs/`;
 const expected =
-  'identity glance effects indications works organs numbers dose adverse precautions interactions populations toxicity monitoring reasoning alternatives practice chemistry history related sources'.split(
+  'identity glance effects indications works disagree organs numbers dose adverse precautions interactions populations toxicity pris monitoring reasoning alternatives practice chemistry history related sources'.split(
     ' '
   );
 try {
@@ -68,6 +96,27 @@ try {
         assert.match(await section('#study-acute'), /Unknown/);
         assert.doesNotMatch(await section('#works'), /dexmedetomidine/);
         assert.match(await section('#alternatives'), /dexmedetomidine/);
+        assert.doesNotMatch(await section('#study-acute'), /None|Absent/);
+        assert.match(await section('#study-reversal'), /No specific antagonist/);
+        assert.match(await section('#sources'), /Sources checked \d{4}-\d\d-\d\d/);
+        assert.ok(await page.$('#precautions a[href="/myths/egg-allergy-propofol/"]'));
+        assert.ok(await page.$('#pris a[href="/cases/propofol-infusion/"]'));
+        assert.deepEqual(await page.$$eval('#dose h4', list => list.map(e => e.textContent)),
+          doses.filter(r => r.heading).map(r => r.heading));
+        assert.deepEqual(await page.$$eval('#dose p:not(.mute):not(.key)', list => list.map(e => e.firstChild.textContent)),
+          doses.map(r => r.text));
+        const safety = STUDY.propofol.filter(c =>
+          ['adverse', 'precautions', 'populations', 'toxicity', 'pris', 'monitoring', 'disagree'].includes(c.section));
+        const checks = await page.evaluate(claims => claims.every(c => {
+          const el = document.getElementById('study-' + c.id);
+          const ref = el?.querySelector('.fn a');
+          return el?.closest('section')?.id === c.section && !!el.closest('details') === !!c.expand &&
+            (c.expand || !!el.getClientRects().length) && ref &&
+            document.querySelector(ref.hash).querySelector('a[href^="http"]').getAttribute('href') === c.url;
+        }), safety.map(c => ({ ...c, url: SOURCES[c.source][1] })));
+        assert.ok(checks, 'each safety claim has its intended visibility and citation');
+        await enter('#adverse summary');
+        await page.waitForSelector('#study-pressure-detail', { visible: true });
         await enter('#reasoning summary');
         assert.ok(await page.$eval('#study-pulse', el => el.closest("details").open));
         await page.goto(url + '#study-advanced1');

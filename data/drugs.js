@@ -1253,7 +1253,9 @@ const DRUGS = [
 
     To keep most healthy adults under 65 sedated during a procedure, 25 to 75 mcg/kg per minute.
     Most older, weakened or seriously ill adults need 80% of the usual dose.
+
     To keep an adult sedated on a ventilator in intensive care, usually 5 to 50 mcg/kg per minute, and no more than 4 mg/kg per hour unless the benefit outweighs the risk.
+
     The label does not recommend it for sedating children, whether for a procedure or in intensive care.
   `,
   spec: {
@@ -1268,7 +1270,7 @@ const DRUGS = [
     formula: "C12H18O"
   },
   sources: [
-    "labPro", "las", "kharasch", "orguc", "glenEssay", "mmwrVegas", "murrayCourt", "cdcTable", "gabaRev",
+    "labPro", "diprivan26", "las", "kharasch", "orguc", "glenEssay", "mmwrVegas", "murrayCourt", "cdcTable", "gabaRev",
     "labDex", "weerink17", "whoEml", "pc4943"
   ]
 },

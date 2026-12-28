@@ -2,6 +2,14 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Propofol safety, December 28, 2026
+
+Kept all ten original dose sentences and their units. Added paragraph breaks for ICU maintenance and pediatric limits. The FDA Diprivan label revised November 2025 (NDA 019627/S-077) supports the existing healthy adult age cutoff. The older DailyMed table uses a different cutoff. The page flags this and distinguishes the FDA highlights, section 4 and AAAAI guidance. Clinical review of the dosing qualifications, allergy wording and ICU material remains outstanding. No release.
+
+Added separate frequency and severity notes, expandable explanations, population cautions, overdose support, PRIS and procedural versus ICU monitoring. Checked the new excerpts against the FDA label, DailyMed, ASA, AAAAI, OpenAnesthesia and the Hemphill review. The ledger matched 169 quotations from the seven opened sources. The full historical cache was unavailable.
+
+The study and pharmacokinetics tests passed. All 16 gates passed with browser coverage limited to propofol and Mafutsusan in light and dark at three widths with the still header. Propofol weighed 167 KB. Nine legacy links timed out under load. All 254 passed in a separate serial browser run.
+
 ## Propofol timing, December 28, 2026
 
 Separated the seven timing and distribution fields. The FDA Diprivan label and DailyMed agree about onset, blood-brain equilibration and the conditional awakening and terminal figures. The UK product information (ukProBolus, section 5.1) explicitly ties its duration to one bolus. OpenAnesthesia gives a broader duration in its summary without that qualifier, so the bolus row uses the UK figure. The terminal range and steady-state volume each retain the 10-day context. Removed the 48-hour midpoint and the conversion from free fraction to protein binding.

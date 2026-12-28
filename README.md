@@ -109,6 +109,12 @@ The study pages preload a subset of the existing Archivo face for the masthead a
 pyftsubset fonts/archivo-800.woff2 --text='etherscreen.netPropofol' --flavor=woff2 --output-file=fonts/archivo-study.woff2
 ```
 
+### Safety and dosing
+
+The propofol dose keeps its original sentences and units. In the drug ledger the first row of each dose paragraph carries a display `heading` and a qualification in `note`. The note cites the paragraph's grade A evidence. Keep product and revision discrepancies visible in `disagree`. Study claims can link to a case or myth by its full `related` id. Only secondary explanations in adverse effects, precautions and PRIS use `expand`.
+
+`tools/study-safety.mjs` checks the dates and evidence for study notes and dosing, including supplemental quotes. The study browser test checks the printed units, citation destinations, review notices and visibility of warnings. Clinical review remains outstanding.
+
 ### Adding claims
 
 1. In `STUDY`, use the permanent drug id as key. Each array item has a unique lowercase `id` (letters, digits, hyphens), a `section`, a short plain-text `text` and one `source` key from `data/sources.js`. The optional `label` is required for high yield (`glance`) and for the prompt in `practice`. The answer and its footnote are in the HTML even when folded. The claim address is #study-ID. Use the id `reversal` for the summary claim linked from toxicity. Reserve identity, dose, related and sources for the generator.

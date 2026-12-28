@@ -64,6 +64,7 @@ export const sections = {
   interactions: 'Interactions',
   populations: 'Special populations',
   toxicity: 'Toxicity and reversal',
+  pris: 'Propofol infusion syndrome (PRIS)',
   monitoring: 'Monitoring',
   reasoning: 'Clinical reasoning and pearls',
   alternatives: 'Alternatives',
@@ -158,6 +159,22 @@ export function setup(c) {
     const doseCell = () => {
       const saysRoute =
         /vein|muscle|mouth|skin|breath|inhal|gas|nose|epidural|spinal|infusion|block|patch|vapor|dentist|gum|ether|bottle/i;
+      const doses = rows('dose');
+      if (doses[0]?.heading) {
+        const groups = [];
+        for (const row of doses) {
+          if (row.heading) groups.push({ heading: row.heading, note: row.note, claims: [] });
+          groups.at(-1).claims.push(row);
+        }
+        return html(
+          '<p class="mute">No anesthesiologist has <a href="/method/#checks">reviewed</a> this dose. Original units retained. <a href="#disagree">Check the age discrepancy.</a></p>',
+          groups.map(({ heading, claims, note }) => html(
+            `<h4>${esc(heading)}</h4>`,
+            claims.map(row => f.prose([row])).join(' '),
+            `<p class="key">${esc(note)}${f.mark(sourcesOf(claims.flatMap(cites)))}</p>`
+          ))
+        );
+      }
       return html(
         !saysRoute.test(x.dose) && x.spec?.route && `<p><b>${bare(x.spec.route)}</b></p>`,
         f.prose(rows('dose'), x.dose),
@@ -342,8 +359,12 @@ export function setup(c) {
     for (const claim of study) {
       const { section, label, level, group } = claim;
       if (level || group || ['early-fall', 'long-fall'].includes(claim.id)) continue;
-      const body = answer(claim);
-      const fold = section === 'practice' || (section === 'reasoning' && label);
+      const relatedEntry = byRef[claim.related];
+      const body = html(
+        answer(claim),
+        relatedEntry && `<p>${a(claim.related, esc(KINDS[relatedEntry.kind].title + ' · ' + relatedEntry.x.name))}</p>`
+      );
+      const fold = claim.expand || section === 'practice' || (section === 'reasoning' && label);
       const item = fold ? more(esc(label), body) : label ? cell(esc(label), body) : body;
       content[section] = html(content[section], item);
     }
@@ -362,8 +383,9 @@ export function setup(c) {
     if (dose) content.dose = dose;
     content.related = related;
 
-    if (content.toxicity && study.some(c => c.id === 'reversal'))
-      content.toxicity += '<a href="#study-reversal">Reversal</a>';
+    const reversal = study.find(c => c.id === 'reversal');
+    if (content.toxicity && reversal)
+      content.toxicity += `<p><a href="#study-reversal">Reversal</a> · ${esc(reversal.text)}${f.mark([reversal.source])}</p>`;
     const datesChecked = [...new Set(evidence.flatMap(cites).map(r => r.checked))].sort();
     const verified = datesChecked.length
       ? `<p>Study notes only. Sources checked ${datesChecked.map(esc).join(', ')}.</p>`

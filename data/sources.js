@@ -2,6 +2,9 @@
 // Shape: key: [what the reader sees, address, grade]
 // Grades: A a primary paper, court, coroner, regulator or archive. B a scholarly history, review, museum or society. C journalism. D encyclopedias, blogs and forums.
 const SOURCES = {
+  diprivan26: ["FDA, Diprivan prescribing information, revised November 2025, NDA 019627/S-077", "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019627Orig1s077lbl.pdf", "A"],
+  aaaEgg: ["American Academy of Allergy, Asthma & Immunology, Soy-allergic and Egg-allergic Patients Can Safely Receive Anesthesia", "https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/soy-egg-anesthesia", "B"],
+  hemPris: ["Hemphill and colleagues, Propofol infusion syndrome, British Journal of Anaesthesia, 2019", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6435842/", "B"],
   collins00: ["Collins and colleagues, Tracheal intubation of outpatients with and without muscle relaxants, 2000 (abstract)", "https://europepmc.org/article/MED/10831199", "A"],
   price92: ["Price and colleagues, Systemic vascular resistance during induction, 1992 (abstract)", "https://europepmc.org/article/MED/1389822", "A"],
   oaPropofol: ["OpenAnesthesia, Propofol, 2023", "https://www.openanesthesia.org/keywords/propofol/", "B"],

@@ -486,3 +486,12 @@
     appearance: auto;
   }
 }
+
+.study .dose h4 {
+  margin: 1em 0 .25em;
+  font-size: 1em;
+}
+.study :is(#adverse, #precautions, #pris) summary {
+  min-height: 44px;
+  padding-block: .6em;
+}
