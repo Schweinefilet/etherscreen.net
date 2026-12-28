@@ -165,7 +165,7 @@ Keep it a static site with no framework and no runtime dependencies. You may add
 6. **Link rot.** Store an archive address for each source where a public archive already holds a copy. A checker reports what has died.
 7. **Search** covers every section, tolerates typos and accents, shows the kind of each result, and works from the keyboard. Load its index only when it is used.
 8. **Preview cards.** Pointing at an internal link shows the entry's one-liner. Tapping still just follows the link.
-9. **Speed.** An entry page is under 150 KB with everything but photographs. The world outlines load only where a map is drawn. Fonts are served from the site.
+9. **Speed.** An entry page is under 250 KB with everything but photographs. The world outlines load only where a map is drawn. Fonts are served from the site.
 10. **Access.** WCAG 2.2 AA. Everything works by keyboard and with a screen reader. Color never carries meaning alone. Light and dark both hold up. Nothing scrolls sideways at 320 pixels. Touch targets are at least 44 pixels.
 11. **Print.** An entry prints cleanly on paper with its sources.
 12. **Open data.** The build writes the databases as JSON and CSV with a page that explains them. Leave the license blank for the owner.
@@ -228,7 +228,7 @@ Settle everything else yourself. Take the sensible default, write one line in `P
 8. **Web of links.** Every entry has at least two links in and two out.
 9. **Browser.** Every page opens at 320, 768 and 1280 pixels, light and dark, with no script error, no sideways scroll and no text cut off.
 10. **Access.** An automated accessibility check finds nothing serious on any page type, and the keyboard walk through menu, search, map and footnotes passes.
-11. **Weight.** Every entry page is under 150 KB before photographs. Nothing loads from another server.
+11. **Weight.** Every entry page is under 250 KB before photographs. Nothing loads from another server.
 12. **Style.** No punctuation dashes, no doses outside the dose part of a drug, no banned phrases, word counts in range, no two neighbors with the same opening three words.
 13. **Pictures.** Every picture has a creator, date, license, source page and alt text. None is AI-generated.
 14. **People.** Every living or recently dead person named in a case has a grade A record behind the claim, or the page is held back.

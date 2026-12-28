@@ -27,7 +27,7 @@ const links = existsSync(join(ROOT, 'evidence/_links.json'))
   : {};
 const site = view.setup(d, { links, ledger: (k, id) => ledger(ROOT, k, id), SITE });
 
-// Comments and spacing stay in the repo. A reader's browser gets the rest, because an entry page may not weigh more than 150 KB.
+// Comments and spacing stay in the repo. A reader's browser gets the rest, because an entry page may not weigh more than 250 KB.
 const slimCss = t =>
   t
     .replace(/\/\*[\s\S]*?\*\//g, '')

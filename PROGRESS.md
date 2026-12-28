@@ -2,6 +2,10 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Page weight, December 28, 2026
+
+The owner raised the entry page limit to 250 KB. Gate 11 still excludes photographs and rejects external requests.
+
 ## Propofol effects and mechanism, December 28, 2026
 
 The study template now has effect states, setting-specific indications, three levels of mechanism diagrams and additional organ parameters. Critical warnings stay outside the selector and the clinical pearls. Only propofol opts in. The US Diprivan label supplies the population limits. All 67 excerpts in the study ledger matched the opened text after whitespace normalization. No new clinician review or release.
@@ -100,7 +104,7 @@ The first source review found one error in 40. The ketorolac kidney exclusion is
 - The daily news check waits for its key (`NEEDS-OWNER.md`). A real answer from Claude has not been tried yet.
 - Waveforms have no page yet. The local script tools/make-waves.mjs is the owner’s and is not in git.
 - `tools/make-icons.py` still draws the old `favicon.svg` and would write over the new one. `apple-touch-icon.png` is still the old design.
-- The ether page is at 145 KB, and the limit in gate 11 is 150 KB. The gate reads several KB more when the browser fetches the tab icon inside the count, so run it by itself before you believe a failure.
+- The ether page is at 145 KB, and the limit in gate 11 is 250 KB. The gate reads several KB more when the browser fetches the tab icon inside the count, so run it by itself before you believe a failure.
 
 ## Decisions of the owner
 

@@ -45,7 +45,7 @@ const TYPES = {
   '.txt': 'text/plain',
   '.csv': 'text/csv'
 };
-const LIMIT = 150 * 1024;
+const LIMIT = 250 * 1024;
 
 export const launch = async () => need('puppeteer-core').launch(await chrome());
 export const serve = (dir, port = 0) =>
@@ -176,7 +176,7 @@ export async function run(root, only) {
               await new Promise(r => setTimeout(r, 20));
               if (entry(f)) {
                 if (bytes > heaviest[0]) heaviest = [bytes, f];
-                if (bytes >= LIMIT) out.weight.push(`${f}: ${Math.round(bytes / 1024)} KB, the limit is 150`);
+                if (bytes >= LIMIT) out.weight.push(`${f}: ${Math.round(bytes / 1024)} KB, the limit is ${LIMIT / 1024} KB`);
               }
             }
             if (sample.has(f) && width !== 768) {

@@ -103,7 +103,7 @@ The pilot is /drugs/propofol/. The keys of `sections` in `tools/pages/drug.mjs` 
 - Organ parameters use `label`, `direction`, `text` for the explanation, optional `observation` for a reported measurement, and `context`. Choose `group` from `organ` for a drug effect, `drug` for altered handling or `pregnancy`. Copy status, direction, observation and context into the matching evidence row where used.
 - A labeled `reasoning` claim becomes an expandable clinical pearl. Leave critical warnings visible outside these folds.
 
-The study pages preload a subset of the existing Archivo face for the masthead and drug name. Other letters fall back to the full face. When adding a study drug, check page weight and regenerate the subset if needed. The current file was made with FontTools and Brotli outside the build.
+The study pages preload a subset of the existing Archivo face for the masthead and drug name. Other letters fall back to the full face. When adding a study drug, check that the page stays under 250 KB and regenerate the subset if needed. The current file was made with FontTools and Brotli outside the build.
 
 ```
 pyftsubset fonts/archivo-800.woff2 --text='etherscreen.netPropofol' --flavor=woff2 --output-file=fonts/archivo-study.woff2
