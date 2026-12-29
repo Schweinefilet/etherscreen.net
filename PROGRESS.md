@@ -2,6 +2,10 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Site menu, December 28, 2026
+
+Renamed the “How entries are made” menu item to “Clarifications” to match the existing site-page title and About link. The page address remains `/method/`.
+
 ## Propofol chemistry and citations, December 29, 2026
 
 The opening distinguishes pure propofol from the white Diprivan emulsion. The text linked from the existing PubChem 4943 drawing explains the ring positions. Glen’s 2018 account supports the formulation timeline. The UK single bolus figure has a narrower scope than the OpenAnesthesia summary. Study sources now show locators and a separate return destination for each use. No dose changes or release.

@@ -53,7 +53,7 @@ const MENUS = [
     'This site',
     [
       ['About', 'about'],
-      ['How entries are made', 'method'],
+      ['Clarifications', 'method'],
       ['Sources', 'sources'],
       ['Corrections', 'corrections'],
       ['What changed', 'changes'],
