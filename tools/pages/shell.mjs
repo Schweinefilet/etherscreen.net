@@ -169,7 +169,7 @@ ${menus.map(m => menu(p, m)).join('\n')}
 <main id="main">
 ${p.body}
 </main>
-<footer>${menus.map(footerRow).join('')}${theme}<p>History and reference only. It is not medical advice. Check any dose against the current label. <a href="/disclaimer/">Read more</a></p></footer>
+<footer>${menus.map(footerRow).join('')}${theme}<p>History and reference only. It is not medical advice. Check any dose against the current label. <a href="/disclaimer/">Read more</a></p><p>© 2026 Keith Duong. All rights reserved. For education only, not medical advice.</p></footer>
 </div>
 <script src="/js/site.js" defer></script><script src="/js/drape.js" defer></script>${(p.scripts ?? []).map(s => `<script src="/js/${s}" defer></script>`).join('')}
 </body>
