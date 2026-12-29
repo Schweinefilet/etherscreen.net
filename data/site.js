@@ -37,7 +37,7 @@ const SITE_PAGES = [
   html: `<p>The tables behind the site are here to download. They are rebuilt with the site.</p>
 {downloads}
 <p>In the files, <code>sources</code> holds the keys of the source list. In the country file, <code>rate</code> is doctors who give anesthesia per 100,000 people in the 2024 survey, <code>others</code> is nurses and others, and <code>rate2016</code> is the earlier survey.</p>
-<p>The license for the words and the data has not been set yet.</p>` }
+<p>© 2026 Keith Duong. All rights reserved, except for the pictures. Each picture has its own license, given with it.</p>` }
 ];
 const CHANGES = [
   { on: '2026-12-26', text: 'Every page of a kind now has the same layout. The lists share one table, with the name first and the first sentence of the entry last. Every country has the same facts box and ranking. Drug figures use one spelling and one form for each unit, and the drug years follow one rule. Long lists open in full. Fifteen of the 16 kit pages have a picture. Search knows abbreviations such as LMA and MH. Lists are shorter on a phone, long pages show their parts in a box, and a filtered or sorted list has its own address. The footer has a switch for light and dark.' },

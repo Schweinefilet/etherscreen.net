@@ -2,6 +2,10 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## License, December 28, 2026
+
+The owner decided that all rights are reserved in the words and the data. The Open data page now says so, and that each picture has its own license. The line in `NEEDS-OWNER.md` is gone. No release.
+
 ## Footer notice, December 28, 2026
 
 At the owner’s ask the footer of every page ends with “© 2026 Keith Duong. All rights reserved. For education only, not medical advice.” The line is in `tools/pages/shell.mjs`. All 555 built pages have it. 15 of 16 gates passed. Gate 2 fails on quotes in `evidence/study-propofol.json` that are not found on the page of apfel04, which this change did not touch. No release.
