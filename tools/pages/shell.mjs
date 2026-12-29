@@ -64,9 +64,10 @@ const MENUS = [
 ];
 
 export function setup({ d, SITE }, { hasTrees }) {
+  const archived = new Set(d.SITE_PAGES.filter(p => p.archived).map(p => p.id));
   const menus = MENUS.map(([name, items]) => [
     name,
-    items.filter(([, url, needs]) => (needs ? d[needs].length : url !== 'trees' || hasTrees))
+    items.filter(([, url, needs]) => !archived.has(url) && (needs ? d[needs].length : url !== 'trees' || hasTrees))
   ]);
 
   // Structured data for search engines, with the way back up for a page inside a section

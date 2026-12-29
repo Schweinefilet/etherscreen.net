@@ -98,5 +98,5 @@ export function setup(c, { downloads }) {
     };
   };
 
-  return { mortality, compare, waveforms, texts: () => d.SITE_PAGES.map(text) };
+  return { mortality, compare, waveforms, texts: () => d.SITE_PAGES.filter(s => !s.archived).map(text) };
 }

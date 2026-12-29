@@ -2,6 +2,10 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Open data archived, December 28, 2026
+
+At the owner’s ask the Open data page is off the site for now, with its menu link and the JSON and CSV files under `/data/`. Its text stays in `data/site.js` with `archived: true`. Remove that to bring all of it back. Gate 16 still asks for the page and fails until the owner decides about the gate. The “data file” step of `tools/preview-check.mjs` needs the page too. No release.
+
 ## License, December 28, 2026
 
 The owner decided that all rights are reserved in the words and the data. The Open data page now says so, and that each picture has its own license. The line in `NEEDS-OWNER.md` is gone. No release.

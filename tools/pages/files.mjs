@@ -227,7 +227,7 @@ export function setup(c, { countries, news, homeData }) {
     'js/world.json': countries.world(),
     'js/home.json': homeData(),
     'feed.xml': feed(),
-    ...openData()
+    ...(d.SITE_PAGES.some(p => p.id === 'data' && !p.archived) ? openData() : {})
   });
   return { files, downloads };
 }

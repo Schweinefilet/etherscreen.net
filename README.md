@@ -80,7 +80,7 @@ Used on a patient for the first time in 1964.
 | `data/pictures.js` | The files in `img/` with alt text, caption, credit and license |
 | `data/figures.js`, `data/workforce.js` | The numbers in the charts and behind the map |
 | `data/number-text.js` | What the drug pages say in place of the working notes of the import: routes, the wording of a disagreement, and under `values` the figures worded by hand |
-| `data/site.js` | The pages about the site |
+| `data/site.js` | The pages about the site. `archived: true` takes one off the site and keeps its text |
 
 Made by a program, so do not edit them by hand:
 
