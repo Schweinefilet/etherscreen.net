@@ -495,3 +495,25 @@
   min-height: 44px;
   padding-block: .6em;
 }
+
+.study .return {
+  display: none;
+}
+.study .return:target {
+  display: inline-block;
+  scroll-margin-top: 5rem;
+}
+.study .return .back {
+  padding: 10px 6px;
+  text-decoration: underline;
+}
+.study .notes li:has(.return:target) {
+  background: var(--hot);
+  color: #111;
+}
+.study .notes li:has(.return:target) a {
+  color: #0b4a7a;
+}
+.study .fn a {
+  scroll-margin-top: 35vh;
+}

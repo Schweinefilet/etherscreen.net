@@ -138,6 +138,7 @@ export function context(d, { links, ledger, SITE }) {
       `<figure class="molecule${wide ? ' wide' : ''}${pics.length > 1 ? ' pair' : ''}">`,
       pics,
       '<figcaption>',
+      d.STUDY?.[x.id]?.find(c => c.id === 'structure') && '<a href="#study-structure">Read the drawing</a> ',
       formula && `<b>${formula}</b>${noted('formula')}`,
       x.spec?.form && ` ${link(x.spec.form)}${noted('form')}`,
       '</figcaption></figure>'
@@ -182,7 +183,7 @@ export function context(d, { links, ledger, SITE }) {
     short,
     SPEC,
     ledger,
-    notes: () => footnotes({ link, sourceLink, sourceList }),
+    notes: locators => footnotes({ link, sourceLink, sourceList }, locators),
     // Spec fields that somebody looked for without success, and where they looked. A field that is empty and not in here is left out.
     SEARCHED: d.SEARCHED ?? {}
   };
@@ -190,7 +191,7 @@ export function context(d, { links, ledger, SITE }) {
 
 // Numbered footnotes for one page. mark() gives the number, list() the sources at the foot.
 // In prose() a number covers the sentences before it, back to the last number or the start of the paragraph.
-function footnotes({ link, sourceLink, sourceList }) {
+function footnotes({ link, sourceLink, sourceList }, locators) {
   const order = [], // source keys in the order they are first used
     uses = {}; // key: the ids of its numbers in the text
   let n = 0;
@@ -203,7 +204,7 @@ function footnotes({ link, sourceLink, sourceList }) {
         const i = order.indexOf(k) + 1,
           id = `r${++n}`;
         (uses[k] ??= []).push(id);
-        return `<a id="${id}" href="#s${i}" aria-label="Source ${i}">${i}</a>`;
+        return `<a id="${id}" href="#s${i}${locators ? '-' + id : ''}" aria-label="Source ${i}">${i}</a>`;
       }),
       '</sup>'
     );
@@ -246,10 +247,20 @@ function footnotes({ link, sourceLink, sourceList }) {
           `${!first && uses[k].length > 1 ? letter(j) : '↑'}</a>`
       )
       .join(' ');
-  const list = first =>
-    order.length
-      ? `<ol class="notes">${order.map((k, i) => `<li id="s${i + 1}">${back(k, first)} ${sourceLink(k)}</li>`).join('')}</ol>`
-      : '';
+  // On long study pages the fragment selects one return link even without script.
+  const studyNote = (k, i, locator) => {
+    const returns = uses[k]
+      .map(id => `<span class="return" id="s${i}-${id}"><a class="back" href="#${id}">Back to text</a></span>`)
+      .join('');
+    return `<li id="s${i}">${returns} ${sourceLink(k)}${locator ? ' · ' + esc(locator) : ''}</li>`;
+  };
+  const list = first => {
+    if (!order.length) return '';
+    const notes = order.map((k, i) =>
+      locators ? studyNote(k, i + 1, locators[k]) : `<li id="s${i + 1}">${back(k, first)} ${sourceLink(k)}</li>`
+    );
+    return `<ol class="notes">${notes.join('')}</ol>`;
+  };
 
   // Sources of an entry that no number leads to
   const rest = keys => {

@@ -1,5 +1,24 @@
+// Public reading guide. The verbatim evidence stays in the private ledgers.
+const STUDY_LOCATORS = {
+  propofol: {
+    glenEssay: "Pure oil and mouse tests, pp. 2 to 3. First clinical study, p. 4. Vote and emulsion trials, p. 5.",
+    las: "See the account of oil droplets and “A global success” for approvals.",
+    diprivan26: "Composition and structure, §11 (PDF p. 22). Onset, §12. Infusions, §12.3 (pp. 24 to 25). Dosing, Table 1.",
+    labPro: "Onset and blood-brain equilibration, opening paragraph of §12.",
+    dmPro: "Description for the emulsion. Clinical Pharmacology, Pharmacokinetics for awakening and terminal half-life. Summary of Dosage Guidelines for the older age cutoff.",
+    oaPropofol: "Key Points for duration. Pharmacokinetics for redistribution.",
+    hughes92: "Abstract, pp. 334 to 341. Simulated infusions.",
+    mazoit99: "Abstract, Results, pp. 35 to 42. Binding in blood.",
+    terminal04: "Abstract, pp. 427 to 439. Definition of terminal half-life."
+  }
+};
+
 const STUDY = {
   propofol: [
+    { id: "structure", section: "chemistry", label: "Reading the drawing", text: "Propofol is 2,6-diisopropylphenol, with one isopropyl group on each side of the ring carbon that bears the OH group.", source: "glenEssay" },
+    { id: "vehicle", section: "chemistry", label: "Water solubility", text: "Propofol dissolves only slightly in water, so Diprivan carries the active drug in an oil-in-water emulsion.", source: "dmPro" },
+    { id: "duration-summary", section: "disagree", label: "Duration in the overview", text: "OpenAnesthesia gives 5 to 10 minutes in its summary without specifying a single bolus.", source: "oaPropofol" },
+    { id: "single-bolus", section: "disagree", label: "One injection", text: "The UK product information gives 4 to 6 minutes for one injection (a bolus), the figure used in the table.", source: "ukProBolus" },
     { id: "wake", section: "numbers", label: "Why waking can come first", text: "Even with much of the drug still in muscle and fat, a patient can wake because metabolism keeps the returning drug below the level needed for unconsciousness.", source: "oaPropofol" },
     { id: "early-fall", section: "numbers", label: "After a single IV bolus", text: "Plasma levels fall rapidly at first as drug moves into tissues and metabolism clears it from the blood.", source: "dmPro" },
     { id: "long-fall", section: "numbers", label: "After a prolonged infusion", text: "After 10 days of intensive care sedation, drug stored in tissues can slow the fall in plasma levels and delay waking.", source: "dmPro" },

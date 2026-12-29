@@ -1224,15 +1224,16 @@ const DRUGS = [
 {
   id: "propofol", name: "Propofol", cls: "ind", year: 1977, yearIs: "first patients", who: "Iain Glen",
   status: "use",
-  one: "Propofol is a white emulsion that usually puts patients to sleep [[myth-counting-backward|within 40 seconds]].",
+  one: "“Why does a propofol injection look milky?” Pure propofol is an oil. Diprivan carries it in a white emulsion of tiny oil droplets in water. Anesthesia usually begins [[myth-counting-backward|within 40 seconds]] of the start of injection.",
   body: `
-    [[person-glen|Iain Glen]], a vet at the drug company ICI, showed in 1973 that it worked in [[field-animals|animals]].
-    It barely dissolves in water, so the first version used a castor oil product, as [[drug-althesin|Althesin]] did.
-    Cremophor EL, the solvent in both propofol’s first formulation and [[drug-propanidid|propanidid]], caused allergic reactions in some patients who received propanidid.
-    In 1979, with doubts about that version, a meeting at the company voted by five to four to go on.
-
-    The final version is an emulsion of soybean oil, with [[myth-egg-allergy-propofol|purified fats from egg]].
+    In 1973 [[person-glen|Iain Glen]]’s team tested propofol in [[field-animals|mice]].
+    Poor water solubility led to trials with Cremophor EL, a castor oil derivative used in [[drug-althesin|Althesin]] and [[drug-propanidid|propanidid]].
+    Despite concerns about Cremophor, the team voted five to four to continue in 1979.
+    With better manufacturing methods, the team revisited emulsions in 1981.
+    Clinical trials of the emulsion began in 1983.
     Britain approved it in 1986 and the United States in 1989.
+
+    Diprivan contains soybean oil and [[myth-egg-allergy-propofol|purified egg phospholipids]].
     It often lowers the blood pressure.
     Sedation with it in intensive care has been linked, in adults and children, to [[case-propofol-infusion|propofol infusion syndrome]], a failure of several organs that has caused deaths.
     Long, high-dose infusions are a major risk.
@@ -1270,7 +1271,7 @@ const DRUGS = [
     formula: "C12H18O"
   },
   sources: [
-    "labPro", "diprivan26", "las", "kharasch", "orguc", "glenEssay", "mmwrVegas", "murrayCourt", "cdcTable", "gabaRev",
+    "labPro", "diprivan26", "las", "dmPro", "glenEssay", "mmwrVegas", "murrayCourt", "cdcTable", "gabaRev",
     "labDex", "weerink17", "whoEml", "pc4943"
   ]
 },

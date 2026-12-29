@@ -288,7 +288,7 @@ if (document.querySelector('.drug')) {
   document.querySelector('.drug').addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');
     if (!link) return;
-    if (link.closest('.fn')) document.querySelector(link.hash + ' .back').href = '#' + link.id;
+    if (link.closest('.fn') && !link.closest('.study')) document.querySelector(link.hash + ' .back').href = '#' + link.id;
     if (menu?.contains(link) && !wide.matches) menu.open = false;
     if (link.hash === location.hash) reveal();
   });

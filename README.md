@@ -109,6 +109,12 @@ The study pages preload a subset of the existing Archivo face for the masthead a
 pyftsubset fonts/archivo-800.woff2 --text='etherscreen.netPropofol' --flavor=woff2 --output-file=fonts/archivo-study.woff2
 ```
 
+### Study citations
+
+Put public page, table and section references in `STUDY_LOCATORS` in `data/study.js`, keyed by drug and source. Keep exact excerpts in the ledgers. The source number is shared, but each marker links to its own return address within the source item. CSS shows the return link for the active fragment. The study test follows repeated references with and without JavaScript at 320 pixels.
+
+A chemistry claim with id `structure` supplies the text linked from the existing skeletal drawing. Check the description against the record in `data/structures.js` and the cited source before adding it.
+
 ### Safety and dosing
 
 The propofol dose keeps its original sentences and units. In the drug ledger the first row of each dose paragraph carries a display `heading` and a qualification in `note`. The note cites the paragraph's grade A evidence. Keep product and revision discrepancies visible in `disagree`. Study claims can link to a case or myth by its full `related` id. Only secondary explanations in adverse effects, precautions and PRIS use `expand`.

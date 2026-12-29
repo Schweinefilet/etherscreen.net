@@ -2,6 +2,12 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Propofol chemistry and citations, December 29, 2026
+
+The opening distinguishes pure propofol from the white Diprivan emulsion. The text linked from the existing PubChem 4943 drawing explains the ring positions. Glen’s 2018 account supports the formulation timeline. The UK single bolus figure has a narrower scope than the OpenAnesthesia summary. Study sources now show locators and a separate return destination for each use. No dose changes or release.
+
+Matched 197 propofol excerpts separately against ten opened sources, including the new claims. The full historical cache was absent. Clinical review remains outstanding. Study and PK tests passed, including repeated returns at 320 pixels with scripts off and on. All 16 gates passed with browser coverage limited to propofol and Mafutsusan at three widths in light and dark with the still header. All 254 old links passed. Propofol weighed 181 KB.
+
 ## Propofol safety, December 28, 2026
 
 Kept all ten original dose sentences and their units. Added paragraph breaks for ICU maintenance and pediatric limits. The FDA Diprivan label revised November 2025 (NDA 019627/S-077) supports the existing healthy adult age cutoff. The older DailyMed table uses a different cutoff. The page flags this and distinguishes the FDA highlights, section 4 and AAAAI guidance. Clinical review of the dosing qualifications, allergy wording and ICU material remains outstanding. No release.

@@ -142,7 +142,7 @@ export function setup(c, countries) {
       i = list.indexOf(x),
       parts = {
         ref: `${kind}-${x.id}`,
-        f: notes(),
+        f: notes(kind === 'drug' && d.STUDY?.[x.id] ? (d.STUDY_LOCATORS[x.id] ?? {}) : null),
         rows: p => L.filter(r => r.part === p),
         prev: list[i - 1],
         next: list[i + 1]

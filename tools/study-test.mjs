@@ -112,7 +112,7 @@ try {
           const ref = el?.querySelector('.fn a');
           return el?.closest('section')?.id === c.section && !!el.closest('details') === !!c.expand &&
             (c.expand || !!el.getClientRects().length) && ref &&
-            document.querySelector(ref.hash).querySelector('a[href^="http"]').getAttribute('href') === c.url;
+            document.querySelector(ref.hash).closest('li').querySelector('a[href^="http"]').getAttribute('href') === c.url;
         }), safety.map(c => ({ ...c, url: SOURCES[c.source][1] })));
         assert.ok(checks, 'each safety claim has its intended visibility and citation');
         await enter('#adverse summary');
@@ -158,6 +158,49 @@ try {
       }
     }
     console.log(id + ' passed at 320, 768 and 1280 pixels');
+  }
+  // Follow multiple uses of the same source without relying on click handlers.
+  await page.setViewport({ width: 320, height: 680 });
+  for (const enabled of [false, true]) {
+    await page.setJavaScriptEnabled(enabled);
+    await page.goto(base + 'propofol/');
+    assert.deepEqual(await page.evaluate(lookAtLayout), []);
+    assert.ok(await page.$eval('.molecule a[href="#study-structure"]', a =>
+      document.querySelector(a.hash).textContent.includes('2,6-diisopropylphenol')
+    ));
+    const refs = await page.$$eval('.fn a', links => links.map(a => {
+      const target = document.querySelector(a.hash);
+      return [a.id, a.hash, target.querySelector('.back').hash, target.closest('li').id];
+    }));
+    assert.equal(new Set(refs.map(r => r[1])).size, refs.length);
+    for (const [id, , back] of refs) assert.equal(back, '#' + id);
+    const seen = new Set();
+    let repeats = 0;
+    for (const selector of ['.one', '#chemistry', '#study-single-bolus', '#study-long-fall', '#history .story']) {
+      const ids = await page.$$eval(selector + ' .fn a', links => links.map(a => a.id));
+      assert.ok(ids.length, selector);
+      for (const id of ids) {
+        const [, hash, back, note] = refs.find(r => r[0] === id);
+        if (seen.has(note)) repeats++;
+        seen.add(note);
+        await enter(back);
+        await page.waitForSelector(hash + ':target .back', { visible: true, timeout: 3000 });
+        assert.ok(await page.$eval(hash, e => {
+          const rect = e.getBoundingClientRect();
+          return rect.top >= 0 && rect.bottom <= innerHeight &&
+            e.closest('li').querySelector('a[href^="http"]').getBoundingClientRect().top < innerHeight &&
+            document.documentElement.scrollWidth <= innerWidth;
+        }), hash);
+        await enter(hash + ' .back');
+        await page.waitForSelector(back + ':target', { visible: true, timeout: 3000 });
+        assert.ok(await page.$eval(back, a => {
+          const rect = a.getBoundingClientRect();
+          return rect.top >= 0 && rect.bottom <= innerHeight;
+        }), back);
+      }
+    }
+    assert.ok(repeats >= 2);
+    console.log('Repeated source returns passed at 320 with scripts ' + (enabled ? 'on' : 'off'));
   }
   assert.deepEqual(errors, []);
 } finally {
