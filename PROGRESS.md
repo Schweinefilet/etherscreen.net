@@ -2,6 +2,12 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Propofol as a wiki article, December 30, 2026
+
+At the owner’s ask the page reads like a wiki and no longer like a study guide, with the same level of detail. The sections stand in the usual order from Medical uses to References, with Pharmacology and propofol infusion syndrome as groups. High yield, the effect grid, the reading levels, the recall question, the pearls and all folded explanations are gone, and their facts are in the running text. Eight sentences that only repeated others went. Doses and units are unchanged. The headings and notes around them are reworded from the same quotes. The one-liner opens with what propofol is.
+
+No new sources and no clinical review. Reworded sentences were read against the quotes already in the ledger, not against the sources again. 14 of 16 gates passed with browser coverage limited to propofol and Mafutsusan. Gate 2 still fails on the apfel04 quotes and gate 16 on the archived Open data page, both as before. The study and PK tests passed after they were rewritten for the new layout. The other drug pages compared (ketamine, ether, sugammadex, phencyclidine) were the same to the byte. No release.
+
 ## Open data archived, December 28, 2026
 
 At the owner’s ask the Open data page is off the site for now, with its menu link and the JSON and CSV files under `/data/`. Its text stays in `data/site.js` with `archived: true`. Remove that to bring all of it back. Gate 16 still asks for the page and fails until the owner decides about the gate. The “data file” step of `tools/preview-check.mjs` needs the page too. No release.

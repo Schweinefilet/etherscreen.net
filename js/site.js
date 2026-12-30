@@ -259,24 +259,8 @@ if (document.querySelector('.drug')) {
     menu.open = wide.matches;
     wide.onchange = () => (menu.open = wide.matches);
   }
-  const levels = document.querySelector('.study .levels select');
-  const showLevel = value => {
-    for (const figure of document.querySelectorAll('.study [data-level]'))
-      figure.hidden = figure.dataset.level !== value;
-  };
-  if (levels) {
-    levels.parentElement.hidden = false;
-    showLevel(levels.value);
-    levels.onchange = event => showLevel(event.target.value);
-  }
   const reveal = () => {
     const target = document.getElementById(location.hash.slice(1));
-    const figure = target?.closest('[data-level][hidden]');
-    if (figure && levels) {
-      levels.value = figure.dataset.level;
-      showLevel(figure.dataset.level);
-      target.scrollIntoView();
-    }
     const fold = target?.closest('details:not([open])');
     if (fold) {
       fold.open = true;
@@ -288,7 +272,8 @@ if (document.querySelector('.drug')) {
   document.querySelector('.drug').addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');
     if (!link) return;
-    if (link.closest('.fn') && !link.closest('.study')) document.querySelector(link.hash + ' .back').href = '#' + link.id;
+    if (link.closest('.fn') && !link.closest('.study'))
+      document.querySelector(link.hash + ' .back').href = '#' + link.id;
     if (menu?.contains(link) && !wide.matches) menu.open = false;
     if (link.hash === location.hash) reveal();
   });

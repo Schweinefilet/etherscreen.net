@@ -3,7 +3,7 @@
 import { problems as numberProblems, textProblems, rows, citations } from './tools/numbers.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { sections, levels, effectStates } from './tools/pages/drug.mjs';
+import { sections } from './tools/pages/drug.mjs';
 import { safetyProblems } from './tools/study-safety.mjs';
 import { count } from './tools/structure.mjs';
 import { KINDS, ROWS, ROOT, load, ledger, entries, slug, style, linksIn, partsOf } from './tools/lib.mjs';
@@ -196,19 +196,9 @@ for (const [id, claims] of Object.entries(d.STUDY ?? {})) {
   const ids = new Set();
   const doses = ledger(ROOT, 'drug', id)?.filter(row => row.part === 'dose') ?? [];
   for (const issue of safetyProblems(evidence, doses, d.SOURCES)) bad(ref, issue);
-  const steps = claims.filter(c => c.level);
-  if (steps.length) for (const level of Object.keys(levels))
-    if (!steps.some(c => c.level === level)) bad(ref, 'missing explanation for ' + level);
   for (const claim of claims) {
-    const { id: key, section, label, text, source, level, status, group, direction, context, observation } = claim;
-    if (claim.related && !all.some(entry => entry.ref === claim.related))
-      bad(ref, 'invalid study link ' + key);
-    if (claim.expand && (!label || !['adverse', 'precautions', 'pris'].includes(section)))
-      bad(ref, 'invalid safety detail ' + key);
-    if (level && (section !== 'works' || !label || !Object.hasOwn(levels, level)))
-      bad(ref, 'invalid mechanism step ' + key);
-    if (status && (section !== 'effects' || !label || !effectStates.includes(status)))
-      bad(ref, 'invalid effect ' + key);
+    const { id: key, section, label, text, source, group, direction, context, observation } = claim;
+    if (claim.related && !all.some(entry => entry.ref === claim.related)) bad(ref, 'invalid study link ' + key);
     if (group || direction || context || observation) {
       if (section !== 'organs' || !label || !direction || !context || !['organ', 'drug', 'pregnancy'].includes(group))
         bad(ref, 'incomplete organ parameter ' + key);
@@ -216,15 +206,16 @@ for (const [id, claims] of Object.entries(d.STUDY ?? {})) {
     if (typeof key !== 'string' || !/^[a-z][a-z0-9-]*$/.test(key) || ids.has(key))
       bad(ref, 'invalid or repeated id ' + key);
     ids.add(key);
-    if (!Object.hasOwn(sections, section) || ['identity', 'sources', 'dose', 'related'].includes(section))
+    if (section !== 'lead' && (!Object.hasOwn(sections, section) || ['sources', 'dose', 'related'].includes(section)))
       bad(ref, 'unknown or reserved section ' + section);
-    if (!text || (!label && ['practice', 'glance'].includes(section))) bad(ref, 'empty claim ' + key);
-    for (const issue of style([label, text, context, observation, direction].filter(Boolean).join(' '))) bad(ref, issue);
+    if (!text) bad(ref, 'empty claim ' + key);
+    for (const issue of style([label, text, context, observation, direction].filter(Boolean).join(' ')))
+      bad(ref, issue);
     cite(ref, [source]);
     const row = evidence.find(r => r.part === key);
     if (!['A', 'B'].includes(d.SOURCES[source]?.[2])) bad(ref, 'study claim needs an A or B source');
     if (row?.also?.some(c => c.source !== source)) bad(ref, 'give a separate source its own claim');
-    for (const field of ['status', 'direction', 'context', 'observation'])
+    for (const field of ['direction', 'context', 'observation'])
       if (row?.[field] !== claim[field]) bad(ref, 'check ' + field + ' evidence for ' + key);
     if (!row?.quote || !row.checked || row.text !== text || row.source !== source)
       bad(ref, 'check the evidence for ' + key);
@@ -235,7 +226,7 @@ for (const drug of d.DRUGS)
   for (const row of ledger(ROOT, 'drug', drug.id) ?? [])
     if (
       row.section &&
-      (!['body', 'works'].includes(row.part) || !['chemistry', 'adverse', 'alternatives'].includes(row.section))
+      (!['body', 'works'].includes(row.part) || !['chemistry', 'adverse', 'indications'].includes(row.section))
     )
       bad(drug.id, 'invalid passage destination ' + row.section);
 

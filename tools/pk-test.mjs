@@ -47,13 +47,8 @@ try {
     await page.setViewport({ width, height: 800 });
     await visit('/drugs/propofol/');
     await check(await page.$eval('#numbers', el => el.textContent));
-    assert.equal(await page.$$eval('.decline tbody tr', rows => rows.length), 2);
-    await page.focus('.decline input');
-    for (const expected of [['bolus'], ['infusion'], ['bolus', 'infusion']]) {
-      await page.keyboard.press('ArrowRight');
-      assert.deepEqual(await page.$$eval('.decline path[class]', paths =>
-        paths.filter(p => p.getClientRects().length).map(p => p.getAttribute('class'))), expected);
-    }
+    assert.equal(await page.$$eval('.decline path', l => l.filter(e => e.getClientRects().length).length), 3);
+    assert.match(await page.$eval('.decline figcaption', e => e.textContent), /no scale/);
     await visit('/numbers/half-life/');
     await check(await page.$eval('.drug-figures a[href="/drugs/propofol/#numbers"]', a => a.closest('tr').textContent));
     await visit('/compare/?a=drug-propofol&b=drug-etomidate');

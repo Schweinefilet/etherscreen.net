@@ -138,7 +138,6 @@ export function context(d, { links, ledger, SITE }) {
       `<figure class="molecule${wide ? ' wide' : ''}${pics.length > 1 ? ' pair' : ''}">`,
       pics,
       '<figcaption>',
-      d.STUDY?.[x.id]?.find(c => c.id === 'structure') && '<a href="#study-structure">Read the drawing</a> ',
       formula && `<b>${formula}</b>${noted('formula')}`,
       x.spec?.form && ` ${link(x.spec.form)}${noted('form')}`,
       '</figcaption></figure>'
