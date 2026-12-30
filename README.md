@@ -163,6 +163,7 @@ PAGES=drugs/propofol/index.html,drugs/tsusensan/index.html OLD=1 node goal.mjs
 | `tools/news.mjs`, `tools/news-test.mjs` | The daily news check, and a test that tries to fool it |
 | `tools/study.mjs`, `tools/STUDY-FORM.md`, `tools/STUDY-BRIEF.md` | Writes the longer part of a drug page with its evidence, and the brief for a helper |
 | `tools/gold.mjs` | Which drug pages have the depth of propofol |
+| `tools/study-draw.mjs` | Run with a seed and drug ids. Writes the batch review to standard output, including every dose, figure, numerical study claim and up to 20 other study claims per drug. |
 | `tools/review.mjs` | Draws random claims for a review and logs the answers. `--study` adds claims from the longer drug pages, `--only` draws from some drugs |
 | `tools/browser.mjs` | The checks that need Chrome |
 | `tools/preview.mjs`, `tools/preview-check.mjs` | Packs the site into a phone preview, and tries it at three widths |

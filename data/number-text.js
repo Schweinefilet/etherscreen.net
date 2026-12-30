@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "217c086b1d80",
+  fingerprint: "257d9bdfd1f0",
   values: {
     "ketamine.half_life": "186 minutes, terminal half-life",
     "midazolam.half_life": "1.8 to 6.4 hours, mean about 3 hours",
@@ -90,7 +90,7 @@ const NUMBER_TEXT = {
     "bupivacaine.duration": "The label says epinephrine 1:200,000 prolongs the effect. It is unclear whether the spread given with 234 minutes is a standard error.",
     "bupivacaine.pka": "Not on the Marcaine label. Strichartz 1990 gives 7.92 to 8.21 for amide local anesthetics as a class, not for bupivacaine alone.",
     "bupivacaine.target": "The label names no ion channel.",
-    "morphine.half_life": "The same label gives about 90 minutes, range 39 to 249, as the terminal half-life after an epidural dose.",
+    "morphine.half_life": "The Duramorph label gives a mean terminal half-life of 90 minutes after an epidural dose, with a range of 39 to 249 minutes.",
     "morphine.metabolism": "The label names the pathway but not the enzyme, UGT2B7.",
     "nitrous.onset": "The paper gives this as the fraction 0.986.",
     "nitrous.duration": "The US medical gas label has no clinical pharmacology section, and no primary paper read here gives a duration.",
@@ -383,7 +383,7 @@ const NUMBER_TEXT = {
     "ropivacaine.volume_of_distribution": "adults after intravascular infusion",
     "ropivacaine.pka": "given by comparison with bupivacaine, not measured on its own",
     "ropivacaine.target": "",
-    "dexmedetomidine.volume_of_distribution": "healthy adults",
+    "dexmedetomidine.volume_of_distribution": "adults",
     "dexmedetomidine.pka": "",
     "dexmedetomidine.target": "",
     "remimazolam.clearance": "adults; the label states clearance is not related to body weight",
@@ -496,7 +496,7 @@ const NUMBER_TEXT = {
     "scopolamine.liver": "",
     "scopolamine.kidney": "",
     "scopolamine.uterus": "obstetrics",
-    "diazepam.clearance": "the majority of 33 normal volunteers, intravenous",
+    "diazepam.clearance": "most of 33 volunteers in a study of intravenous and oral diazepam",
     "diazepam.volume_of_distribution": "adults",
     "diazepam.protein_binding": "adults",
     "diazepam.metabolism": "adults",
@@ -511,7 +511,7 @@ const NUMBER_TEXT = {
     "lorazepam.volume_of_distribution": "adults",
     "lorazepam.protein_binding": "clinically relevant concentrations",
     "lorazepam.metabolism": "adults",
-    "lorazepam.elimination": "8 healthy adults, recovery after a single 2 mg oral dose of 14C-lorazepam",
+    "lorazepam.elimination": "8 healthy volunteers after a single dose per os",
     "lorazepam.target": "",
     "lorazepam.heart": "adults, supine position and 70-degree tilt test",
     "lorazepam.lungs": "adults",

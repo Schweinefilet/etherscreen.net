@@ -1704,7 +1704,7 @@ const DRUGS = [
     As a first rate the EU label gives 0.7 mcg/kg per hour intravenously, adjusted in steps between 0.2 and 1.4.
     The rate should not go above 1.4 mcg/kg per hour.
 
-    For adults having a procedure, usually the same start, then 0.6 mcg/kg per hour.
+    For adults having a procedure, the usual US starting dose is 1 mcg/kg intravenously over 10 minutes, followed by an infusion that usually starts at 0.6 mcg/kg per hour.
     The rate then runs between 0.2 and 1 mcg/kg per hour.
     For less invasive procedures such as eye surgery, a start of 0.5 mcg/kg over 10 minutes may be suitable.
     Over 65, the start for a procedure is 0.5 mcg/kg over 10 minutes.
@@ -2932,7 +2932,7 @@ const DRUGS = [
   works: "Flumazenil occupies the place on the receptor where benzodiazepines bind and keeps them off.",
   dose: `
     After general anesthesia in adults, 0.2 mg intravenously over 15 seconds.
-    If the patient is not awake enough, the same dose can be repeated at 60-second intervals, up to 1 mg in total.
+    If the patient is not awake enough after a further 45 seconds, the same dose can be given again and repeated at 60-second intervals, up to 1 mg in total.
     Most patients respond to 0.6 to 1 mg in total.
 
     After sedation in adults, 0.2 mg intravenously over 15 seconds.
@@ -2951,10 +2951,11 @@ const DRUGS = [
     A slower rate of 0.1 mg per minute and a lower total.
 
     In children over 1 year, 0.01 mg/kg over 15 seconds, and no more than 0.2 mg.
-    The same dose can be repeated each minute up to four more times, to a total of 0.05 mg/kg or 1 mg, whichever is lower.
+    If the child is not awake enough after a further 45 seconds, the same dose can be given up to four more times at one-minute intervals, to a total of 0.05 mg/kg or 1 mg, whichever is lower.
 
     In anesthesia, 0.2 mg over 15 seconds, then 0.1 mg at 60-second intervals where necessary, up to 1 mg in total.
-    In intensive care or unexplained unconsciousness, 0.3 mg to start, repeated until the patient wakes or up to 2 mg in total.
+    In intensive care or unexplained unconsciousness, the starting dose is 0.3 mg intravenously.
+    If the desired level of consciousness is not reached within 60 seconds, the data sheet allows further injections until the patient wakes or the total reaches 2 mg.
     If drowsiness recurs, further doses or an infusion of 0.1 to 0.4 mg per hour.
   `,
   spec: {

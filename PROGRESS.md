@@ -10,8 +10,10 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | --- | --- | --- |
 | Template | propofol, ketamine | done, ketamine checked with batch 1 |
 | 1 | etomidate, methohexital, esketamine, cipepofol, midazolam, remimazolam | done, 521 rows checked by two fresh agents, 2 wrong and 17 imprecise, all fixed |
-| 2 | diazepam, lorazepam, flumazenil, naloxone, dexmedetomidine, droperidol | written, fresh check running |
+| 2 | diazepam, lorazepam, flumazenil, naloxone, dexmedetomidine, droperidol | done, 491 rows checked, 2 wrong and 40 imprecise, corrected in [the batch log](reviews/batch-02.md) |
 | 3 | fentanyl, remifentanil, sufentanil, alfentanil, morphine, hydromorphone | fentanyl and remifentanil written, the rest being written |
+
+**December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.
 
 **Template.** The line on the age limit, the hazard box and the drawing of falling levels no longer belong to propofol alone. The font subset has the letters of all drug names. `tools/study-test.mjs` runs over every drug with a longer page and `tools/review.mjs` draws from their ledgers. The built page of propofol was the same to the byte after the template change. The quote repair then changed one source line and the date of the last check. The five failing quotes were exact, but from the full paper in PMC and not from its abstract, so the sentence now cites the paper (`apfel04full`). Gate 2 passes.
 

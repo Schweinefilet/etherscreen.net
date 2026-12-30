@@ -2061,7 +2061,7 @@
           "unit": "hours",
           "studied": "adults, effective terminal half-life after intravenous administration",
           "source": "labMor2",
-          "quote": "The effective terminal half-life of morphine after IV administration is approximately 2 hours.",
+          "quote": "The effective terminal half-life of morphine after lV administration is approximately 2 hours.",
           "also": [
             {
               "source": "labMor2",
@@ -2069,7 +2069,11 @@
             }
           ],
           "note": [
-            "the same label reports about 90 minutes (range 39 to 249) as the terminal half-life after epidural administration"
+            {
+              "note": "The Duramorph label reports a mean terminal half-life of 90 minutes after epidural administration.",
+              "source": "labDura",
+              "quote": "The terminal half-life is reported to range from 39 to 249 minutes (mean of 90 ± 34.3 min) for epidural administration."
+            }
           ],
           "compare": {
             "n": 2,
@@ -4265,7 +4269,7 @@
         "volume_of_distribution": {
           "value": "approximately 118",
           "unit": "litres at steady state",
-          "studied": "healthy adults; converted per kilogram at 70 kg",
+          "studied": "adults, converted per kilogram at 70 kg",
           "source": "labDex2",
           "quote": "The steady-state volume of distribution (Vss) of dexmedetomidine was approximately 118 liters.",
           "compare": {
@@ -4273,7 +4277,13 @@
             "unit": "L/kg",
             "converted": true,
             "comparable": "yes"
-          }
+          },
+          "also": [
+            {
+              "source": "labDex2",
+              "quote": "Following intravenous administration to adults, dexmedetomidine exhibits the following pharmacokinetic parameters"
+            }
+          ]
         },
         "protein_binding": {
           "value": "94 percent",
@@ -6024,7 +6034,7 @@
         "clearance": {
           "value": "14.1",
           "unit": "mL/min/kg, total body clearance",
-          "studied": "ten anesthetized adult patients",
+          "studied": "ten patients under anesthesia",
           "source": "fischler86",
           "quote": "The mean (+/- SD) total body clearance was 14.1 +/- 4.4 ml X min-1 X kg-1",
           "compare": {
@@ -6032,7 +6042,13 @@
             "unit": "mL/kg/min",
             "converted": false,
             "comparable": "yes"
-          }
+          },
+          "also": [
+            {
+              "source": "fischler86",
+              "quote": "A pharmacokinetic study of droperidol was performed in ten anesthetized patients"
+            }
+          ]
         },
         "volume_of_distribution": {
           "value": "103",
@@ -6074,14 +6090,14 @@
           ]
         },
         "metabolism": {
-          "value": "in the liver, mainly by CYP1A2 and CYP3A4 and less by CYP2C19, to breakdown products without the drug’s effect",
+          "value": "in the liver, mainly by CYP1A2 and CYP3A4 and less by CYP2C19, to products without neuroleptic activity",
           "unit": "-",
           "studied": "people, group not named",
           "source": "ieDrop",
           "quote": "by cytochrome P450 isoenzymes 1A2 and 3A4, and to a lesser extent by 2C19. The metabolites are devoid of neuroleptic activity."
         },
         "elimination": {
-          "value": "75% through the kidneys, of which 1% as unchanged drug, and 11% in the feces",
+          "value": "75% through the kidneys and 11% in the feces. Unchanged drug in urine accounts for 1% of the original amount",
           "unit": "-",
           "studied": "people, group not named",
           "source": "ieDrop",
@@ -6097,14 +6113,24 @@
       },
       "organs": {
         "heart": {
-          "value": "dose-dependent QT prolongation, with reported torsade de pointes",
+          "value": "dose-dependent QT prolongation within 10 minutes. Separate reports describe torsade de pointes",
           "unit": "-",
-          "studied": "adults, within 10 minutes of administration",
+          "studied": "QT interval measured in 40 patients without known heart disease",
           "source": "labInap",
           "quote": "A dose-dependent prolongation of the QT interval was observed within 10 minutes of droperidol administration",
           "direction": "organ",
           "note": [
             "the boxed warning reports \"Cases of QT prolongation and serious arrhythmias (e.g. torsade de pointes, ventricular arrythmias,\""
+          ],
+          "also": [
+            {
+              "source": "labInap",
+              "quote": "a study of 40 patients without known cardiac disease"
+            },
+            {
+              "source": "labInap",
+              "quote": "Cases of QT prolongation and/or torsade de pointes have been reported in patients receiving INAPSINE"
+            }
           ]
         },
         "lungs": {
@@ -8486,13 +8512,17 @@
         "clearance": {
           "value": "20 to 32",
           "unit": "mL/min, plasma clearance",
-          "studied": "the majority of 33 normal volunteers, intravenous; converted to mL/kg/min using 70 kg",
+          "studied": "most of 33 volunteers in a study of intravenous and oral diazepam, converted to mL/kg/min using 70 kg",
           "source": "klotz75",
           "quote": "The plasma clearance of diazepam in the majority of the normal subjects was between 20 and 32 ml/min",
           "also": [
             {
               "source": "labVal",
               "quote": "The clearance of diazepam is 20 to 30 mL/min in young adults."
+            },
+            {
+              "source": "klotz75",
+              "quote": "was given either by rapid intravenous injection (0.1 mg/kg) or orally (10 mg) to 33 normal volunteers"
             }
           ],
           "compare": {
@@ -8555,7 +8585,7 @@
           ]
         },
         "metabolism": {
-          "value": "N-demethylation to desmethyldiazepam by CYP2C19 and CYP3A, then hydroxylation and glucuronidation",
+          "value": "CYP2C19 and CYP3A form desmethyldiazepam. CYP3A also forms temazepam and oxazepam, which are then linked to glucuronic acid",
           "unit": "-",
           "studied": "adults, label statement",
           "source": "labVal",
@@ -8568,6 +8598,14 @@
             {
               "source": "labVal",
               "quote": "Age decreases the capacity of the liver for N-demethylation and 3-hydroxylation of diazepam."
+            },
+            {
+              "source": "labVal",
+              "quote": "3-hydroxy-diazepam (temazepam) and oxazepam by CYP3A"
+            },
+            {
+              "source": "labVal",
+              "quote": "Temazepam and oxazepam are further conjugated to glucuronides."
             }
           ]
         },
@@ -8628,11 +8666,11 @@
           "direction": "organ"
         },
         "brain": {
-          "value": "acts on the limbic system, thalamus and hypothalamus; crosses the blood-brain barrier",
+          "value": "crosses the blood-brain barrier. In animals it appears to act on parts of the limbic system, thalamus and hypothalamus",
           "unit": "-",
           "studied": "label mechanism statement",
           "source": "dmDzp",
-          "quote": "appears to act on parts of the limbic system, the thalamus and hypothalamus",
+          "quote": "In animals, diazepam appears to act on parts of the limbic system, the thalamus and hypothalamus",
           "also": [
             {
               "source": "labVal",
@@ -8663,11 +8701,11 @@
           ]
         },
         "kidney": {
-          "value": "elimination in chronic renal failure similar to healthy volunteers",
+          "value": "clearance of unbound diazepam in chronic renal failure similar to that in healthy volunteers",
           "unit": "-",
           "studied": "adults with chronic renal failure, label statement",
           "source": "labVal",
-          "quote": "was similar to that in healthy volunteers",
+          "quote": "In chronic renal failure, elimination of diazepam, as indicated by clearance of unbound drug, was similar to that in healthy volunteers",
           "also": [
             {
               "source": "labVal",
@@ -8703,11 +8741,11 @@
       "plain": "Lorazepam is a calming drug given by injection before an operation or to stop a fit that will not stop on its own. It makes people sleepy and blocks their memory of the hours around the injection.",
       "fields": {
         "onset": {
-          "value": "loss of lid reflexes within 15 minutes",
-          "unit": "from injection",
-          "studied": "adults, intravenous lorazepam 8 to 10 mg, which the label calls 2 to 2.5 times the maximum recommended dosage; endpoint loss of lid reflexes",
+          "value": "loss of lid reflexes within 15 minutes at doses above the recommended maximum",
+          "unit": "after intravenous injection",
+          "studied": "adults given twice to two and a half times the recommended maximum",
           "source": "labAtv",
-          "quote": "will produce loss of lid reflexes within 15 minutes.",
+          "quote": "intravenous lorazepam (2 to 2-1/2 times the maximum recommended dosage) will produce loss of lid reflexes within 15 minutes.",
           "also": [
             {
               "source": "labAtv",
@@ -8816,15 +8854,19 @@
           ]
         },
         "elimination": {
-          "value": "renal, as the glucuronide; 88 percent of the dose in urine and 7 percent in faeces",
+          "value": "88% recovered in urine, mainly as the glucuronide, and 7% in feces",
           "unit": "-",
-          "studied": "8 healthy adults, recovery after a single 2 mg oral dose of 14C-lorazepam; the drug entry itself is the injection",
+          "studied": "8 healthy volunteers after a single dose per os",
           "source": "labAtv",
           "quote": "88±4% of the administered dose was recovered in urine and 7±2% was recovered in feces",
           "also": [
             {
               "source": "labAtv",
               "quote": "The percent of administered dose recovered in urine as lorazepam glucuronide was 74±4%"
+            },
+            {
+              "source": "labAtv",
+              "quote": "Following a single 2-mg oral dose of 14C-lorazepam to 8 healthy subjects"
             }
           ]
         },
