@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"Under deep anesthesia the electrical waves of the brain can come in bursts, with near silence between them.","type":"claim","source":"hartik95","quote":"burst suppression patterns, defined as alternating high amplitude bursts and periods of suppressed background activity","checked":"2026-12-30","also":[{"source":"hartik95","quote":"moderate and deep levels of isoflurane anesthesia","checked":"2026-12-30"}]},
+  {"part":"text","text":"A [[kit-brain-monitor|brain monitor]] watches these waves from the forehead.","type":"claim","source":"lichtenfeld24","quote":"the EEG is recorded from the forehead and available neuromonitoring systems translate the EEG information into an index","checked":"2026-12-30"}
+]

@@ -1,0 +1,6 @@
+[
+  {"part":"text","text":"The [[kit-capnograph|capnograph]] draws the carbon dioxide in each breath against time.","type":"claim","source":"shankar95","quote":"The carbon dioxide (CO2) trace versus time (time capnography) is convenient and adequate for clinical use","checked":"2026-12-30"},
+  {"part":"text","text":"The line lies at zero while the patient breathes in.","type":"claim","source":"benumof98","quote":"phase I (inspiratory baseline, which should be zero)","checked":"2026-12-30"},
+  {"part":"text","text":"It climbs steeply as gas from the lungs arrives, then runs almost level.","type":"claim","source":"benumof98","quote":"phase III (expiratory or alveolar plateau, which should be a straight, nearly horizontal, line)","checked":"2026-12-30","also":[{"source":"shankar95","quote":"phase II consists of a rapid S-shaped upswing on the tracing due to mixing of dead space gas with alveolar gas","checked":"2026-12-30"}]},
+  {"part":"text","text":"It drops steeply with the next breath in.","type":"claim","source":"benumof98","quote":"phase IV (inspiratory downstroke, which should be nearly perpendicular to the inspiratory baseline)","checked":"2026-12-30"}
+]

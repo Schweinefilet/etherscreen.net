@@ -1748,5 +1748,19 @@ const SOURCES = {
   sh9882077: ["López-Muñoz and colleagues, Antinociceptive effects of S(+)-ketoprofen and other analgesic drugs in a rat model of pain induced by uric acid, 1998 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/9882077/", "A"],
   sh43180202: ["Pollak and colleagues, Antibody Responses Unimpaired following Long-Term Analgesic Administration in Jamaican Fruit Bats (Artibeus Jamaicensis), 2026 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/43180202/", "A"],
   sh42960331: ["Mansour and colleagues, Comparative study between dexmedetomidine, magnesium sulfate, and lidocaine on the pressor response to laryngoscopic intubation and optic nerve sheath diameter measurement in laparoscopic gynecological surgery, 2026 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/42960331/", "A"],
-  sh12067008: ["Lee and colleagues, Molecular conformation-activity relationship of decamethonium congeners, 2002 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/12067008/", "A"]
+  sh12067008: ["Lee and colleagues, Molecular conformation-activity relationship of decamethonium congeners, 2002 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/12067008/", "A"],
+  shankar95: ["Bhavani-Shankar and colleagues, Terminology and the current limitations of time capnography, Journal of Clinical Monitoring, 1995 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/7623057/", "B"],
+  benumof98: ["Benumof, Interpretation of capnography, AANA Journal, 1998 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/9801479/", "B"],
+  you92: ["You and colleagues, Expiratory capnography in asthma, Revue des Maladies Respiratoires, 1992 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/1439095/", "A"],
+  bissinger93: ["Bissinger and colleagues, Monitoring neuromuscular function: capnography versus relaxometry, 1993 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/7902740/", "A"],
+  pokorna10: ["Pokorná and colleagues, A sudden increase in end-tidal carbon dioxide at the return of spontaneous circulation, Journal of Emergency Medicine, 2010 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/19570645/", "A"],
+  rinehart22: ["Rinehart and colleagues, Detection of arterial pressure waveform error using machine learning trained algorithms, 2022 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/33523353/", "A"],
+  hoeksel97: ["Hoeksel and colleagues, Detection of dicrotic notch in arterial pressure signals, Journal of Clinical Monitoring, 1997 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/9338845/", "A"],
+  michard24: ["Michard, Towards the automatic detection and correction of abnormal arterial pressure waveforms, 2024", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11297833/", "B"],
+  bevan99: ["Bevan, Monitoring and reversal of neuromuscular block, American Journal of Health-System Pharmacy, 1999 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/10437711/", "B"],
+  woloszczuk07: ["Woloszczuk-Gebicka and colleagues, Sevoflurane increases fade after rocuronium in children, Paediatric Anaesthesia, 2007 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/17564645/", "A"],
+  brull10: ["Brull and Murphy, Residual neuromuscular block: lessons unlearned. Part II, Anesthesia & Analgesia, 2010 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/20442261/", "B"],
+  schmartz21: ["Schmartz and colleagues, A modified train-of-four ratio after succinylcholine, 2021 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/32691282/", "A"],
+  hartik95: ["Hartikainen and colleagues, Cortical reactivity during isoflurane burst-suppression anesthesia, Anesthesia & Analgesia, 1995 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/7486108/", "A"],
+  lichtenfeld24: ["Lichtenfeld and colleagues, The influence of electromyographic on electroencephalogram-based monitoring, Anesthesia & Analgesia, 2024 (abstract)", "https://pubmed.ncbi.nlm.nih.gov/37756246/", "A"]
 };

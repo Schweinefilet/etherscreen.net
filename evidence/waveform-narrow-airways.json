@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"In an asthma attack the level part of the trace tilts upward.","type":"claim","source":"you92","quote":"The most significant change is a rise in the slope of the \"alveolar plateau\"","checked":"2026-12-30"},
+  {"part":"text","text":"In 13 people with asthma, the slope got smaller as an inhaled drug opened the airways.","type":"claim","source":"you92","quote":"Thirteen asthmatic subjects were tested for a second time, immediately after inhalation of a beta 2-mimetic drug","checked":"2026-12-30","also":[{"source":"you92","quote":"a very strong correlation between the rise of FEV 1 and the loss of ETS","checked":"2026-12-30"}]}
+]

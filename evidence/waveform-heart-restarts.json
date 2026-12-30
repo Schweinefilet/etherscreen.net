@@ -1,0 +1,4 @@
+[
+  {"part":"text","text":"During resuscitation a sudden jump in carbon dioxide can mean that the blood is moving again.","type":"claim","source":"pokorna10","quote":"ROSC was associated with a sudden increase in P(ET)CO(2) that remained significantly higher than before ROSC","checked":"2026-12-30"},
+  {"part":"text","text":"A study of 108 patients outside hospital found the jump in those whose circulation came back, and no rise in the others.","type":"claim","source":"pokorna10","quote":"There were 108 patients, representing two extreme outcomes of ALS","checked":"2026-12-30","also":[{"source":"pokorna10","quote":"did not rise during the entire ALS in the second group of patients without ROSC","checked":"2026-12-30"}]}
+]

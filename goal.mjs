@@ -86,6 +86,7 @@ const booked = (root, d) => [
     false
   ]),
   ...entries(d).map(({ kind, x, ref }) => [ref, ledger(root, kind, x.id), partsOf(kind, x), true]),
+  ...(d.WAVEFORMS ?? []).map(w => ['waveform-' + w.id, ledger(root, 'waveform', w.id), [['text', w.text]], false]),
   ...['term', 'event', 'news'].flatMap(k =>
     d[ROWS[k].list].map(x => {
       const id = x.id ?? slug(x.name ?? x.title ?? x.on + x.text.slice(0, 20));

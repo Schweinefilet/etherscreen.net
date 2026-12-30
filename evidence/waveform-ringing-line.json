@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"The tubing can also swing along with the pulse and draw a spike.","type":"claim","source":"michard24","quote":"the longer the tubing, the higher the likelihood of resonance phenomena","checked":"2026-12-30","also":[{"source":"michard24","quote":"underdamped arterial pressure waveforms and systolic pressure overshoot","checked":"2026-12-30"}]},
+  {"part":"text","text":"The upper pressure then reads too high.","type":"claim","source":"michard24","quote":"underdamping is responsible for an overestimation of systolic pressure","checked":"2026-12-30"},
+  {"part":"text","text":"This ringing is seen in up to a third of critically ill patients.","type":"claim","source":"michard24","quote":"Underdamping is observed in up to one-third of critically ill patients","checked":"2026-12-30"}
+]

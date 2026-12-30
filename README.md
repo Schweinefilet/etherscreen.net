@@ -88,6 +88,7 @@ Made by a program, so do not edit them by hand:
 | --- | --- |
 | `data/numbers.js` | `node tools/numbers.mjs import file` |
 | `data/structures.js` | `node tools/structure.mjs get id number` |
+| `data/waveforms.js` | `node tools/make-waves.mjs` |
 | `data/world.js` | `tools/make-map.mjs` |
 | `data/news/` | The daily news check |
 | `data/old-links.json` | Kept from the first version of the site, for its old # addresses |
@@ -159,7 +160,7 @@ PAGES=drugs/propofol/index.html,drugs/tsusensan/index.html OLD=1 node goal.mjs
 | `tools/review.mjs` | Draws random claims for a review and logs the answers |
 | `tools/browser.mjs` | The checks that need Chrome |
 | `tools/preview.mjs`, `tools/preview-check.mjs` | Packs the site into a phone preview, and tries it at three widths |
-| tools/make-waves.mjs | A local script of the owner that draws waveforms. It is not in git |
+| `tools/make-waves.mjs` | Holds the drawings, sentences and quotes of the Waveforms page, and writes its data file and a ledger for each drawing |
 
 ## Setting up a machine
 

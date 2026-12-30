@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"A flat line means that no carbon dioxide is coming back.","type":"claim","source":"benumof98","quote":"the anesthetist must determine whether exhaled CO2 (i.e., a waveform) is present","checked":"2026-12-30"},
+  {"part":"text","text":"The tube may be in the gullet or out of the windpipe, the circuit may have come apart or be blocked, the patient may not be breathing, or the heart may have stopped.","type":"claim","source":"benumof98","quote":"The differential diagnosis of absent CO2 includes esophageal intubation, accidental tracheal extubation, disconnection of the breathing circuit, complete obstruction","checked":"2026-12-30","also":[{"source":"benumof98","quote":"apnea, and cardiac arrest","checked":"2026-12-30"}]},
+  {"part":"text","text":"Guidelines of 2022 say that a tube should come out by default when lasting carbon dioxide cannot be found.","type":"claim","source":"pumaGuide","quote":"Tube removal should be the default response when sustained exhaled carbon dioxide cannot be detected","checked":"2026-12-30"}
+]

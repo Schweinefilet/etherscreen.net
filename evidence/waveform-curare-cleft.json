@@ -1,0 +1,5 @@
+[
+  {"part":"text","text":"A notch in the level part shows the diaphragm moving in a patient on a ventilator.","type":"claim","source":"bissinger93","quote":"A deformation of the capnogram was registered in 17/25 patients and in all instances (51/51) was caused by diaphragm activity","checked":"2026-12-30"},
+  {"part":"text","text":"It was taken as a sign that a muscle relaxant was wearing off.","type":"claim","source":"bissinger93","quote":"has been presumed to be a typical early sign of the fading effect of muscle relaxants on the diaphragm","checked":"2026-12-30"},
+  {"part":"text","text":"A German study published in 1993 found the notch a poor guide to that, because it could appear at any depth of relaxation.","type":"claim","source":"bissinger93","quote":"Capnography is therefore not a reliable method to indicate the fading effect of muscle relaxants","checked":"2026-12-30","also":[{"source":"bissinger93","quote":"diaphragm activity was present during all degrees of peripheral relaxation","checked":"2026-12-30"}]}
+]

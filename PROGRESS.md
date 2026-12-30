@@ -2,6 +2,14 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## The Waveforms page, December 30, 2026
+
+At the owner’s ask the script `tools/make-waves.mjs` was finished and is in git, and `/waveforms/` is built from it. The page is in the Practice menu and has 12 drawings made in code: six capnograms, three arterial lines, two trains of four and burst suppression. It says that they are drawings and not recordings. 14 new sources, all opened, and all 41 quotes were found word for word on December 30. Thirteen of the 14 were read as abstracts only, as their labels say.
+
+Reading the sentences against the sources changed four things. The asthma study gave the inhaled drug to 13 people, not 24. The guidelines say “should”, not “has to”. The drawing of narrowed airways went flat at the top and now climbs to the end. The heartbeats no longer drop straight down where they join. Gate 2 now reads the waveform ledgers too.
+
+No anesthesiologist has looked at the drawings. 14 of 16 gates passed, with the browser gates on all pages. Gate 2 still fails on the apfel04 quotes and gate 16 on the archived Open data page, as before. No release.
+
 ## Shorthand on the drug pages, December 30, 2026
 
 At the owner’s ask the Facts of a drug have a row “Clinical and research shorthand”, such as PPF for propofol (`spec.short`). 92 drugs have one. A shorthand counts when at least two PubMed abstracts print it in brackets after the name. The list was made from Europe PMC, the most used first, and each shorthand has one paper with the quote in the ledger. PPF stands first for propofol at the owner’s ask, although PRO is about as common. Amylocaine, divinyl ether, fluroxene, gantacurium and propanidid say “Not found”. Mafutsusan is a mixture and has no row. The abbreviation MS was left out for morphine and magnesium sulfate, because it can mean either. DEX stands for both dexmedetomidine and dexamethasone in papers. The search box finds a shorthand of three or more letters. 140 new sources, and all of them answered.
@@ -156,7 +164,6 @@ The first source review found one error in 40. The ketorolac kidney exclusion is
 - After an import of drug numbers, read `values` and `routes` in `data/number-text.js` again.
 - 744 of the 980 quotes behind the drug numbers had no saved page on the Mac when they were checked on December 26.
 - The daily news check waits for its key (`NEEDS-OWNER.md`). A real answer from Claude has not been tried yet.
-- Waveforms have no page yet. The local script tools/make-waves.mjs is the owner’s and is not in git.
 - `tools/make-icons.py` still draws the old `favicon.svg` and would write over the new one. `apple-touch-icon.png` is still the old design.
 - The ether page is at 145 KB, and the limit in gate 11 is 250 KB. The gate reads several KB more when the browser fetches the tab icon inside the count, so run it by itself before you believe a failure.
 
