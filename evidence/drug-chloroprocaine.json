@@ -22,5 +22,6 @@
   {"part":"spec.aka","text":"Nesacaine, Clorotekal","type":"claim","source":"chloroFda","quote":"NESACAINE CHLOROPROCAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"cloroFda","quote":"CLOROTEKAL CHLOROPROCAINE HYDROCHLORIDE","checked":"2026-12-26"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C13H19ClN2O2","type":"claim","source":"pc8612","quote":"MolecularFormula: C13H19ClN2O2","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"chloroFda","quote":"CHLOROPROCAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"pc8612","quote":"MolecularFormula: C13H19ClN2O2","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"chloroFda","quote":"CHLOROPROCAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"pc8612","quote":"MolecularFormula: C13H19ClN2O2","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"2-CP, CP","type":"claim","source":"sh33776083","quote":"as an adjuvant to 1% 2-chloroprocaine (2-CP) in parturients undergoing elective lower segment","checked":"2026-12-30","also":[{"source":"sh36534717","quote":"that administration of epidural 3% 2-chloroprocaine (CP) before epidural morphine results in decreased","checked":"2026-12-30"}]}
 ]

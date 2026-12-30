@@ -18,5 +18,6 @@
   {"part":"spec.made","text":"Vertex, 2021","type":"claim","source":"suzSynth","quote":"achieved a significant breakthrough in 2021 by developing VX-548 (suzetrigine)","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C21H20F5N3O4","type":"claim","source":"pc156445116","quote":"MolecularFormula: C21H20F5N3O4","checked":"2026-12-26"},
-  {"part":"spec.form","text":"A single isomer with four fixed centers, shown by the wedges.","type":"claim","source":"suzSynth","quote":"It has four stereogenic centers","checked":"2026-12-26"}
+  {"part":"spec.form","text":"A single isomer with four fixed centers, shown by the wedges.","type":"claim","source":"suzSynth","quote":"It has four stereogenic centers","checked":"2026-12-26"},
+  {"part":"spec.short","text":"VX-548","type":"claim","source":"sh42591799","quote":"the absence of efficacious alternatives. Suzetrigine (VX-548) is a novel preferential inhibitor of","checked":"2026-12-30"}
 ]

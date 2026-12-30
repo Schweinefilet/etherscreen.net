@@ -14,5 +14,6 @@
   {"part":"spec.replacedBy","text":"[[drug-cyclopropane|Cyclopropane]]","type":"claim","source":"asa","quote":"cyclopropane took over in popularity!","checked":"2026-12-25"},
   {"part":"spec.left","text":"Risk of explosion and the high strength it needed","type":"claim","source":"asa","quote":"Its use was short-lived because it had to be used in a very high concentration and was explosive","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
-  {"part":"spec.formula","text":"C2H4","type":"claim","source":"pc6325","quote":"MolecularFormula: C2H4","checked":"2026-12-25"}
+  {"part":"spec.formula","text":"C2H4","type":"claim","source":"pc6325","quote":"MolecularFormula: C2H4","checked":"2026-12-25"},
+  {"part":"spec.short","text":"ET, C2H4","type":"claim","source":"sh43219143","quote":"such as jasmonic acid (JA), ethylene (ET), and salicylic acid (SA) in the","checked":"2026-12-30","also":[{"source":"sh43197598","quote":"Separating ethane (C2H6) from ethylene (C2H4) is an essential yet challenging task","checked":"2026-12-30"}]}
 ]

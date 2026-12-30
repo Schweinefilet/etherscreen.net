@@ -20,5 +20,6 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labAtr","quote":"Atracurium besylate should be administered intravenously.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C53H72N2O12+2","type":"claim","source":"pc47319","quote":"MolecularFormula: C53H72N2O12+2","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the besylate salt. The positive ion is drawn.","type":"claim","source":"labAtr","quote":"atracurium besylate injection","checked":"2026-12-26","also":[{"source":"pc47319","quote":"MolecularFormula: C53H72N2O12+2","checked":"2026-12-26"}]},
-  {"part":"spec.form","text":"The molecule’s symmetry limits it to ten possible isomers.","type":"claim","source":"labAtr","quote":"The symmetry of the molecule, however, results in only ten, instead of sixteen, possible different isomers","checked":"2026-12-26"}
+  {"part":"spec.form","text":"The molecule’s symmetry limits it to ten possible isomers.","type":"claim","source":"labAtr","quote":"The symmetry of the molecule, however, results in only ten, instead of sixteen, possible different isomers","checked":"2026-12-26"},
+  {"part":"spec.short","text":"ATR, ATC","type":"claim","source":"sh10357341","quote":"into five groups to receive atracurium (ATR), mivacurium (MIV), rocuronium (ROC), vecuronium (VEC)","checked":"2026-12-30","also":[{"source":"sh39512828","quote":"validated for simultaneous determination of atracurium (ATC), dexmedetomidine (DEX), midazolam (MDZ) and 1-hydroxymidazolam","checked":"2026-12-30"}]}
 ]

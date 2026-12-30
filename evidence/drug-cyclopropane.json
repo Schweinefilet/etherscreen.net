@@ -22,5 +22,6 @@
   {"part":"spec.bloodGas","text":"0.55","type":"claim","source":"chirality","quote":"Blood–Gas Partition Coeff. Period of Common Use","checked":"2026-12-26","also":[{"source":"chirality","quote":"cyclopropane ( 3 ) −32.9 52.5 0.55 1930 to mid-1980s","checked":"2026-12-26"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-26"},
   {"part":"spec.mac","text":"9.2%","type":"claim","source":"macTable","quote":"Cyclopropane 0.55 11.5 -34 9.2","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C3H6","type":"claim","source":"pc6351","quote":"MolecularFormula: C3H6","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C3H6","type":"claim","source":"pc6351","quote":"MolecularFormula: C3H6","checked":"2026-12-26"},
+  {"part":"spec.short","text":"C3H6","type":"claim","source":"sh16851953","quote":"single-component hydrate systems: ethane (C2H6), cyclopropane (C3H6), methane (CH4), argon (Ar), and chlorodifluoromethane","checked":"2026-12-30"}
 ]

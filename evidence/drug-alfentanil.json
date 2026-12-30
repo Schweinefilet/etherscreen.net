@@ -19,5 +19,6 @@
   {"part":"spec.aka","text":"R39209","type":"claim","source":"kayAlf","quote":"R39209 (Alfentanyl), a new narcotic analgesic","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C21H32N6O3","type":"claim","source":"pc51263","quote":"MolecularFormula: C21H32N6O3","checked":"2026-12-26"},
-  {"part":"spec.form","text":"It is given as the hydrochloride salt. The drug itself is drawn.","type":"claim","source":"labAlf","quote":"N-phenylpropanamide monohydrochloride","checked":"2026-12-26","also":[{"source":"pc51263","quote":"MolecularFormula: C21H32N6O3","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"It is given as the hydrochloride salt. The drug itself is drawn.","type":"claim","source":"labAlf","quote":"N-phenylpropanamide monohydrochloride","checked":"2026-12-26","also":[{"source":"pc51263","quote":"MolecularFormula: C21H32N6O3","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"ALF","type":"claim","source":"sh21873092","quote":"effects of remifentanil (REMI) or alfentanil (ALF) in propofol-anesthetized cats undergoing ovariohysterectomy. After","checked":"2026-12-30"}
 ]

@@ -18,5 +18,6 @@
   {"part":"spec.gwp","text":"None, it is part of the atmosphere","type":"claim","source":"xenon","quote":"Xenon has no undesirable ecological effects since it is a naturally occurring gas in Earth's atmosphere.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"Xe","type":"claim","source":"pc23991","quote":"MolecularFormula: Xe","checked":"2026-12-26"},
   {"part":"spec.form","text":"Xenon is a single atom, so there are no bonds to draw.","type":"claim","source":"pc23991","quote":"SMILES: [Xe]","checked":"2026-12-26","also":[{"source":"pc23991","quote":"MolecularFormula: Xe","checked":"2026-12-26"}]},
-  {"part":"spec.left","text":"Scarce and expensive","type":"claim","source":"xenon","quote":"Xenon is still purified by fractional distillation of liquefied air","checked":"2026-12-26","also":[{"source":"xenon","quote":"Xenon’s scarcity and high cost (10$/L) are major handicaps","checked":"2026-12-26"}]}
+  {"part":"spec.left","text":"Scarce and expensive","type":"claim","source":"xenon","quote":"Xenon is still purified by fractional distillation of liquefied air","checked":"2026-12-26","also":[{"source":"xenon","quote":"Xenon’s scarcity and high cost (10$/L) are major handicaps","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"Xe","type":"claim","source":"sh40120378","quote":"and highly efficient methods for xenon (Xe) recovery are becoming important for developing","checked":"2026-12-30"}
 ]

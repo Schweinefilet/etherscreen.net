@@ -18,5 +18,6 @@
   {"part":"spec.route","text":"Intravenous or intramuscular","type":"claim","source":"labDiaz","quote":"INTRAMUSCULAR, INTRAVENOUS","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Valium","type":"claim","source":"rscValium","quote":"was given the trade name Valium.","checked":"2026-12-26"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"diazepam*","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C16H13ClN2O","type":"claim","source":"pc3016","quote":"MolecularFormula: C16H13ClN2O","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C16H13ClN2O","type":"claim","source":"pc3016","quote":"MolecularFormula: C16H13ClN2O","checked":"2026-12-26"},
+  {"part":"spec.short","text":"DZP, DZ","type":"claim","source":"sh43128033","quote":"alone and in combination with diazepam (DZP, 2 mg/kg) or flumazenil (FLN, 0.1","checked":"2026-12-30","also":[{"source":"sh20885003","quote":"the expression of tolerance to diazepam (DZ)-induced motor impairment and sedation in mice.","checked":"2026-12-30"}]}
 ]

@@ -27,5 +27,6 @@
   {"part":"spec.approvals","text":"New Zealand, November 27, 1986 (BOC)","type":"claim","source":"labNit","quote":"27 Nov 1986","checked":"2026-12-26"},
   {"part":"spec.maker","text":"BOC (New Zealand)","type":"claim","source":"labNit","quote":"BOC Limited","checked":"2026-12-26"},
   {"part":"spec.gwp","text":"273","type":"claim","source":"epaGwp","quote":"Nitrous Oxide (N2O) has a GWP 273 times that of CO2 for a 100-year timescale.","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"N2O","type":"claim","source":"pc948","quote":"MolecularFormula: N2O","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"N2O","type":"claim","source":"pc948","quote":"MolecularFormula: N2O","checked":"2026-12-26"},
+  {"part":"spec.short","text":"N2O","type":"claim","source":"sh40440675","quote":"Nitrous oxide (N2O) is a clear gas used in","checked":"2026-12-30"}
 ]

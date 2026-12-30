@@ -137,7 +137,7 @@ export function setup(c) {
       m.who && ['Who', m.who],
       ...['approvals', 'maker', 'origin', 'route', 'who'].map(fact),
       x.from && ['Older relative', a('drug-' + x.from)],
-      ...['replacedBy', 'left', 'aka', 'mac', 'bloodGas', 'gwp'].map(fact)
+      ...['replacedBy', 'left', 'aka', 'short', 'mac', 'bloodGas', 'gwp'].map(fact)
     ].filter(Boolean);
     if (m.noWho) notFound.push('Who');
     const lower = t => (/^(WHO|MAC)/.test(t) ? t : t.toLowerCase());

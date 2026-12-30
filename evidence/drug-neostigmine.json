@@ -21,5 +21,6 @@
   {"part":"spec.maker","text":"Roche (Prostigmin)","type":"claim","source":"litflWalker","quote":"The action of prostigmin (Roche) in neuromuscular disorders.","checked":"2026-12-26"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injection: 500 micrograms/mL (methylsulfate) in 1 mL ampoule","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C12H19N2O2+","type":"claim","source":"pc4456","quote":"MolecularFormula: C12H19N2O2+","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the methylsulfate salt. The positive ion is drawn.","type":"claim","source":"labNeo","quote":"Neostigmine Methylsulfate Injection","checked":"2026-12-26","also":[{"source":"pc4456","quote":"MolecularFormula: C12H19N2O2+","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the methylsulfate salt. The positive ion is drawn.","type":"claim","source":"labNeo","quote":"Neostigmine Methylsulfate Injection","checked":"2026-12-26","also":[{"source":"pc4456","quote":"MolecularFormula: C12H19N2O2+","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"NEO","type":"claim","source":"sh38025572","quote":"(PDO) between patients receiving SUG, neostigmine (NEO) and no NMB reversal agent. The","checked":"2026-12-30"}
 ]

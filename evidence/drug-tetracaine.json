@@ -20,5 +20,6 @@
   {"part":"spec.aka","text":"Amethocaine","type":"claim","source":"asa","quote":"Tetracaine (Amethocaine)","checked":"2026-12-26"},
   {"part":"spec.who","text":"Listed in 2025, as eye drops","type":"claim","source":"whoEml","quote":"Solution (eye drops): 0.5% (hydrochloride).","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C15H24N2O2","type":"claim","source":"pc5411","quote":"MolecularFormula: C15H24N2O2","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"tetraLab","quote":"Tetracaine hydrochloride","checked":"2026-12-26","also":[{"source":"pc5411","quote":"MolecularFormula: C15H24N2O2","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"tetraLab","quote":"Tetracaine hydrochloride","checked":"2026-12-26","also":[{"source":"pc5411","quote":"MolecularFormula: C15H24N2O2","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"TTC, TC","type":"claim","source":"sh41698916","quote":"group of the local anesthetic tetracaine (TTC) is selectively caged by nitric oxide","checked":"2026-12-30","also":[{"source":"sh27362370","quote":"l-glutamic acid (LGlu). As ATs, tetracaine (TC), and pentobarbital (PB) were employed. By","checked":"2026-12-30"}]}
 ]

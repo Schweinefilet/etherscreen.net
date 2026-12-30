@@ -18,5 +18,6 @@
   {"part":"spec.maker","text":"Glaxo Wellcome","type":"claim","source":"remi","quote":"the team at Glaxo Wellcome, who had discovered remifentanil","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C20H28N2O5","type":"claim","source":"pc60815","quote":"MolecularFormula: C20H28N2O5","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"dcUlt","quote":"Generic name: remifentanil hydrochloride","checked":"2026-12-26","also":[{"source":"pc60815","quote":"MolecularFormula: C20H28N2O5","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"dcUlt","quote":"Generic name: remifentanil hydrochloride","checked":"2026-12-26","also":[{"source":"pc60815","quote":"MolecularFormula: C20H28N2O5","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"REM, REMI","type":"claim","source":"sh39294818","quote":"the efficacy and safety of remifentanil (REM) compared to dexmedetomidine (DEX) in cardiac","checked":"2026-12-30","also":[{"source":"sh41744507","quote":"neurological assessment. Dexmedetomidine (DEX) and remifentanil (REMI) are widely used agents, but direct","checked":"2026-12-30"}]}
 ]

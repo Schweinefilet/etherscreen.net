@@ -26,5 +26,6 @@
   {"part":"spec.route","text":"Injected or topical","type":"claim","source":"who25","quote":"lidocaine Injection","checked":"2026-12-26","also":[{"source":"who25","quote":"Topical forms","checked":"2026-12-26"}]},
   {"part":"spec.aka","text":"Lignocaine, Xylocain, Xylocaine, LL30","type":"claim","source":"holmdahl","quote":"Xylocain (lidocaine, lignocaine)","checked":"2026-12-26","also":[{"source":"asa","quote":"Lignocaine (Xylocaine)","checked":"2026-12-26"},{"source":"asa","quote":"Its laboratory name was \"compound LL30\"","checked":"2026-12-26"}]},
   {"part":"spec.formula","text":"C14H22N2O","type":"claim","source":"pc3676","quote":"MolecularFormula: C14H22N2O","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labLid","quote":"lidocaine hydrochloride","checked":"2026-12-26","also":[{"source":"pc3676","quote":"MolecularFormula: C14H22N2O","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labLid","quote":"lidocaine hydrochloride","checked":"2026-12-26","also":[{"source":"pc3676","quote":"MolecularFormula: C14H22N2O","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"LID, LIDO","type":"claim","source":"sh42546409","quote":"Lidocaine (LID) provides rapid local anesthesia but lacks","checked":"2026-12-30","also":[{"source":"sh42349631","quote":"proximal paravertebral nerve block with lidocaine (LIDO, n = 20) or lidocaine-detomidine (LIDO-DETO","checked":"2026-12-30"}]}
 ]

@@ -21,5 +21,6 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labBya","quote":"(remimazolam) for injection, for intravenous use, CIV","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C21H19BrN4O2","type":"claim","source":"pc9867812","quote":"MolecularFormula: C21H19BrN4O2","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the besylate salt. The base is drawn.","type":"claim","source":"labBya","quote":"Generic name: remimazolam besylate","checked":"2026-12-26","also":[{"source":"pc9867812","quote":"MolecularFormula: C21H19BrN4O2","checked":"2026-12-26"}]},
-  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"labBya","quote":"8-bromo-1-methyl-6-(2-pyridinyl)-(4S)-, methyl ester, benzenesulfonate","checked":"2026-12-26"}
+  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"labBya","quote":"8-bromo-1-methyl-6-(2-pyridinyl)-(4S)-, methyl ester, benzenesulfonate","checked":"2026-12-26"},
+  {"part":"spec.short","text":"RMZ, REM","type":"claim","source":"sh41360113","quote":"anesthetic for dental treatment using remimazolam (RMZ). After a slow mask induction with","checked":"2026-12-30","also":[{"source":"sh43144822","quote":"activation of the NLRP3 inflammasome. Remimazolam (REM), a novel ultra-short-acting benzodiazepine, exerts sedative","checked":"2026-12-30"}]}
 ]

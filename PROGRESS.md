@@ -2,6 +2,12 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## Shorthand on the drug pages, December 30, 2026
+
+At the owner’s ask the Facts of a drug have a row “Clinical and research shorthand”, such as PPF for propofol (`spec.short`). 92 drugs have one. A shorthand counts when at least two PubMed abstracts print it in brackets after the name. The list was made from Europe PMC, the most used first, and each shorthand has one paper with the quote in the ledger. PPF stands first for propofol at the owner’s ask, although PRO is about as common. Amylocaine, divinyl ether, fluroxene, gantacurium and propanidid say “Not found”. Mafutsusan is a mixture and has no row. The abbreviation MS was left out for morphine and magnesium sulfate, because it can mean either. DEX stands for both dexmedetomidine and dexamethasone in papers. The search box finds a shorthand of three or more letters. 140 new sources, and all of them answered.
+
+The browser gates ran on all 98 drug pages at three widths in light and dark. Gate 10 had failed there before on links that sat too close together in the source lists and under “Older relative” (64 places in the build before this work). The rows are now a little further apart and it passes. Gate 2 still fails on the apfel04 quotes and gate 16 on the archived Open data page, as before. The other 14 passed. No release.
+
 ## Propofol in the layout of the other drugs, December 30, 2026
 
 At the owner’s ask the page no longer reads like a study guide. It first became a wiki article (aff920b). The owner then asked for the look of the other drug pages, so it uses their template: the same boxes, names and order, with extra boxes for uses, side effects, infusion syndrome, warnings, monitoring and so on. The level of detail stays. High yield, the effect grid, the reading levels, the recall question, the pearls, the folded explanations and the list of sections are gone, and their facts are in running text. Eight sentences that only repeated others went. The question about the milky injection opens the page again. Doses and units are unchanged. The headings and notes around them are reworded from the same quotes.

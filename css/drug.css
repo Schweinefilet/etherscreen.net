@@ -84,6 +84,10 @@
   padding: 2px 0;
   break-inside: avoid;
 }
+.facts dd > a:only-child {
+  display: inline-block;
+  line-height: 24px;
+}
 .drug summary {
   cursor: pointer;
   min-height: 24px;
@@ -197,7 +201,7 @@
 }
 .drug .notes li {
   margin: 0;
-  line-height: 1.35;
+  line-height: 24px;
 }
 .story p {
   font-size: 15px;
@@ -270,9 +274,6 @@
   .drug summary {
     min-height: 44px;
     padding: 11px 0;
-  }
-  .drug .notes li {
-    line-height: 24px;
   }
   .under .more {
     padding: 8px 0;
@@ -347,9 +348,6 @@
 }
 
 /* A drug with more to say: the same boxes, a few more of them */
-.study .notes li {
-  line-height: 24px;
-}
 .facts a + .fn {
   margin-left: 14px;
 }

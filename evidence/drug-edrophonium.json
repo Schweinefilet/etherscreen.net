@@ -16,5 +16,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C10H16NO+","type":"claim","source":"pc3202","quote":"MolecularFormula: C10H16NO+","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the chloride salt. The positive ion is drawn.","type":"claim","source":"labEnlon","quote":"edrophonium chloride is ethyl(m-hydroxyphenyl) dimethylammonium chloride","checked":"2026-12-26","also":[{"source":"pc3202","quote":"MolecularFormula: C10H16NO+","checked":"2026-12-26"}]},
-  {"part":"spec.left","text":"Its test for myasthenia gravis was discontinued in 2018 over safety and false results","type":"claim","source":"viennaEdro","quote":"following the discontinuation of the test by the U.S. Food and Drug Administration (FDA) in 2018 due to concerns regarding safety and false-positive results","checked":"2026-12-26"}
+  {"part":"spec.left","text":"Its test for myasthenia gravis was discontinued in 2018 over safety and false results","type":"claim","source":"viennaEdro","quote":"following the discontinuation of the test by the U.S. Food and Drug Administration (FDA) in 2018 due to concerns regarding safety and false-positive results","checked":"2026-12-26"},
+  {"part":"spec.short","text":"EDR","type":"claim","source":"sh7887118","quote":"Edrophonium (EDR) has the advantages of a quick","checked":"2026-12-30"}
 ]

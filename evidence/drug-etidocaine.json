@@ -22,5 +22,6 @@
   {"part":"spec.aka","text":"Duranest","type":"claim","source":"etidoFda","quote":"DURANEST ETIDOCAINE HYDROCHLORIDE","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C17H28N2O","type":"claim","source":"pc37497","quote":"MolecularFormula: C17H28N2O","checked":"2026-12-26"},
-  {"part":"spec.form","text":"It was given as the hydrochloride salt. The base is drawn.","type":"claim","source":"etidoFda","quote":"DURANEST ETIDOCAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"pc37497","quote":"MolecularFormula: C17H28N2O","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"It was given as the hydrochloride salt. The base is drawn.","type":"claim","source":"etidoFda","quote":"DURANEST ETIDOCAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"pc37497","quote":"MolecularFormula: C17H28N2O","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"EDC","type":"claim","source":"sh36738810","quote":"Etidocaine (EDC) is a long-acting local anesthetic of","checked":"2026-12-30"}
 ]

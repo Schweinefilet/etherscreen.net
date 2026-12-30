@@ -19,5 +19,6 @@
   {"part":"spec.left","text":"Hard to control, with deaths and side effects","type":"claim","source":"avertin","quote":"aufgrund der schwierigen Steuerbarkeit und der Nebenwirkungen","checked":"2026-12-26","also":[{"source":"avertin","quote":"die erschreckend zahlreichen Todesfälle","checked":"2026-12-26"}]},
   {"part":"spec.aka","text":"Avertin","type":"claim","source":"avertin","quote":"Heute kommt die Avertin-Rektalnarkose beim Menschen nicht mehr zur Anwendung.","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C2H3Br3O","type":"claim","source":"pc6400","quote":"MolecularFormula: C2H3Br3O","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C2H3Br3O","type":"claim","source":"pc6400","quote":"MolecularFormula: C2H3Br3O","checked":"2026-12-26"},
+  {"part":"spec.short","text":"TBE","type":"claim","source":"sh40024017","quote":"anesthetic protocol being ketamine-xylazine (K/X). 2,2,2-Tribromoethanol (TBE), a non-regulated chemical, is also used","checked":"2026-12-30"}
 ]

@@ -25,5 +25,6 @@
   {"part":"spec.approvals","text":"United States, 1941","type":"claim","source":"labMor","quote":"Initial U.S. Approval: 1941","checked":"2026-12-26"},
   {"part":"spec.maker","text":"Hospira, as distributor of the injection","type":"claim","source":"labMor","quote":"Distributed by Hospira, Inc., Lake Forest, IL 60045 USA","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C17H19NO3","type":"claim","source":"pc5288826","quote":"MolecularFormula: C17H19NO3","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the sulfate salt. The base is drawn.","type":"claim","source":"labMor","quote":"Morphine Sulfate Injection","checked":"2026-12-26","also":[{"source":"pc5288826","quote":"MolecularFormula: C17H19NO3","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the sulfate salt. The base is drawn.","type":"claim","source":"labMor","quote":"Morphine Sulfate Injection","checked":"2026-12-26","also":[{"source":"pc5288826","quote":"MolecularFormula: C17H19NO3","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"MOR, MO","type":"claim","source":"sh40492220","quote":"compare the efficacy of oral morphine (MOR) with oral tramadol (TRM) in control","checked":"2026-12-30","also":[{"source":"sh33439911","quote":"morphine (MO)","checked":"2026-12-30"}]}
 ]

@@ -325,6 +325,34 @@
   "left": {
    "on": "2026-12-27",
    "where": "Fourneau and Stovaine, history of pharmacy, Drake and Scott, Dark classics in chemical neuroscience, Cocaine, 2018, Brown, History of pediatric regional anesthesia, Paediatric Anaesthesia, 2012, Australian Society of Anaesthetists, history timeline (PDF), Martin and Corry, Binding sites of benzocaine in a sodium channel, 2014, PubChem, Amylocaine, record 10767, WHO 24th list and the Australian Society timeline"
+  },
+  "short": {
+   "on": "2026-12-30",
+   "where": "the abstracts of PubMed papers in Europe PMC, for the name with a shorthand in brackets after it in at least two papers"
+  }
+ },
+ "drug-fluroxene": {
+  "short": {
+   "on": "2026-12-30",
+   "where": "the abstracts of PubMed papers in Europe PMC, for the name with a shorthand in brackets after it in at least two papers"
+  }
+ },
+ "drug-gantacurium": {
+  "short": {
+   "on": "2026-12-30",
+   "where": "the abstracts of PubMed papers in Europe PMC, for the name with a shorthand in brackets after it in at least two papers"
+  }
+ },
+ "drug-propanidid": {
+  "short": {
+   "on": "2026-12-30",
+   "where": "the abstracts of PubMed papers in Europe PMC, for the name with a shorthand in brackets after it in at least two papers"
+  }
+ },
+ "drug-divinyl-ether": {
+  "short": {
+   "on": "2026-12-30",
+   "where": "the abstracts of PubMed papers in Europe PMC, for the name with a shorthand in brackets after it in at least two papers"
   }
  }
 }

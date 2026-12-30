@@ -20,5 +20,6 @@
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"naloxone","checked":"2026-12-26","also":[{"source":"whoEml","quote":"400 micrograms (hydrochloride) in 1 mL","checked":"2026-12-26"}]},
   {"part":"spec.route","text":"Intravenous, intramuscular or subcutaneous","type":"claim","source":"labNal","quote":"may be administered intravenously, intramuscularly, or subcutaneously.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C19H21NO4","type":"claim","source":"pc5284596","quote":"MolecularFormula: C19H21NO4","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labNal","quote":"Naloxone Hydrochloride, USP is chemically designated","checked":"2026-12-26","also":[{"source":"pc5284596","quote":"MolecularFormula: C19H21NO4","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labNal","quote":"Naloxone Hydrochloride, USP is chemically designated","checked":"2026-12-26","also":[{"source":"pc5284596","quote":"MolecularFormula: C19H21NO4","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"NAL, NLX","type":"claim","source":"sh32858809","quote":"Additionally, non-specific opioid receptors antagonist, naloxone (NAL, 10 mg/kg; i.p.), selective µ-, δ-","checked":"2026-12-30","also":[{"source":"sh43125603","quote":"intramuscular carbachol (CCH), and intravenous naloxone (NLX), on cystometric and external urethral sphincter","checked":"2026-12-30"}]}
 ]

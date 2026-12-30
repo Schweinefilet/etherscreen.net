@@ -97,6 +97,7 @@ const DRUGS = [
     Hamilton and Baskett give 1805.
   `,
   spec: {
+    short: "MOR, MO",
     family: "Opioid, an alkaloid from opium",
     made: "Isolated in 1804 or 1805",
     origin: "Opium",
@@ -111,7 +112,7 @@ const DRUGS = [
   },
   sources: [
     "ketPost", "asa", "morphineLetters", "morphinePast", "reisfield", "sibilla1997", "labMor", "labNal",
-    "who25", "pc5288826"
+    "who25", "pc5288826", "sh40492220", "sh33439911"
   ]
 },
 {
@@ -141,6 +142,7 @@ const DRUGS = [
     The Australian Society of Anaesthetists’ timeline lists a dental case as early as January 1842.
   `,
   spec: {
+    short: "DEE, Et2O",
     family: "Nonhalogenated ether",
     made: "Valerius Cordus recorded a synthesis in 1540",
     firstPatient: "Miss Hobbie, dental extraction attributed to January 1842",
@@ -155,7 +157,7 @@ const DRUGS = [
   },
   sources: [
     "siLong", "asa", "changEther", "chirality", "mayoMagaw", "openDropFilm", "avertin", "mazurek", "chau",
-    "consiglio", "emlEther", "macTable", "pc3283"
+    "consiglio", "emlEther", "macTable", "pc3283", "sh43175624", "sh40504765"
   ]
 },
 {
@@ -188,6 +190,7 @@ const DRUGS = [
     The Australian Society of Anaesthetists dates Joseph Priestley’s first preparation to 1773.
   `,
   spec: {
+    short: "N2O",
     made: "Joseph Priestley, 1772 or 1773",
     firstPatient: "Dental use documented for Horace Wells, December 11, 1844",
     who: "Listed in 1977 and since, on the children’s list since 2007",
@@ -200,7 +203,7 @@ const DRUGS = [
     gwp: "273",
     formula: "N2O"
   },
-  sources: ["asa", "n2o", "who25", "labNit", "chau", "epaGwp", "pc948"]
+  sources: ["asa", "n2o", "who25", "labNit", "chau", "epaGwp", "pc948", "sh40440675"]
 },
 {
   id: "chloroform", name: "Chloroform", cls: "vol", year: 1847, yearIs: "first use, by Simpson on himself",
@@ -223,6 +226,7 @@ const DRUGS = [
   works: "Chloroform opens a potassium channel called TREK-1, which quiets nerve cells.",
   dose: "In 1858 [[person-snow|John Snow]] advised 4% or 5% of vapor in the air breathed.",
   spec: {
+    short: "CF, CHCl3",
     family: "Organohalogen compound",
     made: "1831, Samuel Guthrie in the United States and Eugène Soubeiran in France",
     maker: "Duncan and Flockhart of Edinburgh supplied Simpson",
@@ -236,7 +240,7 @@ const DRUGS = [
     formula: "CHCl3"
   },
   sources: [
-    "wawersik", "asa", "chau", "snowBristol", "chirality", "atsdrChloroform", "whoEml", "macTable", "pc6212"
+    "wawersik", "asa", "chau", "snowBristol", "chirality", "atsdrChloroform", "whoEml", "macTable", "pc6212", "sh43192507", "sh19042963"
   ]
 },
 {
@@ -268,6 +272,7 @@ const DRUGS = [
     Drake and Scott date his first total synthesis to 1901.
   `,
   spec: {
+    short: "COC",
     family: "Ester local anesthetic",
     made: "Total synthesis, Richard Willstätter, 1901 according to Drake and Scott",
     firstPatient: "Koller’s first glaucoma patient, September 11, 1884",
@@ -283,7 +288,7 @@ const DRUGS = [
   },
   sources: [
     "stovHist", "asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc", "whoEml",
-    "pc446220"
+    "pc446220", "sh42022774"
   ]
 },
 {
@@ -317,6 +322,7 @@ const DRUGS = [
     Astor and Ole Reigstad date the synthesis to 1905.
   `,
   spec: {
+    short: "PC, PRO",
     family: "Ester local anesthetic, from the study of cocaine",
     made: "Disputed. Given as 1899, 1904 and 1905",
     firstPatient: "First clinical use by Heinrich Braun, 1905",
@@ -331,7 +337,7 @@ const DRUGS = [
   },
   sources: [
     "brownRegional", "reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss",
-    "holmdahl", "biscop00", "procainDE", "whoEml", "pc4914"
+    "holmdahl", "biscop00", "procainDE", "whoEml", "pc4914", "sh27592116", "sh32316479"
   ]
 },
 {
@@ -359,6 +365,7 @@ const DRUGS = [
     Gavrus dates his first synthesis to 1882.
   `,
   spec: {
+    short: "C3H6",
     family: "Hydrocarbon",
     made: "August von Freund, 1882 according to Gavrus",
     firstPatient: "August 19, 1930, according to Gavrus",
@@ -371,7 +378,7 @@ const DRUGS = [
   },
   sources: [
     "gavrusCyclo", "lucasCyclo", "bokochCyclo", "fireMac", "asa", "chau", "chirality", "whoEml", "macTable",
-    "pc6351"
+    "pc6351", "sh16851953"
   ]
 },
 {
@@ -399,6 +406,7 @@ const DRUGS = [
     The Australian Society of Anaesthetists gives 1934.
   `,
   spec: {
+    short: "TS, TP, STP",
     family: "Barbiturate, a sulfur derivative of pentobarbital",
     made: "Volwiler and Tabern, 1932 or 1934",
     firstPatient: "March 8, 1934, University of Wisconsin",
@@ -418,7 +426,7 @@ const DRUGS = [
   },
   sources: [
     "mayoCentury", "asa", "barbHistory", "avertin", "chirality", "helmerCS", "labThi", "mckenzieHistory",
-    "who25", "las", "pc3000715", "mitra"
+    "who25", "las", "pc3000715", "mitra", "sh42255701", "sh42743852", "sh34376153"
   ]
 },
 {
@@ -441,6 +449,7 @@ const DRUGS = [
     The Association of Anaesthetists credits Christopher Langton Hewer and gives 1941.
   `,
   spec: {
+    short: "TCE",
     family: "Organohalogen compound",
     made: "Fischer, 1864",
     maker: "Imperial Chemical Industries",
@@ -454,7 +463,7 @@ const DRUGS = [
   },
   sources: [
     "watersTri", "smgTri", "strikerTri", "asa", "fireMac", "smgInhaler", "brTri", "aagbiHewer", "chirality",
-    "rscWilkinson", "whoEml", "pc6575"
+    "rscWilkinson", "whoEml", "pc6575", "sh43231657"
   ]
 },
 {
@@ -484,6 +493,7 @@ const DRUGS = [
     David Wilkinson describes seven patients to whom F. P. de Caux gave curare in London in 1928.
   `,
   spec: {
+    short: "dTC",
     family: "Curare alkaloid",
     made: "Isolated from curare in 1935",
     firstPatient: "Clinical use reported by Ranyard West, 1935",
@@ -497,7 +507,7 @@ const DRUGS = [
   },
   sources: [
     "asa", "casGriffith", "gillLetters", "mcgJohnson", "hunter52", "mossTubocurarine", "miller",
-    "curareStruct", "cur", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo", "pc6000"
+    "curareStruct", "cur", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo", "pc6000", "sh22128328"
   ]
 },
 {
@@ -526,6 +536,7 @@ const DRUGS = [
     The most in total is 0.07 mg/kg or 5 mg, whichever is less.
   `,
   spec: {
+    short: "NEO",
     family: "Cholinesterase inhibitor",
     route: "Intravenous",
     aka: "Prostigmin, Bloxiverz",
@@ -537,7 +548,7 @@ const DRUGS = [
     formula: "C12H19N2O2+",
     form: "Given as the methylsulfate salt. The positive ion is drawn."
   },
-  sources: ["labNeo", "viets", "proud", "neoRev", "neoSug", "cronnelly82", "litflWalker", "whoEml", "pc4456"]
+  sources: ["labNeo", "viets", "proud", "neoRev", "neoSug", "cronnelly82", "litflWalker", "whoEml", "pc4456", "sh38025572"]
 },
 {
   id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "first clinical trials",
@@ -572,6 +583,7 @@ const DRUGS = [
     Astor and Reigstad write that the trials ran for three years from 1944, and a Swedish medical journal says that they ran to 1948.
   `,
   spec: {
+    short: "LID, LIDO",
     family: "Amide local anesthetic",
     made: "Stockholm, 1942 or 1943",
     firstPatient: "Clinical trials in 1944",
@@ -585,7 +597,7 @@ const DRUGS = [
   },
   sources: [
     "reigstadLocal", "lakar", "holmdahl", "fdaXylo", "labLid", "labSuz", "fdaJour", "leeLido", "asa",
-    "lakGordh98", "who25", "pc3676"
+    "lakGordh98", "who25", "pc3676", "sh42546409", "sh42349631"
   ]
 },
 {
@@ -604,6 +616,7 @@ const DRUGS = [
   works: "Xenon blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: "In a trial at six centers, the patients given xenon breathed about 60% of it in oxygen.",
   spec: {
+    short: "Xe",
     family: "Noble gas",
     approvals: "Russia, 2000 and Germany, 2005",
     bloodGas: "0.115",
@@ -616,7 +629,7 @@ const DRUGS = [
     form: "Xenon is a single atom, so there are no bonds to draw.",
     left: "Scarce and expensive"
   },
-  sources: ["xenon", "cullen51", "iowaHist", "rossaint", "chau", "whoEml", "pc23991"]
+  sources: ["xenon", "cullen51", "iowaHist", "rossaint", "chau", "whoEml", "pc23991", "sh40120378"]
 },
 {
   id: "sux", name: "Succinylcholine", cls: "rel", year: 1951, yearIs: "first clinical trials",
@@ -642,6 +655,7 @@ const DRUGS = [
   `,
   dose: "For placing a breathing tube in an adult, an average of 0.6 mg/kg by vein.",
   spec: {
+    short: "SCh",
     family: "Depolarizing muscle relaxant",
     route: "Intravenous",
     aka: "Suxamethonium, Quelicin",
@@ -653,7 +667,7 @@ const DRUGS = [
     formula: "C14H30N2O4+2",
     form: "Given as the chloride salt. The positive ion is drawn."
   },
-  sources: ["rx8", "labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "asa", "whoEml", "pc5314"]
+  sources: ["rx8", "labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "asa", "whoEml", "pc5314", "sh39205780"]
 },
 {
   id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "first patients",
@@ -678,6 +692,7 @@ const DRUGS = [
   dose: "To keep a patient asleep, 0.5% to 1.5% of the gas breathed.",
   disagree: "The Royal Society of Chemistry Historical Group dates the first preparation of halothane to January 1953.",
   spec: {
+    short: "HAL",
     route: "Inhaled",
     bloodGas: "2.5",
     family: "Organohalogen compound",
@@ -694,7 +709,7 @@ const DRUGS = [
   },
   sources: [
     "labHal", "ulsterClouds", "asa", "suckling57", "natHalo", "johnstone56", "fiserova", "fireMac", "who23",
-    "spEnfl", "chau", "rscWilkinson", "chirality", "giesecke", "emlHalo", "macTable", "pc3562", "mitra"
+    "spEnfl", "chau", "rscWilkinson", "chirality", "giesecke", "emlHalo", "macTable", "pc3562", "mitra", "sh32764093"
   ]
 },
 {
@@ -719,6 +734,7 @@ const DRUGS = [
     The 0.75% solution is not recommended in childbirth.
   `,
   spec: {
+    short: "BUP, BPV",
     approvals: "United States, 1972",
     aka: "Marcaine",
     family: "Amide local anesthetic",
@@ -735,7 +751,7 @@ const DRUGS = [
     `
   },
   sources: [
-    "flaten", "patBofors", "mitra", "csaBupi", "lipid", "ropi", "labBup", "bupHist", "asa", "whoEml", "pc2474"
+    "flaten", "patBofors", "mitra", "csaBupi", "lipid", "ropi", "labBup", "bupHist", "asa", "whoEml", "pc2474", "sh42398609", "sh39598408"
   ]
 },
 {
@@ -758,6 +774,7 @@ const DRUGS = [
     The most is 6 mL in a day and 15 mL in a week.
   `,
   spec: {
+    short: "MOF, MF",
     route: "Inhaled",
     aka: "Penthrane, Penthrox",
     left: "Kidney and liver damage, United States",
@@ -771,7 +788,7 @@ const DRUGS = [
     formula: "C3H4Cl2F2O"
   },
   sources: [
-    "fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "poznakMeth", "whoEml", "macTable", "pc4116"
+    "fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "poznakMeth", "whoEml", "macTable", "pc4116", "sh38278910", "sh10951660"
   ]
 },
 {
@@ -797,6 +814,7 @@ const DRUGS = [
     During minor but painful surgery, 2 mcg/kg in all.
   `,
   spec: {
+    short: "FEN, FENT",
     family: "Opioid, a 4-anilidopiperidine",
     approvals: "United States, 1968, as Innovar",
     aka: "Sublimaze",
@@ -807,7 +825,7 @@ const DRUGS = [
     formula: "C22H28N2O",
     form: "Given as the citrate salt. The base is drawn."
   },
-  sources: ["labFen", "comer", "fentSeries", "hektJanssen", "asa", "labSubli", "whoEml", "pc3345"]
+  sources: ["labFen", "comer", "fentSeries", "hektJanssen", "asa", "labSubli", "whoEml", "pc3345", "sh37428855", "sh30792614"]
 },
 {
   id: "ketamine", name: "Ketamine", cls: "ind", year: 1964, yearIs: "first patient",
@@ -829,6 +847,7 @@ const DRUGS = [
   works: "Ketamine blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: "To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute. Into a muscle, 6.5 to 13 mg/kg.",
   spec: {
+    short: "KET",
     approvals: "United States, 1970",
     maker: "Parke-Davis",
     route: "Intravenous or intramuscular",
@@ -844,7 +863,7 @@ const DRUGS = [
       It is a mixture of two mirror image forms, so the drawing shows no wedges.
     `
   },
-  sources: ["eskUK", "rx0", "labKet", "ket", "labPro", "labEto", "deepAna", "chau", "whoEml", "pc3821"]
+  sources: ["eskUK", "rx0", "labKet", "ket", "labPro", "labEto", "deepAna", "chau", "whoEml", "pc3821", "sh42468942"]
 },
 {
   id: "enflurane", name: "Enflurane", cls: "vol", year: 1972, yearIs: "available in the US",
@@ -863,6 +882,7 @@ const DRUGS = [
   `,
   dose: "To start anesthesia, 2.0% to 4.5% in the inhaled gas. To maintain it, 0.5% to 3.0%.",
   spec: {
+    short: "ENF",
     family: "Halogenated ether",
     made: "Ross Terrell, 1963",
     route: "Inhaled",
@@ -878,7 +898,7 @@ const DRUGS = [
   },
   sources: [
     "spEnfl", "chirality", "enfl", "dewolf", "labEnf", "fiserova", "whoEml", "macTable", "gwpUba", "pc3226",
-    "mitra"
+    "mitra", "sh2686490"
   ]
 },
 {
@@ -902,6 +922,7 @@ const DRUGS = [
     For placing a breathing tube, 0.06 to 0.1 mg/kg.
   `,
   spec: {
+    short: "PB, PAN",
     family: "Aminosteroid",
     approvals: "Ireland, Pavulon, licensed in 1999 and withdrawn in 2003",
     aka: "Pavulon",
@@ -912,7 +933,7 @@ const DRUGS = [
     formula: "C35H60N2O4+2",
     form: "Given as the bromide salt. The positive ion is drawn."
   },
-  sources: ["rx8", "miller", "bairdPilot", "labPan", "pavulonIE", "whoEml", "pc441289"]
+  sources: ["rx8", "miller", "bairdPilot", "labPan", "pavulonIE", "whoEml", "pc441289", "sh8100283", "sh26540149"]
 },
 {
   id: "naloxone", name: "Naloxone", cls: "oan", year: 1971, yearIs: "approved in the US",
@@ -937,6 +958,7 @@ const DRUGS = [
     For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.
   `,
   spec: {
+    short: "NAL, NLX",
     family: "Opioid antagonist",
     approvals: "United States, 1971",
     aka: "Narcan",
@@ -948,7 +970,7 @@ const DRUGS = [
   },
   sources: [
     "bupRev", "naltHist", "britchNal", "asa", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml",
-    "pc5284596"
+    "pc5284596", "sh32858809", "sh43125603"
   ]
 },
 {
@@ -971,6 +993,7 @@ const DRUGS = [
   works: "Its steroids act on the GABA receptor, which quiets nerve cells.",
   dose: "In a study of 100 patients published in 1977, 52 microliters/kg worked like 3 mg/kg of [[drug-thiopental|thiopental]].",
   spec: {
+    short: "ALF, ALFX",
     family: "Steroid anesthetics",
     route: "Intravenous",
     left: "Allergic reactions",
@@ -983,7 +1006,7 @@ const DRUGS = [
     maker: "Glaxo"
   },
   sources: [
-    "hansard", "kharasch", "las", "baldo23", "orguc", "cornetAlth", "ct1341", "whoEml", "pc104845", "pc24733"
+    "hansard", "kharasch", "las", "baldo23", "orguc", "cornetAlth", "ct1341", "whoEml", "pc104845", "pc24733", "sh40918226", "sh42864009"
   ]
 },
 {
@@ -1010,6 +1033,7 @@ const DRUGS = [
     For them the range is 0.2 to 0.6 mg/kg.
   `,
   spec: {
+    short: "ETO, ET",
     maker: "Janssen",
     route: "Intravenous",
     family: "Imidazole derivative",
@@ -1021,7 +1045,7 @@ const DRUGS = [
     formula: "C14H16N2O2",
     form: "A single mirror image form, shown by the wedge."
   },
-  sources: ["labEto", "etom", "labKet", "barbHistory", "valkEto", "obAmidate", "whoEml", "pc667484", "mitra"]
+  sources: ["labEto", "etom", "labKet", "barbHistory", "valkEto", "obAmidate", "whoEml", "pc667484", "mitra", "sh40068374", "sh41834878"]
 },
 {
   id: "midazolam", name: "Midazolam", cls: "ben", year: 1973, yearIs: "first made",
@@ -1047,6 +1071,7 @@ const DRUGS = [
   dose: "Before surgery in low-risk adults under 60, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
   disagree: "The Anesthesia Patient Safety Foundation gives 1985 for the approval. KJZZ gives 1984.",
   spec: {
+    short: "MDZ",
     family: "Benzodiazepine",
     aka: "Versed",
     made: "Armin Walser’s team, Hoffmann-La Roche, 1973",
@@ -1059,7 +1084,7 @@ const DRUGS = [
   },
   sources: [
     "labMid", "kjzz", "apsfMid", "remi", "nprVandy", "gabaRev", "labDex", "walserMid", "obVersed", "whoEml",
-    "pc4192"
+    "pc4192", "sh40068645"
   ]
 },
 {
@@ -1079,6 +1104,7 @@ const DRUGS = [
   works: "Dantrolene cuts the release of calcium inside muscle cells, so the muscle stops contracting and making heat.",
   dose: "At least 1 mg/kg by vein at once, repeated as needed up to 10 mg/kg in all.",
   spec: {
+    short: "DAN, DNT",
     maker: "Norwich Eaton",
     aka: "Ryanodex",
     family: "Hydantoin derivative",
@@ -1091,7 +1117,7 @@ const DRUGS = [
   },
   sources: [
     "dan", "labDan", "snyder67", "pollockEllis", "uctHarrison", "fdaBull79", "mhausDen", "lDen", "mhReview",
-    "mhausReport", "whoEml", "pc6914273"
+    "mhausReport", "whoEml", "pc6914273", "sh8361166", "sh42826010"
   ],
   disagree: "A 2015 review puts deaths from malignant hyperthermia lower, at under 5% in 2006."
 },
@@ -1118,6 +1144,7 @@ const DRUGS = [
     Under [[tech-balanced|balanced anesthesia]], that lasts about 25 to 30 minutes.
   `,
   spec: {
+    short: "VEC, VB",
     family: "Aminosteroid",
     firstPatient: "Reported in 1980 by Crul and Booij",
     aka: "Org NC 45",
@@ -1130,7 +1157,7 @@ const DRUGS = [
     form: "Given as the bromide salt. The positive ion is drawn."
   },
   sources: [
-    "rx8", "miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765"
+    "rx8", "miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765", "sh34820250", "sh33552259"
   ]
 },
 {
@@ -1162,6 +1189,7 @@ const DRUGS = [
     The current label gives 1979 for the first American approval.
   `,
   spec: {
+    short: "ISO",
     bloodGas: "1.43",
     route: "Inhaled",
     aka: "Forane",
@@ -1178,7 +1206,7 @@ const DRUGS = [
   },
   sources: [
     "isoBall", "lEger", "labIso", "labSev", "chau", "spEnfl", "dobkinFor", "whoEml", "macTable", "gwpUba",
-    "pc3763", "mitra"
+    "pc3763", "mitra", "sh42662488"
   ]
 },
 {
@@ -1202,6 +1230,7 @@ const DRUGS = [
     Under [[tech-balanced|balanced anesthesia]], that generally lasts 20 to 35 minutes.
   `,
   spec: {
+    short: "ATR, ATC",
     family: "Benzylisoquinoline",
     made: "J. B. Stenlake and colleagues",
     aka: "Tracrium",
@@ -1218,7 +1247,7 @@ const DRUGS = [
   },
   sources: [
     "rx8", "fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "payneAtr", "neoSug", "miller",
-    "obTracrium", "whoEml", "pc47319"
+    "obTracrium", "whoEml", "pc47319", "sh10357341", "sh39512828"
   ]
 },
 {
@@ -1260,6 +1289,7 @@ const DRUGS = [
     The label does not recommend it for sedating children, whether for a procedure or in intensive care.
   `,
   spec: {
+    short: "PPF, PRO",
     maker: "ICI",
     approvals: "Britain, 1986 and United States, 1989",
     route: "Intravenous",
@@ -1272,7 +1302,7 @@ const DRUGS = [
   },
   sources: [
     "labPro", "diprivan26", "las", "dmPro", "glenEssay", "mmwrVegas", "murrayCourt", "cdcTable", "gabaRev",
-    "labDex", "weerink17", "whoEml", "pc4943"
+    "labDex", "weerink17", "whoEml", "pc4943", "sh41456946", "sh41013225"
   ]
 },
 {
@@ -1297,6 +1327,7 @@ const DRUGS = [
     Its [[slang|MAC]] at the age of 40 is 2.1% in oxygen.
   `,
   spec: {
+    short: "SEV, SEVO",
     approvals: "Japan, 1990 and United States, 1995",
     mac: "2.1% at age 40",
     bloodGas: "0.63 to 0.69",
@@ -1312,7 +1343,7 @@ const DRUGS = [
   },
   sources: [
     "labSev", "whoSevo", "labIso", "who23", "lEger", "gabaRev", "chau", "sevoRev", "holaday", "whoEml",
-    "gwpUba", "pc5206"
+    "gwpUba", "pc5206", "sh43079635", "sh41061010"
   ]
 },
 {
@@ -1334,6 +1365,7 @@ const DRUGS = [
   `,
   dose: "To keep an adult asleep, 2.5% to 8.5% of the gas breathed.",
   spec: {
+    short: "DES",
     approvals: "United States, 1992",
     bloodGas: "0.424",
     route: "Inhaled",
@@ -1349,7 +1381,7 @@ const DRUGS = [
     form: "A mixture of two mirror image forms, so the drawing shows no wedges."
   },
   sources: [
-    "desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113", "targHalo"
+    "desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113", "targHalo", "sh36170891"
   ]
 },
 {
@@ -1376,6 +1408,7 @@ const DRUGS = [
     For a rapid sequence induction, 0.6 to 1.2 mg/kg.
   `,
   spec: {
+    short: "ROC, RB",
     family: "Aminosteroid, a relative of vecuronium",
     approvals: "United States, March 17, 1994",
     maker: "Organon",
@@ -1388,7 +1421,7 @@ const DRUGS = [
   },
   sources: [
     "rx8", "dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml",
-    "pc441290", "tianRoc"
+    "pc441290", "tianRoc", "sh41834878", "sh33552259"
   ]
 },
 {
@@ -1413,6 +1446,7 @@ const DRUGS = [
     The rate is lowered once the breathing tube is in.
   `,
   spec: {
+    short: "REM, REMI",
     family: "Opioid, a 4-anilidopiperidine",
     approvals: "United States, 1996",
     aka: "Ultiva",
@@ -1422,7 +1456,7 @@ const DRUGS = [
     formula: "C20H28N2O5",
     form: "Given as the hydrochloride salt. The base is drawn."
   },
-  sources: ["dcUlt", "remi", "remif", "fentSeries", "westRemi", "eganRemi", "whoEml", "pc60815"]
+  sources: ["dcUlt", "remi", "remif", "fentSeries", "westRemi", "eganRemi", "whoEml", "pc60815", "sh39294818", "sh41744507"]
 },
 {
   id: "ropivacaine", name: "Ropivacaine", cls: "loc", year: 1989, yearIs: "first volunteers reported",
@@ -1444,6 +1478,7 @@ const DRUGS = [
   works: "Ropivacaine keeps sodium out of nerve cells, so they cannot pass on their signals.",
   dose: "For surgery in adults with an epidural in the lower back, 75 to 150 mg as the 0.5% solution.",
   spec: {
+    short: "ROP, ROPI",
     approvals: "United States, 1996",
     aka: "Naropin",
     family: "Amide local anesthetic",
@@ -1460,7 +1495,7 @@ const DRUGS = [
     `
   },
   sources: [
-    "ropi", "flaten", "asa", "csaBupi", "dmNar", "litz06", "ropiSynth", "scottRopi", "whoEml", "pc175805"
+    "ropi", "flaten", "asa", "csaBupi", "dmNar", "litz06", "ropiSynth", "scottRopi", "whoEml", "pc175805", "sh42846397", "sh36454013"
   ]
 },
 {
@@ -1483,6 +1518,7 @@ const DRUGS = [
   works: "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
   dose: "For placing a breathing tube, 1.5 mg/kg in a trial published in 1999.",
   spec: {
+    short: "Org 9487",
     family: "Aminosteroid, similar to pancuronium",
     approvals: "United States, August 1999",
     maker: "Organon",
@@ -1496,7 +1532,7 @@ const DRUGS = [
   },
   sources: [
     "frRapa", "rapaMech", "bartkowski", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "delboyRapa",
-    "wierdaRap", "whoEml", "pc5311399"
+    "wierdaRap", "whoEml", "pc5311399", "sh17016344"
   ],
   leftYear: 2001
 },
@@ -1526,6 +1562,7 @@ const DRUGS = [
     Over 65, the start for a procedure is 0.5 mcg/kg over 10 minutes.
   `,
   spec: {
+    short: "DEX",
     family: "Alpha-2 agonist",
     approvals: "United States, 1999",
     aka: "Precedex",
@@ -1543,7 +1580,7 @@ const DRUGS = [
   },
   sources: [
     "weerink17", "dexHist", "kallioDex", "fdaDex", "vennDex", "khanDex", "labDex", "naltHist", "whoEml",
-    "pc5311068"
+    "pc5311068", "sh43097344"
   ]
 },
 {
@@ -1571,6 +1608,7 @@ const DRUGS = [
     To reverse a large dose of rocuronium just after it was given, 16 mg/kg.
   `,
   spec: {
+    short: "SUG, SGX",
     family: "Modified gamma cyclodextrin, a ring of eight sugar units",
     made: "March 1999, first batch",
     firstPatient: "Volunteers, published in 2005",
@@ -1582,7 +1620,7 @@ const DRUGS = [
     formula: "C72H112O48S8",
     form: "Supplied as a sodium salt. The drawing shows sugammadex without sodium."
   },
-  sources: ["neoSug", "labSug", "apsfSug", "welliver09", "whoEml", "pc6918585"]
+  sources: ["neoSug", "labSug", "apsfSug", "welliver09", "whoEml", "pc6918585", "sh35105573", "sh37306271"]
 },
 {
   id: "remimazolam", name: "Remimazolam", cls: "ben", year: 2008, yearIs: "first volunteers",
@@ -1608,6 +1646,7 @@ const DRUGS = [
     For adults with serious illness, 2.5 to 5 mg to start, then 1.25 to 2.5 mg.
   `,
   spec: {
+    short: "RMZ, REM",
     family: "Ester benzodiazepine",
     approvals: "United States, July 2, 2020",
     aka: "Byfavo, CNS 7056",
@@ -1623,7 +1662,7 @@ const DRUGS = [
       It is a single mirror image form, shown by the wedge.
     `
   },
-  sources: ["fdaBya", "remi", "labBya", "dcBya", "whoEml", "pc9867812"]
+  sources: ["fdaBya", "remi", "labBya", "dcBya", "whoEml", "pc9867812", "sh41360113", "sh43144822"]
 },
 {
   id: "suzetrigine", name: "Suzetrigine", cls: "oth", year: 2025, yearIs: "approved in the US", who: "Vertex",
@@ -1645,6 +1684,7 @@ const DRUGS = [
     For this kind of pain it has not been studied for longer than 14 days.
   `,
   spec: {
+    short: "VX-548",
     approvals: "United States, January 30, 2025",
     maker: "Vertex",
     route: "By mouth",
@@ -1655,7 +1695,7 @@ const DRUGS = [
     formula: "C21H20F5N3O4",
     form: "A single isomer with four fixed centers, shown by the wedges."
   },
-  sources: ["labSuz", "fdaJour", "suzSynth", "whoEml", "pc156445116"]
+  sources: ["labSuz", "fdaJour", "suzSynth", "whoEml", "pc156445116", "sh42591799"]
 },
 {
   id: "cipepofol", name: "Cipepofol", cls: "ind", year: 2020, yearIs: "approved in China", who: "Haisco",
@@ -1681,6 +1721,7 @@ const DRUGS = [
     At 65 or over, or in someone seriously ill, 0.3 mg/kg over 30 to 60 seconds.
   `,
   spec: {
+    short: "CIP",
     family: "Phenol derivative",
     approvals: "China, 2020 and United States, May 29, 2026",
     maker: "Haisco Pharmaceutical Group",
@@ -1691,7 +1732,7 @@ const DRUGS = [
     form: "A single mirror image form, shown by the wedge."
   },
   sources: [
-    "liangCip", "ganCip", "hu26", "fdaNovel26", "cypLetter", "labCyp", "gabaRev", "whoEml", "pc86301664"
+    "liangCip", "ganCip", "hu26", "fdaNovel26", "cypLetter", "labCyp", "gabaRev", "whoEml", "pc86301664", "sh41908937"
   ]
 },
 {
@@ -1717,6 +1758,7 @@ const DRUGS = [
     By epidural in labor, 10 to 15 mcg with bupivacaine.
   `,
   spec: {
+    short: "SUF, SF",
     family: "Opioid, a 4-anilidopiperidine",
     made: "Janssen Pharmaceutica, 1974",
     firstPatient: "Earliest found: 22 patients having X-rays of the arteries, reported in August 1976",
@@ -1729,7 +1771,7 @@ const DRUGS = [
   },
   sources: [
     "fentSeries", "labSuf", "asa", "nieSuf", "kugler77", "sebelSuf", "rosowSuf", "kalendaSuf", "whoEml",
-    "pc41693"
+    "pc41693", "sh37092309", "sh41918693"
   ]
 },
 {
@@ -1754,6 +1796,7 @@ const DRUGS = [
     To start anesthesia, 130 to 245 mcg/kg over three minutes.
   `,
   spec: {
+    short: "ALF",
     family: "Opioid, a 4-anilidopiperidine",
     made: "Janssen Pharmaceutica, 1976",
     firstPatient: "Earliest found: five volunteers, reported in October 1980",
@@ -1764,7 +1807,7 @@ const DRUGS = [
     formula: "C21H32N6O3",
     form: "It is given as the hydrochloride salt. The drug itself is drawn."
   },
-  sources: ["kayVol", "asa", "leeuwen", "kayAlf", "langeAlf", "labAlf", "fentSeries", "whoEml", "pc51263"]
+  sources: ["kayVol", "asa", "leeuwen", "kayAlf", "langeAlf", "labAlf", "fentSeries", "whoEml", "pc51263", "sh21873092"]
 },
 {
   id: "meperidine", name: "Meperidine", cls: "opi", year: 1939, yearIs: "first clinical report",
@@ -1785,6 +1828,7 @@ const DRUGS = [
   works: "Meperidine switches on opioid receptors, much as morphine does.",
   dose: "Before an operation in adults, 50 to 150 mg into a muscle or under the skin, 30 to 90 minutes ahead.",
   spec: {
+    short: "MEP, PET",
     family: "Opioid, a phenylpiperidine",
     made: "Otto Eisleb and Otto Schaumann, Germany, 1932",
     approvals: "United States, 1942",
@@ -1796,7 +1840,7 @@ const DRUGS = [
     formula: "C15H21NO2",
     form: "It is given as the hydrochloride salt. The drug itself is drawn."
   },
-  sources: ["mather", "labMep", "fentSeries", "mepDecline", "whoEml", "pc4058"]
+  sources: ["mather", "labMep", "fentSeries", "mepDecline", "whoEml", "pc4058", "sh38123932", "sh37647794"]
 },
 {
   id: "methadone", name: "Methadone", cls: "opi", year: 1942, yearIs: "first clinical trials",
@@ -1823,6 +1867,7 @@ const DRUGS = [
     For severe pain in adults who are not used to opioids, 2.5 to 10 mg by vein every 8 to 12 hours to start.
   `,
   spec: {
+    short: "MET, MTD",
     family: "Opioid, a diphenylmethane",
     made: "Hoechst, Germany, 1939",
     firstPatient: "Clinical tests in autumn 1942",
@@ -1835,7 +1880,7 @@ const DRUGS = [
   },
   sources: [
     "indro", "khaMtd", "inhnEhrhart", "gourlay86", "labMtd", "murphyMtd", "labKet", "murphyAln", "whoEml",
-    "pc4095", "sharmaMtd"
+    "pc4095", "sharmaMtd", "sh35616047", "sh41755881"
   ]
 },
 {
@@ -1858,6 +1903,7 @@ const DRUGS = [
   works: "Hydromorphone switches on opioid receptors, mainly the mu receptor.",
   dose: "For severe pain, 0.2 to 1 mg by vein every 2 to 3 hours, each dose over at least 2 to 3 minutes.",
   spec: {
+    short: "HM",
     family: "Opioid, made from morphine",
     made: "Germany, after the First World War",
     approvals: "The label gives January 1984 for the United States, though it was in use there from 1932",
@@ -1868,7 +1914,7 @@ const DRUGS = [
     formula: "C17H19NO3",
     form: "It is given as the hydrochloride salt. The drug itself is drawn, as a single mirror image form."
   },
-  sources: ["reisfield", "labHyd", "felden", "murphyMtd", "labDil", "whoEml", "pc5284570"]
+  sources: ["reisfield", "labHyd", "felden", "murphyMtd", "labDil", "whoEml", "pc5284570", "sh42734176"]
 },
 {
   id: "methohexital", name: "Methohexital", cls: "ind", year: 1957, yearIs: "first clinical report",
@@ -1890,6 +1936,7 @@ const DRUGS = [
   works: "Methohexital is a barbiturate, and one dose wears off as the drug moves to other parts of the body.",
   dose: "To start anesthesia in adults, 1 to 1.5 mg/kg by vein, which lasts 5 to 7 minutes.",
   spec: {
+    short: "MHX, MTH",
     family: "Barbiturate",
     made: "Lilly Research Laboratories, Indianapolis, 1956",
     firstPatient: "Earliest found: a report of May 1957",
@@ -1906,7 +1953,7 @@ const DRUGS = [
   },
   sources: [
     "labBrev", "huopEct", "barbHistory", "stoelt57", "pcNames9034", "drumJack", "ect26", "asa", "whoEml",
-    "pc9034"
+    "pc9034", "sh28330689", "sh9732376"
   ]
 },
 {
@@ -1964,6 +2011,7 @@ const DRUGS = [
   `,
   works: "In mice, drugs that block the GABA-A receptor cut its effect short, so that receptor is probably involved.",
   spec: {
+    short: "TBE",
     family: "Alcohol with three bromine atoms",
     made: "Richard Willstätter and Walther Duisberg, Germany, 1923",
     firstPatient: "First adult March 27, 1926, after tests on babies with whooping cough",
@@ -1974,7 +2022,7 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C2H3Br3O"
   },
-  sources: ["asa", "avertin", "liTbe", "pc6400", "whoEml"]
+  sources: ["asa", "avertin", "liTbe", "pc6400", "whoEml", "sh40024017"]
 },
 {
   id: "droperidol", name: "Droperidol", cls: "eme", year: 1961, yearIs: "made", who: "Janssen Pharmaceutica",
@@ -2000,6 +2048,7 @@ const DRUGS = [
     Another 1.25 mg may follow if needed.
   `,
   spec: {
+    short: "DRO, DPD",
     family: "Butyrophenone",
     made: "Janssen Pharmaceutica, Belgium, 1961",
     approvals: "United States, 1968 with fentanyl. On the market from 1970",
@@ -2010,7 +2059,7 @@ const DRUGS = [
   },
   sources: [
     "edDrop", "labDrop", "hektJanssen", "asa", "banFifty", "opioidHist", "bissNla", "alon92", "apsfDrop",
-    "jackDrop", "amisul", "whoEml", "pc3168"
+    "jackDrop", "amisul", "whoEml", "pc3168", "sh28505233", "sh8214666"
   ]
 },
 {
@@ -2035,6 +2084,7 @@ const DRUGS = [
     A third review gives 1950, which fits better with Laborit having the drug in 1951.
   `,
   spec: {
+    short: "CPZ",
     family: "Phenothiazine",
     made: "Paul Charpentier, Rhône-Poulenc, France, December 1950",
     firstPatient: "Earliest found: Henri Laborit’s surgical patients, reported in February 1952",
@@ -2045,7 +2095,7 @@ const DRUGS = [
     formula: "C17H19ClN2S",
     form: "It is given as the hydrochloride salt. The drug itself is drawn."
   },
-  sources: ["banSer", "banFifty", "labCpz", "labDrop", "labOnd", "cpzRev", "whoEml", "pc2726"]
+  sources: ["banSer", "banFifty", "labCpz", "labDrop", "labOnd", "cpzRev", "whoEml", "pc2726", "sh41158882"]
 },
 {
   id: "ondansetron", name: "Ondansetron", cls: "eme", year: 1991, yearIs: "approved in the US", who: "Glaxo",
@@ -2073,6 +2123,7 @@ const DRUGS = [
     An adult who had nothing to prevent it and is sick within two hours of surgery can have that dose then.
   `,
   spec: {
+    short: "OND",
     family: "Serotonin receptor blocker",
     made: "Glaxo, 1984",
     approvals: "United States, 1991",
@@ -2088,7 +2139,7 @@ const DRUGS = [
   },
   sources: [
     "apfel04", "sangerEm", "labOnd", "asa", "leeser91", "alon92", "apsfDrop", "labMtd", "labCpz", "labZof",
-    "whoEml", "pc4595"
+    "whoEml", "pc4595", "sh40844263"
   ]
 },
 {
@@ -2107,6 +2158,7 @@ const DRUGS = [
     It also had to be given at very high strength, and [[drug-cyclopropane|cyclopropane]] replaced it.
   `,
   spec: {
+    short: "ET, C2H4",
     family: "Hydrocarbon",
     firstPatient: "Frederick Banting in Toronto, March 10, 1923, as a test, and four patients of Isabella Herb in Chicago days later",
     route: "Inhaled",
@@ -2115,7 +2167,7 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C2H4"
   },
-  sources: ["asa", "strickland", "gavrusCyclo", "fireMac", "chirality", "whoEml", "pc6325"]
+  sources: ["asa", "strickland", "gavrusCyclo", "fireMac", "chirality", "whoEml", "pc6325", "sh43219143", "sh43197598"]
 },
 {
   id: "divinyl-ether", name: "Divinyl ether", cls: "vol", year: 1932, yearIs: "first patient",
@@ -2169,6 +2221,7 @@ const DRUGS = [
   `,
   works: "On the skin it evaporates and chills the area until it is numb.",
   spec: {
+    short: "EC, EtCl",
     family: "Organohalogen compound",
     firstPatient: "Used by John Snow in 1851, then by Carlson in June 1895",
     maker: "Duncan, Flockhart and Company, Britain",
@@ -2178,7 +2231,7 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C2H5Cl"
   },
-  sources: ["smgEc", "asa", "ec1903", "ecThesis", "ec1902", "gavrusCyclo", "rcpsgEc", "pc6337", "whoEml"]
+  sources: ["smgEc", "asa", "ec1903", "ecThesis", "ec1902", "gavrusCyclo", "rcpsgEc", "pc6337", "whoEml", "sh42688293", "sh30982516"]
 },
 {
   id: "fluroxene", name: "Fluroxene", cls: "vol", year: 1953, yearIs: "first patient",
@@ -2234,6 +2287,7 @@ const DRUGS = [
   `,
   dose: "For local anesthetic poisoning, 1.5 mL/kg of a 20% emulsion by vein, then 0.25 mL/kg per minute.",
   spec: {
+    short: "ILE, LE",
     made: "Arvid Wretlind and O. Schuberth, 1961",
     firstPatient: "For local anesthetic poisoning, a man in New York, reported in July 2006",
     approvals: "United States, 1975, for feeding by vein",
@@ -2244,7 +2298,7 @@ const DRUGS = [
       A mixture has no single formula to draw.
     `
   },
-  sources: ["labLip", "lipid", "ivle17", "weinb98", "rosenb06", "litz06", "asra17", "lastCase", "roths10"]
+  sources: ["labLip", "lipid", "ivle17", "weinb98", "rosenb06", "litz06", "asra17", "lastCase", "roths10", "sh42866603", "sh40535839"]
 },
 {
   id: "epinephrine", name: "Epinephrine", cls: "vas", year: 1900, yearIs: "first crystallized",
@@ -2271,6 +2325,7 @@ const DRUGS = [
   `,
   disagree: "The Australian Society of Anaesthetists’ timeline gives 1901 for the isolation.",
   spec: {
+    short: "EPI, EP",
     family: "Catecholamine",
     made: "Jokichi Takamine, 1900",
     approvals: "United States, 1939",
@@ -2281,7 +2336,7 @@ const DRUGS = [
     formula: "C9H13NO3",
     form: "It is a single mirror image form, shown by the wedge."
   },
-  sources: ["labEpi", "mightyPen", "takamine", "asa", "crileReview", "labVaso", "whoEml", "pc5816"]
+  sources: ["labEpi", "mightyPen", "takamine", "asa", "crileReview", "labVaso", "whoEml", "pc5816", "sh42379106", "sh40651847"]
 },
 {
   id: "norepinephrine", name: "Norepinephrine", cls: "vas", year: 1950, yearIs: "approved in the US",
@@ -2303,6 +2358,7 @@ const DRUGS = [
   dose: "For low blood pressure in adults, 8 to 12 mcg per minute by vein at first, then adjusted to the response.",
   disagree: "The Nobel Prize site dates von Euler’s discovery to 1947, and the Australian Society of Anaesthetists’ timeline to 1946.",
   spec: {
+    short: "NE, NA",
     family: "Catecholamine",
     made: "Stolz, 1904",
     approvals: "United States, 1950",
@@ -2315,7 +2371,7 @@ const DRUGS = [
   },
   sources: [
     "labNorepi", "asa", "eulerFacts", "eulerLecture", "fdaLevophed", "levoLethal", "soap2", "nganKee15",
-    "labVaso", "whoEml", "pc439260"
+    "labVaso", "whoEml", "pc439260", "sh43112840", "sh40481171"
   ]
 },
 {
@@ -2337,6 +2393,7 @@ const DRUGS = [
     As a drip, 0.5 to 1.4 mcg/kg per minute, adjusted to the blood pressure, and never more than 200 mcg per minute.
   `,
   spec: {
+    short: "PE",
     family: "Synthetic sympathomimetic",
     approvals: "United States, 2012",
     maker: "Hikma (FDA application 203826)",
@@ -2348,7 +2405,7 @@ const DRUGS = [
   },
   sources: [
     "labPhenyl", "patPhenyl", "kreulOrth", "fdaPhenylMed", "fdaPhenyl", "fdaPhenylSum", "csPressors",
-    "nganKee15", "neosynNz", "whoEml", "pc6041"
+    "nganKee15", "neosynNz", "whoEml", "pc6041", "sh42428501"
   ]
 },
 {
@@ -2372,6 +2429,7 @@ const DRUGS = [
   `,
   dose: "For low blood pressure during anesthesia, 5 to 10 mg by vein at first, with more as needed up to 50 mg in total.",
   spec: {
+    short: "EPH, EP",
     family: "Plant alkaloid",
     made: "Nagai Nagayoshi, 1887",
     approvals: "United States, 2016, for low blood pressure under anesthesia",
@@ -2380,7 +2438,7 @@ const DRUGS = [
     formula: "C10H15NO",
     form: "Given as the sulfate or hydrochloride salt. The base is drawn."
   },
-  sources: ["chenBio", "labEphed", "hkuEphed", "csPressors", "whoEml", "fdaEphedSum", "pc9294"]
+  sources: ["chenBio", "labEphed", "hkuEphed", "csPressors", "whoEml", "fdaEphedSum", "pc9294", "sh32866937", "sh7933491"]
 },
 {
   id: "vasopressin", name: "Vasopressin", cls: "vas", year: 1928, yearIs: "isolated and first sold",
@@ -2405,6 +2463,7 @@ const DRUGS = [
     For septic shock, 0.01 to 0.07 units per minute by vein.
   `,
   spec: {
+    short: "AVP, VP",
     family: "Peptide hormone",
     made: "Synthesized by Vincent du Vigneaud, 1950s",
     approvals: "United States, 2014",
@@ -2414,7 +2473,7 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C46H65N15O12S2"
   },
-  sources: ["labVaso", "vasoRev", "vasoPrice", "landry97", "whoEml", "pc644077"]
+  sources: ["labVaso", "vasoRev", "vasoPrice", "landry97", "whoEml", "pc644077", "sh43181548", "sh42524721"]
 },
 {
   id: "atropine", name: "Atropine", cls: "ach", year: 1831, yearIs: "first made as pure crystals",
@@ -2437,6 +2496,7 @@ const DRUGS = [
   `,
   disagree: "The Australian Society of Anaesthetists’ timeline also credits Louis Nicolas Vauquelin with isolating atropine in 1809, though without saying it was pure.",
   spec: {
+    short: "ATR",
     family: "Belladonna alkaloid",
     made: "Heinrich Mein, pure crystals in 1831",
     approvals: "United States, 1960",
@@ -2445,7 +2505,7 @@ const DRUGS = [
     formula: "C17H23NO3",
     form: "Given as the sulfate salt, an equal mixture of two mirror image forms. The base is drawn."
   },
-  sources: ["labAtro", "asa", "aubert83", "holt62", "atroDelir", "labGlyco", "whoEml", "pc174174"]
+  sources: ["labAtro", "asa", "aubert83", "holt62", "atroDelir", "labGlyco", "whoEml", "pc174174", "sh41133045"]
 },
 {
   id: "glycopyrrolate", name: "Glycopyrrolate", cls: "ach", year: 1961, yearIs: "approved in the US",
@@ -2468,6 +2528,7 @@ const DRUGS = [
     With neostigmine, 0.2 mg for each 1 mg of neostigmine.
   `,
   spec: {
+    short: "GLY, GP",
     family: "Synthetic quaternary ammonium anticholinergic",
     made: "Carl Lunsford, patent filed 1959",
     approvals: "United States, tablets in 1961 and injection in 1975",
@@ -2479,7 +2540,7 @@ const DRUGS = [
   },
   sources: [
     "labGlyco", "patGlyco", "fdaRobinul", "ramamurthy71", "ramamurthy72", "neoSug", "howardGly",
-    "hpraRobinul", "pc3494"
+    "hpraRobinul", "pc3494", "sh36294532", "sh32917556"
   ]
 },
 {
@@ -2507,6 +2568,7 @@ const DRUGS = [
   `,
   disagree: "Van Hoosen dates Schneiderlin’s use to 1900, and the Australian Society of Anaesthetists’ timeline to 1899.",
   spec: {
+    short: "SCOP, SCO",
     family: "Belladonna alkaloid",
     made: "Albert Ladenburg, 1881",
     firstPatient: "Earliest found: Schneiderlin’s patients, 1899 or 1900",
@@ -2518,7 +2580,7 @@ const DRUGS = [
     formula: "C17H21NO4",
     form: "The patch holds the base, which is drawn. It is a single mirror image form, shown by the wedges."
   },
-  sources: ["labScop", "asa", "vanHoosen", "twilight", "martin97", "labLoraz", "whoEml", "pc3000322"]
+  sources: ["labScop", "asa", "vanHoosen", "twilight", "martin97", "labLoraz", "whoEml", "pc3000322", "sh41800070", "sh43027664"]
 },
 {
   id: "diazepam", name: "Diazepam", cls: "ben", year: 1963, yearIs: "entered medical practice",
@@ -2541,6 +2603,7 @@ const DRUGS = [
     Before an electric shock to reset the heart rhythm in adults, 5 to 15 mg by vein, within 5 to 10 minutes of the procedure.
   `,
   spec: {
+    short: "DZP, DZ",
     family: "Benzodiazepine",
     made: "Leo Sternbach, 1959",
     approvals: "United States, injection in 1966",
@@ -2552,7 +2615,7 @@ const DRUGS = [
   },
   sources: [
     "labDiaz", "rscValium", "sternbachOral", "stovner65", "selander81", "graham78", "kjzz", "labMid", "asa",
-    "fdaValium", "whoEml", "pc3016"
+    "fdaValium", "whoEml", "pc3016", "sh43128033", "sh20885003"
   ]
 },
 {
@@ -2575,6 +2638,7 @@ const DRUGS = [
     By vein, 2 mg or 0.044 mg/kg to start, whichever is smaller.
   `,
   spec: {
+    short: "LZP, LOR",
     family: "Benzodiazepine",
     made: "Stanley Bell, 1963 patent filing",
     approvals: "United States, tablets in 1977 and injection in 1980",
@@ -2585,7 +2649,7 @@ const DRUGS = [
     formula: "C15H10Cl2N2O2",
     form: "The molecule has two mirror image forms, and the drawing does not separate them."
   },
-  sources: ["labLoraz", "patLoraz", "heister75", "fdaLoraz", "graham78", "labFlum", "whoEml", "pc3958"]
+  sources: ["labLoraz", "patLoraz", "heister75", "fdaLoraz", "graham78", "labFlum", "whoEml", "pc3958", "sh3554086", "sh27382293"]
 },
 {
   id: "flumazenil", name: "Flumazenil", cls: "ban", year: 1987, yearIs: "first sold", who: "Walter Hunkeler",
@@ -2607,6 +2671,7 @@ const DRUGS = [
     If the patient is not awake enough, the same dose can be repeated at 60-second intervals, up to 1 mg in total.
   `,
   spec: {
+    short: "FMZ, FLU",
     family: "Imidazobenzodiazepine",
     made: "Hunkeler’s group at Roche, October 1979",
     approvals: "United States, 1991",
@@ -2616,7 +2681,7 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C15H14FN3O3"
   },
-  sources: ["labFlum", "labDiaz", "hunkeler93", "fdaRomazicon", "whoEml", "pc3373"]
+  sources: ["labFlum", "labDiaz", "hunkeler93", "fdaRomazicon", "whoEml", "pc3373", "sh39888422", "sh40049390"]
 },
 {
   id: "physostigmine", name: "Physostigmine", cls: "rev", year: 1864,
@@ -2639,6 +2704,7 @@ const DRUGS = [
     By vein it is given no faster than 1 mg per minute.
   `,
   spec: {
+    short: "PHY",
     family: "Cholinesterase inhibitor from the Calabar bean",
     firstPatient: "Earliest found: Kleinwächter’s patient in Prague, 1864",
     approvals: "Not approved in the United States (2022 label)",
@@ -2650,7 +2716,7 @@ const DRUGS = [
     form: "Given as the salicylate salt. The base is drawn.",
     left: "The US injection was never approved, and its maker recently stopped production"
   },
-  sources: ["labPhys", "martin97", "proud", "pal1900", "asa", "viets", "berg25", "whoEml", "pc5983"]
+  sources: ["labPhys", "martin97", "proud", "pal1900", "asa", "viets", "berg25", "whoEml", "pc5983", "sh17717233"]
 },
 {
   id: "edrophonium", name: "Edrophonium", cls: "rev", year: 1951, yearIs: "approved in the US",
@@ -2669,6 +2735,7 @@ const DRUGS = [
   works: "Edrophonium blocks the enzyme that breaks down acetylcholine, the messenger from nerve to muscle.",
   dose: "To reverse a muscle relaxant in adults, 10 mg by vein over 30 to 45 seconds, repeated as needed up to 40 mg.",
   spec: {
+    short: "EDR",
     family: "Cholinesterase inhibitor",
     approvals: "United States, 1951",
     route: "Intravenous or intramuscular",
@@ -2679,7 +2746,7 @@ const DRUGS = [
     left: "Its test for myasthenia gravis was discontinued in 2018 over safety and false results"
   },
   sources: [
-    "labEnlon", "fdaTensilon", "hunter52", "viennaEdro", "cronnelly82", "fdaEnlon", "whoEml", "pc3202"
+    "labEnlon", "fdaTensilon", "hunter52", "viennaEdro", "cronnelly82", "fdaEnlon", "whoEml", "pc3202", "sh7887118"
   ]
 },
 {
@@ -2702,13 +2769,14 @@ const DRUGS = [
     In a gas mixture it is kept at 21% or more.
   `,
   spec: {
+    short: "O2",
     family: "Medical gas",
     made: "Carl Wilhelm Scheele, 1772, and Joseph Priestley, 1774",
     route: "Inhaled",
     who: "Listed in 2025",
     formula: "O2"
   },
-  sources: ["spcOxygen", "stratling02", "asa", "sternbachVaron", "reedy04", "cbcSudbury", "whoEml", "pc977"]
+  sources: ["spcOxygen", "stratling02", "asa", "sternbachVaron", "reedy04", "cbcSudbury", "whoEml", "pc977", "sh42232421"]
 },
 {
   id: "mivacurium", name: "Mivacurium", cls: "rel", year: 1988, yearIs: "first patients reported",
@@ -2733,6 +2801,7 @@ const DRUGS = [
   works: "Mivacurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: "For healthy adults, 0.07 to 0.25 mg/kg by vein. The block then lasts about 13 to 23 minutes.",
   spec: {
+    short: "MIV",
     family: "Benzylisoquinoline",
     made: "Burroughs Wellcome and the Massachusetts General Hospital",
     firstPatient: "Earliest found: 72 patients, reported in May 1988",
@@ -2750,7 +2819,7 @@ const DRUGS = [
   },
   sources: [
     "rx4", "miva88", "mivaUk", "mivaHist", "miva89", "mivaLab", "mivaLong", "mivaFr", "cisLab", "savMiva",
-    "mivaFda", "whoEml", "pc5281042"
+    "mivaFda", "whoEml", "pc5281042", "sh15845682"
   ]
 },
 {
@@ -2780,6 +2849,7 @@ const DRUGS = [
   `,
   dose: "For a breathing tube in adults, 0.15 to 0.2 mg/kg by vein.",
   spec: {
+    short: "CIS",
     family: "Benzylisoquinoline, one isomer of atracurium",
     made: "Mary Jackson and James Wisowaty, Burroughs Wellcome, 1989",
     firstPatient: "Earliest found: 68 children, reported in January 1995",
@@ -2793,7 +2863,7 @@ const DRUGS = [
   },
   sources: [
     "rx8", "cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial",
-    "meretojaCis", "whoEml", "pc62887"
+    "meretojaCis", "whoEml", "pc62887", "sh26540149"
   ]
 },
 {
@@ -2816,6 +2886,7 @@ const DRUGS = [
     Three positively charged nitrogen atoms explain its effect on the vagus nerve.
   `,
   spec: {
+    short: "GALL",
     made: "Daniel Bovet, with Depierre and de Lestrange, 1947",
     firstPatient: "1949, Welsh National School of Medicine",
     maker: "Davis and Geck (United States)",
@@ -2827,7 +2898,7 @@ const DRUGS = [
     form: "It was given as the triethiodide salt. The base is drawn."
   },
   sources: [
-    "asa", "flaxFirst", "bovetLecture", "miller", "bovetBio", "oldRelaxants", "flaxFda", "whoEml", "pc67425"
+    "asa", "flaxFirst", "bovetLecture", "miller", "bovetBio", "oldRelaxants", "flaxFda", "whoEml", "pc67425", "sh857690"
   ]
 },
 {
@@ -2883,6 +2954,7 @@ const DRUGS = [
   `,
   works: "Carfentanil binds tightly to mu opioid receptors, and less tightly to two related kinds.",
   spec: {
+    short: "CFN, CRF",
     family: "Opioid, a relative of fentanyl",
     approvals: "United States, for animals only. Withdrawn April 9, 2018",
     maker: "Wildlife Laboratories (United States)",
@@ -2893,7 +2965,7 @@ const DRUGS = [
     form: "It was sold as the citrate salt. The base is drawn.",
     route: "Injected, in animals only"
   },
-  sources: ["whoCarf", "trs1009", "fentSeries", "riches", "deaChina", "wildnil", "whoEml", "pc62156"],
+  sources: ["whoCarf", "trs1009", "fentSeries", "riches", "deaChina", "wildnil", "whoEml", "pc62156", "sh42631870", "sh43145796"],
   leftYear: 2018
 },
 {
@@ -2923,6 +2995,7 @@ const DRUGS = [
     The limit is 27 mg a day, because more may disturb the heart’s rhythm.
   `,
   spec: {
+    short: "TRV130",
     made: "Trevena, King of Prussia, Pennsylvania",
     firstPatient: "Volunteers, reported in January 2014",
     approvals: "United States, August 7, 2020 and China, April 2023",
@@ -2940,7 +3013,7 @@ const DRUGS = [
   },
   sources: [
     "oliMade", "oliRev", "oliFirst", "azevedoBias", "trevCrl", "oliFda", "oliSec", "oliChina", "oliLab",
-    "whoEml", "pc66553195"
+    "whoEml", "pc66553195", "sh29686804"
   ]
 },
 {
@@ -2969,6 +3042,7 @@ const DRUGS = [
     For anesthesia up to the lower edge of the ribs, 15 to 20 mg, but more than 15 mg is rarely needed.
   `,
   spec: {
+    short: "TTC, TC",
     family: "Ester local anesthetic",
     made: "Otto Eisleb, 1928",
     firstPatient: "1933, by Kless",
@@ -2979,7 +3053,7 @@ const DRUGS = [
     formula: "C15H24N2O2",
     form: "Given as the hydrochloride salt. The base is drawn."
   },
-  sources: ["asa", "mather", "tetraLab", "tetraPat", "whoEml", "tetraTns", "pc5411"]
+  sources: ["asa", "mather", "tetraLab", "tetraPat", "whoEml", "tetraTns", "pc5411", "sh41698916", "sh27362370"]
 },
 {
   id: "cinchocaine", name: "Cinchocaine", cls: "loc", year: 1929, yearIs: "first clinical use",
@@ -3006,6 +3080,7 @@ const DRUGS = [
     He applied for a German patent in May 1926.
   `,
   spec: {
+    short: "DBC, Dib",
     family: "Amide local anesthetic",
     made: "Karl Miescher, Ciba, Basel",
     firstPatient: "1929",
@@ -3019,7 +3094,7 @@ const DRUGS = [
   },
   sources: [
     "dibuTox", "miller", "dibuPat", "asa", "roeCourt", "dibuMono", "labLid", "dibuFda", "bupHist", "whoEml",
-    "pc3025"
+    "pc3025", "sh32567452", "sh41118453"
   ]
 },
 {
@@ -3048,6 +3123,7 @@ const DRUGS = [
     In adults, without [[drug-epinephrine|epinephrine]], the limit is 11 mg/kg and no more than 800 mg.
   `,
   spec: {
+    short: "2-CP, CP",
     family: "Ester local anesthetic",
     firstPatient: "Earliest found: a report in May 1952",
     approvals: "United States, March 11, 1955, and a spinal version on September 26, 2017",
@@ -3060,7 +3136,7 @@ const DRUGS = [
   },
   sources: [
     "chloroRev", "chloroLab", "chloro52", "pc8612", "pc4914", "chloroTox", "chloroNeuro", "chloroSeattle",
-    "cloroFda", "cloroLab", "chloroFda", "whoEml"
+    "cloroFda", "cloroLab", "chloroFda", "whoEml", "sh33776083", "sh36534717"
   ]
 },
 {
@@ -3088,6 +3164,7 @@ const DRUGS = [
     A healthy adult of normal size who is not sedated should usually get no more than 400 mg in one procedure.
   `,
   spec: {
+    short: "MPV, MVC",
     family: "Amide local anesthetic, related to lidocaine",
     made: "Bo af Ekenstam and Börje Egnér, Sweden, 1957",
     firstPatient: "1957, by Dhunér",
@@ -3101,7 +3178,7 @@ const DRUGS = [
   },
   sources: [
     "asa", "flaten", "mepiFda", "reigstadLocal", "mepiLab", "mepiTns", "mepiSpinal", "fregert79", "whoEml",
-    "pc4062"
+    "pc4062", "sh30069037", "sh17079635"
   ]
 },
 {
@@ -3127,6 +3204,7 @@ const DRUGS = [
     Healthy adults of 150 pounds or more should get no more than 600 mg at once.
   `,
   spec: {
+    short: "PLC, PRL",
     family: "Amide local anesthetic, related to lidocaine",
     made: "Nils Löfgren and C. Tegner, 1959",
     firstPatient: "1960, by Wielding",
@@ -3140,7 +3218,7 @@ const DRUGS = [
   },
   sources: [
     "reigstadLocal", "lakar", "priloCdc", "asa", "emla85", "priloSpinal", "priloLab", "priloMeth", "guayMeth",
-    "fregert79", "priloFda", "lundPropito", "whoEml", "pc4906"
+    "fregert79", "priloFda", "lundPropito", "whoEml", "pc4906", "sh41377174", "sh20109055"
   ]
 },
 {
@@ -3166,6 +3244,7 @@ const DRUGS = [
     For a healthy adult the limit is 7 mg/kg.
   `,
   spec: {
+    short: "ATC, ART",
     family: "Amide local anesthetic with a thiophene ring",
     made: "Germany, 1969",
     firstPatient: "In use from 1976, Germany",
@@ -3181,7 +3260,7 @@ const DRUGS = [
       It is an even mixture of two mirror image forms, so the drawing shows no wedges.
     `
   },
-  sources: ["artiForty", "artiTrial", "artiLab", "pc32170", "artiFda", "artiHaas", "carti74", "whoEml"]
+  sources: ["artiForty", "artiTrial", "artiLab", "pc32170", "artiFda", "artiHaas", "carti74", "whoEml", "sh37111303", "sh32687258"]
 },
 {
   id: "benzocaine", name: "Benzocaine", cls: "loc", year: 1900, yearIs: "first patients, date approximate",
@@ -3202,6 +3281,7 @@ const DRUGS = [
   works: "Benzocaine blocks sodium channels, pores in the wall of a nerve cell that it needs to send a signal.",
   disagree: "One history says that Ritsert made it in 1888, and a paper from 1902 says 1890.",
   spec: {
+    short: "BZC",
     family: "Ester local anesthetic",
     made: "Eduard Ritsert, 1888 or 1890",
     firstPatient: "About 1900, by Carl von Noorden",
@@ -3212,7 +3292,7 @@ const DRUGS = [
   },
   sources: [
     "rscProcaine", "noorden", "ritsertDb", "ritsertPz", "guayMeth", "priloCdc", "benzoTee", "benzoFda18",
-    "benzoChannel", "whoEml", "pc2337"
+    "benzoChannel", "whoEml", "pc2337", "sh39074333"
   ]
 },
 {
@@ -3235,6 +3315,7 @@ const DRUGS = [
   `,
   works: "Etidocaine is an amide local anesthetic, and it blocks the nerves that move muscles completely.",
   spec: {
+    short: "EDC",
     family: "Amide local anesthetic",
     made: "B. H. Takman, United States, 1971",
     firstPatient: "By Peere Lund, date not given",
@@ -3249,13 +3330,14 @@ const DRUGS = [
   },
   sources: [
     "etidoMotor", "asa", "etido74", "etidoCs", "etidoFda", "etidoPain", "etidoBlood", "csaBupi", "bupHist",
-    "whoEml", "pc37497"
+    "whoEml", "pc37497", "sh36738810"
   ]
 },
 {
   id: "phencyclidine", name: "Phencyclidine", cls: "ind", year: 1956, yearIs: "made at Parke Davis",
   who: "Parke Davis", status: "gone",
   spec: {
+    short: "PCP",
     family: "Arylcyclohexylamine",
     maker: "Parke Davis",
     left: "Prolonged delirium on waking",
@@ -3276,13 +3358,14 @@ const DRUGS = [
   `,
   works: "Phencyclidine and ketamine both reduce the response of nerve cells to N-methyl-aspartate.",
   disagree: "Li and Vlisides date the first synthesis to 1956, but Journey and Bentley date the discovery to 1926.",
-  sources: ["pcpRev", "ket", "greif58", "pc6468"]
+  sources: ["pcpRev", "ket", "greif58", "pc6468", "sh42497458"]
 },
 {
   id: "esketamine", name: "Esketamine", cls: "ind", year: 2005, yearIs: "brain blood flow study",
   who: "J. W. Långsjö", status: "use",
   from: "ketamine",
   spec: {
+    short: "ESK, S-KET",
     family: "Arylcycloalkylamine",
     approvals: "Netherlands, 1999 and United Kingdom, 2024 for the injection",
     route: "Intravenous or intramuscular for anesthesia",
@@ -3306,12 +3389,13 @@ const DRUGS = [
   `,
   works: "Esketamine relieves pain mainly by blocking NMDA receptors.",
   dose: "To start general anesthesia in adults, 0.5 to 1 mg/kg by vein or 2 to 4 mg/kg into a muscle.",
-  sources: ["eskNL", "ket", "rx0", "eskFlow", "eskUK", "pc182137"]
+  sources: ["eskNL", "ket", "rx0", "eskFlow", "eskUK", "pc182137", "sh40274117", "sh28521255"]
 },
 {
   id: "dexamethasone", name: "Dexamethasone", cls: "eme", year: 2004, yearIs: "trial of six interventions",
   who: "C. C. Apfel", status: "use",
   spec: {
+    short: "DEX",
     family: "Glucocorticoid",
     route: "Intravenous or intramuscular",
     approvals: "United Kingdom, 2006 for the hameln injection",
@@ -3337,12 +3421,13 @@ const DRUGS = [
     This reduces the production of proteins that promote inflammation.
   `,
   dose: "To prevent nausea and vomiting after surgery, 4 mg in the Apfel trial.",
-  sources: ["decName", "apfel04", "dexUK", "dexPK", "rx1", "whoEml", "pc5743"]
+  sources: ["decName", "apfel04", "dexUK", "dexPK", "rx1", "whoEml", "pc5743", "sh43040059"]
 },
 {
   id: "tranexamic-acid", name: "Tranexamic acid", cls: "oth", year: 1986, yearIs: "approved in the US",
   who: "CRASH-2 collaborators", status: "use",
   spec: {
+    short: "TXA",
     family: "Synthetic derivative of lysine",
     route: "Intravenous",
     approvals: "United States, 1986",
@@ -3370,13 +3455,14 @@ const DRUGS = [
   `,
   dose: "For adults with or at risk of serious bleeding after injury, the CRASH-2 trial used 1 g over 10 minutes, then 1 g over 8 hours.",
   sources: [
-    "txaName", "txHist", "rx2", "bart08", "crashTwo", "txJoint", "txWoman", "whoEml", "pc5526", "txJapan"
+    "txaName", "txHist", "rx2", "bart08", "crashTwo", "txJoint", "txWoman", "whoEml", "pc5526", "txJapan", "sh42836382"
   ]
 },
 {
   id: "oxytocin", name: "Oxytocin", cls: "oth", year: 1953, yearIs: "amino acid sequence published",
   who: "V. du Vigneaud, C. Ressler, S. Trippett", status: "use",
   spec: {
+    short: "OT, OXT",
     family: "Peptide hormone",
     origin: "Pituitary gland",
     route: "Intravenous infusion or intramuscular injection",
@@ -3399,12 +3485,13 @@ const DRUGS = [
   `,
   works: "Oxytocin raises the calcium level inside the muscle cells of the uterus, making them contract.",
   dose: "To control uterine bleeding after childbirth, 10 units into a muscle after delivery of the placenta.",
-  sources: ["oxyNobel", "oxUK", "rx3", "oxVas", "oxSeq", "whoEml", "pc439302"]
+  sources: ["oxyNobel", "oxUK", "rx3", "oxVas", "oxSeq", "whoEml", "pc439302", "sh42269311", "sh41666492"]
 },
 {
   id: "esmolol", name: "Esmolol", cls: "bet", year: 1986, yearIs: "approved in the US", who: "J. P. Ebert",
   status: "use",
   spec: {
+    short: "ESM",
     family: "Selective beta 1 blocker",
     route: "Intravenous",
     approvals: "United States, 1986",
@@ -3430,12 +3517,13 @@ const DRUGS = [
   `,
   works: "It blocks mainly beta 1 receptors in heart muscle and slows the heart.",
   dose: "For immediate control of a fast heart rate or high blood pressure during or after surgery, 1 mg/kg over 30 seconds, followed if needed by 150 micrograms/kg/min.",
-  sources: ["nicEsm", "rx4", "esmInt", "pc59768"]
+  sources: ["nicEsm", "rx4", "esmInt", "pc59768", "sh30234542"]
 },
 {
   id: "nicardipine", name: "Nicardipine", cls: "hyp", year: 1988, yearIs: "approved in the US",
   who: "N. A. Halpern", status: "use",
   spec: {
+    short: "NIC",
     family: "Dihydropyridine calcium channel blocker",
     approvals: "United States, 1988",
     route: "Intravenous infusion",
@@ -3460,12 +3548,13 @@ const DRUGS = [
     It acts more strongly on the walls of blood vessels than on heart muscle.
   `,
   dose: "For short-term control of high blood pressure in adults when oral treatment is not feasible and the patient is not taking oral nicardipine, the initial intravenous infusion is 5 mg/hour.",
-  sources: ["rx5", "nicPost", "nicTrial", "nicEsm", "pc4474"]
+  sources: ["rx5", "nicPost", "nicTrial", "nicEsm", "pc4474", "sh28820038"]
 },
 {
   id: "ketorolac", name: "Ketorolac", cls: "oth", year: 1987, yearIs: "postoperative trial",
   who: "D. A. O’Hara", status: "use",
   spec: {
+    short: "KT, KET",
     family: "Nonsteroidal anti-inflammatory drug",
     route: "Intravenous or intramuscular",
     maker: "Sagent Pharmaceuticals, packager",
@@ -3496,12 +3585,13 @@ const DRUGS = [
     For one intravenous injection in adults under 65 weighing at least 50 kg with normal kidney function, 30 mg.
     The single dose is 15 mg at 65 or older, below 50 kg or with kidney impairment short of advanced disease.
   `,
-  sources: ["torName", "ketPost", "rx6", "pc3826"]
+  sources: ["torName", "ketPost", "rx6", "pc3826", "sh33747319", "sh9882077"]
 },
 {
   id: "buprenorphine", name: "Buprenorphine", cls: "opi", year: 1980, yearIs: "study in surgical patients",
   who: "R. E. Bullingham", status: "use",
   spec: {
+    short: "BUP",
     family: "Partial mu opioid agonist",
     route: "Intravenous or intramuscular for pain",
     maker: "Gland Pharma, packager",
@@ -3526,12 +3616,13 @@ const DRUGS = [
     In laboratory tests it leaves its receptor very slowly.
   `,
   dose: "For severe pain requiring an opioid when alternatives are inadequate, the initial adult dose is 0.3 mg by deep intramuscular injection or by vein over at least two minutes.",
-  sources: ["bupName", "whoEml", "bupFirst", "bupPK", "rx7", "bupPost", "bupRev", "pc644073"]
+  sources: ["bupName", "whoEml", "bupFirst", "bupPK", "rx7", "bupPost", "bupRev", "pc644073", "sh43180202"]
 },
 {
   id: "magnesium-sulfate", name: "Magnesium sulfate", cls: "oth", year: 1941, yearIs: "approved in the US",
   who: "Magpie Trial Collaboration Group", status: "use",
   spec: {
+    short: "MgSO4",
     family: "Magnesium salt",
     approvals: "United States, 1941",
     route: "Intravenous infusion",
@@ -3553,12 +3644,13 @@ const DRUGS = [
   `,
   works: "Magnesium reduces the amount of acetylcholine a motor nerve releases where it meets a muscle.",
   dose: "For preeclampsia or eclampsia without severe kidney impairment or low urine output, the label gives 4 to 6 g by vein over 15 minutes, then 1 to 2 g per hour.",
-  sources: ["rx8", "torsadesMg", "magpieTrial", "whoEml", "pc24083", "mgPK"]
+  sources: ["rx8", "torsadesMg", "magpieTrial", "whoEml", "pc24083", "mgPK", "sh42960331"]
 },
 {
   id: "decamethonium", name: "Decamethonium", cls: "rel", year: 1948, yearIs: "described",
   who: "Richard Barlow, Harry Ing, William Paton, Eleanor Zaimis", status: "gone",
   spec: {
+    short: "C10",
     family: "Depolarizing muscle relaxant",
     firstPatient: "Clinical use reported in 1949",
     replacedBy: "[[drug-sux|Succinylcholine]]",
@@ -3580,7 +3672,7 @@ const DRUGS = [
     Researchers wanted a drug that lasted a long time.
   `,
   works: "Decamethonium opens ion channels where the nerve meets the muscle and then blocks them.",
-  sources: ["cTen", "dorkins", "asa", "pc2968"]
+  sources: ["cTen", "dorkins", "asa", "pc2968", "sh12067008"]
 },
 {
   id: "amylocaine", name: "Amylocaine", cls: "loc", year: 1903, yearIs: "patented", who: "Ernest Fourneau",

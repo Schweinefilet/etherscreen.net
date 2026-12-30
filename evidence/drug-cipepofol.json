@@ -20,5 +20,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-26"},
   {"part":"spec.route","text":"Injected, as an emulsion","type":"claim","source":"ganCip","quote":"HSK3486 injectable emulsion (ciprofol)","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C14H20O","type":"claim","source":"pc86301664","quote":"MolecularFormula: C14H20O","checked":"2026-12-26"},
-  {"part":"spec.form","text":"A single mirror image form, shown by the wedge.","type":"claim","source":"pc86301664","quote":"UndefinedAtomStereoCount: 0","checked":"2026-12-26"}
+  {"part":"spec.form","text":"A single mirror image form, shown by the wedge.","type":"claim","source":"pc86301664","quote":"UndefinedAtomStereoCount: 0","checked":"2026-12-26"},
+  {"part":"spec.short","text":"CIP","type":"claim","source":"sh41908937","quote":"Patients were randomly assigned to cipepofol (CIP) group or remimazolam-cipepofol (RMZ-CIP) group. In","checked":"2026-12-30"}
 ]

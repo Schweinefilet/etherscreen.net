@@ -21,5 +21,6 @@
   {"part":"spec.aka","text":"Carbocaine, Polocaine","type":"claim","source":"mepiFda","quote":"CARBOCAINE MEPIVACAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"mepiLab","quote":"POLOCAINE","checked":"2026-12-26"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C15H22N2O","type":"claim","source":"pc4062","quote":"MolecularFormula: C15H22N2O","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"mepiFda","quote":"MEPIVACAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"pc4062","quote":"MolecularFormula: C15H22N2O","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"mepiFda","quote":"MEPIVACAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"pc4062","quote":"MolecularFormula: C15H22N2O","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"MPV, MVC","type":"claim","source":"sh30069037","quote":"of the amide-linked (lidocaine (LDC), mepivacaine (MPV), prilocaine (PLC)) and ester-bound local anesthetics","checked":"2026-12-30","also":[{"source":"sh17079635","quote":"prilocaine (PLC), lidocaine (LDC) and mepivacaine (MVC) compared to plain solutions of each","checked":"2026-12-30"}]}
 ]

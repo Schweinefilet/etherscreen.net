@@ -20,5 +20,6 @@
   {"part":"spec.maker","text":"Janssen Pharmaceutica","type":"claim","source":"asa","quote":"1961 Droperidol discovered Jannsen Pharmaceutica, Belgium","checked":"2026-12-26"},
   {"part":"spec.route","text":"Intravenous or intramuscular","type":"claim","source":"labDrop","quote":"2.5 mg I.M. or slow I.V.","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"17.2 Antiemetic medicines","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C22H22FN3O2","type":"claim","source":"pc3168","quote":"MolecularFormula: C22H22FN3O2","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C22H22FN3O2","type":"claim","source":"pc3168","quote":"MolecularFormula: C22H22FN3O2","checked":"2026-12-26"},
+  {"part":"spec.short","text":"DRO, DPD","type":"claim","source":"sh28505233","quote":"dexamethasone (DEX), ondansetron (OND) and droperidol (DRO) is efficacious in preventing postoperative nausea","checked":"2026-12-30","also":[{"source":"sh8214666","quote":"effect of metoclopramide (MCA) with droperidol (DPD) on thiopental hypnotic requirements in 96","checked":"2026-12-30"}]}
 ]

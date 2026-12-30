@@ -24,5 +24,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C58H80N2O14+2","type":"claim","source":"pc5281042","quote":"MolecularFormula: C58H80N2O14+2","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the chloride salt. The positive ion is drawn.","type":"claim","source":"miva88","quote":"Mivacurium chloride","checked":"2026-12-26","also":[{"source":"pc5281042","quote":"MolecularFormula: C58H80N2O14+2","checked":"2026-12-26"}]},
-  {"part":"spec.form","text":"It is a mixture of three stereoisomers, forms that differ only in how their atoms point in space.","type":"claim","source":"mivaLab","quote":"MIVACRON (a mixture of three stereoisomers)","checked":"2026-12-26"}
+  {"part":"spec.form","text":"It is a mixture of three stereoisomers, forms that differ only in how their atoms point in space.","type":"claim","source":"mivaLab","quote":"MIVACRON (a mixture of three stereoisomers)","checked":"2026-12-26"},
+  {"part":"spec.short","text":"MIV","type":"claim","source":"sh15845682","quote":"partial recovery from 200 microg/kg mivacurium (MIV), stable tactile TOF and PTC counts","checked":"2026-12-30"}
 ]

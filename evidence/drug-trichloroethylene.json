@@ -19,5 +19,6 @@
   {"part":"spec.aka","text":"Trilene","type":"claim","source":"smgTri","quote":"Trichloroethylene is known as Trilene.","checked":"2026-12-25"},
   {"part":"spec.firstPatient","text":"Earliest found: more than 300 uses reported by Striker in 1935","type":"claim","source":"strikerTri","quote":"Clinical Experiences with the Use of Trichlorethylene in the Production of Over 300 Analgesias and Anesthesias","checked":"2026-12-25"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-25"},
-  {"part":"spec.formula","text":"C2HCl3","type":"claim","source":"pc6575","quote":"MolecularFormula: C2HCl3","checked":"2026-12-25"}
+  {"part":"spec.formula","text":"C2HCl3","type":"claim","source":"pc6575","quote":"MolecularFormula: C2HCl3","checked":"2026-12-25"},
+  {"part":"spec.short","text":"TCE","type":"claim","source":"sh43231657","quote":"Trichloroethylene (TCE), a widespread environmental and occupational hazardous","checked":"2026-12-30"}
 ]

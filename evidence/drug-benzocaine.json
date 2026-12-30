@@ -17,5 +17,6 @@
   {"part":"spec.route","text":"On the surface of the mouth and throat","type":"claim","source":"noorden","quote":"When placed upon the tongue a sense of numbness results.","checked":"2026-12-26","also":[{"source":"guayMeth","quote":"A single spray of benzocaine","checked":"2026-12-26"}]},
   {"part":"spec.aka","text":"Anaesthesin, Anesthesin","type":"claim","source":"noorden","quote":"Anesthesin is a white powder","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C9H11NO2","type":"claim","source":"pc2337","quote":"MolecularFormula: C9H11NO2","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C9H11NO2","type":"claim","source":"pc2337","quote":"MolecularFormula: C9H11NO2","checked":"2026-12-26"},
+  {"part":"spec.short","text":"BZC","type":"claim","source":"sh39074333","quote":"liposomes and solid lipid nanoparticles. Benzocaine (BZC), the oldest topical local anesthetic in","checked":"2026-12-30"}
 ]

@@ -18,5 +18,6 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labVaso","quote":"for intravenous use","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Antidiuretic hormone, Vasostrict","type":"claim","source":"vasoRev","quote":"Arginine vasopressin (AVP), also known as antidiuretic hormone (ADH)","checked":"2026-12-25","also":[{"source":"labVaso","quote":"Vasostrict ® is indicated","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"},
-  {"part":"spec.formula","text":"C46H65N15O12S2","type":"claim","source":"pc644077","quote":"MolecularFormula: C46H65N15O12S2","checked":"2026-12-25"}
+  {"part":"spec.formula","text":"C46H65N15O12S2","type":"claim","source":"pc644077","quote":"MolecularFormula: C46H65N15O12S2","checked":"2026-12-25"},
+  {"part":"spec.short","text":"AVP, VP","type":"claim","source":"sh43181548","quote":"after transsphenoidal surgery (TSS). Although arginine vasopressin (AVP) dysregulation is central to its pathophysiology","checked":"2026-12-30","also":[{"source":"sh42524721","quote":"clinical and physiological effects of vasopressin (VP)-based strategy versus an NE-based strategy as","checked":"2026-12-30"}]}
 ]

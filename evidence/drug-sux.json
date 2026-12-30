@@ -22,5 +22,6 @@
   {"part":"spec.maker","text":"Hospira, as distributor of Quelicin","type":"claim","source":"labSux","quote":"Distributed by Hospira, Inc., Lake Forest, IL 60045 USA","checked":"2026-12-26"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injection: 50 mg/mL (chloride) in 2 mL ampoule.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C14H30N2O4+2","type":"claim","source":"pc5314","quote":"MolecularFormula: C14H30N2O4+2","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the chloride salt. The positive ion is drawn.","type":"claim","source":"labSux","quote":"succinylcholine chloride injection","checked":"2026-12-26","also":[{"source":"pc5314","quote":"MolecularFormula: C14H30N2O4+2","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the chloride salt. The positive ion is drawn.","type":"claim","source":"labSux","quote":"succinylcholine chloride injection","checked":"2026-12-26","also":[{"source":"pc5314","quote":"MolecularFormula: C14H30N2O4+2","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"SCh","type":"claim","source":"sh39205780","quote":"a neuromuscular blocker such as succinylcholine (SCh) is often given for muscle relaxation.","checked":"2026-12-30"}
 ]

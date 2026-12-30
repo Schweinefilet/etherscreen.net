@@ -20,5 +20,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C24H30N2O3","type":"claim","source":"pc62156","quote":"MolecularFormula: C24H30N2O3","checked":"2026-12-26"},
   {"part":"spec.form","text":"It was sold as the citrate salt. The base is drawn.","type":"claim","source":"wildnil","quote":"carfentanil citrate","checked":"2026-12-26","also":[{"source":"pc62156","quote":"MolecularFormula: C24H30N2O3","checked":"2026-12-26"}]},
-  {"part":"spec.route","text":"Injected, in animals only","type":"claim","source":"wildnil","quote":"WILDNIL (carfentanil citrate) Injection","checked":"2026-12-26"}
+  {"part":"spec.route","text":"Injected, in animals only","type":"claim","source":"wildnil","quote":"WILDNIL (carfentanil citrate) Injection","checked":"2026-12-26"},
+  {"part":"spec.short","text":"CFN, CRF","type":"claim","source":"sh42631870","quote":"controls (HCs) underwent total-body PET [11C]carfentanil (CFN) imaging. MOR availability was quantified using","checked":"2026-12-30","also":[{"source":"sh43145796","quote":"the tissue distribution of inhaled carfentanil (CRF) and contributions of vagal afferent and","checked":"2026-12-30"}]}
 ]

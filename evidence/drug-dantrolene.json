@@ -18,5 +18,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-26"},
   {"part":"spec.route","text":"Intravenous (Ryanodex)","type":"claim","source":"labDan","quote":"For intravenous use only","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C14H10N4O5","type":"claim","source":"pc6914273","quote":"MolecularFormula: C14H10N4O5","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the sodium salt. The drawing shows dantrolene without sodium.","type":"claim","source":"labDan","quote":"RYANODEX ® (dantrolene sodium) for injectable suspension","checked":"2026-12-26","also":[{"source":"pc6914273","quote":"MolecularFormula: C14H10N4O5","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the sodium salt. The drawing shows dantrolene without sodium.","type":"claim","source":"labDan","quote":"RYANODEX ® (dantrolene sodium) for injectable suspension","checked":"2026-12-26","also":[{"source":"pc6914273","quote":"MolecularFormula: C14H10N4O5","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"DAN, DNT","type":"claim","source":"sh8361166","quote":"to inhibit PLC, and sodium dantrolene (DAN) was used to inhibit myocardial SR","checked":"2026-12-30","also":[{"source":"sh42826010","quote":"for the selective determination of dantrolene (DNT), a poorly metabolized muscle relaxant that","checked":"2026-12-30"}]}
 ]

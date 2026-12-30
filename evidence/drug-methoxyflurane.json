@@ -20,5 +20,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-26"},
   {"part":"spec.mac","text":"0.2%","type":"claim","source":"macTable","quote":"Methoxyflurane 11.0 950 104.7 0.2","checked":"2026-12-26"},
   {"part":"spec.bloodGas","text":"13","type":"claim","source":"labMet","quote":"a blood/gas coefficient of 13","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C3H4Cl2F2O","type":"claim","source":"pc4116","quote":"MolecularFormula: C3H4Cl2F2O","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C3H4Cl2F2O","type":"claim","source":"pc4116","quote":"MolecularFormula: C3H4Cl2F2O","checked":"2026-12-26"},
+  {"part":"spec.short","text":"MOF, MF","type":"claim","source":"sh38278910","quote":"Methoxyflurane (MOF) as an agent for dental sedation","checked":"2026-12-30","also":[{"source":"sh10951660","quote":"the effects of anesthesia with methoxyflurane (MF) on the dromotropic and chronotropic effects","checked":"2026-12-30"}]}
 ]

@@ -17,5 +17,6 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labFlum","quote":"for intravenous administration","checked":"2026-12-25"},
   {"part":"spec.aka","text":"Anexate, Romazicon","type":"claim","source":"hunkeler93","quote":"was launched in Switzerland and France as Anexate.","checked":"2026-12-25","also":[{"source":"hunkeler93","quote":"in the United States Romazicon.","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-25"},
-  {"part":"spec.formula","text":"C15H14FN3O3","type":"claim","source":"pc3373","quote":"MolecularFormula: C15H14FN3O3","checked":"2026-12-25"}
+  {"part":"spec.formula","text":"C15H14FN3O3","type":"claim","source":"pc3373","quote":"MolecularFormula: C15H14FN3O3","checked":"2026-12-25"},
+  {"part":"spec.short","text":"FMZ, FLU","type":"claim","source":"sh39888422","quote":"PET imaging with [18F]fluorodeoxyglucose ([18F]FDG), [18F]Flumazenil (FMZ), and [18F]SynVesT-1. Visual assessments counted abnormal","checked":"2026-12-30","also":[{"source":"sh40049390","quote":"(DZP, 2 mg/kg, i.p.) and flumazenil (FLU, 0.1 mg/kg, i.p.) to evaluate its","checked":"2026-12-30"}]}
 ]

@@ -25,5 +25,6 @@
   {"part":"spec.bloodGas","text":"12.1","type":"claim","source":"chirality","quote":"Blood–Gas Partition Coeff. Period of Common Use","checked":"2026-12-26","also":[{"source":"chirality","quote":"diethyl ether ( 4 ) 34.6 6.8 12.1 1846 to 1960s","checked":"2026-12-26"}]},
   {"part":"spec.who","text":"Listed in 1977, removed in 2005","type":"claim","source":"emlEther","quote":"First added in 1977 (TRS 615) for Anaesthetics and therapeutic gases Removed in 2005 (TRS 933)","checked":"2026-12-26"},
   {"part":"spec.mac","text":"1.92%","type":"claim","source":"macTable","quote":"Diethyl ether 12 65 34.6 1.92","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C4H10O","type":"claim","source":"pc3283","quote":"MolecularFormula: C4H10O","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C4H10O","type":"claim","source":"pc3283","quote":"MolecularFormula: C4H10O","checked":"2026-12-26"},
+  {"part":"spec.short","text":"DEE, Et2O","type":"claim","source":"sh43175624","quote":"and the resulting solid, aqueous, diethyl ether (DEE)-soluble, and gas phases were characterized. Increasing","checked":"2026-12-30","also":[{"source":"sh40504765","quote":"profile and relatively simple production, diethyl ether (Et2O) may offer a solution in such","checked":"2026-12-30"}]}
 ]

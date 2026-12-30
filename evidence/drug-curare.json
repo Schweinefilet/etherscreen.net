@@ -23,5 +23,6 @@
   {"part":"spec.who","text":"Listed in 1977, removed in 1982","type":"claim","source":"emlTubo","quote":"First added in 1977 (TRS 615) for Muscle relaxants Removed in 1982 (TRS 685) for Muscle relaxants","checked":"2026-12-26"},
   {"part":"spec.replacedBy","text":"Relaxants modeled on it","type":"claim","source":"mcgCurare","quote":"performed better and eventually replaced tubocurarine.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C37H41N2O6+","type":"claim","source":"pc6000","quote":"MolecularFormula: C37H41N2O6+","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the chloride salt. The positive ion is drawn.","type":"claim","source":"emlTubo","quote":"Tubocurarine chloride","checked":"2026-12-26","also":[{"source":"pc6000","quote":"MolecularFormula: C37H41N2O6+","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the chloride salt. The positive ion is drawn.","type":"claim","source":"emlTubo","quote":"Tubocurarine chloride","checked":"2026-12-26","also":[{"source":"pc6000","quote":"MolecularFormula: C37H41N2O6+","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"dTC","type":"claim","source":"sh22128328","quote":"and blocked by α-bungarotoxin (α-BuTX), d-tubocurarine (dTC), and galantamine. The reversal potential of","checked":"2026-12-30"}
 ]

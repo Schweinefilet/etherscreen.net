@@ -20,5 +20,6 @@
   {"part":"spec.aka","text":"R 30 730","type":"claim","source":"nieSuf","quote":"Sufentanil (R 30 730)","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C22H30N2O2S","type":"claim","source":"pc41693","quote":"MolecularFormula: C22H30N2O2S","checked":"2026-12-26"},
-  {"part":"spec.form","text":"It is given as the citrate salt. The drug itself is drawn, without the citrate.","type":"claim","source":"labSuf","quote":"Sufentanil Citrate Injection, is an opioid agonist, available as a solution","checked":"2026-12-26","also":[{"source":"pc41693","quote":"MolecularFormula: C22H30N2O2S","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"It is given as the citrate salt. The drug itself is drawn, without the citrate.","type":"claim","source":"labSuf","quote":"Sufentanil Citrate Injection, is an opioid agonist, available as a solution","checked":"2026-12-26","also":[{"source":"pc41693","quote":"MolecularFormula: C22H30N2O2S","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"SUF, SF","type":"claim","source":"sh37092309","quote":"(DEX) with nalbuphine (NAL) versus sufentanil (SUF) for post-cesarean delivery management. A total","checked":"2026-12-30","also":[{"source":"sh41918693","quote":"sufentanil (SF)","checked":"2026-12-30"}]}
 ]

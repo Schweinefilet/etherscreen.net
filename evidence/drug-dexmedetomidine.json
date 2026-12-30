@@ -23,5 +23,6 @@
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labDex","quote":"(dexmedetomidine hydrochloride) injection, for intravenous use","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C13H16N2","type":"claim","source":"pc5311068","quote":"MolecularFormula: C13H16N2","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labDex","quote":"Dexmedetomidine hydrochloride is a central alpha2-adrenergic agonist","checked":"2026-12-26","also":[{"source":"pc5311068","quote":"MolecularFormula: C13H16N2","checked":"2026-12-26"}]},
-  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"labDex","quote":"S-enantiomer of medetomidine","checked":"2026-12-26"}
+  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"labDex","quote":"S-enantiomer of medetomidine","checked":"2026-12-26"},
+  {"part":"spec.short","text":"DEX","type":"claim","source":"sh43097344","quote":"papillectomy under midazolam, pethidine, and dexmedetomidine (DEX); earlier ERCP and endoscopic ultrasonography without","checked":"2026-12-30"}
 ]

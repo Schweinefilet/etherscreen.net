@@ -21,5 +21,6 @@
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-26"},
   {"part":"spec.route","text":"Intravenous or intramuscular","type":"claim","source":"labFen","quote":"for Intravenous or Intramuscular use","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C22H28N2O","type":"claim","source":"pc3345","quote":"MolecularFormula: C22H28N2O","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the citrate salt. The base is drawn.","type":"claim","source":"labFen","quote":"FENTANYL CITRATE INJECTION","checked":"2026-12-26","also":[{"source":"pc3345","quote":"MolecularFormula: C22H28N2O","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the citrate salt. The base is drawn.","type":"claim","source":"labFen","quote":"FENTANYL CITRATE INJECTION","checked":"2026-12-26","also":[{"source":"pc3345","quote":"MolecularFormula: C22H28N2O","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"FEN, FENT","type":"claim","source":"sh37428855","quote":"fentanyl (FEN)","checked":"2026-12-30","also":[{"source":"sh30792614","quote":"addition of small doses of fentanyl (FENT) and dexmedetomidine would reduce the overall","checked":"2026-12-30"}]}
 ]

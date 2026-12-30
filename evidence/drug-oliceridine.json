@@ -26,5 +26,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Opioid analgesics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C22H30N2O2S","type":"claim","source":"pc66553195","quote":"MolecularFormula: C22H30N2O2S","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the fumarate salt. The base is drawn.","type":"claim","source":"oliLab","quote":"1.3 mg of oliceridine fumarate salt","checked":"2026-12-26","also":[{"source":"pc66553195","quote":"MolecularFormula: C22H30N2O2S","checked":"2026-12-26"}]},
-  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"oliMade","quote":"TRV130 ((R)-30)","checked":"2026-12-26"}
+  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"oliMade","quote":"TRV130 ((R)-30)","checked":"2026-12-26"},
+  {"part":"spec.short","text":"TRV130","type":"claim","source":"sh29686804","quote":"while deactivating the β-arrestin pathway. Oliceridine (TRV130) has a novel characteristic mechanism on","checked":"2026-12-30"}
 ]

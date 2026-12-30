@@ -16,5 +16,6 @@
   {"part":"spec.aka","text":"Neosynephrine","type":"claim","source":"neosynNz","quote":"Each Neosynephrine ampoule contains 10 mg of phenylephrine hydrochloride","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C9H13NO2","type":"claim","source":"pc6041","quote":"MolecularFormula: C9H13NO2","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labPhenyl","quote":"phenylephrine in the form of hydrochloride salt.","checked":"2026-12-26","also":[{"source":"pc6041","quote":"MolecularFormula: C9H13NO2","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labPhenyl","quote":"phenylephrine in the form of hydrochloride salt.","checked":"2026-12-26","also":[{"source":"pc6041","quote":"MolecularFormula: C9H13NO2","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"PE","type":"claim","source":"sh42428501","quote":"administration of norepinephrine (NE) and phenylephrine (PE) in the treatment of hypotensive events","checked":"2026-12-30"}
 ]

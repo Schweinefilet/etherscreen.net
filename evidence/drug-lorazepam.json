@@ -18,5 +18,6 @@
   {"part":"spec.aka","text":"Ativan","type":"claim","source":"fdaLoraz","quote":"Ativan (lorazepam)","checked":"2026-12-26"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"- lorazepam","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C15H10Cl2N2O2","type":"claim","source":"pc3958","quote":"MolecularFormula: C15H10Cl2N2O2","checked":"2026-12-26"},
-  {"part":"spec.form","text":"The molecule has two mirror image forms, and the drawing does not separate them.","type":"claim","source":"pc3958","quote":"UndefinedAtomStereoCount: 1","checked":"2026-12-26","also":[{"source":"pc3958","quote":"MolecularFormula: C15H10Cl2N2O2","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"The molecule has two mirror image forms, and the drawing does not separate them.","type":"claim","source":"pc3958","quote":"UndefinedAtomStereoCount: 1","checked":"2026-12-26","also":[{"source":"pc3958","quote":"MolecularFormula: C15H10Cl2N2O2","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"LZP, LOR","type":"claim","source":"sh3554086","quote":"(70%) patients. The addition of lorazepam (LZP) to MCP resulted in major antiemetic","checked":"2026-12-30","also":[{"source":"sh27382293","quote":"lorazepam (LOR)","checked":"2026-12-30"}]}
 ]

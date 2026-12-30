@@ -21,5 +21,6 @@
   {"part":"spec.aka","text":"Citanest, propitocaine, L-67","type":"claim","source":"priloFda","quote":"CITANEST PRILOCAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"priloMeth","quote":"L-67 (prilocaine)","checked":"2026-12-26"},{"source":"lundPropito","quote":"PROPITOCAINE (CITANEST)","checked":"2026-12-26"}]},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C13H20N2O","type":"claim","source":"pc4906","quote":"MolecularFormula: C13H20N2O","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"priloFda","quote":"PRILOCAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"pc4906","quote":"MolecularFormula: C13H20N2O","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"priloFda","quote":"PRILOCAINE HYDROCHLORIDE","checked":"2026-12-26","also":[{"source":"pc4906","quote":"MolecularFormula: C13H20N2O","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"PLC, PRL","type":"claim","source":"sh41377174","quote":"efficacy of lidocaine (LDC) and prilocaine (PLC) combined with either amitriptyline or jambu","checked":"2026-12-30","also":[{"source":"sh20109055","quote":"activity of the local anesthetic, prilocaine (PRL). In order to evaluate the actual","checked":"2026-12-30"}]}
 ]

@@ -17,6 +17,7 @@ export const SPEC = {
   replacedBy: 'Replaced by',
   left: 'Why it left',
   aka: 'Other names',
+  short: 'Clinical and research shorthand',
   mac: 'MAC',
   bloodGas: 'Blood gas partition',
   gwp: 'Warming potential'

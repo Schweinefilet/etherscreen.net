@@ -29,7 +29,7 @@ export function setup(c, { countries, news, homeData }) {
       x.name,
       KINDS[kind].title,
       bare(x.one),
-      keys([x.spec?.aka, x.who, x.year, x.country, x.where, x.life].filter(Boolean).join(' ')),
+      keys([x.spec?.aka, x.spec?.short, x.who, x.year, x.country, x.where, x.life].filter(Boolean).join(' ')),
       keys(
         partsOf(kind, x)
           .map(p => p[1])
@@ -71,7 +71,7 @@ export function setup(c, { countries, news, homeData }) {
       ['Year', `${x.year}, ${x.yearIs}`],
       ...spec('made', 'firstPatient'),
       ['Who', x.who],
-      ...spec('approvals', 'maker', 'origin', 'route', 'who', 'replacedBy', 'left', 'aka'),
+      ...spec('approvals', 'maker', 'origin', 'route', 'who', 'replacedBy', 'left', 'aka', 'short'),
       ...(s.formula ? [['Formula', subscript(s.formula)]] : []),
       ...spec('mac', 'bloodGas', 'gwp'),
       ...comparison(d, x),

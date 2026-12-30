@@ -22,5 +22,6 @@
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C13H16ClNO","type":"claim","source":"pc3821","quote":"MolecularFormula: C13H16ClNO","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labKet","quote":"The chemical name for ketamine hydrochloride is","checked":"2026-12-26","also":[{"source":"pc3821","quote":"MolecularFormula: C13H16ClNO","checked":"2026-12-26"}]},
-  {"part":"spec.form","text":"It is a mixture of two mirror image forms, so the drawing shows no wedges.","type":"claim","source":"labKet","quote":"a racemic mixture of ketamine","checked":"2026-12-26"}
+  {"part":"spec.form","text":"It is a mixture of two mirror image forms, so the drawing shows no wedges.","type":"claim","source":"labKet","quote":"a racemic mixture of ketamine","checked":"2026-12-26"},
+  {"part":"spec.short","text":"KET","type":"claim","source":"sh42468942","quote":"(NHPs) is commonly achieved with ketamine (KET), which provides short-term (less than 30","checked":"2026-12-30"}
 ]

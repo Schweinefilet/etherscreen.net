@@ -21,5 +21,6 @@
   {"part":"spec.route","text":"Epidural, nerve block or infiltration","type":"claim","source":"ropiSynth","quote":"epidural or spinal block, or by topical application or local infiltration.","checked":"2026-12-26","also":[{"source":"dmNar","quote":"for epidural, perineural, or infiltration use","checked":"2026-12-26"}]},
   {"part":"spec.formula","text":"C17H26N2O","type":"claim","source":"pc175805","quote":"MolecularFormula: C17H26N2O","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"dmNar","quote":"Ropivacaine hydrochloride is chemically described as","checked":"2026-12-26","also":[{"source":"pc175805","quote":"MolecularFormula: C17H26N2O","checked":"2026-12-26"}]},
-  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"dmNar","quote":"is supplied as the pure S-(-)-enantiomer","checked":"2026-12-26"}
+  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"dmNar","quote":"is supplied as the pure S-(-)-enantiomer","checked":"2026-12-26"},
+  {"part":"spec.short","text":"ROP, ROPI","type":"claim","source":"sh42846397","quote":"adding perineural hydromorphone (HYD) to ropivacaine (ROP) for proximal humerus fracture surgery remains","checked":"2026-12-30","also":[{"source":"sh36454013","quote":"abdominal wall either 2 mg/kg ropivacaine (ROPI) intraperitoneal or saline (NaCl) in equal","checked":"2026-12-30"}]}
 ]

@@ -21,5 +21,6 @@
   {"part":"spec.aka","text":"Adrenaline, Adrenalin","type":"claim","source":"whoEml","quote":"epinephrine (adrenaline)","checked":"2026-12-25","also":[{"source":"mightyPen","quote":"which trademarked the product as Adrenalin.","checked":"2026-12-25"}]},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"epinephrine (adrenaline)","checked":"2026-12-25"},
   {"part":"spec.formula","text":"C9H13NO3","type":"claim","source":"pc5816","quote":"MolecularFormula: C9H13NO3","checked":"2026-12-25"},
-  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"labEpi","quote":"( R )- or (-)-3,4-Dihydroxy","checked":"2026-12-25"}
+  {"part":"spec.form","text":"It is a single mirror image form, shown by the wedge.","type":"claim","source":"labEpi","quote":"( R )- or (-)-3,4-Dihydroxy","checked":"2026-12-25"},
+  {"part":"spec.short","text":"EPI, EP","type":"claim","source":"sh42379106","quote":"secretion, including norepinephrine (NE) and epinephrine (EPI), has been associated with tumor progression","checked":"2026-12-30","also":[{"source":"sh40651847","quote":"levels of cortisol (Cor) and epinephrine (EP), the norepinephrine (NE) level in the","checked":"2026-12-30"}]}
 ]

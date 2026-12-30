@@ -26,5 +26,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C13H20N2O2","type":"claim","source":"pc4914","quote":"MolecularFormula: C13H20N2O2","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"labNov","quote":"procaine hydrochloride injection","checked":"2026-12-26","also":[{"source":"pc4914","quote":"MolecularFormula: C13H20N2O2","checked":"2026-12-26"}]},
-  {"part":"spec.left","text":"Short effect, and unstable","type":"claim","source":"reigstadLocal","quote":"hadde kort virkningstid og var ustabilt","checked":"2026-12-26"}
+  {"part":"spec.left","text":"Short effect, and unstable","type":"claim","source":"reigstadLocal","quote":"hadde kort virkningstid og var ustabilt","checked":"2026-12-26"},
+  {"part":"spec.short","text":"PC, PRO","type":"claim","source":"sh27592116","quote":"fluctuations induced by GA differently; procaine (PC) did not affect the fluctuations, whereas","checked":"2026-12-30","also":[{"source":"sh32316479","quote":"local anesthetic (LA): benzocaine (BEN), procaine (PRO) and tetracaine (TET) as the second","checked":"2026-12-30"}]}
 ]

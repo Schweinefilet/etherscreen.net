@@ -21,5 +21,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Amidate, Hypnomidate","type":"claim","source":"valkEto","quote":"marketed in the USA as Amidate®","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C14H16N2O2","type":"claim","source":"pc667484","quote":"MolecularFormula: C14H16N2O2","checked":"2026-12-26"},
-  {"part":"spec.form","text":"A single mirror image form, shown by the wedge.","type":"claim","source":"mitra","quote":"it is administered as an optically pure R(+) isomer","checked":"2026-12-26"}
+  {"part":"spec.form","text":"A single mirror image form, shown by the wedge.","type":"claim","source":"mitra","quote":"it is administered as an optically pure R(+) isomer","checked":"2026-12-26"},
+  {"part":"spec.short","text":"ETO, ET","type":"claim","source":"sh40068374","quote":"Etomidate (ETO), widely employed as a surgical anesthetic","checked":"2026-12-30","also":[{"source":"sh41834878","quote":"of multiple anesthetic drug concentrations. Etomidate (ET, 1.5 mg/kg), rocuronium bromide (ROC, 5","checked":"2026-12-30"}]}
 ]

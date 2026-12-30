@@ -18,5 +18,6 @@
   {"part":"spec.left","text":"Toxic if given for long","type":"claim","source":"gavrusCyclo","quote":"(they were toxic if administered for longer periods)","checked":"2026-12-26"},
   {"part":"spec.aka","text":"Chloroethane","type":"claim","source":"pc6337","quote":"Title: Chloroethane","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Inhalational medicines","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C2H5Cl","type":"claim","source":"pc6337","quote":"MolecularFormula: C2H5Cl","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C2H5Cl","type":"claim","source":"pc6337","quote":"MolecularFormula: C2H5Cl","checked":"2026-12-26"},
+  {"part":"spec.short","text":"EC, EtCl","type":"claim","source":"sh42688293","quote":"NCT06011005) aimed to determine whether ethyl chloride (EC) spray applied via a cotton pellet","checked":"2026-12-30","also":[{"source":"sh30982516","quote":"conversion of Cl- into stable ethyl chloride (EtCl) which was selectively detected by headspace","checked":"2026-12-30"}]}
 ]

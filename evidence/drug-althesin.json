@@ -20,5 +20,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Injectable medicines","checked":"2026-12-26"},
   {"part":"spec.form","text":"Althesin was a mixture of two steroids. Both are drawn, alphaxalone first.","type":"claim","source":"kharasch","quote":"a mixture of alphaxalone","checked":"2026-12-26","also":[{"source":"kharasch","quote":"and alphadolone acetate","checked":"2026-12-26"},{"source":"pc104845","quote":"MolecularFormula: C21H32O3","checked":"2026-12-26"}]},
   {"part":"spec.formula","text":"Alphaxalone C21H32O3 and alphadolone acetate C23H34O5","type":"claim","source":"pc104845","quote":"MolecularFormula: C21H32O3","checked":"2026-12-26","also":[{"source":"pc24733","quote":"MolecularFormula: C23H34O5","checked":"2026-12-26"}]},
-  {"part":"spec.maker","text":"Glaxo","type":"claim","source":"hansard","quote":"the manufacturers, Glaxo Ltd., decided to withdraw the product voluntarily world-wide","checked":"2026-12-26"}
+  {"part":"spec.maker","text":"Glaxo","type":"claim","source":"hansard","quote":"the manufacturers, Glaxo Ltd., decided to withdraw the product voluntarily world-wide","checked":"2026-12-26"},
+  {"part":"spec.short","text":"ALF, ALFX","type":"claim","source":"sh40918226","quote":"the electroacupuncture (EA) and subanesthetic alfaxalone (ALF) combination as a novel therapeutic substitute","checked":"2026-12-30","also":[{"source":"sh42864009","quote":"their combination on intramuscular (IM) alfaxalone (ALFX) anesthesia in cats. Five healthy purpose-bred","checked":"2026-12-30"}]}
 ]

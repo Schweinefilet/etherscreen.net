@@ -14,5 +14,6 @@
   {"part":"spec.made","text":"Carl Wilhelm Scheele, 1772, and Joseph Priestley, 1774","type":"claim","source":"stratling02","quote":"its first isolation by Carl Wilhelm Scheele (1772) and Joseph Priestley (1774)","checked":"2026-12-25"},
   {"part":"spec.route","text":"Inhaled","type":"claim","source":"whoEml","quote":"Inhalation (medical gas).","checked":"2026-12-25"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"For use in the management of hypoxaemia.","checked":"2026-12-25"},
-  {"part":"spec.formula","text":"O2","type":"claim","source":"pc977","quote":"MolecularFormula: O2","checked":"2026-12-25"}
+  {"part":"spec.formula","text":"O2","type":"claim","source":"pc977","quote":"MolecularFormula: O2","checked":"2026-12-25"},
+  {"part":"spec.short","text":"O2","type":"claim","source":"sh42232421","quote":"oxygen (O2)","checked":"2026-12-30"}
 ]

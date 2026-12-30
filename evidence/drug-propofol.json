@@ -34,5 +34,6 @@
   {"part":"spec.made","text":"Chosen from ICI’s collection, and first seen to work in mice in May 1973","type":"claim","source":"glenEssay","quote":"was first observed in mice.","checked":"2026-12-26","also":[{"source":"glenEssay","quote":"on May 23, 1973","checked":"2026-12-26"},{"source":"las","quote":"ICI chemist Roger James chose a number of compounds from the collection","checked":"2026-12-26"}]},
   {"part":"spec.firstPatient","text":"Kay and Rolly, Belgium, 1977","type":"claim","source":"glenEssay","quote":"The first study by Kay and Rolly in Belgium in 1977","checked":"2026-12-26"},
   {"part":"spec.who","text":"Listed in 2025","type":"claim","source":"whoEml","quote":"propofol Therapeutic alternatives: Injection: 10 mg/mL; 20 mg/mL.","checked":"2026-12-26"},
-  {"part":"spec.formula","text":"C12H18O","type":"claim","source":"pc4943","quote":"MolecularFormula: C12H18O","checked":"2026-12-26"}
+  {"part":"spec.formula","text":"C12H18O","type":"claim","source":"pc4943","quote":"MolecularFormula: C12H18O","checked":"2026-12-26"},
+  {"part":"spec.short","text":"PPF, PRO","type":"claim","source":"sh41456946","quote":"showed a low expression in propofol (PPF)- or ketamine (KTM)-treated human cortex neuron","checked":"2026-12-30","also":[{"source":"sh41013225","quote":"did. These results demonstrate that propofol (PRO) exerts the strongest inhibitory effect on","checked":"2026-12-30"}]}
 ]

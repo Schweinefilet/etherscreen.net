@@ -27,5 +27,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"Local anaesthetics","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C17H21NO4","type":"claim","source":"pc446220","quote":"MolecularFormula: C17H21NO4","checked":"2026-12-26"},
   {"part":"spec.form","text":"Given as the hydrochloride salt. The base is drawn.","type":"claim","source":"gopLabel","quote":"GOPRELTO (cocaine hydrochloride) nasal solution","checked":"2026-12-26","also":[{"source":"pc446220","quote":"MolecularFormula: C17H21NO4","checked":"2026-12-26"}]},
-  {"part":"spec.left","text":"Procaine overtook it as a local anesthetic","type":"claim","source":"redmanCoc","quote":"procaine became a much more popular anesthetic than cocaine","checked":"2026-12-26"}
+  {"part":"spec.left","text":"Procaine overtook it as a local anesthetic","type":"claim","source":"redmanCoc","quote":"procaine became a much more popular anesthetic than cocaine","checked":"2026-12-26"},
+  {"part":"spec.short","text":"COC","type":"claim","source":"sh42022774","quote":"effects of cannabinoids (CANB) and cocaine (COC) on trauma patients' outcomes. The hypothesis","checked":"2026-12-30"}
 ]

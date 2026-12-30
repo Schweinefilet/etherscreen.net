@@ -19,5 +19,6 @@
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-26"},
   {"part":"spec.route","text":"Intravenous","type":"claim","source":"labPan","quote":"Pancuronium Bromide Injection, USP is for intravenous use only.","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C35H60N2O4+2","type":"claim","source":"pc441289","quote":"MolecularFormula: C35H60N2O4+2","checked":"2026-12-26"},
-  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"labPan","quote":"Generic name: pancuronium bromide","checked":"2026-12-26","also":[{"source":"pc441289","quote":"MolecularFormula: C35H60N2O4+2","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"Given as the bromide salt. The positive ion is drawn.","type":"claim","source":"labPan","quote":"Generic name: pancuronium bromide","checked":"2026-12-26","also":[{"source":"pc441289","quote":"MolecularFormula: C35H60N2O4+2","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"PB, PAN","type":"claim","source":"sh8100283","quote":"between vecuronium bromide (VB) and pancuronium bromide (PB) with regard to a change in","checked":"2026-12-30","also":[{"source":"sh26540149","quote":"(CIS, n = 10); or pancuronium (PAN, n = 10). Mechanical ventilation was","checked":"2026-12-30"}]}
 ]

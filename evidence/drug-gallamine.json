@@ -18,5 +18,6 @@
   {"part":"spec.aka","text":"Flaxedil, gallamine triethiodide","type":"claim","source":"flaxFda","quote":"FLAXEDIL GALLAMINE TRIETHIODIDE","checked":"2026-12-26"},
   {"part":"spec.who","text":"Not on the 2025 list","type":"claim","source":"whoEml","quote":"MUSCLE RELAXANTS (PERIPHERALLY-ACTING) AND CHOLINESTERASE INHIBITORS","checked":"2026-12-26"},
   {"part":"spec.formula","text":"C24H45N3O3","type":"claim","source":"pc67425","quote":"MolecularFormula: C24H45N3O3","checked":"2026-12-26"},
-  {"part":"spec.form","text":"It was given as the triethiodide salt. The base is drawn.","type":"claim","source":"flaxFda","quote":"GALLAMINE TRIETHIODIDE","checked":"2026-12-26","also":[{"source":"pc67425","quote":"MolecularFormula: C24H45N3O3","checked":"2026-12-26"}]}
+  {"part":"spec.form","text":"It was given as the triethiodide salt. The base is drawn.","type":"claim","source":"flaxFda","quote":"GALLAMINE TRIETHIODIDE","checked":"2026-12-26","also":[{"source":"pc67425","quote":"MolecularFormula: C24H45N3O3","checked":"2026-12-26"}]},
+  {"part":"spec.short","text":"GALL","type":"claim","source":"sh857690","quote":"mg/kg, pancuronium (PANC) 0.093+/-0.013 mg/kg, gallamine (GALL) 1.69+/-0.31 mg/kg and alcuronium (ALC) 0.193+/-0.02","checked":"2026-12-30"}
 ]
