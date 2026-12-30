@@ -5,7 +5,7 @@
 // The form is described in tools/STUDY-FORM.md.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, load, bare, style, sentences, joinRows, ledger, ledgerFile, cites, entries } from './lib.mjs';
+import { ROOT, load, bare, style, plainRoute, sentences, joinRows, ledger, ledgerFile, cites, entries } from './lib.mjs';
 import { read, holds, nearest, done } from './read.mjs';
 import { save, saveSources } from './entry.mjs';
 import { sections } from './pages/drug.mjs';
@@ -145,6 +145,7 @@ async function check(p, d) {
       if (!r.source) { bad.push(`${w}: no evidence`); continue; }
       const all = [r.heading, r.note, r.text, r.label, r.context, r.observation, r.direction].filter(Boolean).join(' ');
       for (const s of style(isDose ? r.text : all, { part: isDose ? 'dose' : '' })) bad.push(`${w}: ${s}`);
+      for (const s of [r.text, r.heading, r.note, r.label, r.context, r.observation].flatMap(plainRoute)) bad.push(`${w}: ${s}`);
       if (isDose) for (const s of style([r.heading, r.note].filter(Boolean).join(' '))) bad.push(`${w}: heading or note ${s}`);
       if (/['"]/.test(bare(all))) bad.push(`${w}: straight quotes. Use ’ “ ”`);
       if (sentences(r.text).length !== 1) bad.push(`${w}: one sentence to a row`);
@@ -201,6 +202,7 @@ async function check(p, d) {
         if (!v.studied) bad.push(`${w}: say who was studied`);
       }
       for (const c of v.source ? [v, ...(v.also ?? [])] : []) await quote(w, c, 25);
+      for (const s of [v.value, v.unit, v.studied, v.context, v.note, v.route].flatMap(t => plainRoute(t))) bad.push(`${w}: ${s}`);
       if (v.source && ![v, ...(v.also ?? [])].some(c => 'AB'.includes(keys[c.source]?.[2] ?? '-'))) bad.push(`${w}: needs a grade A or B source`);
       for (const s of style([v.value, v.note].filter(Boolean).join(' ').replace(/\b(?:mL|L)\/(?:kg|min|h)\b(?:\/(?:min|h|kg))?/g, 'volume'))) if (/dose/.test(s)) bad.push(`${w}: ${s}`);
     }
@@ -266,7 +268,10 @@ function numbers(x, d) {
 function write(p, keys, d) {
   // New sources first, because the figures are imported against them
   const S = { ...d.SOURCES };
-  for (const s of p.sources) for (const [k, v] of Object.entries(keys)) if (v[1] === s.url) S[k] = v;
+  // Only what is cited gets in. A page that was opened in a search and not cited is logged by its address.
+  const cited = new Set(p.drugs.flatMap(x => [...x.claims, ...x.dose, ...x.fields]).flatMap(cites).map(c => c.source));
+  for (const s of p.sources) for (const [k, v] of Object.entries(keys)) if (v[1] === s.url && cited.has(k)) S[k] = v;
+  for (const x of p.drugs) for (const s of Object.values(x.searched)) s.opened = s.opened.map(o => (S[o] ? o : keys[o]?.[1] ?? o));
   saveSources(S);
   d.SOURCES = S;
   const log = existsSync(SEARCHES) ? JSON.parse(readFileSync(SEARCHES, 'utf8')) : {};

@@ -35,6 +35,10 @@ Ask every question propofol’s page answers. Do not match its length and never 
 
 Plain, dry prose in short active sentences that read on from one another. American spelling. No dashes as punctuation, no semicolons, no questions, curly quotes. No pearls, mnemonics, “high yield”, morals or catchphrases. Explain a technical word the first time. Vary how sentences start. Say what the number means, not only the number.
 
+Name a route by its standard term, always (the owner’s rule): intravenously, intramuscularly, subcutaneously, per os, rectally, intranasally, intrathecally, epidurally, sublingually, transdermally, as an infusion. Not “by vein”, “into a muscle”, “by mouth” or “a drip”. The same words as adjectives: an intravenous dose, an intramuscular injection. The check refuses the plain words.
+
+Avoid `move`: it breaks a history of more than one paragraph.
+
 ## Report
 
 Under 150 words for each drug: which boxes are empty and why, what on the old page looked wrong, and any doubt.

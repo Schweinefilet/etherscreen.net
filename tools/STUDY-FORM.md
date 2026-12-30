@@ -13,8 +13,8 @@ locator dmKet: Uses, §1. Dosing, §2.2. Kinetics, §12.3.
 searched toxicity: dmKet, https://pubmed.ncbi.nlm.nih.gov/123/ | Looked for reports of overdose. Neither source describes one.
 corrected: The old dose said 1 to 4 mg/kg. The current label says 1 to 4.5.
 
-dose: Starting anesthesia by vein | The note under the dose. Who it is for and what limits it. No amounts here.
-To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute.
+dose: Starting anesthesia intravenously | The note under the dose. Who it is for and what limits it. No amounts here.
+To start anesthesia, 1 to 4.5 mg/kg intravenously, given over a minute.
   = dmKet | exact words
 
 [glance] class

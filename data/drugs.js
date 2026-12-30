@@ -62,7 +62,7 @@ const DRUGS = [
     family: "Herbal general anesthetic",
     firstPatient: "Kan Aiya, 1804",
     origin: "Japan",
-    route: "By mouth",
+    route: "Per os",
     replacedBy: "[[drug-ether|Ether]]",
     left: "Slow onset and poor control of the depth of anesthesia",
     aka: "Tsusensan",
@@ -91,7 +91,7 @@ const DRUGS = [
     Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord.
     [[drug-naloxone|Naloxone]] takes its place on the receptor and undoes it.
   `,
-  dose: "For severe pain in an adult, 0.1 to 0.2 mg/kg by vein every four hours as needed.",
+  dose: "For severe pain in an adult, 0.1 to 0.2 mg/kg intravenously every four hours as needed.",
   disagree: `
     The Australian Society of Anaesthetists dates the isolation to 1804.
     Hamilton and Baskett give 1805.
@@ -102,7 +102,7 @@ const DRUGS = [
     made: "Isolated in 1804 or 1805",
     origin: "Opium",
     who: "Listed in 2025",
-    route: "Intravenous, epidural, spinal, nasal or by mouth",
+    route: "Intravenous, epidural, spinal, nasal or per os",
     aka: "Morphium",
     firstPatient: "Sertürner tried it on himself and three young volunteers",
     approvals: "United States, 1941",
@@ -401,7 +401,7 @@ const DRUGS = [
     See also [[person-ore|Pierre-Cyprien Oré]] and [[myth-pearl-harbor|the Pearl Harbor myth]].
   `,
   works: "Barbiturates change how nerve cells signal to each other, mostly where GABA is the messenger.",
-  dose: "To start anesthesia in an adult, 4 to 6 mg/kg by vein.",
+  dose: "To start anesthesia in an adult, 4 to 6 mg/kg intravenously.",
   disagree: `
     Alistair McKenzie dates the synthesis of thiopental to 1932.
     The Australian Society of Anaesthetists gives 1934.
@@ -534,7 +534,7 @@ const DRUGS = [
     The extra acetylcholine also slows the heart, so a second drug such as [[drug-atropine|atropine]] or [[drug-glycopyrrolate|glycopyrrolate]] is given with it.
   `,
   dose: `
-    To reverse a muscle relaxant, 0.03 to 0.07 mg/kg by vein.
+    To reverse a muscle relaxant, 0.03 to 0.07 mg/kg intravenously.
     The most in total is 0.07 mg/kg or 5 mg, whichever is less.
   `,
   spec: {
@@ -640,7 +640,7 @@ const DRUGS = [
   id: "sux", name: "Succinylcholine", cls: "rel", year: 1951, yearIs: "first clinical trials",
   who: "Daniel Bovet, Stephen Thesleff and others", status: "use",
   from: "decamethonium",
-  one: "Injected into a vein, the muscle relaxant succinylcholine starts within a minute and lasts about five.",
+  one: "Given intravenously, the muscle relaxant succinylcholine starts within a minute and lasts about five.",
   body: `
     Researchers studied it because its two nitrogen atoms have the same spacing as those in [[drug-decamethonium|decamethonium]].
     Reid Hunt tested it on animals in 1906, but he had already given them curare, so he did not see that it paralyzed.
@@ -658,7 +658,7 @@ const DRUGS = [
     Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle, and no new signal gets through while enough of it stays there.
     An enzyme in the blood breaks it down.
   `,
-  dose: "For placing a breathing tube in an adult, an average of 0.6 mg/kg by vein.",
+  dose: "For placing a breathing tube in an adult, an average of 0.6 mg/kg intravenously.",
   spec: {
     short: "SCh",
     family: "Depolarizing muscle relaxant",
@@ -747,7 +747,7 @@ const DRUGS = [
     aka: "Marcaine",
     family: "Amide local anesthetic",
     made: "Bo af Ekenstam, 1957",
-    firstPatient: "Ekenstam himself, under the skin and then at the dentist",
+    firstPatient: "Ekenstam himself, subcutaneously and then at the dentist",
     maker: "Bofors, then Astra",
     who: "Listed in 2025",
     route: "Infiltration, nerve block, caudal, epidural or behind the eye",
@@ -813,14 +813,14 @@ const DRUGS = [
     The FDA approved it in 1968 as one of two drugs in a mixture called Innovar.
     Janssen Pharmaceutica later made [[drug-sufentanil|sufentanil]] in 1974 and [[drug-alfentanil|alfentanil]] in 1976.
 
-    One small dose by vein usually relieves pain for 30 to 60 minutes.
+    One small intravenous dose usually relieves pain for 30 to 60 minutes.
     It slows breathing.
     [[drug-naloxone|Naloxone]] reverses it.
     Illicit fentanyl began to appear on American streets in 2013.
   `,
   works: "Fentanyl acts on opioid receptors to relieve pain and sedate.",
   dose: `
-    Before surgery in adults, 50 to 100 mcg into a muscle, 30 to 60 minutes ahead.
+    Before surgery in adults, 50 to 100 mcg intramuscularly, 30 to 60 minutes ahead.
     During minor but painful surgery, 2 mcg/kg in all.
   `,
   spec: {
@@ -859,13 +859,13 @@ const DRUGS = [
   `,
   works: "Ketamine blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
   dose: `
-    To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute.
+    To start anesthesia, 1 to 4.5 mg/kg intravenously, given over a minute.
     On average, 2 mg/kg gives 5 to 10 minutes of surgical anesthesia.
 
-    Into a muscle, 6.5 to 13 mg/kg.
+    Intramuscularly, 6.5 to 13 mg/kg.
 
     To keep a patient asleep, half to all of the first dose is repeated as needed.
-    For an adult, the label also gives a slow drip of 0.1 to 0.5 mg per minute.
+    For an adult, the label also gives a slow infusion of 0.1 to 0.5 mg per minute.
   `,
   spec: {
     short: "KET",
@@ -942,7 +942,7 @@ const DRUGS = [
   `,
   works: "Pancuronium blocks the receptors through which nerves tell muscles to contract.",
   dose: `
-    At the start of an operation in adults, 0.04 to 0.1 mg/kg by vein.
+    At the start of an operation in adults, 0.04 to 0.1 mg/kg intravenously.
     For placing a breathing tube, 0.06 to 0.1 mg/kg.
   `,
   spec: {
@@ -980,8 +980,8 @@ const DRUGS = [
   `,
   works: "Naloxone competes with opioids for their receptors in the brain and spinal cord.",
   dose: `
-    For an opioid overdose in an adult, 0.4 to 2 mg by vein to start, repeated every 2 to 3 minutes if needed.
-    For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg by vein every 2 to 3 minutes.
+    For an opioid overdose in an adult, 0.4 to 2 mg intravenously to start, repeated every 2 to 3 minutes if needed.
+    For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg intravenously every 2 to 3 minutes.
   `,
   spec: {
     short: "NAL, NLX",
@@ -1056,8 +1056,15 @@ const DRUGS = [
     It stops an enzyme in the adrenal glands called 11β-hydroxylase.
   `,
   dose: `
-    To start anesthesia in patients over the age of ten, 0.3 mg/kg by vein over 30 to 60 seconds.
+    To start anesthesia in patients over the age of ten, 0.3 mg/kg intravenously over 30 to 60 seconds.
     For them the range is 0.2 to 0.6 mg/kg.
+
+    To start anesthesia in an older adult, 0.15 to 0.2 mg/kg, then adjusted to the effect.
+    Children under 15 sometimes need up to 30% more than the adult dose of 0.3 mg/kg.
+
+    To put a breathing tube into a critically ill adult, 0.2, 0.25 or 0.3 mg/kg intravenously.
+
+    Repeat doses that are usually smaller than the first, set for each patient.
   `,
   spec: {
     short: "ETO, ET",
@@ -1074,7 +1081,7 @@ const DRUGS = [
   },
   sources: [
     "labEto", "etom", "labKet", "barbHistory", "valkEto", "obAmidate", "whoEml", "pc667484", "mitra",
-    "sh40068374", "sh41834878"
+    "sh40068374", "sh41834878", "dmEto", "ukEtoEmul", "rsi26"
   ]
 },
 {
@@ -1098,7 +1105,44 @@ const DRUGS = [
     Midazolam strengthens GABA, the main signal that quiets nerve cells.
     For patients on a ventilator there is also [[drug-dexmedetomidine|dexmedetomidine]], which sedates in another way.
   `,
-  dose: "Before surgery in low-risk adults under 60, 0.07 to 0.08 mg/kg into a muscle, which is about 5 mg.",
+  dose: `
+    Before surgery in low-risk adults under 60, 0.07 to 0.08 mg/kg intramuscularly, which is about 5 mg.
+    In a study of people of 60 or more who had no opioid, 2 to 3 mg was enough.
+    For some older patients 1 mg may do, if lighter and shorter sedation is acceptable.
+
+    In healthy adults under 60, no more than 2.5 mg over at least 2 minutes to begin, and as little as 1 mg may be enough.
+    A total above 5 mg is not usually needed.
+    For people of 60 or more, and for the weakened or chronically ill, no more than 1.5 mg over at least 2 minutes to begin.
+    In them a total above 3.5 mg is not usually needed.
+    To maintain sedation, steps of a quarter of the dose that first worked.
+
+    Without other sedatives, adults under 55 usually need 0.3 to 0.35 mg/kg over 20 to 30 seconds.
+    Above 55 the label recommends 0.3 mg/kg.
+    With severe illness and no other sedative, 0.2 to 0.25 mg/kg is usually enough.
+    After an opioid or another sedative, 0.25 mg/kg is usually enough under 55.
+    After such a drug, low-risk patients over 55 receive 0.2 mg/kg.
+    With severe illness after such a drug, as little as 0.15 mg/kg may be enough.
+
+    If a first dose is needed, 0.01 to 0.05 mg/kg intravenously, given slowly.
+    Then 0.02 to 0.1 mg/kg per hour.
+
+    From 6 months to 5 years, 0.05 to 0.1 mg/kg intravenously to begin.
+    The total may reach 0.6 mg/kg but does not usually exceed 6 mg.
+    From 6 to 12 years, 0.025 to 0.05 mg/kg to begin and up to 0.4 mg/kg in total, usually not above 10 mg.
+    From 12 to 16 years the label uses the adult doses.
+    Intramuscularly, 0.1 to 0.15 mg/kg is usually effective.
+
+    A single dose of 0.25 to 0.5 mg/kg, up to 20 mg.
+
+    In children, 0.05 to 0.2 mg/kg over at least 2 to 3 minutes to begin.
+    Then 0.06 to 0.12 mg/kg per hour.
+    In newborns under 32 weeks, 0.03 mg/kg per hour.
+    In newborns over 32 weeks, 0.06 mg/kg per hour.
+
+    For status epilepticus in adults, 10 mg once intramuscularly.
+    For a cluster of seizures, 5 mg intranasally in one nostril.
+    If the first has not worked after 10 minutes, a second 5 mg may follow in the other nostril.
+  `,
   disagree: "The Anesthesia Patient Safety Foundation gives 1985 for the approval. KJZZ gives 1984.",
   spec: {
     short: "MDZ",
@@ -1108,13 +1152,13 @@ const DRUGS = [
     approvals: "United States, December 20, 1985",
     maker: "Hoffmann-La Roche",
     who: "Listed in 2025",
-    route: "Intravenous, intramuscular, rectal, nasal or by mouth",
+    route: "Intravenous, intramuscular, rectal, nasal or per os",
     formula: "C18H13ClFN3",
     form: "Dissolved as the hydrochloride salt. The base is drawn."
   },
   sources: [
     "labMid", "kjzz", "apsfMid", "remi", "nprVandy", "gabaRev", "labDex", "walserMid", "obVersed", "whoEml",
-    "pc4192", "sh40068645"
+    "pc4192", "sh40068645", "dmMidH", "dmMidSyr", "dmMidRafa", "dmNayz"
   ]
 },
 {
@@ -1132,7 +1176,7 @@ const DRUGS = [
     The condition was first described in [[case-melbourne|a student in Melbourne]].
   `,
   works: "Dantrolene cuts the release of calcium inside muscle cells, so the muscle stops contracting and making heat.",
-  dose: "At least 1 mg/kg by vein at once, repeated as needed up to 10 mg/kg in all.",
+  dose: "At least 1 mg/kg intravenously at once, repeated as needed up to 10 mg/kg in all.",
   spec: {
     short: "DAN, DNT",
     maker: "Norwich Eaton",
@@ -1170,7 +1214,7 @@ const DRUGS = [
   `,
   works: "Vecuronium takes the place of acetylcholine at the receptors where nerve meets muscle, and the muscle does not contract.",
   dose: `
-    To start, 0.08 to 0.1 mg/kg by vein, which allows a breathing tube after 2.5 to 3 minutes.
+    To start, 0.08 to 0.1 mg/kg intravenously, which allows a breathing tube after 2.5 to 3 minutes.
     Under [[tech-balanced|balanced anesthesia]], that lasts about 25 to 30 minutes.
   `,
   spec: {
@@ -1257,7 +1301,7 @@ const DRUGS = [
   `,
   works: "Atracurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
   dose: `
-    To start, 0.4 to 0.5 mg/kg by vein for most adults, which allows a breathing tube after 2 to 2.5 minutes.
+    To start, 0.4 to 0.5 mg/kg intravenously for most adults, which allows a breathing tube after 2 to 2.5 minutes.
     Under [[tech-balanced|balanced anesthesia]], that generally lasts 20 to 35 minutes.
   `,
   spec: {
@@ -1309,7 +1353,7 @@ const DRUGS = [
     Another sedative, [[drug-dexmedetomidine|dexmedetomidine]], is used for patients on a ventilator, who can be woken from it easily.
   `,
   dose: `
-    To start anesthesia in a healthy adult under 65, 2 to 2.5 mg/kg by vein.
+    To start anesthesia in a healthy adult under 65, 2 to 2.5 mg/kg intravenously.
     In an older, weakened or seriously ill adult, 1 to 1.5 mg/kg.
     In a healthy child of 3 to 16, 2.5 to 3.5 mg/kg.
 
@@ -1440,7 +1484,7 @@ const DRUGS = [
   `,
   works: "Rocuronium blocks the receptors that acetylcholine would use to make a muscle contract.",
   dose: `
-    To place a breathing tube, 0.6 mg/kg by vein.
+    To place a breathing tube, 0.6 mg/kg intravenously.
     Under an opioid and nitrous oxide, that gives about 31 minutes of relaxation, with a range from 15 to 85.
     For a rapid sequence induction, 0.6 to 1.2 mg/kg.
   `,
@@ -1598,7 +1642,7 @@ const DRUGS = [
     It puts people to sleep through a part of the brain stem called the locus coeruleus.
   `,
   dose: `
-    For adults on a ventilator, 1 mcg/kg by vein over 10 minutes, then 0.2 to 0.7 mcg/kg per hour.
+    For adults on a ventilator, 1 mcg/kg intravenously over 10 minutes, then 0.2 to 0.7 mcg/kg per hour.
     For adults having a procedure, usually the same start, then 0.6 mcg/kg per hour.
     Over 65, the start for a procedure is 0.5 mcg/kg over 10 minutes.
   `,
@@ -1644,7 +1688,7 @@ const DRUGS = [
     It does not work on [[drug-atracurium|atracurium]] and its relatives.
   `,
   dose: `
-    When the muscles have begun to recover, 2 mg/kg by vein.
+    When the muscles have begun to recover, 2 mg/kg intravenously.
     For a deeper block, 4 mg/kg.
     To reverse a large dose of rocuronium just after it was given, 16 mg/kg.
   `,
@@ -1682,9 +1726,15 @@ const DRUGS = [
     Enzymes in the tissues break it down, and [[drug-flumazenil|flumazenil]] can reverse it.
   `,
   dose: `
-    To start sedation in most adults, 5 mg by vein over one minute.
+    To start sedation in most adults, 5 mg intravenously over one minute.
     To maintain sedation in most adults, 2.5 mg over 15 seconds when needed, at least 2 minutes after the last dose.
     For adults with serious illness, 2.5 to 5 mg to start, then 1.25 to 2.5 mg.
+
+    To start anesthesia, an infusion of 6 mg per minute, raised to 12 mg per minute at most.
+    Most adults need 10 to 40 mg.
+    To maintain it, 1 mg per minute at first, within a range of 0.1 to 2.5 mg per minute.
+    If more is needed during the infusion, 6 mg over one minute.
+    At most three such doses may be given within an hour, at least 5 minutes apart.
   `,
   spec: {
     short: "RMZ, REM",
@@ -1703,7 +1753,9 @@ const DRUGS = [
       It is a single mirror image form, shown by the wedge.
     `
   },
-  sources: ["fdaBya", "remi", "labBya", "dcBya", "whoEml", "pc9867812", "sh41360113", "sh43144822"]
+  sources: [
+    "fdaBya", "remi", "labBya", "dcBya", "whoEml", "pc9867812", "sh41360113", "sh43144822", "dmBya", "emaBya"
+  ]
 },
 {
   id: "suzetrigine", name: "Suzetrigine", cls: "oth", year: 2025, yearIs: "approved in the US", who: "Vertex",
@@ -1721,14 +1773,14 @@ const DRUGS = [
   `,
   works: "Suzetrigine blocks one sodium channel, NaV1.8, that nerves use to send pain signals.",
   dose: `
-    For adults, 100 mg by mouth at first, then 50 mg every 12 hours.
+    For adults, 100 mg per os at first, then 50 mg every 12 hours.
     For this kind of pain it has not been studied for longer than 14 days.
   `,
   spec: {
     short: "VX-548",
     approvals: "United States, January 30, 2025",
     maker: "Vertex",
-    route: "By mouth",
+    route: "Per os",
     aka: "Journavx",
     family: "Sodium channel blocker",
     made: "Vertex, 2021",
@@ -1757,9 +1809,12 @@ const DRUGS = [
   `,
   works: "Cipepofol strengthens the effect of GABA, which quiets nerve cells, as [[drug-propofol|propofol]] does.",
   dose: `
-    The label’s doses are for adults with a body mass index of 40 or less.
-    To start anesthesia under the age of 65 in someone healthy or mildly ill, 0.4 mg/kg by vein over 30 seconds.
+    To start anesthesia under the age of 65 in someone healthy or mildly ill, 0.4 mg/kg intravenously over 30 seconds.
     At 65 or over, or in someone seriously ill, 0.3 mg/kg over 30 to 60 seconds.
+    If that is not enough, half as much again over 10 seconds, about a minute after the first dose ends.
+
+    To start anesthesia, 0.2 to 0.25 mg/kg intravenously over 30 seconds, or over 30 to 60 seconds in someone seriously ill.
+    A second dose, if needed, is half of the first.
   `,
   spec: {
     short: "CIP",
@@ -1795,7 +1850,7 @@ const DRUGS = [
   `,
   works: "Sufentanil switches on the mu opioid receptor, which dulls pain and slows breathing.",
   dose: `
-    Alongside other anesthetics for an adult’s operation of one to two hours, 1 to 2 mcg/kg in all by vein.
+    Alongside other anesthetics for an adult’s operation of one to two hours, a total of 1 to 2 mcg/kg intravenously.
     As the main anesthetic with pure oxygen, 8 to 30 mcg/kg.
     By epidural in labor, 10 to 15 mcg with bupivacaine.
   `,
@@ -1834,7 +1889,7 @@ const DRUGS = [
   `,
   works: "Alfentanil switches on opioid receptors to relieve pain and sedate.",
   dose: `
-    For pain relief during general anesthesia in a patient who is still breathing, 8 to 20 mcg/kg by vein to start.
+    For pain relief during general anesthesia in a patient who is still breathing, 8 to 20 mcg/kg intravenously to start.
     To start anesthesia, 130 to 245 mcg/kg over three minutes.
   `,
   spec: {
@@ -1871,7 +1926,7 @@ const DRUGS = [
     Many countries withdrew it for that reason.
   `,
   works: "Meperidine switches on opioid receptors, much as morphine does.",
-  dose: "Before an operation in adults, 50 to 150 mg into a muscle or under the skin, 30 to 90 minutes ahead.",
+  dose: "Before an operation in adults, 50 to 150 mg intramuscularly or subcutaneously, 30 to 90 minutes ahead.",
   spec: {
     short: "MEP, PET",
     family: "Opioid, a phenylpiperidine",
@@ -1908,8 +1963,8 @@ const DRUGS = [
     It may also block the NMDA receptor, the target of [[drug-ketamine|ketamine]].
   `,
   dose: `
-    In a trial of spinal fusion surgery, 0.2 mg/kg by vein at the start of the operation.
-    For severe pain in adults who are not used to opioids, 2.5 to 10 mg by vein every 8 to 12 hours to start.
+    In a trial of spinal fusion surgery, 0.2 mg/kg intravenously at the start of the operation.
+    For severe pain in adults who are not used to opioids, 2.5 to 10 mg intravenously every 8 to 12 hours to start.
   `,
   spec: {
     short: "MET, MTD",
@@ -1917,7 +1972,7 @@ const DRUGS = [
     made: "Hoechst, Germany, 1939",
     firstPatient: "Clinical tests in autumn 1942",
     maker: "Eli Lilly, from 1947",
-    route: "Intravenous, also during surgery, or by mouth",
+    route: "Intravenous, also during surgery, or per os",
     aka: "Dolophine, Amidon, Polamidon",
     who: "Listed in 2025, on the complementary list, for cancer pain and opioid use disorder",
     formula: "C21H27NO",
@@ -1946,7 +2001,7 @@ const DRUGS = [
     In a trial of spine surgery, patients who had [[drug-methadone|methadone]] at the start needed about half as much hydromorphone the next day.
   `,
   works: "Hydromorphone switches on opioid receptors, mainly the mu receptor.",
-  dose: "For severe pain, 0.2 to 1 mg by vein every 2 to 3 hours, each dose over at least 2 to 3 minutes.",
+  dose: "For severe pain, 0.2 to 1 mg intravenously every 2 to 3 hours, each dose over at least 2 to 3 minutes.",
   spec: {
     short: "HM",
     family: "Opioid, made from morphine",
@@ -1979,7 +2034,18 @@ const DRUGS = [
     It kept a place in electroconvulsive therapy, where seizures last longer with it than with propofol.
   `,
   works: "Methohexital is a barbiturate, and one dose wears off as the drug moves to other parts of the body.",
-  dose: "To start anesthesia in adults, 1 to 1.5 mg/kg by vein, which lasts 5 to 7 minutes.",
+  dose: `
+    To start anesthesia in adults, 1 to 1.5 mg/kg intravenously, which lasts 5 to 7 minutes.
+    The whole dose averages about 70 mg and may range from 50 to 120 mg or more.
+
+    By repeated injection, about 20 to 40 mg as required, usually every 4 to 7 minutes.
+    By continuous infusion, about 3 mL a minute of a solution that holds 2 mg in each mL.
+
+    Intramuscularly, 6.6 to 10 mg/kg.
+    Rectally, 25 mg/kg.
+
+    Before the treatment, 0.75, 1 or 1.5 mg/kg intravenously.
+  `,
   spec: {
     short: "MHX, MTH",
     family: "Barbiturate",
@@ -1998,7 +2064,7 @@ const DRUGS = [
   },
   sources: [
     "labBrev", "huopEct", "barbHistory", "stoelt57", "pcNames9034", "drumJack", "ect26", "asa", "whoEml",
-    "pc9034", "sh28330689", "sh9732376"
+    "pc9034", "sh28330689", "sh9732376", "dmBrev", "avramov95"
   ]
 },
 {
@@ -2089,7 +2155,7 @@ const DRUGS = [
   `,
   works: "Droperidol blocks dopamine receptors, including those in the brain that set off vomiting.",
   dose: `
-    Against nausea and vomiting in adults, at most 2.5 mg to start, into a muscle or slowly by vein.
+    Against nausea and vomiting in adults, at most 2.5 mg to start, intramuscularly or by slow intravenous injection.
     Another 1.25 mg may follow if needed.
   `,
   spec: {
@@ -2123,7 +2189,7 @@ const DRUGS = [
     Its label still lists fear before surgery, and also vomiting, which [[drug-droperidol|droperidol]] and [[drug-ondansetron|ondansetron]] treat too.
   `,
   works: "Chlorpromazine blocks dopamine receptors, though its label says exactly how it helps is unknown.",
-  dose: "For fear before surgery in adults, 12.5 to 25 mg into a muscle, one to two hours ahead.",
+  dose: "For fear before surgery in adults, 12.5 to 25 mg intramuscularly, one to two hours ahead.",
   disagree: `
     The same author dates the synthesis to December 11, 1950 in one paper and December 11, 1951 in another.
     A third review gives 1950, which fits better with Laborit having the drug in 1951.
@@ -2164,7 +2230,7 @@ const DRUGS = [
   `,
   works: "Ondansetron blocks one type of serotonin receptor, 5-HT3, on the nerves that signal nausea.",
   dose: `
-    To prevent vomiting after surgery in adults, 4 mg by vein over at least 30 seconds, just before anesthesia.
+    To prevent vomiting after surgery in adults, 4 mg intravenously over at least 30 seconds, just before anesthesia.
     An adult who had nothing to prevent it and is sick within two hours of surgery can have that dose then.
   `,
   spec: {
@@ -2319,9 +2385,9 @@ const DRUGS = [
   id: "lipid-emulsion", name: "Lipid emulsion", cls: "oth", year: 2006,
   yearIs: "first patient treated for local anesthetic poisoning",
   who: "Arvid Wretlind, Guy Weinberg, Meg Rosenblatt", status: "use",
-  one: "Lipid emulsion is liquid fat for feeding by vein that also rescues people poisoned by local anesthetics.",
+  one: "Lipid emulsion is liquid fat for intravenous feeding that also rescues people poisoned by local anesthetics.",
   body: `
-    Arvid Wretlind and O. Schuberth introduced it in 1961, as Intralipid, and it became the main fat for feeding patients by vein.
+    Arvid Wretlind and O. Schuberth introduced it in 1961, as Intralipid, and it became the main fat for feeding patients intravenously.
     In 1998 Guy Weinberg’s team in Chicago reported on something they had noticed by chance.
     Rats given the emulsion needed far more [[drug-bupivacaine|bupivacaine]] to stop their hearts.
 
@@ -2335,12 +2401,12 @@ const DRUGS = [
     The fat in the blood is thought to soak up the local anesthetic and pull it out of the tissue it is poisoning.
     It also seems to make the heart beat more strongly.
   `,
-  dose: "For local anesthetic poisoning, 1.5 mL/kg of a 20% emulsion by vein, then 0.25 mL/kg per minute.",
+  dose: "For local anesthetic poisoning, 1.5 mL/kg of a 20% emulsion intravenously, then 0.25 mL/kg per minute.",
   spec: {
     short: "ILE, LE",
     made: "Arvid Wretlind and O. Schuberth, 1961",
     firstPatient: "For local anesthetic poisoning, a man in New York, reported in July 2006",
-    approvals: "United States, 1975, for feeding by vein",
+    approvals: "United States, 1975, for intravenous feeding",
     route: "Intravenous",
     aka: "Intralipid",
     form: `
@@ -2373,8 +2439,8 @@ const DRUGS = [
     [[drug-vasopressin|Vasopressin]] narrows them through a different receptor.
   `,
   dose: `
-    For anaphylaxis in adults, 0.3 to 0.5 mg into the muscle or under the skin of the outer thigh, every 5 to 10 minutes as needed.
-    For low blood pressure in septic shock in adults, 0.05 to 2 mcg/kg per minute by vein, adjusted to the blood pressure.
+    For anaphylaxis in adults, 0.3 to 0.5 mg intramuscularly or subcutaneously in the outer thigh, every 5 to 10 minutes as needed.
+    For low blood pressure in septic shock in adults, 0.05 to 2 mcg/kg per minute intravenously, adjusted to the blood pressure.
   `,
   disagree: "The Australian Society of Anaesthetists’ timeline gives 1901 for the isolation.",
   spec: {
@@ -2411,7 +2477,7 @@ const DRUGS = [
     In adults whose shock comes from widened blood vessels, [[drug-vasopressin|vasopressin]] may be added when it is not enough.
   `,
   works: "Norepinephrine acts on alpha receptors to narrow blood vessels and on beta receptors to make the heart beat harder.",
-  dose: "For low blood pressure in adults, 8 to 12 mcg per minute by vein at first, then adjusted to the response.",
+  dose: "For low blood pressure in adults, 8 to 12 mcg per minute intravenously at first, then adjusted to the response.",
   disagree: "The Nobel Prize site dates von Euler’s discovery to 1947, and the Australian Society of Anaesthetists’ timeline to 1946.",
   spec: {
     short: "NE, NA",
@@ -2445,8 +2511,8 @@ const DRUGS = [
   `,
   works: "Phenylephrine turns on alpha-1 receptors, which narrow blood vessels.",
   dose: `
-    For low blood pressure during anesthesia in adults, 50 to 250 mcg by vein as a single injection.
-    As a drip, 0.5 to 1.4 mcg/kg per minute, adjusted to the blood pressure, and never more than 200 mcg per minute.
+    For low blood pressure during anesthesia in adults, 50 to 250 mcg intravenously as a single injection.
+    As an infusion, 0.5 to 1.4 mcg/kg per minute, adjusted to the blood pressure, and never more than 200 mcg per minute.
   `,
   spec: {
     short: "PE",
@@ -2483,7 +2549,7 @@ const DRUGS = [
     Ephedrine acts on alpha and beta receptors and also makes nerves release [[drug-norepinephrine|norepinephrine]].
     Repeated doses can lose their effect, which is called tachyphylaxis.
   `,
-  dose: "For low blood pressure during anesthesia, 5 to 10 mg by vein at first, with more as needed up to 50 mg in total.",
+  dose: "For low blood pressure during anesthesia, 5 to 10 mg intravenously at first, with more as needed up to 50 mg in total.",
   spec: {
     short: "EPH, EP",
     family: "Plant alkaloid",
@@ -2518,8 +2584,8 @@ const DRUGS = [
     Through V2 receptors it makes the kidneys hold on to water.
   `,
   dose: `
-    For shock after heart surgery in adults, 0.03 to 0.1 units per minute by vein.
-    For septic shock, 0.01 to 0.07 units per minute by vein.
+    For shock after heart surgery in adults, 0.03 to 0.1 units per minute intravenously.
+    For septic shock, 0.01 to 0.07 units per minute intravenously.
   `,
   spec: {
     short: "AVP, VP",
@@ -2543,14 +2609,14 @@ const DRUGS = [
     The nightshade it came from is named for Atropos, the Greek Fate who cut the thread of life.
     In 1867 Albert von Bezold found that it stops the vagus nerve and [[drug-chloroform|chloroform]] from slowing the heart.
 
-    In 1882 Morat described the experience he and Dastre had with an anesthetic combined with [[drug-morphine|morphine]] and atropine injected under the skin.
+    In 1882 Morat described the experience he and Dastre had with an anesthetic combined with [[drug-morphine|morphine]] and atropine injected subcutaneously.
     A review in 1883 explained the theory: atropine would remove the main danger by blocking the vagus.
     In 1962 A. T. Holt argued in The Lancet against giving it to every patient before surgery.
     Atropine enters the brain and can cause confusion and hallucinations, which [[drug-glycopyrrolate|glycopyrrolate]] does less often.
   `,
   works: "Atropine blocks muscarinic receptors, where the messenger acetylcholine slows the heart and starts saliva.",
   dose: `
-    To dry saliva or treat a slow heart in adults, 0.5 to 1 mg by vein, repeated every 1 to 2 hours.
+    To dry saliva or treat a slow heart in adults, 0.5 to 1 mg intravenously, repeated every 1 to 2 hours.
     For an adult in cardiac arrest with a very slow rhythm, 1 mg every 3 to 5 minutes, up to 3 mg in total.
   `,
   disagree: "The Australian Society of Anaesthetists’ timeline also credits Louis Nicolas Vauquelin with isolating atropine in 1809, though without saying it was pure.",
@@ -2584,8 +2650,8 @@ const DRUGS = [
   `,
   works: "Glycopyrrolate blocks the messenger acetylcholine in the glands, the heart and smooth muscle.",
   dose: `
-    Before anesthesia in adults, 0.004 mg/kg into a muscle, 30 to 60 minutes ahead.
-    For a slow heart during surgery in adults, 0.1 mg by vein, repeated every 2 to 3 minutes as needed.
+    Before anesthesia in adults, 0.004 mg/kg intramuscularly, 30 to 60 minutes ahead.
+    For a slow heart during surgery in adults, 0.1 mg intravenously, repeated every 2 to 3 minutes as needed.
     With neostigmine, 0.2 mg for each 1 mg of neostigmine.
   `,
   spec: {
@@ -2663,8 +2729,8 @@ const DRUGS = [
   `,
   works: "Diazepam acts at GABA-A receptors, which quiet nerve cells.",
   dose: `
-    Before surgery in adults, 10 mg, preferably into a muscle.
-    Before an electric shock to reset the heart rhythm in adults, 5 to 15 mg by vein, within 5 to 10 minutes of the procedure.
+    Before surgery in adults, 10 mg, preferably intramuscularly.
+    Before an electric shock to reset the heart rhythm in adults, 5 to 15 mg intravenously, within 5 to 10 minutes of the procedure.
   `,
   spec: {
     short: "DZP, DZ",
@@ -2698,8 +2764,8 @@ const DRUGS = [
   `,
   works: "Lorazepam makes GABA, a messenger that quiets nerve cells, bind more tightly to its receptor.",
   dose: `
-    Before surgery in adults, 0.05 mg/kg into a muscle, up to 4 mg.
-    By vein, 2 mg or 0.044 mg/kg to start, whichever is smaller.
+    Before surgery in adults, 0.05 mg/kg intramuscularly, up to 4 mg.
+    Intravenously, 2 mg or 0.044 mg/kg to start, whichever is smaller.
   `,
   spec: {
     short: "LZP, LOR",
@@ -2734,7 +2800,7 @@ const DRUGS = [
   `,
   works: "Flumazenil occupies the place on the receptor where benzodiazepines bind and keeps them off.",
   dose: `
-    After general anesthesia in adults, 0.2 mg by vein over 15 seconds.
+    After general anesthesia in adults, 0.2 mg intravenously over 15 seconds.
     If the patient is not awake enough, the same dose can be repeated at 60-second intervals, up to 1 mg in total.
   `,
   spec: {
@@ -2769,8 +2835,8 @@ const DRUGS = [
   `,
   works: "Physostigmine blocks the enzyme that breaks down acetylcholine, a messenger between nerve cells, so more of it builds up.",
   dose: `
-    After anesthesia in adults, 0.5 to 1 mg into a muscle or by vein.
-    By vein it is given no faster than 1 mg per minute.
+    After anesthesia in adults, 0.5 to 1 mg intramuscularly or intravenously.
+    Intravenously it is given no faster than 1 mg per minute.
   `,
   spec: {
     short: "PHY",
@@ -2804,7 +2870,7 @@ const DRUGS = [
     A 2026 paper from Vienna says that the FDA discontinued the myasthenia test in 2018 over safety and false positive results, and that the drug is hard to get in many countries.
   `,
   works: "Edrophonium blocks the enzyme that breaks down acetylcholine, the messenger from nerve to muscle.",
-  dose: "To reverse a muscle relaxant in adults, 10 mg by vein over 30 to 45 seconds, repeated as needed up to 40 mg.",
+  dose: "To reverse a muscle relaxant in adults, 10 mg intravenously over 30 to 45 seconds, repeated as needed up to 40 mg.",
   spec: {
     short: "EDR",
     family: "Cholinesterase inhibitor",
@@ -2874,7 +2940,7 @@ const DRUGS = [
     The beta blocker [[drug-esmolol|esmolol]] can prolong the block.
   `,
   works: "Mivacurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
-  dose: "For healthy adults, 0.07 to 0.25 mg/kg by vein. The block then lasts about 13 to 23 minutes.",
+  dose: "For healthy adults, 0.07 to 0.25 mg/kg intravenously. The block then lasts about 13 to 23 minutes.",
   spec: {
     short: "MIV",
     family: "Benzylisoquinoline",
@@ -2922,7 +2988,7 @@ const DRUGS = [
     It competes with acetylcholine for the receptors on muscle.
     Most of it falls apart by itself at the body’s acidity and temperature, without the liver or kidneys.
   `,
-  dose: "For a breathing tube in adults, 0.15 to 0.2 mg/kg by vein.",
+  dose: "For a breathing tube in adults, 0.15 to 0.2 mg/kg intravenously.",
   spec: {
     short: "CIS",
     family: "Benzylisoquinoline, one isomer of atracurium",
@@ -3069,7 +3135,7 @@ const DRUGS = [
   `,
   works: "Oliceridine turns on the mu opioid receptor and favors one of its two signals, the one through G proteins.",
   dose: `
-    For severe short-term pain in adults, 1.5 mg by vein to start.
+    For severe short-term pain in adults, 1.5 mg intravenously to start.
     Patients who press a button for more get 0.35 mg each time, at least 6 minutes apart.
     The limit is 27 mg a day, because more may disturb the heart’s rhythm.
   `,
@@ -3472,7 +3538,22 @@ const DRUGS = [
     It can prolong the action of the muscle relaxants [[drug-pancuronium|pancuronium]] and [[drug-sux|succinylcholine]].
   `,
   works: "Esketamine relieves pain mainly by blocking NMDA receptors.",
-  dose: "To start general anesthesia in adults, 0.5 to 1 mg/kg by vein or 2 to 4 mg/kg into a muscle.",
+  dose: `
+    To start general anesthesia in adults, 0.5 to 1 mg/kg intravenously or 2 to 4 mg/kg intramuscularly.
+    For intramuscular injection the Dutch label gives a higher range, 3.3 to 6.5 mg/kg.
+    A patient in shock gets about half the normal dose.
+
+    To keep an adult asleep, half of the first dose is injected as needed, generally every 10 to 15 minutes.
+    As an infusion, 0.5 to 3 mg/kg per hour.
+
+    Beside regional or local anesthesia, an infusion of 0.125 to 0.25 mg/kg per hour.
+    In emergency medicine, 0.25 to 0.5 mg/kg intramuscularly or 0.125 to 0.25 mg/kg by slow intravenous injection.
+
+    From the limited information available, the UK label expects doses for children to be close to those for adults.
+
+    For depression that has resisted other treatment, 56 or 84 mg twice a week for four weeks, once a week for the next four, and then every one or two weeks.
+    For depressive symptoms in adults with major depression and acute suicidal thoughts or behavior, 84 mg twice a week for four weeks beside an oral antidepressant, or 56 mg for those who tolerate it poorly.
+  `,
   sources: ["eskNL", "ket", "rx0", "eskFlow", "eskUK", "pc182137", "sh40274117", "sh28521255"]
 },
 {
@@ -3569,7 +3650,7 @@ const DRUGS = [
     The number of oxytocin receptors in the muscle of the uterus rises during pregnancy and peaks early in labor at term.
   `,
   works: "Oxytocin raises the calcium level inside the muscle cells of the uterus, making them contract.",
-  dose: "To control uterine bleeding after childbirth, 10 units into a muscle after delivery of the placenta.",
+  dose: "To control uterine bleeding after childbirth, 10 units intramuscularly after delivery of the placenta.",
   sources: ["oxyNobel", "oxUK", "rx3", "oxVas", "oxSeq", "whoEml", "pc439302", "sh42269311", "sh41666492"]
 },
 {
@@ -3654,7 +3735,7 @@ const DRUGS = [
   body: `
     D. A. O’Hara and colleagues compared ketorolac with [[drug-morphine|morphine]] in 1987.
     The 155 patients had moderate to severe pain after surgery.
-    Each received one injection into a muscle.
+    Each received one intramuscular injection.
     The researchers recorded pain scores after half an hour and then hourly for six hours.
     They also rated pain relief at each assessment.
 
@@ -3700,7 +3781,7 @@ const DRUGS = [
     Buprenorphine partly activates the mu opioid receptor and blocks the kappa receptor.
     In laboratory tests it leaves its receptor very slowly.
   `,
-  dose: "For severe pain requiring an opioid when alternatives are inadequate, the initial adult dose is 0.3 mg by deep intramuscular injection or by vein over at least two minutes.",
+  dose: "For severe pain requiring an opioid when alternatives are inadequate, the initial adult dose is 0.3 mg by deep intramuscular injection or intravenously over at least two minutes.",
   sources: ["bupName", "whoEml", "bupFirst", "bupPK", "rx7", "bupPost", "bupRev", "pc644073", "sh43180202"]
 },
 {
@@ -3728,7 +3809,7 @@ const DRUGS = [
     The relaxants whose action magnesium can prolong include [[drug-sux|succinylcholine]], [[drug-atracurium|atracurium]], [[drug-cisatracurium|cisatracurium]], [[drug-pancuronium|pancuronium]], [[drug-rocuronium|rocuronium]] and [[drug-vecuronium|vecuronium]].
   `,
   works: "Magnesium reduces the amount of acetylcholine a motor nerve releases where it meets a muscle.",
-  dose: "For preeclampsia or eclampsia without severe kidney impairment or low urine output, the label gives 4 to 6 g by vein over 15 minutes, then 1 to 2 g per hour.",
+  dose: "For preeclampsia or eclampsia without severe kidney impairment or low urine output, the label gives 4 to 6 g intravenously over 15 minutes, then 1 to 2 g per hour.",
   sources: ["rx8", "torsadesMg", "magpieTrial", "whoEml", "pc24083", "mgPK", "sh42960331"]
 },
 {

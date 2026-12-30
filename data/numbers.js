@@ -250,19 +250,41 @@ const NUMBERS = {
       "route": "Intravenous",
       "plain": "Etomidate puts patients to sleep without dropping the blood pressure much, which is why it is used for people whose hearts are struggling.",
       "fields": {
-        "onset": {
-          "value": "usually within one minute",
-          "unit": "from injection",
-          "studied": "adults",
-          "source": "labEto",
+        "iv_bolus_onset": {
+          "value": "usually within one",
+          "unit": "minute",
+          "studied": "label statement for intravenous injection",
+          "context": "after injection",
+          "source": "dmEto",
           "quote": "Intravenous injection of etomidate produces anesthesia characterized by a rapid onset of action, usually within one minute."
         },
-        "duration": {
-          "value": "three to five minutes",
-          "unit": "of anesthesia",
-          "studied": "adults given an average dose of 0.3 mg/kg",
-          "source": "labEto",
-          "quote": "Duration of anesthesia is dose dependent but relatively brief, usually three to five minutes"
+        "iv_bolus_duration": {
+          "value": "3 to 5",
+          "unit": "minutes",
+          "studied": "label statement for the average induction dose",
+          "context": "of anesthesia",
+          "source": "dmEto",
+          "quote": "Duration of anesthesia is dose dependent but relatively brief, usually three to five minutes when an average dose of 0.3 mg/kg is employed."
+        },
+        "brain_equilibration": {
+          "value": "1.55",
+          "unit": "minutes",
+          "studied": "18 healthy volunteers, brief infusion",
+          "source": "kaneda11",
+          "quote": "t(1/2)k(e0) was 1.550 min.",
+          "also": [
+            {
+              "source": "kaneda11",
+              "quote": "Eighteen American Society of Anesthesiologists status I or II volunteers received etomidate"
+            }
+          ]
+        },
+        "redistribution": {
+          "value": "The drug leaves its site of action for other tissues, and this sets how long one dose works",
+          "unit": "-",
+          "studied": "general statement in a review",
+          "source": "oaEto",
+          "quote": "Duration of action is dependent on redistribution of the drug from its active site."
         },
         "half_life": {
           "value": "about 75 minutes",
@@ -289,6 +311,24 @@ const NUMBERS = {
             "converted": true,
             "comparable": "yes"
           }
+        },
+        "terminal_half_life": {
+          "value": "about 5.5",
+          "unit": "hours",
+          "studied": "six patients ventilated after surgery",
+          "context": "after a prolonged infusion",
+          "source": "hebron83",
+          "quote": "The plasma terminal half-life was found to be about 5.5 h",
+          "also": [
+            {
+              "source": "hebron83",
+              "quote": "Pharmacokinetics of etomidate associated with prolonged i.v. infusion."
+            },
+            {
+              "source": "hebron83",
+              "quote": "Plasma concentrations of etomidate have been measured in six patients who required intermittent positive pressure ventilation following surgery."
+            }
+          ]
         },
         "clearance": {
           "value": "9.9 to 25.0",
@@ -667,7 +707,7 @@ const NUMBERS = {
           ]
         },
         "uterus": {
-          "value": "data at cesarean delivery show no drug-associated harm to mother or fetus",
+          "value": "limited data, mostly from cesarean delivery, have not identified a drug-related risk to mother or fetus",
           "unit": "-",
           "direction": "pregnancy",
           "studied": "retrospective data and small samples",
@@ -708,6 +748,14 @@ const NUMBERS = {
           "note": [
             "not lined up against the other drugs: time to recovery, not duration of action"
           ]
+        },
+        "brain_equilibration": {
+          "value": "4.8",
+          "unit": "minutes",
+          "studied": "three volunteers, by electroencephalogram",
+          "context": "half-time between blood and brain",
+          "source": "buhrer90",
+          "quote": "The half-time of blood:brain equilibration was significantly longer for midazolam than diazepam (4.8 minutes versus 1.6 minutes)."
         },
         "half_life": {
           "value": "1.8 to 6.4 hours, mean about 3",
@@ -762,10 +810,11 @@ const NUMBERS = {
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "neither the US label nor the New Zealand data sheet gives a numeric pKa"
-          ]
+          "value": "6.04",
+          "unit": "-",
+          "studied": "calculated from solubility at 24 °C",
+          "source": "andersin91",
+          "quote": "A pKa value of 6.04 at 24 +/- 1 degree C was calculated from the solubility data."
         },
         "mac": {
           "value": "does not apply",
@@ -830,10 +879,10 @@ const NUMBERS = {
         "brain": {
           "value": "cerebrospinal fluid pressure falls moderately",
           "unit": "-",
-          "studied": "adults",
-          "source": "dmMid",
-          "quote": "is associated with a moderate decrease in cerebrospinal fluid pressure",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "patients without intracranial lesions, starting anesthesia",
+          "source": "dmMidH",
+          "quote": "In patients without intracranial lesions, induction of general anesthesia with intravenous midazolam is associated with a moderate decrease in cerebrospinal fluid pressure"
         },
         "liver": {
           "value": "clearance falls and half-life rises in hepatic impairment",
@@ -4322,28 +4371,51 @@ const NUMBERS = {
       "route": "Intravenous",
       "plain": "Remimazolam is a sedative in the same family as the drug often given before scopes and scans. Enzymes in the tissues take it apart quickly, and the same antidote works on it.",
       "fields": {
-        "onset": {
-          "value": "loss of consciousness at 1.6 minutes",
+        "iv_bolus_onset": {
+          "value": "Deepest sedation about 3 to 3.5 minutes after a first dose given over one minute",
+          "unit": "-",
+          "studied": "adults, US label",
+          "route": "Intravenous",
+          "source": "dmBya",
+          "quote": "Peak sedation occurs approximately 3 to 3.5 minutes after an initial 5 mg intravenous injection"
+        },
+        "iv_bolus_duration": {
+          "value": "11 to 14",
           "unit": "minutes",
-          "studied": "healthy control subjects in the hepatic impairment study, intravenous",
-          "source": "labRmz",
-          "quote": "Healthy control subjects had a loss of consciousness of 1.6 minutes and a recovery time of 8.0 minutes.",
+          "studied": "adults in the procedural sedation trials, medians",
+          "context": "from the last dose until fully alert",
+          "source": "dmBya",
+          "quote": "median time to fully alert, defined as time to the first of three consecutive MOAA/S scores of five",
           "also": [
             {
-              "source": "labRmz",
-              "quote": "Peak sedation occurs approximately 3 to 3.5 minutes after an initial 5 mg intravenous injection"
+              "source": "dmBya",
+              "quote": "following the last dose of BYFAVO was 11 to 14 minutes."
             }
           ]
         },
-        "duration": {
-          "value": "11 to 14 minutes to fully alert",
-          "unit": "minutes after the last dose",
-          "studied": "adults in the procedural sedation trials; fully alert defined as the first of three consecutive MOAA/S scores of five",
-          "source": "labRmz",
-          "quote": "following the last dose of BYFAVO was 11 to 14 minutes.",
-          "note": [
-            "this is the closing clause of the sentence that begins: Median time to fully alert, defined as time to the first of three consecutive MOAA/S scores of five"
-          ]
+        "brain_equilibration": {
+          "value": "2.7",
+          "unit": "minutes",
+          "studied": "twenty healthy men, continuous infusion",
+          "context": "half-time between the central and effect compartments",
+          "source": "schuttler20",
+          "quote": "The equilibration half-time between central and effect compartment was 2.7 ± 0.6 min."
+        },
+        "redistribution": {
+          "value": "0.5 to 2",
+          "unit": "minutes",
+          "studied": "adults, intravenous",
+          "context": "mean distribution half-life",
+          "source": "dmBya",
+          "quote": "Mean distribution half-life (t 1/2α ) is between 0.5 and 2 minutes."
+        },
+        "infusion_awakening": {
+          "value": "19",
+          "unit": "minutes to full alertness",
+          "studied": "twenty healthy men",
+          "context": "after an infusion of 35 minutes",
+          "source": "schuttler20",
+          "quote": "full alertness was regained 19 ± 7 min after stop of infusion."
         },
         "half_life": {
           "value": "37 to 53 minutes",
@@ -4357,6 +4429,14 @@ const NUMBERS = {
             "converted": true,
             "comparable": "yes"
           }
+        },
+        "context_sensitive_half_time": {
+          "value": "6.8",
+          "unit": "minutes",
+          "studied": "simulation from twenty healthy men",
+          "context": "after an infusion of 4 hours",
+          "source": "schuttler20",
+          "quote": "The simulated context-sensitive halftime after an infusion of 4 h was 6.8 ± 2.4 min."
         },
         "clearance": {
           "value": "54 to 75",
@@ -4475,22 +4555,18 @@ const NUMBERS = {
           "direction": "organ"
         },
         "liver": {
-          "value": "loss of consciousness 3.2 minutes and recovery 12.1 minutes in moderate hepatic impairment, against 1.6 and 8.0 in controls",
+          "value": "Unconscious for 3.2 minutes and recovered in 12.1 in moderate liver disease, against 1.6 and 8.0 in healthy people",
           "unit": "-",
-          "studied": "patients with moderate hepatic impairment against healthy controls",
-          "source": "labRmz",
+          "direction": "drug",
+          "studied": "eight people with moderate liver disease and healthy controls",
+          "source": "dmBya",
           "quote": "The average duration of loss of consciousness and recovery time was 3.2 minutes and 12.1 minutes",
           "also": [
             {
-              "source": "labRmz",
-              "quote": "The Cmax values of total BYFAVO were 10% to 20% lower in subjects with hepatic impairment than in healthy subjects."
-            },
-            {
-              "source": "labRmz",
+              "source": "dmBya",
               "quote": "Healthy control subjects had a loss of consciousness of 1.6 minutes and a recovery time of 8.0 minutes."
             }
-          ],
-          "direction": "drug"
+          ]
         },
         "kidney": {
           "value": "kinetics not altered from mild to end stage renal disease not requiring dialysis",
@@ -4709,74 +4785,104 @@ const NUMBERS = {
       "name": "Cipepofol",
       "class": "Induction agent",
       "route": "By injection, as an emulsion",
-      "plain": "Cipepofol is a close cousin of the milky drug used to send patients to sleep, and works the same way at smaller amounts. It is approved in China and has no United States licence, so everything here comes from published trials.",
+      "plain": "Most figures are from the US label and come from healthy adults given one dose. Speed of onset and waking after an infusion were measured in patients having surgery, who also had other sedating drugs.",
       "fields": {
-        "onset": {
-          "value": "2.01 ± 0.410 minutes to a MOAA/S score of 1 or less",
+        "iv_bolus_onset": {
+          "value": "0.8 ± 0.3",
           "unit": "minutes",
-          "studied": "18 healthy Chinese participants, single intravenous dose given over 1 minute, first time MOAA/S 1 or less",
-          "source": "bian26",
-          "quote": "The first times of MOAA/S ≤ 1 after ciprofol administration were 2.01±0.410 min (ciprofol alone)"
+          "studied": "86 patients having surgery",
+          "route": "Intravenous",
+          "context": "from the start of the injection to loss of consciousness, after midazolam and sufentanil",
+          "source": "liangCip",
+          "quote": "Time to LOC (min) 0.8 ± 0.3 0.8 ± 0.2",
+          "also": [
+            {
+              "source": "liangCip",
+              "quote": "time from the first drug administration to LOC"
+            }
+          ]
         },
-        "duration": {
-          "value": "regained consciousness at 11.58 ± 3.847 minutes",
-          "unit": "minutes from the start of administration",
-          "studied": "18 healthy Chinese participants, single intravenous dose, recovery of consciousness",
-          "source": "bian26",
-          "quote": "The participants regained consciousness at 11.58±3.847 min (ciprofol alone)"
+        "iv_bolus_duration": {
+          "value": "13.3 ± 6.2",
+          "unit": "minutes",
+          "studied": "six healthy men",
+          "route": "Intravenous",
+          "context": "from one dose until completely alert",
+          "source": "labCyp",
+          "quote": "The mean (standard deviation [SD]) time to complete alertness after dosing was 13.3 (6.2) minutes after dosing."
+        },
+        "infusion_awakening": {
+          "value": "10.4 ± 3.9",
+          "unit": "minutes",
+          "studied": "86 patients having surgery",
+          "context": "from stopping the infusion at the end of surgery until fully alert",
+          "source": "liangCip",
+          "quote": "Time to fully alertness (min) 10.4 ± 3.9 10.1 ± 4.7",
+          "also": [
+            {
+              "source": "liangCip",
+              "quote": "the period from the discontinuation of the experimental drugs to full alertness"
+            }
+          ]
         },
         "half_life": {
-          "value": "3.08 ± 2.07",
-          "unit": "hours, elimination half-life",
-          "studied": "18 healthy Chinese participants, non-compartmental analysis, sampling to 24 hours",
-          "source": "bian26",
-          "quote": "the t_1/2_ values were 3.08±2.07 h and 3.58±2.59 h, respectively",
-          "note": [
-            "the second figure is the same participants after pretreatment with voriconazole"
-          ],
+          "value": "1.81 ± 0.431",
+          "unit": "hours",
+          "studied": "48 healthy adults, one dose",
+          "source": "labCyp",
+          "quote": "the mean (SD) half-life was 1.81 (0.431) hours."
+        },
+        "terminal_half_life": {
+          "value": "9.91",
+          "unit": "hours",
+          "studied": "eight healthy volunteers",
+          "context": "after a 12-hour infusion",
+          "source": "huInf21",
+          "quote": "t 1/2 (h) 12.78 (41.7) a , n = 5 9.71 (12.3) 0.171 9.91 (17.3) 10.31 (24.2) 0.747",
+          "also": [
+            {
+              "source": "huInf21",
+              "quote": "Terminal elimination half-life"
+            }
+          ]
+        },
+        "clearance": {
+          "value": "1.63 ± 0.357",
+          "unit": "L/h/kg",
+          "studied": "48 healthy adults, one dose",
+          "source": "labCyp",
+          "quote": "the mean (SD) clearance was 1.63 (0.357) L/h/kg",
           "compare": {
-            "n": 3.08,
-            "unit": "hours",
+            "n": 27.2,
+            "unit": "mL/kg/min",
             "converted": false,
             "comparable": "yes"
           }
         },
-        "clearance": {
-          "value": "66757.44 ± 11,303.77",
-          "unit": "mL/h, total body clearance",
-          "studied": "18 healthy Chinese participants of mean weight 62.1 kg; converted per kilogram at 70 kg as the table reports clearance in mL/h and not per kilogram; the quoted figures are the Cl (mL/h) row of Table 2, read across its cells",
-          "source": "bian26",
-          "quote": "Cl (mL/h) 66757.44±11,303.77 (16.93) 60,342.69±8599.72 (14.25)",
-          "compare": {
-            "n": 15.9,
-            "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "yes"
-          }
-        },
         "volume_of_distribution": {
-          "value": "273325.60 ± 131,137.07",
-          "unit": "mL, volume of distribution",
-          "studied": "18 healthy Chinese participants of mean weight 62.1 kg; converted per kilogram at 70 kg; the quoted figures are the Vd (mL) row of Table 2, read across its cells",
-          "source": "bian26",
-          "quote": "Vd (mL) 273325.60±131,137.07 (47.98) 293,244.04±168,225.04 (57.37)",
-          "compare": {
-            "n": 3.9,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "yes"
-          }
+          "value": "4.19 ± 1.10",
+          "unit": "L/kg",
+          "studied": "48 healthy adults, one dose",
+          "source": "labCyp",
+          "quote": "Cipepofol has a large volume of distribution of 4.19±1.10 L/kg."
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "no protein binding figure in the trial reports opened, and there is no US label to check"
-          ]
+          "value": "about 99",
+          "unit": "percent bound",
+          "studied": "US label",
+          "source": "labCyp",
+          "quote": "Cipepofol is highly protein bound (approximately 99%)",
+          "compare": {
+            "n": 99,
+            "unit": "percent bound",
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "pka": {
           "value": "not found",
           "note": [
-            "no pKa in the trial reports opened, and there is no US label to check"
+            "No pKa in the US label, in PubChem or in the trial reports opened."
           ]
         },
         "mac": {
@@ -4792,83 +4898,99 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "cytochrome P450 and glucuronidation; CYP2B6 the main P450, UGT1A9 the main conjugating enzyme",
+          "value": "Mostly by UGT1A9, which attaches a sugar acid, and by CYP2B6",
           "unit": "-",
-          "studied": "humans, as summarised with citations in the trial report",
-          "source": "bian26",
-          "quote": "CYP2B6 is the main CYP isoform mediating ciprofol metabolism, while CYP1A2, CYP2C9/19 and CYP3A4/5 also contribute to its phase I metabolism",
-          "also": [
-            {
-              "source": "bian26",
-              "quote": "Additionally, UGT1A9 serves as the major UGT isoform responsible for its phase II metabolism."
-            }
-          ],
-          "note": [
-            "the page writes cytochrome P450 as CYP"
-          ]
+          "studied": "US label",
+          "source": "labCyp",
+          "quote": "Cipepofol is extensively metabolized by UGT enzymes (predominantly UGT1A9) and CYP2B6, and to a minor extent, CYP1A2 and CYP2C19."
         },
         "elimination": {
-          "value": "not found",
-          "note": [
-            "the trial reports describe metabolism but print no urinary or faecal recovery figures"
+          "value": "About 85% in urine, as metabolites and not as cipepofol",
+          "unit": "-",
+          "studied": "US label",
+          "source": "labCyp",
+          "quote": "approximately 85% of the administered cipepofol dose was excreted in urine",
+          "also": [
+            {
+              "source": "labCyp",
+              "quote": "While cipepofol is not excreted in the urine, renal excretion is the primary route of elimination for the metabolites."
+            }
           ]
         },
         "target": {
-          "value": "GABA-A receptor, high affinity, prolongs chloride channel opening",
+          "value": "GABA-A receptor",
           "unit": "-",
-          "studied": "mechanism statement in the trial report",
-          "source": "bian26",
-          "quote": "The chiral centre of ciprofol gives it a strong affinity for γ-amino butyric acid type A (GABA_A_) receptors"
+          "studied": "US label",
+          "source": "labCyp",
+          "quote": "the positive modulation of the inhibitory function of the neurotransmitter GABA through ligand-gated GABAA receptors."
         }
       },
       "organs": {
         "heart": {
-          "value": "grade 1 hypotension in 14 of 18 participants, 77.8 percent",
+          "value": "Low blood pressure in 21%",
           "unit": "-",
-          "studied": "18 healthy Chinese participants, single intravenous dose; table of drug-related adverse events; the quoted figures are the Hypotension row of Table 6, read across its cells",
-          "source": "bian26",
-          "quote": "Hypotension 14 14(77.8) 0 0 12 12 (66.7) 0 0",
           "direction": "organ",
-          "note": [
-            "Table 6 reads across as ciprofol grade 1 cases and subjects, then grade 1 and 2 again for ciprofol with voriconazole; the 14 and 77.8 percent are the ciprofol grade 1 cells"
-          ]
+          "studied": "723 patients in three trials",
+          "source": "labCyp",
+          "quote": "Hypotension 155 (21) 90 (25)"
         },
         "lungs": {
-          "value": "one apnoea, one hypoxia and two episodes of tracheal obstruction in 18 participants",
+          "value": "Each breath gets smaller",
           "unit": "-",
-          "studied": "18 healthy Chinese participants, single intravenous dose",
-          "source": "bian26",
-          "quote": "during the administration of ciprofol alone, one episode of apnea, one episode of hypoxia, and two episodes of tracheal obstruction occurred",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "20 adults on a ventilator",
+          "source": "suBreath25",
+          "quote": "there was a significant reduction in VT (390.9, [356.6–511.0] vs. 451.6 [393.5–565.9], p = 0.002)"
         },
         "brain": {
-          "value": "mean minimum bispectral index 41.1",
+          "value": "Bispectral index falls to about 43",
           "unit": "-",
-          "studied": "18 healthy Chinese participants, single intravenous dose, BIS monitoring to 60 minutes",
-          "source": "bian26",
-          "quote": "The mean minimum BIS value (BIS_peak_) was 41.1 and 44.4",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "six healthy men",
+          "source": "labCyp",
+          "quote": "BIS nadir of 42.5 (5.5) at median time of 2.3 minutes."
         },
         "liver": {
-          "value": "not found",
-          "note": [
-            "no hepatic impairment study found through PubMed, and there is no US label to check"
-          ],
-          "direction": "drug"
+          "value": "No important change in mild to moderate liver disease, not recommended in severe",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "US label",
+          "source": "labCyp",
+          "quote": "There were no clinically significant differences in pharmacokinetics or pharmacodynamics (MOAA/S and BIS) of cipepofol in patients with chronic mild to moderate HI",
+          "also": [
+            {
+              "source": "labCyp",
+              "quote": "Use of CYPSEDO in patients with severe HI is not recommended."
+            }
+          ]
         },
         "kidney": {
-          "value": "not found",
-          "note": [
-            "no renal impairment study found through PubMed, and there is no US label to check"
-          ],
-          "direction": "drug"
+          "value": "No important change in mild to moderate kidney disease, not recommended in severe",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "US label",
+          "source": "labCyp",
+          "quote": "There were no clinically significant differences in the pharmacokinetics or pharmacodynamics (MOAA/SBIS) of cipepofol in adult patients with chronic mild to moderate RI",
+          "also": [
+            {
+              "source": "labCyp",
+              "quote": "Use of CYPSEDO in patients with severe RI is not recommended."
+            }
+          ]
         },
         "uterus": {
-          "value": "not found",
-          "note": [
-            "no obstetric or placental transfer data found in the reports opened, and there is no US label to check"
-          ],
-          "direction": "pregnancy"
+          "value": "More pregnancies lost in rats, no malformations in rats or rabbits",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "animals, US label",
+          "source": "labCyp",
+          "quote": "increased resorptions, increased pre- and post-implantation loss, decreased live fetuses",
+          "also": [
+            {
+              "source": "labCyp",
+              "quote": "cipepofol did not cause any fetal malformations in rats or rabbits."
+            }
+          ]
         }
       }
     },
@@ -5613,15 +5735,20 @@ const NUMBERS = {
             "for the intramuscular route the same label says \"Following intramuscular administration to pediatric patients, the onset of sleep occurs in 2 to 10 minutes.\""
           ]
         },
-        "duration": {
-          "value": "set by redistribution, not by elimination",
+        "iv_bolus_duration": {
+          "value": "5 to 7",
+          "unit": "minutes",
+          "studied": "adults, label statement for the induction dose",
+          "context": "of anesthesia",
+          "source": "dmBrev",
+          "quote": "The induction dose usually provides anesthesia for 5 to 7 minutes."
+        },
+        "redistribution": {
+          "value": "Spread to other tissues sets how long a single dose works",
           "unit": "-",
-          "studied": "adults, single dose",
-          "source": "labBre",
-          "quote": "With single doses, the rate of redistribution determines duration of pharmacologic effect.",
-          "note": [
-            "the label adds \"Recovery from methohexital anesthesia is rapid and smooth.\" but gives no recovery time"
-          ]
+          "studied": "label statement for single doses",
+          "source": "dmBrev",
+          "quote": "With single doses, the rate of redistribution determines duration of pharmacologic effect."
         },
         "half_life": {
           "value": "3.22 hours",
@@ -5635,6 +5762,14 @@ const NUMBERS = {
             "converted": false,
             "comparable": "yes"
           }
+        },
+        "terminal_half_life": {
+          "value": "70 to 125",
+          "unit": "minutes",
+          "studied": "healthy volunteers",
+          "context": "after one intravenous infusion",
+          "source": "breimer76",
+          "quote": "The terminal elimination half-life of the drug is relatively short (70-125 min)"
         },
         "clearance": {
           "value": "8.54",
@@ -5650,9 +5785,16 @@ const NUMBERS = {
           }
         },
         "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "not on the Brevital label; Bally 1992 reports half-life and clearance only, and the abstracts of Hudson 1983 and Ghoneim 1985 give no volume"
+          "value": "2.1",
+          "unit": "L/kg at steady state",
+          "studied": "healthy children having minor surgery, after intravenous injection",
+          "source": "bjorkman87",
+          "quote": "the volume of distribution at steady state was 2.1 +/- 0.24 litre kg-1",
+          "also": [
+            {
+              "source": "bjorkman87",
+              "quote": "15 healthy children undergoing minor surgery under inhalation anaesthesia."
+            }
           ]
         },
         "protein_binding": {
@@ -5676,10 +5818,11 @@ const NUMBERS = {
           ]
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "no pKa on the Brevital label"
-          ]
+          "value": "7.82",
+          "unit": "pKa, predicted",
+          "studied": "calculated value quoted in a review",
+          "source": "chirality",
+          "quote": "a pKa (predicted) of 7.82 ± 0.10"
         },
         "mac": {
           "value": "does not apply",
@@ -5708,14 +5851,11 @@ const NUMBERS = {
           "quote": "Excretion occurs via the kidneys through glomerular filtration."
         },
         "target": {
-          "value": "barbiturate anesthetic; no receptor named on the label",
+          "value": "GABA-A receptor, at the chloride channel",
           "unit": "-",
-          "studied": "label Description",
-          "source": "labBre",
-          "quote": "Methohexital sodium is a rapid, ultrashort-acting barbiturate anesthetic.",
-          "note": [
-            "the label states no molecular mechanism, so no receptor is quoted here"
-          ]
+          "studied": "mechanism, as described in a review",
+          "source": "chirality",
+          "quote": "Methohexital binds to the chloride ionophore site of the γ-aminobutyric acid (GABA A )–chloride ionophore receptor complex, thereby enhancing the inhibitory effects"
         }
       },
       "organs": {
@@ -10779,41 +10919,57 @@ const NUMBERS = {
         "onset": {
           "value": "not found",
           "note": [
-            "No onset found for this use in the UK injection and US nasal spray labels."
+            "No onset found for injected esketamine in the UK and Dutch labels, the US label of the nasal spray or the gastroscopy trial of 2019."
           ]
         },
-        "duration": {
-          "value": "not found",
-          "note": [
-            "No duration found for this use in the UK injection and US nasal spray labels."
-          ]
-        },
-        "half_life": {
-          "value": "7 to 12 hours, terminal, after nasal spray",
-          "unit": "-",
-          "studied": "Nasal spray",
-          "source": "rx0",
-          "quote": "2 to 4 hours and a mean terminal half-life (t 1/2 ) that ranged from 7 to 12 hours.",
+        "iv_bolus_duration": {
+          "value": "9",
+          "unit": "minutes",
+          "studied": "16 patients having a gastroscopy, median, range 4 to 15",
+          "route": "Intravenous",
+          "context": "from the injection until fully alert, with an injection and then an infusion of propofol",
+          "source": "wangEsk19",
+          "quote": "Recovery time 9.00 (4.00–15.00) 13.00 (5.00–26.00)",
           "also": [
             {
-              "source": "rx0",
-              "quote": "Elimination After C max was reached following intranasal administration, the decline in plasma esketamine concentrations was biphasic, with rapid decline for the initial 2 to"
+              "source": "wangEsk19",
+              "quote": "defined as the time between the administration of the drug and patient’s modified OAA/S (Observer’s Assessment of Alertness/Sedation Scale) score of 5."
             }
-          ],
-          "compare": {
-            "comparable": "no",
-            "why": "No single value reported"
-          }
+          ]
+        },
+        "redistribution": {
+          "value": "First phase with a half-life of 10 to 15 minutes",
+          "unit": "-",
+          "studied": "after intravenous administration, Dutch label",
+          "source": "eskNL",
+          "quote": "met een halfwaardetijd van 10 - 15 minuten. Deze eerste fase correspondeert klinisch met het anesthetische effect van (S)-(+)-ketamine."
+        },
+        "half_life": {
+          "value": "about 2.5",
+          "unit": "hours",
+          "studied": "Dutch label of the injection",
+          "source": "eskNL",
+          "quote": "De eliminatiehalfwaardetijd van (S)-(+)-ketamine bedraagt ongeveer 2,5 uur"
+        },
+        "terminal_half_life": {
+          "value": "7 to 12",
+          "unit": "hours",
+          "studied": "US label of the nasal spray",
+          "context": "after the nasal spray",
+          "source": "rx0",
+          "quote": "with rapid decline for the initial 2 to 4 hours and a mean terminal half-life (t 1/2 ) that ranged from 7 to 12 hours."
         },
         "clearance": {
-          "value": "About 89 L/h",
-          "unit": "-",
-          "studied": "Intravenous, mean",
-          "source": "rx0",
-          "quote": "The mean clearance of esketamine is approximately 89 L/hour following intravenous administration.",
+          "value": "26.3 ± 3.5",
+          "unit": "mL/kg/min",
+          "studied": "ten healthy young men, computer-controlled infusion",
+          "source": "ihmsen01",
+          "quote": "S(+)-ketamine showed a significantly higher clearance (26.3 +/- 3.5 ml x kg(-1) x min(-1))",
           "compare": {
-            "comparable": "no",
-            "why": "Reported for the whole body, without a weight basis"
+            "n": 26.3,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
           }
         },
         "volume_of_distribution": {
@@ -10841,7 +10997,7 @@ const NUMBERS = {
         "pka": {
           "value": "not found",
           "note": [
-            "No pKa found for this use in the UK injection and US nasal spray labels."
+            "No measured pKa of the S form found in the UK, Dutch, US and European labels."
           ]
         },
         "mac": {
@@ -10928,7 +11084,7 @@ const NUMBERS = {
           "direction": "pregnancy"
         }
       },
-      "plain": "The clearance and distribution figures are for intravenous esketamine. The half-life is for the nasal spray.",
+      "plain": "Clearance and volume are for esketamine given intravenously. Half-life is given twice, once for the injection and once for the nasal spray.",
       "name": "Esketamine",
       "class": "Induction agent",
       "route": "Intravenous or intramuscular for anesthesia"
@@ -12437,7 +12593,6 @@ const NUMBERS = {
     "labSuz2",
     "labSuf2",
     "bovill84",
-    "bian26",
     "labAlf2",
     "labMtd2",
     "labHyd2",
@@ -12521,6 +12676,26 @@ const NUMBERS = {
     "buUK",
     "dmKet",
     "dallimore08",
-    "zanos18"
+    "zanos18",
+    "dmEto",
+    "kaneda11",
+    "oaEto",
+    "hebron83",
+    "dmBrev",
+    "breimer76",
+    "bjorkman87",
+    "chirality",
+    "wangEsk19",
+    "eskNL",
+    "ihmsen01",
+    "liangCip",
+    "labCyp",
+    "huInf21",
+    "suBreath25",
+    "buhrer90",
+    "andersin91",
+    "schuttler20",
+    "dmBya",
+    "dmMidH"
   ]
 };

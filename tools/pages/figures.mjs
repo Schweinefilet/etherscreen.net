@@ -103,7 +103,7 @@ const ROUTES = [
   ['Epidural', /\bepidural/i],
   ['Dental injection', /dental injection/i],
   ['Skin patch', /transdermal|patch/i],
-  ['By mouth', /\boral(?:ly)?\b|by mouth/i]
+  ['Per os', /\boral(?:ly)?\b|by mouth/i]
 ];
 export function routeOf(v, fallback) {
   const text = [v.value, v.unit, v.studied, v.quote].join(' ');

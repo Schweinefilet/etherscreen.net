@@ -9024,6 +9024,411 @@
   "checked": "2026-12-30",
   "ok": true
  },
+ "dmEto": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b7ed5bf8-ba75-44dc-8f81-96b4ad5766be&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "ukHypno": {
+  "url": "https://www.medicines.org.uk/emc/product/9777/smpc",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "ukEtoEmul": {
+  "url": "https://www.medicines.org.uk/emc/product/15214/smpc",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "oaEto": {
+  "url": "https://www.openanesthesia.org/keywords/etomidate/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "rsi26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12711137",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "matchett22": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34904190/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "chanEto12": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22971586/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "guEto15": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25255427/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "komatsu13": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24257383/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "vinclair08": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18092151/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "wagner84": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6325910/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "hebron83": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6340709/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "kaneda11": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20498288/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "reddyCs88": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3181146/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "carlos79": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/455872/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "reddyEx93": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8214699/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "singhEct15": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25634566/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "doenHaem97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9389862/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "wielePg95": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8563446/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "uhmEto24": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36853502/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dmBrev": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=eccd8340-ead3-4363-8902-0c19d33aa2ac&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "breimer76": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/797396/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "bjorkman87": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3426908/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "normand88": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1386636",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "ghoneim85": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4036532/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "duvald91": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2024566/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "borgatta97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9089420/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "avramov95": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7653829/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "todd84": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6496988/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "cunitz78": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/637294/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "choi85": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3920932/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "korttila75": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1163829/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "millar81": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7030121/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "ihmsen01": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11719729/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "wangEsk19": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6902860",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "schmittner07": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17893578/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "chenEsk23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37072569/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "lateiresh26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13639193",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "pfenninger02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11818769/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "passie21": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33487513/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "wangPain21": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33007645/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "sigter09": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19741495/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "zhuPod26": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41086424/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "akhtar24": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38412619/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "niAS25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12096327",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "liuIcu23": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10497206",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "huInf21": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8523013",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "zhuAge26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13357050",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "weiOd22": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9659933",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "suBreath25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11893854",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "restTrial25": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40850061/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "wangKids26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12930602",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dmMidH": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1abda8b8-48a8-4995-af86-39220d1aa240&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dmMidSyr": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a833c24b-6dca-44d7-a0d6-20012fa1ea77&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dmMidRafa": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d7362b4d-68a3-99a0-e053-2995a90a4f60&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dmNayz": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2b29422e-54d5-4a49-8522-e9cf752368c3&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "oaBen": {
+  "url": "https://www.openanesthesia.org/keywords/benzodiazepines/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "buhrer90": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2225714/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "bauer95": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7603229/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "maitre89": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2792170/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "andersin91": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1747397/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "malacrida92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1643892/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "forster82": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6805365/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "albrecht99": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10391668/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "tae14": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24893689/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "bach89": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2919760/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "taipale12": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22542266/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "liMid25": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723499/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dmBya": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "emaBya": {
+  "url": "https://www.ema.europa.eu/en/documents/product-information/byfavo-epar-product-information_en.pdf",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "oaRem": {
+  "url": "https://www.openanesthesia.org/keywords/remimazolam/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "schuttler20": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31972655/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "doi20": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32417976/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "masui22": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35708787/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "soejima23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36355203/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "sugaRem": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39832842/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "heRem": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39262323/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "kempRem": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37727906/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "tsurumi21": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34050439/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "leeRem24": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11205925/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "worth13": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24108261/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
  "news5631ddb8": {
   "url": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
   "checked": "2026-12-28",

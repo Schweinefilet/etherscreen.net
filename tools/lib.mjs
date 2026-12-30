@@ -306,6 +306,10 @@ export function style(t, { entry = true, part = '' } = {}) {
   if (/ {2}/.test(s)) bad.push('double space');
   return bad;
 }
+// The drug pages name a route by its standard term: intravenously, intramuscularly, subcutaneously, per os, rectally, as an infusion.
+const PLAIN_ROUTE =
+  /\bby (?:vein|mouth|muscle|rectum)\b|\b(?:in)?to (?:a|the) (?:vein|muscle|artery)\b|\b(?:inject\w*|given|dose) under the skin\b|\b(?:a|slow|continuous) drip\b/i;
+export const plainRoute = t => (PLAIN_ROUTE.test(bare(t ?? '')) ? [`plain words for a route: ${bare(t).match(PLAIN_ROUTE)[0]}`] : []);
 export const opening = t =>
   bare(t)
     .toLowerCase()

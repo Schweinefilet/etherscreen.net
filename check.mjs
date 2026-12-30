@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { sections } from './tools/pages/drug.mjs';
 import { safetyProblems } from './tools/study-safety.mjs';
 import { count } from './tools/structure.mjs';
-import { KINDS, ROWS, ROOT, load, ledger, entries, slug, style, linksIn, partsOf } from './tools/lib.mjs';
+import { KINDS, ROWS, ROOT, load, ledger, entries, slug, style, plainRoute, linksIn, partsOf } from './tools/lib.mjs';
 
 const d = load(),
   problems = [],
@@ -189,6 +189,15 @@ for (const c of [...d.FIGURES.compare, ...d.FIGURES.compareHome])
   if (d.WORKFORCE[c]?.rate === undefined) bad('figures', `no rate for ${c}`);
 problems.push(...numberProblems(d), ...textProblems(d).map(t => 'number-text: ' + t));
 for (const x of d.NUMBERS.drugs) for (const { v } of rows(x)) for (const a of citations(v)) used.add(a.source);
+// A drug page names routes by their standard terms, in every text it has
+for (const x of d.DRUGS) {
+  const rows = ['drug', 'study'].flatMap(kind => ledger(ROOT, kind, x.id) ?? []);
+  const texts = rows.flatMap(r => [r.text, r.heading, r.note, r.context, r.observation]);
+  for (const issue of [...texts, ...Object.values(d.STUDY_NOTES?.[x.id] ?? {})].flatMap(t => plainRoute(t))) bad('drug-' + x.id, issue);
+}
+for (const t of Object.values(d.NUMBER_TEXT).flatMap(g => (typeof g === 'object' ? Object.entries(g) : [])))
+  for (const issue of plainRoute(typeof t[1] === 'string' ? t[1] : JSON.stringify(t[1]))) bad('number-text ' + t[0], issue);
+
 for (const [id, claims] of Object.entries(d.STUDY ?? {})) {
   const ref = 'study-' + id;
   if (!d.DRUGS.some(x => x.id === id)) bad(ref, 'unknown drug');
