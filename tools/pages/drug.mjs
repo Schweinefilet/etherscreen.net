@@ -210,7 +210,10 @@ export function setup(c) {
       [
         n?.fields.iv_bolus_onset ? 'iv_bolus_onset' : 'onset',
         n?.fields.iv_bolus_duration ? 'iv_bolus_duration' : 'duration',
-        n?.fields.half_life || !n?.fields.terminal_half_life ? 'half_life' : 'terminal_half_life',
+        // The final half-life stands in for a missing one, but not when it was measured after an infusion
+        !n?.fields.half_life && n?.fields.terminal_half_life && !/infusion/.test(n.fields.terminal_half_life.context)
+          ? 'terminal_half_life'
+          : 'half_life',
         'target'
       ].map(figureCell);
 
