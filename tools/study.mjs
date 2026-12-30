@@ -155,7 +155,7 @@ async function check(p, d) {
         if (cites(r).some(c => keys[c.source]?.[2] !== 'A')) bad.push(`${w}: a dose needs grade A sources only`);
         continue;
       }
-      if (!/^[a-z][a-z0-9-]*$/.test(r.id) || ids.has(r.id)) bad.push(`${w}: invalid or repeated id`);
+      if (!/^[a-z][a-z0-9-]*$/.test(r.id) || ids.has(r.id) || r.id === 'dose') bad.push(`${w}: invalid, repeated or reserved id`);
       ids.add(r.id);
       if (!FREE.includes(r.section) || (r.section === 'pris' && x.id !== 'propofol')) bad.push(`${w}: no such box`);
       if (/\[\[/.test(r.text)) bad.push(`${w}: no links in the text. Use "see:"`);

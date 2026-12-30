@@ -821,7 +821,25 @@ const DRUGS = [
   works: "Fentanyl acts on opioid receptors to relieve pain and sedate.",
   dose: `
     Before surgery in adults, 50 to 100 mcg intramuscularly, 30 to 60 minutes ahead.
+
     During minor but painful surgery, 2 mcg/kg in all.
+    In major surgery, 2 to 20 mcg/kg.
+    In open heart surgery and certain longer neurosurgical and orthopedic operations, 20 to 50 mcg/kg.
+
+    In the middle range, 25 to 100 mcg intravenously or intramuscularly as needed.
+    In the high range, from 25 mcg up to half of the first dose.
+
+    Another 50 to 100 mcg, intramuscularly or slowly intravenously over 1 to 2 minutes.
+
+    After surgery, 50 to 100 mcg, which may be repeated in 1 to 2 hours as needed.
+
+    A reduced dose, as low as 2 to 3 mcg/kg.
+
+    To blunt the stress of surgery, 50 to 100 mcg/kg.
+    In certain cases up to 150 mcg/kg may be necessary.
+
+    In ventilated patients, about 1 mcg/kg per minute for the first 10 minutes, then about 0.1 mcg/kg per minute.
+    When patients are to breathe for themselves, lower rates such as 0.05 to 0.08 mcg/kg per minute.
   `,
   spec: {
     short: "FEN, FENT",
@@ -837,7 +855,7 @@ const DRUGS = [
   },
   sources: [
     "labFen", "comer", "fentSeries", "hektJanssen", "asa", "labSubli", "whoEml", "pc3345", "sh37428855",
-    "sh30792614"
+    "sh30792614", "dmFen", "ukFen"
   ]
 },
 {
@@ -981,7 +999,24 @@ const DRUGS = [
   works: "Naloxone competes with opioids for their receptors in the brain and spinal cord.",
   dose: `
     For an opioid overdose in an adult, 0.4 to 2 mg intravenously to start, repeated every 2 to 3 minutes if needed.
+    If 10 mg has brought no response, the diagnosis of an opioid overdose is in question.
+
     For an adult whose breathing is slowed by opioids after surgery, 0.1 to 0.2 mg intravenously every 2 to 3 minutes.
+    Repeat doses may be needed within one to two hours.
+
+    In adults and children, 4 mg as one spray in one nostril.
+    If the person does not respond or relapses, another 4 mg spray every 2 to 3 minutes in the other nostril until help arrives.
+
+    In adults and children, 5 mg to start.
+    If the desired response is missing after 2 or 3 minutes, another 5 mg may follow, and more every 2 to 3 minutes until help arrives.
+
+    In children, usually 0.01 mg/kg intravenously to start.
+    If that is not enough, 0.1 mg/kg may follow.
+
+    In children, steps of 0.005 to 0.01 mg every 2 to 3 minutes, to the degree of reversal wanted.
+
+    In newborns, usually 0.01 mg/kg to start, intravenously, intramuscularly or subcutaneously.
+    It may be repeated as in adults after surgery.
   `,
   spec: {
     short: "NAL, NLX",
@@ -990,13 +1025,13 @@ const DRUGS = [
     aka: "Narcan",
     made: "Jack Fishman and Mozes Lewenstein, patented in 1961",
     who: "Listed in 2025",
-    route: "Intravenous, intramuscular or subcutaneous",
+    route: "Intravenous, intramuscular, subcutaneous or nasal",
     formula: "C19H21NO4",
     form: "Given as the hydrochloride salt. The base is drawn."
   },
   sources: [
     "bupRev", "naltHist", "britchNal", "asa", "labFen", "labMor", "cadthNal", "labNal", "dmNarcan", "whoEml",
-    "pc5284596", "sh32858809", "sh43125603"
+    "pc5284596", "sh32858809", "sh43125603", "dmNalH", "dmNarcanRx", "dmZimhi"
   ]
 },
 {
@@ -1524,7 +1559,29 @@ const DRUGS = [
   works: "Remifentanil switches on opioid receptors, which dulls pain and slows breathing.",
   dose: `
     To start anesthesia in adults, 0.5 to 1 mcg/kg per minute by infusion, with another anesthetic.
+    If the breathing tube is to go in within 8 minutes of the start, a first dose of 1 mcg/kg may be given over 30 to 60 seconds.
     The rate is lowered once the breathing tube is in.
+
+    With isoflurane or propofol, 0.25 mcg/kg per minute, in a range from 0.05 to 2.
+    With nitrous oxide, 0.4 mcg/kg per minute, in a range from 0.1 to 2.
+    Every 2 to 5 minutes the rate can go up by 25 to 100% or down by 25 to 50%.
+    For light anesthesia or a brief surge of surgical stress, an added 1 mcg/kg may be given every 2 to 5 minutes.
+
+    From 1 to 12 years, with halothane, sevoflurane or isoflurane, 0.25 mcg/kg per minute, in a range from 0.05 to 1.3.
+    From birth to 2 months, with nitrous oxide, 0.4 mcg/kg per minute, in a range from 0.4 to 1.
+
+    To begin, 0.1 mcg/kg per minute.
+    Every 5 minutes the rate may change by 0.025 mcg/kg per minute.
+    Rates above 0.2 mcg/kg per minute are linked with fewer than 8 breaths a minute.
+
+    One intravenous dose of 0.5 to 1 mcg/kg over 30 to 60 seconds, 90 seconds before the block.
+    Or an infusion of 0.1 mcg/kg per minute from 5 minutes before the block, lowered to 0.05 after it.
+
+    Over 65, the starting dose is cut by 50%.
+    More than 30% above ideal weight, the starting dose is based on ideal weight.
+
+    To begin, 0.1 to 0.15 mcg/kg per minute.
+    The rate changes in steps of 0.025 mcg/kg per minute, at least 5 minutes apart.
   `,
   spec: {
     short: "REM, REMI",
@@ -1539,7 +1596,7 @@ const DRUGS = [
   },
   sources: [
     "dcUlt", "remi", "remif", "fentSeries", "westRemi", "eganRemi", "whoEml", "pc60815", "sh39294818",
-    "sh41744507"
+    "sh41744507", "dmUltiva", "ukRemi"
   ]
 },
 {
@@ -1643,8 +1700,28 @@ const DRUGS = [
   `,
   dose: `
     For adults on a ventilator, 1 mcg/kg intravenously over 10 minutes, then 0.2 to 0.7 mcg/kg per hour.
+
+    As a first rate the EU label gives 0.7 mcg/kg per hour intravenously, adjusted in steps between 0.2 and 1.4.
+    The rate should not go above 1.4 mcg/kg per hour.
+
     For adults having a procedure, usually the same start, then 0.6 mcg/kg per hour.
+    The rate then runs between 0.2 and 1 mcg/kg per hour.
+    For less invasive procedures such as eye surgery, a start of 0.5 mcg/kg over 10 minutes may be suitable.
     Over 65, the start for a procedure is 0.5 mcg/kg over 10 minutes.
+
+    After 1 mcg/kg over 10 minutes, 0.7 mcg/kg per hour until the tube is secured.
+
+    From 1 month to under 2 years, 1.5 mcg/kg intravenously over 10 minutes to begin.
+    From 2 to under 18 years, 2 mcg/kg over 10 minutes to begin.
+    The maintenance infusion usually starts at 1.5 mcg/kg per hour and runs between 0.5 and 1.5.
+
+    For mild or moderate agitation, 120 mcg to begin.
+    For severe agitation, 180 mcg to begin.
+    If the agitation persists, up to two further doses of half the first, at least 2 hours apart.
+
+    At 65 or more, 120 mcg to begin at any severity, with further doses of 60 mcg and at most 240 mcg in a day.
+
+    One dose of 120 mcg, and another 120 mcg only after at least 12 hours if the agitation returns.
   `,
   spec: {
     short: "DEX",
@@ -1665,7 +1742,7 @@ const DRUGS = [
   },
   sources: [
     "weerink17", "dexHist", "kallioDex", "fdaDex", "vennDex", "khanDex", "labDex", "naltHist", "whoEml",
-    "pc5311068", "sh43097344"
+    "pc5311068", "sh43097344", "emaDex", "dmIgalmi"
   ]
 },
 {
@@ -2157,6 +2234,17 @@ const DRUGS = [
   dose: `
     Against nausea and vomiting in adults, at most 2.5 mg to start, intramuscularly or by slow intravenous injection.
     Another 1.25 mg may follow if needed.
+    For children from 2 to 12 years, at most 0.1 mg/kg to start, depending on age and other clinical factors.
+
+    For adults, 0.625 to 1.25 mg intravenously.
+    Over 65, or with kidney or liver disease, 0.625 mg.
+    From 2 to 18 years, 10 to 50 mcg/kg, up to 1.25 mg.
+    The dose may be repeated every 6 hours as required.
+
+    For each milligram of morphine, 15 to 50 mcg, and at most 5 mg in a day.
+
+    As a single dose, 2.5 to 5 mg intravenously or intramuscularly.
+    A further dose waits at least 20 minutes, and the total stays at or below 20 mg in 24 hours.
   `,
   spec: {
     short: "DRO, DPD",
@@ -2170,7 +2258,7 @@ const DRUGS = [
   },
   sources: [
     "edDrop", "labDrop", "hektJanssen", "asa", "banFifty", "opioidHist", "bissNla", "alon92", "apsfDrop",
-    "jackDrop", "amisul", "whoEml", "pc3168", "sh28505233", "sh8214666"
+    "jackDrop", "amisul", "whoEml", "pc3168", "sh28505233", "sh8214666", "dmDropAR", "ieDrop", "nzDrop"
   ]
 },
 {
@@ -2845,6 +2933,29 @@ const DRUGS = [
   dose: `
     After general anesthesia in adults, 0.2 mg intravenously over 15 seconds.
     If the patient is not awake enough, the same dose can be repeated at 60-second intervals, up to 1 mg in total.
+    Most patients respond to 0.6 to 1 mg in total.
+
+    After sedation in adults, 0.2 mg intravenously over 15 seconds.
+    If the patient is still not awake enough after a further 45 seconds, 0.2 mg more, which can be repeated each minute up to 1 mg in total.
+
+    Further doses at 20-minute intervals, each no more than 1 mg given at 0.2 mg per minute.
+    No more than 3 mg in any one hour.
+
+    To start, 0.2 mg intravenously over 30 seconds.
+    If the patient is not awake enough after another 30 seconds, 0.3 mg over 30 seconds.
+    Then 0.5 mg over 30 seconds at 1-minute intervals, up to 3 mg in total.
+    On rare occasions a patient who has responded in part at 3 mg may need up to 5 mg.
+    If the patient has not responded 5 minutes after a total of 5 mg, benzodiazepines are probably not the main cause.
+    If sleepiness returns, up to 1 mg at 0.5 mg per minute can be repeated every 20 minutes, with no more than 3 mg in any one hour.
+
+    A slower rate of 0.1 mg per minute and a lower total.
+
+    In children over 1 year, 0.01 mg/kg over 15 seconds, and no more than 0.2 mg.
+    The same dose can be repeated each minute up to four more times, to a total of 0.05 mg/kg or 1 mg, whichever is lower.
+
+    In anesthesia, 0.2 mg over 15 seconds, then 0.1 mg at 60-second intervals where necessary, up to 1 mg in total.
+    In intensive care or unexplained unconsciousness, 0.3 mg to start, repeated until the patient wakes or up to 2 mg in total.
+    If drowsiness recurs, further doses or an infusion of 0.1 to 0.4 mg per hour.
   `,
   spec: {
     short: "FMZ, FLU",
@@ -2858,7 +2969,8 @@ const DRUGS = [
     formula: "C15H14FN3O3"
   },
   sources: [
-    "labFlum", "labDiaz", "hunkeler93", "fdaRomazicon", "whoEml", "pc3373", "sh39888422", "sh40049390"
+    "labFlum", "labDiaz", "hunkeler93", "fdaRomazicon", "whoEml", "pc3373", "sh39888422", "sh40049390",
+    "dmFlum", "nzFlum"
   ]
 },
 {

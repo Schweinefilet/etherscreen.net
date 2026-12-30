@@ -915,52 +915,74 @@ const NUMBERS = {
       "name": "Fentanyl",
       "class": "Opioid",
       "route": "Intravenous or intramuscular",
-      "plain": "Fentanyl is the strong painkiller given during almost every operation. In the doses used in theatre it is short acting, and it slows breathing.",
+      "plain": "Fentanyl is a strong opioid given intravenously for pain during surgery. A single small dose is short acting, and it slows breathing.",
       "fields": {
-        "onset": {
+        "iv_bolus_onset": {
           "value": "almost immediate",
           "unit": "-",
-          "studied": "intravenous injection in adults; endpoint, onset of clinical action as stated in Pharmacodynamics (Section 12.2) of the US label; the same section notes maximal analgesic and respiratory depressant effect is later",
-          "source": "fentanyl-citrate-inj-fda-12-2023",
+          "studied": "intravenous injection, as the label states it. The strongest pain relief may come several minutes later",
+          "route": "Intravenous",
+          "source": "dmFen",
           "quote": "The onset of action of fentanyl is almost immediate when the drug is given intravenously",
-          "note": [
-            "the label's own figure, for another route, was: 7 to 8 minutes by muscle"
+          "also": [
+            {
+              "source": "dmFen",
+              "quote": "however, the maximal analgesic effect may not be noted for several minutes."
+            }
           ]
         },
-        "duration": {
-          "value": "30 to 60 minutes",
-          "unit": "of analgesia",
-          "studied": "adults, a single intravenous dose of up to 100 mcg",
-          "source": "labFen",
-          "quote": "The usual duration of action of the analgesic effect is 30 to 60 minutes after a single intravenous dose of up to 100 mcg"
+        "iv_bolus_duration": {
+          "value": "30 to 60",
+          "unit": "minutes of pain relief",
+          "studied": "after a single small intravenous dose, as the label states it",
+          "route": "Intravenous",
+          "source": "dmFen",
+          "quote": "The usual duration of action of the analgesic effect is 30 to 60 minutes after a single intravenous dose"
         },
-        "half_life": {
+        "brain_equilibration": {
+          "value": "6.4",
+          "unit": "minutes",
+          "studied": "six patients, by electroencephalogram",
+          "context": "half-time between the serum and the site of action",
+          "source": "scott85",
+          "quote": "(half-time = 6.4 +/- 1.3 min; mean +/- SD) than with alfentanil (half-time = 1.1 +/- 0.3 min)."
+        },
+        "redistribution": {
+          "value": "13",
+          "unit": "minutes",
+          "studied": "as the label states it",
+          "source": "dmFen",
+          "quote": "It has a distribution time of 1.7 minutes and redistribution time of 13 minutes."
+        },
+        "terminal_half_life": {
           "value": "219",
-          "unit": "minutes, terminal elimination",
-          "studied": "seven healthy male volunteers given 3.2 or 6.4 mcg/kg",
+          "unit": "minutes",
+          "studied": "seven healthy men",
+          "context": "after one intravenous dose",
           "source": "mcclain80",
-          "quote": "the terminal elimination phase of fentanyl from the body was slow (t1/2 beta = 219 min)",
+          "quote": "the terminal elimination phase of fentanyl from the body was slow (t1/2 beta = 219 min)"
+        },
+        "clearance": {
+          "value": "10.8",
+          "unit": "mL/kg/min",
+          "studied": "control patients with normal liver and kidneys, under general anesthesia",
+          "source": "haberer82",
+          "quote": "total plasma clearance (Cl) as 10.8 ml min-1 kg-1",
           "compare": {
-            "n": 3.65,
-            "unit": "hours",
-            "converted": true,
+            "n": 10.8,
+            "unit": "mL/kg/min",
+            "converted": false,
             "comparable": "yes"
           }
         },
-        "clearance": {
-          "value": "not found",
-          "note": [
-            "the label states high first-pass clearance but gives no value; McClain 1980 gives none for humans either"
-          ]
-        },
         "volume_of_distribution": {
-          "value": "4",
-          "unit": "L/kg",
-          "studied": "general population on the label",
-          "source": "labFen",
-          "quote": "The volume of distribution for fentanyl is 4 L/kg.",
+          "value": "2.27",
+          "unit": "L/kg at steady state",
+          "studied": "seven adults aged 18 to 41, under general anesthesia",
+          "source": "singleton88",
+          "quote": "Volume of distribution at steady-state (VDss) was smaller in elderly patients (1.36 +/- 0.44 v. 2.27 +/- 0.82 litre kg-1).",
           "compare": {
-            "n": 4,
+            "n": 2.27,
             "unit": "L/kg",
             "converted": false,
             "comparable": "yes"
@@ -1025,11 +1047,11 @@ const NUMBERS = {
           ]
         },
         "target": {
-          "value": "opioid agonist",
+          "value": "mu opioid receptor, agonist",
           "unit": "-",
-          "studied": "mechanism; the label names no receptor subtype",
-          "source": "labFen",
-          "quote": "Fentanyl is an opioid agonist whose principal actions of therapeutic value are analgesic and sedation."
+          "studied": "review of the receptor pharmacology",
+          "source": "comer",
+          "quote": "via activation of the mu opioid receptor (MOR) with low affinity for delta and kappa opioid receptors."
         },
         "peak_respiratory_depression": {
           "value": "5 to 15 minutes",
@@ -1065,20 +1087,20 @@ const NUMBERS = {
           "direction": "organ"
         },
         "liver": {
-          "value": "the label advises caution in liver dysfunction, and gives no figures",
+          "value": "half-life and clearance not significantly changed",
           "unit": "-",
-          "studied": "patients with liver dysfunction",
-          "source": "labFen",
-          "quote": "Fentanyl Citrate Injection should be administered with caution to patients with liver dysfunction",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with cirrhosis, under general anesthesia",
+          "source": "haberer82",
+          "quote": "No significant change was observed in patients with cirrhosis: T1/2 beta was 304 min"
         },
         "kidney": {
-          "value": "substantially excreted by the kidney; caution in kidney dysfunction",
+          "value": "clearance can fall markedly",
           "unit": "-",
-          "studied": "patients with kidney dysfunction",
-          "source": "labFen",
-          "quote": "Fentanyl is known to be substantially excreted by the kidney",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "eight patients receiving a kidney transplant",
+          "source": "koehntop97",
+          "quote": "Marked decreases in fentanyl clearance do occur in these patients"
         },
         "uterus": {
           "value": "can prolong labor by weakening contractions",
@@ -2744,74 +2766,104 @@ const NUMBERS = {
       "route": "Into a vein, a muscle or under the skin",
       "plain": "Naloxone is the rescue drug that reverses an opioid overdose within a couple of minutes. It can wear off before the opioid does, so the danger may come back.",
       "fields": {
-        "onset": {
-          "value": "within two minutes",
+        "iv_bolus_onset": {
+          "value": "generally within 2",
           "unit": "minutes",
-          "studied": "intravenous administration, onset of opioid reversal; slower by the subcutaneous and intramuscular routes",
-          "source": "labNal2",
-          "quote": "When naloxone HCl is administered intravenously, the onset of action is generally apparent within two minutes.",
+          "studied": "US label",
+          "route": "Intravenous",
+          "context": "after injection, for opioid reversal",
+          "source": "dmNalH",
+          "quote": "When naloxone hydrochloride is administered intravenously, the onset of action is generally apparent within two minutes"
+        },
+        "iv_bolus_duration": {
+          "value": "118",
+          "unit": "minutes",
+          "studied": "12 healthy volunteers on a steady infusion of remifentanil",
+          "route": "Intravenous",
+          "context": "of reversal, measured by the width of the pupils",
+          "source": "saariNal",
+          "quote": "the duration of action of this dose was 118 min",
           "also": [
             {
-              "source": "labNal2",
-              "quote": "The time to onset of action is shorter for intravenous compared to subcutaneous or intramuscular routes of administration."
+              "source": "saariNal",
+              "quote": "a full reversal of the opioid effect was achieved within 3 min by 1 mg naloxone intravenously."
+            },
+            {
+              "source": "saariNal",
+              "quote": "used target-controlled infusion of remifentanil to enable effect studies of naloxone in 12 volunteers."
             }
           ]
         },
-        "duration": {
-          "value": "may be shorter than that of the opioid being reversed",
-          "unit": "-",
-          "studied": "adults, reversal of opioid depression",
-          "source": "labNal2",
-          "quote": "The duration of action of most opioids may exceed that of naloxone HCl",
-          "also": [
-            {
-              "source": "labNal2",
-              "quote": "resulting in a return of respiratory and/or central nervous system depression after an initial improvement in symptoms."
-            }
-          ]
+        "brain_equilibration": {
+          "value": "6.5",
+          "unit": "minutes",
+          "studied": "healthy volunteers given buprenorphine, model",
+          "context": "half-life of spread to the site of action",
+          "source": "saariNal",
+          "quote": "the latter with a half-life of biophase distribution of 6.5 min."
         },
         "half_life": {
-          "value": "1.46 hours in healthy adults; 3.1 hours in neonates",
-          "unit": "hours",
-          "studied": "healthy adults, mean plasma half-life; the neonatal figure is from a separate study on the ZIMHI label",
-          "source": "labNal2",
-          "quote": "The mean plasma half-life of naloxone in healthy adults was 1.46 hours (14.1%CV)",
+          "value": "64",
+          "unit": "minutes",
+          "studied": "nine healthy volunteers, mean",
+          "route": "Intravenous",
+          "context": "from 20 minutes to two hours after one dose",
+          "source": "ngai76",
+          "quote": "From 20 minutes to two hours after injection, the  calculated mean serum half-life of naloxone was 64 minutes.",
           "also": [
             {
-              "source": "labZim",
-              "quote": "In a neonatal study of naloxone injection, the mean (± SD) plasma half-life was observed to be 3.1 (± 0.5) hours."
+              "source": "ngai76",
+              "quote": "in nine healthy volunteers"
             }
-          ],
+          ]
+        },
+        "clearance": {
+          "value": "about 2 to 3.7",
+          "unit": "L/min",
+          "studied": "small early studies and a recent one, as given in a review",
+          "route": "Intravenous",
+          "source": "saariNal",
+          "quote": "A total clearance of about 2000 ml/min and a volume of distribution of 200 l was found in the early studies",
+          "also": [
+            {
+              "source": "saariNal",
+              "quote": "volume of distribution of 482 l and total clearance of 3656 ml/min were reported more recently"
+            }
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "about 200 to 482",
+          "unit": "L",
+          "studied": "small early studies and a recent one, as given in a review",
+          "route": "Intravenous",
+          "source": "saariNal",
+          "quote": "A total clearance of about 2000 ml/min and a volume of distribution of 200 l was found in the early studies",
+          "also": [
+            {
+              "source": "saariNal",
+              "quote": "volume of distribution of 482 l and total clearance of 3656 ml/min were reported more recently"
+            }
+          ]
+        },
+        "protein_binding": {
+          "value": "about 46",
+          "unit": "percent bound",
+          "studied": "plasma of 18 healthy adults, from 54.0% free",
+          "source": "asali84",
+          "quote": "Percent free naloxone in adult  (means = 54.0) was lower (p less than 0.01) than in foetal (means = 61.5)  plasma.",
           "compare": {
-            "n": 1.46,
-            "unit": "hours",
+            "n": 46,
+            "unit": "percent bound",
             "converted": false,
             "comparable": "yes"
           }
         },
-        "clearance": {
-          "value": "not found",
-          "note": [
-            "neither the kaleo naloxone injection label nor the ZIMHI label gives a clearance value"
-          ]
-        },
-        "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "neither the kaleo naloxone injection label nor the ZIMHI label gives a volume of distribution"
-          ]
-        },
-        "protein_binding": {
-          "value": "not found",
-          "note": [
-            "the labels say only that plasma protein binding occurs but is relatively weak; no percentage is given"
-          ]
-        },
         "pka": {
-          "value": "not found",
-          "note": [
-            "not stated on either naloxone label opened here"
-          ]
+          "value": "7.94",
+          "unit": "-",
+          "studied": "ChEMBL value, as given in a review",
+          "source": "saariNal",
+          "quote": "7.94 ChEMBL"
         },
         "mac": {
           "value": "does not apply",
@@ -2852,14 +2904,11 @@ const NUMBERS = {
           ]
         },
         "target": {
-          "value": "opioid receptors, for which it competes",
+          "value": "Opioid receptors, the mu receptor above all",
           "unit": "-",
-          "studied": "mechanism of action",
-          "source": "labNal2",
-          "quote": "Naloxone HCl is an opioid antagonist that antagonizes opioid effects by competing for the same receptor sites.",
-          "note": [
-            "the label does not name the mu receptor"
-          ]
+          "studied": "laboratory evidence, US label",
+          "source": "dmNalH",
+          "quote": "competing for the mu, kappa, and sigma opiate receptor sites in the CNS, with the greatest affinity for the mu receptor."
         }
       },
       "organs": {
@@ -2903,18 +2952,20 @@ const NUMBERS = {
           ]
         },
         "liver": {
-          "value": "not found",
-          "note": [
-            "neither label gives hepatic impairment data; only a geriatric statement mentions decreased hepatic function"
-          ],
-          "direction": "drug"
+          "value": "exposure about 14 times as high in severe liver disease",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "one sublingual tablet with buprenorphine",
+          "source": "nasser15",
+          "quote": "1401.9 % [707.6-2777.5] and 1129.8 %  [577.2-2211.4] for naloxone."
         },
         "kidney": {
-          "value": "not found",
-          "note": [
-            "neither label gives renal impairment data"
-          ],
-          "direction": "drug"
+          "value": "safety and effect not established in controlled trials",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients with kidney disease, US label",
+          "source": "dmNalH",
+          "quote": "in patients with renal insufficiency/failure have not been established in well-controlled clinical trials."
         },
         "uterus": {
           "value": "readily crosses the placenta",
@@ -3726,15 +3777,8 @@ const NUMBERS = {
       "name": "Remifentanil",
       "class": "Opioid",
       "route": "Intravenous",
-      "plain": "Remifentanil is a very strong painkiller given by drip during an operation. Enzymes in the blood destroy it almost as fast as it arrives, so it stops working within minutes of the drip being switched off.",
+      "plain": "Remifentanil is a very strong opioid given intravenously as an infusion during an operation. Enzymes in the blood and tissues destroy it almost as fast as it arrives, so it stops working within minutes of the end of the infusion.",
       "fields": {
-        "onset": {
-          "value": "blood-brain equilibration half-time of 1 ± 1 minutes",
-          "unit": "minutes",
-          "studied": "humans, intravenous, blood-brain equilibration half-time",
-          "source": "labRem",
-          "quote": "ULTIVA in humans has a rapid blood-brain equilibration half-time of 1 ± 1 minutes (mean ± SD) and a rapid onset of action."
-        },
         "duration": {
           "value": "recovery within 5 to 10 minutes",
           "unit": "after the infusion stops",
@@ -3748,24 +3792,29 @@ const NUMBERS = {
             }
           ]
         },
-        "half_life": {
-          "value": "10 to 20 minutes",
-          "unit": "terminal elimination half-life",
-          "studied": "adults, intravenous",
-          "source": "labRem",
-          "quote": "a terminal elimination half-life of 10 to 20 minutes",
-          "also": [
-            {
-              "source": "labRem",
-              "quote": "(context-sensitive half-times) which is approximately 3 to 6 minutes."
-            }
-          ],
-          "compare": {
-            "n": 0.25,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          }
+        "brain_equilibration": {
+          "value": "1",
+          "unit": "minutes",
+          "studied": "humans, as the label states it",
+          "context": "half-time between blood and brain",
+          "source": "dmUltiva",
+          "quote": "ULTIVA in humans has a rapid blood-brain equilibration half-time of 1 ± 1 minutes (mean ± SD) and a rapid onset of action."
+        },
+        "terminal_half_life": {
+          "value": "10 to 20",
+          "unit": "minutes",
+          "studied": "as the label states it",
+          "context": "after an intravenous dose given over one minute",
+          "source": "dmUltiva",
+          "quote": "a slower distribution half-life of 6 minutes, and a terminal elimination half-life of 10 to 20 minutes."
+        },
+        "context_sensitive_half_time": {
+          "value": "3.2",
+          "unit": "minutes",
+          "studied": "volunteers",
+          "context": "after a three-hour infusion",
+          "source": "kapila95",
+          "quote": "The measured pharmacokinetic context-sensitive half-time for remifentanil after a 3-h infusion was 3.2 +/- 0.9 min"
         },
         "clearance": {
           "value": "approximately 40",
@@ -3861,15 +3910,12 @@ const NUMBERS = {
       },
       "organs": {
         "heart": {
-          "value": "peripheral vasodilation, which may result in orthostatic hypotension or syncope",
+          "value": "dose-dependent fall in blood pressure and heart rate",
           "unit": "-",
-          "studied": "adults, intravenous",
-          "source": "labRem",
-          "quote": "Remifentanil produces peripheral vasodilation which may result in orthostatic hypotension or syncope.",
           "direction": "organ",
-          "note": [
-            "the label also reports bradycardia, in the Hemodynamics subsection, in a sentence not quoted here"
-          ]
+          "studied": "premedicated patients under anesthesia",
+          "source": "dmUltiva",
+          "quote": "cause dose-dependent hypotension and bradycardia."
         },
         "lungs": {
           "value": "dose-related respiratory depression by action on brain stem respiratory centres",
@@ -4159,46 +4205,60 @@ const NUMBERS = {
       "plain": "Dexmedetomidine calms and settles patients without taking away their breathing. People sedated with it can usually still be woken and will answer when spoken to.",
       "fields": {
         "onset": {
-          "value": "not found",
-          "note": [
-            "the US label prints no time to onset of sedation; it gives only a distribution half-life of about 6 minutes, which is a kinetic figure and not an onset of effect"
+          "value": "15 to 20",
+          "unit": "minutes",
+          "studied": "patients treated for vascular malformations of the face under local anesthesia",
+          "route": "Intravenous",
+          "source": "zhang13",
+          "quote": "In group IV, the onset of sedation was 15 to 20 minutes.",
+          "also": [
+            {
+              "source": "zhang13",
+              "quote": "Patients with facial vascular malformation scheduled for electrochemotherapy under local anesthesia"
+            }
           ]
         },
         "duration": {
-          "value": "not found",
-          "note": [
-            "the US label prints no time to recovery or time until patients are arousable after the infusion stops"
-          ]
+          "value": "about 1",
+          "unit": "hour",
+          "studied": "the EU label does not name them",
+          "context": "time to recovery after its use",
+          "source": "emaDex",
+          "quote": "The time to recovery after the use of dexmedetomidine was reported to be approximately one hour."
         },
-        "half_life": {
-          "value": "approximately 2 hours",
-          "unit": "terminal elimination half-life",
-          "studied": "healthy adults, intravenous",
-          "source": "labDex2",
-          "quote": "The terminal elimination half-life (t1/2) of dexmedetomidine is approximately 2 hours",
+        "terminal_half_life": {
+          "value": "about 2",
+          "unit": "hours",
+          "studied": "adults",
+          "route": "Intravenous",
+          "context": "after intravenous administration",
+          "source": "labDex",
+          "quote": "a terminal elimination half-life (t1/2) of approximately 2 hours",
           "also": [
             {
-              "source": "labDex2",
-              "quote": "a rapid distribution phase with a distribution half-life (t1/2) of approximately 6 minutes"
+              "source": "labDex",
+              "quote": "Following intravenous administration to adults, dexmedetomidine exhibits the following pharmacokinetic parameters"
             }
-          ],
-          "compare": {
-            "n": 2,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+          ]
+        },
+        "context_sensitive_half_time": {
+          "value": "4 to 250",
+          "unit": "minutes",
+          "studied": "a review, group not named",
+          "context": "after infusions of 10 minutes and of 8 hours",
+          "source": "kaur11",
+          "quote": "Context-sensitive half life ranges from 4 minutes after a 10-minute infusion to 250 minutes after an 8-hour infusion."
         },
         "clearance": {
-          "value": "approximately 39",
+          "value": "about 39",
           "unit": "L/h",
-          "studied": "healthy adults; converted per kilogram at 70 kg",
-          "source": "labDex2",
-          "quote": "Clearance is estimated to be approximately 39 L/h.",
+          "studied": "adults, mean weight 72 kg",
+          "source": "labDex",
+          "quote": "Clearance is estimated to be approximately 39 L/h. The mean body weight associated with this clearance estimate was 72 kg.",
           "compare": {
-            "n": 9.29,
+            "n": 9.03,
             "unit": "mL/kg/min",
-            "converted": true,
+            "converted": false,
             "comparable": "yes"
           }
         },
@@ -4271,13 +4331,20 @@ const NUMBERS = {
           ]
         },
         "elimination": {
-          "value": "4 percent of radioactivity in the faeces, the rest in the urine",
+          "value": "95% of the radioactivity in the urine and 4% in the feces, almost all of it as breakdown products",
           "unit": "-",
-          "studied": "radiolabel study, recovery over nine days",
-          "source": "labDex2",
-          "quote": "was recovered in the urine and 4% in the feces.",
-          "note": [
-            "the earlier clause of the same sentence reads: after nine days an average of 95% of the radioactivity"
+          "studied": "adults given a radioactive dose, over nine days",
+          "source": "labDex",
+          "quote": "after nine days an average of 95% of the radioactivity",
+          "also": [
+            {
+              "source": "labDex",
+              "quote": "was recovered in the urine and 4% in the feces."
+            },
+            {
+              "source": "labDex",
+              "quote": "No unchanged dexmedetomidine was detected in the urine."
+            }
           ]
         },
         "target": {
@@ -4311,18 +4378,18 @@ const NUMBERS = {
           "direction": "organ"
         },
         "lungs": {
-          "value": "no evidence of respiratory depression",
+          "value": "no evidence of respiratory depression at the recommended rates",
           "unit": "-",
-          "studied": "adults, intravenous infusion",
-          "source": "labDex2",
-          "quote": "there was no evidence of respiratory depression when PRECEDEX was administered by intravenous infusion",
+          "direction": "organ",
+          "studied": "ten healthy volunteers",
+          "source": "labDex",
+          "quote": "In a study in healthy adult volunteers (N = 10), respiratory rate and oxygen saturation remained within normal limits",
           "also": [
             {
-              "source": "ebert00",
-              "quote": "Respiratory variables were minimally changed during infusions, whereas acid-base was unchanged."
+              "source": "labDex",
+              "quote": "there was no evidence of respiratory depression when PRECEDEX was administered by intravenous infusion at doses within the recommended dose range"
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "brain": {
           "value": "sedation from which patients can be roused; recall and recognition fall",
@@ -4357,10 +4424,10 @@ const NUMBERS = {
         "uterus": {
           "value": "crosses the placenta",
           "unit": "-",
-          "studied": "obstetrics; animal and human data",
-          "source": "labDex2",
-          "quote": "Available data indicate that dexmedetomidine crosses the placenta.",
-          "direction": "pregnancy"
+          "direction": "pregnancy",
+          "studied": "published data in pregnant women",
+          "source": "labDex",
+          "quote": "Available data indicate that dexmedetomidine crosses the placenta."
         }
       }
     },
@@ -5939,20 +6006,19 @@ const NUMBERS = {
             "the same label adds that \"alteration of alertness may persist for as long as twelve hours\""
           ]
         },
-        "half_life": {
-          "value": "103.8 minutes",
-          "unit": "mean elimination half-life (t1/2 beta)",
-          "studied": "ten anesthetized adult patients, intravenous bolus",
+        "terminal_half_life": {
+          "value": "103.8",
+          "unit": "minutes",
+          "studied": "ten anesthetized patients",
+          "route": "Intravenous",
+          "context": "after one intravenous dose",
           "source": "fischler86",
           "quote": "The mean elimination half-life, t 1/2 beta was 103.8 +/- 20.2 min.",
-          "compare": {
-            "n": 1.73,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          },
-          "note": [
-            "the authors note that \"The short terminal half-life of droperidol does not correlate with the well-known, relatively prolonged duration of its pharmacologic action.\""
+          "also": [
+            {
+              "source": "fischler86",
+              "quote": "in ten anesthetized patients receiving an intravenous bolus dose"
+            }
           ]
         },
         "clearance": {
@@ -5969,23 +6035,18 @@ const NUMBERS = {
           }
         },
         "volume_of_distribution": {
-          "value": "2.04",
-          "unit": "L/kg, total apparent volume of distribution (Vd beta)",
-          "studied": "ten anesthetized adult patients",
-          "source": "fischler86",
-          "quote": "the total apparent volume of distribution (Vd beta) was 2.04 +/- 0.50 l/kg",
-          "compare": {
-            "n": 2.04,
-            "unit": "L/kg",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "value": "103",
+          "unit": "L at steady state",
+          "studied": "42 surgical patients",
+          "source": "lehmann88",
+          "quote": "the overall mean elimination half-life was 127 min, Vdss 103 litre and the plasma clearance 732 ml min-1."
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "not stated on the INAPSINE label or on the generic droperidol label on DailyMed; Cressman 1973, the primary disposition study, has no abstract available through the PubMed connector"
-          ]
+          "value": "85 to 90",
+          "unit": "percent bound",
+          "studied": "the Irish label does not say in whom",
+          "source": "ieDrop",
+          "quote": "Plasma protein binding amounts to 85–90%."
         },
         "pka": {
           "value": "7.46",
@@ -6013,26 +6074,25 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "not found",
-          "note": [
-            "the INAPSINE label and the generic droperidol label give no metabolic pathway; the label mentions metabolism only inside its caution about liver and kidney dysfunction"
-          ]
+          "value": "in the liver, mainly by CYP1A2 and CYP3A4 and less by CYP2C19, to breakdown products without the drug’s effect",
+          "unit": "-",
+          "studied": "people, group not named",
+          "source": "ieDrop",
+          "quote": "by cytochrome P450 isoenzymes 1A2 and 3A4, and to a lesser extent by 2C19. The metabolites are devoid of neuroleptic activity."
         },
         "elimination": {
-          "value": "not found",
-          "note": [
-            "neither droperidol label gives an elimination route or any urinary or fecal percentage"
-          ]
+          "value": "75% through the kidneys, of which 1% as unchanged drug, and 11% in the feces",
+          "unit": "-",
+          "studied": "people, group not named",
+          "source": "ieDrop",
+          "quote": "75% is excreted via the kidneys. Only 1% of the active substance is excreted unchanged with urine, and 11% with faeces."
         },
         "target": {
-          "value": "mild alpha-adrenergic blockade; no dopamine receptor named on the label",
+          "value": "dopamine receptors, blocked, and weakly alpha-1 receptors",
           "unit": "-",
-          "studied": "label Clinical Pharmacology",
-          "source": "labInap",
-          "quote": "It produces mild alpha-adrenergic blockade",
-          "note": [
-            "neither droperidol label opened mentions dopamine receptors, so no dopamine target is quoted here"
-          ]
+          "studied": "Irish label, pharmacology",
+          "source": "ieDrop",
+          "quote": "Its pharmacologic profile is characterised mainly by dopamine-blocking and weak α1-adrenolytic effects."
         }
       },
       "organs": {
@@ -6048,14 +6108,17 @@ const NUMBERS = {
           ]
         },
         "lungs": {
-          "value": "laryngospasm and bronchospasm, as less common reactions",
+          "value": "response to carbon dioxide unchanged on average, but halved in one of eight",
           "unit": "-",
-          "studied": "adults",
-          "source": "labInap",
-          "quote": "laryngospasm, and bronchospasm.",
           "direction": "organ",
-          "note": [
-            "the label describes no respiratory depression of its own"
+          "studied": "eight healthy volunteers",
+          "source": "proko83",
+          "quote": "individual variations in response were present, one subject showing significant (approximately 50%) depression of respiratory drive.",
+          "also": [
+            {
+              "source": "proko83",
+              "quote": "There were no significant differences in the mean slopes"
+            }
           ]
         },
         "brain": {
@@ -8877,38 +8940,37 @@ const NUMBERS = {
       "route": "Intravenous",
       "plain": "Flumazenil is given into a vein to wake someone whose sedation from a calming drug has gone too deep. It wears off faster than the drug it is reversing, so the sleepiness can come back.",
       "fields": {
-        "onset": {
-          "value": "reversal usually evident within 1 to 2 minutes; peak effect at 6 to 10 minutes",
-          "unit": "after the injection is completed",
-          "studied": "adults, intravenous, reversal of benzodiazepine sedation",
-          "source": "labRom",
-          "quote": "The onset of reversal is usually evident within 1 to 2 minutes after the injection is completed.",
-          "also": [
-            {
-              "source": "labRom",
-              "quote": "Eighty percent response will be reached within 3 minutes, with the peak effect occurring at 6 to 10 minutes."
-            }
-          ]
+        "iv_bolus_onset": {
+          "value": "usually 1 to 2",
+          "unit": "minutes",
+          "studied": "patients who had usual sedating doses of a benzodiazepine, US label",
+          "route": "Intravenous",
+          "context": "after the end of the injection, until reversal shows",
+          "source": "dmFlum",
+          "quote": "The onset of reversal is usually evident within 1 to 2 minutes after the injection is completed."
         },
         "duration": {
-          "value": "no fixed figure printed; the duration of reversal tracks the plasma concentration of the sedating benzodiazepine",
-          "unit": "-",
-          "studied": "adults, intravenous, duration and degree of reversal",
-          "source": "labRom",
-          "quote": "The duration and degree of reversal are related to the plasma concentration of the sedating benzodiazepine"
+          "value": "2 to 3",
+          "unit": "hours",
+          "studied": "benzodiazepine effects held off, as given in a review",
+          "route": "Intravenous",
+          "source": "klotz88",
+          "quote": "The limited duration of  benzodiazepine-antagonistic action of flumazenil (2 to 3 hours)"
         },
-        "half_life": {
-          "value": "initial distribution half-life 4 to 11 minutes, terminal half-life 40 to 80 minutes",
+        "redistribution": {
+          "value": "First phase with a half-life of 4 to 11 minutes",
+          "unit": "-",
+          "studied": "after intravenous administration, US label",
+          "source": "dmFlum",
+          "quote": "with an initial distribution half-life of 4 to 11 minutes and a terminal half-life of 40 to 80 minutes."
+        },
+        "terminal_half_life": {
+          "value": "40 to 80",
           "unit": "minutes",
-          "studied": "intravenous administration; the quoted sentence names no population; the compare figure uses the midpoint of the terminal half-life range",
-          "source": "labRom",
-          "quote": "with an initial distribution half-life of 4 to 11 minutes and a terminal half-life of 40 to 80 minutes.",
-          "compare": {
-            "n": 1,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          }
+          "studied": "US label",
+          "context": "after intravenous administration",
+          "source": "dmFlum",
+          "quote": "with an initial distribution half-life of 4 to 11 minutes and a terminal half-life of 40 to 80 minutes."
         },
         "clearance": {
           "value": "0.8 to 1.0",
@@ -8925,20 +8987,14 @@ const NUMBERS = {
         },
         "volume_of_distribution": {
           "value": "0.9 to 1.1",
-          "unit": "L/kg, volume of distribution at steady state",
-          "studied": "intravenous administration; the quoted sentence names no population; compare figure is the midpoint",
-          "source": "labRom",
+          "unit": "L/kg at steady state",
+          "studied": "after intravenous administration, US label",
+          "source": "dmFlum",
           "quote": "The volume of distribution at steady-state is 0.9 to 1.1 L/kg.",
-          "also": [
-            {
-              "source": "labRom",
-              "quote": "Peak concentrations of flumazenil are proportional to dose, with an apparent initial volume of distribution of 0.5 L/kg."
-            }
-          ],
           "compare": {
             "n": 1,
             "unit": "L/kg",
-            "converted": true,
+            "converted": false,
             "comparable": "yes"
           }
         },
@@ -9041,26 +9097,20 @@ const NUMBERS = {
           "direction": "organ"
         },
         "brain": {
-          "value": "can precipitate benzodiazepine withdrawal, including seizures",
+          "value": "seizures from withdrawal of the benzodiazepine",
           "unit": "-",
-          "studied": "adults, label statement",
-          "source": "labRom",
-          "quote": "ROMAZICON elicited symptoms of benzodiazepine withdrawal, including seizures.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "patients physically dependent on benzodiazepines",
+          "source": "dmFlum",
+          "quote": "known to precipitate withdrawal seizures in patients who are physically dependent on benzodiazepines"
         },
         "liver": {
-          "value": "half-life prolonged to 1.3 hours in moderate hepatic impairment",
+          "value": "half-life 1.3 hours in moderate and 2.4 hours in severe liver disease",
           "unit": "-",
-          "studied": "patients with moderate hepatic impairment",
-          "source": "labRom",
-          "quote": "This results in a prolongation of the half-life to 1.3 hours in patients with moderate hepatic impairment",
-          "also": [
-            {
-              "source": "labRom",
-              "quote": "Caution should be exercised with initial and/or repeated dosing to patients with liver disease."
-            }
-          ],
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with liver disease, US label",
+          "source": "dmFlum",
+          "quote": "prolongation of the half-life to 1.3 hours in patients with moderate hepatic impairment and 2.4 hours in severely impaired patients."
         },
         "kidney": {
           "value": "pharmacokinetics not significantly affected by renal failure or haemodialysis",
@@ -12586,7 +12636,6 @@ const NUMBERS = {
     "dmLid",
     "labLidDex",
     "labNal2",
-    "labZim",
     "labDan2",
     "labVec",
     "labIso2",
@@ -12669,7 +12718,6 @@ const NUMBERS = {
     "dmBenz",
     "dmCet",
     "wang94",
-    "fentanyl-citrate-inj-fda-12-2023",
     "kerkkamp-1990-reg-anesth",
     "kopacz-2000-anesth-analg",
     "rx0",
@@ -12721,6 +12769,28 @@ const NUMBERS = {
     "rodriguez22",
     "barr01",
     "labLoraz",
-    "maharaj13"
+    "maharaj13",
+    "dmFlum",
+    "klotz88",
+    "dmNalH",
+    "saariNal",
+    "ngai76",
+    "asali84",
+    "nasser15",
+    "zhang13",
+    "emaDex",
+    "labDex",
+    "kaur11",
+    "lehmann88",
+    "ieDrop",
+    "proko83",
+    "dmFen",
+    "scott85",
+    "haberer82",
+    "singleton88",
+    "comer",
+    "koehntop97",
+    "dmUltiva",
+    "kapila95"
   ]
 };
