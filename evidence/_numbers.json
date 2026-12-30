@@ -5868,14 +5868,14 @@
           "direction": "organ"
         },
         "lungs": {
-          "value": "laryngospasm",
+          "value": "spasm of the larynx is common during induction",
           "unit": "-",
-          "studied": "adults and children",
-          "source": "labBre",
-          "quote": "Laryngospasm is common during induction with all barbiturates.",
           "direction": "organ",
+          "studied": "general statement on the label, for all barbiturates",
+          "source": "dmBrev",
+          "quote": "Laryngospasm is common during induction with all barbiturates",
           "note": [
-            "the label adds \"Apnea has been reported following dosing with methohexital regardless of the route of administration used.\""
+            "The label also reports apnea after every route of administration."
           ]
         },
         "brain": {
@@ -8376,39 +8376,49 @@
       "plain": "Diazepam is a calming drug. Given by injection it settles agitation, relaxes muscles and stops fits. The body gets rid of it slowly, so the drowsiness it causes can last well into the next day.",
       "fields": {
         "onset": {
-          "value": "not found",
-          "note": [
-            "the injection label prints no time to onset of effect after intravenous administration; the tablet label gives only an oral time to peak plasma concentration of 1 to 1.5 hours, which is a drug level and not a clinical endpoint"
+          "value": "At once, and strongest by the end of a one-minute injection",
+          "unit": "-",
+          "studied": "healthy volunteers, by electroencephalogram",
+          "route": "Intravenous",
+          "source": "greenDzMid89",
+          "quote": "EEG changes were maximal at the end of the diazepam infusion",
+          "also": [
+            {
+              "source": "greenLzDz89",
+              "quote": "the onset of diazepam's effect was immediate."
+            }
           ]
         },
         "duration": {
-          "value": "short-lived after intravenous administration; no figure printed",
-          "unit": "-",
-          "studied": "adults, intravenous, label statement in PRECAUTIONS with no number attached",
-          "source": "dmDzp",
-          "quote": "presumably due to the short-lived effect of diazepam after intravenous administration"
+          "value": "5",
+          "unit": "hours",
+          "studied": "11 healthy volunteers, by electroencephalogram",
+          "route": "Intravenous",
+          "source": "greenDzMid89",
+          "quote": "remained significantly above baseline until 5 hours for diazepam but only until 2 hours for midazolam."
         },
-        "half_life": {
-          "value": "about 20 hours at age 20, rising to about 90 hours at age 80",
-          "unit": "terminal plasma half-life",
-          "studied": "33 normal volunteers aged 15 to 82, rapid intravenous injection 0.1 mg/kg or oral",
+        "brain_equilibration": {
+          "value": "1.6",
+          "unit": "minutes",
+          "studied": "three volunteers, by electroencephalogram",
+          "context": "half-time between blood and brain",
+          "source": "buhrer90",
+          "quote": "The half-time of blood:brain equilibration was significantly longer for midazolam than diazepam (4.8 minutes versus 1.6 minutes)."
+        },
+        "redistribution": {
+          "value": "Spread to other tissues plays a large part in ending the effect of one dose",
+          "unit": "-",
+          "studied": "11 healthy volunteers, by electroencephalogram",
+          "source": "greenDzMid89",
+          "quote": "EEG effects were indistinguishable from baseline by 6 to 8 hours, suggesting that distribution contributes importantly to terminating pharmacodynamic action."
+        },
+        "terminal_half_life": {
+          "value": "About 20 hours at age 20, rising to about 90 hours at age 80",
+          "unit": "-",
+          "studied": "33 healthy volunteers aged 15 to 82",
+          "context": "after one intravenous or oral dose",
           "source": "klotz75",
-          "quote": "at 20 yr the t 1/2 (beta) was about 20 h, but it increased linearly with age to about 90 h at 80 yr",
-          "also": [
-            {
-              "source": "labVal",
-              "quote": "a prolonged terminal elimination phase (half-life up to 48 hours)"
-            }
-          ],
-          "note": [
-            "the injection label reports a different population: 87 pediatric patients with status epilepticus, median plasma half-life 0.5 hours and median terminal elimination plasma half-life 18 to 25 hours"
-          ],
-          "compare": {
-            "n": 20,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "quote": "at 20 yr the t 1/2 (beta) was about 20 h, but it increased linearly with age to about 90 h at 80 yr."
         },
         "clearance": {
           "value": "20 to 32",
@@ -8463,10 +8473,11 @@
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "neither the injection label nor the tablet label prints a pKa, and none was found in the primary paper read"
-          ]
+          "value": "3.4",
+          "unit": "-",
+          "studied": "Merck Index, as quoted in a study of the injection",
+          "source": "rodriguez22",
+          "quote": "3.4 (Source: MERCK INDEX (1996))"
         },
         "mac": {
           "value": "does not apply",
@@ -8654,18 +8665,21 @@
             }
           ]
         },
-        "half_life": {
+        "infusion_awakening": {
+          "value": "11.9 from light sedation, 31.1 from deep sedation",
+          "unit": "hours",
+          "studied": "model of surgical patients in intensive care",
+          "context": "after an infusion of 72 hours",
+          "source": "barr01",
+          "quote": "were 3.6 and 14.9 h for midazolam infusions and 11.9 and 31.1 h for lorazepam infusions, respectively."
+        },
+        "terminal_half_life": {
           "value": "14 ± 5",
-          "unit": "hours, terminal half-life",
-          "studied": "adults after parenteral administration; the label states no further population for this figure",
-          "source": "labAtv",
-          "quote": "Following parenteral administration, the terminal halflife and total clearance averaged 14±5 hours and 1.1±0.4 mL/min/kg,",
-          "compare": {
-            "n": 14,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "unit": "hours",
+          "studied": "adults, US label",
+          "context": "after an injection",
+          "source": "labLoraz",
+          "quote": "the terminal half-life and total clearance averaged 14±5 hours and 1.1±0.4 mL/min/kg, respectively."
         },
         "clearance": {
           "value": "1.1 ± 0.4",
@@ -8707,10 +8721,11 @@
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the label's DESCRIPTION prints the chemical name but no pKa"
-          ]
+          "value": "1.3 and 11.5",
+          "unit": "-",
+          "studied": "as a base and as an acid, quoted in a study of a body model",
+          "source": "maharaj13",
+          "quote": "1.3 (base), 11.5 (acid)"
         },
         "mac": {
           "value": "does not apply",
@@ -8822,18 +8837,22 @@
           "direction": "drug"
         },
         "kidney": {
-          "value": "terminal half-life prolonged by 55 percent in renal impairment and 125 percent on haemodialysis",
+          "value": "Half-life 25% longer with weak kidneys and 75% longer on dialysis, clearance unchanged",
           "unit": "-",
-          "studied": "renally impaired patients and patients on haemodialysis against normal subjects",
-          "source": "labAtv",
-          "quote": "The mean terminal halflife was prolonged by 55% and 125% in renally impaired patients and patients under hemodialysis",
+          "direction": "drug",
+          "studied": "six patients with weak kidneys and four on dialysis against six healthy people",
+          "source": "labLoraz",
+          "quote": "terminal half-life values of lorazepam were 40% and 25% higher, respectively, in renally impaired patients than in normal subjects.",
           "also": [
             {
-              "source": "labAtv",
-              "quote": "For acute dose administration, adjustment is not needed for patients with renal disease."
+              "source": "labLoraz",
+              "quote": "Both parameters were 75% higher in patients undergoing hemodialysis than in normal subjects."
+            },
+            {
+              "source": "labLoraz",
+              "quote": "in this group of subjects the mean total clearance of lorazepam did not change."
             }
-          ],
-          "direction": "drug"
+          ]
         },
         "uterus": {
           "value": "placental transfer shown in umbilical cord blood; obstetric data insufficient",
@@ -12696,6 +12715,12 @@
     "andersin91",
     "schuttler20",
     "dmBya",
-    "dmMidH"
+    "dmMidH",
+    "greenDzMid89",
+    "greenLzDz89",
+    "rodriguez22",
+    "barr01",
+    "labLoraz",
+    "maharaj13"
   ]
 }

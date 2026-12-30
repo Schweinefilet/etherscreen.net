@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "9a38323f0acb",
+  fingerprint: "22f75ad5d99d",
   values: {
     "ketamine.half_life": "186 minutes, terminal half-life",
     "midazolam.half_life": "1.8 to 6.4 hours, mean about 3 hours",
@@ -28,7 +28,6 @@ const NUMBER_TEXT = {
     "scopolamine.duration": "3 days for each patch",
     "vasopressin.half_life": "10 minutes or less at therapeutic concentrations",
     "vasopressin.protein_binding": "Does not appear to bind plasma protein. No percentage printed",
-    "diazepam.half_life": "About 20 hours at age 20, rising to about 90 hours at age 80, terminal half-life in plasma",
     "mivacurium.duration": "Recovery to 25% of control at 16 minutes, range 9 to 38. The 25 to 75% recovery index is about 6 minutes",
     "mivacurium.clearance": "53 mL/kg/min for the trans-trans isomer and 99 for the cis-trans isomer. 4.6 for the inactive cis-cis isomer",
     "mivacurium.volume_of_distribution": "147 mL/kg for the trans-trans isomer and 276 for the cis-trans isomer. 335 for the inactive cis-cis isomer",
@@ -40,6 +39,7 @@ const NUMBER_TEXT = {
     "articaine.half_life": "43.8 minutes with epinephrine 1:100,000 and 44.4 minutes with epinephrine 1:200,000",
   },
   notes: {
+    "methohexital.lungs": "The label also reports apnea after every route of administration.",
     "cipepofol.pka": "No pKa in the US label, in PubChem or in the trial reports opened.",
     "esketamine.onset": "No onset found for injected esketamine in the UK and Dutch labels, the US label of the nasal spray or the gastroscopy trial of 2019.",
     "esketamine.pka": "No measured pKa of the S form found in the UK, Dutch, US and European labels.",
@@ -180,7 +180,6 @@ const NUMBER_TEXT = {
     "hydromorphone.heart": "The label also lists tachycardia, bradycardia and palpitations.",
     "hydromorphone.kidney": "The label reports a 4-fold increase in severe renal impairment.",
     "methohexital.onset": "",
-    "methohexital.lungs": "The label adds \"Apnea has been reported following dosing with methohexital regardless of the route of administration used.\"",
     "methohexital.uterus": "The label also states \"There are no adequate and well-controlled studies in pregnant women.\"",
     "droperidol.duration": "The label adds that \"alteration of alertness may persist for as long as twelve hours\"",
     "droperidol.half_life": "The authors note that \"The short terminal half-life of droperidol does not correlate with the well-known, relatively prolonged duration of its pharmacologic action.\"",
@@ -270,12 +269,8 @@ const NUMBER_TEXT = {
     "scopolamine.protein_binding": "The label says only that scopolamine \"may be reversibly bound to plasma proteins\". No primary paper with a percentage was found.",
     "scopolamine.target": "The label also says scopolamine blocks cholinergic transmission from the vestibular nuclei to higher centers in the CNS, and from the reticular formation to the vomiting center.",
     "scopolamine.lungs": "The label reports no effect on breathing or the bronchi. It mentions the airway only in managing an overdose.",
-    "diazepam.onset": "The injection label gives no time to effect after intravenous injection. The tablet label gives 1 to 1.5 hours to the peak plasma concentration per os, which is a drug level and not an effect.",
-    "diazepam.half_life": "The injection label reports on 87 children with status epilepticus: median plasma half-life 0.5 hours and median terminal elimination plasma half-life 18 to 25 hours.",
-    "diazepam.pka": "Not on the injection label, the tablet label or in the primary paper read.",
     "diazepam.liver": "The difference is significant, at P less than 0.001.",
     "diazepam.kidney": "",
-    "lorazepam.pka": "Not on the label.",
     "flumazenil.pka": "The label gives only an octanol:buffer partition coefficient of 14 to 1 at pH 7.4.",
     "mivacurium.half_life": "The inactive cis-cis isomer has a far longer half-life, which is not what wears off clinically.",
     "mivacurium.clearance": "The last figure is for the inactive cis-cis isomer.",
@@ -529,7 +524,6 @@ const NUMBER_TEXT = {
     "scopolamine.liver": "",
     "scopolamine.kidney": "",
     "scopolamine.uterus": "obstetrics",
-    "diazepam.duration": "adults, intravenous",
     "diazepam.clearance": "the majority of 33 normal volunteers, intravenous",
     "diazepam.volume_of_distribution": "adults",
     "diazepam.protein_binding": "adults",
@@ -541,7 +535,6 @@ const NUMBER_TEXT = {
     "diazepam.brain": "",
     "diazepam.kidney": "adults with chronic renal failure",
     "diazepam.uterus": "obstetrics",
-    "lorazepam.half_life": "adults after parenteral administration",
     "lorazepam.clearance": "adults after parenteral administration",
     "lorazepam.volume_of_distribution": "adults",
     "lorazepam.protein_binding": "clinically relevant concentrations",

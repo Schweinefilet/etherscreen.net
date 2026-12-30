@@ -31,6 +31,10 @@ Ask every question propofol’s page answers. Do not match its length and never 
 6. If a source shows that something already on the page is wrong or outdated, say so in your report. Use `corrected:` for a dose.
 7. Your own words. Do not copy phrasing.
 
+## Faults that checkers found before
+
+A dose without the condition the label ties to it. A duration of unconsciousness read as an onset. A “median” left out. “May”, “can” or “usually” dropped. An animal finding told as human. A drug given alongside and not named. A population not named. “Up to three such doses” that reads as one plus three. A quote with a period the page does not have. Look for these after the check says Gold, and read every sentence once more against its quotes. Keep the old dose sentences as `node tools/entry.mjs show drug-<id>` prints them, or use `corrected:`.
+
 ## Voice
 
 Plain, dry prose in short active sentences that read on from one another. American spelling. No dashes as punctuation, no semicolons, no questions, curly quotes. No pearls, mnemonics, “high yield”, morals or catchphrases. Explain a technical word the first time. Vary how sentences start. Say what the number means, not only the number.

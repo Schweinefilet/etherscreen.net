@@ -210,7 +210,7 @@ export function setup(c) {
       [
         n?.fields.iv_bolus_onset ? 'iv_bolus_onset' : 'onset',
         n?.fields.iv_bolus_duration ? 'iv_bolus_duration' : 'duration',
-        'half_life',
+        n?.fields.half_life || !n?.fields.terminal_half_life ? 'half_life' : 'terminal_half_life',
         'target'
       ].map(figureCell);
 

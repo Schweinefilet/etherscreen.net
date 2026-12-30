@@ -2730,7 +2730,38 @@ const DRUGS = [
   works: "Diazepam acts at GABA-A receptors, which quiet nerve cells.",
   dose: `
     Before surgery in adults, 10 mg, preferably intramuscularly.
+
     Before an electric shock to reset the heart rhythm in adults, 5 to 15 mg intravenously, within 5 to 10 minutes of the procedure.
+    Each 5 mg takes at least a minute to inject.
+
+    Intravenously, 10 mg or less is generally enough, but up to 20 mg may be given, particularly when no opioid is used.
+    If the intravenous route cannot be used, 5 to 10 mg intramuscularly about 30 minutes before.
+
+    Usually 2 to 5 mg.
+
+    To begin, 5 to 10 mg, preferably intravenously.
+    If necessary it may be repeated every 10 to 15 minutes, up to 30 mg.
+
+    First, 0.2 mg/kg, at most 8 mg.
+    If needed, 0.1 mg/kg follows five minutes later, at most 4 mg.
+
+    From 2 to 5 years 0.5 mg/kg, from 6 to 11 years 0.3 mg/kg, and from 12 years 0.2 mg/kg.
+    If a second dose is needed, it may follow after at least 4 hours, and one episode gets no more than two doses.
+
+    For moderate anxiety 2 to 5 mg, and for severe anxiety 5 to 10 mg.
+    If necessary, either is repeated in 3 to 4 hours.
+
+    For alcohol withdrawal, 10 mg at first, then 5 to 10 mg after 3 to 4 hours if needed.
+    For muscle spasm, 5 to 10 mg at first, then the same after 3 to 4 hours if needed.
+
+    In infants over 30 days old, 1 to 2 mg, repeated every 3 to 4 hours as necessary.
+    From 5 years, 5 to 10 mg repeated every 3 to 4 hours may be required.
+
+    For anxiety in adults under 65, 2 to 10 mg two to four times a day.
+    For alcohol withdrawal in adults, 10 mg three or four times in the first 24 hours, then 5 mg three or four times a day as needed.
+    Beside other treatment in adults, 2 to 10 mg three or four times a day for muscle spasm, or two to four times a day for seizures.
+    From 65 years, or in weakened patients, 2 to 2.5 mg once or twice a day to begin.
+    In children from 6 months, 1 to 2.5 mg three or four times a day to begin.
   `,
   spec: {
     short: "DZP, DZ",
@@ -2745,7 +2776,7 @@ const DRUGS = [
   },
   sources: [
     "labDiaz", "rscValium", "sternbachOral", "stovner65", "selander81", "graham78", "kjzz", "labMid", "asa",
-    "fdaValium", "whoEml", "pc3016", "sh43128033", "sh20885003"
+    "fdaValium", "whoEml", "pc3016", "sh43128033", "sh20885003", "dmValtoco", "labVal"
   ]
 },
 {
@@ -2765,7 +2796,19 @@ const DRUGS = [
   works: "Lorazepam makes GABA, a messenger that quiets nerve cells, bind more tightly to its receptor.",
   dose: `
     Before surgery in adults, 0.05 mg/kg intramuscularly, up to 4 mg.
+
     Intravenously, 2 mg or 0.044 mg/kg to start, whichever is smaller.
+    Where more loss of memory would help, up to 0.05 mg/kg and no more than 4 mg in total.
+    It is injected no faster than 2 mg a minute.
+
+    For status epilepticus, 4 mg given slowly, at 2 mg a minute.
+    If seizures go on or come back after 10 to 15 minutes, another 4 mg may follow.
+
+    The dose is cut by 50%.
+
+    Most patients start with 2 to 3 mg a day, in two or three doses.
+    The usual range is 2 to 6 mg a day.
+    For older or weakened patients, 1 to 2 mg a day to begin.
   `,
   spec: {
     short: "LZP, LOR",
@@ -2781,7 +2824,7 @@ const DRUGS = [
   },
   sources: [
     "labLoraz", "patLoraz", "heister75", "fdaLoraz", "graham78", "labFlum", "whoEml", "pc3958", "sh3554086",
-    "sh27382293"
+    "sh27382293", "dmLzTab"
   ]
 },
 {
