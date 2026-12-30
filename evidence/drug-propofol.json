@@ -1,5 +1,5 @@
 [
-  {"part":"one","text":"Propofol is an anesthetic and sedative.","type":"claim","source":"dmPro","quote":"anesthetic and sedation drug for use in the induction and maintenance of anesthesia or sedation.","checked":"2026-12-28"},
+  {"part":"one","text":"“Why does a propofol injection look milky?”","type":"voice"},
   {"part":"one","text":"Pure propofol is an oil.","type":"claim","source":"glenEssay","quote":"Pure propofol is a highly lipophilic oil","checked":"2026-12-29"},
   {"part":"one","text":"Diprivan carries it in a white emulsion of tiny oil droplets in water.","type":"claim","source":"dmPro","quote":"Propofol is slightly soluble in water and, thus, is formulated in a white, oil-in-water emulsion.","checked":"2026-12-29","also":[{"source":"las","quote":"a suspension of tiny oil droplets dispersed in a liquid—to carry propofol","checked":"2026-12-29"}]},
   {"part":"one","text":"Anesthesia usually begins [[myth-counting-backward|within 40 seconds]] of the start of injection.","type":"claim","source":"diprivan26","quote":"Intravenous injection of a therapeutic dose of propofol induces anesthesia, with minimal excitation, usually within 40 seconds from the start of injection","checked":"2026-12-29"},

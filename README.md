@@ -92,17 +92,17 @@ Made by a program, so do not edit them by hand:
 | `data/news/` | The daily news check |
 | `data/old-links.json` | Kept from the first version of the site, for its old # addresses |
 
-## Long drug articles
+## Drug pages with more to say
 
-/drugs/propofol/ is the pilot. It reads like a wiki article: the lead beside the facts, the contents, then headings with running text, See also and References (owner’s decision, December 30, 2026). No quizzes, reading levels, pearls or “high yield”. A drug without an entry in `data/study.js` keeps its compact page. Both use the same facts, dose, numbers, organ rows and history. The sentences in `STUDY` stay out of Compare, Drug numbers, search and the public JSON and CSV.
+/drugs/propofol/ is the pilot. It uses the template of the other drug pages, with the same boxes and names and a few more boxes for what else there is to say (owner’s decision, December 30, 2026). No quizzes, reading levels, pearls or “high yield”, and no list of section links. A drug without an entry in `data/study.js` has only the usual boxes. The sentences in `STUDY` stay out of Compare, Drug numbers, search and the public JSON and CSV.
 
-The keys of `sections` in `tools/pages/drug.mjs` are the addresses of the headings in reading order. `under` there says which stand one level down. A section with no text is left out. Everything is drawn in page order, so the footnotes count up.
+The keys of `sections` in `tools/pages/drug.mjs` are the addresses of the boxes in reading order, and `shared` says which stand side by side. A box with no text is left out. Everything is drawn in page order, so the footnotes count up.
 
 ### The sentences
 
 - The order in `STUDY` is the order on the page. Sentences of a section run on in one paragraph until one has `para: true`. Write them so that they read as prose.
-- `section: "lead"` puts a sentence in the opening. Nothing is folded away, warnings least of all.
-- `related` names a case or myth by its full id. It becomes “See also” under the heading.
+- `section: "glance"` puts a sentence in the Summary. Nothing is folded away, warnings least of all.
+- `related` names a case or myth by its full id. It becomes “See also” at the foot of the box.
 - Organ rows use `label`, `direction`, `text`, optional `observation` for a measurement, and `context`. Choose `group` from `organ` for a drug effect, `drug` for altered handling or `pregnancy`. Copy direction, observation and context into the evidence row.
 
 These pages preload a subset of the existing Archivo face for the masthead and drug name. Other letters fall back to the full face. When adding a study drug, check that the page stays under 250 KB and regenerate the subset if needed. The current file was made with FontTools and Brotli outside the build.
@@ -126,7 +126,7 @@ The propofol dose keeps its original sentences and units. In the drug ledger the
 1. In `STUDY`, use the permanent drug id as key. Each sentence has a unique lowercase `id` (letters, digits, hyphens), a `section`, a short plain-text `text` and one `source` key from `data/sources.js`. Its address is #study-ID. The sections dose, related and sources are written by the generator.
 2. Open the current primary or authoritative source. Verify the wording, including the heading, population, route and timing. Omit unsupported claims. In the corresponding study ledger (see `evidence/study-propofol.json`), put the claim id in `part`, use type `claim`, repeat the exact text and source key and supply an exact quote of at most 25 words and the actual verification date as `checked` in YYYY-MM-DD format. Extra excerpts from that source go in `also`. The page gives the latest of these dates. No date, automated check or commit establishes clinician review. Document the reviewer, date and precise scope before changing a review notice.
 3. To move an existing cited sentence, set `section` on its ordinary drug ledger row. Only body or works rows can move, to adverse, indications or chemistry. Keep the original text and citations. Keep adjacent sentences together when one depends on another. Leave doses solely in the original dose field with grade A evidence and retain the review warning. Check moved rows again after entry edits.
-4. Run the checks below from the repo root with the browser dependencies described below. Read any sync output against the quotes. Check the mobile menu, keyboard, source returns, print and the older drug with no dose. Compare the generated drug exports and Compare data against a baseline. The last command limits the browser checks to two pages. Omit PAGES for the full run.
+4. Run the checks below from the repo root with the browser dependencies described below. Read any sync output against the quotes. Check the keyboard, source returns, print and the older drug with no dose. Compare the generated drug exports and Compare data against a baseline. The last command limits the browser checks to two pages. Omit PAGES for the full run.
 
 ```
 node tools/entry.mjs sync

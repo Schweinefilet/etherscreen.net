@@ -1224,7 +1224,7 @@ const DRUGS = [
 {
   id: "propofol", name: "Propofol", cls: "ind", year: 1977, yearIs: "first patients", who: "Iain Glen",
   status: "use",
-  one: "Propofol is an anesthetic and sedative. Pure propofol is an oil. Diprivan carries it in a white emulsion of tiny oil droplets in water. Anesthesia usually begins [[myth-counting-backward|within 40 seconds]] of the start of injection.",
+  one: "“Why does a propofol injection look milky?” Pure propofol is an oil. Diprivan carries it in a white emulsion of tiny oil droplets in water. Anesthesia usually begins [[myth-counting-backward|within 40 seconds]] of the start of injection.",
   body: `
     In 1973 [[person-glen|Iain Glen]]’s team tested propofol in [[field-animals|mice]].
     Poor water solubility led to trials with Cremophor EL, a castor oil derivative used in [[drug-althesin|Althesin]] and [[drug-propanidid|propanidid]].

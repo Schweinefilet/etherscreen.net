@@ -36,7 +36,7 @@ const browser = await launch();
 const web = await serve(join(ROOT, 'dist'));
 const base = `http://127.0.0.1:${web.port}/drugs/`;
 const expected =
-  'indications dose precautions adverse pris toxicity interactions populations monitoring pharmacology works effects organs numbers chemistry history disagree related sources'.split(
+  'glance dose works effects indications disagree numbers organs adverse pris precautions populations monitoring interactions toxicity chemistry history related sources'.split(
     ' '
   );
 try {
@@ -66,10 +66,12 @@ try {
         []
       );
       if (study) {
-        assert.deepEqual(await page.$$eval('.reading > [id]', list => list.map(e => e.id)), expected);
-        assert.deepEqual(await page.$$eval('.contents li > a', list => list.map(e => e.hash.slice(1))), expected);
-        // An article, with nothing to choose, answer or unfold in the text
-        assert.equal(await page.$('.reading :is(select, input)'), null);
+        assert.deepEqual(await page.$$eval('.drug section[id]', list => list.map(e => e.id)), expected);
+        // The same template as the other drugs
+        assert.ok(await page.$('.drug > .lead .syr h1'));
+        assert.ok(await page.$$eval('.drug section[id]', list => list.every(e => e.matches('.box') && e.querySelector('h2'))));
+        // Nothing to choose, answer or unfold in the text
+        assert.equal(await page.$('.drug :is(select, input)'), null);
         assert.doesNotMatch(await page.$eval('main', el => el.textContent), /high yield|medical student|pearls|recall the/i);
         assert.ok(await page.$$eval('#glance, #dose, #study-watch, #study-allergy, #study-perfusion', els =>
           els.length === 5 && els.every(el => el.getClientRects().length)));
@@ -96,7 +98,7 @@ try {
           const el = document.getElementById('study-' + c.id);
           const marks = [...(el?.closest('p, tr')?.querySelectorAll('.fn a') ?? [])];
           const ref = marks.find(a => el.contains(a) || el.compareDocumentPosition(a) & Node.DOCUMENT_POSITION_FOLLOWING);
-          return !(el && (c.section === 'lead' ? el.closest('#glance') : el.closest('section')?.id === c.section) &&
+          return !(el && el.closest('section')?.id === c.section &&
             !el.closest('details') && el.getClientRects().length && ref &&
             document.querySelector(ref.hash).closest('li').querySelector('a[href^="http"]').getAttribute('href') === c.url);
         }).map(c => c.id), STUDY.propofol.map(c => ({ ...c, url: SOURCES[c.source][1] })));
@@ -109,15 +111,6 @@ try {
         assert.ok(
           await page.$$eval('.fn a', links => links.every(a => document.querySelector(a.hash).querySelector('a.back')))
         );
-        if (width < 821) {
-          await enter('.contents summary');
-          await page.keyboard.press('Tab');
-          assert.equal(await page.evaluate(() => document.activeElement.hash), '#indications');
-          assert.deepEqual(await page.evaluate(lookAtLayout), []);
-        } else assert.ok(await page.$eval('.contents', e => e.open));
-        await enter('.contents a[href="#numbers"]');
-        await page.waitForFunction(open => location.hash === '#numbers' &&
-          document.querySelector('.contents').open === open, {}, width >= 821);
       }
       const mark = study ? '#works .fn a' : '.fn a';
       const [target, source] = await page.$eval(mark, a => ['#' + a.id, a.hash]);

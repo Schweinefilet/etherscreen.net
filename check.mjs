@@ -206,7 +206,7 @@ for (const [id, claims] of Object.entries(d.STUDY ?? {})) {
     if (typeof key !== 'string' || !/^[a-z][a-z0-9-]*$/.test(key) || ids.has(key))
       bad(ref, 'invalid or repeated id ' + key);
     ids.add(key);
-    if (section !== 'lead' && (!Object.hasOwn(sections, section) || ['sources', 'dose', 'related'].includes(section)))
+    if (!Object.hasOwn(sections, section) || ['sources', 'dose', 'related'].includes(section))
       bad(ref, 'unknown or reserved section ' + section);
     if (!text) bad(ref, 'empty claim ' + key);
     for (const issue of style([label, text, context, observation, direction].filter(Boolean).join(' ')))

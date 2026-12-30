@@ -16,10 +16,10 @@ const STUDY_LOCATORS = {
 
 const STUDY = {
   propofol: [
-    { id: "class", section: "lead", text: "It is used to start and maintain general anesthesia and for sedation.", source: "dmPro" },
-    { id: "offset", section: "lead", text: "Waking after one dose is fast because the drug quickly leaves the brain for other tissues.", source: "oaPropofol" },
-    { id: "pain", section: "lead", text: "It does not relieve pain.", source: "sedationReview" },
-    { id: "risks", section: "lead", text: "Its main risks are low blood pressure, stopped breathing and propofol infusion syndrome.", source: "dmPro" },
+    { id: "class", section: "glance", text: "Propofol is used to start and maintain general anesthesia and for sedation.", source: "dmPro" },
+    { id: "offset", section: "glance", text: "Waking after one dose is fast because the drug quickly leaves the brain for other tissues.", source: "oaPropofol" },
+    { id: "pain", section: "glance", text: "It does not relieve pain.", source: "sedationReview" },
+    { id: "risks", section: "glance", text: "Its main risks are low blood pressure, stopped breathing and propofol infusion syndrome.", source: "dmPro" },
     { id: "anesthesia", section: "indications", text: "The US Diprivan label covers induction of general anesthesia from age 3 years and maintenance from age 2 months.", source: "dmPro" },
     { id: "procedures", section: "indications", text: "In adults only, it also covers sedation during procedures under monitored anesthesia care (MAC).", source: "dmPro" },
     { id: "regional", section: "indications", text: "Adults can also receive it for sedation alongside regional anesthesia.", source: "dmPro" },

@@ -165,7 +165,7 @@ await Promise.all(
                   bar = !!at('.jump'),
                   summary = at('#glance h2')?.textContent;
                 return {
-                  ok: !!(at('.drug .lead, .drug .infobox') && !at('.cols')),
+                  ok: !!(at('.drug .lead') && !at('.cols')),
                   ord,
                   bar,
                   summary,
@@ -204,13 +204,12 @@ const ORDER = ['glance', 'works', 'disagree', 'numbers', 'organs', 'history', 'r
 const wrong = ids.flatMap(id => {
   const s = got[id].shape,
     study = d.STUDY?.[id],
-    want = (study ? ['glance', ...Object.keys(sections)] : ORDER).filter(k => s.ord.includes(k));
+    want = (study ? Object.keys(sections) : ORDER).filter(k => s.ord.includes(k));
   return [
     !s.ok && 'old layout',
     s.ord.join() !== want.join() && 'order ' + s.ord,
     s.bar && 'a bar of links',
-    !study &&
-      s.ord.includes('glance') &&
+    s.ord.includes('glance') &&
       s.summary !== 'Summary' &&
       'the strip is called ' + s.summary,
     s.empty && 'an empty box',

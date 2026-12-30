@@ -48,35 +48,36 @@ const eight = (l, row) => {
   return ul(l.slice(0, 8)) + (l.length > 8 ? more(`${l.length - 8} more`, ul(l.slice(8))) : '');
 };
 
-// The sections of a long article in reading order. The keys are the addresses of the headings.
+// The boxes of a drug with more to say, in reading order. The keys are their addresses. The names are those of the other drug pages.
 export const sections = {
-  indications: 'Medical uses',
-  dose: 'Dosing',
-  precautions: 'Contraindications and precautions',
-  adverse: 'Adverse effects',
-  pris: 'Propofol infusion syndrome',
-  toxicity: 'Overdose',
-  interactions: 'Interactions',
-  populations: 'Special populations',
-  monitoring: 'Monitoring',
-  works: 'Mechanism of action',
-  effects: 'Effects',
-  organs: 'Organ effects',
-  numbers: 'Pharmacokinetics',
-  chemistry: 'Chemistry and formulation',
-  history: 'History',
+  glance: 'Summary',
+  dose: 'Standard dose',
+  works: 'How it works',
+  effects: 'What it does',
+  indications: 'What it is used for',
   disagree: 'Where the sources disagree',
-  related: 'See also',
-  sources: 'References'
+  numbers: 'Numbers',
+  organs: 'Organs',
+  adverse: 'Side effects',
+  pris: 'Propofol infusion syndrome',
+  precautions: 'Warnings',
+  populations: 'Age, pregnancy, liver and kidneys',
+  monitoring: 'Monitoring',
+  interactions: 'With other drugs',
+  toxicity: 'Overdose',
+  chemistry: 'In the vial',
+  history: 'History',
+  related: 'Related',
+  sources: 'Sources'
 };
-// Sections one level down. The ones under Pharmacology have no text of their own above them.
-const under = {
-  pris: 'adverse',
-  works: 'pharmacology',
-  effects: 'pharmacology',
-  organs: 'pharmacology',
-  numbers: 'pharmacology'
-};
+// Boxes that share a row on a wide screen
+const shared = [
+  ['works', 'effects'],
+  ['indications', 'disagree'],
+  ['adverse', 'pris'],
+  ['precautions', 'populations'],
+  ['interactions', 'toxicity', 'chemistry']
+];
 // Here the sentences moved over from the short text come after the others
 const movedLast = ['indications', 'chemistry'];
 
@@ -109,7 +110,7 @@ export function setup(c) {
     const claimsIn = id => (study ?? []).filter(claim => claim.section === id && !claim.group);
 
     /* Text and facts */
-    const opening = `<div class="one">${f.prose(rows('one'), x.one)}</div>${paragraphs(claimsIn('lead'))}`;
+    const opening = `<div class="one">${f.prose(rows('one'), x.one)}</div>`;
     const drawing = molecule(x, rows, f);
 
     const inNumbers = { mac: 'mac', bloodGas: 'blood_gas' }; // facts that the Numbers section gives when it has them
@@ -171,13 +172,15 @@ export function setup(c) {
         }
         return html(
           '<p class="mute">No anesthesiologist has <a href="/method/#checks">reviewed</a> this dose. <a href="#disagree">The sources differ on the age limit.</a></p>',
+          '<div class="doses">',
           groups.map(({ heading, claims, note }) =>
             html(
-              `<h3>${esc(heading)}</h3>`,
+              `<div><h3>${esc(heading)}</h3>`,
               f.prose(claims.map((row, i) => (i ? row : { ...row, para: false }))),
-              `<p class="note">${esc(note)}${f.mark(sourcesOf(claims.flatMap(cites)))}</p>`
+              `<p class="note">${esc(note)}${f.mark(sourcesOf(claims.flatMap(cites)))}</p></div>`
             )
-          )
+          ),
+          '</div>'
         );
       }
       return html(
@@ -310,6 +313,12 @@ export function setup(c) {
     ].filter(Boolean);
     const related = `<div class="kin${kin.length < 3 ? ' no' : ''}">${html(kin)}</div>`;
 
+    /* The short texts share a row on a wide screen, each as wide as its length asks for */
+    const text = (id, title, inner) => {
+      const length = inner.replace(/<[^>]+>/g, '').length;
+      return box(title, inner, '', id).replace('<section', `<section style="flex-grow:${length}"`);
+    };
+
     // Drugs without study data keep the compact reference layout.
     if (!study) {
       const top = lead();
@@ -317,11 +326,6 @@ export function setup(c) {
       const summary =
         glance.length > 0 &&
         box('Summary', `<div class="glance${glance.length === 1 ? ' solo' : ''}">${html(glance)}</div>`, '', 'glance');
-      /* The short texts share a row on a wide screen, each as wide as its length asks for */
-      const text = (id, title, inner) => {
-        const length = inner.replace(/<[^>]+>/g, '').length;
-        return box(title, inner, '', id).replace('<section', `<section style="flex-grow:${length}"`);
-      };
       const short = html(
         x.works && text('works', 'How it works', f.prose(rows('works'), x.works)),
         x.disagree && text('disagree', 'Where the sources disagree', f.prose(rows('disagree'), x.disagree))
@@ -368,6 +372,7 @@ export function setup(c) {
     };
     const checkedOn = [...new Set((c.ledger('study', x.id) ?? []).flatMap(cites).map(r => r.checked))].sort();
     const write = {
+      glance: () => html(paragraphs(claimsIn('glance')), `<div class="glance">${html(strip())}</div>`),
       dose: () => x.dose && doseCell(),
       organs: () => html(n && organs(), prose('organs')),
       numbers: () =>
@@ -381,49 +386,21 @@ export function setup(c) {
           f.rest(x.sources)
         )
     };
-
-    const infobox = factsBox(drawing);
-    const written = Object.keys(sections)
-      .map(id => [id, write[id]?.() ?? prose(id)])
-      .filter(([, text]) => text);
-
-    // The headings of the page, each with the ones below it
-    const tree = [];
-    for (const [id, text] of written) {
-      const parent = under[id];
-      if (!parent) tree.push({ id, title: sections[id], text, below: [] });
-      else {
-        if (tree.at(-1).id !== parent) tree.push({ id: parent, title: 'Pharmacology', below: [] });
-        tree.at(-1).below.push({ id, title: sections[id], text });
+    const top = lead(),
+      done = new Set();
+    const inner = id => html(write[id]?.() ?? prose(id), seeAlso(id));
+    const boxes = Object.keys(sections).map(id => {
+      if (done.has(id)) return '';
+      const row = shared.find(l => l.includes(id));
+      if (!row) {
+        const filled = inner(id);
+        return filled && box(sections[id], filled, id === 'sources' ? 'srcs' : '', id);
       }
-    }
-    const entry = ({ id, title, below = [] }) =>
-      html(`<li><a href="#${id}">${title}</a>`, below.length > 0 && `<ol>${html(below.map(entry))}</ol>`, '</li>');
-    const part = ({ id, title, text }, level) =>
-      html(
-        `<section id="${id}"${id === 'sources' ? ' class="srcs"' : ''}>`,
-        `<h${level}>${title}</h${level}>`,
-        seeAlso(id),
-        text,
-        '</section>'
-      );
-    return html(
-      '<div class="drug study">',
-      syringe(x, true),
-      '<div class="top-of-page">',
-      `<div class="body opening" id="glance">${opening}</div>`,
-      `<div class="infobox">${infobox}</div>`,
-      `<details class="contents"><summary>Contents</summary><ol>${html(tree.map(entry))}</ol></details>`,
-      '</div>',
-      '<div class="reading">',
-      tree.map(top =>
-        html(
-          top.text ? part(top, 2) : `<h2 id="${top.id}">${top.title}</h2>`,
-          top.below.map(sub => part(sub, 3))
-        )
-      ),
-      '</div></div>'
-    );
+      row.forEach(k => done.add(k));
+      const filled = row.map(k => [k, inner(k)]).filter(([, t]) => t);
+      return filled.length > 0 && `<div class="texts">${html(filled.map(([k, t]) => text(k, sections[k], t)))}</div>`;
+    });
+    return html('<div class="drug study">', top, boxes, '</div>');
   };
 }
 

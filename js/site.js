@@ -253,12 +253,6 @@
 
 // Keep the return arrow on the passage just read, including inside a folded answer.
 if (document.querySelector('.drug')) {
-  const menu = document.querySelector('.study .contents');
-  const wide = matchMedia('(min-width: 821px)');
-  if (menu) {
-    menu.open = wide.matches;
-    wide.onchange = () => (menu.open = wide.matches);
-  }
   const reveal = () => {
     const target = document.getElementById(location.hash.slice(1));
     const fold = target?.closest('details:not([open])');
@@ -274,7 +268,6 @@ if (document.querySelector('.drug')) {
     if (!link) return;
     if (link.closest('.fn') && !link.closest('.study'))
       document.querySelector(link.hash + ' .back').href = '#' + link.id;
-    if (menu?.contains(link) && !wide.matches) menu.open = false;
     if (link.hash === location.hash) reveal();
   });
 }
