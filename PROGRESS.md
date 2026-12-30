@@ -24,6 +24,10 @@ At the owner’s ask the footer of every page ends with “© 2026 Keith Duong. 
 
 Renamed the “How entries are made” menu item to “Clarifications” to match the existing site-page title and About link. The page address remains `/method/`.
 
+## Open data page, December 28, 2026
+
+Removed the explanatory paragraph about the Drug numbers table from the Open data page. The JSON and CSV download links remain.
+
 ## Propofol chemistry and citations, December 29, 2026
 
 The opening distinguishes pure propofol from the white Diprivan emulsion. The text linked from the existing PubChem 4943 drawing explains the ring positions. Glen’s 2018 account supports the formulation timeline. The UK single bolus figure has a narrower scope than the OpenAnesthesia summary. Study sources now show locators and a separate return destination for each use. No dose changes or release.

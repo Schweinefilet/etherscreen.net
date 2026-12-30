@@ -211,9 +211,6 @@ export function setup(c, { countries, news, homeData }) {
       ['sources', 'Sources']
     ];
     return html(
-      '<p><a href="/numbers/">Drug numbers</a> give the study group, units, source keys and quotes. ',
-      'JSON groups figures by drug. CSV has one row per field or organ. Match source keys to Sources. ',
-      'The comparison number is for sorting. See the drug numbers table for the weight used in conversions.</p>',
       '<ul class="links">',
       files.map(([f, t]) => `<li>${t}: <a href="/data/${f}.json">JSON</a>, <a href="/data/${f}.csv">CSV</a></li>`),
       '</ul>'

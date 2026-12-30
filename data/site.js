@@ -2,28 +2,21 @@
 // archived: true keeps a page here and takes it off the site and out of the menus. For Open data the JSON and CSV files go too. Remove the word to bring it back.
 const SITE_PAGES = [
 { id: 'about', title: 'About', desc: 'What this site is and how it is put together.',
-  html: `<p>etherscreen.net is a reference site about anesthesiology: the drugs, the people, the techniques and the cases that changed the work. It is named after <a href="/kit/screen/">the drape at the head of the operating table</a>.</p>
-<p>It has {entries} entries and {sources} sources. It is selective. A subject gets an entry when it changed how patients are cared for, or explains something that did.</p>
-<p>Made by Keith Duong, student at UMass Amherst. No anesthesiologist has reviewed the site yet.</p>
+  html: `<p>etherscreen.net is a reference site about anesthesiology: the drugs, the people, the techniques and the cases that changed the field. It is named after <a href="/kit/screen/">the drape at the head of the operating table</a>.</p>
+<p>It has {entries} entries and {sources} sources. </p>
+<p>Made by Keith Duong, an undergrad student at UMass Amherst. No anesthesiologist has reviewed the site yet.</p>
 <p>{dosed} of the {drugs} drug pages give a standard dose so far.</p>
-<p>The site sets no cookies, runs no analytics and loads nothing from other servers.</p>
 <p>To report a mistake, write to <a href="mailto:corrections@etherscreen.net">corrections@etherscreen.net</a>.</p>
-<p>See <a href="/method/">how entries are made</a>, <a href="/corrections/">corrections</a> and the <a href="/disclaimer/">disclaimer</a>.</p>` },
-{ id: 'method', title: 'How entries are made', desc: 'How a sentence gets on the site, how sources are graded and what is left out.',
-  html: `<h2>Sentences and sources</h2>
-<p>The small numbers in the text lead to the source of the sentences before them. The arrow or letter in the source list leads back.</p>
-<p>Behind each number is a ledger with one row for each sentence. A row holds the sentence, the source, the exact words in the source that back it, and the date it was read.</p>
-<h2>Grades</h2>
+<p>See <a href="/method/">Clarifications</a>, <a href="/corrections/">corrections</a> and the <a href="/disclaimer/">disclaimer</a>.</p>` },
+{ id: 'method', title: 'Clarifications', desc: 'How a sentence gets on the site, how sources are graded and what is left out.',
+  html: `<h2>Grades</h2>
 <p>A is a primary paper, a court, a coroner, a regulator or an archive. B is a scholarly history, a review, a museum or a professional society. C is journalism. D is an encyclopedia, a blog or a forum. An entry needs at least one A or B. The <a href="/sources/">list of sources</a> is sorted this way.</p>
 <h2>Disagreements</h2>
-<p>When good sources contradict each other the entry says so in a box of its own. “Not found” on a drug page means that we looked and came up empty. A row that is missing has not been looked up, or does not apply to that drug. The <a href="/compare/">compare page</a> marks it “Not listed”.</p>
-<h2>What is left out</h2>
-<p>Doses are the standard ones in drug labels and published papers, and each has its source. Pages that touch on misuse, suicide or executions give history, policy and outcomes, and no methods or amounts. Living people, and people who died in the last 25 years, appear only for what is on the public record.</p>
+<p>When good sources contradict each other the entry says so in a box of its own. “Not found” on a drug page means that we looked and came up empty. A row that is missing has not been looked up, or does not apply to that drug. The <a href="/compare/">compare page</a> marks it “Not listed”.</p> 
 <h2 id="checks">Checks</h2>
-<p>A second reader has checked random samples of the text and the spec sheets against the sources. On December 25 and 26, 2026 there were 19 samples with 920 claims in all. In 78 of them the site said something the source did not, or more than the source did. Each of those was corrected, and similar claims were looked for. The last sample had one miss in 80. One more sample was filled in wrongly and is not counted.</p>
 <p>No anesthesiologist or other clinician has checked the site.</p>` },
 { id: 'corrections', title: 'Corrections', desc: 'What to do about a mistake, and what has been corrected.',
-  html: `<p>If something here is wrong, the most useful correction names the page, the sentence and a source that says otherwise. Send it to <a href="mailto:corrections@etherscreen.net">corrections@etherscreen.net</a>.</p>
+  html: `<p>If something here is wrong, the most useful correction pinpoints the page, the sentence and a disagreeing source. Send it to <a href="mailto:corrections@etherscreen.net">corrections@etherscreen.net</a>.</p>
 <p>A correction that holds up changes the entry and its ledger, and is listed on this page with the date. If two good sources differ, the entry will show both.</p>
 <h2>Corrected so far</h2>
 <p><b>December 26, 2026.</b> The entry on <a href="/documents/beecher-ethics/">Beecher’s paper on ethics</a> named the wrong illness, and now says strep throat and rheumatic fever. Seventeen drugs were dated by an approval, a launch or a first synthesis, although a source gives the first patients or volunteers. They now have that year. <a href="/drugs/carfentanil/">Carfentanil</a> and <a href="/drugs/etidocaine/">etidocaine</a> were listed as not confirmed, and are now listed as gone.</p>
