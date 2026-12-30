@@ -7952,6 +7952,11 @@
   "checked": "2026-12-27",
   "ok": true
  },
+ "apfel04full": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1307533/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
  "dexUK": {
   "url": "https://www.medicines.org.uk/emc/product/4659/smpc",
   "checked": "2026-12-27",
@@ -8991,6 +8996,31 @@
  },
  "lichtenfeld24": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/37756246/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dmKet": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "oaKet": {
+  "url": "https://www.openanesthesia.org/keywords/ketamine/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "zanos18": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020109/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dallimore08": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18613930/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "wangIcp14": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24859931/",
   "checked": "2026-12-30",
   "ok": true
  },

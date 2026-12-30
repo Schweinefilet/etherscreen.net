@@ -1,5 +1,7 @@
 // Draws the claims for a review and keeps its log. GOAL.md section 11 says how a review works.
 //   node tools/review.mjs draw <scope> <count> [seed]   scope is m1 to m9, or site. Writes reviews/draw-<scope>.json for a fresh reader
+//     --study=80   draws that many more from the ledgers of the longer drug pages (evidence/study-*.json). Without it they are in the pool with the rest
+//     --only=ketamine,etomidate   draws only from the pages of these drugs, for the check of a batch
 //   node tools/review.mjs log <scope> <answers.json>    checks the answers against the draw and writes reviews/review-<date>-<scope>.json
 //   node tools/review.mjs fixed <review.json> <row> <what was done>   marks a miss as fixed
 // The reader opens each source and answers three questions for each row: says (does the page say this), more (does our sentence say more than the page), exact (is the quote exact).
@@ -8,7 +10,8 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 
 import { join } from 'node:path';
 import { ROOT, load, entries, ROWS, ledger, cites, bare } from './lib.mjs';
 
-const [cmd, scope, ...rest] = process.argv.slice(2),
+const flags = Object.fromEntries(process.argv.filter(a => /^--\w+=/.test(a)).map(a => a.slice(2).split('='))),
+  [cmd, scope, ...rest] = process.argv.slice(2).filter(a => !/^--\w+=/.test(a)),
   dir = join(ROOT, 'reviews');
 mkdirSync(dir, { recursive: true });
 const read = f => JSON.parse(readFileSync(f, 'utf8')),
@@ -30,17 +33,24 @@ if (cmd === 'draw') {
     before = new Set(logs().flatMap(l => l.rows.map(r => r.ref)));
   const refs = [
       ...entries(d).map(e => [e.kind, e.x.id]),
+      ...Object.keys(d.STUDY ?? {}).map(id => ['study', id]),
       ...Object.keys(ROWS).flatMap(k => d[ROWS[k].list].map(x => [k, x.id]))
     ],
-    pool = [];
-  for (const [k, id] of refs)
+    pool = [],
+    only = flags.only?.split(',');
+  for (const [k, id] of refs.filter(([k, id]) => !only || (['drug', 'study'].includes(k) && only.includes(id))))
     for (const r of ledger(ROOT, k, id) ?? [])
       if (r.type === 'claim' && r.part !== 'spec.formula')
         for (let i = before.has(`${k}-${id}`) ? 1 : 3; i--;) pool.push([`${k}-${id}`, r]);
   const rows = [],
     seen = new Set();
-  while (rows.length < n && pool.length) {
-    const [ref, r] = pool.splice(Math.floor(rnd() * pool.length), 1)[0],
+  const total = n + +(flags.study ?? 0);
+  while (rows.length < total && pool.length) {
+    // The rows for --study come first, only from the longer drug pages
+    const from = rows.length < +(flags.study ?? 0) ? pool.map((p, i) => [p, i]).filter(([p]) => p[0].startsWith('study-') && p[0] !== 'study-propofol') : null;
+    if (from && !from.length) throw new Error('not enough study claims');
+    const at = from ? from[Math.floor(rnd() * from.length)][1] : Math.floor(rnd() * pool.length),
+      [ref, r] = pool.splice(at, 1)[0],
       key = ref + r.part + r.text;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -49,7 +59,7 @@ if (cmd === 'draw') {
       ref,
       part: r.part,
       text: r.text,
-      reads: bare(r.text),
+      reads: [r.direction && `${d.STUDY[ref.slice(6)]?.find(c => c.id === r.part)?.label}: ${r.direction} (${r.context})`, bare(r.text), r.observation].filter(Boolean).join('. '),
       sources: cites(r).map(c => ({ key: c.source, address: d.SOURCES[c.source][1], quote: c.quote }))
     });
   }

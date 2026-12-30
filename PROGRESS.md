@@ -2,6 +2,21 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
 
+## All drug pages up to propofol, started December 30, 2026
+
+The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages. `node tools/gold.mjs` prints the count. README has the rules, `tools/STUDY-FORM.md` the form and `tools/STUDY-BRIEF.md` the brief for helpers.
+
+| Batch | Drugs | State |
+| --- | --- | --- |
+| Template | propofol, ketamine | written, ketamine waits for its fresh check |
+| 1 | etomidate, methohexital, esketamine, cipepofol, midazolam, remimazolam | next |
+
+**Template.** The line on the age limit, the hazard box and the drawing of falling levels no longer belong to propofol alone. The font subset has the letters of all drug names. `tools/study-test.mjs` runs over every drug with a longer page and `tools/review.mjs` draws from their ledgers. The built page of propofol was the same to the byte after the template change. The quote repair then changed one source line and the date of the last check. The five failing quotes were exact, but from the full paper in PMC and not from its abstract, so the sentence now cites the paper (`apfel04full`). Gate 2 passes.
+
+**Defaults taken.** Boxed warnings, contraindications and controlled status go in Warnings. An empty box is logged in `evidence/_study-searches.json` and is left off the page. The last review will have scope `site`, as gate 15 asks, with 80 claims from the new ledgers drawn first (`--study=80`) and more from the rest of the site.
+
+**Corrections.** Ketamine: the Organs row said it is not recommended in pregnancy, from the 2022 label. The label of March 2026 no longer says so, and the row now gives what it does say.
+
 ## The Waveforms page, December 30, 2026
 
 At the owner’s ask the script `tools/make-waves.mjs` was finished and is in git, and `/waveforms/` is built from it. The page is in the Practice menu and has 12 drawings made in code: six capnograms, three arterial lines, two trains of four and burst suppression. It says that they are drawings and not recordings. 14 new sources, all opened, and all 41 quotes were found word for word on December 30. Thirteen of the 14 were read as abstracts only, as their labels say.

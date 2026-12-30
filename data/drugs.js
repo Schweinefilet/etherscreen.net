@@ -240,7 +240,8 @@ const DRUGS = [
     formula: "CHCl3"
   },
   sources: [
-    "wawersik", "asa", "chau", "snowBristol", "chirality", "atsdrChloroform", "whoEml", "macTable", "pc6212", "sh43192507", "sh19042963"
+    "wawersik", "asa", "chau", "snowBristol", "chirality", "atsdrChloroform", "whoEml", "macTable", "pc6212",
+    "sh43192507", "sh19042963"
   ]
 },
 {
@@ -507,7 +508,8 @@ const DRUGS = [
   },
   sources: [
     "asa", "casGriffith", "gillLetters", "mcgJohnson", "hunter52", "mossTubocurarine", "miller",
-    "curareStruct", "cur", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo", "pc6000", "sh22128328"
+    "curareStruct", "cur", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo", "pc6000",
+    "sh22128328"
   ]
 },
 {
@@ -548,7 +550,10 @@ const DRUGS = [
     formula: "C12H19N2O2+",
     form: "Given as the methylsulfate salt. The positive ion is drawn."
   },
-  sources: ["labNeo", "viets", "proud", "neoRev", "neoSug", "cronnelly82", "litflWalker", "whoEml", "pc4456", "sh38025572"]
+  sources: [
+    "labNeo", "viets", "proud", "neoRev", "neoSug", "cronnelly82", "litflWalker", "whoEml", "pc4456",
+    "sh38025572"
+  ]
 },
 {
   id: "lidocaine", name: "Lidocaine", cls: "loc", year: 1944, yearIs: "first clinical trials",
@@ -667,7 +672,9 @@ const DRUGS = [
     formula: "C14H30N2O4+2",
     form: "Given as the chloride salt. The positive ion is drawn."
   },
-  sources: ["rx8", "labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "asa", "whoEml", "pc5314", "sh39205780"]
+  sources: [
+    "rx8", "labSux", "dorkins", "sux", "rapaTrachea", "frRapa", "asa", "whoEml", "pc5314", "sh39205780"
+  ]
 },
 {
   id: "halothane", name: "Halothane", cls: "vol", year: 1956, yearIs: "first patients",
@@ -709,7 +716,8 @@ const DRUGS = [
   },
   sources: [
     "labHal", "ulsterClouds", "asa", "suckling57", "natHalo", "johnstone56", "fiserova", "fireMac", "who23",
-    "spEnfl", "chau", "rscWilkinson", "chirality", "giesecke", "emlHalo", "macTable", "pc3562", "mitra", "sh32764093"
+    "spEnfl", "chau", "rscWilkinson", "chirality", "giesecke", "emlHalo", "macTable", "pc3562", "mitra",
+    "sh32764093"
   ]
 },
 {
@@ -751,7 +759,8 @@ const DRUGS = [
     `
   },
   sources: [
-    "flaten", "patBofors", "mitra", "csaBupi", "lipid", "ropi", "labBup", "bupHist", "asa", "whoEml", "pc2474", "sh42398609", "sh39598408"
+    "flaten", "patBofors", "mitra", "csaBupi", "lipid", "ropi", "labBup", "bupHist", "asa", "whoEml",
+    "pc2474", "sh42398609", "sh39598408"
   ]
 },
 {
@@ -788,7 +797,8 @@ const DRUGS = [
     formula: "C3H4Cl2F2O"
   },
   sources: [
-    "fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "poznakMeth", "whoEml", "macTable", "pc4116", "sh38278910", "sh10951660"
+    "fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "poznakMeth", "whoEml", "macTable", "pc4116",
+    "sh38278910", "sh10951660"
   ]
 },
 {
@@ -825,7 +835,10 @@ const DRUGS = [
     formula: "C22H28N2O",
     form: "Given as the citrate salt. The base is drawn."
   },
-  sources: ["labFen", "comer", "fentSeries", "hektJanssen", "asa", "labSubli", "whoEml", "pc3345", "sh37428855", "sh30792614"]
+  sources: [
+    "labFen", "comer", "fentSeries", "hektJanssen", "asa", "labSubli", "whoEml", "pc3345", "sh37428855",
+    "sh30792614"
+  ]
 },
 {
   id: "ketamine", name: "Ketamine", cls: "ind", year: 1964, yearIs: "first patient",
@@ -845,7 +858,15 @@ const DRUGS = [
     Doctors chose it to sedate the boys rescued from the cave at [[case-tham-luang|Tham Luang]].
   `,
   works: "Ketamine blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
-  dose: "To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute. Into a muscle, 6.5 to 13 mg/kg.",
+  dose: `
+    To start anesthesia, 1 to 4.5 mg/kg by vein, given over a minute.
+    On average, 2 mg/kg gives 5 to 10 minutes of surgical anesthesia.
+
+    Into a muscle, 6.5 to 13 mg/kg.
+
+    To keep a patient asleep, half to all of the first dose is repeated as needed.
+    For an adult, the label also gives a slow drip of 0.1 to 0.5 mg per minute.
+  `,
   spec: {
     short: "KET",
     approvals: "United States, 1970",
@@ -863,7 +884,10 @@ const DRUGS = [
       It is a mixture of two mirror image forms, so the drawing shows no wedges.
     `
   },
-  sources: ["eskUK", "rx0", "labKet", "ket", "labPro", "labEto", "deepAna", "chau", "whoEml", "pc3821", "sh42468942"]
+  sources: [
+    "eskUK", "rx0", "labKet", "ket", "labPro", "labEto", "deepAna", "chau", "whoEml", "pc3821", "sh42468942",
+    "dmKet"
+  ]
 },
 {
   id: "enflurane", name: "Enflurane", cls: "vol", year: 1972, yearIs: "available in the US",
@@ -933,7 +957,9 @@ const DRUGS = [
     formula: "C35H60N2O4+2",
     form: "Given as the bromide salt. The positive ion is drawn."
   },
-  sources: ["rx8", "miller", "bairdPilot", "labPan", "pavulonIE", "whoEml", "pc441289", "sh8100283", "sh26540149"]
+  sources: [
+    "rx8", "miller", "bairdPilot", "labPan", "pavulonIE", "whoEml", "pc441289", "sh8100283", "sh26540149"
+  ]
 },
 {
   id: "naloxone", name: "Naloxone", cls: "oan", year: 1971, yearIs: "approved in the US",
@@ -1006,7 +1032,8 @@ const DRUGS = [
     maker: "Glaxo"
   },
   sources: [
-    "hansard", "kharasch", "las", "baldo23", "orguc", "cornetAlth", "ct1341", "whoEml", "pc104845", "pc24733", "sh40918226", "sh42864009"
+    "hansard", "kharasch", "las", "baldo23", "orguc", "cornetAlth", "ct1341", "whoEml", "pc104845", "pc24733",
+    "sh40918226", "sh42864009"
   ]
 },
 {
@@ -1045,7 +1072,10 @@ const DRUGS = [
     formula: "C14H16N2O2",
     form: "A single mirror image form, shown by the wedge."
   },
-  sources: ["labEto", "etom", "labKet", "barbHistory", "valkEto", "obAmidate", "whoEml", "pc667484", "mitra", "sh40068374", "sh41834878"]
+  sources: [
+    "labEto", "etom", "labKet", "barbHistory", "valkEto", "obAmidate", "whoEml", "pc667484", "mitra",
+    "sh40068374", "sh41834878"
+  ]
 },
 {
   id: "midazolam", name: "Midazolam", cls: "ben", year: 1973, yearIs: "first made",
@@ -1157,7 +1187,8 @@ const DRUGS = [
     form: "Given as the bromide salt. The positive ion is drawn."
   },
   sources: [
-    "rx8", "miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765", "sh34820250", "sh33552259"
+    "rx8", "miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765",
+    "sh34820250", "sh33552259"
   ]
 },
 {
@@ -1253,7 +1284,12 @@ const DRUGS = [
 {
   id: "propofol", name: "Propofol", cls: "ind", year: 1977, yearIs: "first patients", who: "Iain Glen",
   status: "use",
-  one: "“Why does a propofol injection look milky?” Pure propofol is an oil. Diprivan carries it in a white emulsion of tiny oil droplets in water. Anesthesia usually begins [[myth-counting-backward|within 40 seconds]] of the start of injection.",
+  one: `
+    “Why does a propofol injection look milky?”
+    Pure propofol is an oil.
+    Diprivan carries it in a white emulsion of tiny oil droplets in water.
+    Anesthesia usually begins [[myth-counting-backward|within 40 seconds]] of the start of injection.
+  `,
   body: `
     In 1973 [[person-glen|Iain Glen]]’s team tested propofol in [[field-animals|mice]].
     Poor water solubility led to trials with Cremophor EL, a castor oil derivative used in [[drug-althesin|Althesin]] and [[drug-propanidid|propanidid]].
@@ -1381,7 +1417,8 @@ const DRUGS = [
     form: "A mixture of two mirror image forms, so the drawing shows no wedges."
   },
   sources: [
-    "desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113", "targHalo", "sh36170891"
+    "desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113", "targHalo",
+    "sh36170891"
   ]
 },
 {
@@ -1456,7 +1493,10 @@ const DRUGS = [
     formula: "C20H28N2O5",
     form: "Given as the hydrochloride salt. The base is drawn."
   },
-  sources: ["dcUlt", "remi", "remif", "fentSeries", "westRemi", "eganRemi", "whoEml", "pc60815", "sh39294818", "sh41744507"]
+  sources: [
+    "dcUlt", "remi", "remif", "fentSeries", "westRemi", "eganRemi", "whoEml", "pc60815", "sh39294818",
+    "sh41744507"
+  ]
 },
 {
   id: "ropivacaine", name: "Ropivacaine", cls: "loc", year: 1989, yearIs: "first volunteers reported",
@@ -1495,7 +1535,8 @@ const DRUGS = [
     `
   },
   sources: [
-    "ropi", "flaten", "asa", "csaBupi", "dmNar", "litz06", "ropiSynth", "scottRopi", "whoEml", "pc175805", "sh42846397", "sh36454013"
+    "ropi", "flaten", "asa", "csaBupi", "dmNar", "litz06", "ropiSynth", "scottRopi", "whoEml", "pc175805",
+    "sh42846397", "sh36454013"
   ]
 },
 {
@@ -1732,7 +1773,8 @@ const DRUGS = [
     form: "A single mirror image form, shown by the wedge."
   },
   sources: [
-    "liangCip", "ganCip", "hu26", "fdaNovel26", "cypLetter", "labCyp", "gabaRev", "whoEml", "pc86301664", "sh41908937"
+    "liangCip", "ganCip", "hu26", "fdaNovel26", "cypLetter", "labCyp", "gabaRev", "whoEml", "pc86301664",
+    "sh41908937"
   ]
 },
 {
@@ -1807,7 +1849,10 @@ const DRUGS = [
     formula: "C21H32N6O3",
     form: "It is given as the hydrochloride salt. The drug itself is drawn."
   },
-  sources: ["kayVol", "asa", "leeuwen", "kayAlf", "langeAlf", "labAlf", "fentSeries", "whoEml", "pc51263", "sh21873092"]
+  sources: [
+    "kayVol", "asa", "leeuwen", "kayAlf", "langeAlf", "labAlf", "fentSeries", "whoEml", "pc51263",
+    "sh21873092"
+  ]
 },
 {
   id: "meperidine", name: "Meperidine", cls: "opi", year: 1939, yearIs: "first clinical report",
@@ -2167,7 +2212,9 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C2H4"
   },
-  sources: ["asa", "strickland", "gavrusCyclo", "fireMac", "chirality", "whoEml", "pc6325", "sh43219143", "sh43197598"]
+  sources: [
+    "asa", "strickland", "gavrusCyclo", "fireMac", "chirality", "whoEml", "pc6325", "sh43219143", "sh43197598"
+  ]
 },
 {
   id: "divinyl-ether", name: "Divinyl ether", cls: "vol", year: 1932, yearIs: "first patient",
@@ -2231,7 +2278,10 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C2H5Cl"
   },
-  sources: ["smgEc", "asa", "ec1903", "ecThesis", "ec1902", "gavrusCyclo", "rcpsgEc", "pc6337", "whoEml", "sh42688293", "sh30982516"]
+  sources: [
+    "smgEc", "asa", "ec1903", "ecThesis", "ec1902", "gavrusCyclo", "rcpsgEc", "pc6337", "whoEml",
+    "sh42688293", "sh30982516"
+  ]
 },
 {
   id: "fluroxene", name: "Fluroxene", cls: "vol", year: 1953, yearIs: "first patient",
@@ -2298,7 +2348,10 @@ const DRUGS = [
       A mixture has no single formula to draw.
     `
   },
-  sources: ["labLip", "lipid", "ivle17", "weinb98", "rosenb06", "litz06", "asra17", "lastCase", "roths10", "sh42866603", "sh40535839"]
+  sources: [
+    "labLip", "lipid", "ivle17", "weinb98", "rosenb06", "litz06", "asra17", "lastCase", "roths10",
+    "sh42866603", "sh40535839"
+  ]
 },
 {
   id: "epinephrine", name: "Epinephrine", cls: "vas", year: 1900, yearIs: "first crystallized",
@@ -2336,7 +2389,10 @@ const DRUGS = [
     formula: "C9H13NO3",
     form: "It is a single mirror image form, shown by the wedge."
   },
-  sources: ["labEpi", "mightyPen", "takamine", "asa", "crileReview", "labVaso", "whoEml", "pc5816", "sh42379106", "sh40651847"]
+  sources: [
+    "labEpi", "mightyPen", "takamine", "asa", "crileReview", "labVaso", "whoEml", "pc5816", "sh42379106",
+    "sh40651847"
+  ]
 },
 {
   id: "norepinephrine", name: "Norepinephrine", cls: "vas", year: 1950, yearIs: "approved in the US",
@@ -2438,7 +2494,10 @@ const DRUGS = [
     formula: "C10H15NO",
     form: "Given as the sulfate or hydrochloride salt. The base is drawn."
   },
-  sources: ["chenBio", "labEphed", "hkuEphed", "csPressors", "whoEml", "fdaEphedSum", "pc9294", "sh32866937", "sh7933491"]
+  sources: [
+    "chenBio", "labEphed", "hkuEphed", "csPressors", "whoEml", "fdaEphedSum", "pc9294", "sh32866937",
+    "sh7933491"
+  ]
 },
 {
   id: "vasopressin", name: "Vasopressin", cls: "vas", year: 1928, yearIs: "isolated and first sold",
@@ -2505,7 +2564,9 @@ const DRUGS = [
     formula: "C17H23NO3",
     form: "Given as the sulfate salt, an equal mixture of two mirror image forms. The base is drawn."
   },
-  sources: ["labAtro", "asa", "aubert83", "holt62", "atroDelir", "labGlyco", "whoEml", "pc174174", "sh41133045"]
+  sources: [
+    "labAtro", "asa", "aubert83", "holt62", "atroDelir", "labGlyco", "whoEml", "pc174174", "sh41133045"
+  ]
 },
 {
   id: "glycopyrrolate", name: "Glycopyrrolate", cls: "ach", year: 1961, yearIs: "approved in the US",
@@ -2580,7 +2641,10 @@ const DRUGS = [
     formula: "C17H21NO4",
     form: "The patch holds the base, which is drawn. It is a single mirror image form, shown by the wedges."
   },
-  sources: ["labScop", "asa", "vanHoosen", "twilight", "martin97", "labLoraz", "whoEml", "pc3000322", "sh41800070", "sh43027664"]
+  sources: [
+    "labScop", "asa", "vanHoosen", "twilight", "martin97", "labLoraz", "whoEml", "pc3000322", "sh41800070",
+    "sh43027664"
+  ]
 },
 {
   id: "diazepam", name: "Diazepam", cls: "ben", year: 1963, yearIs: "entered medical practice",
@@ -2649,7 +2713,10 @@ const DRUGS = [
     formula: "C15H10Cl2N2O2",
     form: "The molecule has two mirror image forms, and the drawing does not separate them."
   },
-  sources: ["labLoraz", "patLoraz", "heister75", "fdaLoraz", "graham78", "labFlum", "whoEml", "pc3958", "sh3554086", "sh27382293"]
+  sources: [
+    "labLoraz", "patLoraz", "heister75", "fdaLoraz", "graham78", "labFlum", "whoEml", "pc3958", "sh3554086",
+    "sh27382293"
+  ]
 },
 {
   id: "flumazenil", name: "Flumazenil", cls: "ban", year: 1987, yearIs: "first sold", who: "Walter Hunkeler",
@@ -2681,7 +2748,9 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C15H14FN3O3"
   },
-  sources: ["labFlum", "labDiaz", "hunkeler93", "fdaRomazicon", "whoEml", "pc3373", "sh39888422", "sh40049390"]
+  sources: [
+    "labFlum", "labDiaz", "hunkeler93", "fdaRomazicon", "whoEml", "pc3373", "sh39888422", "sh40049390"
+  ]
 },
 {
   id: "physostigmine", name: "Physostigmine", cls: "rev", year: 1864,
@@ -2716,7 +2785,9 @@ const DRUGS = [
     form: "Given as the salicylate salt. The base is drawn.",
     left: "The US injection was never approved, and its maker recently stopped production"
   },
-  sources: ["labPhys", "martin97", "proud", "pal1900", "asa", "viets", "berg25", "whoEml", "pc5983", "sh17717233"]
+  sources: [
+    "labPhys", "martin97", "proud", "pal1900", "asa", "viets", "berg25", "whoEml", "pc5983", "sh17717233"
+  ]
 },
 {
   id: "edrophonium", name: "Edrophonium", cls: "rev", year: 1951, yearIs: "approved in the US",
@@ -2746,7 +2817,8 @@ const DRUGS = [
     left: "Its test for myasthenia gravis was discontinued in 2018 over safety and false results"
   },
   sources: [
-    "labEnlon", "fdaTensilon", "hunter52", "viennaEdro", "cronnelly82", "fdaEnlon", "whoEml", "pc3202", "sh7887118"
+    "labEnlon", "fdaTensilon", "hunter52", "viennaEdro", "cronnelly82", "fdaEnlon", "whoEml", "pc3202",
+    "sh7887118"
   ]
 },
 {
@@ -2776,7 +2848,10 @@ const DRUGS = [
     who: "Listed in 2025",
     formula: "O2"
   },
-  sources: ["spcOxygen", "stratling02", "asa", "sternbachVaron", "reedy04", "cbcSudbury", "whoEml", "pc977", "sh42232421"]
+  sources: [
+    "spcOxygen", "stratling02", "asa", "sternbachVaron", "reedy04", "cbcSudbury", "whoEml", "pc977",
+    "sh42232421"
+  ]
 },
 {
   id: "mivacurium", name: "Mivacurium", cls: "rel", year: 1988, yearIs: "first patients reported",
@@ -2898,7 +2973,8 @@ const DRUGS = [
     form: "It was given as the triethiodide salt. The base is drawn."
   },
   sources: [
-    "asa", "flaxFirst", "bovetLecture", "miller", "bovetBio", "oldRelaxants", "flaxFda", "whoEml", "pc67425", "sh857690"
+    "asa", "flaxFirst", "bovetLecture", "miller", "bovetBio", "oldRelaxants", "flaxFda", "whoEml", "pc67425",
+    "sh857690"
   ]
 },
 {
@@ -2965,7 +3041,10 @@ const DRUGS = [
     form: "It was sold as the citrate salt. The base is drawn.",
     route: "Injected, in animals only"
   },
-  sources: ["whoCarf", "trs1009", "fentSeries", "riches", "deaChina", "wildnil", "whoEml", "pc62156", "sh42631870", "sh43145796"],
+  sources: [
+    "whoCarf", "trs1009", "fentSeries", "riches", "deaChina", "wildnil", "whoEml", "pc62156", "sh42631870",
+    "sh43145796"
+  ],
   leftYear: 2018
 },
 {
@@ -3053,7 +3132,9 @@ const DRUGS = [
     formula: "C15H24N2O2",
     form: "Given as the hydrochloride salt. The base is drawn."
   },
-  sources: ["asa", "mather", "tetraLab", "tetraPat", "whoEml", "tetraTns", "pc5411", "sh41698916", "sh27362370"]
+  sources: [
+    "asa", "mather", "tetraLab", "tetraPat", "whoEml", "tetraTns", "pc5411", "sh41698916", "sh27362370"
+  ]
 },
 {
   id: "cinchocaine", name: "Cinchocaine", cls: "loc", year: 1929, yearIs: "first clinical use",
@@ -3260,7 +3341,10 @@ const DRUGS = [
       It is an even mixture of two mirror image forms, so the drawing shows no wedges.
     `
   },
-  sources: ["artiForty", "artiTrial", "artiLab", "pc32170", "artiFda", "artiHaas", "carti74", "whoEml", "sh37111303", "sh32687258"]
+  sources: [
+    "artiForty", "artiTrial", "artiLab", "pc32170", "artiFda", "artiHaas", "carti74", "whoEml", "sh37111303",
+    "sh32687258"
+  ]
 },
 {
   id: "benzocaine", name: "Benzocaine", cls: "loc", year: 1900, yearIs: "first patients, date approximate",
@@ -3455,7 +3539,8 @@ const DRUGS = [
   `,
   dose: "For adults with or at risk of serious bleeding after injury, the CRASH-2 trial used 1 g over 10 minutes, then 1 g over 8 hours.",
   sources: [
-    "txaName", "txHist", "rx2", "bart08", "crashTwo", "txJoint", "txWoman", "whoEml", "pc5526", "txJapan", "sh42836382"
+    "txaName", "txHist", "rx2", "bart08", "crashTwo", "txJoint", "txWoman", "whoEml", "pc5526", "txJapan",
+    "sh42836382"
   ]
 },
 {

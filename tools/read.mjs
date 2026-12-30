@@ -384,8 +384,10 @@ if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop()
           }
         }
     }
+    await done();
   } catch (e) {
     console.log(`Could not open it: ${e.message}`);
+    await done();
     process.exit(1);
   }
 }

@@ -1,11 +1,13 @@
 // Run after node build.mjs. Uses the same Chrome and test dependencies as the browser gates.
+// Tests propofol in detail, then every drug that has an entry in STUDY. ONLY=ketamine,etomidate limits the second part while a batch is written.
 import assert from 'node:assert/strict';
 import { join } from 'node:path';
 import { safetyProblems } from './study-safety.mjs';
 import { ROOT, load, ledger } from './lib.mjs';
+import { sections } from './pages/drug.mjs';
 import { launch, serve, lookAtLayout } from './browser.mjs';
 
-const { SOURCES, STUDY } = load();
+const { SOURCES, STUDY, STUDY_NOTES, NUMBERS, DRUGS } = load();
 const notes = ledger(ROOT, 'study', 'propofol');
 const doses = ledger(ROOT, 'drug', 'propofol').filter(r => r.part === 'dose');
 assert.deepEqual(safetyProblems(notes, doses, SOURCES), []);
@@ -47,7 +49,9 @@ try {
     await page.focus(selector);
     await page.keyboard.press('Enter');
   };
-  for (const id of ['propofol', 'tsusensan']) {
+  // A drug without study data shows the shorter layout. Once every drug has it, propofol is left.
+  const short = DRUGS.find(x => !STUDY[x.id] && !x.dose)?.id;
+  for (const id of ['propofol', ...(short ? [short] : [])]) {
     const study = id === 'propofol';
     const url = base + id + '/';
     for (const width of [320, 768, 1280]) {
@@ -166,6 +170,62 @@ try {
     assert.ok(repeats >= 2);
     console.log('Repeated source returns passed at 320 with scripts ' + (enabled ? 'on' : 'off'));
   }
+  // Every drug with a longer page
+  await page.setJavaScriptEnabled(true);
+  const only = process.env.ONLY?.split(',');
+  const all = Object.keys(STUDY).filter(id => !only || only.includes(id));
+  for (const id of all) {
+    const rows = ledger(ROOT, 'study', id), own = ledger(ROOT, 'drug', id), dosed = own.filter(r => r.part === 'dose');
+    const drug = DRUGS.find(x => x.id === id), n = NUMBERS.drugs.find(x => x.id === id);
+    assert.deepEqual(safetyProblems(rows, dosed, SOURCES), [], id);
+    if (dosed.length) assert.ok(safetyProblems(rows, dosed.map((r, i) => (i ? r : { ...r, note: '' })), SOURCES).length, id);
+    for (const width of [320, 1280]) {
+      await page.setViewport({ width, height: 760 });
+      await page.goto(base + id + '/');
+      assert.deepEqual(await page.evaluate(lookAtLayout), [], id + ' at ' + width);
+      const boxes = await page.$$eval('.drug section[id]', list => list.map(e => [e.id, e.querySelector('h2')?.textContent]));
+      const order = Object.keys(sections), ids = boxes.map(b => b[0]);
+      // The same boxes in the same order under the same names. Only the hazard box is named after the drug's own hazard.
+      assert.deepEqual(ids, order.filter(k => ids.includes(k)), id);
+      for (const [k, title] of boxes) assert.equal(title, (k === 'hazard' && STUDY_NOTES[id].hazard) || sections[k], id);
+      for (const c of STUDY[id]) assert.ok(ids.includes(c.section), id + ' ' + c.section);
+      assert.equal(ids.includes('dose'), !!drug.dose, id);
+      assert.equal(ids.includes('numbers'), !!n || STUDY[id].some(c => c.section === 'numbers'), id);
+      assert.equal(await page.$('.drug :is(select, input)'), null, id);
+      const main = await page.$eval('main', el => el.textContent);
+      const stray = main.match(/high yield|medical student|\bpearls\b|recall the/i) ?? main.match(/undefined|\bNaN\b|\[object/);
+      assert.equal(stray?.[0], undefined, id);
+      const doses = await page.$eval('#dose', el => [el.textContent, [...el.querySelectorAll('h3')].map(h => h.textContent)]).catch(() => null);
+      if (doses) {
+        assert.match(doses[0], /No anesthesiologist has reviewed this dose/, id);
+        assert.deepEqual(doses[1], dosed.filter(r => r.heading).map(r => r.heading), id);
+        for (const r of dosed) for (const part of [r.text, r.note ?? '']) assert.ok(doses[0].includes(part.replace(/\[\[[^|]+\|([^\]]+)\]\]/g, '$1')), id + ' ' + part);
+      }
+      assert.match(await page.$eval('#sources', el => el.innerText), /Sources last checked \w+ \d+, \d{4}. No clinician review/, id);
+      // Every sentence stands open in its own box, and the next number after it leads to its source
+      const lost = await page.evaluate(claims => claims.filter(c => {
+        const el = document.getElementById('study-' + c.id);
+        const marks = [...(el?.closest('p, tr')?.querySelectorAll('.fn a') ?? [])];
+        const ref = marks.find(a => el.contains(a) || el.compareDocumentPosition(a) & Node.DOCUMENT_POSITION_FOLLOWING);
+        return !(el && el.textContent.includes(c.text) && el.closest('section')?.id === c.section && !el.closest('details') && el.getClientRects().length &&
+          ref && document.querySelector(ref.hash).closest('li').querySelector('a[href^="http"]').getAttribute('href') === c.url &&
+          (!c.link || el.closest('section').querySelector(`a[href="${c.link}"]`)));
+      }).map(c => c.id), STUDY[id].map(({ id, text, section, source, related }) => ({ id, text, section, url: SOURCES[source][1], link: related && related.startsWith('case-') ? '/cases/' + related.slice(5) + '/' : null })));
+      assert.deepEqual(lost, [], id);
+      const [counted, twice, back] = await page.evaluate(() => {
+        const ids = [...document.querySelectorAll('[id]')].map(e => e.id), links = [...document.querySelectorAll('.fn a')];
+        return [[...new Set(links.map(a => +a.textContent))], ids.filter((id, i) => ids.indexOf(id) !== i),
+          links.every(a => document.querySelector(a.hash)?.querySelector('a.back')?.hash === '#' + a.id)];
+      });
+      assert.deepEqual(counted, counted.map((_, i) => i + 1), id);
+      assert.deepEqual(twice, [], id);
+      assert.ok(back, id);
+      const curve = await page.$$eval('.decline', l => l.map(e => e.textContent).join(' '));
+      if (curve) assert.ok(curve.includes(drug.name.toLowerCase()) && /no scale/.test(curve), id);
+      assert.equal(!!curve, ['early-fall', 'long-fall'].every(k => STUDY[id].some(c => c.id === k)), id);
+    }
+  }
+  console.log(all.length + ' of ' + DRUGS.length + ' drugs passed at 320 and 1280 pixels');
   assert.deepEqual(errors, []);
 } finally {
   await browser.close();

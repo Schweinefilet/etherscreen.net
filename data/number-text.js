@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "6d2120be6f3d",
+  fingerprint: "a3a15dafd1b5",
   values: {
     "ketamine.half_life": "186 minutes, terminal half-life",
     "midazolam.half_life": "1.8 to 6.4 hours, mean about 3 hours",
@@ -66,8 +66,6 @@ const NUMBER_TEXT = {
     "ketamine.onset": "This is the figure for injection into a muscle, not into a vein.",
     "ketamine.duration": "This is the figure for injection into a muscle, not into a vein.",
     "ketamine.half_life": "The label's alpha phase of 10 to 15 minutes is a different measure. Clements and Nimmo report an alpha half-life of 17 minutes.",
-    "ketamine.clearance": "The FDA label and two reviews give no clearance. Clements 1982 reports bioavailability, not clearance.",
-    "ketamine.protein_binding": "Dayton 1983 is the primary source, but its abstract is not available.",
     "ketamine.pka": "Not on the FDA label or in either review.",
     "ketamine.lungs": "The label also calls the respiratory depression transient and minimal.",
     "ketamine.brain": "The label also reports a rise in intracranial pressure.",

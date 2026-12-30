@@ -49,6 +49,7 @@ const eight = (l, row) => {
 };
 
 // The boxes of a drug with more to say, in reading order. The keys are their addresses. The names are those of the other drug pages.
+// The major hazard of a drug is in the box "hazard", with its title in STUDY_NOTES. Propofol keeps the older address "pris".
 export const sections = {
   glance: 'Summary',
   dose: 'Standard dose',
@@ -60,6 +61,7 @@ export const sections = {
   organs: 'Organs',
   adverse: 'Side effects',
   pris: 'Propofol infusion syndrome',
+  hazard: 'Main hazard',
   precautions: 'Warnings',
   populations: 'Age, pregnancy, liver and kidneys',
   monitoring: 'Monitoring',
@@ -74,7 +76,7 @@ export const sections = {
 const shared = [
   ['works', 'effects'],
   ['indications', 'disagree'],
-  ['adverse', 'pris'],
+  ['adverse', 'pris', 'hazard'],
   ['precautions', 'populations'],
   ['interactions', 'toxicity', 'chemistry']
 ];
@@ -87,7 +89,9 @@ export function setup(c) {
 
   // f holds the footnotes and rows(part) the rows of the ledger. Footnotes are numbered in the order they are drawn.
   return function drugPage(x, { ref, f, rows, prev, next }) {
-    const study = d.STUDY?.[x.id];
+    const study = d.STUDY?.[x.id],
+      own = d.STUDY_NOTES?.[x.id] ?? {},
+      titleOf = id => (id === 'hazard' && own.hazard) || sections[id];
     const n = d.NUMBERS.drugs.find(a => a.id === x.id),
       doseName = x.status === 'gone' ? 'Dose when it was in use' : 'Standard dose',
       noteOn = k => esc(tidy(T.notes[x.id + '.' + k])),
@@ -171,7 +175,9 @@ export function setup(c) {
           groups.at(-1).claims.push(row);
         }
         return html(
-          '<p class="mute">No anesthesiologist has <a href="/method/#checks">reviewed</a> this dose. <a href="#disagree">The sources differ on the age limit.</a></p>',
+          '<p class="mute">No anesthesiologist has <a href="/method/#checks">reviewed</a> this dose.',
+          own.dose && ` <a href="#disagree">${esc(own.dose)}</a>`,
+          '</p>',
           '<div class="doses">',
           groups.map(({ heading, claims, note }) =>
             html(
@@ -376,7 +382,7 @@ export function setup(c) {
       dose: () => x.dose && doseCell(),
       organs: () => html(n && organs(), prose('organs')),
       numbers: () =>
-        html(n && numbers(), study.some(claim => claim.id === 'early-fall') && declineFigure, prose('numbers')),
+        html(n && numbers(), ['early-fall', 'long-fall'].every(id => study.some(claim => claim.id === id)) && declineFigure(x), prose('numbers')),
       history: () => history(prose('history')),
       related: () => related,
       sources: () =>
@@ -394,20 +400,20 @@ export function setup(c) {
       const row = shared.find(l => l.includes(id));
       if (!row) {
         const filled = inner(id);
-        return filled && box(sections[id], filled, id === 'sources' ? 'srcs' : '', id);
+        return filled && box(titleOf(id), filled, id === 'sources' ? 'srcs' : '', id);
       }
       row.forEach(k => done.add(k));
       const filled = row.map(k => [k, inner(k)]).filter(([, t]) => t);
-      return filled.length > 0 && `<div class="texts">${html(filled.map(([k, t]) => text(k, sections[k], t)))}</div>`;
+      return filled.length > 0 && `<div class="texts">${html(filled.map(([k, t]) => text(k, titleOf(k), t)))}</div>`;
     });
     return html('<div class="drug study">', top, boxes, '</div>');
   };
 }
 
-// Drawing coordinates only. Both curves start at their own level.
-const declineFigure = `<figure class="decline">
+// Drawn only for a drug whose sources describe both curves, in the sentences early-fall and long-fall. Drawing coordinates only. Both curves start at their own level.
+const declineFigure = ({ name }) => `<figure class="decline">
   <svg viewBox="0 0 300 182" role="img" aria-labelledby="curve-title">
-    <title id="curve-title">Plasma propofol falls steeply at first after a single bolus, and more slowly after a prolonged infusion</title>
+    <title id="curve-title">Plasma ${esc(name.toLowerCase())} falls steeply at first after a single bolus, and more slowly after a prolonged infusion</title>
     <text x="5" y="16">Plasma level</text>
     <path d="M44 29V145H294" fill="none" stroke="currentColor"/>
     <path d="M45 36C62 121 105 127 288 136" stroke="currentColor" fill="none" stroke-width="3"/>
@@ -415,5 +421,5 @@ const declineFigure = `<figure class="decline">
     <text x="294" y="84" text-anchor="end">Prolonged infusion</text><text x="66" y="139">Bolus</text>
     <text x="43" y="166">Stop</text><text x="294" y="166" text-anchor="end">Time</text>
   </svg>
-  <figcaption>Plasma levels after propofol is stopped. The drawing has no scale, and each line starts at its own level. It cannot predict a waking time.</figcaption>
+  <figcaption>Plasma levels after ${esc(name.toLowerCase())} is stopped. The drawing has no scale, and each line starts at its own level. It cannot predict a waking time.</figcaption>
 </figure>`;

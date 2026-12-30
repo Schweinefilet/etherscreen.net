@@ -115,7 +115,7 @@ export const ROWS = {
   news: { file: 'news', list: 'NEWS', target: 0 }
 };
 const EXTRA = {
-  study: ['STUDY', 'STUDY_LOCATORS'],
+  study: ['STUDY', 'STUDY_LOCATORS', 'STUDY_NOTES'],
   numbers: ['NUMBERS'],
   'number-text': ['NUMBER_TEXT'],
   sources: ['SOURCES'],

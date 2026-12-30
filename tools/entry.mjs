@@ -87,6 +87,13 @@ export function parse(src) {
       else (row.also ??= []).push(c);
       continue;
     }
+    // What the template keeps on a row of a drug: the box it moves to, and the heading and note over a dose
+    if ((m = line.match(/^\s+(section|heading|note):\s*(.+)$/))) {
+      const row = part && item.parts[part].at(-1);
+      if (row) row[m[1]] = m[2].trim();
+      else oops(`${m[1]} with no sentence above it`);
+      continue;
+    }
     if (/^\s+~\s*$/.test(line)) {
       const row = part && item.parts[part].at(-1);
       if (row) row.type = 'voice';
@@ -417,7 +424,9 @@ const rowsOut = it =>
         checked: r.checked,
         ...(r.unmatched && { unmatched: true })
       }),
-      ...(r.also && { also: r.also })
+      ...(r.also && { also: r.also }),
+      ...(r.section && { section: r.section }),
+      ...(r.heading && { heading: r.heading, note: r.note })
     }))
   );
 
@@ -595,6 +604,7 @@ export function show(d, ref) {
       out.push(r.text);
       if (r.type === 'voice') out.push('  ~');
       if (r.source) for (const c of [r, ...(r.also ?? [])]) out.push(`  = ${c.source} | ${c.quote}`);
+      for (const k of ['section', 'heading', 'note']) if (r[k]) out.push(`  ${k}: ${r[k]}`);
     }
   }
   if (!L.length && x.sources) out.push(`# old sources: ${x.sources.map(k => `${k} ${d.SOURCES[k][1]}`).join(' , ')}`);

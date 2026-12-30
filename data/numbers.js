@@ -1,5 +1,5 @@
 const NUMBERS = {
-  "generated": "2026-12-27",
+  "generated": "2026-12-30",
   "drugs": [
     {
       "id": "propofol",
@@ -474,6 +474,14 @@ const NUMBERS = {
             "not lined up against the other drugs: this is the intramuscular figure, and the label's intravenous figure sits inside a dosing sentence that is not quoted here"
           ]
         },
+        "iv_bolus_onset": {
+          "value": "within 30",
+          "unit": "seconds",
+          "studied": "label statement for the average intravenous dose",
+          "context": "after injection, for surgical anesthesia",
+          "source": "dmKet",
+          "quote": "The average amount required to produce 5 to 10 minutes of surgical anesthesia within 30 seconds following injection is 2 mg/kg."
+        },
         "duration": {
           "value": "12 to 25 minutes by muscle",
           "unit": "of surgical anesthesia",
@@ -483,6 +491,21 @@ const NUMBERS = {
           "note": [
             "not lined up against the other drugs: this is the intramuscular figure, and the label's intravenous figure sits inside a dosing sentence that is not quoted here"
           ]
+        },
+        "iv_bolus_duration": {
+          "value": "5 to 10",
+          "unit": "minutes",
+          "studied": "label statement for the average intravenous dose",
+          "context": "of surgical anesthesia",
+          "source": "dmKet",
+          "quote": "The average amount required to produce 5 to 10 minutes of surgical anesthesia within 30 seconds following injection is 2 mg/kg."
+        },
+        "redistribution": {
+          "value": "First phase about 45 minutes long, with a half-life of 10 to 15 minutes",
+          "unit": "-",
+          "studied": "after intravenous administration",
+          "source": "dmKet",
+          "quote": "the ketamine concentration has an initial slope (alpha phase) lasting about 45 minutes with a half-life of 10 to 15 minutes."
         },
         "half_life": {
           "value": "186 minutes terminal",
@@ -500,11 +523,25 @@ const NUMBERS = {
             "comparable": "yes"
           }
         },
+        "context_sensitive_half_time": {
+          "value": "30 minutes after 1 hour, rising to 55 minutes after 5 hours",
+          "unit": "-",
+          "studied": "simulated infusion in a small child",
+          "source": "dallimore08",
+          "quote": "rising from 30 min at 1 h to 55 min at 5 h after an infusion"
+        },
         "clearance": {
-          "value": "not found",
-          "note": [
-            "no clearance value on the FDA label or in the two reviews opened; Clements 1982 reports bioavailability, not clearance"
-          ]
+          "value": "19.1",
+          "unit": "mL/kg/min",
+          "studied": "healthy volunteers, intravenous, Clements 1982 as quoted in the review",
+          "source": "zanos18",
+          "quote": "half-life = 186 minutes; total body clearance = 19.1 ml/min per kilogram",
+          "compare": {
+            "n": 19.1,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "volume_of_distribution": {
           "value": "nearly 3",
@@ -520,10 +557,11 @@ const NUMBERS = {
           }
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "Dayton 1983 is the primary source but only its title and indexing could be opened; the abstract is not available"
-          ]
+          "value": "between 10 and 50 percent",
+          "unit": "percent",
+          "studied": "range from several studies, as given in the review",
+          "source": "zanos18",
+          "quote": "has a plasma protein binding between 10% and 50%"
         },
         "pka": {
           "value": "not found",
@@ -629,12 +667,12 @@ const NUMBERS = {
           ]
         },
         "uterus": {
-          "value": "not recommended in pregnancy, labor or delivery",
+          "value": "data at cesarean delivery show no drug-associated harm to mother or fetus",
           "unit": "-",
-          "studied": "pregnant patients",
-          "source": "labKet",
-          "quote": "KETALAR use in pregnancy, including obstetrics (either vaginal or abdominal delivery), is not recommended",
-          "direction": "pregnancy"
+          "direction": "pregnancy",
+          "studied": "retrospective data and small samples",
+          "source": "dmKet",
+          "quote": "mostly describe its use at the time of cesarean section and have not identified a drug-associated risk of adverse maternal or fetal outcomes."
         }
       }
     },
@@ -12465,7 +12503,6 @@ const NUMBERS = {
     "eskFlow",
     "dexUK",
     "dexPK",
-    "rx1",
     "rx2",
     "rx3",
     "rx4",
@@ -12481,6 +12518,9 @@ const NUMBERS = {
     "dexPK3",
     "oxUK",
     "esmUK",
-    "buUK"
+    "buUK",
+    "dmKet",
+    "dallimore08",
+    "zanos18"
   ]
 };

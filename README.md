@@ -95,7 +95,9 @@ Made by a program, so do not edit them by hand:
 
 ## Drug pages with more to say
 
-/drugs/propofol/ is the pilot. It uses the template of the other drug pages, with the same boxes and names and a few more boxes for what else there is to say (owner’s decision, December 30, 2026). No quizzes, reading levels, pearls or “high yield”, and no list of section links. A drug without an entry in `data/study.js` has only the usual boxes. The sentences in `STUDY` stay out of Compare, Drug numbers, search and the public JSON and CSV.
+/drugs/propofol/ is the gold standard, and the other drug pages are being brought up to it. `node tools/gold.mjs` lists which ones are there. A box may be empty only when `evidence/_study-searches.json` says what was opened and why nothing was written, and `--selftest` plants faults. The template keeps the same boxes and names, with a few more for what else there is to say (owner’s decision, December 30, 2026). No quizzes, reading levels, pearls or “high yield”, and no list of section links. A drug without an entry in `data/study.js` has only the usual boxes. The sentences in `STUDY` stay out of Compare, Drug numbers, search and the public JSON and CSV.
+
+`STUDY_NOTES` in `data/study.js` holds the title of the box on a drug’s own major hazard (`hazard`) and a line beside the dose that leads to “Where the sources disagree” (`dose`). Propofol’s hazard box keeps its older address `pris`. The drawing of falling plasma levels appears only for a drug with both sentences `early-fall` and `long-fall`.
 
 The keys of `sections` in `tools/pages/drug.mjs` are the addresses of the boxes in reading order, and `shared` says which stand side by side. A box with no text is left out. Everything is drawn in page order, so the footnotes count up.
 
@@ -106,10 +108,10 @@ The keys of `sections` in `tools/pages/drug.mjs` are the addresses of the boxes 
 - `related` names a case or myth by its full id. It becomes “See also” at the foot of the box.
 - Organ rows use `label`, `direction`, `text`, optional `observation` for a measurement, and `context`. Choose `group` from `organ` for a drug effect, `drug` for altered handling or `pregnancy`. Copy direction, observation and context into the evidence row.
 
-These pages preload a subset of the existing Archivo face for the masthead and drug name. Other letters fall back to the full face. When adding a study drug, check that the page stays under 250 KB and regenerate the subset if needed. The current file was made with FontTools and Brotli outside the build.
+These pages preload a subset of the existing Archivo face with the letters of the masthead and of all drug names. When adding a drug with a new letter, regenerate it. The current file was made with FontTools and Brotli outside the build.
 
 ```
-pyftsubset fonts/archivo-800.woff2 --text='etherscreen.netPropofol' --flavor=woff2 --output-file=fonts/archivo-study.woff2
+pyftsubset fonts/archivo-800.woff2 --text='.ABCDEFGHIKLMNOPRSTVXabcdefghiklmnoprstuvxyz ' --flavor=woff2 --output-file=fonts/archivo-study.woff2
 ```
 
 ### Study citations
@@ -123,6 +125,8 @@ The propofol dose keeps its original sentences and units. In the drug ledger the
 `tools/study-safety.mjs` checks the dates and evidence for study notes and dosing, including supplemental quotes. The study browser test checks the printed units, citation destinations, review notices and visibility of warnings. Clinical review remains outstanding.
 
 ### Adding claims
+
+`node tools/study.mjs check file` and `add file` do steps 1 and 2 from one text file for each drug, together with the doses and the figures. `tools/STUDY-FORM.md` describes the form and `tools/STUDY-BRIEF.md` is the brief for a research helper. `node tools/study.mjs show ketamine` prints a drug that is there.
 
 1. In `STUDY`, use the permanent drug id as key. Each sentence has a unique lowercase `id` (letters, digits, hyphens), a `section`, a short plain-text `text` and one `source` key from `data/sources.js`. Its address is #study-ID. The sections dose, related and sources are written by the generator.
 2. Open the current primary or authoritative source. Verify the wording, including the heading, population, route and timing. Omit unsupported claims. In the corresponding study ledger (see `evidence/study-propofol.json`), put the claim id in `part`, use type `claim`, repeat the exact text and source key and supply an exact quote of at most 25 words and the actual verification date as `checked` in YYYY-MM-DD format. Extra excerpts from that source go in `also`. The page gives the latest of these dates. No date, automated check or commit establishes clinician review. Document the reviewer, date and precise scope before changing a review notice.
@@ -157,7 +161,9 @@ PAGES=drugs/propofol/index.html,drugs/tsusensan/index.html OLD=1 node goal.mjs
 | `tools/make-drape.sh`, `tools/drape-sim.mjs`, `tools/drape-render.py`, `tools/drape-pack.py` | The cloth in the header: hung, lit with Blender and packed. `js/drape.js` lays a live one over the picture |
 | `tools/make-icons.py` | The ground of the cards and the icons. It still draws the old `favicon.svg` |
 | `tools/news.mjs`, `tools/news-test.mjs` | The daily news check, and a test that tries to fool it |
-| `tools/review.mjs` | Draws random claims for a review and logs the answers |
+| `tools/study.mjs`, `tools/STUDY-FORM.md`, `tools/STUDY-BRIEF.md` | Writes the longer part of a drug page with its evidence, and the brief for a helper |
+| `tools/gold.mjs` | Which drug pages have the depth of propofol |
+| `tools/review.mjs` | Draws random claims for a review and logs the answers. `--study` adds claims from the longer drug pages, `--only` draws from some drugs |
 | `tools/browser.mjs` | The checks that need Chrome |
 | `tools/preview.mjs`, `tools/preview-check.mjs` | Packs the site into a phone preview, and tries it at three widths |
 | `tools/make-waves.mjs` | Holds the drawings, sentences and quotes of the Waveforms page, and writes its data file and a ledger for each drawing |
