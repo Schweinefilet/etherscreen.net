@@ -606,9 +606,18 @@ const GATES = {
     root => {
       const bad = [],
         md = text(root, 'README.md');
-      for (const p of ['about', 'method', 'corrections', 'changes', 'disclaimer', 'data'])
+      // The owner archived Open data on December 28, 2026. No other page here may be archived. While it is, its
+      // text has to be kept, and the page, its files and every link to it have to be gone from the site.
+      const shelved = load(root).SITE_PAGES.find(p => p.id === 'data' && p.archived);
+      for (const p of ['about', 'method', 'corrections', 'changes', 'disclaimer', ...(shelved ? [] : ['data'])])
         if (words(unhtml(text(root, `dist/${p}/index.html`).split('<main')[1] ?? '')) < 60)
           bad.push(`no ${p} page, or it is empty`);
+      if (shelved) {
+        if (words(unhtml(shelved.html ?? '')) < 60) bad.push('data/site.js no longer has the text of the archived data page');
+        if (existsSync(join(root, 'dist/data'))) bad.push('the data page is archived, but dist/data/ is there');
+        for (const f of readdirSync(join(root, 'dist'), { recursive: true }))
+          if (f.endsWith('.html') && /href="\/data\//.test(text(root, 'dist/' + f))) bad.push(`${f} links to the archived data page`);
+      }
       for (const m of md.matchAll(/`((?:data|tools|js|css|img|evidence|reviews)\/[^`<* ]*|[\w-]+\.(?:mjs|md|html))`/g))
         if (!existsSync(join(root, m[1]))) bad.push(`README.md mentions ${m[1]}, which does not exist`);
       for (const f of [

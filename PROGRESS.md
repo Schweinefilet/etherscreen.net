@@ -16,6 +16,8 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **Defaults taken.** Boxed warnings, contraindications and controlled status go in Warnings. An empty box is logged in `evidence/_study-searches.json` and is left off the page. The last review will have scope `site`, as gate 15 asks, with 80 claims from the new ledgers drawn first (`--study=80`) and more from the rest of the site.
 
+**Gate 16.** The owner asked on December 30, 2026 for the gate to be fixed. Open data stays archived. While `data/site.js` says so, the gate asks that its text is kept, that `dist/data/` is gone and that no page links to it. Without `archived: true` it asks for the page as before, and no other page may be archived. It caught four planted faults: the files back in place, a link to the page, the kept text removed and an empty About page. All 16 gates pass.
+
 **Route words.** At the owner’s ask on December 30, 2026 all drug pages, propofol too, name a route by its standard term: intravenously, intramuscularly, subcutaneously, per os, rectally, as an infusion. `plainRoute()` in `tools/lib.mjs` has the words that `check.mjs` and `tools/study.mjs` refuse. The doses and sources did not change. The other pages of the site keep their plain words.
 
 **Corrections.** Remimazolam: the Onset row said that people lose consciousness at 1.6 minutes. The label gives that as how long they were unconscious, and the row now gives the time to the deepest sedation. Cipepofol: the page said the label’s doses stop at a body mass index of 40 and that no US label existed. The label of May 2026 has a dose above 40. Esketamine: the only half-life was that of the nasal spray, and the injection now has its own. Etomidate: the doses cite the current label. Methohexital: the duration row had no time in it. Midazolam: the pressure in the spinal fluid was measured in people without a mass or injury in the skull, and the row says so. Ketamine: the Organs row said it is not recommended in pregnancy, from the 2022 label. The label of March 2026 no longer says so, and the row now gives what it does say.
@@ -42,7 +44,7 @@ No new sources and no clinical review. Reworded sentences were read against the 
 
 ## Open data archived, December 28, 2026
 
-At the owner’s ask the Open data page is off the site for now, with its menu link and the JSON and CSV files under `/data/`. Its text stays in `data/site.js` with `archived: true`. Remove that to bring all of it back. Gate 16 still asks for the page and fails until the owner decides about the gate. The “data file” step of `tools/preview-check.mjs` needs the page too. No release.
+At the owner’s ask the Open data page is off the site for now, with its menu link and the JSON and CSV files under `/data/`. Its text stays in `data/site.js` with `archived: true`. Remove that to bring all of it back. Gate 16 failed on this until December 30, 2026 (see above). The “data file” step of `tools/preview-check.mjs` needs the page too. No release.
 
 ## License, December 28, 2026
 
