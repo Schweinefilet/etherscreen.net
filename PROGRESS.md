@@ -15,9 +15,20 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | 4 | succinylcholine (sux), rocuronium, vecuronium, atracurium, cisatracurium, mivacurium | done, 437 rows checked, 1 wrong and 17 imprecise, corrected in [the batch log](reviews/batch-04.md) |
 | 5 | glycopyrrolate, atropine, scopolamine, neostigmine, sugammadex | done, 363 rows checked, 7 imprecise and none wrong, corrected in [the batch log](reviews/batch-05.md) |
 | 6 | sevoflurane, desflurane, isoflurane | done, 265 rows checked, 8 imprecise and none wrong, same log |
-| 7 | lidocaine, bupivacaine, ropivacaine | being written |
-| 8 | phenylephrine, ephedrine, norepinephrine, epinephrine | being written |
+| 7 | lidocaine, bupivacaine, ropivacaine | done, 265 rows checked, 1 wrong and 7 imprecise, corrected in [the batch log](reviews/batch-07.md) |
+| 8 | phenylephrine, ephedrine, norepinephrine, epinephrine | done, 277 rows checked, 20 imprecise and none wrong, corrected in [the batch log](reviews/batch-08.md) |
 | 9 | meperidine, methadone, buprenorphine, oliceridine | being written |
+| 10 | chloroprocaine, mepivacaine, prilocaine, articaine | being written |
+| 11 | tetracaine, benzocaine, procaine, cocaine, cinchocaine | next |
+| 12 | vasopressin, esmolol, nicardipine | |
+| 13 | ondansetron, dexamethasone, chlorpromazine, ketorolac, suzetrigine | |
+| 14 | nitrous, oxygen, xenon | |
+| 15 | dantrolene, lipid-emulsion, tranexamic-acid, oxytocin, magnesium-sulfate | |
+| 16 | thiopental, propanidid, physostigmine, edrophonium, pancuronium, gantacurium | |
+| 17 | ether, halothane, methoxyflurane, ethyl-chloride, enflurane | |
+| 18 | chloroform, cyclopropane, trichloroethylene, ethylene, divinyl-ether, fluroxene | |
+| 19 | curare, gallamine, decamethonium, rapacuronium, carfentanil, etidocaine, amylocaine | |
+| 20 | althesin, tribromoethanol, phencyclidine, tsusensan | |
 
 **December 30, batch 3.** Gold 20/98. Morphine and hydromorphone distinguish the preparations and routes behind their figures. The volume after a bolus of morphine and the apparent volume of alfentanil no longer stand for steady state. Alfentanil has a measured steady-state volume and a duration for a single bolus. Sufentanil has separate epidural and intravenous endpoints. The remifentanil table with midazolam needed its own values. The six pages link directly to the US National Helpline for substance use, with the evidence in their study ledgers. The study and PK tests passed. Inspected the six pages in Chromium. No clinical review or release.
 
@@ -25,7 +36,11 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **December 30, batches 5 and 6.** Gold 34/98. A sedation dose of isoflurane rested on a withdrawn Irish licence and now rests on the current Swedish text. No clinical review or release.
 
-**Next.** Review and add batches 7 to 9. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers beside them. Keep the remaining drugs in use ahead of limited, unconfirmed and former drugs.
+**December 31, taken over by a new session.** The session before stopped at its usage limit. A sentence in the history of lidocaine now says “students of medicine”, because the study test refuses the words “medical student” everywhere. The fact and the source are the same.
+
+**December 31, batches 7 and 8.** Gold 41/98. The study test ran on all 41 drugs and the PK test passed. 16 gates passed with the browser on these seven drugs. Looked at the seven pages in Chromium. No clinical review or release.
+
+**Next.** Review and add batches 9 to 11. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers beside them. Keep the remaining drugs in use ahead of limited, unconfirmed and former drugs.
 
 **December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.
 

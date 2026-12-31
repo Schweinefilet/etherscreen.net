@@ -2097,10 +2097,11 @@
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "not on the Marcaine label; Strichartz 1990 gives 7.92 to 8.21 for amide local anesthetics as a class, not a bupivacaine value on the page opened"
-          ]
+          "value": "8.1",
+          "unit": "-",
+          "studied": "the molecule itself, on the label of ropivacaine",
+          "source": "ropNow",
+          "quote": "bupivacaine (8.1)"
         },
         "mac": {
           "value": "does not apply",
@@ -2129,13 +2130,16 @@
           "quote": "Only 6% of bupivacaine is excreted unchanged in the urine."
         },
         "target": {
-          "value": "raises the threshold for electrical excitation in the nerve",
+          "value": "voltage-gated sodium channels",
           "unit": "-",
-          "studied": "mechanism",
-          "source": "labBup",
-          "quote": "Bupivacaine blocks the generation and the conduction of nerve impulses, presumably by increasing the threshold",
-          "note": [
-            "the label names no ion channel; sodium channel blockade is not stated on this source"
+          "studied": "channels of guinea pig heart muscle, where the block was measured",
+          "source": "bupClark",
+          "quote": "Bupivacaine blocked cardiac sodium channels in a time- and voltage-dependent fashion.",
+          "also": [
+            {
+              "source": "bupClark",
+              "quote": "cardiac conduction were compared in guinea pig ventricular muscle."
+            }
           ]
         },
         "time_to_peak_blood_level": {
@@ -2766,22 +2770,38 @@
       "name": "Lidocaine",
       "class": "Local anesthetic",
       "route": "Injection, topical",
-      "plain": "Lidocaine is the numbing injection used before stitches and at the dentist. Given into a vein it can also settle an irritable heart rhythm.",
+      "plain": "Lidocaine is the numbing injection used before stitches and at the dentist. Given intravenously it can also settle an irritable heart rhythm.",
       "fields": {
         "onset": {
-          "value": "not found",
-          "note": [
-            "the Xylocaine label describes onset only in relative terms, as proportional to the volume and concentration given, with no time"
+          "value": "median 3.45 (3 to 8)",
+          "unit": "minutes",
+          "studied": "12 healthy volunteers, block of a middle finger with 1% lidocaine and epinephrine 1:100,000, time to loss of pinprick",
+          "route": "Digital nerve block",
+          "source": "lidDigit",
+          "quote": "The median time before anaesthesia to pinpricks was not significantly different between the two drugs (3.45 min (3-8) vs 3.30 min (3-8), p = 0.84).",
+          "also": [
+            {
+              "source": "lidDigit",
+              "quote": "12 healthy volunteers (4 women, 8 men)"
+            },
+            {
+              "source": "lidDigit",
+              "quote": "lidocaine 1% with epinephrine (1:100,000)"
+            }
           ]
         },
         "duration": {
-          "value": "up to 7 hours",
+          "value": "up to 7",
           "unit": "hours",
-          "studied": "adults, after dental injection of Xylocaine, time until anaesthesia wears off",
-          "source": "labLid",
+          "studied": "dental injection of lidocaine without epinephrine, until the numbness has worn off",
+          "route": "Dental injection",
+          "source": "lidHos",
           "quote": "until anesthesia has worn off (up to 7 hours)",
-          "note": [
-            "the figure appears in the label's caution about numbness after dental use, not in a table of durations; section 17 carries these instructions for plain Xylocaine only, with no separate set for Xylocaine with epinephrine"
+          "also": [
+            {
+              "source": "lidHos",
+              "quote": "NOTE: The products accompanying this insert do not contain epinephrine."
+            }
           ]
         },
         "half_life": {
@@ -2798,16 +2818,38 @@
           }
         },
         "clearance": {
-          "value": "not found",
-          "note": [
-            "neither the Xylocaine label nor the lidocaine in 5% dextrose label gives a clearance value; the dextrose label says only that clearance is decreased in heart failure"
-          ]
+          "value": "11.87 ± 2.97",
+          "unit": "mL/kg/min",
+          "studied": "15 healthy volunteers after an intravenous dose",
+          "route": "Intravenous",
+          "source": "lidKidney",
+          "quote": "mean +/- SD, 6.01 +/- 2.54 mL/min x kg versus 11.87 +/- 2.97 mL/min x kg; P < .001",
+          "also": [
+            {
+              "source": "lidKidney",
+              "quote": "after intravenous injection of 1 mg/kg lidocaine in 15 healthy volunteers"
+            }
+          ],
+          "compare": {
+            "n": 11.87,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "not given on the Xylocaine label, the DailyMed Xylocaine label or the lidocaine in 5% dextrose label"
-          ]
+          "value": "mean 1.5 (1.1 to 2.1)",
+          "unit": "L/kg at steady state",
+          "studied": "13 people after intravenous lidocaine, on the label of a cream",
+          "route": "Intravenous",
+          "source": "dmEmla",
+          "quote": "the steady-state volume of distribution is 1.1 to 2.1 L/kg (mean 1.5, ±0.3 SD, n=13) for lidocaine",
+          "compare": {
+            "n": 1.5,
+            "unit": "L/kg at steady state",
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "protein_binding": {
           "value": "60 to 80 percent",
@@ -2823,16 +2865,11 @@
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "not on the Xylocaine label or the DailyMed Xylocaine label; the primary measurement paper opened here gives only a class figure for amide-linked local anesthetics, not lidocaine's own value"
-          ],
-          "also": [
-            {
-              "source": "strichartz90",
-              "quote": "the latter is greater with ester-linked (pKa = 8.59-9.30) than with amide-linked (pKa = 7.92-8.21) local anesthetics"
-            }
-          ]
+          "value": "7.86",
+          "unit": "-",
+          "studied": "the molecule itself, on the label of Oraqix gel",
+          "source": "dmOraqix",
+          "quote": "The pKa of lidocaine is 7.86."
         },
         "mac": {
           "value": "does not apply",
@@ -2873,19 +2910,16 @@
           ]
         },
         "target": {
-          "value": "the neuronal membrane, whose ionic fluxes it blocks",
+          "value": "voltage-gated sodium channels",
           "unit": "-",
-          "studied": "mechanism of action",
-          "source": "labLid",
-          "quote": "Lidocaine hydrochloride stabilizes the neuronal membrane by inhibiting the ionic fluxes required for the initiation",
+          "studied": "sodium channels of rabbit heart fibers, with similar action on those of nerve and skeletal muscle",
+          "source": "lidBean",
+          "quote": "Lidocaine block of cardiac sodium channels was studied in voltage- clamped rabbit Purkinje fibers",
           "also": [
             {
-              "source": "dmLid",
-              "quote": "Lidocaine HCl stabilizes the neuronal membrane by inhibiting the ionic fluxes required for the initiation and conduction"
+              "source": "lidBean",
+              "quote": "lidocaine shows similar interactions with Na channels of heart, nerve, and skeletal muscle."
             }
-          ],
-          "note": [
-            "the label does not name the sodium channel"
           ]
         }
       },
@@ -4262,7 +4296,7 @@
       "name": "Ropivacaine",
       "class": "Local anesthetic",
       "route": "Epidural, nerve block and infiltration",
-      "plain": "Ropivacaine numbs part of the body, for example for an epidural in labour. It is a close relative of an older numbing drug but is gentler on the heart.",
+      "plain": "Ropivacaine numbs part of the body, for example with an epidural in labor. It is a close relative of an older numbing drug but seems to be gentler on the heart.",
       "fields": {
         "onset": {
           "value": "median 10 minutes to a T10 sensory block",
@@ -4337,17 +4371,11 @@
           }
         },
         "pka": {
-          "value": "approximately 8.1",
-          "unit": "pKa",
-          "studied": "the label gives it by comparison with bupivacaine rather than as a measured figure of its own",
+          "value": "8.07",
+          "unit": "-",
+          "studied": "the molecule itself in 0.1 M potassium chloride solution, on the US label",
           "source": "labRop",
-          "quote": "The pKa of ropivacaine is approximately the same as bupivacaine (8.1) and is similar to that of mepivacaine (7.7).",
-          "compare": {
-            "n": 8.1,
-            "unit": "pKa",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "quote": "a pKa of 8.07 in 0.1 M KCl solution"
         },
         "mac": {
           "value": "does not apply",
@@ -4372,16 +4400,12 @@
           ]
         },
         "elimination": {
-          "value": "86 percent of the dose in urine, 37 percent of it as 3-hydroxy ropivacaine",
+          "value": "86% of the dose in urine, and 37% of the total dose as 3-hydroxy ropivacaine",
           "unit": "-",
-          "studied": "adults after intravenous administration",
+          "studied": "after an intravenous dose",
           "source": "labRop",
           "quote": "In total, 86% of the ropivacaine dose is excreted in the urine after intravenous administration",
           "also": [
-            {
-              "source": "labRop",
-              "quote": "approximately 37% of the total dose is excreted in the urine"
-            },
             {
               "source": "labRop",
               "quote": "After a single IV dose approximately 37% of the total dose is excreted in the urine as both free and conjugated 3-hydroxy ropivacaine."
@@ -4389,14 +4413,11 @@
           ]
         },
         "target": {
-          "value": "nerve membrane, blocks impulse generation and conduction",
+          "value": "sodium flow into nerve fibers",
           "unit": "-",
-          "studied": "label mechanism statement",
-          "source": "labRop",
-          "quote": "Local anesthetics block the generation and the conduction of nerve impulses",
-          "note": [
-            "the label describes the effect on impulse conduction but does not name the voltage-gated sodium channel"
-          ]
+          "studied": "review of how the drug works",
+          "source": "ropi",
+          "quote": "Ropivacaine causes reversible inhibition of sodium ion influx, and thereby blocks impulse conduction in nerve fibres."
         }
       },
       "organs": {
@@ -4432,18 +4453,12 @@
           "direction": "organ"
         },
         "brain": {
-          "value": "tinnitus, mouth numbness and tremor progressing to convulsions; overt toxicity about 0.1 percent",
+          "value": "restlessness, ringing ears, blurred vision and tremor that may progress to convulsions",
           "unit": "-",
-          "studied": "adults, central nervous system toxicity",
+          "direction": "organ",
+          "studied": "toxic levels in the blood",
           "source": "labRop",
-          "quote": "overt toxicity progressing to convulsions occurred in approximately 0.1% of local anesthetic administrations.",
-          "also": [
-            {
-              "source": "labRop",
-              "quote": "Restlessness, anxiety, dizziness, tinnitus, blurred vision or tremors may occur, possibly proceeding to convulsions."
-            }
-          ],
-          "direction": "organ"
+          "quote": "Restlessness, anxiety, dizziness, tinnitus, blurred vision or tremors may occur, possibly proceeding to convulsions."
         },
         "liver": {
           "value": "severe hepatic disease impairs metabolism of local anaesthetics",
@@ -7138,103 +7153,79 @@
       "name": "Epinephrine",
       "class": "Vasopressor",
       "route": "Intramuscular, subcutaneous, intravenous",
-      "plain": "Epinephrine is the body's own emergency hormone, given as a drug to lift a dangerously low blood pressure and to open up the airways in a severe allergic reaction. It works within a few minutes and wears off just as quickly.",
+      "plain": "Epinephrine is the body’s own emergency hormone, used as a drug to raise a dangerously low blood pressure and to open the airways in a severe allergic reaction. Given intravenously it works within minutes and wears off nearly as fast.",
       "fields": {
         "onset": {
-          "value": "less than 5 minutes",
-          "unit": "from injection",
-          "studied": "adults, intravenous, time to increase in blood pressure",
-          "source": "labEpi2",
-          "quote": "The onset of blood pressure increase following an intravenous dose of epinephrine is < 5 minutes",
-          "note": [
-            "the label prints no onset time after intramuscular or subcutaneous injection, although both are labelled routes"
-          ]
+          "value": "less than 5",
+          "unit": "minutes",
+          "studied": "rise in blood pressure, US label, people studied not named",
+          "route": "Intravenous",
+          "source": "adr26",
+          "quote": "The onset of blood pressure increase following an intravenous dose of epinephrine is < 5 minutes"
         },
         "duration": {
-          "value": "blood pressure response offset within 15 minutes",
-          "unit": "from injection",
-          "studied": "adults, intravenous, time to offset of the blood pressure response",
-          "source": "labEpi2",
-          "quote": "the time to offset blood pressure response occurs within 15 minutes",
-          "also": [
-            {
-              "source": "labEpi2",
-              "quote": "When administered parenterally, epinephrine has a rapid onset and short duration of action."
-            }
-          ],
-          "note": [
-            "no duration figure for the subcutaneous or intramuscular routes appears on the label"
-          ]
+          "value": "within 15",
+          "unit": "minutes",
+          "studied": "end of the rise in blood pressure, US label, people studied not named",
+          "route": "Intravenous",
+          "source": "adr26",
+          "quote": "the time to offset blood pressure response occurs within 15 minutes."
         },
         "half_life": {
-          "value": "less than 5 minutes",
-          "unit": "effective half-life",
-          "studied": "adults, after intravenous injection",
-          "source": "labEpi2",
-          "quote": "Following intravenous injection, epinephrine is rapidly cleared from the plasma with an effective half-life of < 5 minutes.",
-          "compare": {
-            "n": 0.08,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "no",
-            "why": "the label gives an upper bound of under 5 minutes, not a point estimate, and calls it an effective rather than a terminal half-life"
-          }
+          "value": "less than 5",
+          "unit": "minutes",
+          "studied": "effective half-life, US label, people studied not named",
+          "route": "Intravenous",
+          "source": "adr26",
+          "quote": "Following intravenous injection, epinephrine is rapidly cleared from the plasma with an effective half-life of < 5 minutes."
         },
         "clearance": {
           "value": "78 in younger men, 144.8 in older men",
-          "unit": "mL/kg/min, plasma metabolic clearance rate at steady state",
-          "studied": "younger against older men, steady-state infusion of 0.0143 mcg/kg/min; the figure taken here is the younger-men arm",
-          "source": "labEpi2",
-          "quote": "mean plasma metabolic clearance rate of epinephrine at steady state was greater among the older men (144.8 versus 78 mL/kg/min for a 0.0143 mcg/kg/min infusion)",
-          "disagree": [
+          "unit": "mL/kg/min",
+          "studied": "healthy men aged 20 to 25 and 60 to 65, at steady state during an infusion",
+          "route": "Intravenous",
+          "source": "adr26",
+          "quote": "the mean plasma metabolic clearance rate of epinephrine at steady state was greater among the older men (144.8 versus 78 mL/kg/min",
+          "also": [
             {
-              "source": "dejgaard89",
-              "quote": "plasma clearance of adrenaline based on arterial sampling (1.7 vs 2.1 l/min) were not significantly different"
+              "source": "adr26",
+              "quote": "given to healthy men aged 20 to 25 years and healthy men aged 60 to 65 years"
             }
-          ],
-          "compare": {
-            "n": 78,
-            "unit": "mL/kg/min",
-            "converted": false,
-            "comparable": "no",
-            "why": "the only clearance the label prints is one arm of an age comparison at a fixed low infusion rate, and the tracer study in Dejgaard gives a far lower figure at 70 kg"
-          }
+          ]
         },
         "volume_of_distribution": {
-          "value": "20 L without autonomic neuropathy, 29 L with it",
-          "unit": "L, estimated space of distribution",
-          "studied": "sixteen patients with type 1 diabetes, constant intravenous infusion of tritium-labelled adrenaline; 70 kg assumed for the per-kilogram conversion",
+          "value": "20 without nerve damage, 29 with it",
+          "unit": "L",
+          "studied": "16 people with type 1 diabetes, 8 of them with autonomic neuropathy, during an infusion of labeled drug",
+          "route": "Intravenous",
           "source": "dejgaard89",
-          "quote": "as compared to patients without neuropathy (estimated space of distribution 29 vs 20 l)",
-          "note": [
-            "the US label prints no volume of distribution and has no Distribution subsection at all"
-          ],
-          "compare": {
-            "n": 0.29,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "no",
-            "why": "measured in patients with type 1 diabetes rather than healthy adults, and derived from a tracer infusion rather than a bolus"
-          }
+          "quote": "(estimated space of distribution 29 vs 20 l)",
+          "also": [
+            {
+              "source": "dejgaard89",
+              "quote": "were studied in sixteen Type 1 (insulin-dependent) diabetic patients"
+            }
+          ]
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "the US label prints no plasma protein binding figure; searched for a primary paper giving a percentage bound and none was found"
-          ],
+          "value": "about 50",
+          "unit": "percent bound",
+          "studied": "UK label, people studied not named",
+          "source": "ukEpi",
+          "quote": "It readily crosses the placenta and is approximately 50% bound to plasma proteins.",
           "compare": {
-            "n": null,
+            "n": 50,
             "unit": "percent bound",
             "converted": false,
-            "comparable": "no",
-            "why": "no value found"
+            "comparable": "yes"
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the label prints the molecular weight (183.2) and the chemical name but no pKa"
-          ]
+          "value": "8.59",
+          "unit": "-",
+          "studied": "at 25 °C, value collected by PubChem",
+          "source": "hsdbEpi",
+          "quote": "8.59 (at 25 °C)"
         },
         "mac": {
           "value": "does not apply",
@@ -7249,108 +7240,93 @@
           ]
         },
         "metabolism": {
-          "value": "monoamine oxidase, to the inactive metabolite vanillylmandelic acid",
+          "value": "by monoamine oxidase and catechol-O-methyltransferase, to an inactive product",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section",
-          "source": "labEpi2",
-          "quote": "Epinephrine is rapidly degraded to vanillylmandelic acid, an inactive metabolite, by monoamine oxidase",
-          "also": [
-            {
-              "source": "labEpi2",
-              "quote": "catechol-O-methyltransferase that are abundantly expressed in the liver, kidneys and other extraneuronal tissues."
-            }
-          ],
-          "note": [
-            "the label also names catechol-O-methyltransferase and the liver, kidneys and other extraneuronal tissues, in the clause quoted under also"
-          ]
+          "studied": "US label, people studied not named",
+          "source": "adr26",
+          "quote": "Epinephrine is rapidly degraded to vanillylmandelic acid, an inactive metabolite, by monoamine oxidase and catechol-O-methyltransferase"
         },
         "elimination": {
-          "value": "almost entirely metabolic; only a small amount leaves unchanged",
+          "value": "almost all as breakdown products, with only a small amount unchanged",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section",
-          "source": "labEpi2",
+          "studied": "US label, people studied not named",
+          "source": "adr26",
           "quote": "Epinephrine is extensively metabolized with only a small amount excreted unchanged."
         },
         "target": {
           "value": "alpha and beta adrenergic receptors, agonist",
           "unit": "-",
-          "studied": "label mechanism of action statement",
-          "source": "labEpi2",
-          "quote": "Epinephrine acts on both alpha and beta-adrenergic receptors.",
-          "also": [
-            {
-              "source": "labEpi2",
-              "quote": "because of β2-mediated vasodilation, but are overtaken by α1-mediated peripheral vasoconstriction at higher doses"
-            }
-          ]
+          "studied": "mechanism in the US label",
+          "source": "adr26",
+          "quote": "Epinephrine acts on both alpha and beta-adrenergic receptors."
         }
       },
       "organs": {
         "heart": {
-          "value": "direct myocardial stimulation, a positive inotropic action; systolic pressure and heart rate rise after intravenous dosing",
+          "value": "beats harder and faster",
           "unit": "-",
-          "studied": "adults, label mechanism and pharmacodynamics sections; no numeric change is printed",
-          "source": "labEpi2",
-          "quote": "a direct myocardial stimulation that increases the strength of ventricular contraction (positive inotropic action)",
+          "direction": "organ",
+          "studied": "US label, intravenous drug",
+          "source": "adr26",
+          "quote": "Following intravenous administration of epinephrine, increases in systolic blood pressure and heart rate are observed.",
           "also": [
             {
-              "source": "labEpi2",
-              "quote": "Following intravenous administration of epinephrine, increases in systolic blood pressure and heart rate are observed."
+              "source": "adr26",
+              "quote": "a direct myocardial stimulation that increases the strength of ventricular contraction (positive inotropic action)"
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "lungs": {
-          "value": "bronchial smooth muscle relaxation through beta-adrenergic receptors",
+          "value": "airways relax and widen, though fluid may collect with narrowed vessels",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics section",
-          "source": "labEpi2",
+          "direction": "organ",
+          "studied": "US label, people with anaphylaxis for the airways",
+          "source": "adr26",
           "quote": "Through its action on beta-adrenergic receptors, epinephrine causes bronchial smooth muscle relaxation",
-          "direction": "organ"
-        },
-        "brain": {
-          "value": "cerebral haemorrhage reported after rapid rises in blood pressure",
-          "unit": "-",
-          "studied": "adults, label adverse reactions section",
-          "source": "labEpi2",
-          "quote": "Rapid rises in blood pressure associated with epinephrine use have produced cerebral hemorrhage",
           "also": [
             {
-              "source": "labEpi2",
-              "quote": "disorientation, impaired memory, panic, psychomotor agitation, sleepiness, tingling."
+              "source": "adr26",
+              "quote": "Epinephrine increases cardiac output and causes peripheral vasoconstriction, which may result in pulmonary edema."
             }
-          ],
-          "direction": "organ"
+          ]
+        },
+        "brain": {
+          "value": "bleeding reported after fast rises in pressure",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "US label, mostly older people with cardiovascular disease",
+          "source": "adr26",
+          "quote": "Rapid rises in blood pressure associated with epinephrine use have produced cerebral hemorrhage, particularly in elderly patients with cardiovascular disease"
         },
         "liver": {
-          "value": "the liver removes 32 percent of circulating exogenous epinephrine",
+          "value": "does about 32% of the removal of the drug from the blood",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section; the label gives no hepatic impairment data or dose change",
-          "source": "labEpi2",
-          "quote": "The tissues with the highest contribution to removal of circulating exogenous epinephrine are the liver (32%)",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "US label, people studied not named",
+          "source": "adr26",
+          "quote": "The tissues with the highest contribution to removal of circulating exogenous epinephrine are the liver (32%)"
         },
         "kidney": {
-          "value": "constricts renal blood vessels; oliguria or renal impairment may follow",
+          "value": "blood vessels narrow, and less urine or kidney damage may follow",
           "unit": "-",
-          "studied": "adults, label warnings section",
-          "source": "labEpi2",
-          "quote": "Epinephrine constricts renal blood vessels, which may result in oliguria or renal impairment.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label, warning for infusions",
+          "source": "adr26",
+          "quote": "Epinephrine constricts renal blood vessels, which may result in oliguria or renal impairment."
         },
         "uterus": {
-          "value": "usually inhibits uterine contractions; may constrict uterine vessels and reduce uterine blood flow",
+          "value": "contractions usually weaken, and blood flow may fall",
           "unit": "-",
-          "studied": "obstetrics, label pregnancy section, labor or delivery subsection",
-          "source": "labEpi2",
+          "direction": "pregnancy",
+          "studied": "pregnant women in labor, US label",
+          "source": "adr26",
           "quote": "Epinephrine usually inhibits spontaneous or oxytocin induced contractions of the pregnant human uterus",
           "also": [
             {
-              "source": "labEpi2",
+              "source": "adr26",
               "quote": "it may result in uterine vasoconstriction, decreased uterine blood flow, and fetal anoxia."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -7359,34 +7335,31 @@
       "name": "Norepinephrine",
       "class": "Vasopressor",
       "route": "Intravenous",
-      "plain": "Norepinephrine tightens the blood vessels to raise a blood pressure that has fallen too low, usually in intensive care. It is given as a continuous drip because it stops working within a minute or two of being switched off.",
+      "plain": "Norepinephrine tightens the blood vessels to raise a blood pressure that has fallen too low. It is given as an intravenous infusion, because its effect is gone a minute or two after the flow stops.",
       "fields": {
         "onset": {
-          "value": "pressor response rapid, steady state within 5 minutes",
-          "unit": "from the start of the infusion",
-          "studied": "adults, intravenous infusion, pressor response",
-          "source": "labNor",
+          "value": "rapid, steady within 5",
+          "unit": "minutes",
+          "studied": "rise in blood pressure during an infusion, US label, people studied not named",
+          "route": "Intravenous",
+          "source": "levo25",
           "quote": "After intravenous administration, a pressor response occurs rapidly and reaches steady state within 5 minutes."
         },
         "duration": {
-          "value": "pressor action stops within 1 to 2 minutes",
-          "unit": "after the infusion is stopped",
-          "studied": "adults, intravenous infusion, pressor action",
-          "source": "labNor",
-          "quote": "The pressor action stops within 1-2 minutes after the infusion is discontinued."
+          "value": "1 to 2",
+          "unit": "minutes after the infusion stops",
+          "studied": "rise in blood pressure, US label, people studied not named",
+          "route": "Intravenous",
+          "source": "levo25",
+          "quote": "The pressor action stops within 1–2 minutes after the infusion is discontinued."
         },
         "half_life": {
-          "value": "approximately 2.4",
-          "unit": "minutes, mean half-life",
-          "studied": "adults, label elimination subsection",
-          "source": "labNor",
-          "quote": "The mean half-life of norepinephrine is approximately 2.4 min.",
-          "compare": {
-            "n": 0.04,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          }
+          "value": "about 2.4",
+          "unit": "minutes",
+          "studied": "mean, US label, people studied not named",
+          "route": "Intravenous",
+          "source": "levo25",
+          "quote": "The mean half-life of norepinephrine is approximately 2.4 min."
         },
         "clearance": {
           "value": "3.1",
@@ -7415,10 +7388,10 @@
           }
         },
         "protein_binding": {
-          "value": "approximately 25",
-          "unit": "percent bound to plasma proteins",
-          "studied": "adults, label distribution subsection",
-          "source": "labNor",
+          "value": "about 25",
+          "unit": "percent bound",
+          "studied": "US label, people studied not named",
+          "source": "levo25",
           "quote": "Plasma protein binding of norepinephrine is approximately 25%.",
           "compare": {
             "n": 25,
@@ -7428,10 +7401,11 @@
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the label prints the chemical name and molecular weight (337.3 g/mol) for the bitartrate monohydrate but no pKa"
-          ]
+          "value": "8.58",
+          "unit": "-",
+          "studied": "value collected by PubChem, conditions not given",
+          "source": "hsdbNor",
+          "quote": "pKa = 8.58 (conjugate acid)"
         },
         "mac": {
           "value": "does not apply",
@@ -7446,107 +7420,98 @@
           ]
         },
         "metabolism": {
-          "value": "metabolized in the liver and other tissues",
+          "value": "by catechol-O-methyltransferase and monoamine oxidase in the liver and other tissues, to inactive products",
           "unit": "-",
-          "studied": "adults, label metabolism subsection",
-          "source": "labNor",
-          "quote": "Norepinephrine is metabolized in the liver and other tissues by a combination of reactions involving the enzymes",
-          "also": [
-            {
-              "source": "labNor",
-              "quote": "catechol-O-methyltransferase (COMT) and MAO."
-            }
-          ],
-          "note": [
-            "the label also names the enzymes catechol-O-methyltransferase and monoamine oxidase, in the clause quoted under also"
-          ]
+          "studied": "US label, intravenous drug",
+          "source": "levo25",
+          "quote": "Norepinephrine is metabolized in the liver and other tissues by a combination of reactions involving the enzymes catechol-O-methyltransferase (COMT) and MAO."
         },
         "elimination": {
-          "value": "metabolites excreted in urine, mainly as sulphate conjugates",
+          "value": "in urine as breakdown products, up to 16% unchanged",
           "unit": "-",
-          "studied": "adults, label excretion subsection; no percentage is printed",
-          "source": "labNor",
-          "quote": "Noradrenaline metabolites are excreted in urine primarily as sulphate conjugates and, to a lesser extent,"
+          "studied": "after an intravenous dose, UK label",
+          "source": "ukNor",
+          "quote": "Up to 16% of an intravenous dose is excreted unchanged in the urine with methylated and deaminated metabolites in free and conjugated forms."
         },
         "target": {
-          "value": "alpha adrenergic receptors for vasoconstriction; an inotropic stimulator of the heart",
+          "value": "alpha adrenergic receptors in the vessels and beta receptors in the heart, agonist",
           "unit": "-",
-          "studied": "label mechanism of action statement; the label does not name the alpha-1 or beta-1 subtypes",
-          "source": "labNor",
-          "quote": "Norepinephrine is a peripheral vasoconstrictor (alpha-adrenergic action) and an inotropic stimulator of the heart",
-          "note": [
-            "the label also says \"and dilator of coronary arteries (beta-adrenergic action)\", in a clause not quoted here"
-          ]
+          "studied": "mechanism in the US label",
+          "source": "levo25",
+          "quote": "Norepinephrine is a peripheral vasoconstrictor (alpha-adrenergic action) and an inotropic stimulator of the heart and dilator of coronary arteries (beta-adrenergic action)."
         }
       },
       "organs": {
         "heart": {
-          "value": "cardiac output generally unaffected and can fall; reflex vagal slowing of the heart rate; coronary blood flow substantially increased",
+          "value": "beats harder but slows by reflex, with output usually unchanged",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics section; no numeric change is printed",
-          "source": "labNor",
+          "direction": "organ",
+          "studied": "US label, intravenous drug",
+          "source": "levo25",
           "quote": "Cardiac output is generally unaffected, although it can be decreased, and total peripheral resistance is also elevated.",
           "also": [
             {
-              "source": "labNor",
-              "quote": "The elevation in resistance and pressure result in reflex vagal activity, which slows the heart rate"
+              "source": "levo25",
+              "quote": "The elevation in resistance and pressure result in reflex vagal activity, which slows the heart rate and increases stroke volume."
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "lungs": {
-          "value": "respiratory difficulty and pulmonary oedema reported",
+          "value": "trouble breathing and pulmonary edema reported",
           "unit": "-",
-          "studied": "adults, label adverse reactions section",
-          "source": "labNor",
-          "quote": "Respiratory disorders: Respiratory difficulty, pulmonary edema",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label, reactions",
+          "source": "levo25",
+          "quote": "Respiratory disorders: Respiratory difficulty, pulmonary edema"
         },
         "brain": {
-          "value": "does not cross the blood-brain barrier; anxiety and headache reported",
+          "value": "does not cross from the blood into the brain, though anxiety and headache are reported",
           "unit": "-",
-          "studied": "adults, label distribution subsection and adverse reactions section",
-          "source": "labNor",
+          "direction": "organ",
+          "studied": "US label, intravenous drug",
+          "source": "levo25",
           "quote": "It crosses the placenta but not the blood-brain barrier.",
           "also": [
             {
-              "source": "labNor",
+              "source": "levo25",
               "quote": "Nervous system disorders: Anxiety, headache"
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "liver": {
-          "value": "metabolised in the liver and other tissues; no hepatic impairment data on the label",
+          "value": "breaks the drug down, and may get less blood when vessels narrow",
           "unit": "-",
-          "studied": "adults, label metabolism subsection; the label gives no hepatic impairment study or dose change",
-          "source": "labNor",
+          "direction": "drug",
+          "studied": "US and UK labels, people studied not named",
+          "source": "levo25",
           "quote": "Norepinephrine is metabolized in the liver and other tissues",
-          "direction": "drug"
-        },
-        "kidney": {
-          "value": "decreased renal perfusion and reduced urine output",
-          "unit": "-",
-          "studied": "adults, label warnings section on tissue ischaemia; no renal impairment pharmacokinetic data is printed",
-          "source": "labNor",
-          "quote": "decreased renal perfusion and reduced urine output",
-          "direction": "organ"
-        },
-        "uterus": {
-          "value": "maternal placental blood flow fell significantly in animals",
-          "unit": "-",
-          "studied": "obstetrics, label pregnancy section, animal data; the label gives no figure for uterine contractions",
-          "source": "labNor",
-          "quote": "exhibited a significant decrease in maternal placental blood flow.",
           "also": [
             {
-              "source": "labNor",
-              "quote": "It crosses the placenta but not the blood-brain barrier."
+              "source": "ukNor",
+              "quote": "Vasoconstriction may result in decreased blood flow in kidneys, liver, skin and smooth muscles."
             }
-          ],
+          ]
+        },
+        "kidney": {
+          "value": "blood flow and urine can fall when blood volume is low",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients with low blood volume, US label",
+          "source": "levo25",
+          "quote": "can result in severe peripheral and visceral vasoconstriction, decreased renal perfusion and reduced urine output"
+        },
+        "uterus": {
+          "value": "crosses the placenta and may make the uterus contract",
+          "unit": "-",
           "direction": "pregnancy",
-          "note": [
-            "the label also says \"It crosses the placenta but not the blood-brain barrier\", in the sentence quoted under also"
+          "studied": "US and UK labels",
+          "source": "levo25",
+          "quote": "It crosses the placenta but not the blood-brain barrier.",
+          "also": [
+            {
+              "source": "ukNor",
+              "quote": "It may also exert a contractile effect on the pregnant uterus and lead to fetal asphyxia in late pregnancy."
+            }
           ]
         }
       }
@@ -7556,42 +7521,37 @@
       "name": "Phenylephrine",
       "class": "Vasopressor",
       "route": "Intravenous",
-      "plain": "Phenylephrine tightens the blood vessels to bring a low blood pressure back up during an anaesthetic. Because it does not stimulate the heart itself, the pulse often slows as the pressure rises.",
+      "plain": "Phenylephrine tightens the blood vessels to bring a low blood pressure back up during anesthesia. The pulse often slows by reflex as the pressure rises.",
       "fields": {
-        "onset": {
+        "iv_bolus_onset": {
           "value": "rapid, typically within minutes",
-          "unit": "from an intravenous bolus",
-          "studied": "adults, intravenous bolus, increase in blood pressure",
-          "source": "labPhe",
-          "quote": "is rapid, typically within minutes.",
-          "note": [
-            "the sentence is broken across a line on the label; the quoted span is its second half, following \"The onset of blood pressure increase following an intravenous bolus\""
-          ]
+          "unit": "-",
+          "studied": "start of the rise in blood pressure, US label, people studied not named",
+          "route": "Intravenous",
+          "source": "bior26",
+          "quote": "The onset of blood pressure increase following an intravenous bolus phenylephrine hydrochloride administration is rapid, typically within minutes."
         },
-        "duration": {
-          "value": "not found",
-          "note": [
-            "neither the Vazculep nor the Biorphen label prints a duration of effect; searched PubMed for a primary paper giving one and none was found"
-          ]
+        "iv_bolus_duration": {
+          "value": "up to 20",
+          "unit": "minutes",
+          "studied": "rise in blood pressure, US label, people studied not named",
+          "route": "Intravenous",
+          "source": "labPhenyl",
+          "quote": "The onset of blood pressure increase following an intravenous bolus phenylephrine hydrochloride administration is rapid and the effect may persist for up to 20 minutes."
         },
-        "half_life": {
+        "terminal_half_life": {
           "value": "2.5",
-          "unit": "hours, plasma terminal elimination half-life",
-          "studied": "adults, intravenous",
-          "source": "labPhe",
+          "unit": "hours",
+          "studied": "US label, people studied not named",
+          "context": "after an intravenous infusion, with an effective half-life of about 5 minutes",
+          "source": "bior26",
           "quote": "The observed phenylephrine plasma terminal elimination half-life was 2.5 hours.",
           "also": [
             {
-              "source": "labBio",
-              "quote": "The observed phenylephrine plasma terminal elimination half-life was 2.5 hours."
+              "source": "bior26",
+              "quote": "Following an intravenous infusion of phenylephrine hydrochloride, the observed effective half-life was approximately 5 minutes."
             }
-          ],
-          "compare": {
-            "n": 2.5,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+          ]
         },
         "clearance": {
           "value": "approximately 2100",
@@ -7620,23 +7580,18 @@
           }
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "neither the Vazculep nor the Biorphen label prints a plasma protein binding figure; searched PubMed for a primary paper giving a percentage bound and none was found"
-          ],
-          "compare": {
-            "n": null,
-            "unit": "percent bound",
-            "converted": false,
-            "comparable": "no",
-            "why": "no value found"
-          }
+          "value": "unknown",
+          "unit": "-",
+          "studied": "as stated in the UK product characteristics",
+          "source": "ukPhe",
+          "quote": "The plasma protein binding is unknown."
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the label prints only the solution pH range, 3.5 to 5.5, and no pKa"
-          ]
+          "value": "8.97",
+          "unit": "-",
+          "studied": "value in the Hazardous Substances Data Bank, conditions not given",
+          "source": "hsdbPhe",
+          "quote": "\"String\": \"pKa = 8.97\""
         },
         "mac": {
           "value": "does not apply",
@@ -7651,105 +7606,105 @@
           ]
         },
         "metabolism": {
-          "value": "monoamine oxidase and sulfotransferase",
+          "value": "mainly by monoamine oxidase and sulfotransferase, to inactive products",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section",
-          "source": "labPhe",
-          "quote": "Phenylephrine is metabolized primarily by monoamine oxidase and sulfotransferase."
+          "studied": "US label, intravenous drug",
+          "source": "bior26",
+          "quote": "Phenylephrine is metabolized primarily by monoamine oxidase and sulfotransferase.",
+          "also": [
+            {
+              "source": "bior26",
+              "quote": "The metabolites are considered not pharmacologically active."
+            }
+          ]
         },
         "elimination": {
-          "value": "about 86 percent of the dose recovered in urine within 48 hours",
+          "value": "about 86% in urine within 48 hours, 16% as unchanged drug",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section",
-          "source": "labPhe",
-          "quote": "approximately 86% of the total dose was recovered in the urine within 48 h."
+          "studied": "after an intravenous dose of radiolabeled drug, US label",
+          "source": "bior26",
+          "quote": "approximately 86% of the total dose was recovered in the urine within 48 h.",
+          "also": [
+            {
+              "source": "bior26",
+              "quote": "The excreted unchanged parent drug was 16% of the total dose in the urine at 48 h post intravenous administration."
+            }
+          ]
         },
         "target": {
-          "value": "alpha-1 adrenergic receptor, agonist",
+          "value": "alpha-1 adrenergic receptors, agonist",
           "unit": "-",
-          "studied": "label mechanism of action statement",
-          "source": "labPhe",
+          "studied": "mechanism in the US label",
+          "source": "labPhenyl",
           "quote": "Phenylephrine hydrochloride is an α-1 adrenergic receptor agonist."
         }
       },
       "organs": {
         "heart": {
-          "value": "no direct cardiac receptor effect stated; vagal activity rises and reflex bradycardia follows, with cardiac output able to fall",
+          "value": "slows by reflex as pressure rises, and output can fall",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics and warnings sections; no numeric change is printed",
-          "source": "labPhe",
-          "quote": "vagal activity also increases, resulting in reflex bradycardia.",
+          "direction": "organ",
+          "studied": "US label, intravenous drug",
+          "source": "labPhenyl",
+          "quote": "As mean arterial pressure increases following parenteral doses, vagal activity also increases, resulting in reflex bradycardia.",
           "also": [
             {
-              "source": "labPhe",
-              "quote": "VAZCULEP can cause severe bradycardia and decreased cardiac output."
+              "source": "labPhenyl",
+              "quote": "Phenylephrine hydrochloride can cause severe bradycardia and decreased cardiac output."
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "lungs": {
-          "value": "acts on the pulmonary vascular bed; dyspnoea reported",
+          "value": "narrows blood vessels in the lungs, and pulmonary edema has been reported",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics and adverse reactions sections",
-          "source": "labPhe",
-          "quote": "Phenylephrine has activity on most vascular beds, including renal, pulmonary, and splanchnic arteries.",
+          "direction": "organ",
+          "studied": "US labels, people studied not named",
+          "source": "labPhenyl",
+          "quote": "Respiratory : Pulmonary edema, rales",
           "also": [
             {
-              "source": "labPhe",
-              "quote": "Respiratory, Thoracic and Mediastinal Disorders: Dyspnea"
+              "source": "bior26",
+              "quote": "Phenylephrine has activity on most vascular beds, including renal, pulmonary, and splanchnic arteries."
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "brain": {
-          "value": "headache, blurred vision and tremor reported, with a potential for haemorrhagic stroke",
+          "value": "headache, nervousness and tremor reported, with possible bleeding into the brain when combined with drugs like oxytocin",
           "unit": "-",
-          "studied": "adults, label adverse reactions and warnings sections",
-          "source": "labPhe",
-          "quote": "Nervous system disorders: Headache, blurred vision, neck pain, tremors",
+          "direction": "organ",
+          "studied": "US label, reports from the literature",
+          "source": "labPhenyl",
+          "quote": "Headache, nervousness, paresthesia, tremor",
           "also": [
             {
-              "source": "labPhe",
+              "source": "labPhenyl",
               "quote": "with the potential for hemorrhagic stroke."
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "liver": {
-          "value": "decreased responsiveness to phenylephrine in hepatic impairment; no clearance or exposure change printed",
+          "value": "weaker response in cirrhosis",
           "unit": "-",
-          "studied": "label hepatic impairment section, dose-response data",
-          "source": "labPhe",
-          "quote": "dose-response data indicate decreased responsiveness to phenylephrine.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "nine patients with cirrhosis, US label",
+          "source": "labPhenyl",
+          "quote": "In patients with liver cirrhosis [Child Pugh Class A (n=3), Class B (n=5) and Class C (n=1)], dose-response data indicate decreased responsiveness to phenylephrine."
         },
         "kidney": {
-          "value": "increased responsiveness in end stage renal disease; can increase the need for renal replacement therapy in septic shock",
+          "value": "stronger response in end-stage kidney disease",
           "unit": "-",
-          "studied": "label renal impairment and warnings sections; no clearance or exposure change printed",
-          "source": "labPhe",
-          "quote": "In patients with end stage renal disease (ESRD), dose-response data indicate increased responsiveness to phenylephrine.",
-          "also": [
-            {
-              "source": "labPhe",
-              "quote": "VAZCULEP can increase the need for renal replacement therapy in patients with septic shock."
-            }
-          ],
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients on hemodialysis, US label",
+          "source": "labPhenyl",
+          "quote": "In patients with end stage renal disease (ESRD) undergoing hemodialysis, dose-response data indicates increased responsiveness to phenylephrine."
         },
         "uterus": {
-          "value": "uterine blood flow fell by 42 percent in animals given it in the third trimester; Apgar scores not altered in labour",
+          "value": "no harm to newborn scores seen in trials at cesarean delivery",
           "unit": "-",
-          "studied": "obstetrics, label pregnancy section; the 42 percent figure is animal data",
-          "source": "labPhe",
-          "quote": "administered during the third trimester of pregnancy decreased uterine blood flow by 42%.",
-          "also": [
-            {
-              "source": "labPhe",
-              "quote": "Phenylephrine, when administered during labor or delivery, does not appear to alter either neonatal Apgar scores"
-            }
-          ],
-          "direction": "pregnancy"
+          "direction": "pregnancy",
+          "studied": "pregnant women having cesarean delivery, US label",
+          "source": "labPhenyl",
+          "quote": "These studies have not identified an adverse effect on maternal outcomes or infant Apgar scores"
         }
       }
     },
@@ -7758,70 +7713,62 @@
       "name": "Ephedrine",
       "class": "Vasopressor",
       "route": "Intravenous",
-      "plain": "Ephedrine raises a low blood pressure both by acting on the blood vessels itself and by making the body release its own stimulating hormone. Unlike most of the other pressors it tends to lift the pulse as well as the pressure.",
+      "plain": "Ephedrine raises a low blood pressure by acting on the heart and blood vessels itself and by freeing norepinephrine from the nerves. The pulse tends to rise along with the pressure.",
       "fields": {
-        "onset": {
-          "value": "not found",
-          "note": [
-            "neither the Akovaz nor the Emerphed label states an onset of action after intravenous injection; searched PubMed for a primary paper giving one and none was found"
+        "iv_bolus_onset": {
+          "value": "89.8",
+          "unit": "seconds",
+          "studied": "mean time to the highest mean blood pressure, women having cesarean delivery under spinal anesthesia, trial cited by the FDA",
+          "route": "Intravenous",
+          "source": "fdaEphMed",
+          "quote": "peak mean arterial blood pressure after ephedrine administration was 89.8 seconds.",
+          "also": [
+            {
+              "source": "dyer09",
+              "quote": "Hemodynamic responses to vasopressors used during spinal anesthesia for elective Cesarean delivery"
+            }
           ]
         },
         "duration": {
           "value": "not found",
           "note": [
-            "neither the Akovaz nor the Emerphed label states a duration of action; searched PubMed for a primary paper giving one and none was found"
+            "Not on the US or UK labels. The FDA’s medical review says the literature was not detailed enough to describe the timing."
           ]
         },
         "half_life": {
           "value": "about 6",
-          "unit": "hours, plasma elimination half-life after oral administration",
-          "studied": "oral administration; the label prints no half-life after intravenous injection, which is the anaesthetic route",
-          "source": "labEph",
-          "quote": "The plasma elimination half-life of ephedrine following oral administration was about 6 hours.",
-          "also": [
-            {
-              "source": "labEph24",
-              "quote": "The plasma elimination half-life of ephedrine following oral administration was about 6 hours."
-            }
-          ],
-          "compare": {
-            "n": 6,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "no",
-            "why": "an oral figure, not the intravenous one; the labels print no intravenous half-life at all"
-          }
+          "unit": "hours",
+          "studied": "after a dose per os, people studied not named on the US label",
+          "route": "Per os",
+          "source": "labEphed",
+          "quote": "The plasma elimination half-life of ephedrine following oral administration was about 6 hours."
         },
         "clearance": {
-          "value": "not found",
-          "note": [
-            "neither the Akovaz nor the Emerphed label prints a clearance; searched PubMed for a primary paper giving one and none was found"
-          ],
-          "compare": {
-            "n": null,
-            "unit": "mL/kg/min",
-            "converted": false,
-            "comparable": "no",
-            "why": "no value found"
-          }
+          "value": "0.34",
+          "unit": "L/min",
+          "studied": "24 healthy adults, ephedrine alone, with caffeine or as an herbal product, modeled from blood and urine samples",
+          "route": "Per os",
+          "source": "csajka05",
+          "quote": "Ephedrine was eliminated mostly renally, with a clearance of 0.34 l min(-1) (CV 11%), and a volume of distribution of 181 l (CV 19%).",
+          "also": [
+            {
+              "source": "csajka05",
+              "quote": "ephedrine urine concentrations were obtained from 24 subjects."
+            }
+          ]
         },
         "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "neither the Akovaz nor the Emerphed label prints a volume of distribution; searched PubMed for a primary paper giving one and none was found"
-          ],
-          "compare": {
-            "n": null,
-            "unit": "L/kg",
-            "converted": false,
-            "comparable": "no",
-            "why": "no value found"
-          }
+          "value": "181",
+          "unit": "L",
+          "studied": "24 healthy adults, ephedrine alone, with caffeine or as an herbal product, modeled from blood and urine samples",
+          "route": "Per os",
+          "source": "csajka05",
+          "quote": "Ephedrine was eliminated mostly renally, with a clearance of 0.34 l min(-1) (CV 11%), and a volume of distribution of 181 l (CV 19%)."
         },
         "protein_binding": {
           "value": "not found",
           "note": [
-            "neither label prints a plasma protein binding figure; searched PubMed for a primary paper giving a percentage bound and none was found"
+            "The FDA’s clinical pharmacology review of 2016 says no figure is available for the intravenous drug."
           ],
           "compare": {
             "n": null,
@@ -7832,10 +7779,11 @@
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the label prints the molecular weight of the sulfate (428.5 g/mol) but no pKa"
-          ]
+          "value": "9.65",
+          "unit": "-",
+          "studied": "at 25 °C, value collected by PubChem",
+          "source": "hsdbEph",
+          "quote": "pKa = 9.65 at 25 °C"
         },
         "mac": {
           "value": "does not apply",
@@ -7850,106 +7798,91 @@
           ]
         },
         "metabolism": {
-          "value": "converted to norephedrine by an unknown pathway",
+          "value": "partly to norephedrine, by a pathway not yet known",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section",
-          "source": "labEph",
-          "quote": "(-)-ephedrine is metabolized into norephedrine. However, the metabolism pathway is unknown."
+          "studied": "studies of doses per os, US label",
+          "source": "labEphed",
+          "quote": "Publications studying pharmacokinetics of oral administration of (-)-ephedrine support that (-)-ephedrine is metabolized into norephedrine. However, the metabolism pathway is unknown."
         },
         "elimination": {
-          "value": "parent drug and metabolite excreted in urine; no percentage printed",
+          "value": "77% unchanged in urine",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section",
-          "source": "labEph",
-          "quote": "Both the parent drug and the metabolite are excreted in urine."
+          "studied": "after a dose per os or by injection, UK label",
+          "source": "ukEph",
+          "quote": "After oral or parenteral administration, 77% of ephedrine is excreted in unchanged form in the urine."
         },
         "target": {
-          "value": "alpha and beta adrenergic receptors directly",
+          "value": "alpha and beta adrenergic receptors, agonist, and release of norepinephrine from nerves",
           "unit": "-",
-          "studied": "label mechanism of action statement",
-          "source": "labEph",
-          "quote": "Ephedrine sulfate is a sympathomimetic amine that directly acts as an agonist at α- and β-adrenergic receptors",
-          "also": [
-            {
-              "source": "labEph",
-              "quote": "indirectly causes the release of norepinephrine from sympathetic neurons."
-            }
-          ],
-          "note": [
-            "the label also says ephedrine \"indirectly causes the release of norepinephrine from sympathetic neurons\", in the clause quoted under also"
-          ]
+          "studied": "mechanism in the US label",
+          "source": "labEphed",
+          "quote": "directly acts as an agonist at α- and β-adrenergic receptors and indirectly causes the release of norepinephrine from sympathetic neurons."
         }
       },
       "organs": {
         "heart": {
-          "value": "beta-1 adrenoceptor stimulation giving positive inotropic and chronotropic action; heart rate and cardiac output rise",
+          "value": "rate and output rise",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics section; no numeric change is printed",
-          "source": "labEph",
-          "quote": "Stimulation of the β-1 adrenoceptors results in positive inotrope and chronotrope action.",
-          "also": [
-            {
-              "source": "labEph",
-              "quote": "Ephedrine stimulates heart rate and cardiac output and variably increases peripheral resistance."
-            }
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label, intravenous drug",
+          "source": "labEphed",
+          "quote": "Ephedrine stimulates heart rate and cardiac output and variably increases peripheral resistance; as a result, ephedrine usually increases blood pressure."
         },
         "lungs": {
-          "value": "bronchodilation through beta-adrenergic receptors in the lungs",
+          "value": "airways widen",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics section",
-          "source": "labEph",
-          "quote": "Activation of β-adrenergic receptors in the lungs promotes bronchodilation.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label, people studied not named",
+          "source": "labEphed",
+          "quote": "Activation of β-adrenergic receptors in the lungs promotes bronchodilation."
         },
         "brain": {
-          "value": "dizziness reported; the label states no central nervous system effect or mechanism",
+          "value": "oxygen in brain tissue kept up, while dizziness and restlessness are reported",
           "unit": "-",
-          "studied": "adults, label adverse reactions section",
-          "source": "labEph",
-          "quote": "Nervous system disorders: Dizziness",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "29 patients anesthetized with propofol and remifentanil, and the US label",
+          "source": "meng11",
+          "quote": "was significantly decreased after phenylephrine treatment [▵ = -3.2 (3.0)%, P<0.01] but preserved after ephedrine treatment",
+          "also": [
+            {
+              "source": "meng11",
+              "quote": "were given to 29 ASA I-III patients anaesthetized with propofol and remifentanil."
+            },
+            {
+              "source": "labEphed",
+              "quote": "Nervous system disorders : Dizziness"
+            }
+          ]
         },
         "liver": {
-          "value": "not found",
+          "value": "not studied in liver disease",
           "unit": "-",
-          "studied": "the label has no hepatic impairment section and prints no statement about the liver",
           "direction": "drug",
-          "note": [
-            "the label has no hepatic impairment section and prints no statement about the liver"
-          ]
+          "studied": "statement in the FDA’s clinical pharmacology review",
+          "source": "fdaEphPk",
+          "quote": "Pharmacokinetics of ephedrine in hepatic impairment patients has not been studied."
         },
         "kidney": {
-          "value": "excretion likely affected in renal impairment",
+          "value": "clearing likely slower in kidney disease, with a longer effect",
           "unit": "-",
-          "studied": "label renal impairment section; no figure is printed",
-          "source": "labEph",
-          "quote": "In patients with renal impairment, excretion of ephedrine is likely to be affected",
-          "also": [
-            {
-              "source": "labEph",
-              "quote": "with a corresponding increase in elimination half-life."
-            }
-          ],
           "direction": "drug",
-          "note": [
-            "the label also says this comes \"with a corresponding increase in elimination half-life\", in the clause quoted under also"
-          ]
+          "studied": "US label, expected from excretion in urine, people studied not named",
+          "source": "labEphed",
+          "quote": "In patients with renal impairment, excretion of ephedrine is likely to be affected with a corresponding increase in elimination half-life"
         },
         "uterus": {
-          "value": "crosses the placenta; possible metabolic acidosis in newborns at delivery",
+          "value": "crosses the placenta, with acid blood reported in newborns",
           "unit": "-",
-          "studied": "obstetrics, label pharmacokinetics and pregnancy sections",
-          "source": "labEph",
-          "quote": "Ephedrine crosses the placental barrier.",
+          "direction": "pregnancy",
+          "studied": "babies of mothers given the drug, US label",
+          "source": "labEphed",
+          "quote": "Ephedrine crosses the placental barrier",
           "also": [
             {
-              "source": "labEph",
-              "quote": "Cases of potential metabolic acidosis in newborns at delivery with maternal ephedrine exposure"
+              "source": "labEphed",
+              "quote": "Cases of potential metabolic acidosis in newborns at delivery with maternal ephedrine exposure have been reported in the literature."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -13339,12 +13272,10 @@
     "strum87",
     "labBup",
     "burmBup",
-    "strichartz90",
     "labMor2",
     "labDura",
     "labNeo",
     "labLid",
-    "dmLid",
     "labLidDex",
     "labNal2",
     "labDan2",
@@ -13389,13 +13320,9 @@
     "labIntra",
     "dix11",
     "soliman24",
-    "labEpi2",
     "dejgaard89",
     "labNor",
     "labPhe",
-    "labBio",
-    "labEph",
-    "labEph24",
     "labVas",
     "labAtr2",
     "kanto81",
@@ -13547,6 +13474,31 @@
     "labIso",
     "ieSeda",
     "harrison93",
-    "ukIso"
+    "ukIso",
+    "lidDigit",
+    "lidHos",
+    "lidKidney",
+    "lidBean",
+    "ropNow",
+    "bupClark",
+    "ropi",
+    "bior26",
+    "labPhenyl",
+    "ukPhe",
+    "hsdbPhe",
+    "fdaEphMed",
+    "dyer09",
+    "labEphed",
+    "csajka05",
+    "hsdbEph",
+    "ukEph",
+    "meng11",
+    "fdaEphPk",
+    "levo25",
+    "hsdbNor",
+    "ukNor",
+    "adr26",
+    "ukEpi",
+    "hsdbEpi"
   ]
 }

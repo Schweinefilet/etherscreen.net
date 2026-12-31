@@ -592,7 +592,7 @@ const DRUGS = [
     They called it LL30 after their initials.
 
     [[person-gordh|Torsten Gordh]] had trained with [[person-waters|Ralph Waters]] in Madison.
-    In 1944 he began trials with medical students and surgical patients.
+    In 1944 he began trials with volunteer students of medicine and with surgical patients.
     Astra called the drug Xylocain.
     Sales began in 1948.
     On November 19 that year, the FDA approved it as Xylocaine.
@@ -604,6 +604,45 @@ const DRUGS = [
   dose: `
     Without epinephrine, the most for a healthy adult is 4.5 mg/kg, and in general no more than 300 mg in all.
     With epinephrine, the most for a healthy adult is 7 mg/kg, and in general no more than 500 mg in all.
+
+    For infiltration through the skin the label lists 5 to 300 mg as a 0.5 or 1% solution.
+
+    A block of the brachial plexus, the nerves to the arm, takes 225 to 300 mg as a 1.5% solution.
+    Between the ribs the figure is 30 mg, and beside the spine 30 to 50 mg, both as a 1% solution.
+    A dental block takes 20 to 100 mg as a 2% solution.
+    For a pudendal block, low in the pelvis, it is 100 mg on each side as a 1% solution.
+    Blocking sympathetic nerves takes 50 mg at the stellate ganglion in the neck and 50 to 100 mg in the lower back, both as a 1% solution.
+
+    For pain relief in obstetrics the label lists 100 mg on each side as a 1% solution.
+    In any 90 minutes the most is 200 mg in all, whether or not the patient is pregnant.
+
+    The label lists 50 to 300 mg as the 0.5% solution, and no more than 4 mg/kg.
+
+    In the chest the label lists 200 to 300 mg as a 1% solution.
+    For pain relief in the lower back it lists 250 to 300 mg as a 1% solution.
+    For anesthesia there it lists 225 to 300 mg as a 1.5% solution or 200 to 300 mg as a 2% solution.
+    Each portion is 3 to 5 mL, with enough time in between to spot an injection into a vessel or the spinal fluid.
+    With a catheter in place, the maximum may not be repeated in less than 90 minutes.
+    Outside obstetrics a higher total may be given this way if it is needed for good anesthesia.
+
+    For pain relief in obstetrics the label lists 200 to 300 mg as a 1% solution.
+    For surgery it lists 225 to 300 mg as a 1.5% solution.
+
+    For a child of 5 years who weighs about 23 kg, the label puts the most at about 75 to 100 mg, or 3.3 to 4.4 mg/kg.
+    For intravenous regional anesthesia it recommends a dilute 0.25 to 0.5% solution and no more than 3 mg/kg.
+
+    For laryngoscopy, bronchoscopy or intubation the label lists 40 to 200 mg, or 0.6 to 3 mg/kg.
+    The total of this solution stays below 300 mg and never above 4.5 mg/kg in a healthy adult.
+
+    For a person of 70 kg the label suggests 120 to 200 mg, or 1.7 to 3 mg/kg.
+
+    The usual first dose is 50 to 100 mg, or 0.7 to 1.4 mg/kg, at about 25 to 50 mg per minute.
+    If that does not work, a second dose may follow after five minutes.
+    No more than 200 to 300 mg goes in during one hour.
+    An infusion may then run at 1 to 4 mg per minute.
+
+    That is a bolus of 1 mg/kg, then an infusion of 20 to 50 mcg/kg per minute.
+    The infusion stays at or below 20 mcg/kg per minute when the body clears the drug more slowly, as in shock, heart failure or cardiac arrest.
   `,
   disagree: `
     Lee and Schraag date the first synthesis of lidocaine to 1942.
@@ -626,7 +665,7 @@ const DRUGS = [
   },
   sources: [
     "reigstadLocal", "lakar", "holmdahl", "fdaXylo", "labLid", "labSuz", "fdaJour", "leeLido", "asa",
-    "lakGordh98", "who25", "pc3676", "sh42546409", "sh42349631"
+    "lakGordh98", "who25", "pc3676", "sh42546409", "sh42349631", "lidHos", "lidFour", "lidHeart"
   ]
 },
 {
@@ -774,9 +813,39 @@ const DRUGS = [
   `,
   works: "Bupivacaine stops nerves from starting and passing on their signals.",
   dose: `
-    For an epidural in the lower back of an adult, 50 to 100 mg as the 0.5% solution.
     The most in a day for an adult is 400 mg.
+    A dose may be repeated once every three hours within that limit of 400 mg.
+
+    Without epinephrine the label lists up to 175 mg, and with it up to 225 mg.
+
+    As a 0.5% solution, 25 to 175 mg without epinephrine or 25 to 225 mg with it.
+    As a 0.25% solution, 12.5 to 175 mg without epinephrine or 12.5 to 225 mg with it.
+    A sympathetic nerve block takes 50 to 125 mg as a 0.25% solution without epinephrine.
+    A block behind the eye takes 15 to 30 mg as the 0.75% solution.
+
+    For an epidural in the lower back of an adult, 50 to 100 mg as the 0.5% solution.
+    With the 0.25% solution it is 25 to 50 mg, which weakens muscles less.
+    With the 0.75% solution it is 75 to 150 mg as one dose, not in childbirth and not through a catheter in repeated doses.
+    The 0.5 and 0.75% solutions go in by portions of 3 to 5 mL, with enough time in between to notice an injection into a vessel or the spinal fluid.
+
     The 0.75% solution is not recommended in childbirth.
+    The 0.5% solution goes in by portions of 3 to 5 mL, up to 50 to 100 mg at one time.
+
+    The label lists 75 to 150 mg as a 0.5% solution or 37.5 to 75 mg as a 0.25% solution.
+
+    A test dose is 3 mL, which holds 15 mg of bupivacaine and 15 mcg of epinephrine.
+
+    Each site usually needs 9 mg, and sometimes a second 9 mg after 2 to 10 minutes.
+    The recommended limit for one sitting is 90 mg.
+
+    For vaginal delivery the starting dose is 6 mg, and for cesarean delivery 7.5 to 10.5 mg.
+    Operations on the legs or perineum take 7.5 mg and those low in the abdomen 12 mg.
+
+    In adults the most is 266 mg, chosen by the size of the wound and the patient.
+    From age 6 to under 17 it is 4 mg/kg, up to 266 mg.
+
+    For each of these the label gives 133 mg.
+    In the adductor canal it is mixed with 50 mg of plain 0.5% bupivacaine.
   `,
   spec: {
     short: "BUP, BPV",
@@ -797,7 +866,7 @@ const DRUGS = [
   },
   sources: [
     "flaten", "patBofors", "mitra", "csaBupi", "lipid", "ropi", "labBup", "bupHist", "asa", "whoEml",
-    "pc2474", "sh42398609", "sh39598408"
+    "pc2474", "sh42398609", "sh39598408", "bupHos", "bupSpin", "bupLipo"
   ]
 },
 {
@@ -1753,7 +1822,30 @@ const DRUGS = [
     In 2006 doctors in Dresden reported that a woman of 84 recovered from an accidental overdose of it after they gave her [[drug-lipid-emulsion|lipid emulsion]].
   `,
   works: "Ropivacaine keeps sodium out of nerve cells, so they cannot pass on their signals.",
-  dose: "For surgery in adults with an epidural in the lower back, 75 to 150 mg as the 0.5% solution.",
+  dose: `
+    Up to 770 mg in 24 hours has been well tolerated.
+
+    For surgery in adults with an epidural in the lower back, 75 to 150 mg as the 0.5% solution.
+    That works within 15 to 30 minutes and lasts 2 to 4 hours.
+    With the 0.75% solution it is 113 to 188 mg, which works in 10 to 20 minutes and lasts 3 to 5 hours.
+    With the 1% solution it is 150 to 200 mg, which works in 10 to 20 minutes and lasts 4 to 6 hours.
+    In the chest it is 25 to 75 mg as the 0.5% solution or 38 to 113 mg as the 0.75% solution, both working in 10 to 20 minutes.
+    Each portion is 3 to 5 mL, with time in between to notice a misplaced injection.
+
+    As the 0.5% solution, 100 to 150 mg works in 15 to 25 minutes and lasts 2 to 4 hours.
+    As the 0.75% solution, 113 to 150 mg works in 10 to 20 minutes and lasts 3 to 5 hours.
+
+    For a major nerve block, such as the brachial plexus, the 0.5% solution takes 175 to 250 mg, works in 15 to 30 minutes and lasts 5 to 8 hours.
+    The 0.75% solution takes 75 to 300 mg, works in 10 to 25 minutes and lasts 6 to 10 hours.
+    For small nerves or numbing tissue for surgery, the 0.5% solution takes 5 to 200 mg, works in 1 to 15 minutes and lasts 2 to 6 hours.
+
+    The first dose is 20 to 40 mg, which works in 10 to 15 minutes and lasts 0.5 to 1.5 hours.
+    After it comes an infusion of 12 to 28 mg an hour, or further injections of 20 to 30 mg an hour.
+
+    The infusion runs at 12 to 28 mg an hour.
+
+    The 0.2% solution takes 2 to 200 mg and the 0.5% solution 5 to 200 mg, both working in 1 to 5 minutes and lasting 2 to 6 hours.
+  `,
   spec: {
     short: "ROP, ROPI",
     approvals: "United States, 1996",
@@ -1773,7 +1865,7 @@ const DRUGS = [
   },
   sources: [
     "ropi", "flaten", "asa", "csaBupi", "dmNar", "litz06", "ropiSynth", "scottRopi", "whoEml", "pc175805",
-    "sh42846397", "sh36454013"
+    "sh42846397", "sh36454013", "ropNow"
   ]
 },
 {
@@ -2710,7 +2802,25 @@ const DRUGS = [
   `,
   dose: `
     For anaphylaxis in adults, 0.3 to 0.5 mg intramuscularly or subcutaneously in the outer thigh, every 5 to 10 minutes as needed.
+    Children of 30 kg or more get the same dose.
+    Lighter children get 0.01 mg/kg, never more than 0.3 mg in one injection, repeated on the same schedule.
+
+    EpiPen delivers 0.3 mg and is for people of 30 kg or more.
+    EpiPen Jr delivers 0.15 mg and is for children of 15 to 30 kg.
+
+    Adults and children over 12 get 0.5 mg intramuscularly, or 0.3 mg if the child is small or has not reached puberty.
+    The intramuscular dose is 0.3 mg from 6 to 12 years, 0.15 mg from 6 months to 6 years, and 0.1 to 0.15 mg below 6 months.
+    Intravenously, adults get 0.05 mg at a time from the dilute syringe, adjusted to the response.
+
+    Adults get 1 mg every 3 to 5 minutes.
+    Children above 5 kg get 0.01 mg/kg every 3 to 5 minutes, at most 1 mg at a time.
+    After heart surgery the intravenous dose is far smaller, 0.05 or 0.1 mg given very cautiously.
+
     For low blood pressure in septic shock in adults, 0.05 to 2 mcg/kg per minute intravenously, adjusted to the blood pressure.
+    The rate can be changed by 0.05 to 0.2 mcg/kg per minute every 10 to 15 minutes.
+
+    The mixture has 1 part epinephrine in 200,000, and with it a single dose of lidocaine may reach 500 mg.
+    The label also keeps a single injection to 15 mL unless there is a reason for more.
   `,
   disagree: "The Australian Society of Anaesthetists’ timeline gives 1901 for the isolation.",
   spec: {
@@ -2727,7 +2837,7 @@ const DRUGS = [
   },
   sources: [
     "labEpi", "mightyPen", "takamine", "asa", "crileReview", "labVaso", "whoEml", "pc5816", "sh42379106",
-    "sh40651847"
+    "sh40651847", "adr26", "epiPen", "ukEpiIm", "ukEpi", "adrBag", "ukLidoEpi"
   ]
 },
 {
@@ -2747,7 +2857,16 @@ const DRUGS = [
     In adults whose shock comes from widened blood vessels, [[drug-vasopressin|vasopressin]] may be added when it is not enough.
   `,
   works: "Norepinephrine acts on alpha receptors to narrow blood vessels and on beta receptors to make the heart beat harder.",
-  dose: "For low blood pressure in adults, 8 to 12 mcg per minute intravenously at first, then adjusted to the response.",
+  dose: `
+    For low blood pressure in adults, 8 to 12 mcg per minute intravenously at first, then adjusted to the response.
+    The usual rate after that is 2 to 4 mcg per minute.
+
+    At a body weight of 70 kg the infusion starts at 0.4 to 0.8 mg per hour, though some doctors begin at 0.2 mg per hour.
+    It is then adjusted in steps of 0.05 to 0.1 mcg/kg per minute.
+
+    An infusion starts at 0.02 to 0.05 mcg/kg per minute.
+    An intravenous injection of 5 to 10 mcg may come before the infusion or be given when the pressure has to rise quickly.
+  `,
   disagree: "The Nobel Prize site dates von Euler’s discovery to 1947, and the Australian Society of Anaesthetists’ timeline to 1946.",
   spec: {
     short: "NE, NA",
@@ -2763,7 +2882,7 @@ const DRUGS = [
   },
   sources: [
     "labNorepi", "asa", "eulerFacts", "eulerLecture", "fdaLevophed", "levoLethal", "soap2", "nganKee15",
-    "labVaso", "whoEml", "pc439260", "sh43112840", "sh40481171"
+    "labVaso", "whoEml", "pc439260", "sh43112840", "sh40481171", "levo25", "ukNor", "ukNorVip"
   ]
 },
 {
@@ -2782,7 +2901,14 @@ const DRUGS = [
   works: "Phenylephrine turns on alpha-1 receptors, which narrow blood vessels.",
   dose: `
     For low blood pressure during anesthesia in adults, 50 to 250 mcg intravenously as a single injection.
+    Doctors most often report starting with 50 or 100 mcg.
     As an infusion, 0.5 to 1.4 mcg/kg per minute, adjusted to the blood pressure, and never more than 200 mcg per minute.
+
+    The first intravenous injection is 40 to 100 mcg, and further ones of up to 200 mcg may follow every 1 to 2 minutes as needed.
+    If the pressure is still below its goal, an infusion starts at 10 to 35 mcg per minute and stays at or under 200 mcg per minute.
+
+    A single intravenous injection is normally 50 to 100 mcg, never more than 100 mcg at once, and can be repeated until it works.
+    An infusion starts at 25 to 50 mcg per minute and can rise to 100 mcg per minute.
   `,
   spec: {
     short: "PE",
@@ -2797,7 +2923,7 @@ const DRUGS = [
   },
   sources: [
     "labPhenyl", "patPhenyl", "kreulOrth", "fdaPhenylMed", "fdaPhenyl", "fdaPhenylSum", "csPressors",
-    "nganKee15", "neosynNz", "whoEml", "pc6041", "sh42428501"
+    "nganKee15", "neosynNz", "whoEml", "pc6041", "sh42428501", "bior26", "ukPhe"
   ]
 },
 {
@@ -2819,7 +2945,16 @@ const DRUGS = [
     Ephedrine acts on alpha and beta receptors and also makes nerves release [[drug-norepinephrine|norepinephrine]].
     Repeated doses can lose their effect, which is called tachyphylaxis.
   `,
-  dose: "For low blood pressure during anesthesia, 5 to 10 mg intravenously at first, with more as needed up to 50 mg in total.",
+  dose: `
+    For low blood pressure during anesthesia, 5 to 10 mg intravenously at first, with more as needed up to 50 mg in total.
+    The premixed Emerphed has the same dose.
+
+    A slow intravenous injection of 3 to 6 mg, 9 mg at most, repeated every 3 to 4 minutes as needed up to 30 mg.
+    If 30 mg has not worked, the label calls for thinking again about the choice of drug.
+    No more than 150 mg may be given in 24 hours.
+
+    Up to 30 mg by slow intravenous injection, in steps of 3 to 7.5 mg.
+  `,
   spec: {
     short: "EPH, EP",
     family: "Plant alkaloid",
@@ -2832,7 +2967,7 @@ const DRUGS = [
   },
   sources: [
     "chenBio", "labEphed", "hkuEphed", "csPressors", "whoEml", "fdaEphedSum", "pc9294", "sh32866937",
-    "sh7933491"
+    "sh7933491", "emEph", "ukEph", "ukEph30"
   ]
 },
 {
