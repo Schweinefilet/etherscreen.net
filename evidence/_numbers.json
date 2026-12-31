@@ -16829,6 +16829,1077 @@
       },
       "class": "Other",
       "route": "Intravenous"
+    },
+    {
+      "id": "ether",
+      "name": "Diethyl ether",
+      "plain": "Ether is a liquid whose vapor is breathed in to put a patient to sleep. It dissolves so well in blood that sleep and waking both come slowly.",
+      "fields": {
+        "onset": {
+          "value": "4 or 5 in adults, 2 or 3 in children",
+          "unit": "minutes",
+          "studied": "Snow’s patients, with his inhaler, before 1858",
+          "route": "Inhaled",
+          "source": "snow58",
+          "quote": "In administering ether, I usually rendered adult patients insensible in four or five minutes, and children in two or three minutes.",
+          "note": [
+            "By face mask, without another drug first, the WHO manual of 2000 counts on 15 minutes or more."
+          ]
+        },
+        "duration": {
+          "value": "no pain for 3 minutes, unconscious for about 5 more",
+          "unit": "-",
+          "studied": "Snow’s deeply insensible patients, after the inhaler was taken away",
+          "route": "Inhaled",
+          "source": "snow58",
+          "quote": "there is generally a complete absence of pain for three minutes, and a state of unconsciousness for five minutes longer",
+          "note": [
+            "The effect lasts as long as the vapor is breathed, so the figure is the time after it is stopped."
+          ]
+        },
+        "half_life": {
+          "value": "under 5, for the first fall in the blood",
+          "unit": "minutes",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Upon discontinuance of anesthesia, the amount of ether and chloroform in the blood is reduced by half within five minutes.",
+          "note": [
+            "This is no final half-life. The rest leaves much more slowly, and traces were found for two hours."
+          ]
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is taken up and cleared through the lungs, and its kinetics are described by partition coefficients."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is described by its partition coefficients and not by a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction was found in the WHO manuals, the textbook of 1941, the Hazardous Substances Data Bank or the abstracts that were opened."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "not found",
+          "note": [
+            "The paper of 1967 that measured it in patients is listed in PubMed without an abstract. A table made for veterinary use gives 1.92%."
+          ]
+        },
+        "blood_gas": {
+          "value": "12.1",
+          "unit": "-",
+          "studied": "from a review table",
+          "source": "chirality",
+          "quote": "diethyl ether ( 4 ) 34.6 6.8 12.1 1846 to 1960s"
+        },
+        "metabolism": {
+          "value": "an estimated 8 to 10 percent, to alcohol and acetaldehyde and then acetate",
+          "unit": "-",
+          "studied": "share of what is absorbed, from a US government review",
+          "source": "hsdbEther",
+          "quote": "It has been estimated that about 8-10% of absorbed ethyl ether is metabolized in the body",
+          "also": [
+            {
+              "source": "hsdbEther",
+              "quote": "Ethyl ether is metabolized to ethanol and acetaldehyde by the inducible hepatic microsomal enzyme system"
+            },
+            {
+              "source": "hsdbEther",
+              "quote": "Ethanol and acetaldehyde are rapidly oxidized to acetate"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "80 to 90",
+          "unit": "percent breathed out",
+          "studied": "general statement in the WHO manual of 2000",
+          "source": "deWho00",
+          "quote": "Most (80-90%) of the ether that enters the body is exhaled again; the remainder is metabolized."
+        },
+        "target": {
+          "value": "GABA-A and glycine receptors, whose response it strengthens",
+          "unit": "-",
+          "studied": "human receptors in cultured cells",
+          "source": "krasowski00",
+          "quote": "All 13 anaesthetics enhanced responses to submaximal (EC(20)) concentrations of agonist at GABA(A) and glycine receptors",
+          "note": [
+            "It also opens the TREK-1 potassium channel and holds back NMDA receptors in the laboratory."
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "pumps more, except in very deep anesthesia",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients, from the WHO manual of 2000",
+          "source": "deWho00",
+          "quote": "with an associated increase in cardiac output (except in very deep ether anaesthesia"
+        },
+        "lungs": {
+          "value": "breathing gets faster and deeper",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients, from the WHO manual of 2003",
+          "source": "deWho03",
+          "quote": "Ether anaesthesia produces increased minute volume with increased rate and depth of respiration"
+        },
+        "brain": {
+          "value": "vessels widen and the pressure of the spinal fluid rises",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "The cerebrospinal fluid pressure, as a result, rises",
+          "also": [
+            {
+              "source": "ggFirst",
+              "quote": "whose responses often parallel those of the face, are also dilated"
+            }
+          ]
+        },
+        "liver": {
+          "value": "slight change in function, gone after 24 hours",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "dogs after two hours of ether",
+          "source": "ggFirst",
+          "quote": "ether anesthesia for two hours causes only slight alteration in hepatic function, no longer evident after 24 hours"
+        },
+        "kidney": {
+          "value": "urine flow falls",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Urinary flow is also diminished when ether is used"
+        },
+        "uterus": {
+          "value": "relaxes in deep anesthesia",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "patients, from the WHO manual of 2000",
+          "source": "deWho00",
+          "quote": "Ether also produces some uterine relaxation in deep anaesthesia"
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
+    },
+    {
+      "id": "methoxyflurane",
+      "name": "Methoxyflurane",
+      "plain": "Methoxyflurane is a vapor that an injured person breathes from a small inhaler to ease pain while staying awake. It was once an anesthetic, but large amounts of it damaged the kidneys.",
+      "fields": {
+        "onset": {
+          "value": "6 to 10",
+          "unit": "breaths",
+          "studied": "adults, for pain relief, from the UK label",
+          "route": "Inhaled",
+          "source": "labMet",
+          "quote": "In adults the onset of pain relief is rapid and should commence after 6–10 inhalations.",
+          "note": [
+            "Children may need more breaths."
+          ]
+        },
+        "duration": {
+          "value": "up to 25 to 30",
+          "unit": "minutes",
+          "studied": "one bottle breathed without a pause, from the UK label",
+          "route": "Inhaled",
+          "source": "labMet",
+          "quote": "provides analgesic relief for up to 25-30 minutes",
+          "note": [
+            "Breathing from the inhaler now and then may make it last longer."
+          ]
+        },
+        "half_life": {
+          "value": "3.16 (range 1.06 to 7.89)",
+          "unit": "hours",
+          "studied": "median in venous blood, healthy adult volunteers after one dose breathed over an hour",
+          "source": "labMet",
+          "quote": "the venous median half-life for methoxyflurane is 3.16 hours (range 1.06-7.89 hours)",
+          "note": [
+            "Fat releases more of it over days."
+          ]
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is taken up and cleared through the lungs, and its kinetics are described by partition coefficients."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is described by its partition coefficients and not by a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction was found in the UK or New Zealand labels, the Hazardous Substances Data Bank or the reviews that were opened."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "0.16",
+          "unit": "%",
+          "studied": "from a review table",
+          "source": "darwish24",
+          "quote": "Methoxyflurane 0.16",
+          "note": [
+            "It is no longer used at this strength. A veterinary table gives 0.2%."
+          ]
+        },
+        "blood_gas": {
+          "value": "13",
+          "unit": "-",
+          "studied": "from the UK label",
+          "source": "labMet",
+          "quote": "a blood/gas coefficient of 13",
+          "note": [
+            "New Zealand gives a range of 10.20 to 14.06."
+          ]
+        },
+        "metabolism": {
+          "value": "in the liver, particularly by CYP2E1, CYP2B6 and CYP2A6, to fluoride, oxalic acid and other acids",
+          "unit": "-",
+          "studied": "from the UK label",
+          "source": "labMet",
+          "quote": "Methoxyflurane is metabolised by dechlorination and o-demethylation in the liver, mediated by CYP 450 enzymes particularly CYP 2E1, CYP 2B6 and CYP 2A6.",
+          "also": [
+            {
+              "source": "labMet",
+              "quote": "Methoxyflurane is metabolised to free fluoride, oxalic acid, difluoromethoxyacetic acid, and dichloroacetic acid."
+            }
+          ],
+          "note": [
+            "New Zealand says that 50% to 70% of what is absorbed is broken down."
+          ]
+        },
+        "elimination": {
+          "value": "about 60",
+          "unit": "percent in the urine as breakdown products, the rest breathed out",
+          "studied": "from the UK label",
+          "source": "labMet",
+          "quote": "Approximately 60% of methoxyflurane uptake is excreted in the urine as organic fluorine, fluoride and oxalic acid",
+          "also": [
+            {
+              "source": "labMet",
+              "quote": "the remainder is exhaled unaltered or as carbon dioxide"
+            }
+          ],
+          "note": [
+            "New Zealand gives about 30% in the urine and about 20% breathed out."
+          ]
+        },
+        "target": {
+          "value": "GABA-A and glycine receptors, whose response it strengthens",
+          "unit": "-",
+          "studied": "human receptors in cultured cells",
+          "source": "krasowski00",
+          "quote": "All 13 anaesthetics enhanced responses to submaximal (EC(20)) concentrations of agonist at GABA(A) and glycine receptors",
+          "note": [
+            "How it relieves pain is not fully understood."
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "output unchanged in simulated bleeding",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "no significant effect on output in simulated bleeding",
+          "source": "hoiseth23",
+          "quote": "There were no statistically significant effects of treatment on the changes in cardiac output, stroke volume, or mean arterial pressure",
+          "note": [
+            "At anesthetic depth blood pressure and the output of the heart fall."
+          ]
+        },
+        "lungs": {
+          "value": "breathing may be depressed",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "reports at pain-relieving doses, from the UK label",
+          "source": "labMet",
+          "quote": "Respiratory depression has been reported also from analgesic doses"
+        },
+        "brain": {
+          "value": "sleepiness, high mood, poorer concentration",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients, from the UK label",
+          "source": "labMet",
+          "quote": "potential CNS effects such as sedation, euphoria, amnesia, ability to concentrate"
+        },
+        "liver": {
+          "value": "injury may occur, frequency not known",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients given it for pain, from the UK label",
+          "source": "labMet",
+          "quote": "Liver injury may occur (frequency not known), with analgesic use of methoxyflurane."
+        },
+        "kidney": {
+          "value": "failure after large doses",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients, from the UK label",
+          "source": "labMet",
+          "quote": "High doses of methoxyflurane cause dose related nephrotoxicity."
+        },
+        "uterus": {
+          "value": "contracts less, but relaxes less completely than with halothane",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "89 women anesthetized after childbirth, 24 of them with methoxyflurane",
+          "source": "fassolt76",
+          "quote": "The relaxative properties of halothane wich suppresses completly the activity of myometrium during the deep stages of anaesthesia are superior to chloroform and methoxyflurane.",
+          "also": [
+            {
+              "source": "fassolt76",
+              "quote": "methoxyflurane (24 patients)"
+            }
+          ]
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
+    },
+    {
+      "id": "althesin",
+      "name": "Althesin",
+      "plain": "Althesin was a mixture of two steroids that brought sleep fast and wore off within minutes. The figures below come from studies of patients and volunteers in the 1970s and 1980s and from a few in animals.",
+      "fields": {
+        "onset": {
+          "value": "32.6",
+          "unit": "seconds to loss of eye reflexes",
+          "studied": "average of 50 patients at electroconvulsive therapy, timed from the start of the injection",
+          "route": "Intravenous",
+          "source": "alEct",
+          "quote": "The present study has revealed more or less similar induction time (32.6 1.5) with Althesin",
+          "also": [
+            {
+              "source": "alEct",
+              "quote": "from start of injection to loss of eye reflexes"
+            }
+          ]
+        },
+        "duration": {
+          "value": "4.7",
+          "unit": "minutes from loss of eye reflexes to answering commands",
+          "studied": "average of the same 50 patients, who also got succinylcholine",
+          "route": "Intravenous",
+          "source": "alEct",
+          "quote": "The recovery time with thiopentone was much longer 8.61.9 as compared to 4.7 1.8 minutes with Althesin.",
+          "also": [
+            {
+              "source": "alEct",
+              "quote": "interval between the loss of eye reflexes to return of response to verbal commands"
+            }
+          ]
+        },
+        "half_life": {
+          "value": "34",
+          "unit": "minutes",
+          "studied": "later of two phases in seven men having surgery, both steroids",
+          "source": "alKinetics",
+          "quote": "a mean beta phase half life of 34 min"
+        },
+        "clearance": {
+          "value": "1.52 for alphaxalone, 1.09 for alphadolone",
+          "unit": "L/min",
+          "studied": "seven men having surgery",
+          "source": "alKinetics",
+          "quote": "The systemic clearances of alphaxalone and alphadolone were 1.52 l min-1 and 1.09 l min-1 respectively"
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No figure for the old mixture in the abstracts of two studies of its kinetics. A 2020 study of alphaxalone in another solution gives volumes for that product only."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "One study shows binding to two carrier proteins of plasma but its abstract gives no percentage."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa in the PubChem records of the two steroids or in the papers opened."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Althesin was injected, not inhaled."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Althesin was injected, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "partly reduced, and joined to glucuronic acid for the urine",
+          "unit": "-",
+          "studied": "patients given an infusion",
+          "source": "alUrine",
+          "quote": "The main urinary metabolites were alphaxalone and 20 alpha-reduced alphaxalone, with smaller amounts of alphadolone",
+          "also": [
+            {
+              "source": "alUrine",
+              "quote": "excreted mainly as the glucuronide conjugates"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "mostly in urine, a little in bile",
+          "unit": "-",
+          "studied": "patients with normal kidneys given labeled alphaxalone",
+          "source": "alLabel",
+          "quote": "The major portion of the label was excreted in the urine.",
+          "also": [
+            {
+              "source": "alLabel",
+              "quote": "a small amount is excreted in the bile"
+            }
+          ]
+        },
+        "target": {
+          "value": "GABA-A receptor",
+          "unit": "-",
+          "studied": "nerve cells of newborn rats",
+          "source": "alChannel",
+          "quote": "The effects of the neuroactive steroids alphaxalone and pregnanolone on single GABA(A) receptor channels were tested"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "rate and output rise slightly while the pressure falls",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients given rising infusion rates with nitrous oxide",
+          "source": "alInfuse",
+          "quote": "caused dose-dependent decreases of arterial pressure and systemic vascular resistance, whereas heart rate and cardiac output were increased slightly"
+        },
+        "lungs": {
+          "value": "carbon dioxide rose a little in patients left to breathe",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "two patients having the windpipe repaired",
+          "source": "alAirway",
+          "quote": "some mild respiratory depression as evidenced by carbon dioxide retention did occur"
+        },
+        "brain": {
+          "value": "uses less oxygen and gets less blood",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "seven healthy patients",
+          "source": "alFlow",
+          "quote": "Althesin caused cerebral metabolic depression which was accompaned by a decrease in CBF"
+        },
+        "liver": {
+          "value": "uptake not impaired in cirrhosis",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients given an infusion",
+          "source": "alPlasma",
+          "quote": "The rate of uptake of alphaxalone into the liver did not appear to be impaired"
+        },
+        "kidney": {
+          "value": "action no longer than usual",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "one patient whose kidneys made no urine",
+          "source": "alLabel",
+          "quote": "In the patient with anuria, hepatic uptake appears to be relatively normal and the length of action of Althesin is not prolonged."
+        },
+        "uterus": {
+          "value": "newborns score as well as after thiopental",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "26 mothers given Althesin for cesarean birth and 24 given thiopental",
+          "source": "alCesTwo",
+          "quote": "The clinical condition of the newborn (Apgar score) showed no significant difference between the two groups."
+        }
+      },
+      "class": "Induction agent",
+      "route": "Intravenous"
+    },
+    {
+      "id": "propanidid",
+      "name": "Propanidid",
+      "plain": "Propanidid brought sleep for a few minutes, because enzymes in the body split it quickly. The figures below come from small studies of patients and from the laboratory.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No measured onset after a single injection in the clinical studies opened. In the Mexican study the first infusion was deliberately slow."
+          ]
+        },
+        "duration": {
+          "value": "6.4",
+          "unit": "minutes to awakening",
+          "studied": "average of 40 patients at electroconvulsive therapy who also got succinylcholine, range 4 to 8",
+          "route": "Intravenous",
+          "source": "ppEct",
+          "quote": "Mean awakening time for propanidid was 6.4 minutes (range 4-8 minutes)"
+        },
+        "infusion_awakening": {
+          "value": "4.8",
+          "unit": "minutes",
+          "studied": "average of 13 surgical patients",
+          "context": "from the end of the infusion until the eyes opened to command",
+          "route": "Intravenous",
+          "source": "orguc",
+          "quote": "the average offset time for the propanidid cohort was 4.8 minutes",
+          "also": [
+            {
+              "source": "orguc",
+              "quote": "the offset period as the time from the end of the anesthetic infusion until ROR"
+            }
+          ]
+        },
+        "half_life": {
+          "value": "20",
+          "unit": "minutes",
+          "studied": "time for half of a dose to be destroyed, reported from earlier work in a 1980 paper",
+          "source": "ppEct",
+          "quote": "rapid destruction in the body (50% dose is destroyed in 20 minutes)"
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No figure in the abstracts of a review of its kinetics and a tissue study, or in the full text of the Mexican study."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No figure in the abstract of a review of its kinetics or in the full text of the Mexican study."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "The abstract of a review of its kinetics describes the binding of the other drugs but gives no figure for propanidid."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa in the PubChem record or in the papers opened."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Propanidid is injected, not inhaled."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Propanidid is injected, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "the ester is split by enzymes in the liver and blood",
+          "unit": "-",
+          "studied": "review of kinetics",
+          "source": "ppKinetics",
+          "quote": "The product is rapidly hydrolized (plasma and liver cholinesterases)."
+        },
+        "elimination": {
+          "value": "not found",
+          "note": [
+            "The abstracts opened describe how the drug is split but not how the products leave the body."
+          ]
+        },
+        "target": {
+          "value": "GABA-A receptor",
+          "unit": "-",
+          "studied": "review of the literature in a 2025 study",
+          "source": "orguc",
+          "quote": "acts as a positive allosteric modulator of the gamma-aminobutyric acid type A ( GABA A ) receptor"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "each beat pumps less blood and the pulse rises",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "15 patients without heart or lung disease",
+          "source": "ppFour",
+          "quote": "Stroke volume decreased and heart rate increased with all of them, but most of all with Propanidid."
+        },
+        "lungs": {
+          "value": "breathing stopped for half as long as with propofol",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients at laryngoscopy, given with flunitrazepam and fentanyl",
+          "source": "ppLaryng",
+          "quote": "Apnoea lasted twice as long with propofol as with the flunitrazepam-propanidid association"
+        },
+        "brain": {
+          "value": "slower waves grow and faster waves shrink",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "13 surgical patients in Mexico",
+          "source": "orguc",
+          "quote": "we observed a significant increase in the 0–18.5 Hz power and a decrease in the 30.5–40 Hz power compared to the baseline"
+        },
+        "liver": {
+          "value": "splits the drug much faster than blood",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "ground tissue in the laboratory",
+          "source": "ppTissues",
+          "quote": "The drug was hydrolysed much more rapidly by liver homogenate than by whole blood or serum."
+        },
+        "kidney": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No patients with kidney disease in the papers opened."
+          ]
+        },
+        "uterus": {
+          "value": "cord blood more acid than after thiopental",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "babies of 50 healthy mothers, against an earlier series",
+          "source": "ppCes76",
+          "quote": "Umbilical venous and arterial pH values after propanidid were both 0-054 units (P less than 0-001) less than those following thiopentone"
+        }
+      },
+      "class": "Induction agent",
+      "route": "Intravenous"
+    },
+    {
+      "id": "phencyclidine",
+      "name": "Phencyclidine",
+      "plain": "Phencyclidine stays in the body for a day or more. The figures come mainly from healthy men who were given very small amounts in the early 1980s, and none of them describes anesthesia.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No time to sleep was found. The clinical papers of 1958 to 1964 are listed in PubMed by title alone."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No length of anesthesia was found. The clinical papers of 1958 to 1964 are listed in PubMed by title alone."
+          ]
+        },
+        "terminal_half_life": {
+          "value": "21",
+          "unit": "hours",
+          "studied": "male volunteers, average, range 7 to 46",
+          "context": "after one small intravenous or oral dose",
+          "source": "pcpCook82",
+          "quote": "Apparent terminal phase half-lifes averaged 21 +/- 3 hr (harmonic mean 17 hr, range 7 to 46 hr)."
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "The two human studies found give the share of the kidneys and no total in their abstracts."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "6.2",
+          "unit": "L/kg",
+          "studied": "male volunteers, during the terminal phase",
+          "source": "pcpCook83",
+          "quote": "The volume of distribution (Vd, beta) was 6.2 +/- 0.3 liters/kg."
+        },
+        "protein_binding": {
+          "value": "65",
+          "unit": "percent bound",
+          "studied": "plasma of male volunteers, about",
+          "source": "pcpCook82",
+          "quote": "plasma binding was about 65%"
+        },
+        "pka": {
+          "value": "8.29",
+          "unit": "-",
+          "studied": "reference value",
+          "source": "pcpHsdb",
+          "quote": "pKa = 8.29"
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "It is not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "It is not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "hydroxylated in the liver, mainly by CYP3A, then conjugated",
+          "unit": "-",
+          "studied": "volunteers and human liver tissue",
+          "source": "pcpCook83",
+          "quote": "Major metabolic pathways found involved hydroxylation of the cyclohexane and piperidine rings followed by conjugation.",
+          "also": [
+            {
+              "source": "pcpEnzyme",
+              "quote": "CYP3A plays a major role in PCP biotransformation in human liver microsomes"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "73% in urine, under 5% in stool",
+          "unit": "-",
+          "studied": "male volunteers after an intravenous dose",
+          "source": "pcpCook82",
+          "quote": "recovered in urine (72.8 +/- 4.0% of dose), feces (4.7 +/- 0.9%), and perspiration"
+        },
+        "target": {
+          "value": "NMDA receptor",
+          "unit": "-",
+          "studied": "cryo-electron microscopy",
+          "source": "pcpCryo",
+          "quote": "GluN1a-2B NMDAR in complex with PCP"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "blood pressure rises",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "people and laboratory animals",
+          "source": "pcpCrisis",
+          "quote": "A pressor effect of phencyclidine has been noted in studies both in man and in experimental animals."
+        },
+        "lungs": {
+          "value": "breathing seldom fails, but can stop",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "1,000 poisoned patients, 28 without breathing",
+          "source": "pcpThousand",
+          "quote": "28 cases (2.8%) of apnea"
+        },
+        "brain": {
+          "value": "a slow rhythm like that of deep ketamine anesthesia",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "one patient in a coma",
+          "source": "pcpEeg",
+          "quote": "a widespread, sinusoidal theta rhythm interrupted every few seconds by periodic slow-wave complexes"
+        },
+        "liver": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No study of phencyclidine in people with liver disease was found."
+          ]
+        },
+        "kidney": {
+          "value": "removes about 9% of what is cleared",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "male volunteers",
+          "source": "pcpCook82",
+          "quote": "Renal clearances were variable, but the average was 9% of the total clearance."
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "A paper of 1962 on its use in obstetrics is listed in PubMed by title alone."
+          ]
+        }
+      },
+      "class": "Induction agent"
+    },
+    {
+      "id": "carfentanil",
+      "name": "Carfentanil",
+      "plain": "Carfentanil was made for large animals, and hardly any figure for it comes from people. The one human half-life below was worked out from three blood samples of one patient.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "The studies opened time how fast animals lay down. Nothing was measured in people as an anesthetic."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "The studies opened end the effect with an antidote. Nothing was measured in people as an anesthetic."
+          ]
+        },
+        "half_life": {
+          "value": "5.7",
+          "unit": "hours",
+          "studied": "one poisoned man, from three blood samples",
+          "source": "carfHuman",
+          "quote": "Pharmacokinetic modeling of three timed blood samples identified the elimination half-life as 5.7 hours for carfentanil"
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "The study of human liver cells gives no figure for the whole body in its abstract."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "A review of 2019 presumes a large volume and gives no measured figure in its abstract."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "Not found in the WHO report, a review of 2019 or the hazardous substances record."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "Not found in the WHO report or the hazardous substances record."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "It is not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "It is not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "loses a side chain or gains a hydroxyl group in liver cells",
+          "unit": "-",
+          "studied": "human liver cells in the laboratory",
+          "source": "carfLiver",
+          "quote": "N-Dealkylation and monohydroxylation of the piperidine ring were the dominant metabolic pathways."
+        },
+        "elimination": {
+          "value": "not found",
+          "note": [
+            "No study of urine or stool in people was found."
+          ]
+        },
+        "target": {
+          "value": "mu opioid receptor",
+          "unit": "-",
+          "studied": "WHO review of laboratory work",
+          "source": "trs1009",
+          "quote": "Carfentanil binds with high affinity to μ-opioid receptors, and less so to δ- and κ-opioid receptors."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "fast heart and high blood pressure",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "eight wapiti also given xylazine",
+          "source": "carfWapiti",
+          "quote": "Anesthetized animals showed profound hypoxemia with mild hypercapnia, tachycardia, hypertension, and acidosis"
+        },
+        "lungs": {
+          "value": "depresses the breathing center",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "WHO review",
+          "source": "trs1009",
+          "quote": "it depresses the respiratory centre"
+        },
+        "brain": {
+          "value": "drowsiness and sedation",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "WHO review",
+          "source": "trs1009",
+          "quote": "causes drowsiness, nausea, miosis and sedation"
+        },
+        "liver": {
+          "value": "cells break it down slowly",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "human liver cells in the laboratory",
+          "source": "carfLiver",
+          "quote": "the hepatocyte incubations showed much slower clearance"
+        },
+        "kidney": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No study of the drug in kidney disease was found."
+          ]
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "No study of the drug in pregnancy was found in people."
+          ]
+        }
+      },
+      "class": "Opioid",
+      "route": "Injected, in animals only"
+    },
+    {
+      "id": "tsusensan",
+      "name": "Mafutsusan",
+      "plain": "Nobody measured this mixture of herbs the way a modern drug is measured. What is known of its parts comes from people poisoned by the plants.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "The histories opened call the start slow and give no time."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No time was found in a source of grade A or B."
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "The mixture was never measured in blood, as far as the pages opened show."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No study of the mixture in blood was found."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No study of the mixture in blood was found."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No study of the mixture in blood was found."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "It was a mixture of six herbs and not one substance."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "It was taken per os and not breathed in."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "It was taken per os and not breathed in."
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "No study of the mixture was found."
+          ]
+        },
+        "elimination": {
+          "value": "not found",
+          "note": [
+            "No study of the mixture was found."
+          ]
+        },
+        "target": {
+          "value": "sodium channels for its aconitine",
+          "unit": "-",
+          "studied": "reference entry on aconitine, not the mixture",
+          "source": "tsAconPc",
+          "quote": "It activates VOLTAGE-GATED SODIUM CHANNELS."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "dangerous rhythms from the aconite",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "4 of 17 people poisoned by the root",
+          "source": "tsAconite",
+          "quote": "Four patients developed ventricular tachycardia."
+        },
+        "lungs": {
+          "value": "breathing can weaken from the datura",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "one of 14 people who ate its leaves",
+          "source": "tsDatura",
+          "quote": "One patient was intubated because of coma and respiratory depression."
+        },
+        "brain": {
+          "value": "drowsiness, delirium and coma from the datura",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "14 people who ate its leaves",
+          "source": "tsDatura",
+          "quote": "Four patients presented with delirium/coma"
+        },
+        "liver": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "Nothing on the liver was found in the pages opened."
+          ]
+        },
+        "kidney": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "Nothing on the kidneys was found in the pages opened."
+          ]
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "Nothing on pregnancy was found in the pages opened."
+          ]
+        }
+      },
+      "class": "Before the labels",
+      "route": "Per os"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -17281,6 +18352,48 @@
     "apVucicevic97",
     "apCochrane11",
     "apWagener08",
-    "apWhalley79"
+    "apWhalley79",
+    "snow58",
+    "ggFirst",
+    "hsdbEther",
+    "deWho00",
+    "krasowski00",
+    "deWho03",
+    "labMet",
+    "darwish24",
+    "hoiseth23",
+    "fassolt76",
+    "alEct",
+    "alKinetics",
+    "alUrine",
+    "alLabel",
+    "alChannel",
+    "alInfuse",
+    "alAirway",
+    "alFlow",
+    "alPlasma",
+    "alCesTwo",
+    "ppEct",
+    "orguc",
+    "ppKinetics",
+    "ppFour",
+    "ppLaryng",
+    "ppTissues",
+    "ppCes76",
+    "pcpCook82",
+    "pcpCook83",
+    "pcpHsdb",
+    "pcpEnzyme",
+    "pcpCryo",
+    "pcpCrisis",
+    "pcpThousand",
+    "pcpEeg",
+    "carfHuman",
+    "carfLiver",
+    "trs1009",
+    "carfWapiti",
+    "tsAconPc",
+    "tsAconite",
+    "tsDatura"
   ]
 }

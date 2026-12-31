@@ -21,4 +21,5 @@ The second source for etomidate pKa matches the paper except for a subscript los
 
 - nitrous mac. Spec sheet 104%. Imported 1.04 atmospheres, the same as 104 percent at sea level.
 - enflurane mac. Spec sheet 1.68%. Imported 1.65%.
+- methoxyflurane mac. Spec sheet 0.2%. Imported 0.16 %.
 <!-- numbers:end -->

@@ -14,6 +14,37 @@
    "why": "Looked for how kidney disease changes benzocaine or its safety in six labels and in a search of titles on its absorption and breakdown. No statement was found."
   }
  },
+ "carfentanil": {
+  "dose": {
+   "on": "2026-12-31",
+   "opened": [
+    "trs1009",
+    "wildnil",
+    "https://pubmed.ncbi.nlm.nih.gov/30666589/"
+   ],
+   "why": "Looked for a dose for people. The WHO report says that it has no approved therapeutic use in humans, so none is given here."
+  },
+  "populations.pregnancy": {
+   "on": "2026-12-31",
+   "opened": [
+    "trs1009",
+    "https://pubmed.ncbi.nlm.nih.gov/30666589/",
+    "https://pubmed.ncbi.nlm.nih.gov/29679387/",
+    "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/62156/JSON"
+   ],
+   "why": "Looked for pregnancy, birth and milk in the WHO report, a review, a case report and the hazardous substances record, and searched for papers. No study in people was found."
+  },
+  "populations.kidney": {
+   "on": "2026-12-31",
+   "opened": [
+    "trs1009",
+    "https://pubmed.ncbi.nlm.nih.gov/30666589/",
+    "https://pubmed.ncbi.nlm.nih.gov/29679387/",
+    "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/62156/JSON"
+   ],
+   "why": "Looked for kidney disease in the WHO report, a review, a case report and the hazardous substances record, and searched for papers. No study in people was found."
+  }
+ },
  "cinchocaine": {
   "populations.kidney": {
    "on": "2026-12-31",
@@ -156,6 +187,20 @@
    "why": "Looked for its use in children and in older people. Three papers on children are listed in PubMed with their titles alone, and none of them can be read."
   }
  },
+ "phencyclidine": {
+  "dose": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/13583607/",
+    "https://pubmed.ncbi.nlm.nih.gov/14407580/",
+    "https://pubmed.ncbi.nlm.nih.gov/14150681/",
+    "https://pubmed.ncbi.nlm.nih.gov/13628041/",
+    "https://pubmed.ncbi.nlm.nih.gov/14018058/",
+    "https://pubmed.ncbi.nlm.nih.gov/13982227/"
+   ],
+   "why": "Looked for a published anesthetic dose. PubMed lists the clinical papers of 1958 to 1964 by title alone, so no dose could be read in a primary source."
+  }
+ },
  "physostigmine": {
   "populations.liver": {
    "on": "2026-12-31",
@@ -177,6 +222,61 @@
     "https://pubmed.ncbi.nlm.nih.gov/7554703/"
    ],
    "why": "Looked for kinetics or dosing with impaired kidneys. No figure was found in the label, the monograph or the two kinetic studies opened."
+  }
+ },
+ "propanidid": {
+  "populations.kidney": {
+   "on": "2026-12-31",
+   "opened": [
+    "orguc",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3013599",
+    "https://pubmed.ncbi.nlm.nih.gov/6115600/",
+    "https://pubmed.ncbi.nlm.nih.gov/1037232/",
+    "https://pubmed.ncbi.nlm.nih.gov/30332672/"
+   ],
+   "why": "Looked for patients with kidney disease or a change of effect with poor kidney function. The two clinical studies, the review of kinetics and the tissue study report no such patients, and the work on the breakdown product was done in cells and mice."
+  }
+ },
+ "tsusensan": {
+  "dose": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/26828086/",
+    "matsuki1804",
+    "https://pubmed.ncbi.nlm.nih.gov/30380289/",
+    "kotler"
+   ],
+   "why": "Looked for a dose in a source of grade A. The papers opened are histories, and their abstracts say that amounts were written down without giving them."
+  },
+  "populations.pregnancy": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/26828086/",
+    "https://pubmed.ncbi.nlm.nih.gov/30549787/",
+    "matsuki1804",
+    "jsaHistory"
+   ],
+   "why": "Looked for pregnancy, birth or milk in the histories of the drug and in the accounts of the old manuscripts. The abstracts name the topics of the manuscripts and none concerns this."
+  },
+  "populations.liver": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/26828086/",
+    "https://pubmed.ncbi.nlm.nih.gov/30549787/",
+    "matsuki1804",
+    "jsaHistory"
+   ],
+   "why": "Looked for liver disease in the histories of the drug and in the accounts of the old manuscripts. Nothing on it was found in the pages opened."
+  },
+  "populations.kidney": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/26828086/",
+    "https://pubmed.ncbi.nlm.nih.gov/30549787/",
+    "matsuki1804",
+    "jsaHistory"
+   ],
+   "why": "Looked for kidney disease in the histories of the drug and in the accounts of the old manuscripts. Nothing on it was found in the pages opened."
   }
  }
 }

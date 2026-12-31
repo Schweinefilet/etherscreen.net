@@ -148,7 +148,25 @@ const DRUGS = [
     [[drug-divinyl-ether|Divinyl ether]] was designed to combine ether with the double bond of [[drug-ethylene|ethylene]].
   `,
   works: "Ether opens a potassium channel called TREK-1, which quiets nerve cells.",
-  dose: "In a study in Uganda, patients were put to sleep with [[drug-thiopental|thiopental]], and most were then given 15% ether.",
+  dose: `
+    Ether has been given at 2% to 15% of the gas breathed.
+
+    Once halothane has brought sleep, ether is turned on and raised by 1% every five breaths.
+    At 8% the halothane is turned off, and ether may rise to about 15% before a breathing tube is passed.
+
+    For slack muscles, 7% to 10% is used.
+    Where slack muscles are not needed it is cut to 6%.
+
+    The lungs are ventilated with 10% ether in air until breathing resumes, and the strength is then lowered step by step to 6%.
+
+    It starts with 10% ether in air for 3 minutes.
+    Once a longer relaxant has been given, 3% keeps the patient asleep.
+
+    With controlled breathing, 5% is described as safe and sufficient.
+    A mother who breathes for herself is not adequately asleep below about 8% to 10%.
+
+    The patients were put to sleep with [[drug-thiopental|thiopental]], and most were then ventilated with 15% ether.
+  `,
   disagree: `
     Chang and colleagues date the discovery of ether anesthesia to 1846.
     The Australian Society of Anaesthetists’ timeline lists a dental case as early as January 1842.
@@ -169,7 +187,7 @@ const DRUGS = [
   },
   sources: [
     "siLong", "asa", "changEther", "chirality", "mayoMagaw", "openDropFilm", "avertin", "mazurek", "chau",
-    "consiglio", "emlEther", "macTable", "pc3283", "sh43175624", "sh40504765"
+    "consiglio", "emlEther", "macTable", "pc3283", "sh43175624", "sh40504765", "deWho00", "deWho03"
   ]
 },
 {
@@ -962,8 +980,10 @@ const DRUGS = [
   `,
   works: "How it relieves pain is not fully understood.",
   dose: `
-    For injury pain from the age of six, one 3 mL bottle breathed through the inhaler, and a second if needed.
+    For moderate to severe injury pain in a conscious patient from the age of six, one 3 mL bottle breathed through the inhaler, and a second if needed.
     The most is 6 mL in a day and 15 mL in a week.
+
+    New Zealand also has a 1.5 mL bottle, and another bottle may follow the first up to 6 mL in a day.
   `,
   spec: {
     short: "MOF, MF",
@@ -981,7 +1001,7 @@ const DRUGS = [
   },
   sources: [
     "fr", "porter", "cfrWithdrawn", "labMet", "jonesMethoxy", "poznakMeth", "whoEml", "macTable", "pc4116",
-    "sh38278910", "sh10951660"
+    "sh38278910", "sh10951660", "penthroxNz"
   ]
 },
 {
@@ -1250,7 +1270,16 @@ const DRUGS = [
     [[drug-propanidid|Propanidid]], another drug to start anesthesia, used the same solvent and had the same trouble.
   `,
   works: "Its steroids act on the GABA receptor, which quiets nerve cells.",
-  dose: "In a study of 100 patients published in 1977, 52 microliters/kg worked like 3 mg/kg of [[drug-thiopental|thiopental]].",
+  dose: `
+    In a study of 100 patients published in 1977, 52 microliters/kg worked like 3 mg/kg of [[drug-thiopental|thiopental]].
+    For electroconvulsive therapy, 50 patients of 16 to 60 years received 0.07 mL/kg intravenously.
+    For planned cesarean birth, 50 healthy mothers received 60 to 70 microliters/kg.
+
+    To start anesthesia, 0.055 mL/kg.
+
+    In patients of 20 to 60 years, 13.7 mcg/kg per minute was enough for half of them and 18.1 mcg/kg per minute for 95%.
+    In patients of 55 to 80 years, 11.0 mcg/kg per minute was enough for half of them and 16.4 mcg/kg per minute for 95%.
+  `,
   spec: {
     short: "ALF, ALFX",
     family: "Steroid anesthetics",
@@ -1266,7 +1295,7 @@ const DRUGS = [
   },
   sources: [
     "hansard", "kharasch", "las", "baldo23", "orguc", "cornetAlth", "ct1341", "whoEml", "pc104845", "pc24733",
-    "sh40918226", "sh42864009"
+    "sh40918226", "sh42864009", "alEct", "alCes", "alEars", "alRates", "alAge"
   ]
 },
 {
@@ -2594,7 +2623,16 @@ const DRUGS = [
     Mexico did the same with propanidid and has used it for about 20 years.
   `,
   works: "Propanidid strengthens the GABA-A receptor, which quiets nerve cells.",
-  dose: "In a 1975 study of cesarean births, 7 mg/kg to start anesthesia.",
+  dose: `
+    In a 1975 study of cesarean births, 7 mg/kg to start anesthesia.
+    Three minutes later the mothers received a further 1 mg/kg, meant to keep them unaware until the gas took hold.
+
+    For electroconvulsive therapy, 40 patients received 5 mg/kg intravenously as a 5% solution, followed by succinylcholine.
+    For planned cardioversion, a group of 50 patients received 4.6 mg/kg.
+
+    In a 1988 trial, 10.6 mg/kg given over 3 minutes and then 37 mg/kg per hour.
+    In a study of 13 patients published in 2025, the rate during unconsciousness averaged 285.3 mcg/kg per minute.
+  `,
   spec: {
     family: "Eugenol derivative",
     made: "Farbenfabriken Bayer AG, 1950s",
@@ -2612,7 +2650,10 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C18H27NO5"
   },
-  sources: ["orguc", "asa", "baldo23", "kharasch", "gabaRev", "mahom75", "whoEml", "pc15004"]
+  sources: [
+    "orguc", "asa", "baldo23", "kharasch", "gabaRev", "mahom75", "whoEml", "pc15004", "ppEct", "ppCardiov",
+    "ppRate"
+  ]
 },
 {
   id: "tribromoethanol", name: "Tribromoethanol", cls: "ind", year: 1926, yearIs: "first adult patient",

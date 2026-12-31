@@ -84,7 +84,7 @@ const EVENTS = [
 },
 {
   id: "1894-codman-and-cushing", on: "1894", kind: "Safety",
-  text: "Two medical students in Boston, Ernest Codman and Harvey Cushing, keep the first anesthesia records, on a chart for [[drug-ether|ether]].",
+  text: "Two students of medicine in Boston, Ernest Codman and Harvey Cushing, keep the first anesthesia records, on a chart for [[drug-ether|ether]].",
   sources: ["sundar", "shmCodman"]
 },
 {
