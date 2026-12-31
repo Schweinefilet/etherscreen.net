@@ -445,7 +445,22 @@ const DRUGS = [
     See also [[person-ore|Pierre-Cyprien Oré]] and [[myth-pearl-harbor|the Pearl Harbor myth]].
   `,
   works: "Barbiturates change how nerve cells signal to each other, mostly where GABA is the messenger.",
-  dose: "To start anesthesia in an adult, 4 to 6 mg/kg intravenously.",
+  dose: `
+    To start anesthesia in an adult, 4 to 6 mg/kg intravenously.
+    The label advises a test dose of 25 to 75 mg intravenously first, followed by at least 60 seconds of watching.
+    For a moderately slow start in a healthy adult of 60 to 80 kg, 50 to 75 mg intravenously at intervals of 20 to 40 seconds, guided by the reaction.
+
+    Once anesthesia is established, 25 to 50 mg more intravenously whenever the patient moves.
+
+    In newborns, 3 to 4 mg/kg intravenously, then 1 mg/kg as needed.
+    In infants, 5 to 8 mg/kg intravenously, then 1 mg/kg as needed.
+    In children, 5 to 6 mg/kg intravenously, then 1 mg/kg as needed.
+
+    In adults, 75 to 125 mg intravenously as soon as possible after the seizure begins.
+    In children, 2 mg/kg intravenously at first, then adjusted to the effect, with no more than 5 mg/kg an hour.
+
+    Repeated single injections of 1.5 to 3 mg/kg intravenously.
+  `,
   disagree: `
     Alistair McKenzie dates the synthesis of thiopental to 1932.
     The Australian Society of Anaesthetists gives 1934.
@@ -1090,7 +1105,14 @@ const DRUGS = [
     Doctors now rarely use it because of that reputation.
     After it came out, the maker of [[drug-fluroxene|fluroxene]] stopped production.
   `,
-  dose: "To start anesthesia, 2.0% to 4.5% in the inhaled gas. To maintain it, 0.5% to 3.0%.",
+  dose: `
+    To start anesthesia, 2.0% to 4.5% in the inhaled gas.
+
+    To maintain it, 0.5% to 3.0%.
+
+    For pain relief during a vaginal birth, 0.25% to 1.0% in the inhaled gas.
+    During a cesarean section, 0.5% to 1.0% in the inhaled gas.
+  `,
   spec: {
     short: "ENF",
     family: "Halogenated ether",

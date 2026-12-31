@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "f491ba833d9b",
+  fingerprint: "a0a0e96a5cf3",
   values: {
     "curare.onset": "1.5 minutes in infants, 2.7 minutes in children and adolescents",
     "procaine.clearance": "80 ± 10 mL/kg/min at a slower infusion, 40 ± 10 at a faster one",
@@ -32,6 +32,19 @@ const NUMBER_TEXT = {
     "scopolamine.duration": "3 days for each patch",
   },
   notes: {
+    "enflurane.duration": "The effect lasts as long as the gas is breathed, so the figure is the time to waking.",
+    "enflurane.context_sensitive_half_time": "The time to a fall of 80% does get longer, to about 35 minutes.",
+    "enflurane.half_life": "No half-life was found in the Canadian label or the PubMed abstracts that were opened. The simulated time for the level in the brain to halve is given instead.",
+    "enflurane.clearance": "No clearance in the usual unit was found in the Canadian label or the PubMed abstracts that were opened.",
+    "enflurane.volume_of_distribution": "No volume was found in the Canadian label or the PubMed abstracts that were opened.",
+    "enflurane.protein_binding": "No bound fraction was found in the Canadian label or the PubMed abstracts that were opened.",
+    "enflurane.elimination": "The Canadian label and the PubMed abstracts that were opened give the share broken down, not a measured share breathed out.",
+    "halothane.duration": "The effect lasts as long as the gas is breathed, so the figure is the time to waking.",
+    "halothane.half_life": "The label, OpenAnesthesia and the washout study in volunteers were read. They describe how the level in the lungs falls, not a half-life.",
+    "halothane.clearance": "No clearance in the usual unit was found in the label, OpenAnesthesia or the PubMed abstracts that were opened.",
+    "halothane.volume_of_distribution": "No volume was found in the label, OpenAnesthesia or the PubMed abstracts that were opened.",
+    "halothane.protein_binding": "No bound fraction was found in the label, OpenAnesthesia or the PubMed abstracts that were opened.",
+    "thiopental.uterus": "The UK label, OpenAnesthesia and PubMed abstracts on cesarean section were read. None that was opened gave a measured effect on the womb.",
     "edrophonium.volume_of_distribution": "No figure in the US label or in the abstracts of four kinetic studies.",
     "edrophonium.protein_binding": "No figure in the US label, the PubChem record or the abstracts of four kinetic studies.",
     "edrophonium.pka": "No pKa in the US label or the PubChem record.",

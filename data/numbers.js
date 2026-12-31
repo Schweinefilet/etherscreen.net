@@ -15899,6 +15899,552 @@ const NUMBERS = {
       },
       "class": "Relaxant reversal",
       "route": "Intravenous or intramuscular"
+    },
+    {
+      "id": "thiopental",
+      "name": "Thiopental",
+      "plain": "Thiopental brings sleep in about half a minute, and people wake when it has spread from the brain into the rest of the body.",
+      "fields": {
+        "iv_bolus_onset": {
+          "value": "30 to 40",
+          "unit": "seconds",
+          "studied": "not stated in the label",
+          "route": "Intravenous",
+          "source": "labThi",
+          "quote": "Hypnosis is produced within 30 to 40 seconds."
+        },
+        "iv_bolus_duration": {
+          "value": "20 to 30",
+          "unit": "minutes",
+          "studied": "not stated in the label",
+          "route": "Intravenous",
+          "source": "labThi",
+          "quote": "unconsciousness occurs within 30 seconds and will be continued for 20 to 30 minutes after a single dose."
+        },
+        "terminal_half_life": {
+          "value": "11.5",
+          "unit": "hours",
+          "studied": "five women having gynecologic surgery",
+          "context": "after one intravenous dose",
+          "source": "morgan81a",
+          "quote": "elimination half-life 11.5 h (SD equals 1.0)",
+          "also": [
+            {
+              "source": "morgan81a",
+              "quote": "who received a bolus intravenous dose of the drug for induction of anesthesia for gynecologic surgery."
+            }
+          ]
+        },
+        "clearance": {
+          "value": "3.9",
+          "unit": "mL/kg/min",
+          "studied": "nine surgical patients with normal liver and kidneys",
+          "source": "pandele83",
+          "quote": "plasma clearance based upon total drug concentrations was 3.9 +/- 1.2 ml X min-1 X kg-1 in the normal group",
+          "compare": {
+            "n": 3.9,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "volume_of_distribution": {
+          "value": "2.3",
+          "unit": "L/kg at steady state",
+          "studied": "nine surgical patients with normal liver and kidneys",
+          "source": "pandele83",
+          "quote": "The total apparent volume of distribution at steady state was of 2.3 +/- 0.5 1 X kg-1 in the controls",
+          "compare": {
+            "n": 2.3,
+            "unit": "L/kg at steady state",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "protein_binding": {
+          "value": "80 to 90",
+          "unit": "percent bound",
+          "studied": "at therapeutic levels, group not stated",
+          "source": "labThi",
+          "quote": "The plasma protein binding is 80-90% at therapeutic concentration level."
+        },
+        "pka": {
+          "value": "7.6",
+          "unit": "-",
+          "studied": "given in a laboratory study of binding to human albumin",
+          "source": "albumin83",
+          "quote": "(pKa = 7.6)",
+          "also": [
+            {
+              "source": "albumin83",
+              "quote": "ionised and nonionized drug (pKa = 7.6)"
+            }
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Thiopental is injected, not breathed in."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Thiopental is injected, not breathed in."
+          ]
+        },
+        "metabolism": {
+          "value": "broken down mainly in the liver",
+          "unit": "-",
+          "studied": "not stated in the label",
+          "source": "labThi",
+          "quote": "During one hour 10-15 % is metabolized, mainly in the liver."
+        },
+        "elimination": {
+          "value": "about 0.3% leaves unchanged in the urine",
+          "unit": "-",
+          "studied": "not stated in the label",
+          "source": "labThi",
+          "quote": "Only approximately 0.3% is excreted unchanged in the urine."
+        },
+        "target": {
+          "value": "GABA-A receptor",
+          "unit": "-",
+          "studied": "receptor studies",
+          "source": "oaThi",
+          "quote": "the molecule binds to the gamma-aminobutyric acid (GABA)-A receptor"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "output falls",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labThi",
+          "quote": "Thiopental sodium causes respiratory depression and a reduction in cardiac output"
+        },
+        "lungs": {
+          "value": "breaths get shallower, with short pauses",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labThi",
+          "quote": "Momentary apnea following each injection is typical, and progressive decrease in the amplitude of respiration appears with increasing dosage."
+        },
+        "brain": {
+          "value": "oxygen use falls by up to half",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "group not stated",
+          "source": "oaThi",
+          "quote": "The decrease in CMRO 2 (up to 50% normal) is greater than the decrease in CBF."
+        },
+        "liver": {
+          "value": "more unbound drug in cirrhosis",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "eight patients with cirrhosis",
+          "source": "pandele83",
+          "quote": "was increased significantly to 25.2 +/- 3.9% in the patients with cirrhosis."
+        },
+        "kidney": {
+          "value": "more unbound drug in kidney disease",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients with kidney disease",
+          "source": "ghoneim75",
+          "quote": "while in patients with renal disease 55.7 plus or minus 1.5 per cent remained unbound."
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "The UK label, OpenAnesthesia and PubMed abstracts on cesarean section were read. None that was opened gave a measured effect on the womb."
+          ]
+        }
+      },
+      "class": "Induction agent",
+      "route": "Intravenous"
+    },
+    {
+      "id": "halothane",
+      "name": "Halothane",
+      "plain": "Halothane is a sweet-smelling liquid that is turned into vapor and breathed in. It rarely destroys the liver, and many countries have given it up.",
+      "fields": {
+        "onset": {
+          "value": "2.7",
+          "unit": "minutes",
+          "studied": "children with cancer, breathing it with nitrous oxide, mean time from face mask to skin preparation",
+          "route": "Inhaled",
+          "source": "fisher85",
+          "quote": "was faster with halothane (2.7 +/- 1.0 min, mean +/- SD, n = 46)",
+          "also": [
+            {
+              "source": "fisher85",
+              "quote": "time from placement of facemask to beginning of skin preparation"
+            }
+          ]
+        },
+        "duration": {
+          "value": "eyes open on command a mean of 8.8 minutes after it is turned off",
+          "unit": "-",
+          "studied": "patients whose gas was stopped at once, from a group of 14 on halothane",
+          "route": "Inhaled",
+          "source": "gaumann92",
+          "quote": "Recovery time from anaesthesia with fast alveolar washout was 8.8 (4.0) min for halothane",
+          "also": [
+            {
+              "source": "gaumann92",
+              "quote": "at first eye opening in response to a verbal command during recovery from anaesthesia"
+            }
+          ],
+          "note": [
+            "The effect lasts as long as the gas is breathed, so the figure is the time to waking."
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "The label, OpenAnesthesia and the washout study in volunteers were read. They describe how the level in the lungs falls, not a half-life."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No clearance in the usual unit was found in the label, OpenAnesthesia or the PubMed abstracts that were opened."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume was found in the label, OpenAnesthesia or the PubMed abstracts that were opened."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction was found in the label, OpenAnesthesia or the PubMed abstracts that were opened."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "PubChem lists halothane as an uncharged molecule."
+          ]
+        },
+        "mac": {
+          "value": "0.75%",
+          "unit": "-",
+          "studied": "eight women who were not pregnant, median",
+          "source": "chan96",
+          "quote": "the nonpregnant women, 0.75 vol% (0.70 to 0.78)"
+        },
+        "blood_gas": {
+          "value": "2.5",
+          "unit": "-",
+          "studied": "at 37 degrees Celsius",
+          "source": "labHal",
+          "quote": "The blood/gas coefficient is 2.5 at 37° C"
+        },
+        "metabolism": {
+          "value": "15.7% broken down",
+          "unit": "-",
+          "studied": "estimate in Japanese surgical patients who breathed it for one hour",
+          "source": "shira90",
+          "quote": "halothane (uptake, 653 ml/m2/MAC; degradation rate 15.7%)",
+          "also": [
+            {
+              "source": "shira90",
+              "quote": "estimated degradation rate of 3.3%"
+            },
+            {
+              "source": "shira90",
+              "quote": "undergoing minor elective surgery with endotracheal general anesthesia"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "64% of what was taken up is breathed out",
+          "unit": "-",
+          "studied": "eight volunteers, mean",
+          "source": "yasudaDes",
+          "quote": "exceeded recovery of halothane (64 +/- 9%)."
+        },
+        "target": {
+          "value": "GABA, glycine, NMDA and nicotinic receptors, and potassium channels",
+          "unit": "-",
+          "studied": "receptor studies",
+          "source": "oaHal",
+          "quote": "enhancing inhibitory neurotransmitters such as gamma-aminobutyric acid and glycine, while suppressing excitatory neurotransmitters such as N-methyl-D-aspartate",
+          "also": [
+            {
+              "source": "oaHal",
+              "quote": "inhibiting nicotinic acetylcholine receptors."
+            },
+            {
+              "source": "oaHal",
+              "quote": "Halothane also activates K2P potassium channels"
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "weaker beat, lower pressure, often a slower pulse",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labHal",
+          "quote": "Halothane anesthesia reduces the blood pressure, and frequently decreases the pulse rate.",
+          "also": [
+            {
+              "source": "oaHal",
+              "quote": "Halothane causes myocardial depression, in turn decreasing cardiac output (CO) and mean arterial pressure."
+            }
+          ]
+        },
+        "lungs": {
+          "value": "breaths may turn fast and shallow, and the bronchi widen",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labHal",
+          "quote": "There may be tachypnea with reduced tidal volume and alveolar ventilation.",
+          "also": [
+            {
+              "source": "labHal",
+              "quote": "It causes bronchodilation."
+            }
+          ]
+        },
+        "brain": {
+          "value": "more blood flow, less oxygen use",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "oaHal",
+          "quote": "It increases cerebral blood flow while decreasing cerebral metabolic rate of oxygen consumption."
+        },
+        "liver": {
+          "value": "rarely, severe damage by the immune system",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "about 1 in 6,000 to 1 in 35,000 exposures",
+          "source": "oaHal",
+          "quote": "has been reported to range from 1/6000 to 1/35,000 halothane exposures"
+        },
+        "kidney": {
+          "value": "less blood flow and filtering for a time",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "oaHal",
+          "quote": "It can cause transient decreases in renal blood flow and glomerular filtration rate."
+        },
+        "uterus": {
+          "value": "contractions weaken markedly above half the MAC",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "healthy women just after giving birth",
+          "source": "marx78",
+          "quote": "Frequency and intensity of contractions diminished markedly when blood levels exceeded the equivalent of 1/2 MAC",
+          "also": [
+            {
+              "source": "marx78",
+              "quote": "Postpartum uterine pressures were measured in healthy women"
+            }
+          ]
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
+    },
+    {
+      "id": "enflurane",
+      "name": "Enflurane",
+      "plain": "Enflurane is a liquid that is turned into vapor and breathed in. It can set off seizure activity in the brain, which is why it is not commonly used.",
+      "fields": {
+        "onset": {
+          "value": "7 to 10",
+          "unit": "minutes",
+          "studied": "patients breathing the concentrations in the Canadian label, to surgical anesthesia",
+          "route": "Inhaled",
+          "source": "labEnf",
+          "quote": "In general, inspired concentrations of 2.0% to 4.5% ENFLURANE produce surgical anesthesia in 7 to 10 minutes."
+        },
+        "duration": {
+          "value": "eyes open on command a mean of 22 minutes after it is turned off",
+          "unit": "-",
+          "studied": "patients whose gas was stopped at once, from a group of 16 on enflurane",
+          "route": "Inhaled",
+          "source": "gaumann92",
+          "quote": "but significantly shorter than for enflurane (22 (10) min)",
+          "also": [
+            {
+              "source": "gaumann92",
+              "quote": "at first eye opening in response to a verbal command during recovery from anaesthesia"
+            }
+          ],
+          "note": [
+            "The effect lasts as long as the gas is breathed, so the figure is the time to waking."
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No half-life was found in the Canadian label or the PubMed abstracts that were opened. The simulated time for the level in the brain to halve is given instead."
+          ]
+        },
+        "context_sensitive_half_time": {
+          "value": "under 5 minutes, with no significant rise as anesthesia gets longer",
+          "unit": "-",
+          "studied": "computer simulation of the level in the brain",
+          "source": "bailey97",
+          "quote": "The context-sensitive half-times for all four anesthetics are small (<5 min) and do not increase significantly with increasing duration of anesthesia.",
+          "note": [
+            "The time to a fall of 80% does get longer, to about 35 minutes."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No clearance in the usual unit was found in the Canadian label or the PubMed abstracts that were opened."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume was found in the Canadian label or the PubMed abstracts that were opened."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction was found in the Canadian label or the PubMed abstracts that were opened."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "PubChem lists enflurane as an uncharged molecule."
+          ]
+        },
+        "mac": {
+          "value": "1.65%",
+          "unit": "-",
+          "studied": "eight women who were not pregnant, median",
+          "source": "chan96",
+          "quote": "1.65 vol% (1.45 to 1.75), P = 0.0007"
+        },
+        "blood_gas": {
+          "value": "1.91",
+          "unit": "-",
+          "studied": "at 37 degrees Celsius",
+          "source": "labEnf",
+          "quote": "The blood/gas coefficient is 1.91 at 37"
+        },
+        "metabolism": {
+          "value": "1.3% broken down",
+          "unit": "-",
+          "studied": "estimate in Japanese surgical patients who breathed it for one hour",
+          "source": "shira90",
+          "quote": "enflurane (1150 ml/m2/MAC; 1.3%)",
+          "also": [
+            {
+              "source": "shira90",
+              "quote": "estimated degradation rate of 3.3%"
+            },
+            {
+              "source": "shira90",
+              "quote": "undergoing minor elective surgery with endotracheal general anesthesia"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "not found",
+          "note": [
+            "The Canadian label and the PubMed abstracts that were opened give the share broken down, not a measured share breathed out."
+          ]
+        },
+        "target": {
+          "value": "GABA-A, glycine, AMPA and NMDA receptors",
+          "unit": "-",
+          "studied": "spinal cord of rats and mice",
+          "source": "grass06",
+          "quote": "The effects of enflurane were mediated 26% by GABAA receptors and 29% by glycine receptors.",
+          "also": [
+            {
+              "source": "cheng00",
+              "quote": "Enflurane directly depresses glutamate AMPA and NMDA currents in mouse spinal cord motor neurons"
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "lower pressure, steady rhythm",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labEnf",
+          "quote": "Progressive increases in depth of anesthesia produce corresponding increases in hypotension.",
+          "also": [
+            {
+              "source": "labEnf",
+              "quote": "the cardiac rhythm remains remarkably stable."
+            }
+          ]
+        },
+        "lungs": {
+          "value": "smaller breaths at an unchanged rate",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labEnf",
+          "quote": "This is a result of a decrease in tidal volume with rate of respiration remaining essentially constant."
+        },
+        "brain": {
+          "value": "seizure patterns when anesthesia is deep",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labEnf",
+          "quote": "This electroencephalographic pattern associated with deep anesthesia is exacerbated by hyperventilation"
+        },
+        "liver": {
+          "value": "rarely, unexplained injury up to liver failure",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labEnf",
+          "quote": "Unexplained mild, moderate and severe liver injury including hepatic failure may rarely follow anesthesia with ENFLURANE."
+        },
+        "kidney": {
+          "value": "fluoride set free, usually at low levels",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general use",
+          "source": "labEnf",
+          "quote": "low peak levels of serum fluoride averaging 15 mcgmol/L."
+        },
+        "uterus": {
+          "value": "contractions weaken markedly above half the MAC",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "healthy women just after giving birth",
+          "source": "marx78",
+          "quote": "Frequency and intensity of contractions diminished markedly when blood levels exceeded the equivalent of 1/2 MAC",
+          "also": [
+            {
+              "source": "marx78",
+              "quote": "Postpartum uterine pressures were measured in healthy women"
+            }
+          ]
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -16317,6 +16863,22 @@ const NUMBERS = {
     "edroMatteo",
     "edroGunn",
     "edroKidney",
-    "viennaEdro"
+    "viennaEdro",
+    "labThi",
+    "morgan81a",
+    "pandele83",
+    "albumin83",
+    "oaThi",
+    "ghoneim75",
+    "fisher85",
+    "gaumann92",
+    "chan96",
+    "labHal",
+    "shira90",
+    "oaHal",
+    "marx78",
+    "labEnf",
+    "grass06",
+    "cheng00"
   ]
 };
