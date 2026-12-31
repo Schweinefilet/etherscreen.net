@@ -5876,184 +5876,180 @@
       "plain": "Methadone is a long-lasting opioid painkiller. One dose keeps working far longer than most opioids, and it can disturb the heart's electrical rhythm.",
       "fields": {
         "onset": {
-          "value": "not found",
-          "note": [
-            "the label gives no onset; it states that \"Methadone pharmacokinetics following subcutaneous and intramuscular administration have not been systematically studied.\""
+          "value": "10 to 20",
+          "unit": "minutes to pain relief",
+          "studied": "UK product characteristics, injection",
+          "route": "Intramuscular or subcutaneous",
+          "source": "ukPhys",
+          "quote": "The analgesic effect of methadone occurs about 10 to 20 minutes following parenteral administration.",
+          "also": [
+            {
+              "source": "ukPhys",
+              "quote": "Sterile solution for subcutaneous or intramuscular injection."
+            }
           ]
         },
         "duration": {
-          "value": "4 to 8 hours",
-          "unit": "of analgesic action",
-          "studied": "single-dose studies",
-          "source": "labMtd2",
+          "value": "4 to 8",
+          "unit": "hours of pain relief",
+          "studied": "single-dose studies, US label for the injection",
+          "source": "dmMtd",
           "quote": "The duration of analgesic action of methadone is 4 to 8 hours (based on single-dose studies)"
         },
-        "half_life": {
-          "value": "8 to 59 hours",
-          "unit": "terminal half-life",
-          "studied": "adults",
-          "source": "labMtd2",
-          "quote": "the terminal half-life (t½) ranged between 8 to 59 hours",
-          "compare": {
-            "n": 33.5,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          }
+        "terminal_half_life": {
+          "value": "8 to 59",
+          "unit": "hours",
+          "studied": "published range, US label for the injection",
+          "context": "after a single intravenous dose",
+          "source": "dmMtd",
+          "quote": "the terminal half-life (t ½ ) ranged between 8 to 59 hours.",
+          "also": [
+            {
+              "source": "dmMtd",
+              "quote": "After single intravenous dose administration the plasma clearance"
+            }
+          ]
         },
         "clearance": {
           "value": "3 to 10",
-          "unit": "L/h, plasma clearance",
-          "studied": "adults; converted using 70 kg",
-          "source": "labMtd2",
-          "quote": "the plasma clearance of methadone ranged between 3 L/h to 10 L/h",
-          "compare": {
-            "n": 1.55,
-            "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "yes"
-          }
+          "unit": "L/h",
+          "studied": "after a single intravenous dose, US label for the injection",
+          "source": "dmMtd",
+          "quote": "After single intravenous dose administration the plasma clearance of methadone ranged between 3 L/h to 10 L/h"
         },
         "volume_of_distribution": {
           "value": "2 to 6",
           "unit": "L/kg at steady state",
-          "studied": "adults",
-          "source": "labMtd2",
+          "studied": "US label for the injection, the tablet label gives 1 to 8",
+          "source": "dmMtd",
           "quote": "the steady state volume of distribution ranges between 2 L/kg to 6 L/kg.",
           "compare": {
             "n": 4,
             "unit": "L/kg",
-            "converted": true,
+            "converted": false,
             "comparable": "yes"
           }
         },
         "protein_binding": {
-          "value": "85 to 90 percent, mostly to alpha-1-acid glycoprotein",
+          "value": "85 to 90",
           "unit": "percent bound",
-          "studied": "plasma, adults",
-          "source": "labMtd2",
-          "quote": "In plasma, methadone is predominantly bound to α1-acid glycoprotein (85% to 90%).",
+          "studied": "human plasma, mostly to alpha-1-acid glycoprotein",
+          "source": "dmMtd",
+          "quote": "methadone is predominantly bound to α 1 -acid glycoprotein (85% to 90%).",
           "compare": {
             "n": 87.5,
             "unit": "percent bound",
-            "converted": true,
+            "converted": false,
             "comparable": "yes"
           }
         },
         "pka": {
           "value": "8.25",
-          "unit": "pKa in water at 20 degrees C",
-          "studied": "Description section of the label",
-          "source": "labMtd2",
-          "quote": "Methadone hydrochloride has a melting point of 235°C, and a pKa of 8.25 in water at 20°C.",
-          "compare": {
-            "n": 8.25,
-            "unit": "pKa",
-            "converted": false,
-            "comparable": "yes"
-          },
-          "disagree": [
-            {
-              "source": "labMtd2",
-              "quote": "Methadone is a basic (pKa = 9.2) compound,",
-              "note": "the same label gives 9.2 in its Renal Impairment section and 8.25 in its Description section"
-            }
-          ]
+          "unit": "pKa in water at 20 °C",
+          "studied": "US label for the injection, which gives 9.2 in another section",
+          "source": "dmMtd",
+          "quote": "Methadone hydrochloride has a melting point of 235°C, and a pKa of 8.25 in water at 20°C."
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "intravenous and oral drug, no minimum alveolar concentration"
+            "Not an inhaled anesthetic."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "not an inhaled agent, no blood/gas partition coefficient"
+            "Not an inhaled anesthetic."
           ]
         },
         "metabolism": {
-          "value": "N-demethylation to an inactive metabolite",
+          "value": "N-demethylation to an inactive product, EDDP",
           "unit": "-",
-          "studied": "adults",
-          "source": "labMtd2",
-          "quote": "Methadone is primarily metabolized by N-demethylation to an inactive metabolite",
-          "note": [
-            "the same label names the enzymes: \"primarily CYP3A4, CYP2B6, CYP2C19, CYP2C9 and CYP2D6\""
+          "studied": "mainly by the liver enzymes CYP3A4, CYP2B6, CYP2C19, CYP2C9 and CYP2D6, US label for the injection",
+          "source": "dmMtd",
+          "quote": "Methadone is primarily metabolized by N-demethylation to an inactive metabolite,",
+          "also": [
+            {
+              "source": "dmMtd",
+              "quote": "Cytochrome P450 enzymes, primarily CYP3A4, CYP2B6, CYP2C19, CYP2C9 and CYP2D6, are responsible for conversion of methadone to EDDP"
+            }
           ]
         },
         "elimination": {
-          "value": "renal and fecal excretion after biotransformation",
+          "value": "broken down first, then leaves in urine and feces",
           "unit": "-",
-          "studied": "adults",
-          "source": "labMtd2",
-          "quote": "Elimination of methadone is mediated by extensive biotransformation, followed by renal and fecal excretion.",
-          "note": [
-            "no percentages are given; the label adds \"Urine acidification has been shown to increase renal elimination of methadone.\""
-          ]
+          "studied": "US label for the injection",
+          "source": "dmMtd",
+          "quote": "Elimination of methadone is mediated by extensive biotransformation, followed by renal and fecal excretion."
         },
         "target": {
-          "value": "mu-opioid receptor agonist",
+          "value": "mu opioid receptor, as an agonist",
           "unit": "-",
-          "studied": "mechanism statement on the label",
-          "source": "labMtd2",
-          "quote": "Methadone hydrochloride is a mu-agonist",
-          "note": [
-            "the label adds \"Some data also indicate that methadone acts as an antagonist at the N-methyl-D-aspartate (NMDA) receptor.\""
-          ]
+          "studied": "mechanism in the US label",
+          "source": "dmMtd",
+          "quote": "Methadone hydrochloride is a mu-agonist;"
         }
       },
       "organs": {
         "heart": {
-          "value": "QT prolongation and torsades de pointes",
+          "value": "long QT interval and torsade de pointes reported",
           "unit": "-",
-          "studied": "adults",
-          "source": "labMtd2",
-          "quote": "Cases of QT interval prolongation and serious arrhythmia (torsades de pointes) have been observed",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "patients treated with methadone, more often at higher doses",
+          "source": "dmMtd",
+          "quote": "Cases of QT interval prolongation and serious arrhythmia (torsades de pointes) have been observed during treatment with methadone.",
+          "also": [
+            {
+              "source": "dmMtd",
+              "quote": "These cases appear to be more commonly associated with, but not limited to, higher dose treatment"
+            }
+          ]
         },
         "lungs": {
-          "value": "respiratory depression by direct action on the brain stem",
+          "value": "weaker breathing through a direct action on the brain stem",
           "unit": "-",
-          "studied": "adults",
-          "source": "labMtd2",
-          "quote": "Methadone produces respiratory depression by direct action on brain stem respiratory centers.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label for the injection",
+          "source": "dmMtd",
+          "quote": "Methadone produces respiratory depression by direct action on brain stem respiratory centers."
         },
         "brain": {
-          "value": "lightheadedness, dizziness and sedation",
+          "value": "lightheadedness, dizziness and sleepiness",
           "unit": "-",
-          "studied": "adults",
-          "source": "labMtd2",
-          "quote": "The most frequently observed adverse reactions include lightheadedness, dizziness, sedation, nausea, vomiting, and sweating.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "most frequent side effects in the US label for the injection",
+          "source": "dmMtd",
+          "quote": "The most frequently observed adverse reactions include lightheadedness, dizziness, sedation, nausea, vomiting, and sweating."
         },
         "liver": {
-          "value": "accumulation in liver impairment",
+          "value": "may build up with repeated doses",
           "unit": "-",
-          "studied": "patients with liver impairment",
-          "source": "labMtd2",
-          "quote": "patients with liver impairment may be at risk of accumulating methadone after multiple dosing.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people with an impaired liver",
+          "source": "dmMtd",
+          "quote": "patients with liver impairment may be at risk of accumulating methadone after multiple dosing."
         },
         "kidney": {
-          "value": "not extensively evaluated in renal insufficiency",
+          "value": "drug and products leave in urine to a varying degree",
           "unit": "-",
-          "studied": "patients with renal insufficiency",
-          "source": "labMtd2",
-          "quote": "Methadone pharmacokinetics have not been extensively evaluated in patients with renal insufficiency.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people with impaired kidneys, not widely studied",
+          "source": "dmMtd",
+          "quote": "Unchanged methadone and its metabolites are excreted in urine to a variable degree.",
+          "also": [
+            {
+              "source": "dmMtd",
+              "quote": "Methadone pharmacokinetics have not been extensively evaluated in patients with renal insufficiency."
+            }
+          ]
         },
         "uterus": {
-          "value": "reaches amniotic fluid and umbilical cord plasma",
+          "value": "reaches the amniotic fluid and the blood of the umbilical cord",
           "unit": "-",
-          "studied": "pregnancy",
-          "source": "labMtd2",
-          "quote": "Methadone is secreted in saliva, breast milk, amniotic fluid and umbilical cord plasma.",
           "direction": "pregnancy",
-          "note": [
-            "the label also states \"The terminal half-life of methadone is decreased during second and third trimesters.\" and that neonatal opioid withdrawal syndrome is an expected outcome of prolonged use in pregnancy"
-          ]
+          "studied": "pregnant women",
+          "source": "dmMtd",
+          "quote": "Methadone is secreted in saliva, breast milk, amniotic fluid and umbilical cord plasma."
         }
       }
     },
@@ -12700,66 +12696,60 @@
       "id": "buprenorphine",
       "fields": {
         "onset": {
-          "value": "As early as 15 minutes into a muscle, sooner by vein",
-          "unit": "-",
-          "studied": "Injection label",
-          "source": "rx7",
+          "value": "as soon as 15",
+          "unit": "minutes",
+          "studied": "US label for the injection, sooner after an intravenous dose",
+          "route": "Intramuscular",
+          "source": "dmBup",
           "quote": "Pharmacological effects occur as soon as 15 minutes after intramuscular injection and persist for 6 hours or longer.",
           "also": [
             {
-              "source": "rx7",
+              "source": "dmBup",
               "quote": "When used intravenously, the times to onset and peak effect are shortened."
             }
           ]
         },
         "duration": {
-          "value": "6 hours or longer after intramuscular injection",
-          "unit": "-",
-          "studied": "Intramuscular",
-          "source": "rx7",
+          "value": "6 or longer",
+          "unit": "hours",
+          "studied": "US label for the injection",
+          "route": "Intramuscular",
+          "source": "dmBup",
           "quote": "Pharmacological effects occur as soon as 15 minutes after intramuscular injection and persist for 6 hours or longer."
         },
         "half_life": {
-          "value": "Mean 2.2 hours, range 1.2 to 7.2 hours",
-          "unit": "-",
-          "studied": "Postoperative adults, intravenous",
-          "source": "rx7",
-          "quote": "Elimination In postoperative adults, pharmacokinetic studies have shown elimination half-lives ranging from 1.2-7.2 hours (mean 2.2 hours) after intravenous administration of 0.3mg of buprenorphine.",
-          "compare": {
-            "n": 2.2,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "value": "mean 2.2, range 1.2 to 7.2",
+          "unit": "hours",
+          "studied": "adults after surgery, intravenous injection",
+          "source": "dmBup",
+          "quote": "elimination half-lives ranging from 1.2 to 7.2 hours (mean 2.2 hours) after intravenous administration",
+          "also": [
+            {
+              "source": "dmBup",
+              "quote": "In postoperative adults, pharmacokinetic studies have shown"
+            }
+          ]
         },
         "clearance": {
-          "value": "Lower under anesthesia than awake",
-          "unit": "-",
-          "studied": "Same surgical patients in both states",
-          "source": "bupPK",
-          "quote": "Comparison of the kinetics of the same patient, awake and anesthetized, showed that the clearance was significantly lower in the anesthetized state.",
-          "compare": {
-            "comparable": "no",
-            "why": "No single value reported"
-          }
+          "value": "about 68",
+          "unit": "L/h, total clearance",
+          "studied": "UK product characteristics for the Buvidal depot injection",
+          "source": "buUK",
+          "quote": "Total clearance of buprenorphine is approximately 68 L/h."
         },
         "volume_of_distribution": {
-          "value": "1900",
+          "value": "about 430",
           "unit": "L",
-          "studied": "Apparent volume, prolonged release injection",
-          "source": "buUK",
-          "quote": "Distribution The apparent volume of distribution for buprenorphine is approximately 1900 L.",
-          "compare": {
-            "comparable": "no",
-            "why": "Reported for the whole body, without a weight basis"
-          }
+          "studied": "studies of intravenous buprenorphine, reported in the US label for the patch",
+          "source": "dmButrans",
+          "quote": "Studies of IV buprenorphine have shown a large volume of distribution (approximately 430 L), implying extensive distribution of buprenorphine."
         },
         "protein_binding": {
-          "value": "About 96%",
-          "unit": "-",
-          "studied": "Mainly alpha and beta globulins",
-          "source": "buUK",
-          "quote": "Buprenorphine is approximately 96% protein-bound, primarily to alpha and beta globulin.",
+          "value": "96",
+          "unit": "percent bound",
+          "studied": "plasma, mainly to alpha and beta globulin",
+          "source": "dmButrans",
+          "quote": "Buprenorphine is approximately 96% bound to plasma proteins, mainly to alpha- and beta-globulin.",
           "compare": {
             "n": 96,
             "unit": "percent bound",
@@ -12768,10 +12758,11 @@
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "No pKa found for this use in the US injection label or the Bullingham study."
-          ]
+          "value": "8.5",
+          "unit": "pKa",
+          "studied": "US label for the patch",
+          "source": "dmButrans",
+          "quote": "The pKa is 8.5 and the melting point is about 217°C."
         },
         "mac": {
           "value": "does not apply",
@@ -12786,81 +12777,87 @@
           ]
         },
         "metabolism": {
-          "value": "To norbuprenorphine, mainly by CYP3A4, and by glucuronidation",
+          "value": "to norbuprenorphine, mainly by CYP3A4, and by glucuronidation",
           "unit": "-",
-          "studied": "Injection label",
-          "source": "rx7",
-          "quote": "Metabolism Buprenorphine undergoes both N-dealkylation to norbuprenorphine and glucuronidation.",
+          "studied": "US label for the injection",
+          "source": "dmBup",
+          "quote": "Buprenorphine undergoes both N-dealkylation to norbuprenorphine and glucuronidation.",
           "also": [
             {
-              "source": "rx7",
+              "source": "dmBup",
               "quote": "The N-dealkylation pathway is mediated primarily by CYP3A4."
             }
           ]
         },
         "elimination": {
-          "value": "Substantial kidney excretion",
+          "value": "about 69% in feces and 30% in urine",
           "unit": "-",
-          "studied": "Injection label",
-          "source": "rx7",
-          "quote": "Buprenorphine is known to be substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with"
+          "studied": "people given an intravenous infusion, followed for up to 11 days",
+          "source": "dmSubloc",
+          "quote": "administered by IV infusion in humans showed complete recovery of radiolabel in urine (30%) and feces (69%) collected up to 11 days after dosing."
         },
         "target": {
-          "value": "Partial agonist at mu, antagonist at kappa",
+          "value": "mu opioid receptor as a partial agonist, kappa receptor as an antagonist",
           "unit": "-",
-          "studied": "Opioid receptors",
-          "source": "rx7",
-          "quote": "PHARMACOLOGY Mechanism of Action Buprenorphine is a partial agonist at the mu-opioid receptor and an antagonist at the kappa- opioid receptor."
+          "studied": "mechanism in the US label",
+          "source": "dmBup",
+          "quote": "Buprenorphine is a partial agonist at the mu-opioid receptor and an antagonist at the kappa-opioid receptor."
         }
       },
       "organs": {
         "heart": {
-          "value": "Fast and slow heart rates reported",
+          "value": "fast and slow pulse, each in less than 1%",
           "unit": "-",
-          "studied": "Injection label",
-          "source": "rx7",
+          "direction": "organ",
+          "studied": "patients in studies of the injection",
+          "source": "dmBup",
           "quote": "Cardiovascular: hypertension, tachycardia, bradycardia.",
-          "direction": "organ"
+          "also": [
+            {
+              "source": "dmBup",
+              "quote": "The following adverse reactions were reported to have occurred in less than 1% of the patients:"
+            }
+          ]
         },
         "lungs": {
-          "value": "Slows breathing through an action on the brain stem",
+          "value": "weaker breathing through a direct action on the brain stem",
           "unit": "-",
-          "studied": "Injection label",
-          "source": "rx7",
-          "quote": "Buprenorphine produces respiratory depression by direct action on brain stem respiratory centers.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label for the injection",
+          "source": "dmBup",
+          "quote": "Buprenorphine produces respiratory depression by direct action on brain stem respiratory centers."
         },
         "brain": {
-          "value": "Sedation in about two thirds",
+          "value": "sleepiness in about two thirds",
           "unit": "-",
-          "studied": "Clinical studies in 1,133 patients",
-          "source": "rx7",
-          "quote": "in clinical studies involving 1,133 patients was sedation which occurred in approximately two-thirds of the patients.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "1,133 patients in studies of the injection",
+          "source": "dmBup",
+          "quote": "was sedation which occurred in approximately two-thirds of the patients."
         },
         "liver": {
-          "value": "Effects may be stronger or last longer",
+          "value": "effect may be stronger or last longer",
           "unit": "-",
-          "studied": "Liver impairment",
-          "source": "rx7",
-          "quote": "and/or extended in those individuals with impaired hepatic function or those receiving other agents known to decrease hepatic clearance.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people with an impaired liver",
+          "source": "dmBup",
+          "quote": "the activity of buprenorphine may be increased and/or extended in those individuals with impaired hepatic function"
         },
         "kidney": {
-          "value": "Impaired function may increase the risk of adverse reactions",
+          "value": "side effects may be more likely",
           "unit": "-",
-          "studied": "Kidney impairment",
-          "source": "rx7",
-          "quote": "substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with impaired renal function.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people with impaired kidneys, US label for the injection",
+          "source": "dmBup",
+          "quote": "the risk of adverse reactions to this drug may be greater in patients with impaired renal function."
         },
         "uterus": {
-          "value": "Safety during labor and delivery has not been established",
+          "value": "safety during labor and delivery not established",
           "unit": "-",
-          "studied": "Injection label",
-          "source": "rx7",
-          "quote": "Labor and Delivery The safety of buprenorphine hydrochloride given during labor and delivery has not been established.",
-          "direction": "pregnancy"
+          "direction": "pregnancy",
+          "studied": "US label for the injection",
+          "source": "dmBup",
+          "quote": "given during labor and delivery has not been established."
         }
       },
       "plain": "The half-life comes from a study of adults after surgery. The volume of distribution comes from a prolonged release preparation.",
@@ -13237,6 +13234,368 @@
       },
       "class": "Inhaled agent",
       "route": "Inhaled"
+    },
+    {
+      "id": "meperidine",
+      "name": "Meperidine",
+      "plain": "Meperidine is an older opioid painkiller that acts for a few hours. It leaves behind a product that lasts much longer and can cause seizures.",
+      "fields": {
+        "onset": {
+          "value": "about 10",
+          "unit": "minutes to pain relief",
+          "studied": "UK product characteristics, injection",
+          "route": "Intramuscular, subcutaneous or intravenous injection",
+          "source": "ukPeth",
+          "quote": "The analgesic effect occurs after about 10 minutes following parenteral administration.",
+          "also": [
+            {
+              "source": "ukPeth",
+              "quote": "Pethidine Injection may be administered by subcutaneous, intramuscular or slow intravenous injection."
+            }
+          ]
+        },
+        "duration": {
+          "value": "2 to 4",
+          "unit": "hours of pain relief",
+          "studied": "usual figure in the UK product characteristics for the injection",
+          "source": "ukPeth",
+          "quote": "Its analgesic effect usually lasts for 2 to 4 hours."
+        },
+        "half_life": {
+          "value": "3 to 8",
+          "unit": "hours",
+          "studied": "healthy volunteers, US label for Demerol injection",
+          "source": "dmDemerol",
+          "quote": "The elimination half-life is 3 to 8 hours in healthy volunteers and is 1.3 to 2 times greater in post‑operative or cirrhotic patients."
+        },
+        "clearance": {
+          "value": "1,017",
+          "unit": "mL/min, mean systemic clearance",
+          "studied": "four healthy men",
+          "source": "mepPheny",
+          "quote": "The presystemic metabolism of meperidine to normeperidine was examined in four healthy men before, during, and 3 wk after phenytoin.",
+          "also": [
+            {
+              "source": "mepPheny",
+              "quote": "Meperidine systemic clearance rose from 1017 +/- 225 ml/min (mean +/- SD) to 1280 +/- 130 ml/min during phenytoin dosing"
+            }
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "200 to 300",
+          "unit": "L",
+          "studied": "UK product characteristics for the injection",
+          "source": "ukPeth",
+          "quote": "It is widely distributed in the tissues with a volume of distribution of 200-300 litres"
+        },
+        "protein_binding": {
+          "value": "60 to 80",
+          "unit": "percent bound",
+          "studied": "UK product characteristics, which also give about 60",
+          "source": "ukPeth",
+          "quote": "and is extensively protein bound (60-80%).",
+          "also": [
+            {
+              "source": "ukPeth",
+              "quote": "Approximately 60% of pethidine in plasma is protein-bound."
+            }
+          ]
+        },
+        "pka": {
+          "value": "8.59",
+          "unit": "pKa",
+          "studied": "PubChem, reported value",
+          "source": "pcMep",
+          "quote": "pKa = 8.59"
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "hydrolysis to meperidinic acid and demethylation to normeperidine",
+          "unit": "-",
+          "studied": "in the liver, UK product characteristics",
+          "source": "ukPeth",
+          "quote": "Pethidine is metabolised in the liver by hydrolysis to pethidinic acid or by demethylation to norpethidine and hydrolysis to norpethidinic acid,"
+        },
+        "elimination": {
+          "value": "in the urine, 70% within 24 hours",
+          "unit": "-",
+          "studied": "UK product characteristics",
+          "source": "ukPeth",
+          "quote": "Pethidine is excreted via the urine (70% in 24hrs)."
+        },
+        "target": {
+          "value": "opioid receptors, as an agonist",
+          "unit": "-",
+          "studied": "mechanism in the US and UK texts",
+          "source": "dmDemerol",
+          "quote": "is an opioid agonist with multiple actions qualitatively similar to those of morphine;",
+          "also": [
+            {
+              "source": "ukPeth",
+              "quote": "Like other opioids, pethidine binds to opioid receptors"
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "fast or slow pulse, palpitations and low blood pressure reported",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "clinical studies and later reports",
+          "source": "dmDemerol",
+          "quote": "Flushing of the face, tachycardia, bradycardia, palpitation, hypotension",
+          "also": [
+            {
+              "source": "dmDemerol",
+              "quote": "associated with the use of meperidine were identified in clinical studies or postmarketing reports."
+            }
+          ]
+        },
+        "lungs": {
+          "value": "weaker breathing through a direct action on the brain stem",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "US label for Demerol injection",
+          "source": "dmDemerol",
+          "quote": "Meperidine produces respiratory depression by direct action on brain stem respiratory centers."
+        },
+        "brain": {
+          "value": "may raise the risk of a seizure, with or without an earlier seizure disorder",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "US label for Demerol injection",
+          "source": "dmDemerol",
+          "quote": "Meperidine may increase the risk of having a seizure in patients with or without a pre-existing seizure disorder."
+        },
+        "liver": {
+          "value": "elimination half-life 1.3 to 2 times longer",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients after surgery or with cirrhosis",
+          "source": "dmDemerol",
+          "quote": "The elimination half-life is 3 to 8 hours in healthy volunteers and is 1.3 to 2 times greater in post‑operative or cirrhotic patients."
+        },
+        "kidney": {
+          "value": "meperidine and normeperidine can build up",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "people with impaired kidneys",
+          "source": "dmDemerol",
+          "quote": "Accumulation of meperidine and/or its active metabolite, normeperidine, can occur in patients with renal impairment."
+        },
+        "uterus": {
+          "value": "crosses the placenta and may weaken the newborn’s breathing",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "labor and delivery",
+          "source": "dmDemerol",
+          "quote": "Opioids cross the placenta and may produce respiratory depression and psycho-physiologic effects in neonates."
+        }
+      },
+      "class": "Opioid",
+      "route": "Intravenous, intramuscular or subcutaneous"
+    },
+    {
+      "id": "oliceridine",
+      "name": "Oliceridine",
+      "plain": "Oliceridine is an intravenous opioid painkiller that works within minutes and wears off in a few hours. Large daily totals may affect the heart’s electrical rhythm.",
+      "fields": {
+        "onset": {
+          "value": "2 to 5",
+          "unit": "minutes to pain relief",
+          "studied": "expected time after the first dose, US label",
+          "route": "Intravenous",
+          "source": "dmOli",
+          "quote": "Onset of analgesic effect is expected within 2 to 5 minutes after the initial dose"
+        },
+        "duration": {
+          "value": "1 to 3",
+          "unit": "hours of effect",
+          "studied": "published review",
+          "route": "Intravenous",
+          "source": "oliTan",
+          "quote": "Duration of effect 15 1 to 3 hours"
+        },
+        "half_life": {
+          "value": "1.3 to 3",
+          "unit": "hours",
+          "studied": "unchanged oliceridine, US label",
+          "source": "dmOli",
+          "quote": "is much longer than that of unchanged oliceridine (1.3-3 hours)."
+        },
+        "clearance": {
+          "value": "55.3",
+          "unit": "L/h, geometric mean",
+          "studied": "eight healthy adults after one intravenous dose",
+          "source": "oliOrgan",
+          "quote": "of that observed in healthy subjects (55.3 L/h).",
+          "also": [
+            {
+              "source": "oliOrgan",
+              "quote": "versus 1 mg in healthy controls (n = 8)."
+            }
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "90 to 120",
+          "unit": "L at steady state",
+          "studied": "range of means in the US label",
+          "source": "dmOli",
+          "quote": "The mean steady-state volume of distribution of oliceridine ranges between 90-120 L indicating extensive tissue distribution."
+        },
+        "protein_binding": {
+          "value": "77",
+          "unit": "percent bound",
+          "studied": "plasma, US label",
+          "source": "dmOli",
+          "quote": "The plasma protein binding of oliceridine is 77%.",
+          "compare": {
+            "n": 77,
+            "unit": "percent bound",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa found in the US label, in PubChem or in the abstract of the discovery paper."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "in the liver, mainly by CYP3A4 and CYP2D6, to inactive products",
+          "unit": "-",
+          "studied": "laboratory studies, US label",
+          "source": "dmOli",
+          "quote": "In vitro studies suggest that oliceridine is metabolized primarily by CYP3A4 and CYP2D6 P450 hepatic enzymes,",
+          "also": [
+            {
+              "source": "dmOli",
+              "quote": "with minor contributions from CYP2C9 and CYP2C19 into inactive metabolites."
+            }
+          ]
+        },
+        "elimination": {
+          "value": "broken down first, then about 70% of the products leave in urine and the rest in feces",
+          "unit": "-",
+          "studied": "US label",
+          "source": "dmOli",
+          "quote": "The majority of the metabolites (approximately 70%) are eliminated in the urine, with the remainder eliminated in the feces.",
+          "also": [
+            {
+              "source": "dmOli",
+              "quote": "Metabolic clearance is the major route of elimination of oliceridine,"
+            }
+          ]
+        },
+        "target": {
+          "value": "mu opioid receptor, as an agonist",
+          "unit": "-",
+          "studied": "mechanism in the US label",
+          "source": "dmOli",
+          "quote": "is relatively selective for the mu-opioid receptor.",
+          "also": [
+            {
+              "source": "dmOli",
+              "quote": "The active ingredient in OLINVYK is oliceridine, an opioid agonist."
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "QT interval longer by at most 11.7 milliseconds on average",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "65 healthy volunteers dosed over 24 hours",
+          "source": "dmOli",
+          "quote": "The maximum mean ΔΔQTcI was 11.7 ms (two-sided 90% UCI 14.7 ms) at 9 hours.",
+          "also": [
+            {
+              "source": "dmOli",
+              "quote": "crossover study in 65 healthy volunteers evaluated intermittent dosing over 24 hours"
+            }
+          ]
+        },
+        "lungs": {
+          "value": "weaker breathing through a direct action on the brain stem",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "opioids as a group, US label",
+          "source": "dmOli",
+          "quote": "respiratory depression by direct action on brain stem respiratory centers."
+        },
+        "brain": {
+          "value": "dizziness and headache, each in at least 10%",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients in two controlled trials after surgery",
+          "source": "dmOli",
+          "quote": "The most common adverse drug reactions (≥10%) in controlled efficacy trials (Study 1 and Study 2) were nausea, vomiting, dizziness, headache,"
+        },
+        "liver": {
+          "value": "half-life of 4.3 hours in moderate and 5.8 in severe impairment, against 2.1",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "people with liver impairment and healthy controls",
+          "source": "dmOli",
+          "quote": "was increased in subjects with moderate (4.3 hours) or severe (5.8 hours) hepatic impairment, as compared with healthy subjects (2.1 hours),"
+        },
+        "kidney": {
+          "value": "clearance not significantly different",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "eight people with end-stage kidney disease and eight healthy controls",
+          "source": "dmOli",
+          "quote": "In a study comparing subjects with end stage renal disease (N=8) to healthy age and sex−matched healthy subjects (N=8),",
+          "also": [
+            {
+              "source": "dmOli",
+              "quote": "no significant difference in oliceridine clearance was observed."
+            }
+          ]
+        },
+        "uterus": {
+          "value": "contractions may be weaker, shorter and less frequent for a time",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "opioids in labor, not a consistent effect",
+          "source": "dmOli",
+          "quote": "can prolong labor through actions that temporarily reduce the strength, duration, and frequency of uterine contractions.",
+          "also": [
+            {
+              "source": "dmOli",
+              "quote": "However, this effect is not consistent"
+            }
+          ]
+        }
+      },
+      "class": "Opioid",
+      "route": "Intravenous"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -13303,7 +13662,6 @@
     "labSuf2",
     "bovill84",
     "labAlf2",
-    "labMtd2",
     "labHyd2",
     "coda97",
     "labBre",
@@ -13368,8 +13726,6 @@
     "rx5",
     "nicPost",
     "rx6",
-    "rx7",
-    "bupPK",
     "rx8",
     "mgPK",
     "magpieTrial",
@@ -13499,6 +13855,18 @@
     "ukNor",
     "adr26",
     "ukEpi",
-    "hsdbEpi"
+    "hsdbEpi",
+    "ukPeth",
+    "dmDemerol",
+    "mepPheny",
+    "pcMep",
+    "ukPhys",
+    "dmMtd",
+    "dmBup",
+    "dmButrans",
+    "dmSubloc",
+    "dmOli",
+    "oliTan",
+    "oliOrgan"
   ]
 }

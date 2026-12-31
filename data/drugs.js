@@ -2267,7 +2267,29 @@ const DRUGS = [
     Many countries withdrew it for that reason.
   `,
   works: "Meperidine switches on opioid receptors, much as morphine does.",
-  dose: "Before an operation in adults, 50 to 150 mg intramuscularly or subcutaneously, 30 to 90 minutes ahead.",
+  dose: `
+    For pain in an adult, 50 to 150 mg intramuscularly or subcutaneously every 3 to 4 hours as needed.
+    If the intravenous route is needed, the label calls for a smaller dose, injected very slowly and preferably diluted.
+    With phenothiazines and many other tranquilizers the dose is usually cut by 25 to 50%.
+
+    For moderate to severe pain, 25 to 100 mg intramuscularly or subcutaneously, or 25 to 50 mg intravenously.
+    In an older or weakened adult the first dose should not exceed 25 mg.
+
+    For pain in a child, 0.5 to 0.8 mg per pound of body weight intramuscularly or subcutaneously every 3 to 4 hours as necessary.
+
+    Before an operation in adults, 50 to 100 mg intramuscularly or subcutaneously, 30 to 90 minutes ahead.
+    For a child it is 0.5 to 1 mg per pound of body weight by the same routes and with the same timing.
+
+    The label calls for slow intravenous injections of small divided doses from a solution such as 10 mg/mL, or a continuous infusion of a weaker one such as 1 mg/mL.
+
+    In labor the usual dose is 50 to 100 mg intramuscularly or subcutaneously, which may be repeated at intervals of 1 to 3 hours.
+
+    For severe acute pain in adults, 50 to 150 mg per os every 3 or 4 hours as needed.
+    For children the range is 1.1 to 1.8 mg/kg per os every 3 or 4 hours as needed, up to the adult dose.
+    If 600 mg or less a day does not control the pain, the label calls for tapering off and choosing another drug.
+
+    In that trial 25 mg was given intravenously over 15 minutes.
+  `,
   spec: {
     short: "MEP, PET",
     family: "Opioid, a phenylpiperidine",
@@ -2281,7 +2303,10 @@ const DRUGS = [
     formula: "C15H21NO2",
     form: "It is given as the hydrochloride salt. The drug itself is drawn."
   },
-  sources: ["mather", "labMep", "fentSeries", "mepDecline", "whoEml", "pc4058", "sh38123932", "sh37647794"]
+  sources: [
+    "mather", "labMep", "fentSeries", "mepDecline", "whoEml", "pc4058", "sh38123932", "sh37647794",
+    "dmDemerol", "ukPeth", "dmMepTab", "mepShiver"
+  ]
 },
 {
   id: "methadone", name: "Methadone", cls: "opi", year: 1942, yearIs: "first clinical trials",
@@ -2305,7 +2330,22 @@ const DRUGS = [
   `,
   dose: `
     In a trial of spinal fusion surgery, 0.2 mg/kg intravenously at the start of the operation.
+    In a trial of heart surgery, 0.3 mg/kg during the operation.
+
     For severe pain in adults who are not used to opioids, 2.5 to 10 mg intravenously every 8 to 12 hours to start.
+    For someone who already takes methadone per os, the starting ratio is 2 to 1, so 10 mg per os becomes 5 mg by injection.
+
+    The usual dose is 5 to 10 mg every 6 to 8 hours, adjusted to the response, and no more than twice a day in prolonged use.
+
+    Increases come no more often than every 3 to 5 days, and some patients need up to 12 days between them.
+
+    A first dose of 20 to 30 mg per os will often be enough to suppress withdrawal, and it should not exceed 30 mg.
+    If withdrawal persists or returns after 2 to 4 hours, the label adds 5 to 10 mg.
+    The total on the first day should not ordinarily exceed 40 mg.
+
+    Patients most commonly become stable at 80 to 120 mg a day.
+    After maintenance each reduction should generally be less than 10% of the dose, with 10 to 14 days between reductions.
+    For a short detoxification the label calls for about 40 mg a day in divided doses, then a gradual decrease after 2 to 3 days.
   `,
   spec: {
     short: "MET, MTD",
@@ -2321,7 +2361,7 @@ const DRUGS = [
   },
   sources: [
     "indro", "khaMtd", "inhnEhrhart", "gourlay86", "labMtd", "murphyMtd", "labKet", "murphyAln", "whoEml",
-    "pc4095", "sharmaMtd", "sh35616047", "sh41755881"
+    "pc4095", "sharmaMtd", "sh35616047", "sh41755881", "mtdCardiac", "dmMtd", "ukPhys", "dmMtdTab"
   ]
 },
 {
@@ -3687,8 +3727,12 @@ const DRUGS = [
   works: "Oliceridine turns on the mu opioid receptor and favors one of its two signals, the one through G proteins.",
   dose: `
     For severe short-term pain in adults, 1.5 mg intravenously to start.
-    Patients who press a button for more get 0.35 mg each time, at least 6 minutes apart.
+    From one hour after the first dose, staff may give 0.75 mg every hour as needed.
+    A single dose should not exceed 3 mg.
     The limit is 27 mg a day, because more may disturb the heart’s rhythm.
+
+    Patients who press a button for more get 0.35 mg each time, at least 6 minutes apart.
+    For some patients the demand dose may be 0.5 mg.
   `,
   spec: {
     short: "TRV130",
@@ -3709,7 +3753,7 @@ const DRUGS = [
   },
   sources: [
     "oliMade", "oliRev", "oliFirst", "azevedoBias", "trevCrl", "oliFda", "oliSec", "oliChina", "oliLab",
-    "whoEml", "pc66553195", "sh29686804"
+    "whoEml", "pc66553195", "sh29686804", "dmOli"
   ]
 },
 {
@@ -4332,8 +4376,39 @@ const DRUGS = [
     Buprenorphine partly activates the mu opioid receptor and blocks the kappa receptor.
     In laboratory tests it leaves its receptor very slowly.
   `,
-  dose: "For severe pain requiring an opioid when alternatives are inadequate, the initial adult dose is 0.3 mg by deep intramuscular injection or intravenously over at least two minutes.",
-  sources: ["bupName", "whoEml", "bupFirst", "bupPK", "rx7", "bupPost", "bupRev", "pc644073", "sh43180202"]
+  dose: `
+    For severe pain requiring an opioid when alternatives are inadequate, the initial adult dose is 0.3 mg by deep intramuscular injection or intravenously over at least two minutes.
+    It may be given again at intervals of up to 6 hours as needed.
+    If required, up to 0.3 mg more may follow once, 30 to 60 minutes after the first dose.
+    A single dose of up to 0.6 mg is occasionally necessary, only intramuscularly and only in adults who are not at high risk.
+
+    Doses of 2 to 6 micrograms/kg have been used every 4 to 6 hours.
+
+    In a person who is not used to opioids the start is one patch of 5 mcg an hour.
+    Increases come at least 72 hours apart, and the limit is 20 mcg an hour because more may lengthen the QT interval.
+
+    In a person who is not used to opioids the start is 75 mcg once a day or, if tolerated, every 12 hours, for at least 4 days, and then 150 mcg every 12 hours.
+    The limit is 900 mcg every 12 hours, again for the sake of the QT interval.
+
+    With Suboxone film the first dose is 2 or 4 mg of buprenorphine, with steps of 2 or 4 mg about every 2 hours under supervision.
+    The label recommends up to 8 mg of buprenorphine on the first day, in divided doses, and up to 16 mg once on the second.
+
+    The recommended dose after the first days is 16 mg a day, adjusted to the patient, and the usual range is 4 to 24 mg.
+
+    The recommended first two doses are 300 mg each, and 100 mg a month follows.
+    A patient on long-term treatment whose symptoms are controlled on 8 to 18 mg a day may get 100 mg as the second dose.
+    The second may come as early as one week after the first, and maintenance doses are at least 26 days apart.
+    A patient who tolerates 100 mg without a satisfactory response may be given 300 mg a month.
+
+    For someone not yet on buprenorphine the recommended dose of the weekly product is 24 mg a week, given in the first week as 16 mg and then 8 mg within 3 days.
+    The most is 32 mg a week or 128 mg a month.
+
+    In that trial 0.3 mg was added to the local anesthetic.
+  `,
+  sources: [
+    "bupName", "whoEml", "bupFirst", "bupPK", "rx7", "bupPost", "bupRev", "pc644073", "sh43180202", "dmBup",
+    "dmButrans", "dmBelbuca", "dmSubox", "dmBupTab", "dmSubloc", "dmBrix", "bupAxil"
+  ]
 },
 {
   id: "magnesium-sulfate", name: "Magnesium sulfate", cls: "oth", year: 1941, yearIs: "approved in the US",

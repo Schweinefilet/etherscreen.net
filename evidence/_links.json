@@ -7557,12 +7557,6 @@
   "status": 200,
   "ok": true
  },
- "labMtd2": {
-  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021624s018lbl.pdf",
-  "checked": "2026-12-26",
-  "status": 200,
-  "ok": true
- },
  "labHyd2": {
   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019034s048lbl.pdf",
   "checked": "2026-12-26",
@@ -11750,6 +11744,307 @@
  },
  "burm86": {
   "url": "https://pubmed.ncbi.nlm.nih.gov/3777457/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmDemerol": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmMepTab": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=15bc51a8-1e24-4d33-9a2f-05a41c29acf0&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "ukPeth": {
+  "url": "https://www.medicines.org.uk/emc/product/6596/smpc",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepShiver": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6730873/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepThresh": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9158353/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepRenal": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/869353/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepSeize": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9160082/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepCirr": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7249503/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepPheny": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7297025/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepInfant": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1424407/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepChild": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8280547/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepPca": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8867253/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepCsf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2891328/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepSuck": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9055894/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oaMep": {
+  "url": "https://www.openanesthesia.org/keywords/meperidine/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "pcMep": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/4058/JSON",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmMtd": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=092d78eb-6423-495c-bf0d-e6532bea7138&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmMtdTab": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "ukPhys": {
+  "url": "https://www.medicines.org.uk/emc/product/3578/smpc",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdCardiac": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25837528/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdYear": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31939849/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdTorsade": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12230351/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdScreen": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19153406/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdWedam": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18071169/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdIvQt": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14527710/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdHerg": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17329992/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdArrest": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23103438/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdPain": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3829576/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdRenal": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6986247/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdLiver": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7273599/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdPreg": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3981450/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdOver": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17157684/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdCochrane": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19588333/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mtdHip": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13093133",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmBup": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=23aa1bb3-cecf-4e62-29bb-48488bb66fc3&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmButrans": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=794aa355-66de-41b8-aedf-f2c40f6bc664&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmBelbuca": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=bc2b7a3d-72cf-497c-95b0-ba2b71f63c64&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmBupTab": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1bf8b35a-b769-465c-a2f8-099868dfcd2f&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmSubox": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8a5edcf9-828c-4f97-b671-268ab13a8ecd&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmSubloc": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmBrix": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5d8a8fd0-8619-422a-a664-d1d2e8970f48&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "bupCeil": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16547090/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "bupAxil": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11915063/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "bupBlock": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28763315/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "bupCochrane": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24500948/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "bupSubst": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23530789/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oaBup": {
+  "url": "https://www.openanesthesia.org/keywords/buprenorphine/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmOli": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ce167984-8b9d-40b7-84ce-d0f33fff1eaa&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliBun": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30881102/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliAbd": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6851842",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliAthena": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6861532",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliOrgan": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7383509",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliCross": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24954166/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliOlder": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36538359/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "oliVolition": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40446423/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliPool": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43225626/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliQt": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773595",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliBirth": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13381345",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliChild": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42891259/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "oliTan": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8054572",
   "checked": "2026-12-31",
   "ok": true
  },

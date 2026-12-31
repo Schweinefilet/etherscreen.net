@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "fe95e1c4b9e7",
+  fingerprint: "5427a7231a5e",
   values: {
     "ketamine.half_life": "186 minutes, terminal half-life",
     "midazolam.half_life": "1.8 to 6.4 hours, mean about 3 hours",
@@ -20,12 +20,12 @@ const NUMBER_TEXT = {
     "vasopressin.half_life": "10 minutes or less at therapeutic concentrations",
     "vasopressin.protein_binding": "Does not appear to bind plasma protein. No percentage printed",
     "mepivacaine.half_life": "1.9 to 3.2 hours in adults, 8.7 to 9 hours in neonates. The label does not say whether it is an elimination or a terminal half-life",
-    "methadone.pka": "8.25 in water at 20 °C",
     "chlorpromazine.half_life": "11.05 hours after an intravenous bolus",
     "prilocaine.half_life": "Approximately 10 to 150 minutes, mean 70",
     "articaine.half_life": "43.8 minutes with epinephrine 1:100,000 and 44.4 minutes with epinephrine 1:200,000",
   },
   notes: {
+    "oliceridine.pka": "No pKa found in the US label, in PubChem or in the abstract of the discovery paper.",
     "ephedrine.duration": "Not on the US or UK labels. The FDA’s medical review says the literature was not detailed enough to describe the timing.",
     "ephedrine.protein_binding": "The FDA’s clinical pharmacology review of 2016 says no figure is available for the intravenous drug.",
     "isoflurane.onset": "The label adds that its mild pungency limits how fast anesthesia can be started.",
@@ -55,7 +55,6 @@ const NUMBER_TEXT = {
     "magnesium-sulfate.pka": "No pKa found for this use in the US magnesium sulfate in dextrose label.",
     "magnesium-sulfate.metabolism": "No metabolism found for this use in the US magnesium sulfate in dextrose label.",
     "magnesium-sulfate.liver": "No liver data found for this use in the US magnesium sulfate in dextrose label.",
-    "buprenorphine.pka": "No pKa found for this use in the US injection label or the Bullingham study.",
 
     "nicardipine.pka": "No pKa found for this use in the Cardene IV label.",
     "esmolol.pka": "No pKa found for this use in the Brevibloc label.",
@@ -122,11 +121,6 @@ const NUMBER_TEXT = {
     "alfentanil.lungs": "The label also warns it \"may cause skeletal muscle rigidity, particularly of the truncal muscles.\"",
     "alfentanil.brain": "The label also notes \"Alfentanil causes miosis, even in total darkness.\"",
     "alfentanil.liver": "",
-    "methadone.onset": "The label gives no onset. It states that \"Methadone pharmacokinetics following subcutaneous and intramuscular administration have not been systematically studied.\"",
-    "methadone.metabolism": "The same label names the enzymes: \"primarily CYP3A4, CYP2B6, CYP2C19, CYP2C9 and CYP2D6\"",
-    "methadone.elimination": "The label gives no percentages. It adds \"Urine acidification has been shown to increase renal elimination of methadone.\"",
-    "methadone.target": "The label adds \"Some data also indicate that methadone acts as an antagonist at the N-methyl-D-aspartate (NMDA) receptor.\"",
-    "methadone.uterus": "The label also states \"The terminal half-life of methadone is decreased during second and third trimesters.\" It says neonatal opioid withdrawal syndrome is an expected outcome of prolonged use in pregnancy.",
     "hydromorphone.pka": "Not on the 2025 or the 2011 Dilaudid injection label.",
     "hydromorphone.metabolism": "The label adds \"with greater than 95% of the dose metabolized to hydromorphone-3-glucuronide\"",
     "hydromorphone.heart": "The label also lists tachycardia, bradycardia and palpitations.",
@@ -308,9 +302,6 @@ const NUMBER_TEXT = {
     "suzetrigine.brain": "",
     "sufentanil.heart": "adults",
     "sufentanil.brain": "adults",
-    "methadone.clearance": "adults",
-    "methadone.pka": "",
-    "methadone.target": "",
     "hydromorphone.target": "",
     "methohexital.onset": "adults",
     "droperidol.pka": "",
@@ -464,8 +455,6 @@ const NUMBER_TEXT = {
   rows: {
     "oxytocin.onset": [{"route":"Intravenous","value":"Almost immediate"},{"route":"Intramuscular","value":"3 to 5 minutes"}],
     "oxytocin.duration": [{"route":"Intravenous","value":"Subsides within an hour"},{"route":"Intramuscular","value":"2 to 3 hours"}],
-    "buprenorphine.onset": [{"route":"Intramuscular","value":"As early as 15 minutes"},{"route":"Intravenous","value":"Sooner than after intramuscular injection"}],
-    "buprenorphine.duration": [{"route":"Intramuscular","value":"6 hours or longer"}],
     "ketamine.bioavailability": [{"route":"Intramuscular","value":"93 percent"},{"route":"Per os","value":"17 percent"}],
     "bupivacaine.onset": [{"route":"Epidural","value":"6 to 8 minutes"},{"route":"Dental injection","value":"2 to 10 minutes","studied":"","sources":["labBup"]}],
     "bupivacaine.duration": [{"route":"Epidural","value":"505.9 +/- 71.1 minutes"},{"route":"Dental injection","value":"up to 7 hours","studied":"","sources":["labBup"]}],
@@ -496,7 +485,6 @@ const NUMBER_TEXT = {
     "etomidate.half_life": "Sources disagree. A review gives an elimination half-life of 2.9 to 5.5 hours, and de Ruiter 1981 a beta-phase half-life of 208.8 minutes. These are not the same quantity.",
     "etomidate.pka": "Sources disagree. Two reviews give 4.2 and 4.5.",
     "bupivacaine.duration": "Sources disagree. Another study gives 234 +/- 20 minutes for analgesia at the T10 level, a shorter endpoint than complete regression.",
-    "methadone.pka": "Sources disagree. The same label gives 9.2 in its renal impairment section and 8.25 in its description.",
     "methohexital.protein_binding": "Sources disagree. In cardiac surgical patients, about 73 percent was bound before bypass and about 57 percent on bypass, lower than the in vitro serum figure.",
     "ondansetron.half_life": "Sources disagree. The 2010 Zofran label states 4.1 hours for normal volunteers.",
     "atropine.clearance": "Sources disagree. Another study gives 763 mL/min at rest and 638 with exercise. Its peak concentrations were 6.7 and 12.3 ng.ml-1.",
