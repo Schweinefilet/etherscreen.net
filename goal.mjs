@@ -605,7 +605,7 @@ const GATES = {
     'Site pages',
     root => {
       const bad = [],
-        md = text(root, 'README.md');
+        md = text(root, 'docs/MAINTAINING.md');
       // The owner archived Open data on December 28, 2026. No other page here may be archived. While it is, its
       // text has to be kept, and the page, its files and every link to it have to be gone from the site.
       const shelved = load(root).SITE_PAGES.find(p => p.id === 'data' && p.archived);
@@ -619,7 +619,7 @@ const GATES = {
           if (f.endsWith('.html') && /href="\/data\//.test(text(root, 'dist/' + f))) bad.push(`${f} links to the archived data page`);
       }
       for (const m of md.matchAll(/`((?:data|tools|js|css|img|evidence|reviews)\/[^`<* ]*|[\w-]+\.(?:mjs|md|html))`/g))
-        if (!existsSync(join(root, m[1]))) bad.push(`README.md mentions ${m[1]}, which does not exist`);
+        if (!existsSync(join(root, m[1]))) bad.push(`docs/MAINTAINING.md mentions ${m[1]}, which does not exist`);
       for (const f of [
         ...readdirSync(join(root, 'data')),
         ...readdirSync(join(root, 'tools')),
@@ -627,8 +627,8 @@ const GATES = {
         'goal.mjs',
         'check.mjs'
       ])
-        if (!md.includes(f)) bad.push(`README.md does not mention ${f}`);
-      if (/no build step/i.test(md)) bad.push('README.md still says there is no build step');
+        if (!md.includes(f)) bad.push(`docs/MAINTAINING.md does not mention ${f}`);
+      if (/no build step/i.test(md)) bad.push('docs/MAINTAINING.md still says there is no build step');
       return { bad, note: '' };
     }
   ]
@@ -837,9 +837,9 @@ const FAULTS = {
     /review-planted.json found 2 wrong/
   ],
   16: [
-    'a README that names a file that is not there',
-    r => edit(r, 'README.md', t => t + '\nSee `data/planted.js`.\n'),
-    /README.md mentions data\/planted.js/
+    'a maintenance guide that names a file that is not there',
+    r => edit(r, 'docs/MAINTAINING.md', t => t + '\nSee `data/planted.js`.\n'),
+    /MAINTAINING.md mentions data\/planted.js/
   ]
 };
 

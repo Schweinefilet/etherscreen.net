@@ -1,6 +1,6 @@
 # For agents
 
-Read `GOAL.md` in full, then `PROGRESS.md`, then `README.md`. `GOAL.md` is the brief. `PROGRESS.md` says where the work stands and what comes next. The notes of earlier sessions are in `docs/log.md`.
+Read `GOAL.md` in full, then `PROGRESS.md`, then `docs/MAINTAINING.md`. `GOAL.md` is the brief. `PROGRESS.md` says where the work stands and what comes next. The notes of earlier sessions are in `docs/log.md`.
 
 - There are two branches. Work on `main`. `live` is the public site. Never force push, open no pull request. The old branch `goal` was joined into `main` on December 26, 2026 at the owner’s ask, so where an older note says `goal`, read `main`, and do not make it again.
 - Run `node build.mjs` first. The dist folder is not in git and several gates read it.

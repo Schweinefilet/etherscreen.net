@@ -1,10 +1,10 @@
 # Progress
 
-Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `README.md`. The notes of every earlier session are in `docs/log.md`.
+Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `docs/MAINTAINING.md`. The notes of every earlier session are in `docs/log.md`.
 
 ## All drug pages up to propofol, started December 30, 2026
 
-The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages. `node tools/gold.mjs` prints the count. README has the rules, `tools/STUDY-FORM.md` the form and `tools/STUDY-BRIEF.md` the brief for helpers.
+The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages. `node tools/gold.mjs` prints the count. `docs/MAINTAINING.md` has the rules, `tools/STUDY-FORM.md` the form and `tools/STUDY-BRIEF.md` the brief for helpers.
 
 | Batch | Drugs | State |
 | --- | --- | --- |

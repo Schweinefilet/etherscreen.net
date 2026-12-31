@@ -1,6 +1,6 @@
 # etherscreen.net: the long plan
 
-This file is the full brief for finishing the site. The short `/goal` command that starts the work is in section 14, because Claude Code takes at most 4,000 characters there. Read all of this first, then `README.md`, then every file in `data/`.
+This file is the full brief for finishing the site. The short `/goal` command that starts the work is in section 14, because Claude Code takes at most 4,000 characters there. Read all of this first, then `docs/MAINTAINING.md`, then every file in `data/`.
 
 You are the agent. The person who owns the site is "the owner". You will work for a long time without them, so this file tries to answer the questions you would otherwise stop to ask.
 
@@ -233,7 +233,7 @@ Settle everything else yourself. Take the sensible default, write one line in `P
 13. **Pictures.** Every picture has a creator, date, license, source page and alt text. None is AI-generated.
 14. **People.** Every living or recently dead person named in a case has a grade A record behind the claim, or the page is held back.
 15. **Review.** The latest review in section 11 covered the whole site, sampled at least 80 claims, found no more than one wrong, and left nothing unfixed.
-16. **Pages about the site** exist, and `README.md` matches how things now work.
+16. **Pages about the site** exist, and `docs/MAINTAINING.md` matches how things now work.
 
 `node goal.mjs --selftest` plants one fault per gate in a temporary copy, runs the gates and shows that each fault is caught. Run it at M0 and again at the end.
 
@@ -276,7 +276,7 @@ After that, stop. Do not go looking for more.
 Open Claude Code in this folder, turn on auto mode so it does not ask before every step, and paste this.
 
 ```text
-/goal Finish etherscreen.net as described in GOAL.md in this repo. Read all of GOAL.md first, then README.md, PROGRESS.md if it exists, and every file in data/. GOAL.md is the full brief. This is the finish line.
+/goal Finish etherscreen.net as described in GOAL.md in this repo. Read all of GOAL.md first, then docs/MAINTAINING.md, PROGRESS.md if it exists, and every file in data/. GOAL.md is the full brief. This is the finish line.
 
 THE GOAL IS MET only when one turn shows all of this as real command output, not as a claim:
 1. `node goal.mjs` prints all 16 gates from GOAL.md section 10 and ends with "GATES 16/16 PASS", exit code 0.
