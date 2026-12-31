@@ -44,7 +44,7 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **December 31, batch 10.** Gold 49/98. The spinal dose of prilocaine rests on the UK label for Prilotekal and not on a hospital series. Figures with several parts now have their unit after the first part, on seven pages. “See also” lists a page once. 16 gates passed with the browser on eight drugs, and the study and PK tests passed. No clinical review or release.
 
-**Next.** Review and add batches 11 to 13.XTJmdX/forms`, with the brief for checkers beside them. Keep the remaining drugs in use ahead of limited, unconfirmed and former drugs.
+**Next.** Review and add batches 11 to 13. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers beside them. Keep the remaining drugs in use ahead of limited, unconfirmed and former drugs.
 
 **December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.
 
