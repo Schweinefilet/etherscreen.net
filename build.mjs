@@ -74,7 +74,7 @@ try {
   }
   for (const f of ['css', 'fonts', 'favicon.svg', 'apple-touch-icon.png', 'img'])
     if (existsSync(join(ROOT, f))) cpSync(join(ROOT, f), join(stage, f), { recursive: true });
-  for (const f of ['site.css', 'drug.css', 'list.css', 'map.css'])
+  for (const f of ['site.css', 'drug.css', 'list.css', 'map.css', 'feed.css'])
     out('css/' + f, slimCss(readFileSync(join(ROOT, 'css', f), 'utf8')));
   for (const f of ['site.js', 'table.js', 'map.js', 'compare.js', 'home.js', 'drape.js'])
     out('js/' + f, slimJs(readFileSync(join(ROOT, 'js', f), 'utf8')));

@@ -258,6 +258,7 @@ for (const f of [
   'css/drug.css',
   'css/list.css',
   'css/map.css',
+  'css/feed.css',
   'js/site.js',
   'js/table.js',
   'js/map.js',

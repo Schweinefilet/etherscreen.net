@@ -29,7 +29,7 @@ Work goes on the branch `main`. The public site builds from `live`, and only the
 | About, corrections, what changed, disclaimer and the other texts on the site itself | `data/site.js` |
 | The menus, the footer, the site name | `tools/pages/shell.mjs` |
 | How a page is put together | `tools/pages/`, one file for each kind of page |
-| Colors, type, spacing | `css/site.css` for every page, `css/drug.css` for the drug pages, `css/list.css` for the lists, the timeline, the drug numbers and Compare, `css/map.css` for the access map |
+| Colors, type, spacing | `css/site.css` for every page, `css/drug.css` for the drug pages, `css/list.css` for the lists, the timeline, the drug numbers and Compare, `css/map.css` for the access map, `css/feed.css` for the feed as a browser shows it |
 | Search, menus on a phone, link previews, the light and dark switch | `js/site.js` |
 | Sorting and filtering a table, and the address that keeps both | `js/table.js` |
 | What the search understands by LMA, MH or RSI | `data/abbreviations.js` |

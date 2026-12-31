@@ -98,14 +98,16 @@ export function setup(c, { countries, news, homeData }) {
       ])
     ]);
 
-  /* feed.xml */
+  /* feed.xml. A browser shows it as a page: css/feed.css gives it the look of the site, and the links that can be clicked are XHTML, which Atom allows inside a text. No XSLT, because browsers are dropping it. */
   const iso = t => new Date(t).toISOString();
+  const XHTML = 'xmlns="http://www.w3.org/1999/xhtml"';
   const feed = () => {
     const items = [
       ...news.all.map(n => ({
         id: `${SITE}/news/#${n.id}`,
         title: n.title,
         url: n.url,
+        at: `Read it at ${n.from}`,
         on: iso(n.date),
         text: bare(n.text)
       })),
@@ -113,6 +115,7 @@ export function setup(c, { countries, news, homeData }) {
         id: `${SITE}/changes/#${x.on}`,
         title: 'New on the site',
         url: `${SITE}/changes/#${x.on}`,
+        at: 'See what changed',
         on: iso(x.on),
         text: bare(x.text)
       }))
@@ -122,11 +125,18 @@ export function setup(c, { countries, news, homeData }) {
     const entry = i =>
       html(
         `<entry><title>${esc(i.title)}</title><id>${esc(i.id)}</id><link href="${esc(i.url)}"/>`,
-        `<updated>${i.on}</updated><summary>${esc(i.text)}</summary></entry>`
+        `<updated>${i.on}</updated><content type="xhtml"><div ${XHTML}><p>${esc(i.text)}</p>`,
+        `<p><a href="${esc(i.url)}">${esc(i.at)}</a> ${when(i.on.slice(0, 10))}</p></div></content></entry>`
       );
+    const about = html(
+      `<p>News about anesthesia and the larger additions to the site, newest first. To follow it, paste this address into a feed reader: ${SITE}/feed.xml</p>`,
+      `<p><a href="${SITE}/">Home</a> <a href="${SITE}/news/">News</a> <a href="${SITE}/changes/">What changed</a></p>`
+    );
     return html(
-      '<?xml version="1.0" encoding="utf-8"?>\n',
-      `<feed xmlns="http://www.w3.org/2005/Atom"><title>etherscreen.net</title><id>${SITE}/</id>`,
+      '<?xml version="1.0" encoding="utf-8"?>\n<?xml-stylesheet type="text/css" href="/css/feed.css"?>\n',
+      '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
+      `<meta ${XHTML} name="viewport" content="width=device-width,initial-scale=1"/>`,
+      `<title>etherscreen.net</title><subtitle type="xhtml"><div ${XHTML}>${about}</div></subtitle><id>${SITE}/</id>`,
       `<link href="${SITE}/"/><link rel="self" href="${SITE}/feed.xml"/>`,
       `<updated>${items[0]?.on ?? iso(Date.now())}</updated><author><name>etherscreen.net</name></author>\n`,
       items.map(entry).join('\n'),
