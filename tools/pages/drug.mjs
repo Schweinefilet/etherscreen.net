@@ -107,7 +107,10 @@ export function setup(c) {
             i === 0 || claim.para ? '<p>' : ' ',
             `<span id="study-${claim.id}">`,
             claim.source === 'samhsaHelp'
-              ? esc(claim.text).replace('SAMHSA’s National Helpline', `<a href="${esc(d.SOURCES[claim.source][1])}">SAMHSA’s National Helpline</a>`)
+              ? esc(claim.text).replace(
+                  'SAMHSA’s National Helpline',
+                  `<a href="${esc(d.SOURCES[claim.source][1])}">SAMHSA’s National Helpline</a>`
+                )
               : esc(claim.text),
             '</span>',
             (last || next.source !== claim.source) && f.mark([claim.source]),
@@ -380,7 +383,10 @@ export function setup(c) {
       const l = claimsIn(id).filter(claim => claim.related);
       return (
         l.length > 0 &&
-        `<p class="note">See also: ${l.map(claim => `${a(claim.related)} (${KINDS[byRef[claim.related].kind].title.toLowerCase()})`).join(', ')}</p>`
+        `<p class="note">See also: ${l
+          .filter((c, i) => l.findIndex(o => o.related === c.related) === i)
+          .map(claim => `${a(claim.related)} (${KINDS[byRef[claim.related].kind].title.toLowerCase()})`)
+          .join(', ')}</p>`
       );
     };
     const checkedOn = [...new Set((c.ledger('study', x.id) ?? []).flatMap(cites).map(r => r.checked))].sort();
@@ -389,7 +395,11 @@ export function setup(c) {
       dose: () => x.dose && doseCell(),
       organs: () => html(n && organs(), prose('organs')),
       numbers: () =>
-        html(n && numbers(), ['early-fall', 'long-fall'].every(id => study.some(claim => claim.id === id)) && declineFigure(x), prose('numbers')),
+        html(
+          n && numbers(),
+          ['early-fall', 'long-fall'].every(id => study.some(claim => claim.id === id)) && declineFigure(x),
+          prose('numbers')
+        ),
       history: () => history(prose('history')),
       related: () => related,
       sources: () =>

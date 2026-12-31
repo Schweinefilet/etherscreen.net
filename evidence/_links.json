@@ -7785,24 +7785,6 @@
   "status": 200,
   "ok": true
  },
- "labNes": {
-  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/009435s035s036lbl.pdf",
-  "checked": "2026-12-26",
-  "status": 200,
-  "ok": true
- },
- "labClo": {
-  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/208791s000lbl.pdf",
-  "checked": "2026-12-26",
-  "status": 200,
-  "ok": true
- },
- "labMep2": {
-  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/012250s040lbl.pdf",
-  "checked": "2026-12-26",
-  "status": 200,
-  "ok": true
- },
  "dmMepDent": {
   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f2f9e40-e437-4124-97b7-df67dbafd154",
   "checked": "2026-12-26",
@@ -7823,12 +7805,6 @@
  },
  "dmOraqix": {
   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b501d239-923b-48b2-82ed-6c5c253a67e2&type=display",
-  "checked": "2026-12-26",
-  "status": 200,
-  "ok": true
- },
- "labArt": {
-  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020971s042lbl.pdf",
   "checked": "2026-12-26",
   "status": 200,
   "ok": true
@@ -12045,6 +12021,362 @@
  },
  "oliTan": {
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8054572",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "nesNow": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a844e68a-1462-40e4-be5e-f56214906eb9&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlHik": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e21e24d5-0535-4962-b9ed-7957fe4ed3db&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlEye": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ea3b2d2c-8b33-d199-e053-2995a90a699c&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlRat": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14695728/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlRabbit": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6703372/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlBack": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8457050/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlLido": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14693590/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlEpi": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14693591/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chl601": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21288208/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlKnee": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27281722/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlCamp": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24601887/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlHalf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3954093/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlUrine": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/758470/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlBelly": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35544759/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlSerum": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/568420/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlRaj": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7425357/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlFit": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3111302/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlBaby": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27089835/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlKids": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26530835/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlLabor": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6703368/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlMorph": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9241341/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlHess": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16517329/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "chlVol": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9197297/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "navOld": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8996304",
+  "checked": "2026-12-31",
+  "status": 200,
+  "ok": true
+ },
+ "navLam": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13038033",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "polNow": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a27d0815-ae6b-4a21-a8f5-564c01e83814&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepBaby": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/469677/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepScalp": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/830877/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepCord": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1130740/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepBehav": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7362050/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepLabor": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1218168/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepDialysis": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11298176/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepArm": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16253473/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepLig": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9523803/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepDeau": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16115971/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepWalk": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32852904/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepShoulder": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21156983/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepDexa": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20814282/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepRat": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19762764/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mepSnail": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12818948/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "ukPrilo": {
+  "url": "https://www.medicines.org.uk/emc/product/15160/smpc",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "citNow": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "citForte": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=801a4f80-397b-46c5-ad3e-a80594e7bda2&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "priloVas": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16723054/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "priloInf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2302379/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "priloEnz": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23530020/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "priloPud": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23612268/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "priloHam": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9523805/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "priloKre": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20338955/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "priloCam": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20529983/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiPrilo": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19112061/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiArm": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9010944/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "paraUs": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20592403/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "paraOnt": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19840499/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "priloIso": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2223362/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiNow": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0eba0bd2-ccb6-4f7e-8d0c-e4b4e6cdce03&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiOld": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10588556/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiKin": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9435991/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiSerum": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8956396/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiRabbit": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8498664/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiHeart": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18485309/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiMolar": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16554198/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiMeta": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21531931/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiKids": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10969438/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiNumb": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18942603/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiMilk": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40467122/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiGate": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19418088/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiCells": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29952644/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiMet": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35291685/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiEye": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10884631/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "artiSpin": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18070786/",
   "checked": "2026-12-31",
   "ok": true
  },

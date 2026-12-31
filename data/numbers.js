@@ -10345,45 +10345,36 @@ const NUMBERS = {
       "name": "Chloroprocaine",
       "class": "Local anesthetic",
       "route": "Injection near nerves, epidural, spinal",
-      "plain": "Chloroprocaine numbs part of the body by blocking its nerves. An enzyme in the blood destroys it within seconds, so the numbness comes on quickly and does not last long.",
+      "plain": "Chloroprocaine numbs part of the body by blocking its nerves. An enzyme in the blood destroys it fast, so the numbness does not last long.",
       "fields": {
         "onset": {
-          "value": "usually within 6 to 12 minutes",
+          "value": "usually 6 to 12",
           "unit": "minutes",
-          "studied": "adults, infiltration, peripheral nerve block, caudal and epidural block on the Nesacaine label; the same figure is printed on the spinal label",
-          "source": "labNes",
-          "quote": "The onset of action with chloroprocaine is rapid (usually within 6 to 12 minutes),",
-          "also": [
-            {
-              "source": "labClo",
-              "quote": "The onset of action with chloroprocaine is rapid (usually 6 to 12 minutes),"
-            }
-          ]
+          "studied": "people given chloroprocaine for infiltration, a nerve block or an epidural, as the label of Nesacaine sums it up for all strengths",
+          "route": "Infiltration, nerve block or epidural",
+          "source": "nesNow",
+          "quote": "The onset of action with chloroprocaine is rapid (usually within 6 to 12 minutes)"
         },
         "duration": {
-          "value": "up to 60 minutes",
+          "value": "up to 60",
           "unit": "minutes",
-          "studied": "adults, infiltration, peripheral nerve block, caudal and epidural block; the label says the figure depends on the amount used and the route",
-          "source": "labNes",
-          "quote": "the duration of anesthesia, depending upon the amount used and the route of administration, may be up to 60 minutes.",
-          "note": [
-            "for spinal block the Clorotekal label prints a mean time to resolution of motor block only inside a table of trial results, so no figure is taken from it here"
-          ]
+          "studied": "people given chloroprocaine for infiltration, a nerve block or an epidural, depending on the amount and the route, as the label of Nesacaine sums it up",
+          "route": "Infiltration, nerve block or epidural",
+          "source": "nesNow",
+          "quote": "the duration of anesthesia, depending upon the amount used and the route of administration, may be up to 60 minutes."
         },
         "half_life": {
           "value": "3.1 ± 1.6, range 1.5 to 6.4",
           "unit": "minutes, apparent half-life in vivo",
-          "studied": "maternal plasma after intrapartum epidural anaesthesia, as the apparent in vivo half-life printed on the spinal label",
-          "source": "labClo",
-          "quote": "the apparent half-life in vivo was found to be 3.1±1.6 min (range 1.5 to 6.4 min)",
+          "studied": "women in labor, measured in their plasma after an epidural",
+          "route": "Epidural",
+          "source": "chlHalf",
+          "quote": "is 3.1 +/- 1.6 min and ranges from 1.5 to 6.4 min.",
           "also": [
             {
-              "source": "labNes",
-              "quote": "The in vitro plasma half-life of chloroprocaine in adults is 21 ± 2 seconds for males and 25 ± 1 seconds for females."
+              "source": "chlHalf",
+              "quote": "after intrapartum epidural anesthesia in obstetric patients."
             }
-          ],
-          "note": [
-            "the second quote is an in vitro plasma hydrolysis half-life, not an in vivo elimination half-life; the same label gives 43 ± 2 seconds in vitro for neonates"
           ],
           "compare": {
             "n": 0.052,
@@ -10395,26 +10386,27 @@ const NUMBERS = {
         "clearance": {
           "value": "not found",
           "note": [
-            "neither the Nesacaine nor the Clorotekal label prints a clearance"
+            "No clearance found in the labels of Nesacaine, Clorotekal and Iheezo or in three studies of blood levels."
           ]
         },
         "volume_of_distribution": {
           "value": "not found",
           "note": [
-            "neither the Nesacaine nor the Clorotekal label prints a volume of distribution"
+            "No volume of distribution found in the labels of Nesacaine, Clorotekal and Iheezo or in three studies of blood levels."
           ]
         },
         "protein_binding": {
           "value": "not found",
           "note": [
-            "both labels discuss protein binding only as the reason fetal/maternal ratios differ between local anaesthetics, and neither prints a figure for chloroprocaine"
+            "The labels discuss protein binding of local anesthetics in general, and no figure for chloroprocaine was found there or in three reviews."
           ]
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the Nesacaine label prints no pKa; the Clorotekal label prints only a solution pH of 3.0 to 4.0 and its osmolality"
-          ]
+          "value": "8.7",
+          "unit": "-",
+          "studied": "the molecule itself, in a table of a review",
+          "source": "navOld",
+          "quote": "2-chloroprocaine ester 8.7"
         },
         "mac": {
           "value": "does not apply",
@@ -10429,105 +10421,99 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "hydrolysis of the ester linkage in plasma by pseudocholinesterase",
+          "value": "split in plasma by the enzyme pseudocholinesterase",
           "unit": "-",
-          "studied": "adults, label statement",
-          "source": "labNes",
-          "quote": "Chloroprocaine is rapidly metabolized in plasma by hydrolysis of the ester linkage by pseudocholinesterase.",
+          "studied": "label statement for all routes",
+          "source": "nesNow",
+          "quote": "Chloroprocaine is rapidly metabolized in plasma by hydrolysis of the ester linkage by pseudocholinesterase."
+        },
+        "elimination": {
+          "value": "mostly in urine, as the breakdown product 2-chloro-4-aminobenzoic acid",
+          "unit": "-",
+          "studied": "volunteers after an intravenous infusion and women in labor after an epidural",
+          "source": "chlUrine",
+          "quote": "Most of the metabolite was recovered in urine.",
           "also": [
             {
-              "source": "labNes",
-              "quote": "The hydrolysis of chloroprocaine results in the production of ß-diethylaminoethanol and 2-chloro-4-aminobenzoic acid,"
+              "source": "chlUrine",
+              "quote": "volunteers who received chloroprocaine by intravenous infusion or from obstetric patients who had epidural anesthesia during labor and delivery."
             }
           ]
         },
-        "elimination": {
-          "value": "renal excretion of the metabolites",
-          "unit": "-",
-          "studied": "adults, label statement about local anaesthetics as a class",
-          "source": "labNes",
-          "quote": "The kidney is the main excretory organ for most local anesthetics and their metabolites."
-        },
         "target": {
-          "value": "nerve membrane sodium conduction; blocks generation and conduction of the nerve impulse",
+          "value": "sodium channels, without preference for one type",
           "unit": "-",
-          "studied": "label mechanism statement",
-          "source": "labNes",
-          "quote": "Chloroprocaine, like other local anesthetics, blocks the generation and the conduction of nerve impulses,",
+          "studied": "review of drugs that block sodium channels",
+          "source": "navLam",
+          "quote": "Chloroprocaine Ester Non-selective",
           "also": [
             {
-              "source": "labClo",
-              "quote": "Clinically, the order of loss of nerve function is as follows: (1) pain, (2) temperature, (3) touch,"
+              "source": "navLam",
+              "quote": "Current sodium channel inhibitors are categorized into three primary classes: local anesthetics, antiarrhythmics, and anticonvulsants"
             }
           ]
         }
       },
       "organs": {
         "heart": {
-          "value": "hypotension and bradycardia are well known effects; toxic blood concentrations depress cardiac conduction and may cause atrioventricular block",
+          "value": "conduction and excitability depressed at toxic blood levels",
           "unit": "-",
-          "studied": "spinal and other regional block, label statements",
-          "source": "labClo",
-          "quote": "Hypotension and bradycardia are well known side effects of all local anesthetics",
-          "also": [
-            {
-              "source": "labNes",
-              "quote": "However, toxic blood concentrations depress cardiac conduction and excitability, which may lead to atrioventricular block"
-            }
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on systemic toxicity after any injection",
+          "source": "nesNow",
+          "quote": "toxic blood concentrations depress cardiac conduction and excitability, which may lead to atrioventricular block and ultimately to cardiac arrest."
         },
         "lungs": {
-          "value": "respiratory depression from block of the respiratory muscles and the diaphragm",
+          "value": "breathing weakened when a spinal block reaches the breathing muscles and the diaphragm",
           "unit": "-",
-          "studied": "spinal block, label statement",
-          "source": "labClo",
-          "quote": "Respiratory depression is induced by the block of the respiratory musculature and the diaphragm.",
-          "also": [
-            {
-              "source": "labNes",
-              "quote": "Depression and coma may occur, possibly progressing ultimately to respiratory arrest."
-            }
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on a high block after the 1% intrathecal solution",
+          "source": "cloroLab",
+          "quote": "Respiratory depression is induced by the block of the respiratory musculature and the diaphragm."
         },
         "brain": {
-          "value": "restlessness, tremors and shivering which may progress to convulsions",
+          "value": "restlessness and tremors at toxic blood levels, which may progress to convulsions",
           "unit": "-",
-          "studied": "systemic toxicity, label statement",
-          "source": "labNes",
-          "quote": "Apparent central stimulation may be manifested as restlessness, tremors and shivering, which may progress to convulsions.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on systemic toxicity after any injection",
+          "source": "nesNow",
+          "quote": "Apparent central stimulation may be manifested as restlessness, tremors and shivering, which may progress to convulsions."
         },
         "liver": {
-          "value": "risk of toxic reactions may be greater in advanced hepatic disease",
+          "value": "toxic reactions may be more likely, because the liver makes the enzyme that breaks the drug down",
           "unit": "-",
-          "studied": "patients with advanced hepatic disease, label statement",
-          "source": "labClo",
-          "quote": "the risk of toxic reactions might be greater in patients with advanced hepatic disease",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with advanced liver disease",
+          "source": "cloroLab",
+          "quote": "the risk of toxic reactions might be greater in patients with advanced hepatic disease"
         },
         "kidney": {
-          "value": "the drug and its metabolites are substantially excreted by the kidney",
+          "value": "toxic reactions may be more likely, because the drug and its breakdown products leave through the kidney",
           "unit": "-",
-          "studied": "label statement under geriatric use",
-          "source": "labClo",
-          "quote": "This drug and its metabolites are known to be substantially excreted by the kidney,",
-          "direction": "drug"
-        },
-        "uterus": {
-          "value": "crosses the placenta rapidly; maternal hypotension has resulted from regional anaesthesia",
-          "unit": "-",
-          "studied": "obstetrics, label statements",
-          "source": "labNes",
-          "quote": "Local anesthetics rapidly cross the placenta, and when used for epidural, paracervical, pudendal or caudal block anesthesia,",
+          "direction": "drug",
+          "studied": "patients with impaired kidney function",
+          "source": "nesNow",
+          "quote": "the risk of toxic reactions to this drug may be greater in patients with impaired renal function.",
           "also": [
             {
-              "source": "labClo",
-              "quote": "Maternal hypotension has resulted from regional anesthesia."
+              "source": "nesNow",
+              "quote": "This drug and its metabolites are known to be substantially excreted by the kidney"
             }
-          ],
-          "direction": "pregnancy"
+          ]
+        },
+        "uterus": {
+          "value": "no significant effect on contractions",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "19 women in labor with a 0.75% epidural infusion",
+          "source": "chlLabor",
+          "quote": "None of the three local anesthetics used had any significant effect on baseline fetal heart rate or uterine activity.",
+          "also": [
+            {
+              "source": "chlLabor",
+              "quote": "followed by an infusion of 0.75% at a rate of 27 ml/hr."
+            }
+          ]
         }
       }
     },
@@ -10536,101 +10522,65 @@ const NUMBERS = {
       "name": "Mepivacaine",
       "class": "Local anesthetic",
       "route": "Injection near nerves, epidural, dental infiltration",
-      "plain": "Mepivacaine is an injected numbing drug used by dentists and for nerve blocks. It numbs a small area for about as long as a short operation lasts, and it works without adrenaline added to it.",
+      "plain": "Mepivacaine is an injected numbing drug used by dentists and for nerve blocks. It works without epinephrine and usually lasts long enough for an operation of two hours or so.",
       "fields": {
         "onset": {
-          "value": "30 to 120 seconds in the upper jaw; 1 to 4 minutes in the lower jaw",
-          "unit": "from injection",
-          "studied": "dental patients, submucosal infiltration in the upper jaw and inferior alveolar nerve block in the lower jaw, onset of anaesthesia",
+          "value": "0.5 to 2 in the upper jaw, 1 to 4 in the lower jaw",
+          "unit": "minutes",
+          "studied": "dental patients given the 3% solution or the 2% solution with levonordefrin, as the dental label sums it up",
+          "route": "Dental injection",
           "source": "dmMepDent",
-          "quote": "The onset of action is rapid (30 to 120 seconds in the upper jaw; 1 to 4 minutes in the lower jaw)",
-          "note": [
-            "the 12/2023 injection label for nerve block and epidural use prints no onset figure"
-          ]
+          "quote": "The onset of action is rapid (30 to 120 seconds in the upper jaw; 1 to 4 minutes in the lower jaw)"
         },
         "duration": {
-          "value": "anaesthesia adequate for 2 to 2 1/2 hours of surgery; 20 minutes of operating anaesthesia in the upper jaw with the 3 percent dental solution",
-          "unit": "from injection",
-          "studied": "adults, surgical anaesthesia, block not stated on the injection label; the dental figure is for the plain 3 percent dental solution",
-          "source": "labMep2",
-          "quote": "Mepivacaine will normally provide anesthesia which is adequate for 2 to 2 1/2 hours of surgery.",
-          "also": [
-            {
-              "source": "dmMepDent",
-              "quote": "CARBOCAINE 3% (30 mg/mL) injection will ordinarily provide operating anesthesia of 20 minutes in the upper jaw"
-            }
-          ],
-          "note": [
-            "the dental label prints a longer figure for the lower jaw and longer figures again for the 2 percent solution with a vasoconstrictor"
-          ]
+          "value": "2 to 2.5",
+          "unit": "hours of surgery",
+          "studied": "people given the 1 to 2% solution by infiltration, nerve block or epidural, as the label sums it up for all of them",
+          "route": "Infiltration, nerve block or epidural",
+          "source": "polNow",
+          "quote": "Mepivacaine will normally provide anesthesia which is adequate for 2 to 2 1/2 hours of surgery."
         },
         "half_life": {
-          "value": "1.9 to 3.2 hours in adults; 8.7 to 9 hours in neonates",
-          "unit": "half-life, the label does not say elimination or terminal",
-          "studied": "adults and neonates, label pharmacokinetics statement",
-          "source": "labMep2",
-          "quote": "The half-life of CARBOCAINE in adults is 1.9 to 3.2 hours and in neonates 8.7 to 9 hours.",
-          "also": [
-            {
-              "source": "burm97",
-              "quote": "The terminal half-life (t1/2,Z) and mean residence time (MRT) of R(-)-mepivacaine (t1/2,Z = 113 +/- 17 min; MRT = 131 +/- 15 min)",
-              "note": "this figure is for R(-)-mepivacaine alone after an intravenous dose of the racemate in 10 volunteers, not the label's adult or neonate half-life"
-            }
-          ],
-          "compare": {
-            "n": 2.55,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes",
-            "why": "midpoint of the adult range printed on the label"
-          }
+          "value": "1.9 to 3.2 in adults, 8.7 to 9 in newborns",
+          "unit": "hours",
+          "studied": "adults and newborns, label statement that does not name the route",
+          "source": "polNow",
+          "quote": "The half-life of POLOCAINE-MPF in adults is 1.9 to 3.2 hours and in neonates 8.7 to 9 hours."
         },
         "clearance": {
-          "value": "0.79",
-          "unit": "L/min, total plasma clearance of R(-)-mepivacaine",
-          "studied": "10 healthy volunteers, racemic mepivacaine hydrochloride 60 mg over a 10-minute intravenous infusion; converted on an assumed 70 kg adult",
+          "value": "0.79 and 0.35",
+          "unit": "L/min, for the R and S mirror image forms",
+          "studied": "10 healthy volunteers after an intravenous infusion of the mixture",
+          "route": "Intravenous",
           "source": "burm97",
-          "quote": "total plasma clearance [CL] = 0.79 +/- 0.12 L/min; volume of distribution at steady state [VSS] = 103 +/- 14 L",
+          "quote": "(total plasma clearance [CL] = 0.79 +/- 0.12 L/min; volume of distribution at steady state [VSS] = 103 +/- 14 L)",
           "also": [
             {
               "source": "burm97",
               "quote": "those of S(+)-mepivacaine (CL = 0.35 +/- 0.06 L/min; Vss = 57 +/- 7 L"
             }
-          ],
-          "compare": {
-            "n": 11.3,
-            "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "no",
-            "why": "the figure is for the R(-) enantiomer alone, not for racemic mepivacaine, and the weight used for the conversion is assumed, not measured"
-          }
+          ]
         },
         "volume_of_distribution": {
-          "value": "103",
-          "unit": "L, volume of distribution at steady state for R(-)-mepivacaine",
-          "studied": "10 healthy volunteers, racemic mepivacaine hydrochloride 60 mg over a 10-minute intravenous infusion; converted on an assumed 70 kg adult",
+          "value": "103 and 57",
+          "unit": "L at steady state, for the R and S mirror image forms",
+          "studied": "10 healthy volunteers after an intravenous infusion of the mixture",
+          "route": "Intravenous",
           "source": "burm97",
-          "quote": "total plasma clearance [CL] = 0.79 +/- 0.12 L/min; volume of distribution at steady state [VSS] = 103 +/- 14 L",
-          "compare": {
-            "n": 1.47,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "no",
-            "why": "the figure is for the R(-) enantiomer alone, not for racemic mepivacaine, and the weight used for the conversion is assumed, not measured"
-          }
-        },
-        "protein_binding": {
-          "value": "approximately 75",
-          "unit": "percent bound to plasma proteins",
-          "studied": "adults, label pharmacokinetics statement",
-          "source": "labMep2",
-          "quote": "Mepivacaine is approximately 75% bound to plasma proteins.",
+          "quote": "(total plasma clearance [CL] = 0.79 +/- 0.12 L/min; volume of distribution at steady state [VSS] = 103 +/- 14 L)",
           "also": [
             {
               "source": "burm97",
-              "quote": "The unbound fraction of R(-)-mepivacaine (mean +/- SD: 35.6% +/- 4.5%) was larger (P < 0.0001) than that of S(+)-mepivacaine (25.1% +/- 4.6%)."
+              "quote": "those of S(+)-mepivacaine (CL = 0.35 +/- 0.06 L/min; Vss = 57 +/- 7 L"
             }
-          ],
+          ]
+        },
+        "protein_binding": {
+          "value": "about 75",
+          "unit": "percent bound",
+          "studied": "human plasma, label statement",
+          "source": "polNow",
+          "quote": "Mepivacaine is approximately 75% bound to plasma proteins.",
           "compare": {
             "n": 75,
             "unit": "percent bound",
@@ -10639,129 +10589,130 @@ const NUMBERS = {
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the 12/2023 injection label and the dental label print no pKa; the Strichartz 1990 abstract prints only class ranges for ester-linked and amide-linked agents and no figure for mepivacaine, so nothing was taken from it"
-          ]
+          "value": "7.6",
+          "unit": "-",
+          "studied": "the molecule itself, in a table of a review",
+          "source": "navOld",
+          "quote": "Mepivacaine amide 7.6"
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "injected local anaesthetic, no minimum alveolar concentration"
+            "Mepivacaine is injected, so it has no minimum alveolar concentration."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "injected local anaesthetic, no blood/gas partition coefficient"
+            "Mepivacaine is injected and not breathed in as a vapor."
           ]
         },
         "metabolism": {
-          "value": "hepatic, by hydroxylation and N-demethylation; not broken down by plasma esterases",
+          "value": "broken down by the liver, not by enzymes in the blood",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics statement",
-          "source": "labMep2",
-          "quote": "The liver is the principal site of metabolism,",
+          "studied": "label statement, with no group named",
+          "source": "polNow",
+          "quote": "The liver is the principal site of metabolism, with over 50% of the administered dose being excreted into the bile as metabolites.",
           "also": [
             {
-              "source": "labMep2",
-              "quote": "It has been shown that hydroxylation and N-demethylation, which are detoxification reactions,"
+              "source": "polNow",
+              "quote": "Mepivacaine is not detoxified by the circulating plasma esterases."
             }
-          ],
-          "note": [
-            "the same label states \"Mepivacaine is not detoxified by the circulating plasma esterases.\", in a sentence not quoted here"
           ]
         },
         "elimination": {
-          "value": "5 to 10 percent excreted unchanged in the urine; over 50 percent of the dose excreted into the bile",
+          "value": "through the kidney, with 5 to 10% as unchanged drug",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics statement",
-          "source": "dmMepDent",
-          "quote": "CARBOCAINE is rapidly metabolized, with only a small percentage of the anesthetic (5 to 10 percent) being excreted unchanged in the urine.",
+          "studied": "label statement, with no group named",
+          "source": "polNow",
+          "quote": "The principal route of excretion is via the kidney.",
           "also": [
             {
-              "source": "dmMepDent",
-              "quote": "The liver is the principal site of metabolism, with over 50 percent of the administered dose being excreted into the bile"
+              "source": "polNow",
+              "quote": "with only a small percentage of the anesthetic (5 to 10%) being excreted unchanged in the urine."
             }
           ]
         },
         "target": {
-          "value": "the nerve membrane: blocks the generation and the conduction of nerve impulses",
+          "value": "sodium channels",
           "unit": "-",
-          "studied": "label mechanism statement",
-          "source": "labMep2",
-          "quote": "Mepivacaine blocks the generation and the conduction of nerve impulses",
+          "studied": "review of drugs that block sodium channels",
+          "source": "navLam",
+          "quote": "The local anesthetics include lidocaine, bupivacaine, ropivacaine, levobupivacaine, mepivacaine, prilocaine, procaine, tetracaine, and chloroprocaine.",
           "also": [
             {
-              "source": "dmMepDent",
-              "quote": "CARBOCAINE stabilizes the neuronal membrane and prevents the initiation and transmission of nerve impulses,"
+              "source": "navLam",
+              "quote": "Current sodium channel inhibitors are categorized into three primary classes: local anesthetics, antiarrhythmics, and anticonvulsants"
             }
-          ],
-          "note": [
-            "neither label names the voltage-gated sodium channel"
           ]
         }
       },
       "organs": {
         "heart": {
-          "value": "myocardial contractility depressed and peripheral vasodilation at toxic blood concentrations",
+          "value": "conduction and strength of the heartbeat reduced at toxic blood levels",
           "unit": "-",
-          "studied": "adults, label warning on systemic toxicity",
-          "source": "labMep2",
-          "quote": "In addition, myocardial contractility is depressed and peripheral vasodilation occurs,",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on systemic toxicity after any injection",
+          "source": "polNow",
+          "quote": "toxic blood concentrations depress cardiac conduction and excitability, which may lead to atrioventricular block and ultimately to cardiac arrest.",
+          "also": [
+            {
+              "source": "polNow",
+              "quote": "myocardial contractility is depressed and peripheral vasodilation occurs"
+            }
+          ]
         },
         "lungs": {
-          "value": "cardiorespiratory depression progressing to respiratory arrest in systemic toxicity",
+          "value": "breathing may fail in severe poisoning and when a block climbs too high",
           "unit": "-",
-          "studied": "adults, label warning on systemic toxicity",
-          "source": "labMep2",
-          "quote": "CNS or cardiorespiratory depression and coma, progressing ultimately to respiratory arrest",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on systemic toxicity and on accidental injection into the spinal fluid",
+          "source": "polNow",
+          "quote": "central nervous system or cardiorespiratory depression and coma, progressing ultimately to respiratory arrest.",
+          "also": [
+            {
+              "source": "polNow",
+              "quote": "respiratory paralysis or underventilation due to cephalad extension of the motor level of anesthesia have occurred."
+            }
+          ]
         },
         "brain": {
-          "value": "restlessness, tremors and shivering progressing to convulsions",
+          "value": "restlessness, tremors and shivering at toxic blood levels, going on to convulsions",
           "unit": "-",
-          "studied": "adults, label warning on central nervous system toxicity",
-          "source": "labMep2",
-          "quote": "Apparent CNS stimulation is manifested as restlessness, tremors, and shivering, progressing to convulsions",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on systemic toxicity after any injection",
+          "source": "polNow",
+          "quote": "restlessness, tremors, and shivering, progressing to convulsions"
         },
         "liver": {
-          "value": "metabolised by the liver, so reduced dosing and closer monitoring are advised in hepatic impairment",
+          "value": "slower breakdown and a higher risk of toxic levels",
           "unit": "-",
-          "studied": "adults with hepatic impairment, label statement",
-          "source": "labMep2",
-          "quote": "Amide-type local anesthetics, such as mepivacaine, are metabolized by the liver.",
-          "also": [
-            {
-              "source": "labMep2",
-              "quote": "consider reduced dosing and increased monitoring for mepivacaine systemic toxicity"
-            }
-          ],
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people with severe liver disease, label statement",
+          "source": "polNow",
+          "quote": "Patients with severe hepatic impairment, because of their inability to metabolize local anesthetics normally, are at a greater risk of developing toxic plasma concentrations"
         },
         "kidney": {
-          "value": "substantially excreted by the kidney, so impaired renal function raises the risk of toxic reactions",
+          "value": "unwanted effects may be more likely, because much of the drug leaves through the kidney",
           "unit": "-",
-          "studied": "adults with impaired renal function, label statement",
-          "source": "labMep2",
-          "quote": "Mepivacaine is known to be substantially excreted by the kidney",
-          "direction": "drug"
-        },
-        "uterus": {
-          "value": "crosses the placenta rapidly, by passive diffusion; continuous fetal heart rate monitoring advised",
-          "unit": "-",
-          "studied": "obstetric use, label labor and delivery section",
-          "source": "labMep2",
-          "quote": "Mepivacaine appears to cross the placenta by passive diffusion.",
+          "direction": "drug",
+          "studied": "people with kidney disease, label statement",
+          "source": "polNow",
+          "quote": "Mepivacaine is known to be substantially excreted by the kidney,",
           "also": [
             {
-              "source": "labMep2",
-              "quote": "The fetal heart rate should be monitored continuously, and electronic fetal monitoring is highly advisable."
+              "source": "polNow",
+              "quote": "and the risk of adverse reactions to this drug may be greater in patients with renal impairment."
             }
-          ],
-          "direction": "pregnancy"
+          ]
+        },
+        "uterus": {
+          "value": "contractions may change",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "women given an epidural, caudal, paracervical or pudendal block with local anesthetics, label statement",
+          "source": "polNow",
+          "quote": "Epidural, paracervical, caudal, or pudendal anesthesia may alter the forces of parturition through changes in uterine contractility or maternal expulsive efforts."
         }
       }
     },
@@ -10770,88 +10721,69 @@ const NUMBERS = {
       "name": "Prilocaine",
       "class": "Local anesthetic",
       "route": "Injection near nerves, dental infiltration, on the skin in a cream",
-      "plain": "Prilocaine numbs a small area when injected, and it is one of the two numbing drugs in the cream put on the skin before a needle. One of the things it breaks down into can change the blood pigment that carries oxygen, so it is used sparingly in babies.",
+      "plain": "Prilocaine numbs teeth and gums when a dentist injects it, and it is one of the two drugs in a cream that numbs skin before a needle. One of its breakdown products can change hemoglobin so that it no longer carries oxygen, and small babies are more at risk.",
       "fields": {
         "onset": {
-          "value": "averages less than 2 minutes for infiltration; averages less than three minutes for nerve block",
-          "unit": "from injection",
-          "studied": "dental patients, 4 percent prilocaine plain, infiltration and inferior alveolar nerve block, onset of anaesthesia",
-          "source": "priloLab",
+          "value": "under 2 for infiltration, under 3 for a nerve block in the lower jaw",
+          "unit": "minutes, on average",
+          "studied": "dental patients given the 4% solution without epinephrine",
+          "route": "Dental injection",
+          "source": "citNow",
           "quote": "the time of onset of anesthesia averages less than 2 minutes",
           "also": [
             {
-              "source": "priloLab",
-              "quote": "the time of onset of 4% Citanest Plain Dental Injection averages less than three minutes"
+              "source": "citNow",
+              "quote": "averages less than three minutes with an average duration of soft tissue anesthesia of approximately 2 1/2 hours."
             }
           ]
         },
         "duration": {
-          "value": "pulpal anaesthesia approximately 10 minutes with maxillary infiltration; soft tissue anaesthesia approximately 2 hours after infiltration",
-          "unit": "from injection",
-          "studied": "dental patients, 4 percent prilocaine plain; pulpal anaesthesia and soft tissue anaesthesia measured separately",
-          "source": "priloLab",
-          "quote": "provides a duration of pulpal anesthesia of approximately 10 minutes in maxillary infiltration injections",
+          "value": "about 2 after infiltration, about 2.5 after a nerve block in the lower jaw",
+          "unit": "hours of numb lips and gums, on average",
+          "studied": "dental patients given the 4% solution without epinephrine",
+          "route": "Dental injection",
+          "source": "citNow",
+          "quote": "with an average duration of soft tissue anesthesia of approximately 2 hours.",
           "also": [
             {
-              "source": "priloLab",
-              "quote": "an average duration of soft tissue anesthesia of approximately 2 hours"
+              "source": "citNow",
+              "quote": "with an average duration of soft tissue anesthesia of approximately 2 1/2 hours."
             }
-          ],
-          "note": [
-            "the same label prints a longer soft tissue duration after inferior alveolar nerve block than after infiltration; for the periodontal gel the Oraqix label prints a separate, much shorter figure"
           ]
         },
         "half_life": {
-          "value": "approximately 10 to 150 minutes, mean 70",
-          "unit": "elimination half-life",
-          "studied": "13 subjects, as reported in the lidocaine and prilocaine cream label's pharmacokinetics section",
+          "value": "about 10 to 150, mean 70",
+          "unit": "minutes",
+          "studied": "13 people, reported on the label of the lidocaine and prilocaine cream",
           "source": "dmEmla",
-          "quote": "The elimination half-life of prilocaine is approximately 10 to 150 minutes (mean 70, ±48 SD, n=13).",
-          "disagree": [
-            {
-              "source": "dmOraqix",
-              "value": "2.8 hours, range 2.0 to 5.7 hours, terminal half-life",
-              "quote": "The mean (±SD) terminal prilocaine half-life was 2.8 (±1.0) hours, ranging between 2.0 to 5.7 h.",
-              "note": "measured after periodontal gel application, where absorption from the pocket goes on after dosing, so the terminal slope is longer than the intravenous figure"
-            }
-          ],
-          "compare": {
-            "n": 1.17,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes",
-            "why": "mean of 70 minutes converted to hours"
-          }
+          "quote": "The elimination half-life of prilocaine is approximately 10 to 150 minutes (mean 70, ±48 SD, n=13)."
         },
         "clearance": {
-          "value": "2.37",
-          "unit": "L/min, systemic clearance",
-          "studied": "intravenous administration, as reported in the Oraqix label's pharmacokinetics section; converted on an assumed 70 kg adult",
-          "source": "dmOraqix",
-          "quote": "Lidocaine and prilocaine have systemic clearances of 0.95 and 2.37 L/min, respectively",
+          "value": "38, range 18 to 64",
+          "unit": "mL/kg/min",
+          "studied": "13 people, reported on the label of the lidocaine and prilocaine cream",
+          "source": "dmEmla",
+          "quote": "The systemic clearance is 18 to 64 mL/min/kg (mean 38, ±15 SD, n=13).",
           "also": [
             {
               "source": "dmEmla",
-              "quote": "The systemic clearance is 18 to 64 mL/min/kg (mean 38, ±15 SD, n=13)."
+              "quote": "The elimination half-life of prilocaine is approximately 10 to 150 minutes (mean 70, ±48 SD, n=13)."
             }
           ],
           "compare": {
-            "n": 33.9,
+            "n": 38,
             "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "yes",
-            "why": "70 kg assumed for the conversion; the cream label's own independent mean agrees closely"
-          },
-          "note": [
-            "the sentence quoted from the cream label does not itself name prilocaine; it follows the prilocaine half-life sentence in that section"
-          ]
+            "converted": false,
+            "comparable": "yes"
+          }
         },
         "volume_of_distribution": {
-          "value": "156",
-          "unit": "L at steady state, for a 60 kg person as printed",
-          "studied": "intravenous administration, as reported in the Oraqix label's pharmacokinetics section, for a 60 kg person",
-          "source": "dmOraqix",
-          "quote": "mean volume of distribution (for 60 kg person) at steady state for lidocaine and prilocaine were 90 L and 156 L",
+          "value": "2.6, range 0.7 to 4.4",
+          "unit": "L/kg at steady state",
+          "studied": "13 people given the drug intravenously, reported on the label of the lidocaine and prilocaine cream",
+          "route": "Intravenous",
+          "source": "dmEmla",
+          "quote": "When each drug is administered intravenously, the steady-state volume of distribution is",
           "also": [
             {
               "source": "dmEmla",
@@ -10861,169 +10793,134 @@ const NUMBERS = {
           "compare": {
             "n": 2.6,
             "unit": "L/kg",
-            "converted": true,
-            "comparable": "yes",
-            "why": "156 L divided by the 60 kg the label prints; the cream label's own mean agrees"
+            "converted": false,
+            "comparable": "yes"
           }
         },
         "protein_binding": {
           "value": "55",
-          "unit": "percent bound to plasma proteins",
-          "studied": "at 0.5 to 1.0 mg/mL; binding varies with concentration, label pharmacokinetics statement",
-          "source": "priloLab",
-          "quote": "At 0.5 to 1.0 mg/mL, it is 55% protein bound.",
+          "unit": "percent bound",
+          "studied": "plasma, label statement, and binding may change with the concentration",
+          "source": "citNow",
+          "quote": "it is 55% protein bound.",
           "also": [
             {
-              "source": "dmEmla",
-              "quote": "Prilocaine is 55% bound to plasma proteins."
-            }
-          ],
-          "disagree": [
-            {
-              "source": "dmOraqix",
-              "value": "40 percent bound",
-              "quote": "with a protein binding of 70% and 40%, respectively."
+              "source": "citNow",
+              "quote": "the plasma binding of prilocaine may be dependent on drug concentration."
             }
           ],
           "compare": {
             "n": 55,
             "unit": "percent bound",
             "converted": false,
-            "comparable": "yes",
-            "why": "binding varies with concentration, as the same label says"
+            "comparable": "yes"
           }
         },
         "pka": {
           "value": "7.89",
-          "unit": "pKa",
-          "studied": "Oraqix label description section",
+          "unit": "-",
+          "studied": "the molecule itself, on the label of the dental gel",
           "source": "dmOraqix",
           "quote": "The pKa of prilocaine is 7.89."
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "injected and topical local anaesthetic, no minimum alveolar concentration"
+            "Prilocaine is injected or put on the skin, so it has no minimum alveolar concentration."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "injected and topical local anaesthetic, no blood/gas partition coefficient"
+            "Prilocaine is not breathed in as a vapor."
           ]
         },
         "metabolism": {
-          "value": "metabolised in both the liver and the kidney; amide hydrolysis yields ortho-toluidine, which makes methaemoglobin",
+          "value": "broken down in the liver and the kidney, not by enzymes in the blood plasma",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics statement",
-          "source": "priloLab",
+          "studied": "label statement, with no group named",
+          "source": "citNow",
           "quote": "Prilocaine is metabolized in both the liver and the kidney and excreted via the kidney.",
           "also": [
             {
-              "source": "priloLab",
-              "quote": "Hydrolysis of prilocaine by amidases yields ortho-toluidine and Npropylalanine."
+              "source": "citNow",
+              "quote": "It is not metabolized by plasma esterases."
+            },
+            {
+              "source": "citNow",
+              "quote": "Hydrolysis of prilocaine by amidases yields ortho-toluidine"
             }
-          ],
-          "note": [
-            "the same label states \"O-toluidine has been found to produce methemoglobin, both in vitro and in vivo\"; it also states \"It is not metabolized by plasma esterases.\""
           ]
         },
         "elimination": {
-          "value": "renal",
+          "value": "through the kidney",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics statement",
-          "source": "priloLab",
-          "quote": "Prilocaine is metabolized in both the liver and the kidney and excreted via the kidney.",
-          "also": [
-            {
-              "source": "dmOraqix",
-              "quote": "Prilocaine is split at the amide linkage to o-toluidine, which is converted further to 4- and 6- hydroxytoluidine."
-            }
-          ]
+          "studied": "label statement, with no group named",
+          "source": "citNow",
+          "quote": "Prilocaine is metabolized in both the liver and the kidney and excreted via the kidney."
         },
         "target": {
-          "value": "the neuronal membrane: inhibits the ionic fluxes needed to start and conduct an impulse",
+          "value": "sodium channels",
           "unit": "-",
-          "studied": "label mechanism statement",
-          "source": "priloLab",
-          "quote": "stabilizes the neuronal membrane by inhibiting the ionic fluxes required for the initiation and conduction of impulses",
-          "note": [
-            "the label does not name the voltage-gated sodium channel"
-          ]
+          "studied": "label of the dental gel with lidocaine and prilocaine",
+          "source": "dmOraqix",
+          "quote": "Both lidocaine and prilocaine block sodium ion channels required for the initiation and conduction of neuronal impulses"
         }
       },
       "organs": {
         "heart": {
-          "value": "bradycardia and hypotension in systemic toxicity; changes in cardiac output and peripheral resistance",
+          "value": "slow heartbeat, low blood pressure and collapse at high blood levels",
           "unit": "-",
-          "studied": "adults, label statement on excessive blood levels",
-          "source": "priloLab",
-          "quote": "Cardiovascular manifestations are usually depressant and are characterized by bradycardia, hypotension,",
-          "also": [
-            {
-              "source": "priloLab",
-              "quote": "Excessive blood levels may cause changes in cardiac output, total peripheral resistance, and mean arterial pressure."
-            }
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "dental patients, label statement on systemic toxicity",
+          "source": "citNow",
+          "quote": "Cardiovascular manifestations are usually depressant and are characterized by bradycardia, hypotension, and cardiovascular collapse"
         },
         "lungs": {
-          "value": "drowsiness merging into unconsciousness and respiratory arrest can be the first sign of toxicity",
+          "value": "breathing may weaken and stop in severe poisoning",
           "unit": "-",
-          "studied": "adults, label warning on systemic toxicity",
-          "source": "priloLab",
-          "quote": "the first manifestation of toxicity may be drowsiness merging into unconsciousness and respiratory arrest.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "dental patients, label statement on systemic toxicity",
+          "source": "citNow",
+          "quote": "unconsciousness, respiratory depression, and arrest."
         },
         "brain": {
-          "value": "convulsive threshold reported at an arterial blood level of 20 in the rhesus monkey, in the units the label prints",
+          "value": "excited or dulled at high blood levels, with twitching, tremors and convulsions in some cases",
           "unit": "-",
-          "studied": "rhesus monkey, arterial blood level at the threshold for convulsive activity, as reported on the label",
-          "source": "priloLab",
-          "quote": "In the rhesus monkey, arterial blood levels of 20 mg/mL have been shown to be the threshold for convulsive activity.",
+          "direction": "organ",
+          "studied": "dental patients, label statement on systemic toxicity",
+          "source": "citNow",
+          "quote": "CNS manifestations are excitatory and/or depressant and may be characterized by",
           "also": [
             {
-              "source": "priloLab",
-              "quote": "CNS manifestations are excitatory and/or depressant and may be characterized by lightheadedness, nervousness,"
+              "source": "citNow",
+              "quote": "twitching, tremors, convulsions, unconsciousness, respiratory depression, and arrest."
             }
-          ],
-          "direction": "organ",
-          "note": [
-            "the unit is printed as mg/mL on the label; it is quoted here as printed and not corrected"
           ]
         },
         "liver": {
-          "value": "the label advises caution in hepatic disease, because amide local anaesthetics are metabolised by the liver",
+          "value": "higher risk of toxic blood levels",
           "unit": "-",
-          "studied": "patients with hepatic disease, label precaution",
-          "source": "priloLab",
-          "quote": "prilocaine should be used with caution in patients with hepatic disease.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people with severe liver disease, label statement",
+          "source": "citNow",
+          "quote": "Patients with severe hepatic disease, because of their inability to metabolize local anesthetics normally, are at greater risk of developing toxic plasma concentrations."
         },
         "kidney": {
-          "value": "renal as well as hepatic dysfunction may alter prilocaine kinetics, because the kidney also metabolises it",
+          "value": "the way the body handles the drug may change",
           "unit": "-",
-          "studied": "patients with hepatic or renal dysfunction, label precaution",
-          "source": "priloLab",
-          "quote": "Because prilocaine is metabolized in both the liver and kidneys, hepatic and renal dysfunction may alter prilocaine kinetics.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people whose kidneys or liver work poorly, label statement",
+          "source": "citNow",
+          "quote": "hepatic and renal dysfunction may alter prilocaine kinetics."
         },
         "uterus": {
-          "value": "crosses the placenta, presumably by passive diffusion; no adequate studies in pregnant women",
+          "value": "the drug crosses the placenta",
           "unit": "-",
-          "studied": "obstetric use, label pregnancy section",
-          "source": "priloLab",
-          "quote": "Prilocaine crosses the blood-brain and placental barriers, presumably by passive diffusion.",
-          "also": [
-            {
-              "source": "priloLab",
-              "quote": "There are, however, no adequate and well-controlled studies in pregnant women."
-            }
-          ],
           "direction": "pregnancy",
-          "note": [
-            "the same label names infants under 6 months of age as more susceptible to methaemoglobinaemia, and says \"It is not known whether this drug is excreted in human milk.\""
-          ]
+          "studied": "label statement, with no group named",
+          "source": "citNow",
+          "quote": "Prilocaine crosses the blood-brain and placental barriers, presumably by passive diffusion."
         }
       }
     },
@@ -11032,229 +10929,181 @@ const NUMBERS = {
       "name": "Articaine",
       "class": "Local anesthetic",
       "route": "Injection in the mouth",
-      "plain": "Articaine is the numbing injection most dentists reach for. Enzymes in the blood take it apart soon after it is given, so it leaves the body quickly.",
+      "plain": "Articaine is a numbing injection for teeth and gums, given with epinephrine. Enzymes in the blood take it apart soon after it gets there, so it leaves the body quickly.",
       "fields": {
         "onset": {
-          "value": "within 1 to 9 minutes",
-          "unit": "from injection",
-          "studied": "dental patients, submucosal infiltration and nerve block with Septocaine (articaine with epinephrine); the label does not split onset by block",
-          "source": "labArt",
-          "quote": "The onset of anesthesia has been shown to be within 1 to 9 minutes of injection of SEPTOCAINE.",
-          "also": [
-            {
-              "source": "labArt",
-              "quote": "articaine reaches peak blood concentration about 25 minutes after a single dose injection"
-            }
-          ]
+          "value": "1 to 9",
+          "unit": "minutes",
+          "studied": "dental patients given the 4% solution with epinephrine by infiltration or nerve block, as the label sums it up",
+          "route": "Dental injection",
+          "source": "artiNow",
+          "quote": "The onset of anesthesia has been shown to be within 1 to 9 minutes of injection of SEPTOCAINE."
         },
         "duration": {
-          "value": "approximately 1 hour for infiltration; up to approximately 2 hours for nerve block",
-          "unit": "from injection",
-          "studied": "dental patients, Septocaine (articaine with epinephrine), complete anaesthesia, infiltration against nerve block",
-          "source": "labArt",
+          "value": "about 1 after infiltration, up to about 2 after a nerve block",
+          "unit": "hours of complete numbness",
+          "studied": "dental patients given the 4% solution with epinephrine, label statement",
+          "route": "Dental injection",
+          "source": "artiNow",
           "quote": "Complete anesthesia lasts approximately 1 hour for infiltrations and up to approximately 2 hours for nerve block."
         },
         "half_life": {
-          "value": "43.8 minutes with epinephrine 1:100,000 and 44.4 minutes with epinephrine 1:200,000",
-          "unit": "elimination half-life",
-          "studied": "adults, submucosal injection of 476 mg of articaine, label excretion section",
-          "source": "labArt",
-          "quote": "At the dose of 476 mg of articaine, the elimination half-life was 43.8 minutes and 44.4 minutes",
-          "disagree": [
-            {
-              "source": "vree97",
-              "value": "2.19 hours, elimination half-life after epidural injection",
-              "quote": "elimination half life (t 1/2 beta; 2.19 +/- 0.98 h), which are all the same for both compounds.",
-              "note": "five patients dosed epidurally; absorption from the epidural space goes on after dosing, and the same slope was found for the metabolite"
-            }
-          ],
-          "compare": {
-            "n": 0.73,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes",
-            "why": "43.8 minutes converted to hours; the dental route is the usual adult one for this drug"
-          },
+          "value": "43.8 with epinephrine 1:100,000, 44.4 with 1:200,000",
+          "unit": "minutes",
+          "studied": "people given nearly the highest dose of the 4% solution by dental injection, label statement",
+          "route": "Dental injection",
+          "source": "artiNow",
+          "quote": "the elimination half-life was 43.8 minutes and 44.4 minutes for articaine solution containing epinephrine 1:100,000 and 1:200,000, respectively.",
           "also": [
             {
-              "source": "labArt",
-              "quote": "for articaine solution containing epinephrine 1:100,000 and 1:200,000, respectively."
+              "source": "artiNow",
+              "quote": "Following intraoral administration of a near maximum dose"
             }
           ]
         },
         "clearance": {
           "value": "103",
-          "unit": "L/h, total body clearance",
-          "studied": "five patients, 600 mg articaine epidurally; converted on an assumed 70 kg adult",
+          "unit": "L/h",
+          "studied": "five patients after an epidural injection",
+          "route": "Epidural",
           "source": "vree97",
-          "quote": "The total body clearance of articaine (103 +/- 57 L h-1) is 10 times higher than that of the metabolite articainic acid",
-          "compare": {
-            "n": 24.5,
-            "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "no",
-            "why": "an apparent clearance derived after epidural injection rather than after an intravenous dose, and the weight used for the conversion is assumed, not measured"
-          },
-          "note": [
-            "the Septocaine label prints no clearance figure"
+          "quote": "The total body clearance of articaine (103 +/- 57 L h-1)",
+          "also": [
+            {
+              "source": "vree97",
+              "quote": "in five patients after epidural administration"
+            }
           ]
         },
         "volume_of_distribution": {
           "value": "329",
-          "unit": "L, V beta",
-          "studied": "five patients, 600 mg articaine epidurally; converted on an assumed 70 kg adult",
+          "unit": "L, called V beta in the study",
+          "studied": "five patients after an epidural injection",
+          "route": "Epidural",
           "source": "vree97",
           "quote": "(V beta) are 10 times higher for the parent drug than for the metabolite ((329 +/- 212 L compared with 38.4 +/- 7.5 L, respectively",
-          "compare": {
-            "n": 4.7,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "no",
-            "why": "an apparent volume derived after epidural injection rather than after an intravenous dose, and the weight used for the conversion is assumed, not measured"
-          },
-          "note": [
-            "the Septocaine label prints no volume of distribution"
+          "also": [
+            {
+              "source": "vree97",
+              "quote": "in five patients after epidural administration"
+            }
           ]
         },
         "protein_binding": {
-          "value": "approximately 60 to 80",
-          "unit": "percent bound to human serum albumin and gamma-globulins at 37 degrees C in vitro",
-          "studied": "human serum in vitro at 37 degrees C, label distribution section",
-          "source": "labArt",
-          "quote": "Approximately 60 to 80% of articaine HCl is bound to human serum albumin and y-globulins at 37°C in vitro.",
-          "compare": {
-            "n": 70,
-            "unit": "percent bound",
-            "converted": true,
-            "comparable": "yes",
-            "why": "midpoint of the range printed for articaine itself"
-          }
+          "value": "about 60 to 80",
+          "unit": "percent bound",
+          "studied": "human albumin and gamma globulins at 37°C in the laboratory, label statement",
+          "source": "artiNow",
+          "quote": "Approximately 60 to 80% of articaine HCl is bound to human serum albumin and γ-globulins at 37°C in vitro"
         },
         "pka": {
           "value": "7.8",
-          "unit": "pKa",
-          "studied": "label description section, with the octanol/Soerensen buffer partition coefficient at pH 7.35",
-          "source": "labArt",
-          "quote": "Articaine HCl has a partition coefficient in n-octanol/Soerensen buffer (pH 7.35) of 17 and a pKa of 7.8."
+          "unit": "-",
+          "studied": "the molecule itself, on the label",
+          "source": "artiNow",
+          "quote": "has a partition coefficient in n-octanol/Soerensen buffer (pH 7.35) of 17 and a pKa of 7.8."
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "injected local anaesthetic, no minimum alveolar concentration"
+            "Articaine is injected, so it has no minimum alveolar concentration."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "injected local anaesthetic, no blood/gas partition coefficient"
+            "Articaine is injected and not breathed in as a vapor."
           ]
         },
         "metabolism": {
-          "value": "plasma carboxyesterase hydrolysis to the inactive articainic acid; the liver handles only a small share",
+          "value": "split by enzymes in the blood plasma into articainic acid, which is inactive, with 5 to 10% handled by liver enzymes in laboratory tests",
           "unit": "-",
-          "studied": "adults, label metabolism section",
-          "source": "labArt",
+          "studied": "label statement, with no group named",
+          "source": "artiNow",
           "quote": "Articaine HCl is metabolized by plasma carboxyesterase to its primary metabolite, articainic acid, which is inactive.",
           "also": [
             {
-              "source": "labArt",
-              "quote": "the human liver microsome P450 isoenzyme system metabolizes approximately 5% to 10% of available articaine"
+              "source": "artiNow",
+              "quote": "In vitro studies show that the human liver microsome P450 isoenzyme system metabolizes approximately 5% to 10% of available articaine"
             }
           ]
         },
         "elimination": {
-          "value": "renal: 53 to 57 percent of the dose in the first 24 hours, almost all of it as articainic acid",
+          "value": "mostly in the urine, 53 to 57% of the dose in the first 24 hours, and very little as unchanged drug",
           "unit": "-",
-          "studied": "adults, label excretion section; and five patients given 600 mg epidurally",
-          "source": "labArt",
-          "quote": "Articaine is excreted primarily through urine with 53-57% of the administered dose eliminated in the first 24 hours",
+          "studied": "people given a dental injection, label statement",
+          "route": "Dental injection",
+          "source": "artiNow",
+          "quote": "Articaine is excreted primarily through urine with 53-57% of the administered dose eliminated in the first 24 hours following submucosal administration.",
           "also": [
             {
-              "source": "vree97",
-              "quote": "In total, 79.0 +/- 18.5% of the dose is recovered in the urine."
+              "source": "artiNow",
+              "quote": "Articaine constitutes only 2% of the total dose excreted in urine."
             }
           ]
         },
         "target": {
-          "value": "the nerve membrane: blocks the generation and conduction of nerve impulses",
+          "value": "sodium channels",
           "unit": "-",
-          "studied": "label mechanism of action section",
-          "source": "labArt",
-          "quote": "Local anesthetics block the generation and conduction of nerve impulses",
-          "note": [
-            "the label states this for local anaesthetics as a group and does not name the voltage-gated sodium channel"
+          "studied": "rat and human channels in laboratory cells",
+          "source": "artiGate",
+          "quote": "the open-channel block by articaine was likewise measured in inactivation-deficient hNav1.7 and rNav1.8 Na+ channels",
+          "also": [
+            {
+              "source": "artiGate",
+              "quote": "State-dependent block of Na+ channels by articaine via the local anesthetic receptor."
+            }
           ]
         }
       },
       "organs": {
         "heart": {
-          "value": "cardiac conduction and excitability depressed at toxic blood concentrations",
+          "value": "conduction and excitability reduced at toxic blood levels",
           "unit": "-",
-          "studied": "adults, label warning on systemic toxicity",
-          "source": "labArt",
-          "quote": "toxic blood concentrations of SEPTOCAINE can depress cardiac conduction and excitability",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on systemic toxicity",
+          "source": "artiNow",
+          "quote": "toxic blood concentrations of SEPTOCAINE can depress cardiac conduction and excitability"
         },
         "lungs": {
-          "value": "respiratory depression or respiratory arrest in systemic toxicity",
+          "value": "breathing may weaken and stop after an injection into a vessel",
           "unit": "-",
-          "studied": "adults, label warning on systemic toxicity",
-          "source": "labArt",
-          "quote": "Confusion, convulsions, respiratory depression or respiratory arrest",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on accidental injection into a vessel",
+          "source": "artiNow",
+          "quote": "followed by central nervous system or cardiorespiratory depression and coma, progressing ultimately to respiratory arrest."
         },
         "brain": {
-          "value": "convulsions, followed by central nervous system or cardiorespiratory depression",
+          "value": "convulsions, then coma, after an injection into a vessel in some cases",
           "unit": "-",
-          "studied": "adults, label warning on systemic toxicity",
-          "source": "labArt",
-          "quote": "may be associated with convulsions, followed by central nervous system or cardiorespiratory depression",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "label statement on accidental injection into a vessel",
+          "source": "artiNow",
+          "quote": "may be associated with convulsions, followed by central nervous system or cardiorespiratory depression and coma"
         },
         "liver": {
-          "value": "the label advises caution in severe liver disease, though the liver handles only 5 to 10 percent of the drug",
+          "value": "effect of liver disease not studied, and caution advised when it is severe",
           "unit": "-",
-          "studied": "patients with severe liver disease, label dosage section",
-          "source": "labArt",
-          "quote": "Exercise caution when using SEPTOCAINE in patients with severe liver disease.",
-          "also": [
-            {
-              "source": "labArt",
-              "quote": "the human liver microsome P450 isoenzyme system metabolizes approximately 5% to 10% of available articaine"
-            }
-          ],
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people with liver disease, label statement",
+          "source": "artiNow",
+          "quote": "No studies have been performed in patients with liver impairment, and caution should be used in patients with severe hepatic disease."
         },
         "kidney": {
-          "value": "not studied in renal impairment; the parent drug's renal clearance is a small fraction of its metabolite's",
+          "value": "effect of kidney disease not studied",
           "unit": "-",
-          "studied": "label dosage section; and five patients given 600 mg epidurally",
-          "source": "labArt",
-          "quote": "No studies have been performed in patients with renal or liver impairment.",
-          "also": [
-            {
-              "source": "vree97",
-              "quote": "The renal clearance of articaine is 22.5 +/- 13.9 mL min-1, whereas that of articainic acid is 119.6 +/- 30.1 mL min-1"
-            }
-          ],
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people with kidney disease, label statement",
+          "source": "artiNow",
+          "quote": "No studies have been performed in patients with renal or liver impairment."
         },
         "uterus": {
-          "value": "no adequate and well-controlled studies in pregnant women; pregnancy category C on the 2018 label",
+          "value": "no adequate studies in pregnant women",
           "unit": "-",
-          "studied": "obstetric use, label pregnancy section",
-          "source": "labArt",
-          "quote": "There are no adequate and well-controlled studies in pregnant women with SEPTOCAINE.",
-          "also": [
-            {
-              "source": "labArt",
-              "quote": "Teratogenic Effects - Pregnancy Category C."
-            }
-          ],
           "direction": "pregnancy",
-          "note": [
-            "the label states \"It is not known whether SEPTOCAINE is excreted in human milk.\" and prints no placental transfer figure 2018 in this line is the label's own revision year, not a figure from the text"
-          ]
+          "studied": "label statement",
+          "source": "artiNow",
+          "quote": "There are no adequate and well-controlled studies in pregnant women with SEPTOCAINE."
         }
       }
     },
@@ -13700,15 +13549,10 @@ const NUMBERS = {
     "labNbx",
     "dmTtc",
     "labTtcOph",
-    "labNes",
-    "labClo",
-    "labMep2",
     "dmMepDent",
     "burm97",
-    "priloLab",
     "dmEmla",
     "dmOraqix",
-    "labArt",
     "vree97",
     "dmBenz",
     "dmCet",
@@ -13867,6 +13711,17 @@ const NUMBERS = {
     "dmSubloc",
     "dmOli",
     "oliTan",
-    "oliOrgan"
+    "oliOrgan",
+    "nesNow",
+    "chlHalf",
+    "navOld",
+    "chlUrine",
+    "navLam",
+    "cloroLab",
+    "chlLabor",
+    "polNow",
+    "citNow",
+    "artiNow",
+    "artiGate"
   ]
 };

@@ -3861,8 +3861,29 @@ const DRUGS = [
   works: "Chloroprocaine keeps a nerve from starting its signal or passing it on.",
   dose: `
     For spinal anesthesia in an adult of average height and weight, 50 mg of the spinal version.
+    More than 50 mg has not been tested enough.
+
+    The test dose is 3 mL of the 3% solution or 5 mL of the 2% solution.
     For an epidural in the lower back of an average adult, the usual total is 15 to 25 mL of a 2 or 3% solution.
+    That is 2 to 2.5 mL for each segment of the spine to be numbed.
+    It may be repeated every 40 to 50 minutes with 2 to 6 mL less than the first time.
+    A caudal block starts with 15 to 25 mL of a 2 or 3% solution, which may be repeated every 40 to 60 minutes.
+
+    A block of the brachial plexus, the nerves to the arm, takes 600 to 800 mg as a 2% solution.
+    In the face it is 40 to 60 mg for the nerve of the lower jaw and 10 to 20 mg for the nerve below the eye, both as a 2% solution.
+    For a finger or toe it is 30 to 40 mg as a 1% solution without epinephrine.
+
+    A pudendal block takes 10 mL of a 2% solution on each side, 400 mg in all.
+    A paracervical block takes 3 mL of a 1% solution at each of four places, up to 120 mg in all.
+
     In adults, without [[drug-epinephrine|epinephrine]], the limit is 11 mg/kg and no more than 800 mg.
+    With epinephrine at 1:200,000, it is 14 mg/kg and no more than 1000 mg.
+
+    The limit is 11 mg/kg.
+    For a child of 5 years who weighs 23 kg, that is 250 mg without epinephrine.
+    The label suggests a 0.5 to 1% solution for infiltration and 1 to 1.5% for a nerve block.
+
+    The recommended dose is 3 drops on the surface of the eye, where the procedure will be.
   `,
   spec: {
     short: "2-CP, CP",
@@ -3878,7 +3899,7 @@ const DRUGS = [
   },
   sources: [
     "chloroRev", "chloroLab", "chloro52", "pc8612", "pc4914", "chloroTox", "chloroNeuro", "chloroSeattle",
-    "cloroFda", "cloroLab", "chloroFda", "whoEml", "sh33776083", "sh36534717"
+    "cloroFda", "cloroLab", "chloroFda", "whoEml", "sh33776083", "sh36534717", "nesNow", "chlHik", "chlEye"
   ]
 },
 {
@@ -3903,7 +3924,29 @@ const DRUGS = [
   works: "Mepivacaine keeps a nerve from starting its signal or passing it on.",
   dose: `
     For a block of the nerves in the neck, to the arm or between the ribs in an adult, 5 to 40 mL of a 1% solution.
+    As a 2% solution it is 5 to 20 mL, or 100 to 400 mg.
+    A small block to treat pain takes 1 to 5 mL of a 1 or 2% solution.
+
     A healthy adult of normal size who is not sedated should usually get no more than 400 mg in one procedure.
+    The label also sets a limit of 1,000 mg in 24 hours and at least 1.5 hours between doses.
+
+    For infiltration the label lists up to 40 mL of a 1% solution, or 400 mg.
+
+    The label lists 15 to 30 mL of a 1% solution, 10 to 25 mL of a 1.5% solution or 10 to 20 mL of a 2% solution.
+    The test dose should hold 45 to 50 mg of mepivacaine and 10 to 15 mcg of epinephrine.
+
+    A pudendal block takes 2.5 to 20 mL of a 1% solution or 2.5 to 10 mL of a 2% solution on each side.
+    A paracervical block takes up to 10 mL of a 1% solution on each side, which is the most allowed in 90 minutes.
+    When the two are combined, up to 15 mL of a 1% solution goes on each side.
+
+    A child should get no more than 5 to 6 mg/kg.
+    Under 3 years or under 13.6 kg, the solution should be weaker than 2%, for example 0.5 to 1.5%.
+
+    One cartridge of 1.7 mL, which holds 51 mg of the 3% or 34 mg of the 2% solution, is usually enough for an injection in the upper or lower jaw.
+    The whole mouth usually takes 270 mg of the 3% solution or 180 mg of the 2% solution.
+    The most is 3 mg for each pound of body weight and no more than 400 mg at one sitting.
+
+    The table on the label allows 3 mg for each pound, up to 270 mg of the 3% solution or 180 mg of the 2% solution.
   `,
   spec: {
     short: "MPV, MVC",
@@ -3920,7 +3963,7 @@ const DRUGS = [
   },
   sources: [
     "asa", "flaten", "mepiFda", "reigstadLocal", "mepiLab", "mepiTns", "mepiSpinal", "fregert79", "whoEml",
-    "pc4062", "sh30069037", "sh17079635"
+    "pc4062", "sh30069037", "sh17079635", "polNow", "dmMepDent"
   ]
 },
 {
@@ -3944,6 +3987,27 @@ const DRUGS = [
   dose: `
     In dentistry, 1 to 2 mL of a 4% solution is usually enough.
     Healthy adults of 150 pounds or more should get no more than 600 mg at once.
+    Below that weight the limit is 8 mg/kg, or 4 mg for each pound.
+
+    One tooth rarely needs more than 40 mg, which is about half a cartridge.
+    As an example of the most, the label gives 150 to 200 mg for a child of five who weighs 50 pounds.
+
+    Before a needle in a vein, 2.5 g goes on 20 to 25 square centimeters for at least an hour.
+    Before a skin graft is taken, 2 g goes on every 10 square centimeters for at least 2 hours.
+    On male genital skin it is 1 g for every 10 square centimeters for 15 minutes, before an injection of local anesthetic.
+    On the outer female genitals it is 5 to 10 g for 5 to 10 minutes.
+
+    Up to 3 months or under 5 kg, 1 g on 10 square centimeters for an hour.
+    From 3 to 12 months and over 5 kg, 2 g on 20 square centimeters for 4 hours.
+    From 1 to 6 years and over 10 kg, 10 g on 100 square centimeters for 4 hours.
+    From 7 to 12 years and over 20 kg, 20 g on 200 square centimeters for 4 hours.
+
+    One cartridge of 1.7 g or less is typically enough for a quarter of the teeth, and five cartridges, or 8.5 g, are the most at one session.
+
+    For numbness up to the tenth thoracic segment, 40 to 60 mg intrathecally.
+    The most the label recommends as a guide is 80 mg.
+    An Italian hospital gave every patient a fixed 40 mg.
+    A trial of operations shorter than an hour compared 40 mg with 60 mg and found both suited to outpatients.
   `,
   spec: {
     short: "PLC, PRL",
@@ -3960,7 +4024,8 @@ const DRUGS = [
   },
   sources: [
     "reigstadLocal", "lakar", "priloCdc", "asa", "emla85", "priloSpinal", "priloLab", "priloMeth", "guayMeth",
-    "fregert79", "priloFda", "lundPropito", "whoEml", "pc4906", "sh41377174", "sh20109055"
+    "fregert79", "priloFda", "lundPropito", "whoEml", "pc4906", "sh41377174", "sh20109055", "citNow",
+    "dmEmla", "dmOraqix", "ukPrilo", "priloCam"
   ]
 },
 {
@@ -3983,7 +4048,11 @@ const DRUGS = [
   dose: `
     The dental solution is 4%, with [[drug-epinephrine|epinephrine]].
     For numbing the gum around a tooth in an adult, 0.5 to 2.5 mL, and for a nerve block, 0.5 to 3.4 mL.
+    For surgery in the mouth, 1 to 5.1 mL, which holds 40 to 204 mg.
     For a healthy adult the limit is 7 mg/kg.
+    That is 0.175 mL/kg of either solution.
+
+    The most is 7 mg/kg, the same as for adults.
   `,
   spec: {
     short: "ATC, ART",
@@ -4004,7 +4073,7 @@ const DRUGS = [
   },
   sources: [
     "artiForty", "artiTrial", "artiLab", "pc32170", "artiFda", "artiHaas", "carti74", "whoEml", "sh37111303",
-    "sh32687258"
+    "sh32687258", "artiNow"
   ]
 },
 {
