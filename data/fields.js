@@ -253,7 +253,7 @@ const FIELDS = [
 
     ## What went wrong
 
-    The drug aprotinin was given to limit bleeding.
+    The drug [[drug-aprotinin|aprotinin]] was given to limit bleeding.
     In 2008 a trial in 2,331 heart patients at high risk was stopped early, because more of those on aprotinin were dying.
     Within 30 days 6 in 100 had died on it, against about 4 in 100 on either [[drug-tranexamic-acid|tranexamic acid]] or aminocaproic acid.
     In 2001 a study followed 261 bypass patients for five years and tested their thinking.

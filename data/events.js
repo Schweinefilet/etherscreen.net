@@ -1181,112 +1181,83 @@ const EVENTS = [
   sources: ["asa"]
 },
 {
-  id: "1956-phencyclidine",
-  on: "1956",
-  kind: "Drug",
+  id: "1956-phencyclidine", on: "1956", kind: "Drug",
   text: "Chemists at Parke Davis make [[drug-phencyclidine|phencyclidine]].",
-  sources: [
-    "ket"
-  ]
+  sources: ["ket"]
 },
 {
-  id: "2005-esketamine",
-  on: "2005",
-  kind: "Drug",
+  id: "2005-esketamine", on: "2005", kind: "Drug",
   text: "Långsjö and colleagues report increased blood flow to the brain under [[drug-esketamine|esketamine]] anesthesia.",
-  sources: [
-    "eskFlow"
-  ]
+  sources: ["eskFlow"]
 },
 {
-  id: "2004-dexamethasone",
-  on: "2004",
-  kind: "Drug",
+  id: "2004-dexamethasone", on: "2004", kind: "Drug",
   text: "Apfel and colleagues report that [[drug-dexamethasone|dexamethasone]] and [[drug-ondansetron|ondansetron]] each reduce sickness after surgery.",
-  sources: [
-    "apfel04"
-  ]
+  sources: ["apfel04"]
 },
 {
-  id: "1986-tranexamic-acid",
-  on: "1986",
-  kind: "Drug",
+  id: "1986-tranexamic-acid", on: "1986", kind: "Drug",
   text: "The United States approves [[drug-tranexamic-acid|tranexamic acid]].",
-  sources: [
-    "rx2"
-  ]
+  sources: ["rx2"]
 },
 {
-  id: "1953-oxytocin",
-  on: "1953",
-  kind: "Drug",
+  id: "1953-oxytocin", on: "1953", kind: "Drug",
   text: "Du Vigneaud, Ressler and Trippett publish the amino acid sequence of [[drug-oxytocin|oxytocin]].",
-  sources: [
-    "oxSeq"
-  ]
+  sources: ["oxSeq"]
 },
 {
-  id: "1986-esmolol",
-  on: "1986",
-  kind: "Drug",
+  id: "1986-esmolol", on: "1986", kind: "Drug",
   text: "The United States approves the beta blocker [[drug-esmolol|esmolol]].",
-  sources: [
-    "rx4"
-  ]
+  sources: ["rx4"]
 },
 {
-  id: "1988-nicardipine",
-  on: "1988",
-  kind: "Drug",
+  id: "1988-nicardipine", on: "1988", kind: "Drug",
   text: "The United States approves [[drug-nicardipine|nicardipine]].",
-  sources: [
-    "rx5"
-  ]
+  sources: ["rx5"]
 },
 {
-  id: "1987-ketorolac",
-  on: "1987",
-  kind: "Drug",
+  id: "1987-ketorolac", on: "1987", kind: "Drug",
   text: "O’Hara and colleagues compare [[drug-ketorolac|ketorolac]] with [[drug-morphine|morphine]] for pain after surgery.",
-  sources: [
-    "ketPost"
-  ]
+  sources: ["ketPost"]
 },
 {
-  id: "1980-buprenorphine",
-  on: "1980",
-  kind: "Drug",
+  id: "1980-buprenorphine", on: "1980", kind: "Drug",
   text: "Bullingham and colleagues compare the clearance of [[drug-buprenorphine|buprenorphine]] in the same patients awake and under anesthesia.",
-  sources: [
-    "bupPK"
-  ]
+  sources: ["bupPK"]
 },
 {
-  id: "1941-magnesium-sulfate",
-  on: "1941",
-  kind: "Drug",
+  id: "1941-magnesium-sulfate", on: "1941", kind: "Drug",
   text: "The United States approves [[drug-magnesium-sulfate|magnesium sulfate]].",
-  sources: [
-    "rx8"
-  ]
+  sources: ["rx8"]
 },
 {
-  id: "1948-decamethonium",
-  on: "1948",
-  kind: "Drug",
+  id: "1948-decamethonium", on: "1948", kind: "Drug",
   text: "Two groups describe the muscle relaxant [[drug-decamethonium|decamethonium]].",
-  sources: [
-    "asa",
-    "dorkins"
-  ]
+  sources: ["asa", "dorkins"]
 },
 {
-  id: "1903-amylocaine",
-  on: "1903",
-  kind: "Drug",
+  id: "1903-amylocaine", on: "1903", kind: "Drug",
   text: "Ernest Fourneau patents [[drug-amylocaine|amylocaine]] as Stovaine.",
-  sources: [
-    "drakeCoc"
-  ]
+  sources: ["drakeCoc"]
+},
+{
+  id: "1987-aprotinin", on: "1987-12-05", kind: "Drug",
+  text: "A team in London reports in The Lancet that [[drug-aprotinin|aprotinin]] greatly reduces blood loss in repeat heart surgery.",
+  sources: ["apRoyston87"]
+},
+{
+  id: "2007-aprotinin", on: "2007-11", kind: "Withdrawn",
+  text: "[[drug-aprotinin|Aprotinin]] is taken off the market worldwide after a trial in heart surgery is stopped.",
+  sources: ["apMartin11", "apKristeller08"]
+},
+{
+  id: "1975-heparin", on: "1975-07-12", kind: "Drug",
+  text: "A trial in 4,121 surgical patients reports in The Lancet that low doses of [[drug-heparin|heparin]] prevent fatal clots in the lungs.",
+  sources: ["hpLancet75"]
+},
+{
+  id: "2008-heparin", on: "2008-01", kind: "Drug",
+  text: "The US Centers for Disease Control and Prevention begins a nationwide investigation of severe reactions that are traced to contaminated [[drug-heparin|heparin]].",
+  sources: ["hpContam08"]
 }
 ];

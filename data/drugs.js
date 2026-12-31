@@ -5014,5 +5014,114 @@ const DRUGS = [
     Drugs of this class block sodium channels to interrupt pain signals.
   `,
   sources: ["stovHist", "drakeCoc", "brownRegional", "asa", "benzoChannel", "pc10767"]
+},
+{
+  id: "aprotinin", name: "Aprotinin", cls: "oth", year: 1930, yearIs: "discovered",
+  who: "M. Kunitz, John Northrop, D. Royston", status: "lim",
+  one: "Aprotinin is a protein from cow lungs that reduces bleeding in heart surgery.",
+  body: `
+    It was discovered in 1930 in the lymph nodes of cattle, as something that switched off the enzyme kallikrein.
+    In 1936 M. Kunitz and John H. Northrop described crystals from beef pancreas that stopped trypsin, a digestive enzyme.
+    In 1960 E. Asang reported on a year of treating inflammation of the pancreas with it.
+
+    Its effect on bleeding was noticed by chance in [[field-heart|heart surgery]].
+    In 1987 D. Royston’s team in London reported that 11 patients given it for repeat operations lost less than a fifth as much blood as 11 others.
+
+    In October 2007 a trial against [[drug-tranexamic-acid|tranexamic acid]] and aminocaproic acid was stopped, because more patients on aprotinin were dying.
+    The maker halted shipments worldwide.
+    Canada lifted its suspension in 2011.
+    The drug came back to Europe in February 2016, only for hospitals that agreed to report to a registry.
+    In 2014 American doctors wrote that it was no longer available in the United States.
+  `,
+  works: `
+    Aprotinin sits in the active site of enzymes that cut other proteins.
+    One of them is plasmin, which dissolves clots.
+    Another is kallikrein, part of a system that switches on when blood first passes through a heart-lung machine.
+  `,
+  dose: `
+    A test dose of 10,000 KIU is given intravenously at least 10 minutes before the loading dose.
+
+    The full regimen is a loading dose of 2 million KIU, another 2 million KIU in the prime and an infusion of 0.5 million KIU an hour during surgery.
+    The total was not to exceed 7 million KIU.
+
+    The half regimen is a loading dose of 1 million KIU, another 1 million KIU in the prime and an infusion of 0.25 million KIU an hour during surgery.
+
+    The study gave a bolus of 25,000 KIU/kg, 35,000 KIU/kg in the prime and an infusion of 12,500 KIU/kg an hour.
+
+    The trial gave a test dose of 10,000 KIU, then 2 million KIU and an infusion of 0.5 million KIU an hour.
+  `,
+  spec: {
+    short: "APR",
+    family: "Serine protease inhibitor",
+    made: "Crystallized from beef pancreas by M. Kunitz and John H. Northrop, 1936",
+    approvals: "1959, country not named. Canada lifted its suspension in 2011",
+    maker: "Bayer first, Nordic Pharma in Europe since 2016",
+    route: "Intravenous",
+    aka: "Trasylol, bovine pancreatic trypsin inhibitor",
+    origin: "Cow lung",
+    left: `
+      Studies pointed to more deaths, and the European license was suspended in 2008.
+      It returned there for adults at high risk of major blood loss in coronary bypass surgery alone
+    `,
+    form: `
+      It is a protein, one chain of 58 amino acids linked by three sulfur bridges.
+      A chain that long is too large to draw as a skeleton.
+    `
+  },
+  sources: [
+    "apPadin24", "apReg22", "apIvach23", "apKunitz36", "apAsang60", "apWestaby93", "apRoyston87", "bart08",
+    "apKristeller08", "apMakam24", "apAhmed14", "apLevy04", "apGrant08", "apHalf25", "apOliver04",
+    "apColwell07", "apCost23", "apMangano06"
+  ]
+},
+{
+  id: "heparin", name: "Heparin", cls: "oth", year: 1916, yearIs: "discovered",
+  who: "Jay McLean, William Howell, Emmett Holt", status: "use",
+  one: "Heparin stops blood from clotting and is the usual anticoagulant for heart surgery on a heart-lung machine.",
+  body: `
+    In 1916 Jay McLean found a substance that keeps blood from clotting, at Johns Hopkins Hospital in Baltimore.
+    Emmett Holt and William Howell gave heparin its name in 1918.
+    Who discovered it is disputed, and one history credits Howell, around 1922.
+    Companies began to make it in the 1920s, and the first clinical trials followed in the 1930s.
+
+    It solved a basic problem of the heart-lung machine, that blood clots inside it, and so opened the way to much of modern [[field-heart|heart surgery]].
+    In 1977 the results of a large trial were published again without one doubtful hospital, which left 4,031 surgical patients.
+    At autopsy 15 patients without heparin and none with it were found to have died of a massive clot in the lungs.
+
+    In the winter of 2007 to 2008 contaminated heparin made 113 patients in 13 American states ill.
+    [[drug-aprotinin|Aprotinin]], a drug against bleeding, stretches one form of the clotting test that guides heparin during bypass.
+  `,
+  works: `
+    Heparin does not stop clotting by itself but speeds up antithrombin, a protein in the blood that blocks clotting enzymes.
+    Only about one chain in three carries the short sequence of sugars that antithrombin holds on to.
+  `,
+  dose: `
+    The first dose is 300 units/kg intravenously.
+    A Dutch trial gave the same first dose to bring the clotting time above 400 seconds.
+    In an older American trial the control group began with 250 units/kg and got 5,000 units more each time the clotting time was under 480 seconds.
+
+    The trial gave a single bolus of 5,000 units intravenously.
+
+    The study gave every patient 5,000 units as an intravenous bolus.
+
+    An intravenous bolus of 80 units/kg was followed by an infusion of 18 units/kg an hour.
+
+    After knee replacement the dose was 5,000 units subcutaneously every 8 hours.
+    Around cancer surgery it was 5,000 units twice a day.
+  `,
+  spec: {
+    short: "UFH",
+    family: "Sulfated polysaccharide, an anticoagulant",
+    route: "Intravenous, subcutaneous",
+    replacedBy: "Low-molecular-weight heparins, in many uses",
+    aka: "Unfractionated heparin, standard heparin",
+    origin: "Pig intestine",
+    form: "It is a mixture of sugar chains of many lengths, so there is no single molecule to draw."
+  },
+  sources: [
+    "hpRes22", "hpCentury19", "hpBarrow12", "hpStory08", "hpHemker16", "hpLancet77", "hpContam08",
+    "apWendel93", "hpHms22", "hpModel15", "hpKaolin17", "hpDespotis95", "hpAction25", "hpPoisik99",
+    "hpRaschke93", "hpColwell95", "hpGallus93", "hpReview24", "hpLmwh08", "hpAlHakim21"
+  ]
 }
 ];

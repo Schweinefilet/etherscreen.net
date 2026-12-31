@@ -34,6 +34,7 @@ const SITE_PAGES = [
 <p>© 2026 Keith Duong. All rights reserved, except for the pictures. Each picture has its own license, given with it.</p>` }
 ];
 const CHANGES = [
+  { on: '2026-12-31', text: 'Heparin and aprotinin joined the drugs, which are now 100. Their doses come from published trials and a European registry and not from a US label.' },
   { on: '2026-12-26', text: 'Every page of a kind now has the same layout. The lists share one table, with the name first and the first sentence of the entry last. Every country has the same facts box and ranking. Drug figures use one spelling and one form for each unit, and the drug years follow one rule. Long lists open in full. Fifteen of the 16 kit pages have a picture. Search knows abbreviations such as LMA and MH. Lists are shorter on a phone, long pages show their parts in a box, and a filtered or sorted list has its own address. The footer has a switch for light and dark.' },
   { on: '2026-12-25', text: 'Drugs, people, kit and case files got individual pages. The first numbered notes appeared on the ether screen page. Every drug and case file was rewritten from its sources. Standard doses, how each drug works and most of the empty spec sheet rows were added. New sections cover techniques, ideas, fields, the job, countries, places, documents, myths, culture and hard history. Drugs with a single molecule behind them show its formula and structure. The family trees were drawn.' }
 ];

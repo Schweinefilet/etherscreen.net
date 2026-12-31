@@ -16445,6 +16445,390 @@ const NUMBERS = {
       },
       "class": "Inhaled agent",
       "route": "Inhaled"
+    },
+    {
+      "id": "heparin",
+      "name": "Heparin",
+      "plain": "Heparin stops blood from clotting by speeding up a natural brake in the blood. Its level falls by half in 60 to 90 minutes at usual intravenous doses, and protamine reverses it.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No measured onset found in four studies of blood levels or two reviews. They give levels in the blood and half-lives but no start of effect."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No duration found in the same papers, which give half-lives. The effect depends on the dose. During bypass it is kept up with added doses as needed, and protamine reverses it at the end."
+          ]
+        },
+        "half_life": {
+          "value": "60 to 90",
+          "unit": "minutes",
+          "studied": "statement in a review, usual intravenous doses",
+          "route": "Intravenous",
+          "source": "hpReview24",
+          "quote": "The half-life of UFH is dose-dependent, ranging from 60 to 90 minutes at usual intravenous (IV) doses.",
+          "note": [
+            "Healthy volunteers averaged 1.36 hours and obese volunteers 2.13 hours in an older study. The half-life grows with the dose."
+          ]
+        },
+        "clearance": {
+          "value": "1.18",
+          "unit": "L/h",
+          "studied": "41 patients enrolled on bypass in Beijing, 32 of whom completed the study, fitted by a model",
+          "source": "hpModel15",
+          "quote": "CL_UFH, 1-order_ (L·h–1)\t1.18 (7.25)\t1.18\t0.99, 1.35",
+          "also": [
+            {
+              "source": "hpModel15",
+              "quote": "Thirty-two patients completed the clinical study."
+            },
+            {
+              "source": "hpModel15",
+              "quote": "41 study patients underwent CPB during cardiac surgery"
+            }
+          ],
+          "note": [
+            "Clearance falls as the dose rises, so this figure belongs to the large doses of heart surgery."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "3.04",
+          "unit": "L in the central compartment",
+          "studied": "41 patients enrolled on bypass in Beijing, 32 of whom completed the study, fitted by a model",
+          "source": "hpModel15",
+          "quote": "VUFH-C (L)\t3.04 (8.09)\t3.02\t2.57, 3.51",
+          "also": [
+            {
+              "source": "hpModel15",
+              "quote": "Thirty-two patients completed the clinical study."
+            }
+          ],
+          "note": [
+            "This is close to the volume of the blood plasma, to which a review of 1980 says the drug is mostly confined."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No percentage found. Two studies and two reviews describe wide binding to many proteins of the blood, which differs from patient to patient and with illness."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "Not found in two reviews of its structure. It is a mixture of chains with many acidic groups and not a single acid."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "taken up, and in all likelihood broken down, by cells of the reticuloendothelial system",
+          "unit": "-",
+          "studied": "statement in a review",
+          "source": "hpEstes80",
+          "quote": "In all likelihood, the anticoagulant is transferred to reticuloendothelial cells, which may also provide the means for its degradation."
+        },
+        "elimination": {
+          "value": "cells that clear the blood at low doses, the kidneys more at high doses",
+          "unit": "-",
+          "studied": "statement in a review",
+          "source": "hpBoneu90",
+          "quote": "At low doses, unfractionated heparin (UH) is removed mainly via the saturable mechanism, while at higher doses",
+          "also": [
+            {
+              "source": "hpBoneu90",
+              "quote": "The non-saturable mechanism is represented by renal excretion."
+            }
+          ],
+          "note": [
+            "A review of 1980 held instead that the kidneys take no part."
+          ]
+        },
+        "target": {
+          "value": "antithrombin",
+          "unit": "-",
+          "studied": "statement in a review",
+          "source": "hpRes22",
+          "quote": "Heparin exerts its anticoagulant action indirectly by binding to AT, a serine protease inhibitor"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No direct effect on the heart was found in the abstracts read. One paper warned in 1980 that more fatty acids in the blood might make the heart work harder."
+          ]
+        },
+        "lungs": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "Papers on it and the lungs dealt with clots in them or with protamine. No effect of heparin alone was found."
+          ]
+        },
+        "brain": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No effect on the brain was found, apart from bleeding after an overdose."
+          ]
+        },
+        "liver": {
+          "value": "half-life 27.8 minutes in sudden liver failure, against 50.2 in healthy people",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients with fulminant liver failure after one intravenous dose",
+          "source": "hpSette85",
+          "quote": "(t 1/2 = 27.8 +/- 2.9 min compared to t 1/2 = 50.2 +/- 2.7 min in normal controls p less than 0.001)",
+          "also": [
+            {
+              "source": "hpSette85",
+              "quote": "patients with fulminant hepatic failure (FHF) after a single intravenous dose of heparin"
+            }
+          ],
+          "note": [
+            "Measured by the effect on factor Xa. In lasting liver disease it did not differ from healthy people."
+          ]
+        },
+        "kidney": {
+          "value": "more salt in the urine and, less predictably, less potassium",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "review of human and animal studies",
+          "source": "hpOster95",
+          "quote": "Aldosterone suppression results in natriuresis and less predictably in decreased excretion of potassium.",
+          "also": [
+            {
+              "source": "hpOster95",
+              "quote": "(of human and animal data)"
+            }
+          ]
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "No study of the uterus was found among the papers on pregnancy."
+          ]
+        }
+      },
+      "class": "Other",
+      "route": "Intravenous, subcutaneous"
+    },
+    {
+      "id": "aprotinin",
+      "name": "Aprotinin",
+      "plain": "Aprotinin is a cow protein that keeps clots from dissolving during heart surgery. The kidneys take it up and break it down over hours.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No onset found in two studies of blood levels, a registry of 5,309 adults or two reviews. They give the time of the highest level but no start of effect."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No duration found in the same papers, which give levels in the blood and half-lives but no end of effect. The infusion runs for as long as the operation."
+          ]
+        },
+        "half_life": {
+          "value": "7.8",
+          "unit": "hours",
+          "studied": "heart surgery patients with creatinine clearance above 50 mL/min",
+          "route": "Intravenous",
+          "source": "apOconnor99",
+          "quote": "In patients with a CrCl >50 mL/min, the T1/2 and ApCl were 7.8 h and 53 mL/min, respectively",
+          "note": [
+            "A review gives 5 to 10 hours for the slow phase and 0.3 to 0.7 hours for the fast phase before it."
+          ]
+        },
+        "clearance": {
+          "value": "35.5",
+          "unit": "mL/min",
+          "studied": "28 patients before heart surgery",
+          "source": "apLevy94",
+          "quote": "Elimination clearance was 35.5 ml/min, and volume of distribution at steady state was 26.5 l.",
+          "also": [
+            {
+              "source": "apLevy94",
+              "quote": "were administered as an infusion over 30 min to 28 patients"
+            }
+          ],
+          "note": [
+            "A study during heart surgery found it halved in people with end-stage kidney disease."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "26.5",
+          "unit": "L at steady state",
+          "studied": "28 patients before heart surgery",
+          "source": "apLevy94",
+          "quote": "Elimination clearance was 35.5 ml/min, and volume of distribution at steady state was 26.5 l."
+        },
+        "protein_binding": {
+          "value": "80",
+          "unit": "percent bound",
+          "studied": "general statement in a review, bound to albumin",
+          "source": "apPadin24",
+          "quote": "aprotinin is 80% bound to albumin and distributed in the extracellular space",
+          "compare": {
+            "n": 80,
+            "unit": "percent bound",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No single pKa found in a review of its structure or in searches for papers on the protein, which carries many charged groups. As a whole it is a strong base, with an isoelectric point close to 10.5."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "broken down slowly inside the tubules of the kidney",
+          "unit": "-",
+          "studied": "kidney patients with working kidneys, given a radioactive tracer",
+          "source": "apRustom93",
+          "quote": "Observations on the early renal uptake and later tubular metabolism of radiolabelled aprotinin (Trasylol) in man",
+          "also": [
+            {
+              "source": "apRustom93",
+              "quote": "Ten renal patients with normal kidney function and variable proteinuria each received two separate intravenous injections of radiolabelled aprotinin"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "taken up and broken down by the kidneys, with none of the whole drug found in the urine",
+          "unit": "-",
+          "studied": "kidney patients with working kidneys, given a radioactive tracer",
+          "source": "apRustom92",
+          "quote": "Chromatography showed all plasma activity as undegraded aprotinin and urine activity only as the free labels",
+          "note": [
+            "A review says instead that about 5% of the dose leaves in the urine in an active form."
+          ]
+        },
+        "target": {
+          "value": "plasmin and kallikrein",
+          "unit": "-",
+          "studied": "statement in a review",
+          "source": "apLevy04",
+          "quote": "The drug binds directly to the fibrinolytic plasmin at the lower plasmin-inhibiting dose",
+          "also": [
+            {
+              "source": "apLevy04",
+              "quote": "the inflammatory mediator, kallikrein, using the higher kallikrein-inhibiting dose"
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "heart attacks about as frequent as with placebo",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "870 coronary surgery patients in the IMAGE trial",
+          "source": "apImage98",
+          "quote": "Aprotinin did not affect the occurrence of myocardial infarction (aprotinin: 2.9%; placebo: 3.8%)",
+          "also": [
+            {
+              "source": "apImage98",
+              "quote": "randomized to receive intraoperative aprotinin (n = 436) or placebo (n = 434)"
+            }
+          ],
+          "note": [
+            "A larger study without random assignment linked it to a higher risk of heart attack or heart failure after first coronary operations."
+          ]
+        },
+        "lungs": {
+          "value": "severe lung failure in a single report",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "a man of 24 given it for bleeding after a tonsil operation",
+          "source": "apVucicevic97",
+          "quote": "Two hours later, hypotension and severe ARDS developed."
+        },
+        "brain": {
+          "value": "strokes about as frequent as with no drug",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "pooled trials in adults having planned surgery",
+          "source": "apCochrane11",
+          "quote": "stroke (RR 0.82, 95% CI 0.44 to 1.52)",
+          "also": [
+            {
+              "source": "apCochrane11",
+              "quote": "When compared with no treatment aprotinin did not increase the risk of myocardial infarction"
+            }
+          ],
+          "note": [
+            "A study without random assignment linked it to a higher risk of stroke or brain disturbance after first coronary operations."
+          ]
+        },
+        "liver": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "Trials in liver transplantation report less bleeding, but no measurement of what the drug does to the liver was found in their abstracts or in a meta-analysis of seven studies."
+          ]
+        },
+        "kidney": {
+          "value": "more kidney injury than with aminocaproic acid",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "369 heart surgery patients, not assigned by chance",
+          "source": "apWagener08",
+          "quote": "51 of 205 patients (25%) who received aprotinin developed acute kidney injury compared to 19 of 164 patients (12%) who received epsilon amino-caproic acid",
+          "also": [
+            {
+              "source": "apWagener08",
+              "quote": "In this prospective, observational study 369 patients"
+            }
+          ]
+        },
+        "uterus": {
+          "value": "weaker movement near term",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "10 of 12 pregnant rats",
+          "source": "apWhalley79",
+          "quote": "Aprotinin infusion in Day-22 pregnant rats resulted in a reduction in uterine motility",
+          "also": [
+            {
+              "source": "apWhalley79",
+              "quote": "in 10/12 rats"
+            }
+          ]
+        }
+      },
+      "class": "Other",
+      "route": "Intravenous"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -16879,6 +17263,24 @@ const NUMBERS = {
     "marx78",
     "labEnf",
     "grass06",
-    "cheng00"
+    "cheng00",
+    "hpReview24",
+    "hpModel15",
+    "hpEstes80",
+    "hpBoneu90",
+    "hpRes22",
+    "hpSette85",
+    "hpOster95",
+    "apOconnor99",
+    "apLevy94",
+    "apPadin24",
+    "apRustom93",
+    "apRustom92",
+    "apLevy04",
+    "apImage98",
+    "apVucicevic97",
+    "apCochrane11",
+    "apWagener08",
+    "apWhalley79"
   ]
 };

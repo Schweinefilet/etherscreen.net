@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "a0a0e96a5cf3",
+  fingerprint: "c2610e01a8f7",
   values: {
     "curare.onset": "1.5 minutes in infants, 2.7 minutes in children and adolescents",
     "procaine.clearance": "80 ± 10 mL/kg/min at a slower infusion, 40 ± 10 at a faster one",
@@ -32,6 +32,28 @@ const NUMBER_TEXT = {
     "scopolamine.duration": "3 days for each patch",
   },
   notes: {
+    "aprotinin.onset": "No onset found in two studies of blood levels, a registry of 5,309 adults or two reviews. They give the time of the highest level but no start of effect.",
+    "aprotinin.duration": "No duration found in the same papers, which give levels in the blood and half-lives but no end of effect. The infusion runs for as long as the operation.",
+    "aprotinin.half_life": "A review gives 5 to 10 hours for the slow phase and 0.3 to 0.7 hours for the fast phase before it.",
+    "aprotinin.clearance": "A study during heart surgery found it halved in people with end-stage kidney disease.",
+    "aprotinin.pka": "No single pKa found in a review of its structure or in searches for papers on the protein, which carries many charged groups. As a whole it is a strong base, with an isoelectric point close to 10.5.",
+    "aprotinin.elimination": "A review says instead that about 5% of the dose leaves in the urine in an active form.",
+    "aprotinin.heart": "A larger study without random assignment linked it to a higher risk of heart attack or heart failure after first coronary operations.",
+    "aprotinin.brain": "A study without random assignment linked it to a higher risk of stroke or brain disturbance after first coronary operations.",
+    "aprotinin.liver": "Trials in liver transplantation report less bleeding, but no measurement of what the drug does to the liver was found in their abstracts or in a meta-analysis of seven studies.",
+    "heparin.onset": "No measured onset found in four studies of blood levels or two reviews. They give levels in the blood and half-lives but no start of effect.",
+    "heparin.duration": "No duration found in the same papers, which give half-lives. The effect depends on the dose. During bypass it is kept up with added doses as needed, and protamine reverses it at the end.",
+    "heparin.half_life": "Healthy volunteers averaged 1.36 hours and obese volunteers 2.13 hours in an older study. The half-life grows with the dose.",
+    "heparin.clearance": "Clearance falls as the dose rises, so this figure belongs to the large doses of heart surgery.",
+    "heparin.volume_of_distribution": "This is close to the volume of the blood plasma, to which a review of 1980 says the drug is mostly confined.",
+    "heparin.protein_binding": "No percentage found. Two studies and two reviews describe wide binding to many proteins of the blood, which differs from patient to patient and with illness.",
+    "heparin.pka": "Not found in two reviews of its structure. It is a mixture of chains with many acidic groups and not a single acid.",
+    "heparin.elimination": "A review of 1980 held instead that the kidneys take no part.",
+    "heparin.heart": "No direct effect on the heart was found in the abstracts read. One paper warned in 1980 that more fatty acids in the blood might make the heart work harder.",
+    "heparin.lungs": "Papers on it and the lungs dealt with clots in them or with protamine. No effect of heparin alone was found.",
+    "heparin.brain": "No effect on the brain was found, apart from bleeding after an overdose.",
+    "heparin.liver": "Measured by the effect on factor Xa. In lasting liver disease it did not differ from healthy people.",
+    "heparin.uterus": "No study of the uterus was found among the papers on pregnancy.",
     "enflurane.duration": "The effect lasts as long as the gas is breathed, so the figure is the time to waking.",
     "enflurane.context_sensitive_half_time": "The time to a fall of 80% does get longer, to about 35 minutes.",
     "enflurane.half_life": "No half-life was found in the Canadian label or the PubMed abstracts that were opened. The simulated time for the level in the brain to halve is given instead.",

@@ -4,7 +4,7 @@ Where the work stands and what comes next. The brief is `GOAL.md`, the leads are
 
 ## All drug pages up to propofol, started December 30, 2026
 
-The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages. `node tools/gold.mjs` prints the count. `docs/MAINTAINING.md` has the rules, `tools/STUDY-FORM.md` the form and `tools/STUDY-BRIEF.md` the brief for helpers.
+The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages. The site has 100 drugs since December 31, 2026, when heparin and aprotinin joined. `node tools/gold.mjs` prints the count. `docs/MAINTAINING.md` has the rules, `tools/STUDY-FORM.md` the form and `tools/STUDY-BRIEF.md` the brief for helpers.
 
 | Batch | Drugs | State |
 | --- | --- | --- |
@@ -30,6 +30,7 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | 19 | pancuronium, physostigmine, edrophonium | done, 195 rows checked, 1 wrong and 12 imprecise, corrected in [the batch log](reviews/batch-19.md) |
 | 20 | thiopental, halothane, enflurane | done, 230 rows checked, 1 wrong and 19 imprecise, same log |
 | 21 | ether, methoxyflurane, chloroform | being written |
+| 22 | heparin, aprotinin | new drugs, done, 220 rows checked, 3 wrong and 26 imprecise, corrected in [the batch log](reviews/batch-22.md) |
 
 **December 30, batch 3.** Gold 20/98. Morphine and hydromorphone distinguish the preparations and routes behind their figures. The volume after a bolus of morphine and the apparent volume of alfentanil no longer stand for steady state. Alfentanil has a measured steady-state volume and a duration for a single bolus. Sufentanil has separate epidural and intravenous endpoints. The remifentanil table with midazolam needed its own values. The six pages link directly to the US National Helpline for substance use, with the evidence in their study ledgers. The study and PK tests passed. Inspected the six pages in Chromium. No clinical review or release.
 
@@ -56,6 +57,10 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 **December 31, at the owner’s ask.** The README is now a short page for visitors, and the guide to the repo is `docs/MAINTAINING.md`. Gate 16 reads the guide. The box “Who gets an anesthesiologist” on the front page draws five other countries at each visit, one from each fifth of the list of 147 with a figure from the 2024 survey.
 
 **December 31, an interim check in the cloud.** Gold 84/98, with no drug added. Two fresh readers checked 80 random claims whose sources are on PubMed, and rated 1 wrong and 15 imprecise. All are corrected in [the interim log](reviews/interim-2026-12-31.md), with two more seen beside them. It does not stand for the last review. A safety check stopped the second reading of the corrections of batch 17, so that is still to do. Nothing was written on batches 16, 18 and 21. On all pages 15 of 16 gates passed there, and the study and PK tests passed on all 84 drugs. Gate 2 failed on quotes from author lines, a reference and a caption that the connector’s copies leave out, in seven ledgers that this session did not write and in one line of vasopressin that was there before, so run it on the owner’s Mac. No clinical review or release.
+
+**December 31, two new drugs, written in the cloud at the owner’s ask.** The site has 100 drugs. The new ones are heparin and aprotinin, both at full depth, so gold is 86/100. They were chosen from the owner’s list of drugs still to come because both belong to heart and vascular surgery, both could be sourced word for word from PubMed and neither needs a drawing from PubChem. Protamine was tried first, a safety check stopped it, and it is not on the site. `tools/gold.mjs` prints 79 in the cloud, because seven older pages rest on logged searches in pages that only the owner’s Mac has saved. On all pages 15 of 16 gates passed there. Gate 2 failed on three older quotes, of phencyclidine and tranexamic acid, that stand in parts of a page the connector leaves out. The study and PK tests passed. After this the owner asked for main to go live.
+
+**Left for the Mac.** Fourteen drugs are not at full depth: batches 16, 18 and 21. The corrected sentences of batch 17 still need a fresh reader. The doses of heparin and aprotinin should be compared with the current labels, see the batch log. Fetch before working, because this session pushed.
 
 **Next.** Review and add batch 21, then write batches 16 and 18. Have a fresh reader go over the corrected sentences of batch 17. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers, `apply.py`, which puts a checker’s fixes into the forms, and `gate.sh` beside them. Then draw the last review of 80 claims.
 
