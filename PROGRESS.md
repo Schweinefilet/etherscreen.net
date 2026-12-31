@@ -24,11 +24,10 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | 13 | ondansetron, dexamethasone, chlorpromazine, ketorolac, suzetrigine | being written |
 | 14 | nitrous, oxygen, xenon | being written |
 | 15 | dantrolene, lipid-emulsion, tranexamic-acid, oxytocin, magnesium-sulfate | being written |
-| 16 | thiopental, propanidid, physostigmine, edrophonium, pancuronium, gantacurium | |
-| 17 | ether, halothane, methoxyflurane, ethyl-chloride, enflurane | |
-| 18 | chloroform, cyclopropane, trichloroethylene, ethylene, divinyl-ether, fluroxene | |
-| 19 | curare, gallamine, decamethonium, rapacuronium, carfentanil, etidocaine, amylocaine | |
-| 20 | althesin, tribromoethanol, phencyclidine, tsusensan | |
+| 16 | propanidid, althesin, rapacuronium, gantacurium | written, not added: a safety check stopped their review |
+| 17 | curare, gallamine, decamethonium, etidocaine, cyclopropane, trichloroethylene, fluroxene, divinyl-ether | done, 400 rows checked, 8 wrong and 49 imprecise, corrected in [the batch log](reviews/batch-17.md) |
+| 18 | ethylene, tribromoethanol, ethyl-chloride, phencyclidine, carfentanil, amylocaine, tsusensan | |
+| 19, needs open websites | thiopental, physostigmine, edrophonium, pancuronium, ether, halothane, methoxyflurane, enflurane, chloroform | |
 
 **December 30, batch 3.** Gold 20/98. Morphine and hydromorphone distinguish the preparations and routes behind their figures. The volume after a bolus of morphine and the apparent volume of alfentanil no longer stand for steady state. Alfentanil has a measured steady-state volume and a duration for a single bolus. Sufentanil has separate epidural and intravenous endpoints. The remifentanil table with midazolam needed its own values. The six pages link directly to the US National Helpline for substance use, with the evidence in their study ledgers. The study and PK tests passed. Inspected the six pages in Chromium. No clinical review or release.
 
@@ -45,6 +44,8 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 **December 31, batch 10.** Gold 49/98. The spinal dose of prilocaine rests on the UK label for Prilotekal and not on a hospital series. Figures with several parts now have their unit after the first part, on seven pages. “See also” lists a page once. 16 gates passed with the browser on eight drugs, and the study and PK tests passed. No clinical review or release.
 
 **December 31, batches 11 and 12.** Gold 57/98. Vasopressin has the lower ceiling of the Swedish text for Empressin beside the US label. The half-life of cinchocaine is under Not found. A form can now say how a figure is printed (`print=`), because adding a drug again had thrown away wording made by hand. Two quotes of ondansetron were repaired after its label was read again. 16 gates passed with the browser on these eight drugs, and the study and PK tests passed. No clinical review or release.
+
+**December 31, a cloud session.** Gold 65/98. This session began at the owner’s ask with the limited, unconfirmed and former drugs, to stay clear of the drafts of batches 13 to 15 on the owner’s Mac. It fetches before every push. Its shell cannot open websites. PubMed and PubMed Central were read through a connector that saves each record word for word, and the quotes of batch 17 were matched against those copies. Gate 7 counts a record saved the same day as answered. The connector leaves out reference lists and copyright lines, so three older quotes from such parts count as not on this machine. Drugs whose standing dose cites a label or another website wait for a machine that can open it (batch 19). 16 gates passed with the browser on the eight drugs of batch 17, and the study and PK tests passed. An onset called only “rapid” goes under Not found, as rule 6 asks. No clinical review or release.
 
 **Next.** Review and add batches 13 to 15. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers beside them. Keep the remaining drugs in use ahead of limited, unconfirmed and former drugs.
 

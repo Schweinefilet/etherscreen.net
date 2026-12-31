@@ -28,5 +28,120 @@
    ],
    "why": "Looked for how kidney disease changes cinchocaine or its safety in five labels, a monograph, a review and a search of titles. No statement was found."
   }
+ },
+ "decamethonium": {
+  "populations.age": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/3323298/",
+    "https://pubmed.ncbi.nlm.nih.gov/7059435/",
+    "https://pubmed.ncbi.nlm.nih.gov/8100407/",
+    "https://pubmed.ncbi.nlm.nih.gov/8095780/",
+    "https://pubmed.ncbi.nlm.nih.gov/14323662/",
+    "https://pubmed.ncbi.nlm.nih.gov/14323663/"
+   ],
+   "why": "Looked in a review of the relaxants and in every clinical study of decamethonium that was opened for a figure in children or in older patients. The clinical studies were all in adults and none gave an age comparison."
+  },
+  "populations.pregnancy": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/3323298/",
+    "https://pubmed.ncbi.nlm.nih.gov/7059435/",
+    "https://pubmed.ncbi.nlm.nih.gov/8100407/",
+    "https://pubmed.ncbi.nlm.nih.gov/8095780/",
+    "https://pubmed.ncbi.nlm.nih.gov/2908881/",
+    "https://pubmed.ncbi.nlm.nih.gov/14997390/"
+   ],
+   "why": "Looked for use in pregnancy, transfer across the placenta or effects on the newborn. The one study of newborns used the drug only in a laboratory test on their mothers’ antibodies, and the one study in embryos was in chicks."
+  },
+  "populations.liver": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/3323298/",
+    "https://pubmed.ncbi.nlm.nih.gov/7059435/",
+    "https://pubmed.ncbi.nlm.nih.gov/8100407/",
+    "https://pubmed.ncbi.nlm.nih.gov/8095780/",
+    "https://pubmed.ncbi.nlm.nih.gov/38949163/",
+    "https://pubmed.ncbi.nlm.nih.gov/708140/"
+   ],
+   "why": "Looked for liver disease, breakdown in the liver or biliary excretion in a review of the relaxants, a review of acid-base balance and four studies in patients. None of them mentions the liver."
+  }
+ },
+ "divinyl-ether": {
+  "dose": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2075890/",
+    "https://pubmed.ncbi.nlm.nih.gov/5948755/",
+    "https://pubmed.ncbi.nlm.nih.gov/13332560/",
+    "https://pubmed.ncbi.nlm.nih.gov/15444427/",
+    "https://pubmed.ncbi.nlm.nih.gov/13231505/",
+    "https://pubmed.ncbi.nlm.nih.gov/1239976/"
+   ],
+   "why": "Looked for a study that gives the strength breathed. The clinical papers on divinyl ether are listed in PubMed by title alone, and the one report that can be read gives only the size of the ampoule."
+  },
+  "works": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2075890/",
+    "https://pubmed.ncbi.nlm.nih.gov/2674402/",
+    "https://pubmed.ncbi.nlm.nih.gov/13332560/",
+    "https://pubmed.ncbi.nlm.nih.gov/453561/"
+   ],
+   "why": "Looked for work on how it acts on nerve cells. Nothing on divinyl ether itself was found, and the study of mice from 1956 is listed by its title alone."
+  },
+  "interactions": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2075890/",
+    "https://pubmed.ncbi.nlm.nih.gov/1239976/",
+    "https://pubmed.ncbi.nlm.nih.gov/13484074/",
+    "https://pubmed.ncbi.nlm.nih.gov/13174420/"
+   ],
+   "why": "Looked for interactions with other drugs. The report of 1937 pairs it with nitrous oxide and oxygen but names no interaction, and the other records cannot be read."
+  },
+  "numbers": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2075890/",
+    "https://pubmed.ncbi.nlm.nih.gov/5948755/",
+    "https://pubmed.ncbi.nlm.nih.gov/1239976/",
+    "https://pubmed.ncbi.nlm.nih.gov/453561/"
+   ],
+   "why": "Looked for any measured figure on its time course, strength, solubility or breakdown. The report of 1937, the Finnish survey and the study in cells give none, and the obstetric review is listed by its title alone."
+  },
+  "populations.kidney": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2075890/",
+    "https://pubmed.ncbi.nlm.nih.gov/5948755/",
+    "https://pubmed.ncbi.nlm.nih.gov/1239976/"
+   ],
+   "why": "Looked for anything on the kidneys. The report of 1937 speaks only of the liver, and no study of kidney function under it was found."
+  }
+ },
+ "etidocaine": {
+  "populations.kidney": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/385208/",
+    "https://pubmed.ncbi.nlm.nih.gov/2663301/",
+    "https://pubmed.ncbi.nlm.nih.gov/1274369/",
+    "https://pubmed.ncbi.nlm.nih.gov/1096919/",
+    "https://pubmed.ncbi.nlm.nih.gov/12269841/"
+   ],
+   "why": "Looked for kidney disease, or any change in dose or effect with poor kidney function, in two reviews of the kinetics of these drugs, the study of its breakdown, a review of their metabolism and a review of their use in children. All of them treat the liver as the organ that clears the amides and none discusses kidney failure."
+  }
+ },
+ "fluroxene": {
+  "populations.age": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pubmed.ncbi.nlm.nih.gov/14250485/",
+    "https://pubmed.ncbi.nlm.nih.gov/14322609/",
+    "https://pubmed.ncbi.nlm.nih.gov/13716626/"
+   ],
+   "why": "Looked for its use in children and in older people. Three papers on children are listed in PubMed with their titles alone, and none of them can be read."
+  }
  }
 }

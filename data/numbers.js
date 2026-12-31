@@ -13966,6 +13966,1193 @@ const NUMBERS = {
       },
       "class": "Local anesthetic",
       "route": "Once spinal, now on the skin"
+    },
+    {
+      "id": "curare",
+      "name": "Tubocurarine",
+      "plain": "The figures below come from studies in patients and volunteers, made under the anesthetics of the day, and several of them were read from the twitch of a stimulated thumb.",
+      "fields": {
+        "onset": {
+          "value": "1.5 in infants, 2.7 in children and adolescents",
+          "unit": "minutes",
+          "studied": "infants, children and adolescents given equipotent doses of either alcuronium or d-tubocurarine",
+          "route": "Intravenous",
+          "source": "curKidsDose",
+          "quote": "following equipotent dosages was 40-50% shorter in infants than in children or adolescents (1.5 vs 2.7 minutes, P less than 0.05)"
+        },
+        "duration": {
+          "value": "more than 60",
+          "unit": "minutes",
+          "studied": "children of one to eight years under halothane and nitrous oxide",
+          "route": "Intravenous",
+          "context": "recovery of the first twitch to a quarter of control after an intubating dose",
+          "source": "curKidsIntub",
+          "quote": "Recovery times for d-tubocurarine and pancuronium were greater than sixty minutes."
+        },
+        "terminal_half_life": {
+          "value": "346",
+          "unit": "minutes",
+          "studied": "five patients anesthetized with thiopental and nitrous oxide for gallbladder surgery",
+          "context": "mean after a single intravenous dose",
+          "source": "curPkMeijer",
+          "quote": "Plasma disappearances of both drugs were triexponential, with mean terminal half-lives of 346 and 217 min for d-tubocurarine and metocurine, respectively."
+        },
+        "clearance": {
+          "value": "1.56",
+          "unit": "mL/kg/min",
+          "studied": "six surgical patients without burns",
+          "context": "unbound clearance after a single intravenous dose",
+          "source": "curBurns",
+          "quote": "intrinsic clearances (1.62 +/- 0.6 ml/kg/min vs 1.56 +/- 0.4 ml/kg/min, p greater than 0.05) were present in burned patients and control patients, respectively",
+          "compare": {
+            "n": 1.56,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "volume_of_distribution": {
+          "value": "0.30",
+          "unit": "L/kg at steady state",
+          "studied": "patients aged 12 to 30 during nitrous oxide and halothane anesthesia",
+          "source": "curKids",
+          "quote": "0.52 +/- 0.22, 0.41 +/- 0.12, and 0.30 +/- 0.10 l/kg in infants, children, and adults, respectively",
+          "compare": {
+            "n": 0.3,
+            "unit": "L/kg at steady state",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "protein_binding": {
+          "value": "56",
+          "unit": "percent bound",
+          "studied": "serum from patients without liver disease, by ultracentrifugation",
+          "source": "curBinding",
+          "quote": "The fraction bound to serum protein in normal patients was 56% for tubocurarine",
+          "compare": {
+            "n": 56,
+            "unit": "percent bound",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "pka": {
+          "value": "7.4, 8.6 and 9.7",
+          "unit": "-",
+          "studied": "titration of the chloride in 0.1 molar sodium chloride at 37 degrees",
+          "source": "curIonization",
+          "quote": "7.6, 8.65 and 9.65 at 25 degree C and 7.4, 8.6 and 9.7 at 37 degree C"
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "A muscle relaxant, not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "A muscle relaxant, not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "none found",
+          "unit": "-",
+          "studied": "urine and bile of ten patients given a labeled dose",
+          "source": "curPkMeijer",
+          "quote": "By ion-pair thin-layer chromatography, no metabolite of either compound was found in urine or bile."
+        },
+        "elimination": {
+          "value": "46 to 95",
+          "unit": "percent of the dose in the urine within 48 hours",
+          "studied": "five patients given a labeled dose",
+          "source": "curPkMeijer",
+          "quote": "Renal excretions 48 hours after injection ranged from 46 to 95 per cent of the dose for d-tubocurarine"
+        },
+        "target": {
+          "value": "the acetylcholine binding sites of the nicotinic receptor, which lie between its subunits",
+          "unit": "-",
+          "studied": "receptor from the Torpedo ray, labeled with the drug",
+          "source": "curSites",
+          "quote": "d-[3H]tubocurarine was used as a photoaffinity label for the acetylcholine binding sites on the nicotinic acetylcholine receptor (AcChoR) from Torpedo"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "blood pressure falls, in step with the histamine released",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "21 surgical patients",
+          "source": "mossTubocurarine",
+          "quote": "The log (plasma histamine) correlated with the dTc-induced hypotension"
+        },
+        "lungs": {
+          "value": "bronchospasm reported after it was given with alcuronium",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "one asthmatic patient",
+          "source": "curBronchospasm",
+          "quote": "An asthmatic patient developed intense bronchospasm immediately following the administration of alcuronium and d-tubocurarine in the same anaesthetic."
+        },
+        "brain": {
+          "value": "only small quantities reach the spinal fluid, too little to be expected to act there",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "nine patients given a single dose",
+          "source": "curCsf",
+          "quote": "The quantities of dTc found in the CSF are unlikely to produce any pharmacologic or adverse effect (e.g., convulsion) in man."
+        },
+        "liver": {
+          "value": "a small share of the dose leaves in the bile",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "five patients given a labeled dose",
+          "source": "curPkMeijer",
+          "quote": "Biliary elimination of d-tubocurarine was greater than that of metocurine"
+        },
+        "kidney": {
+          "value": "failure of the kidneys makes the block last longer, by slowing elimination",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "five patients with renal failure and five without",
+          "source": "curPkRenal",
+          "quote": "prolonged neuromuscular blockade from d-TC in patients with renal failure is due to decreased elimination rate of the drug"
+        },
+        "uterus": {
+          "value": "some crosses the placenta to the baby",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "21 women having an elective cesarean section",
+          "source": "curPlacenta",
+          "quote": "with a feto-maternal ratio of 9 +/- 3% for atracurium and 12 +/- 5% for d-tubocurarine"
+        }
+      },
+      "class": "Muscle relaxant"
+    },
+    {
+      "id": "gallamine",
+      "name": "Gallamine",
+      "plain": "The figures below come from kinetic studies in surgical patients between 1978 and 1983, most of them from one group in Australia, and from a dose-response study of 1989.",
+      "fields": {
+        "onset": {
+          "value": "66",
+          "unit": "seconds",
+          "studied": "10 adult women under nitrous oxide and narcotic anesthesia",
+          "route": "Intravenous",
+          "context": "time to half the twitch after a single injection",
+          "source": "curOnset",
+          "quote": "The comparable times following gallamine (n = 10) were 29 +/- 2, 42 +/- 3, 66 +/- 5, and 136 +/- 14 s",
+          "also": [
+            {
+              "source": "curOnset",
+              "quote": "the times to 5%, 20%, 50%, and 80% twitch depression were 68 +/- 5, 97 +/- 6, 141 +/- 8, and 222 +/- 18 s"
+            }
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No duration was given in four kinetic studies, a dose-response study or a study of recovery, which reported that duration rose with the size of the dose but gave no figure."
+          ]
+        },
+        "half_life": {
+          "value": "134.58",
+          "unit": "minutes",
+          "studied": "17 patients given single or repeated doses during anesthesia for elective surgery",
+          "context": "elimination phase of a two-compartment model",
+          "source": "galPkOne",
+          "quote": "the half-life (t1/2 beta), plasma clearance (Clp) and volume of distribution (Vd beta) were 134.58 min, 1.20 ml/min/kg and 225.28 ml/kg respectively"
+        },
+        "clearance": {
+          "value": "1.20",
+          "unit": "mL/kg/min",
+          "studied": "the same 17 patients",
+          "context": "plasma clearance pooled from single and repeated doses",
+          "source": "galPkOne",
+          "quote": "plasma clearance (Clp) and volume of distribution (Vd beta) were 134.58 min, 1.20 ml/min/kg and 225.28 ml/kg respectively",
+          "compare": {
+            "n": 1.2,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "volume_of_distribution": {
+          "value": "225.28",
+          "unit": "mL/kg",
+          "studied": "the same 17 patients",
+          "context": "volume of distribution in the elimination phase, not at steady state",
+          "source": "galPkOne",
+          "quote": "volume of distribution (Vd beta) were 134.58 min, 1.20 ml/min/kg and 225.28 ml/kg respectively"
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No figure for binding to plasma protein was found in five kinetic studies of gallamine in patients or in a review of the relaxants of its era."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No acid dissociation constant was found in the kinetic studies, the binding studies or the review of curare substitutes that were opened."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "A muscle relaxant, not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "A muscle relaxant, not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "none apparent",
+          "unit": "-",
+          "studied": "patients with and without a blocked bile duct, measured over 48 hours",
+          "source": "galCholestasis",
+          "quote": "The cumulative urinary excretion of gallamine during 48 h in both groups of patients was approximately 100%."
+        },
+        "elimination": {
+          "value": "in the urine, unchanged, with next to nothing in the bile",
+          "unit": "-",
+          "studied": "patients having gallbladder, pelvic or orthopedic surgery",
+          "source": "galExcretion",
+          "quote": "The biliary excretion of gallamine appeared to be negligible in man.",
+          "also": [
+            {
+              "source": "galExcretion",
+              "quote": "the renal excretion of the unchanged drug was 53% (15-100%) of the administered dose in group I"
+            }
+          ]
+        },
+        "target": {
+          "value": "the nicotinic receptor on the muscle side of the junction",
+          "unit": "-",
+          "studied": "statement in a review of the neuromuscular blockers",
+          "source": "curMcManus",
+          "quote": "The postsynaptic nicotinic receptor at the neuromuscular junction is the major site of action of depolarizing and nondepolarizing NMBs."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "the pulse quickens",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "40 awake adults",
+          "source": "galHeart",
+          "quote": "Awake heart rate increased 13 and 16 bpm (p less than 0.05) 1 and 3 minutes after gallamine."
+        },
+        "lungs": {
+          "value": "carbon dioxide builds up when the patient is left to breathe alone",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "20 patients under nitrous oxide, oxygen and halothane",
+          "source": "galLissive",
+          "quote": "The rise in mean arterial carbon dioxide tension was, however, greater after injection of gallamine."
+        },
+        "brain": {
+          "value": "a small amount crosses into the spinal fluid",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients given it intravenously",
+          "source": "galCsf",
+          "quote": "Patients receiving an intravenous injection of 2-3.8 mg/kg gallamine showed gallamine-like activity in their lumbar c.s.f."
+        },
+        "liver": {
+          "value": "a blocked bile duct changes neither its clearance nor its half-life",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients with extrahepatic cholestasis",
+          "source": "galCholestasis",
+          "quote": "No significant differences in the plasma clearance, T 1/2 beta or in the volume of distribution were observed with gallamine"
+        },
+        "kidney": {
+          "value": "failing kidneys lengthen the half-life and cut the clearance",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "seven surgical patients with chronic renal failure",
+          "source": "galRenal",
+          "quote": "the elimination phase half-life (T and one-half beta) was significantly prolonged in renal failure with a marked reduction in the plasma clearance of gallamine"
+        },
+        "uterus": {
+          "value": "newborns scored the same whether or not their mothers were given it before delivery",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "40 babies born by cesarean section",
+          "source": "galCesarean",
+          "quote": "The Apgar-score was practically identical in both groups."
+        }
+      },
+      "class": "Muscle relaxant",
+      "route": "Injected"
+    },
+    {
+      "id": "decamethonium",
+      "name": "Decamethonium",
+      "plain": "Few figures for this drug were measured in people, and the ones below come from studies in volunteers, in animals and on isolated membrane, several of them made long after it had left practice.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No onset time was found in the two clinical studies of the 1990s, the study of tachyphylaxis, the study of cooling or a review of the relaxants."
+          ]
+        },
+        "duration": {
+          "value": "20 to 30",
+          "unit": "minutes",
+          "studied": "cats given doses that paralyzed the skeletal and breathing muscles",
+          "route": "Not stated in the abstract",
+          "source": "decAutonomic",
+          "quote": "Doses of decamethonium sufficient to paralyse skeletal and respiratory muscles in the cat for 20 to 30 min"
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No half-life was found in the clinical studies, in the work on labelled drug in cat muscle or in a review of the relaxants."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No clearance was found in the clinical studies, in the work on labelled drug in cat muscle or in a review of the relaxants."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume of distribution was found in the clinical studies or in the studies of labelled drug in muscle."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No figure for binding to plasma protein was found in the clinical studies, the binding studies on the receptor or a review of the relaxants."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No acid dissociation constant was found in the studies of its conformation, its channel behavior or its extraction from tissue."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "A muscle relaxant, not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "A muscle relaxant, not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "No account of its breakdown was found in the clinical studies, in the work on labelled drug in cat muscle or in a review of the relaxants."
+          ]
+        },
+        "elimination": {
+          "value": "not found",
+          "note": [
+            "No figure for its elimination in people was found. Slices of mouse kidney cortex take it up, which was studied as transport rather than as excretion."
+          ]
+        },
+        "target": {
+          "value": "the nicotinic receptor at the end plate, where it acts as a partial agonist",
+          "unit": "-",
+          "studied": "patches of membrane from a mouse muscle cell line",
+          "source": "decPartial",
+          "quote": "Decamethonium is a true partial agonist."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "the slowing of the heart by the vagus was blocked in most experiments",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "cats given paralyzing doses",
+          "source": "decAutonomic",
+          "quote": "The effects of vagal stimulation on heart-rate and intestinal contraction were blocked in most experiments"
+        },
+        "lungs": {
+          "value": "the muscles of breathing are paralyzed along with the rest",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "cats given paralyzing doses",
+          "source": "decAutonomic",
+          "quote": "Doses of decamethonium sufficient to paralyse skeletal and respiratory muscles in the cat for 20 to 30 min"
+        },
+        "brain": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No effect on the brain was found in the studies that were opened, which covered patients, cats, rats and isolated membrane."
+          ]
+        },
+        "liver": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No role for the liver was found in the clinical studies, a review of the relaxants or a review of acid-base balance."
+          ]
+        },
+        "kidney": {
+          "value": "slices of mouse kidney cortex take the drug up and hold it",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "mouse kidney cortex in a buffer",
+          "source": "decKidneySlice",
+          "quote": "Decamethonium accumulates in mouse kidney cortex slices incubated in Krebs-Ringer bicarbonate buffer (37 degrees C, pH 7.4) aerated with O2-CO2 95:5 v/v%."
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "No study of pregnancy, labor or the placenta was found. The one study in embryos was in chicks and gave the drug to the egg."
+          ]
+        }
+      },
+      "class": "Muscle relaxant"
+    },
+    {
+      "id": "etidocaine",
+      "name": "Etidocaine",
+      "plain": "Most of the figures below were measured in the 1970s, in volunteers and patients given the drug epidurally, and the rest come from laboratory work on blood, muscle and nerve.",
+      "fields": {
+        "onset": {
+          "value": "7",
+          "unit": "minutes",
+          "studied": "10 healthy volunteers given the 1 percent solution with epinephrine epidurally",
+          "route": "Epidural",
+          "context": "first loss of pinprick sensation",
+          "source": "etiPeridural",
+          "quote": "Initial onset of sensory analgesia to pin prick was faster for etidocaine (7 min) than for lidocaine (9 min)."
+        },
+        "duration": {
+          "value": "379",
+          "unit": "minutes",
+          "studied": "the same volunteers",
+          "route": "Epidural",
+          "context": "total duration of sensory analgesia, mean",
+          "source": "etiPeridural",
+          "quote": "total duration (379 plus or minus 22 min vs. 190 plus or minus 8 min)"
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No half-life was found in two reviews of the kinetics of these drugs, the study of its breakdown in people or the study of its binding in pregnancy."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No clearance figure in people was found. A study in dogs reports only the percentage by which convulsions reduced it."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume of distribution was found in the two reviews of the kinetics of these drugs or in the clinical studies that were opened."
+          ]
+        },
+        "protein_binding": {
+          "value": "85 to 95",
+          "unit": "percent bound",
+          "studied": "nine patients given the dilute solution for a block of the leg",
+          "source": "etiObturator",
+          "quote": "the protein binding rate was 85%-95%"
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No acid dissociation constant was found, though a review of these drugs ties the onset of action to that constant."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "A local anesthetic, not an inhaled anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "A local anesthetic, not an inhaled anesthetic."
+          ]
+        },
+        "metabolism": {
+          "value": "broken down in the liver to at least eight products found in urine",
+          "unit": "-",
+          "studied": "urine of people given it epidurally",
+          "source": "etiMetabolism",
+          "quote": "Etidocaine and eight metabolites excreted in urine of man have been detected by g.l.c. and investigated by g.l.c.-mass spectrometry."
+        },
+        "elimination": {
+          "value": "as those products, in the urine",
+          "unit": "-",
+          "studied": "urine of a patient followed for 48 hours",
+          "source": "etiMetabolism",
+          "quote": "The amounts of etidocaine and seven of its metabolites excreted in a 48 h urine following epidural administration to a patient have been estimated."
+        },
+        "target": {
+          "value": "the local anesthetic site inside the voltage-gated sodium channel",
+          "unit": "-",
+          "studied": "rat brain channel grown in cells, with single residues changed",
+          "source": "etiChannel",
+          "quote": "Mutation I409A in IS6 reduced the affinity of the local anesthetic etidocaine for the inactivated state by 6-fold"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "the contraction of heart muscle weakens, and the upstroke of its action potential is damped",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "strips of guinea pig right ventricle",
+          "source": "etiHeartMuscle",
+          "quote": "Bupivacaine and etidocaine, 4 and 10 microM, showed reverse frequency-dependent depression of contractility"
+        },
+        "lungs": {
+          "value": "peak expiratory flow stayed low for about 12 hours after surgery",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients given it or bupivacaine as intercostal blocks after an operation on the chest",
+          "source": "etiThoracotomy",
+          "quote": "Peak expiratory flow decreased to 35-40% of the pre-operative values and remained at this level for about 12 hours."
+        },
+        "brain": {
+          "value": "the brain waves were unchanged even while the signs of toxicity were marked",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "volunteers given a toxic infusion",
+          "source": "etiTolerance",
+          "quote": "electroencephalography revealed no abnormalities in spite of marked subjective and objective signs of toxicity"
+        },
+        "liver": {
+          "value": "the liver does nearly all the clearing of the amide anesthetics",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "adults, in a review of their kinetics",
+          "source": "etiTucker",
+          "quote": "In adults their clearance is almost entirely hepatic"
+        },
+        "kidney": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No study of kidney disease was found. In newborns the kidneys clear a larger share of the amides than in adults, which a review puts down to their immature enzymes."
+          ]
+        },
+        "uterus": {
+          "value": "it crosses to the baby, at about 0.3 of the mother’s level",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "a study of transfer across the placenta",
+          "source": "etiPlacenta",
+          "quote": "The fetal/maternal total concentration ratios were approximately 0.3 for bupivacaine and etidocaine"
+        }
+      },
+      "class": "Local anesthetic",
+      "route": "Injected, including epidural"
+    },
+    {
+      "id": "cyclopropane",
+      "name": "Cyclopropane",
+      "plain": "Cyclopropane dissolves little in blood, and patients went to sleep and woke up fast.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No measured time was found. A review of its history calls the onset very rapid."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No measured time to waking was found in the abstracts on cyclopropane in PubMed. A review of its history calls the recovery very rapid."
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No half-life was found in the abstracts on cyclopropane in PubMed."
+          ]
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled gas is taken up and cleared through the lungs, and its kinetics are described by partition coefficients."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled gas is described by its partition coefficients and not by a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "A paper of 1974 on binding of cyclopropane to protein is listed in PubMed without an abstract."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "not found",
+          "note": [
+            "No figure measured in people was found in the abstracts on cyclopropane. A table made for veterinary use gives 9.2%."
+          ]
+        },
+        "blood_gas": {
+          "value": "0.55",
+          "unit": "-",
+          "studied": "from a review table",
+          "source": "chirality",
+          "quote": "Blood–Gas Partition Coeff.\tPeriod of Common Use",
+          "also": [
+            {
+              "source": "chirality",
+              "quote": "cyclopropane (3)\t−32.9\t52.5\t0.55\t1930 to mid-1980s"
+            }
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "A paper of 1971 on its breakdown in the liver of pigs is listed in PubMed without an abstract."
+          ]
+        },
+        "elimination": {
+          "value": "in the breath, with traces for up to 60 minutes",
+          "unit": "-",
+          "studied": "children put to sleep with it",
+          "source": "cyMason91",
+          "quote": "We report the effect of cyclopropane used for induction of anaesthesia in children",
+          "also": [
+            {
+              "source": "cyMason91",
+              "quote": "falsely high readings of the expired maintenance agent occur for up to 60 minutes when using the Datex Capnomac"
+            },
+            {
+              "source": "cyMason91",
+              "quote": "This is because of the effect of low concentrations of cyclopropane expired from the patient."
+            }
+          ]
+        },
+        "target": {
+          "value": "TREK-1 potassium channel and NMDA receptor",
+          "unit": "-",
+          "studied": "receptors and channels in the laboratory",
+          "source": "cyGruss04",
+          "quote": "TREK-1 is markedly activated by clinically relevant concentrations of nitrous oxide, xenon, and cyclopropane.",
+          "also": [
+            {
+              "source": "cyGruss04",
+              "quote": "yet strongly inhibit the N-methyl-d-aspartate subtype of glutamate receptors"
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "pumping only slightly weaker at high doses",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "people, from a review",
+          "source": "cyMerin75",
+          "quote": "In man, high doses of the \"group 1\" inhalation anesthetics (diethylether, cyclopropane, and fluroxene) produce relatively minor depression of ventricular function"
+        },
+        "lungs": {
+          "value": "breathing helped or taken over at all times",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients, from a chapter of 1963",
+          "source": "cyDenson",
+          "quote": "Practically, this means assisting or controlling the ventilation at all times."
+        },
+        "brain": {
+          "value": "quick eye movements slow down at low levels",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "six healthy volunteers",
+          "source": "cyYoshi91",
+          "quote": "on the peak velocity of saccadic eye movements (PSV) in six healthy volunteers",
+          "also": [
+            {
+              "source": "cyYoshi91",
+              "quote": "Both concentrations of cyclopropane and halothane significantly depressed PSV"
+            }
+          ]
+        },
+        "liver": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "The studies of the liver under cyclopropane are listed in PubMed without an abstract."
+          ]
+        },
+        "kidney": {
+          "value": "blood vessels narrow",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "study of 1952, known by its title only",
+          "source": "cyMiles52",
+          "quote": "Renal vasoconstriction produced by ether and cyclopropane anaesthesia."
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "A paper of 1969 on human uterine muscle and cyclopropane is listed in PubMed without an abstract."
+          ]
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
+    },
+    {
+      "id": "trichloroethylene",
+      "name": "Trichloroethylene",
+      "plain": "Trichloroethylene is taken up readily, and much of what is absorbed is broken down in the liver into products that leave slowly in the urine.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No measured time to the start of anesthesia was found in the studies and reviews that were opened."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No measured time to waking was found. A trial against enflurane reports that recovery was not significantly prolonged, without giving a figure."
+          ]
+        },
+        "half_life": {
+          "value": "41",
+          "unit": "hours",
+          "studied": "30 workers, urinary breakdown products",
+          "source": "tceIkeda77",
+          "quote": "The urinary biological half-life for trichloroethylene and tetrachloroethylene, 41 hr and 144 hr, respectively, appear to be the longest among the values for organic solvents.",
+          "also": [
+            {
+              "source": "tceIkeda77",
+              "quote": "The biological half-life study was carried out in 30 workers (24 males and 6 females) in five trichloroethylene workshops"
+            }
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No plasma clearance was found in the reviews of its kinetics or in the studies of volunteers that were opened."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "The reviews describe where it goes by tissue partition coefficients and give no volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction in human plasma was found. One review notes only that binding to plasma proteins affects how long a chemical stays in the body."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "not found",
+          "note": [
+            "No MAC figure was found. A study of inhaled anesthetics and chromosomes used one MAC of trichloroethylene without saying what that concentration was."
+          ]
+        },
+        "blood_gas": {
+          "value": "high, and about 1.5 times lower in people than in mice",
+          "unit": "-",
+          "studied": "species comparison in a review of its metabolism",
+          "source": "tceLash00",
+          "quote": "After inhalation exposure, TCE is rapidly and extensively absorbed through the alveolar endothelium due to a high blood/gas partition coefficient.",
+          "also": [
+            {
+              "source": "tceLash00",
+              "quote": "Since the blood/gas partition coefficient in humans is approximately 1.5- and 2.5-fold lower than that in mice and rats, respectively,"
+            }
+          ]
+        },
+        "metabolism": {
+          "value": "oxidized by CYP2E1 to chloral hydrate, trichloroethanol and trichloroacetate",
+          "unit": "-",
+          "studied": "people and laboratory animals, from a review",
+          "source": "tceLash00",
+          "quote": "CYP2E1 appears to be the major form with the highest affinity for TCE",
+          "also": [
+            {
+              "source": "tceLash00",
+              "quote": "Key P450-derived metabolites of TCE that have been associated with specific target organs, such as the liver and lungs, include chloral hydrate, trichloroacetate, and dichloroacetate."
+            }
+          ]
+        },
+        "elimination": {
+          "value": "breathed out, and the breakdown products pass in the urine",
+          "unit": "-",
+          "studied": "workers and volunteers",
+          "source": "watersTri",
+          "quote": "these breakdown products are excreted through the kidneys",
+          "also": [
+            {
+              "source": "tceIkeda77",
+              "quote": "The respiratory half-life is shorter than the urinary half-life, both in trichloroethylene and in tetrachloroethylene."
+            }
+          ]
+        },
+        "target": {
+          "value": "the sodium channel of the nerve membrane, whose selectivity it lowers",
+          "unit": "-",
+          "studied": "giant axons of the squid",
+          "source": "tceShri76",
+          "quote": "due to a decrease in selectivity of the peak transient channel and partly due to an accumulation of sodium ions inside"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "sudden death attributed to ventricular fibrillation",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "people after industrial exposure",
+          "source": "watersTri",
+          "quote": "Cases of sudden death following TCE exposure are generally attributed to ventricular fibrillation."
+        },
+        "lungs": {
+          "value": "scarring that kept getting worse for three months after a single dose",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "mice",
+          "source": "tceForkert94",
+          "quote": "Trichloroethylene induces pulmonary fibrosis in mice."
+        },
+        "brain": {
+          "value": "depressed, with headache, sleepiness and clumsiness",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "people who breathe it at work",
+          "source": "tceAnnau81",
+          "quote": "the central nervous system effects consist of headache, nausea, sleepiness, burning of the eyes",
+          "also": [
+            {
+              "source": "watersTri",
+              "quote": "Short exposures result in subjective symptoms such as headache, nausea, and incoordination."
+            }
+          ]
+        },
+        "liver": {
+          "value": "damage reported in individual workers",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "people, from a review of 1966",
+          "source": "tceSmith66",
+          "quote": "although individual cases of liver damage in industrial workers have been reported"
+        },
+        "kidney": {
+          "value": "protein and enzymes appear in the urine after heavy exposure",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "one worker overcome by the vapor",
+          "source": "tceCarr07",
+          "quote": "Acute renal involvement was revealed by a peak of urinary proteins and enzymes 7 h after exposure with a second peak 74 h after."
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "No study of its effect on the muscle of the womb was found. The teratology work put the solution into the womb of pregnant rats and looked at the young."
+          ]
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
+    },
+    {
+      "id": "fluroxene",
+      "name": "Fluroxene",
+      "plain": "Fluroxene is largely breathed out again, and the part the liver works on becomes products more poisonous than the drug.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No measured time was found. A series of 80 patients calls the induction rapid."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No measured time to waking was found. In a series of 80 patients the reflexes returned rapidly."
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No half-life was found. The study in nine surgical patients followed the breath for five days and reports the share exhaled instead."
+          ]
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is taken up and cleared through the lungs, and its kinetics are described by partition coefficients."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is described by its tissue and blood partition coefficients and not by a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction in human plasma was found in the review of its metabolism or in the studies of patients that were opened."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "5.0",
+          "unit": "vol percent",
+          "studied": "rats, movement in response to a tail clamp",
+          "source": "flGold75",
+          "quote": "the minimum anesthetic concentration needed to prevent movement in response to tail clamping, was found to be 5.0 vol per cent fluroxene in the rat"
+        },
+        "blood_gas": {
+          "value": "not found",
+          "note": [
+            "No blood and gas coefficient was found. A study of 1977 gives 0.81 between Krebs solution and air, and another measured its solubility in benzene, olive oil, Intralipid, octanol and lecithin."
+          ]
+        },
+        "metabolism": {
+          "value": "oxidized by cytochrome P-450 to trifluoroethanol and trifluoroacetic acid",
+          "unit": "-",
+          "studied": "people and laboratory animals, from a review",
+          "source": "fiserova",
+          "quote": "The trifluoroethyl moiety is oxidized to trifluoroethanol (TFE) and trifluoroacetic acid (TFAA), and the acute toxicity of fluroxene is related to this pathway."
+        },
+        "elimination": {
+          "value": "58",
+          "unit": "percent exhaled unchanged",
+          "studied": "nine surgical patients, breath followed for five days",
+          "source": "fiserova",
+          "quote": "it was calculated that 58% of fluroxene was exhaled unaltered"
+        },
+        "target": {
+          "value": "not found",
+          "note": [
+            "No receptor or channel study of fluroxene was found. Its strength instead tracks its solubility in a fatty phase, which a study of 1991 took as a stand in for the site it acts on."
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "force of contraction falls directly",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "strips of rat heart muscle",
+          "source": "flGold75",
+          "quote": "The data indicate the fluroxene has a direct negative inotropic effect"
+        },
+        "lungs": {
+          "value": "the narrowing of vessels in a part short of oxygen is held back",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "dogs",
+          "source": "flMathers77",
+          "quote": "Isoflurane and fluroxene progressively inhibited and at 2 MAC halved lobar HPV."
+        },
+        "brain": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No study of its effect on the brain was found among the abstracts on fluroxene in PubMed, which deal mostly with its breakdown and its toxicity."
+          ]
+        },
+        "liver": {
+          "value": "glutathione falls and cells die around the central veins after enzyme induction",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "mice and rats",
+          "source": "flZum78",
+          "quote": "After two hours of fluroxene anesthesia, glutathione in liver, lung, kidney, and blood was depleted by 93, 85, 85, and 61 per cent, respectively.",
+          "also": [
+            {
+              "source": "flHarr79",
+              "quote": "rats exposed to thses agents after enzyme induction developed gross centrilobular necrosis and died"
+            }
+          ]
+        },
+        "kidney": {
+          "value": "glutathione falls",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "mice after two hours of anesthesia",
+          "source": "flZum78",
+          "quote": "After two hours of fluroxene anesthesia, glutathione in liver, lung, kidney, and blood was depleted by 93, 85, 85, and 61 per cent, respectively."
+        },
+        "uterus": {
+          "value": "blood flow falls at the higher of two concentrations",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "pregnant monkeys",
+          "source": "flEng76",
+          "quote": "produced a significant decrease in maternal blood pressure (--27%), total peripheral resistance (--32%), and uterine blood flow (--27%)"
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
+    },
+    {
+      "id": "divinyl-ether",
+      "name": "Divinyl ether",
+      "plain": "Divinyl ether acted quickly, and no study of what becomes of it in the body was found.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "No measured time was found. A report of 1937 calls the induction rapid."
+          ]
+        },
+        "duration": {
+          "value": "not found",
+          "note": [
+            "No measured time to waking was found. The clinical papers are listed in PubMed by their titles alone."
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No half-life was found. No study of its kinetics in people or animals could be read."
+          ]
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is taken up and cleared through the lungs, and its kinetics are described by partition coefficients."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is described by its tissue and blood partition coefficients and not by a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction was found in the records that could be read."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "not found",
+          "note": [
+            "No MAC or equivalent figure was found. The study of its strength in mice, from 1956, is listed by its title alone."
+          ]
+        },
+        "blood_gas": {
+          "value": "not found",
+          "note": [
+            "No blood and gas coefficient was found. The tables of partition coefficients that could be read cover other anesthetics."
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "No study of its breakdown was found. Work on other vinyl ethers turns on the epoxide that forms when liver enzymes act on them."
+          ]
+        },
+        "elimination": {
+          "value": "not found",
+          "note": [
+            "No measurement of how it leaves the body was found."
+          ]
+        },
+        "target": {
+          "value": "not found",
+          "note": [
+            "No receptor or channel study of divinyl ether was found."
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "abnormal rhythms reported",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients, from a report of 1953 known by its title",
+          "source": "dvColon53",
+          "quote": "Cardiac arrhythmias during divinyl ether anesthesia."
+        },
+        "lungs": {
+          "value": "breathing stops if too much is given",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "people, from a report of 1937",
+          "source": "dvGold37",
+          "quote": "overdoses produce respiratory paralysis, but not cardiac paralysis"
+        },
+        "brain": {
+          "value": "abnormal motor movements reported",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients, from a report of 1956 known by its title",
+          "source": "dvDiGio56",
+          "quote": "Abnormal motor movements during divinyl ether anesthesia."
+        },
+        "liver": {
+          "value": "little effect on how it works",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "people, from a report of 1937",
+          "source": "dvGold37",
+          "quote": "Has little effect on liver function"
+        },
+        "kidney": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No study of kidney function under divinyl ether was found."
+          ]
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "No study of its effect on the muscle of the womb was found, although it was used widely in childbirth."
+          ]
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -14270,6 +15457,64 @@ const NUMBERS = {
     "dibNeo",
     "dibNel",
     "dibDay",
-    "dibuMono"
+    "dibuMono",
+    "curKidsDose",
+    "curKidsIntub",
+    "curPkMeijer",
+    "curBurns",
+    "curKids",
+    "curBinding",
+    "curIonization",
+    "curSites",
+    "mossTubocurarine",
+    "curBronchospasm",
+    "curCsf",
+    "curPkRenal",
+    "curPlacenta",
+    "curOnset",
+    "galPkOne",
+    "galCholestasis",
+    "galExcretion",
+    "curMcManus",
+    "galHeart",
+    "galLissive",
+    "galCsf",
+    "galRenal",
+    "galCesarean",
+    "decAutonomic",
+    "decPartial",
+    "decKidneySlice",
+    "etiPeridural",
+    "etiObturator",
+    "etiMetabolism",
+    "etiChannel",
+    "etiHeartMuscle",
+    "etiThoracotomy",
+    "etiTolerance",
+    "etiTucker",
+    "etiPlacenta",
+    "cyMason91",
+    "cyGruss04",
+    "cyMerin75",
+    "cyDenson",
+    "cyYoshi91",
+    "cyMiles52",
+    "tceIkeda77",
+    "tceLash00",
+    "watersTri",
+    "tceShri76",
+    "tceForkert94",
+    "tceAnnau81",
+    "tceSmith66",
+    "tceCarr07",
+    "flGold75",
+    "fiserova",
+    "flMathers77",
+    "flZum78",
+    "flHarr79",
+    "flEng76",
+    "dvColon53",
+    "dvGold37",
+    "dvDiGio56"
   ]
 };

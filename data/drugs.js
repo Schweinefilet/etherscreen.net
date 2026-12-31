@@ -409,8 +409,12 @@ const DRUGS = [
   },
   sources: [
     "gavrusCyclo", "lucasCyclo", "bokochCyclo", "fireMac", "asa", "chau", "chirality", "whoEml", "macTable",
-    "pc6351", "sh16851953"
-  ]
+    "pc6351", "sh16851953", "cyKris79"
+  ],
+  dose: `
+    To put the patient to sleep, 40% cyclopropane was breathed for 2 to 3 minutes.
+    To keep the patient asleep, the level was 7.5%.
+  `
 },
 {
   id: "thiopental", name: "Thiopental", cls: "ind", year: 1934, yearIs: "first clinical use",
@@ -494,8 +498,13 @@ const DRUGS = [
   },
   sources: [
     "watersTri", "smgTri", "strikerTri", "asa", "fireMac", "smgInhaler", "brTri", "aagbiHewer", "chirality",
-    "rscWilkinson", "whoEml", "pc6575", "sh43231657"
-  ]
+    "rscWilkinson", "whoEml", "pc6575", "sh43231657", "tceCraw85", "tceCraw75"
+  ],
+  dose: `
+    Of the concentrations tried, 0.2 and 0.3 vol%, the authors recommend 0.3 vol%.
+
+    That study used 0.1%, and awareness rose from 3.5% to 5.1%.
+  `
 },
 {
   id: "curare", name: "Tubocurarine", cls: "rel", year: 1935, yearIs: "first clinical use reported",
@@ -517,7 +526,20 @@ const DRUGS = [
     Tubocurarine blocks the receptors through which nerves tell muscles to contract.
     It does not dull the mind, as [[person-smith|Scott Smith]] showed when he was paralyzed with it while awake.
   `,
-  dose: "In a study published in 1981, surgical patients received 0.25 to 0.75 mg/kg.",
+  dose: `
+    In a study published in 1981, surgical patients received 0.25 to 0.75 mg/kg.
+    In twenty patients given an infusion at a constant rate, with the nerve stimulated once every ten seconds, the mean dose that produced 95% paralysis was 0.53 mg/kg.
+    Patients in a study of kidney function were given 0.5 mg/kg intravenously under halothane and nitrous oxide.
+
+    The dose that produced 95% paralysis was 414 mcg/kg in infants, 499 in children and 445 in adolescents.
+    Children of one to eight years received 0.8 mg/kg to allow tracheal intubation.
+    A paper of 1976 recommended 250 mcg/kg at birth, rising to 500 mcg/kg at 28 days of age, and a smaller dose with prematurity, acidosis, a low body temperature or certain other drugs.
+
+    Forty women in one study received 3 mg per 70 kg before succinylcholine.
+    Women having a cesarean section or a tubal ligation in another study received 0.05 mg/kg before succinylcholine.
+
+    Twenty anephric patients received 0.5 mg/kg, and 0.6 mg/kg went to twenty-one normal and twenty anephric patients.
+  `,
   disagree: `
     The Canadian Anesthesiologists’ Society credits Griffith and Johnson with the first use of curare during anesthesia.
     The society also says that Griffith gave the drug himself.
@@ -539,7 +561,8 @@ const DRUGS = [
   sources: [
     "asa", "casGriffith", "gillLetters", "mcgJohnson", "hunter52", "mossTubocurarine", "miller",
     "curareStruct", "cur", "deCaux", "bowmanBlock", "oldRelaxants", "mcgCurare", "emlTubo", "pc6000",
-    "sh22128328"
+    "sh22128328", "curInfusion", "curPkRenal", "curKidsDose", "curKidsIntub", "curNeonate", "curDefasc",
+    "curObstetric", "curAnephric"
   ]
 },
 {
@@ -2798,8 +2821,9 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C4H5F3O"
   },
-  sources: ["fiserova", "asa", "whoEml", "pc9844"],
-  leftYear: 1975
+  sources: ["fiserova", "asa", "whoEml", "pc9844", "flEikard75"],
+  leftYear: 1975,
+  dose: "Six patients breathed 4% to 5% fluroxene."
 },
 {
   id: "lipid-emulsion", name: "Lipid emulsion", cls: "oth", year: 2006,
@@ -3661,8 +3685,23 @@ const DRUGS = [
   },
   sources: [
     "asa", "flaxFirst", "bovetLecture", "miller", "bovetBio", "oldRelaxants", "flaxFda", "whoEml", "pc67425",
-    "sh857690"
-  ]
+    "sh857690", "curOnset", "galPkOne", "galPkTwo", "galInfusion", "galHeart", "galPrecurFive", "galKids",
+    "galRenal", "galLissive"
+  ],
+  dose: `
+    In a study of 55 adult women, the dose of gallamine that produced 95% paralysis was measured as 2.38 mg/kg.
+    Six patients in a kinetic study received a single injection of 2 mg/kg and eleven more received further doses of 0.5 to 2 mg/kg.
+    Fourteen other patients received a single injection of 4 or 6 mg/kg.
+    For continuous relaxation, eleven patients received 2.5 mg/kg followed by an infusion of 0.8 mg/kg per hour.
+
+    Forty adults in one study received 0.3 mg/kg intravenously before induction.
+    In a comparison of five relaxants, patients received 0.25 mg/kg four minutes before succinylcholine.
+    Children of 3 to 15 years in a later study received 0.04 mg/kg two minutes before a rapid sequence induction.
+
+    Seven patients with failing kidneys received 2 mg/kg, and one received that dose followed by two doses of 1 mg/kg.
+
+    Twenty patients breathing nitrous oxide, oxygen and halothane received 40 mg intravenously.
+  `
 },
 {
   id: "gantacurium", name: "Gantacurium", cls: "rel", year: 2004, yearIs: "first volunteers reported",
@@ -4223,8 +4262,29 @@ const DRUGS = [
   },
   sources: [
     "etidoMotor", "asa", "etido74", "etidoCs", "etidoFda", "etidoPain", "etidoBlood", "csaBupi", "bupHist",
-    "whoEml", "pc37497", "sh36738810"
-  ]
+    "whoEml", "pc37497", "sh36738810", "etiPeridural", "etiExtradural", "etiFetalFlow", "etiLabour",
+    "etiCaudal", "etiAxillary", "etiUlnar", "etiThoracotomy", "etiObturator", "etiDental", "etiEye",
+    "etiTolerance"
+  ],
+  dose: `
+    Ten healthy volunteers received 20 mL of the 1% solution with epinephrine through a catheter placed at the second lumbar space.
+    In a comparison with bupivacaine, the 1% solution was used with epinephrine at one part in two hundred thousand.
+    For a cesarean section, women in a study of fetal blood flow received the 1.5% solution with epinephrine.
+
+    In labor, plain solutions of several strengths were given in 10 mL doses, and the stronger ones worked faster and blocked movement more.
+    For vaginal delivery, twenty women received the 0.5% solution with epinephrine by repeated caudal injection.
+
+    For a block of the arm at the armpit, 32 patients received 30 mL of the 0.5 or the 1.0% solution with epinephrine.
+    In ulnar nerve block in volunteers, the 0.5 and 1% solutions were compared with two strengths of bupivacaine.
+    For pain after an operation on the chest, intercostal blocks were made with the 1% solution with epinephrine.
+    To stop the obturator reflex during bladder surgery, dilute solutions were used in 55 cases, and in nine of the patients levels were measured after the 0.5% solution, 30 mL on one side and 60 mL on both.
+
+    Into the bone beside a lower molar, 48 subjects received 1.8 mL of the 1.5% solution with epinephrine.
+    Around the eye, patients received the 1.5% solution, and those given hyaluronidase with it needed less of it.
+
+    Volunteers received the drug at 10 mg a minute, and at that rate they tolerated twice the dose of etidocaine as of bupivacaine.
+    Tolerance was lower when the rate was doubled to 20 mg a minute.
+  `
 },
 {
   id: "phencyclidine", name: "Phencyclidine", cls: "ind", year: 1956, yearIs: "made at Parke Davis",
@@ -4635,7 +4695,13 @@ const DRUGS = [
     Researchers wanted a drug that lasted a long time.
   `,
   works: "Decamethonium opens ion channels where the nerve meets the muscle and then blocks them.",
-  sources: ["cTen", "dorkins", "asa", "pc2968", "sh12067008"]
+  sources: ["cTen", "dorkins", "asa", "pc2968", "sh12067008", "decVecPrior", "decVecAfter"],
+  dose: `
+    Six healthy patients received increasing doses, and 37 mcg/kg depressed the twitch by 80%.
+    Patients in a study of its interaction with vecuronium received 0.1 mg/kg intravenously.
+
+    After vecuronium the dose needed for the same effect rose to 89 mcg/kg.
+  `
 },
 {
   id: "amylocaine", name: "Amylocaine", cls: "loc", year: 1903, yearIs: "patented", who: "Ernest Fourneau",
