@@ -10162,6 +10162,205 @@
   "checked": "2026-12-30",
   "ok": true
  },
+ "dmSuf": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=20293943-46ff-4345-1aa4-929b4e017a25&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "roy89s": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2569731/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "scott91s": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1670913/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "matteo90s": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2147593/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "chauvin89s": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2521279/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "fyman88s": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2968186/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "guay92s": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1531117/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "brunner94s": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8110548/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "tateishi96s": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8712396/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "dmDilaudid": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d&type=display",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "ukPall": {
+  "url": "https://www.medicines.org.uk/emc/product/4363/smpc",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "hydSpinal": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754417",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "hydStudy": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37055277/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "hydMilk": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12587803/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "hydPain": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1704690/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "hydNeuro": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27399959/",
+  "checked": "2026-12-30",
+  "ok": true
+ },
+ "samhsaHelp": {
+  "url": "https://www.samhsa.gov/find-help/helplines/national-helpline",
+  "checked": "2026-12-31",
+  "status": 200,
+  "ok": true
+ },
+ "dmMorph": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809&type=display",
+  "checked": "2026-12-31",
+  "status": 200,
+  "ok": true
+ },
+ "dmDura": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ebb18761-e5c4-4238-bb84-f9549f500210&type=display",
+  "checked": "2026-12-31",
+  "status": 200,
+  "ok": true
+ },
+ "ukMorph": {
+  "url": "https://www.medicines.org.uk/emc/product/3576/smpc",
+  "checked": "2026-12-31",
+  "status": 200,
+  "ok": true
+ },
+ "morHista": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7543038/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "morItch": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1281625/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "morFluid": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1713663/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "morRenal": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8318321/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "morPain": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1563212/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "meist87a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3099603/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "alf25": {
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019353s031lbl.pdf",
+  "checked": "2026-12-31",
+  "status": 200,
+  "ok": true
+ },
+ "ukRap": {
+  "url": "https://www.medicines.org.uk/emc/product/9776/smpc",
+  "checked": "2026-12-31",
+  "status": 200,
+  "ok": true
+ },
+ "camu82a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6124179/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "bent86a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3008595/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "pokela92a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1632539/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "ferrier85a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3920934/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "chauvin87a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3099599/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "bart89a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2501060/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "pilari17a": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5572381/",
+  "checked": "2026-12-31",
+  "status": 200,
+  "ok": true
+ },
+ "trivediOp": {
+  "url": "https://resources.wfsahq.org/wp-content/uploads/uia-24-2-Pharmacology-of-Opioids.pdf",
+  "checked": "2026-12-31",
+  "ok": true
+ },
  "news5631ddb8": {
   "url": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
   "checked": "2026-12-28",

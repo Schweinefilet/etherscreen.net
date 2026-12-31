@@ -91,7 +91,19 @@ const DRUGS = [
     Morphine acts mainly on the mu opioid receptor, in the brain and the spinal cord.
     [[drug-naloxone|Naloxone]] takes its place on the receptor and undoes it.
   `,
-  dose: "For severe pain in an adult, 0.1 to 0.2 mg/kg intravenously every four hours as needed.",
+  dose: `
+    For severe pain in an adult, 0.1 to 0.2 mg/kg intravenously every four hours as needed.
+    In older adults the label usually starts at the low end of the range.
+    In cirrhosis or kidney failure it calls for a lower starting dose and slow increases.
+
+    For a 70 kg adult the initial intravenous dose is 2 to 10 mg.
+
+    The first lumbar epidural dose is 5 mg and may relieve pain for up to 24 hours.
+    If pain relief is inadequate after an hour, the label allows further doses of 1 to 2 mg with time to judge the effect of each.
+    The limit is 10 mg in 24 hours.
+
+    One intrathecal injection of 0.2 to 1 mg may relieve pain for up to 24 hours.
+  `,
   disagree: `
     The Australian Society of Anaesthetists dates the isolation to 1804.
     Hamilton and Baskett give 1805.
@@ -112,7 +124,7 @@ const DRUGS = [
   },
   sources: [
     "ketPost", "asa", "morphineLetters", "morphinePast", "reisfield", "sibilla1997", "labMor", "labNal",
-    "who25", "pc5288826", "sh40492220", "sh33439911"
+    "who25", "pc5288826", "sh40492220", "sh33439911", "dmMorph", "dmDura"
   ]
 },
 {
@@ -824,7 +836,7 @@ const DRUGS = [
 
     During minor but painful surgery, 2 mcg/kg in all.
     In major surgery, 2 to 20 mcg/kg.
-    In open heart surgery and certain longer neurosurgical and orthopedic operations, 20 to 50 mcg/kg.
+    In open heart surgery and certain longer, more complicated neurosurgical and orthopedic operations where the stress response would be harmful, 20 to 50 mcg/kg.
 
     In the middle range, 25 to 100 mcg intravenously or intramuscularly as needed.
     In the high range, from 25 mcg up to half of the first dose.
@@ -1559,7 +1571,7 @@ const DRUGS = [
   works: "Remifentanil switches on opioid receptors, which dulls pain and slows breathing.",
   dose: `
     To start anesthesia in adults, 0.5 to 1 mcg/kg per minute by infusion, with another anesthetic.
-    If the breathing tube is to go in within 8 minutes of the start, a first dose of 1 mcg/kg may be given over 30 to 60 seconds.
+    If the breathing tube is to go in less than 8 minutes after the infusion starts, a first dose of 1 mcg/kg may be given over 30 to 60 seconds.
     The rate is lowered once the breathing tube is in.
 
     With isoflurane or propofol, 0.25 mcg/kg per minute, in a range from 0.05 to 2.
@@ -1567,7 +1579,7 @@ const DRUGS = [
     Every 2 to 5 minutes the rate can go up by 25 to 100% or down by 25 to 50%.
     For light anesthesia or a brief surge of surgical stress, an added 1 mcg/kg may be given every 2 to 5 minutes.
 
-    From 1 to 12 years, with halothane, sevoflurane or isoflurane, 0.25 mcg/kg per minute, in a range from 0.05 to 1.3.
+    From 1 to 12 years, with nitrous oxide and halothane, sevoflurane or isoflurane, 0.25 mcg/kg per minute, in a range from 0.05 to 1.3.
     From birth to 2 months, with nitrous oxide, 0.4 mcg/kg per minute, in a range from 0.4 to 1.
 
     To begin, 0.1 mcg/kg per minute.
@@ -1576,6 +1588,7 @@ const DRUGS = [
 
     One intravenous dose of 0.5 to 1 mcg/kg over 30 to 60 seconds, 90 seconds before the block.
     Or an infusion of 0.1 mcg/kg per minute from 5 minutes before the block, lowered to 0.05 after it.
+    With 2 mg of midazolam, the table gives a single intravenous dose of 0.5 mcg/kg over 30 to 60 seconds or an infusion of 0.05 mcg/kg per minute before the block and 0.025 after it.
 
     Over 65, the starting dose is cut by 50%.
     More than 30% above ideal weight, the starting dose is based on ideal weight.
@@ -1927,9 +1940,22 @@ const DRUGS = [
   `,
   works: "Sufentanil switches on the mu opioid receptor, which dulls pain and slows breathing.",
   dose: `
-    Alongside other anesthetics for an adult’s operation of one to two hours, a total of 1 to 2 mcg/kg intravenously.
+    Alongside other anesthetics for one to two hours of general anesthesia in adults, a total of 1 to 2 mcg/kg intravenously.
+    For two to eight hours of anesthesia, the intravenous total is 2 to 8 mcg/kg.
+    For either range the total with a maintenance infusion is limited to 1 mcg/kg per hour of expected surgery, including induction.
+
+    The increments are 10 to 25 mcg for the shorter operations and 10 to 50 mcg for the longer ones.
+
     As the main anesthetic with pure oxygen, 8 to 30 mcg/kg.
+    Further intravenous doses of 0.5 to 10 mcg/kg depend on the first dose and the stress expected from surgery.
+    With a maintenance infusion the total for the operation is limited to 30 mcg/kg.
+
+    The label gives 10 to 25 mcg/kg with pure oxygen.
+    For maintenance it gives supplemental doses of up to 25 to 50 mcg.
+
     By epidural in labor, 10 to 15 mcg with bupivacaine.
+    The bupivacaine is 10 mL of a 0.125% solution, with or without epinephrine.
+    The label allows three doses in all, at least an hour apart, until delivery.
   `,
   spec: {
     short: "SUF, SF",
@@ -1945,7 +1971,7 @@ const DRUGS = [
   },
   sources: [
     "fentSeries", "labSuf", "asa", "nieSuf", "kugler77", "sebelSuf", "rosowSuf", "kalendaSuf", "whoEml",
-    "pc41693", "sh37092309", "sh41918693"
+    "pc41693", "sh37092309", "sh41918693", "dmSuf"
   ]
 },
 {
@@ -1967,7 +1993,23 @@ const DRUGS = [
   works: "Alfentanil switches on opioid receptors to relieve pain and sedate.",
   dose: `
     For pain relief during general anesthesia in a patient who is still breathing, 8 to 20 mcg/kg intravenously to start.
+    For maintenance, 3 to 5 mcg/kg every 5 to 20 minutes or an infusion of 0.5 to 1 mcg/kg/min, with a total of 8 to 40 mcg/kg.
+
+    The first dose for pain relief is 20 to 50 mcg/kg, then 5 to 15 mcg/kg every 5 to 20 minutes, up to 75 mcg/kg in all.
+
+    The starting dose is 50 to 75 mcg/kg and the infusion runs at 0.5 to 3 mcg/kg/min.
+    For general anesthesia the label stops the infusion at least 10 to 15 minutes before surgery ends.
+
     To start anesthesia, 130 to 245 mcg/kg over three minutes.
+    For maintenance the table gives 0.5 to 1.5 mcg/kg/min or a general anesthetic.
+    After induction with alfentanil the infusion rate needed in the first hour of maintenance falls by 30% to 50%.
+
+    The intravenous starting dose is 3 to 8 mcg/kg.
+    For maintenance, 3 to 5 mcg/kg every 5 to 20 minutes or an infusion of 0.25 to 1 mcg/kg/min, for a total of 3 to 40 mcg/kg.
+    Here the infusion can continue to the end of the procedure.
+
+    In older patients the first intravenous dose is reduced by up to 40%.
+    For patients more than 20% above ideal body weight the calculation uses lean body weight.
   `,
   spec: {
     short: "ALF",
@@ -1983,7 +2025,7 @@ const DRUGS = [
   },
   sources: [
     "kayVol", "asa", "leeuwen", "kayAlf", "langeAlf", "labAlf", "fentSeries", "whoEml", "pc51263",
-    "sh21873092"
+    "sh21873092", "alf25"
   ]
 },
 {
@@ -2078,7 +2120,15 @@ const DRUGS = [
     In a trial of spine surgery, patients who had [[drug-methadone|methadone]] at the start needed about half as much hydromorphone the next day.
   `,
   works: "Hydromorphone switches on opioid receptors, mainly the mu receptor.",
-  dose: "For severe pain, 0.2 to 1 mg intravenously every 2 to 3 hours, each dose over at least 2 to 3 minutes.",
+  dose: `
+    For severe pain, 0.2 to 1 mg intravenously every 2 to 3 hours, each dose over at least 2 to 3 minutes.
+    In an older or weakened adult the starting dose may be as low as 0.2 mg.
+
+    The usual starting dose is 1 to 2 mg intramuscularly or subcutaneously every 2 to 3 hours as needed.
+
+    With liver disease the label starts at one quarter to one half of the usual starting dose.
+    It gives the same range for kidney disease.
+  `,
   spec: {
     short: "HM",
     family: "Opioid, made from morphine",
@@ -2091,7 +2141,9 @@ const DRUGS = [
     formula: "C17H19NO3",
     form: "It is given as the hydrochloride salt. The drug itself is drawn, as a single mirror image form."
   },
-  sources: ["reisfield", "labHyd", "felden", "murphyMtd", "labDil", "whoEml", "pc5284570", "sh42734176"]
+  sources: [
+    "reisfield", "labHyd", "felden", "murphyMtd", "labDil", "whoEml", "pc5284570", "sh42734176", "dmDilaudid"
+  ]
 },
 {
   id: "methohexital", name: "Methohexital", cls: "ind", year: 1957, yearIs: "first clinical report",

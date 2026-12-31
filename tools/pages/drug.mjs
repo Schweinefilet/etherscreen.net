@@ -105,7 +105,11 @@ export function setup(c) {
             last = !next || next.para;
           return html(
             i === 0 || claim.para ? '<p>' : ' ',
-            `<span id="study-${claim.id}">${esc(claim.text)}</span>`,
+            `<span id="study-${claim.id}">`,
+            claim.source === 'samhsaHelp'
+              ? esc(claim.text).replace('SAMHSA’s National Helpline', `<a href="${esc(d.SOURCES[claim.source][1])}">SAMHSA’s National Helpline</a>`)
+              : esc(claim.text),
+            '</span>',
             (last || next.source !== claim.source) && f.mark([claim.source]),
             last && '</p>'
           );

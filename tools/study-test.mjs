@@ -212,6 +212,10 @@ try {
           (!c.link || el.closest('section').querySelector(`a[href="${c.link}"]`)));
       }).map(c => c.id), STUDY[id].map(({ id, text, section, source, related }) => ({ id, text, section, url: SOURCES[source][1], link: related && related.startsWith('case-') ? '/cases/' + related.slice(5) + '/' : null })));
       assert.deepEqual(lost, [], id);
+      for (const claim of STUDY[id].filter(c => c.source === 'samhsaHelp')) {
+        const link = await page.$eval('#study-' + claim.id + ' a', a => [a.textContent, a.href]);
+        assert.deepEqual(link, ['SAMHSA’s National Helpline', SOURCES[claim.source][1]], id);
+      }
       const [counted, twice, back] = await page.evaluate(() => {
         const ids = [...document.querySelectorAll('[id]')].map(e => e.id), links = [...document.querySelectorAll('.fn a')];
         return [[...new Set(links.map(a => +a.textContent))], ids.filter((id, i) => ids.indexOf(id) !== i),

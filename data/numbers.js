@@ -1,5 +1,5 @@
 const NUMBERS = {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "drugs": [
     {
       "id": "propofol",
@@ -2050,16 +2050,32 @@ const NUMBERS = {
           "quote": "Pain relief generally begins within several minutes after intravenous (IV) injection."
         },
         "duration": {
-          "value": "up to 24 hours",
-          "unit": "after a single neuraxial dose",
-          "studied": "adults, single intrathecal injection of 0.2 to 1 mg, satisfactory pain relief; the label gives the same figure for a 5 mg lumbar epidural dose",
-          "source": "labDura",
-          "quote": "A single injection of 0.2 to 1 mg may provide satisfactory pain relief for up to 24 hours."
+          "value": "up to 24",
+          "unit": "hours of pain relief",
+          "studied": "adults, after a single lumbar epidural or intrathecal injection of Duramorph",
+          "route": "Epidural or intrathecal",
+          "source": "dmDura",
+          "quote": "2.4 Dosage for Epidural Administration Adult Dosage: Initial injection of 5 mg in the lumbar region may provide satisfactory pain relief for",
+          "also": [
+            {
+              "source": "dmDura",
+              "quote": "satisfactory pain relief for up to 24 hours."
+            },
+            {
+              "source": "dmDura",
+              "quote": "2.5 Dosage for Intrathecal Administration Adult Dosage:"
+            },
+            {
+              "source": "dmDura",
+              "quote": "A single injection of 0.2 to 1 mg may provide satisfactory pain relief for up to 24 hours."
+            }
+          ]
         },
-        "half_life": {
-          "value": "about 2 hours",
+        "terminal_half_life": {
+          "value": "about 2",
           "unit": "hours",
-          "studied": "adults, effective terminal half-life after intravenous administration",
+          "studied": "effective terminal half-life, longer sampling suggests about 15 hours in some studies",
+          "context": "after intravenous administration",
           "source": "labMor2",
           "quote": "The effective terminal half-life of morphine after lV administration is approximately 2 hours.",
           "also": [
@@ -2067,20 +2083,7 @@ const NUMBERS = {
               "source": "labMor2",
               "quote": "Longer plasma sampling in some studies suggests a longer terminal half-life of about 15 hours."
             }
-          ],
-          "note": [
-            {
-              "note": "The Duramorph label reports a mean terminal half-life of 90 minutes after epidural administration.",
-              "source": "labDura",
-              "quote": "The terminal half-life is reported to range from 39 to 249 minutes (mean of 90 ± 34.3 min) for epidural administration."
-            }
-          ],
-          "compare": {
-            "n": 2,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+          ]
         },
         "clearance": {
           "value": "20 to 30",
@@ -2098,15 +2101,9 @@ const NUMBERS = {
         "volume_of_distribution": {
           "value": "3 to 4",
           "unit": "L/kg",
-          "studied": "adults, after an intravenous bolus",
+          "studied": "mean after an intravenous bolus",
           "source": "labMor2",
-          "quote": "After an IV bolus dose, the mean volume of distribution is between 3-4 L/kg.",
-          "compare": {
-            "n": 3.5,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "yes"
-          }
+          "quote": "Pharmacokinetics Distribution After an IV bolus dose, the mean volume of distribution is between 3-4 L/kg."
         },
         "protein_binding": {
           "value": "about 35 percent, mainly to albumin",
@@ -2175,12 +2172,12 @@ const NUMBERS = {
           "direction": "organ"
         },
         "lungs": {
-          "value": "severe respiratory depression for up to 24 hours after a neuraxial dose",
+          "value": "severe respiratory depression reported up to 24 hours after injection",
           "unit": "-",
-          "studied": "adults, epidural or intrathecal administration",
+          "direction": "organ",
+          "studied": "epidural or intrathecal administration",
           "source": "labDura",
-          "quote": "Severe respiratory depression up to 24 hours following epidural or intrathecal administration has been reported.",
-          "direction": "organ"
+          "quote": "Severe respiratory depression up to 24 hours following epidural or intrathecal administration has been reported."
         },
         "brain": {
           "value": "carbon dioxide retention can raise intracranial pressure",
@@ -2205,12 +2202,22 @@ const NUMBERS = {
           "direction": "drug"
         },
         "kidney": {
-          "value": "kinetics altered in renal failure",
+          "value": "clearance falls and M3G and M6G can accumulate",
           "unit": "-",
-          "studied": "patients with renal failure",
-          "source": "labMor2",
-          "quote": "The pharmacokinetics of morphine are altered in patients with renal failure.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "people in kidney failure",
+          "source": "dmMorph",
+          "quote": "Renal Impairment Morphine pharmacokinetics are altered in patients with renal failure.",
+          "also": [
+            {
+              "source": "dmMorph",
+              "quote": "The AUC is increased and clearance is decreased and the metabolites, M3G and M6G, may accumulate to much higher plasma levels in patients with"
+            },
+            {
+              "source": "dmMorph",
+              "quote": "with renal failure as compared to patients with normal renal function."
+            }
+          ]
         },
         "uterus": {
           "value": "crosses the placenta and may depress the newborn's breathing",
@@ -3797,7 +3804,7 @@ const NUMBERS = {
           ]
         },
         "brain_equilibration": {
-          "value": "1",
+          "value": "1 ± 1",
           "unit": "minutes",
           "studied": "humans, as the label states it",
           "context": "half-time between blood and brain",
@@ -3914,12 +3921,18 @@ const NUMBERS = {
       },
       "organs": {
         "heart": {
-          "value": "dose-dependent fall in blood pressure and heart rate",
+          "value": "blood pressure and heart rate fall with increasing dose up to a plateau",
           "unit": "-",
           "direction": "organ",
           "studied": "premedicated patients under anesthesia",
           "source": "dmUltiva",
-          "quote": "cause dose-dependent hypotension and bradycardia."
+          "quote": "cause dose-dependent hypotension and bradycardia.",
+          "also": [
+            {
+              "source": "dmUltiva",
+              "quote": "do not produce any further decreases in heart rate or blood pressure"
+            }
+          ]
         },
         "lungs": {
           "value": "dose-related respiratory depression by action on brain stem respiratory centres",
@@ -3950,12 +3963,12 @@ const NUMBERS = {
           "direction": "organ"
         },
         "liver": {
-          "value": "kinetics of drug and metabolite unchanged",
+          "value": "kinetics of remifentanil and its metabolite unchanged",
           "unit": "-",
-          "studied": "patients with hepatic impairment",
+          "direction": "drug",
+          "studied": "people with severe liver impairment",
           "source": "labRem",
-          "quote": "The pharmacokinetics of remifentanil and its carboxylic acid metabolite are unchanged",
-          "direction": "drug"
+          "quote": "The pharmacokinetics of remifentanil and its carboxylic acid metabolite are unchanged in patients with severe hepatic impairment."
         },
         "kidney": {
           "value": "kinetics unchanged in end stage renal disease",
@@ -5079,46 +5092,95 @@ const NUMBERS = {
       "plain": "Sufentanil is one of the strongest painkillers used in anaesthesia, a close relative of fentanyl. It can be given into a vein or into the space around the spinal cord.",
       "fields": {
         "onset": {
-          "value": "rapid, within 10 minutes",
-          "unit": "from injection",
-          "studied": "epidural, labour analgesia, onset of analgesia",
-          "source": "labSuf2",
-          "quote": "Onset was rapid (within 10 minutes)."
+          "value": "within 10",
+          "unit": "minutes",
+          "studied": "first stage of labor with bupivacaine and epinephrine",
+          "route": "Epidural",
+          "source": "dmSuf",
+          "quote": "Epidural Use in Labor and Delivery",
+          "also": [
+            {
+              "source": "dmSuf",
+              "quote": "Individual doses of 10 to 15 mcg sufentanil plus bupivacaine 0.125% with epinephrine provided analgesia during the first stage of labor"
+            },
+            {
+              "source": "dmSuf",
+              "quote": "Onset was rapid (within 10 minutes)."
+            }
+          ]
         },
         "duration": {
-          "value": "approximately 95 minutes",
-          "unit": "of analgesia",
-          "studied": "epidural labour analgesia, sufentanil given together with bupivacaine and epinephrine",
-          "source": "labSuf2",
-          "quote": "The duration of initial doses of sufentanil plus bupivacaine with epinephrine is approximately 95 minutes"
-        },
-        "half_life": {
-          "value": "164 minutes",
-          "unit": "elimination half-life",
-          "studied": "adults",
-          "source": "labSuf2",
-          "quote": "The elimination half-life is 164 minutes in adults.",
+          "value": "about 95",
+          "unit": "minutes of pain relief",
+          "studied": "first epidural dose with bupivacaine and epinephrine during labor",
+          "route": "Epidural",
+          "source": "dmSuf",
+          "quote": "Epidural Use in Labor and Delivery",
           "also": [
+            {
+              "source": "dmSuf",
+              "quote": "The duration of initial doses of sufentanil plus bupivacaine with epinephrine is approximately 95 minutes, and of subsequent doses, 70 minutes."
+            }
+          ]
+        },
+        "brain_equilibration": {
+          "value": "6.2",
+          "unit": "minutes",
+          "studied": "16 patients during a rapid infusion, by electroencephalogram",
+          "context": "mean half-time between blood and brain",
+          "source": "scott91s",
+          "quote": "Sixteen patients were given a rapid infusion of sufentanil",
+          "also": [
+            {
+              "source": "scott91s",
+              "quote": "The half-time of blood-brain equilibration (T1/2Keo) was not statistically different between sufentanil and fentanyl"
+            },
+            {
+              "source": "scott91s",
+              "quote": "(6.2 +/- 2.8 vs. 6.6 +/- 1.7 min, mean +/- SD, respectively)."
+            }
+          ]
+        },
+        "redistribution": {
+          "value": "17.1",
+          "unit": "minutes",
+          "studied": "as given in the US label",
+          "source": "dmSuf",
+          "quote": "Sufentanil has a distribution time of 1.4 minutes and redistribution time of 17.1 minutes."
+        },
+        "terminal_half_life": {
+          "value": "164 ± 22",
+          "unit": "minutes",
+          "studied": "nine surgical patients whose plasma levels fell in three phases",
+          "context": "after a single intravenous injection with sampling up to eight hours",
+          "source": "bovill84",
+          "quote": "was given intravenously as a bolus injection and plasma concentrations measured at intervals up to 8 h.",
+          "also": [
+            {
+              "source": "bovill84",
+              "quote": "In 9 of the 10 patients, a tri-exponential equation optimally described the sufentanil concentration decay curve"
+            },
             {
               "source": "bovill84",
               "quote": "The average terminal elimination (beta) half-life was 164 +/- 22 min."
             }
-          ],
-          "compare": {
-            "n": 2.73,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          }
+          ]
         },
         "clearance": {
           "value": "12.7 ± 0.8",
           "unit": "mL/kg/min, total plasma clearance",
-          "studied": "10 surgical patients given a single intravenous bolus, sampling to 8 hours",
+          "studied": "study of ten surgical patients after one intravenous injection, with three phases of decline in nine",
           "source": "bovill84",
           "quote": "total plasma clearance 12.7 +/- 0.8 ml X kg-1 X min-1 (935 +/- 50 ml/min)",
-          "note": [
-            "the US label prints no adult clearance figure, only that clearance in healthy neonates is about half that in adults and children"
+          "also": [
+            {
+              "source": "bovill84",
+              "quote": "9 of the 10 patients, a tri-exponential equation optimally described the sufentanil concentration decay curve"
+            },
+            {
+              "source": "bovill84",
+              "quote": "intravenously as a bolus injection and plasma concentrations measured at intervals up to 8 h"
+            }
           ],
           "compare": {
             "n": 12.7,
@@ -5130,11 +5192,18 @@ const NUMBERS = {
         "volume_of_distribution": {
           "value": "1.7 ± 0.2",
           "unit": "L/kg at steady state",
-          "studied": "10 surgical patients given a single intravenous bolus",
+          "studied": "study of ten surgical patients after one intravenous injection, with three phases of decline in nine",
           "source": "bovill84",
           "quote": "The average value for Vd beta was 2.9 +/- 0.2 1/kg, Vdss 1.7 +/- 0.2 1/kg",
-          "note": [
-            "the US label prints no volume of distribution"
+          "also": [
+            {
+              "source": "bovill84",
+              "quote": "9 of the 10 patients, a tri-exponential equation optimally described the sufentanil concentration decay curve"
+            },
+            {
+              "source": "bovill84",
+              "quote": "intravenously as a bolus injection and plasma concentrations measured at intervals up to 8 h"
+            }
           ],
           "compare": {
             "n": 1.7,
@@ -5144,11 +5213,11 @@ const NUMBERS = {
           }
         },
         "protein_binding": {
-          "value": "approximately 93 percent",
-          "unit": "percent bound, related to alpha-1-acid glycoprotein concentration",
-          "studied": "adults",
-          "source": "labSuf2",
-          "quote": "Plasma protein binding of sufentanil, related to the alpha acid glycoprotein concentration, was approximately 93%",
+          "value": "93",
+          "unit": "percent bound",
+          "studied": "healthy men, approximate plasma figure",
+          "source": "dmSuf",
+          "quote": "Plasma protein binding of sufentanil, related to the alpha acid glycoprotein concentration, was approximately 93% in healthy males",
           "compare": {
             "n": 93,
             "unit": "percent bound",
@@ -5157,9 +5226,16 @@ const NUMBERS = {
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the US label prints no pKa, and none was found in the primary paper read"
+          "value": "8.51",
+          "unit": "-",
+          "studied": "apparent value in water at 35°C",
+          "source": "roy89s",
+          "quote": "The pH dependence of the aqueous solubility of morphine, fentanyl, and sufentanil was investigated at 35 degrees C.",
+          "also": [
+            {
+              "source": "roy89s",
+              "quote": "Morphine, fentanyl, and sufentanil exhibited pKa' values of 8.08, 8.99, and 8.51, respectively."
+            }
           ]
         },
         "mac": {
@@ -5182,21 +5258,18 @@ const NUMBERS = {
           "quote": "The liver and small intestine are the major sites of biotransformation."
         },
         "elimination": {
-          "value": "about 80 percent of the dose excreted within 24 hours",
+          "value": "about 80% excreted in 24 hours, only 2% unchanged",
           "unit": "-",
-          "studied": "adults; the label does not split the figure between urine and faeces",
-          "source": "labSuf2",
-          "quote": "Approximately 80% of the administered dose is excreted within 24 hours"
+          "studied": "as given in the US label",
+          "source": "dmSuf",
+          "quote": "Approximately 80% of the administered dose is excreted within 24 hours and only 2% of the dose is eliminated as unchanged drug."
         },
         "target": {
-          "value": "opioid receptor, agonist",
+          "value": "mu opioid receptor, agonist",
           "unit": "-",
-          "studied": "label mechanism statement",
-          "source": "labSuf2",
-          "quote": "Sufentanil is an opioid agonist.",
-          "note": [
-            "the current US label does not name the mu receptor in its mechanism statement"
-          ]
+          "studied": "review of sufentanil in anesthesia",
+          "source": "rosowSuf",
+          "quote": "It is a pure mu receptor agonist and produces the typical spectrum of opioid effects."
         }
       },
       "organs": {
@@ -5265,29 +5338,84 @@ const NUMBERS = {
       "fields": {
         "onset": {
           "value": "immediate",
-          "unit": "from intravenous injection",
-          "studied": "adults, anesthetic action",
-          "source": "labAlf2",
+          "unit": "-",
+          "studied": "anesthetic action, as the US label describes it",
+          "route": "Intravenous",
+          "source": "alf25",
           "quote": "The onset of the anesthetic action is immediate when Alfentanil HCl Injection is administered intravenously."
         },
-        "duration": {
-          "value": "not found",
-          "note": [
-            "neither the 2023 FDA label nor the 2008 ALFENTA label states a duration of drug action; the only duration sentence on the label is about respiratory depression outlasting an antagonist"
+        "iv_bolus_duration": {
+          "value": "5 to 10",
+          "unit": "minutes of pain relief",
+          "studied": "adults without premedication, initial Rapifen bolus for spontaneous breathing",
+          "route": "Intravenous",
+          "source": "ukRap",
+          "quote": "Spontaneous respiration 500 mcg (1 ml) 250 mcg (0.5 ml)",
+          "also": [
+            {
+              "source": "ukRap",
+              "quote": "In spontaneously breathing patients, the initial bolus dose should be given slowly over about 30 seconds"
+            },
+            {
+              "source": "ukRap",
+              "quote": "After intravenous administration in unpremedicated adult patients, 1 ml Rapifen"
+            },
+            {
+              "source": "ukRap",
+              "quote": "a peak effect in 90 seconds and to provide analgesia for 5-10 minutes."
+            }
           ]
         },
-        "half_life": {
-          "value": "90 to 111 minutes",
-          "unit": "terminal elimination half-life",
-          "studied": "population not stated on the label",
-          "source": "labAlf2",
-          "quote": "Alfentanil has a terminal elimination half-life of 90 to 111 minutes.",
-          "compare": {
-            "n": 1.68,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          }
+        "brain_equilibration": {
+          "value": "1.1",
+          "unit": "minutes",
+          "studied": "six patients, by electroencephalogram",
+          "context": "half-time between serum and the site of action",
+          "source": "scott85",
+          "quote": "During EEG recording, six unpremedicated patients received a fentanyl infusion (150 micrograms/min), and six received alfentanil",
+          "also": [
+            {
+              "source": "scott85",
+              "quote": "the half-time of equilibration between serum narcotic concentrations and concentrations in the effect compartment."
+            },
+            {
+              "source": "scott85",
+              "quote": "than with alfentanil (half-time = 1.1 +/- 0.3 min)."
+            }
+          ]
+        },
+        "terminal_half_life": {
+          "value": "90 to 111",
+          "unit": "minutes",
+          "studied": "US prescribing information, population unspecified",
+          "context": "intravenous use",
+          "route": "Intravenous",
+          "source": "alf25",
+          "quote": "Alfentanil HCl Injection is administered intravenously for the induction of analgesia and anesthesia.",
+          "also": [
+            {
+              "source": "alf25",
+              "quote": "Alfentanil has a terminal elimination half-life of 90 to 111 minutes."
+            }
+          ]
+        },
+        "context_sensitive_half_time": {
+          "value": "47.3",
+          "unit": "minutes",
+          "studied": "volunteers",
+          "context": "time for blood levels to halve after a three-hour infusion",
+          "source": "kapila95",
+          "quote": "Thirty volunteers received a 3-h infusion of remifentanil or alfentanil",
+          "also": [
+            {
+              "source": "kapila95",
+              "quote": "decrease in blood drug concentration was plotted, and the time for a 50% change was determined."
+            },
+            {
+              "source": "kapila95",
+              "quote": "Alfentanil's measured pharmacokinetic context-sensitive half-time was 47.3 +/- 12 min"
+            }
+          ]
         },
         "clearance": {
           "value": "5",
@@ -5303,15 +5431,29 @@ const NUMBERS = {
           }
         },
         "volume_of_distribution": {
-          "value": "0.4 to 1",
-          "unit": "L/kg, apparent volume of distribution",
-          "studied": "adults",
-          "source": "labAlf2",
-          "quote": "Alfentanil has an apparent volume of distribution of 0.4 to 1 L/kg, with an average plasma clearance of 5 mL/kg/min.",
+          "value": "0.457",
+          "unit": "L/kg at steady state",
+          "studied": "five adults under general anesthesia, after a single intravenous injection. The US label gives an apparent volume of 0.4 to 1 L/kg",
+          "source": "meist87a",
+          "quote": "five adults during general anesthesia.",
+          "also": [
+            {
+              "source": "meist87a",
+              "quote": "All patients were given 20 micrograms/kg alfentanil as an intravenous bolus injection."
+            },
+            {
+              "source": "meist87a",
+              "quote": "Total apparent volume of distribution (Vdss) was 457 +/- 160 ml/kg in adults"
+            },
+            {
+              "source": "alf25",
+              "quote": "Alfentanil has an apparent volume of distribution of 0.4 to 1 L/kg"
+            }
+          ],
           "compare": {
-            "n": 0.7,
+            "n": 0.457,
             "unit": "L/kg",
-            "converted": true,
+            "converted": false,
             "comparable": "yes"
           }
         },
@@ -5329,9 +5471,20 @@ const NUMBERS = {
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "no pKa on the 2023 FDA label or on the ALFENTA label on DailyMed; the DailyMed DESCRIPTION gives only a molecular weight of 452.98"
+          "value": "6.5",
+          "unit": "-",
+          "studied": "Table 3 of Trivedi and colleagues",
+          "source": "trivediOp",
+          "quote": "Morphine Pethidine Fentanyl Alfentanil Remifentanil pKa 8.0 8.5 8.4 6.5 7.1",
+          "also": [
+            {
+              "source": "pilari17a",
+              "quote": "Fentanyl Alfentanil Thiopental"
+            },
+            {
+              "source": "pilari17a",
+              "quote": "pKa 9.0, base 3 6.5, weak base 4"
+            }
           ]
         },
         "mac": {
@@ -5361,23 +5514,29 @@ const NUMBERS = {
           "quote": "Only 1% of the dose is excreted as unchanged drug; urinary excretion is the major route of elimination of metabolites."
         },
         "target": {
-          "value": "opioid agonist",
+          "value": "mu opioid receptor, agonist",
           "unit": "-",
-          "studied": "mechanism statement on the label",
-          "source": "labAlf2",
-          "quote": "Alfentanil HCl Injection is an opioid agonist."
+          "studied": "UK product characteristics",
+          "source": "ukRap",
+          "quote": "Alfentanil is a synthetic opioid with µ-agonist pharmacological effects."
         }
       },
       "organs": {
         "heart": {
-          "value": "bradycardia; also peripheral vasodilation",
+          "value": "can slow the heart and widen peripheral blood vessels",
           "unit": "-",
-          "studied": "adults",
+          "direction": "organ",
+          "studied": "US label",
           "source": "labAlf2",
           "quote": "Alfentanil can cause bradycardia.",
-          "direction": "organ",
+          "also": [
+            {
+              "source": "labAlf2",
+              "quote": "Alfentanil produces peripheral vasodilation which may result in orthostatic hypotension or syncope."
+            }
+          ],
           "note": [
-            "the same label adds: \"Alfentanil produces peripheral vasodilation which may result in orthostatic hypotension or syncope.\""
+            "Widening of the vessels can cause a fall in blood pressure on standing or a faint."
           ]
         },
         "lungs": {
@@ -5627,60 +5786,57 @@ const NUMBERS = {
       "route": "Intravenous, intramuscular or under the skin",
       "plain": "Hydromorphone is a strong painkiller related to morphine but several times more potent, so a much smaller amount does the same job.",
       "fields": {
-        "onset": {
-          "value": "onset of analgesia within 5 minutes",
-          "unit": "after an intravenous bolus",
-          "studied": "ten healthy volunteers, tooth pulp pain reports and dental evoked potentials",
+        "iv_bolus_onset": {
+          "value": "within 5",
+          "unit": "minutes to pain relief",
+          "studied": "ten healthy men, electrical stimulation of a tooth",
+          "route": "Intravenous",
           "source": "coda97",
-          "quote": "the onset of analgesia was rapid, within 5 min, and maximum analgesic effect was seen between 10 and 20 min after maximum plasma hydromorphone concentration",
-          "note": [
-            "the paper also reports maximum analgesic effect between 10 and 20 minutes after maximum plasma hydromorphone concentration, not after the bolus"
+          "quote": "Hydromorphone analgesia after intravenous bolus administration.",
+          "also": [
+            {
+              "source": "coda97",
+              "quote": "Ten healthy male volunteers"
+            },
+            {
+              "source": "coda97",
+              "quote": "During each session subjects underwent repeated electrical tooth pulp stimulation at intensities sufficient to elicit a rating of 'strong pain' before drug administration."
+            },
+            {
+              "source": "coda97",
+              "quote": "the onset of analgesia was rapid, within 5 min,"
+            }
           ]
         },
         "duration": {
-          "value": "not found",
-          "note": [
-            "neither the 2025 nor the 2011 Dilaudid injection label gives a duration of analgesia, and Coda 1997 reports onset and peak effect only"
-          ]
+          "value": "3 to 4",
+          "unit": "hours of action",
+          "studied": "UK product characteristics for Palladone injection",
+          "route": "Intravenous or subcutaneous",
+          "source": "ukPall",
+          "quote": "The duration of action is 3-4 hours after intravenous or subcutaneous injection."
         },
-        "half_life": {
-          "value": "about 2.3 hours",
-          "unit": "terminal elimination half-life",
-          "studied": "adults, after an intravenous dose",
-          "source": "labHyd2",
-          "quote": "The terminal elimination half-life of hydromorphone after an intravenous dose is about 2.3 hours.",
-          "compare": {
-            "n": 2.3,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+        "terminal_half_life": {
+          "value": "about 2.3",
+          "unit": "hours",
+          "studied": "US label for Dilaudid injection",
+          "context": "after an intravenous dose",
+          "source": "dmDilaudid",
+          "quote": "The terminal elimination half-life of hydromorphone after an intravenous dose is about 2.3 hours."
         },
         "clearance": {
-          "value": "approximately 1.96 L/min",
-          "unit": "systemic clearance",
-          "studied": "adults; converted using 70 kg",
-          "source": "labHyd2",
-          "quote": "The systemic clearance is approximately 1.96 (20%) liters/minute.",
-          "compare": {
-            "n": 28,
-            "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "yes"
-          }
+          "value": "about 1.96",
+          "unit": "L/min",
+          "studied": "systemic clearance on the US label",
+          "source": "dmDilaudid",
+          "quote": "Elimination The systemic clearance is approximately 1.96 (20%) liters/minute."
         },
         "volume_of_distribution": {
-          "value": "302.9 L at steady state",
-          "unit": "L, steady-state volume of distribution",
-          "studied": "adults, after an intravenous bolus; converted using 70 kg",
-          "source": "labHyd2",
-          "quote": "After an intravenous bolus dose, the steady state of volume of distribution [mean (%CV)] is 302.9 (32%) liters.",
-          "compare": {
-            "n": 4.33,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "yes"
-          }
+          "value": "302.9",
+          "unit": "L at steady state",
+          "studied": "mean after an intravenous bolus",
+          "source": "dmDilaudid",
+          "quote": "After an intravenous bolus dose, the steady state of volume of distribution [mean (%CV)] is 302.9 (32%) liters."
         },
         "protein_binding": {
           "value": "8 to 19 percent",
@@ -5767,22 +5923,39 @@ const NUMBERS = {
           "direction": "organ"
         },
         "liver": {
-          "value": "exposure 4-fold higher in moderate hepatic impairment",
+          "value": "mean exposure four times as high",
           "unit": "-",
-          "studied": "Child-Pugh Group B",
-          "source": "labHyd2",
-          "quote": "is increased 4-fold in patients with moderate (Child-Pugh Group B) hepatic impairment",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "moderate liver impairment, Child-Pugh B, after one dose of immediate-release tablets per os",
+          "source": "dmDilaudid",
+          "quote": "After oral administration of hydromorphone at a single 4 mg dose (2 mg hydromorphone immediate-release tablets), mean",
+          "also": [
+            {
+              "source": "dmDilaudid",
+              "quote": "mean exposure to hydromorphone (C max and AUC∞) is increased 4-fold in patients with moderate (Child-Pugh Group B)"
+            },
+            {
+              "source": "dmDilaudid",
+              "quote": "(Child-Pugh Group B) hepatic impairment compared with subjects with normal hepatic function."
+            }
+          ]
         },
         "kidney": {
-          "value": "exposure 2-fold higher in moderate renal impairment",
+          "value": "mean exposure twice as high in moderate and four times as high in severe impairment",
           "unit": "-",
-          "studied": "creatinine clearance 40 to 60 mL/min",
-          "source": "labHyd2",
-          "quote": "increased by 2-fold in patients with moderate (CLcr = 40 - 60 mL/min) renal impairment",
           "direction": "drug",
-          "note": [
-            "the label reports a 4-fold increase in severe renal impairment"
+          "studied": "after one dose of immediate-release tablets per os, creatinine clearance 40 to 60 and below 30 mL/min respectively",
+          "source": "dmDilaudid",
+          "quote": "The pharmacokinetics of hydromorphone following an oral administration of hydromorphone at a single 4 mg dose (2 mg hydromorphone immediate-release tablets)",
+          "also": [
+            {
+              "source": "dmDilaudid",
+              "quote": "Mean exposure to hydromorphone (C max and AUC0-∞) is increased by 2-fold in patients with moderate (CLcr = 40 - 60 mL/min) renal impairment"
+            },
+            {
+              "source": "dmDilaudid",
+              "quote": "and increased by 4-fold in patients with severe (CLcr< 30 mL/min) renal impairment compared with normal subjects (CLcr> 80 mL/min)."
+            }
           ]
         },
         "uterus": {
@@ -9341,10 +9514,14 @@ const NUMBERS = {
             {
               "source": "labMiv",
               "quote": "The mean ± S.D. CL was 4.6 ± 1.1 mL/min/kg and t½ was 53 ± 20 minutes"
+            },
+            {
+              "source": "labMiv",
+              "quote": "the less potent cis-cis isomer"
             }
           ],
           "note": [
-            "the second quote is the inactive cis-cis isomer, whose half-life is far longer and is not what wears off clinically"
+            "the second quote is the less potent cis-cis isomer, whose half-life is far longer and is not what wears off clinically"
           ],
           "compare": {
             "n": 0.033,
@@ -9354,7 +9531,7 @@ const NUMBERS = {
           }
         },
         "clearance": {
-          "value": "53 for the trans-trans isomer and 99 for the cis-trans isomer; 4.6 for the inactive cis-cis isomer",
+          "value": "53 for the trans-trans isomer and 99 for the cis-trans isomer; 4.6 for the less potent cis-cis isomer",
           "unit": "mL/min/kg, plasma clearance",
           "studied": "healthy adults, intravenous; Table 3 columns in printed order are Parameter, trans-trans isomer, cis-trans isomer",
           "source": "labMiv",
@@ -9363,10 +9540,14 @@ const NUMBERS = {
             {
               "source": "labMiv",
               "quote": "The mean ± S.D. CL was 4.6 ± 1.1 mL/min/kg and t½ was 53 ± 20 minutes"
+            },
+            {
+              "source": "labMiv",
+              "quote": "the less potent cis-cis isomer"
             }
           ],
           "note": [
-            "the second quote is the inactive cis-cis isomer"
+            "the second quote is the less potent cis-cis isomer"
           ],
           "compare": {
             "n": 53,
@@ -9377,15 +9558,27 @@ const NUMBERS = {
           }
         },
         "volume_of_distribution": {
-          "value": "147 for the trans-trans isomer and 276 for the cis-trans isomer; 335 for the inactive cis-cis isomer",
+          "value": "terminal phase, 147 for the trans-trans isomer and 276 for the cis-trans isomer; 335 for the less potent cis-cis isomer",
           "unit": "mL/kg",
           "studied": "healthy adults, intravenous; Table 3 columns in printed order are Parameter, trans-trans isomer, cis-trans isomer",
           "source": "labMiv",
-          "quote": "Volume of Distribution‡ (mL/kg) 147 (67-254) 276 (79-772)",
+          "quote": "Volume of Distribution (mL/kg) 147 (67-254) 276 (79-772)",
           "also": [
             {
               "source": "labMiv",
               "quote": "The volume of distribution of ciscis isomers is also small and averaged 335 mL/kg (range 192 to 523)"
+            },
+            {
+              "source": "labMiv",
+              "quote": "the less potent cis-cis isomer"
+            },
+            {
+              "source": "labMiv",
+              "quote": "Parameter trans-trans isomer cis-trans isomer"
+            },
+            {
+              "source": "labMiv",
+              "quote": "Volume of distribution during the terminal elimination phase."
             }
           ],
           "compare": {
@@ -12833,6 +13026,19 @@ const NUMBERS = {
     "comer",
     "koehntop97",
     "dmUltiva",
-    "kapila95"
+    "kapila95",
+    "dmSuf",
+    "scott91s",
+    "roy89s",
+    "rosowSuf",
+    "ukPall",
+    "dmDilaudid",
+    "dmDura",
+    "dmMorph",
+    "alf25",
+    "ukRap",
+    "meist87a",
+    "pilari17a",
+    "trivediOp"
   ]
 };
