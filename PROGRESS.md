@@ -24,9 +24,9 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | 13 | ondansetron, dexamethasone, chlorpromazine, dantrolene | done, 312 rows checked, 2 wrong and 22 imprecise, corrected in [the batch log](reviews/batch-13.md) |
 | 14 | ketorolac, nitrous, suzetrigine | done, 245 rows checked, 9 imprecise and none wrong, same log |
 | 15 | tranexamic-acid, oxytocin, magnesium-sulfate, lipid-emulsion, oxygen, xenon | done, 446 rows checked, 24 imprecise and none wrong, corrected in [the batch log](reviews/batch-15.md) |
-| 16 | rapacuronium, gantacurium | being written again |
+| 16 | rapacuronium, gantacurium | done with batch 18, corrected in [the batch log](reviews/batch-18.md) |
 | 17 | curare, gallamine, decamethonium, etidocaine, cyclopropane, trichloroethylene, fluroxene, divinyl-ether | done, 400 rows checked, 8 wrong and 49 imprecise, corrected in [the batch log](reviews/batch-17.md) |
-| 18 | chloroform, ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine | tsusensan, phencyclidine and carfentanil are done, 125 rows checked, 1 wrong and 18 imprecise, corrected in [the batch log](reviews/batch-18.md), the others are being written |
+| 18 | chloroform, ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine | done, with batch 16 526 rows checked, 3 wrong and 34 imprecise, corrected in [the batch log](reviews/batch-18.md) |
 | 19 | pancuronium, physostigmine, edrophonium | done, 195 rows checked, 1 wrong and 12 imprecise, corrected in [the batch log](reviews/batch-19.md) |
 | 20 | thiopental, halothane, enflurane | done, 230 rows checked, 1 wrong and 19 imprecise, same log |
 | 21 | ether, methoxyflurane, althesin, propanidid | done, 278 rows checked, 17 imprecise and none wrong, corrected in [the batch log](reviews/batch-21.md) |
@@ -62,9 +62,9 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **December 31, batch 21, on the owner’s Mac.** Gold 93/100. All 16 gates passed on all pages before the work began, gate 2 among them. Althesin and propanidid joined this batch, and chloroform moved to batch 18. 16 gates passed with the browser on these pages, and the study and PK tests passed. No clinical review or release.
 
-**Left for the Mac.** Fourteen drugs are not at full depth: batches 16, 18 and 21. The corrected sentences of batch 17 still need a fresh reader. The doses of heparin and aprotinin should be compared with the current labels, see the batch log. Fetch before working, because this session pushed.
+**December 31, batches 16 and 18, on the owner’s Mac.** Gold 100/100. Every drug has a longer page. A fresh reader went over the corrected sentences of batch 17 and found none wrong. The doses of heparin and aprotinin were set beside the current US label and the European product text, and the label’s doses were added. Where a newly read source disagrees with an old date on ethylene and ethyl chloride, the page gives both. The MAC and the blood gas figure of chloroform under Facts come from a table for veterinary use, and the numbers list them as not found for that reason. 16 gates passed with the browser on the changed pages, and the study test passed on all 100 drugs and the PK test passed. No clinical review or release.
 
-**Next.** Review and add batch 21, then write batches 16 and 18. Have a fresh reader go over the corrected sentences of batch 17. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers, `apply.py`, which puts a checker’s fixes into the forms, and `gate.sh` beside them. Then draw the last review of 80 claims.
+**Next.** The last review of 80 random claims from the ledgers of the longer pages, then all gates on all pages. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`.
 
 **December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.
 

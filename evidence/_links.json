@@ -18205,6 +18205,542 @@
   "checked": "2026-12-31",
   "ok": true
  },
+ "hepLabel": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6c181d7e-aed2-4975-30ac-d39a94cca7ec&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "apEma": {
+  "url": "https://www.ema.europa.eu/en/documents/referral/antifibrinolytic-medicines-article-31-referral-annex-iii-aprotinin_en.pdf",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpRoc": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10992833/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpLarynx": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9197299/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpEquil": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9915308/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpNeo": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10947748/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpCirr": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10551581/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpInf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7946859/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpMetab": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10072020/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpFactors": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10201669/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpRenInf": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11149430/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpRenal": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9915309/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpGraft": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16278697/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpNewer": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11878696/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpDrugs": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10595867/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpMech": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12088943/",
+  "checked": "2026-12-31",
+  "status": 203,
+  "ok": true
+ },
+ "rpPeds": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10754619/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpBabies": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10553829/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpMuscle": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11135715/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpCes": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10700783/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpOld": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9141923/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpValve": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10690133/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpHist": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10439732/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpAirway": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11605931/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpSparr": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10472218/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpNine": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11094588/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpAllos": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16306732/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpNach": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11867382/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpGas": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10960383/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpFu": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10992842/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpEpil": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11426100/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpRescue": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11473863/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpPlow": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16127642/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rpAtrium": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10562787/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gcDogs": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15087619/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gcPigs": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2854830",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gcCats": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25710757/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gcSolution": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11926357/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gcSolid": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11839434/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gcNovel": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26087274/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gcReview26": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13185665",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amHospital": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5257679",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amTaylor": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5936086",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amChiene": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390181",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amChieneNote": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5195138",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amKalOne": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5285576",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amKalTwo": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5316579",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amKalThree": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5316590",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amBrayne": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5235734",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amBaird": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5967954",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amDrummond": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5163652",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amGoodall": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5970924",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amDigest": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5248896",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amAllen": {
+  "url": "https://archive.org/stream/localregionalane00alleiala/localregionalane00alleiala_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amBraun": {
+  "url": "https://archive.org/stream/b31364019/b31364019_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amCalcium": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9068339/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amEye": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2624913/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "amBirth": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5157317",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbYoung": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5324000",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbKennedy": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5324004",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbPoduval": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5164717",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbVariava": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5231508",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbMukherjee": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5163657",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbHill": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5329485",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbIbadan": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1348987/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbMiceSafe": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8320967/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbMiceHarm": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9807753/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbMiceLiver": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11900415/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbMiceHeart": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11926298/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tbRodents": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16261153/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "snowFatal49": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5792834/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rowling29": {
+  "url": "https://archive.org/stream/sim_british-journal-of-anaesthesia_1929-04_6_4/sim_british-journal-of-anaesthesia_1929-04_6_4_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "mills25": {
+  "url": "https://archive.org/stream/sim_british-journal-of-anaesthesia_1925-07_3_1/sim_british-journal-of-anaesthesia_1925-07_3_1_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "wilson26": {
+  "url": "https://archive.org/stream/sim_british-journal-of-anaesthesia_1926-01_3_3/sim_british-journal-of-anaesthesia_1926-01_3_3_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "whipple12": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2124923/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "hsdbChloroform": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6212/JSON",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "icscChloroform": {
+  "url": "https://www.inchem.org/documents/icsc/icsc/eics0027.htm",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "kollert20": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31720798/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "scholz06": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16647228/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gemma03": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12584152/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "branchflower84": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/6143425/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "lionte10": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20051454/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "panetta19": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31536058/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "connor96": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8984871/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "hewer26": {
+  "url": "https://archive.org/stream/sim_british-journal-of-anaesthesia_1926-04_3_4/sim_british-journal-of-anaesthesia_1926-04_3_4_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "leake24": {
+  "url": "https://archive.org/stream/sim_british-journal-of-anaesthesia_1924-10_2_2/sim_british-journal-of-anaesthesia_1924-10_2_2_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "herb34": {
+  "url": "https://archive.org/stream/sim_british-journal-of-anaesthesia_1934-01_11_2/sim_british-journal-of-anaesthesia_1934-01_11_2_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "moots24": {
+  "url": "https://archive.org/stream/NavalMedicalBulletin201924/NavalMedicalBulletin201924_djvu.txt",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "hsdbEthylene": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6325/JSON",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "icscEthylene": {
+  "url": "https://www.inchem.org/documents/icsc/icsc/eics0475.htm",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "filser92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1303633/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "spiller02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12126193/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "maitland08": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5201949/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "adam02": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5936281/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "whiteford04": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5041836/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "luke03": {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5273185/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "gebauer": {
+  "url": "https://www.gebauer.com/ethylchloride",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "fdaEc19": {
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190161.pdf",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "hsdbEthylChloride": {
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6337/JSON",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "icscEthylChloride": {
+  "url": "https://www.inchem.org/documents/icsc/icsc/eics0132.htm",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "armstrong90": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2208537/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "robinson07": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17919215/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "davies06": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16634384/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "wikner26": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42804858/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "radialEc23": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37594307/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "bircher94": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7924293/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "tan25": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39601761/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
  "news5631ddb8": {
   "url": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
   "checked": "2026-12-28",

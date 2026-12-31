@@ -17,3 +17,7 @@ Two independent readers who wrote none of the forms checked 400 rows on tubocura
 * Divinyl ether. 190 gave advice that the report of 1937 does not give. 163, 166, 171, 177, 178, 182, 185, 187, 188, 206 and 208 say no more than a title does.
 
 Not reviewed: propanidid, Althesin, rapacuronium and gantacurium. A safety check stopped their reader before a result, so the four forms stay out of the site.
+
+## Second reading, December 31, 2026
+
+A fresh reader checked the corrected sentences and the rows beside them, 149 rows in all. It rated 143 right, 6 imprecise and none wrong. None were inaccessible. The row numbers are from a new draw. The urine and bile figure of tubocurarine came from five patients and not ten. A note of etidocaine names its study of 1987. Two sentences on trichloroethylene, one on fluroxene and one figure of divinyl ether are more exact.

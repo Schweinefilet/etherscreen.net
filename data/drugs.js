@@ -264,7 +264,12 @@ const DRUGS = [
     [[person-waters|Ralph Waters]] tried unsuccessfully to bring chloroform back in 1947.
   `,
   works: "Chloroform opens a potassium channel called TREK-1, which quiets nerve cells.",
-  dose: "In 1858 [[person-snow|John Snow]] advised 4% or 5% of vapor in the air breathed.",
+  dose: `
+    In 1858 [[person-snow|John Snow]] advised 4% or 5% of vapor in the air breathed.
+
+    A paper of 1929 says that an average of 3.5% may be needed to put the patient to sleep.
+    To keep the patient asleep it gives an average of 1% to 2%.
+  `,
   spec: {
     short: "CF, CHCl3",
     family: "Organohalogen compound",
@@ -281,7 +286,7 @@ const DRUGS = [
   },
   sources: [
     "wawersik", "asa", "chau", "snowBristol", "chirality", "atsdrChloroform", "whoEml", "macTable", "pc6212",
-    "sh43192507", "sh19042963"
+    "sh43192507", "sh19042963", "rowling29"
   ]
 },
 {
@@ -2028,7 +2033,21 @@ const DRUGS = [
     US regulations list the drug, like [[drug-methoxyflurane|methoxyflurane]], among those withdrawn for reasons of safety or effectiveness.
   `,
   works: "Rapacuronium belonged to the relaxants that block the muscle’s receptors without setting them off first.",
-  dose: "For placing a breathing tube, 1.5 mg/kg in a trial published in 1999.",
+  dose: `
+    For placing a breathing tube, 1.5 mg/kg in a trial published in 1999.
+    In a trial of adults from 18 to 85 years, 1.5 to 2 mg/kg allowed quick intubation with a short block.
+    In a trial of rapid-sequence induction in nine hospitals, patients received 2 or 2.5 mg/kg.
+
+    In a 1999 trial, 20 women received 2.5 mg/kg.
+
+    In infants under one year, 1.5 mg/kg.
+    In children from 1 to 12 years, 2 mg/kg.
+
+    In infants from 1 to 12 months, 2.8 mg/kg intramuscularly.
+    In children from 1 to 3 years, 4.8 mg/kg intramuscularly.
+
+    A further dose of 0.5 mg/kg.
+  `,
   spec: {
     short: "Org 9487",
     family: "Aminosteroid, similar to pancuronium",
@@ -2044,7 +2063,8 @@ const DRUGS = [
   },
   sources: [
     "frRapa", "rapaMech", "bartkowski", "rapaTrachea", "cfrWithdrawn", "rapaPK", "flemingRap", "delboyRapa",
-    "wierdaRap", "whoEml", "pc5311399", "sh17016344"
+    "wierdaRap", "whoEml", "pc5311399", "sh17016344", "rpOld", "rpNine", "rpCes", "rpPeds", "rpMuscle",
+    "rpGas"
   ],
   leftYear: 2001
 },
@@ -2685,7 +2705,8 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C2H3Br3O"
   },
-  sources: ["asa", "avertin", "liTbe", "pc6400", "whoEml", "sh40024017"]
+  sources: ["asa", "avertin", "liTbe", "pc6400", "whoEml", "sh40024017", "tbYoung"],
+  dose: "0.08 to 0.1 grams per kilogram of body weight rectally was then held to be the safest maximum."
 },
 {
   id: "droperidol", name: "Droperidol", cls: "eme", year: 1961, yearIs: "made", who: "Janssen Pharmaceutica",
@@ -2882,8 +2903,15 @@ const DRUGS = [
     formula: "C2H4"
   },
   sources: [
-    "asa", "strickland", "gavrusCyclo", "fireMac", "chirality", "whoEml", "pc6325", "sh43219143", "sh43197598"
-  ]
+    "asa", "strickland", "gavrusCyclo", "fireMac", "chirality", "whoEml", "pc6325", "sh43219143",
+    "sh43197598", "leake24", "hewer26"
+  ],
+  dose: `
+    A paper of 1924 says that 85% to 87% ethylene, with 15% to 13% oxygen, could be used in many patients to put them to sleep.
+
+    The same paper gives 80% to 85% ethylene, with 20% to 15% oxygen, to keep the patient asleep.
+    In 1926 the London anesthetist C. Langton Hewer wrote that 80% ethylene with 20% oxygen was usually enough.
+  `
 },
 {
   id: "divinyl-ether", name: "Divinyl ether", cls: "vol", year: 1932, yearIs: "first patient",
@@ -2949,8 +2977,16 @@ const DRUGS = [
   },
   sources: [
     "smgEc", "asa", "ec1903", "ecThesis", "ec1902", "gavrusCyclo", "rcpsgEc", "pc6337", "whoEml",
-    "sh42688293", "sh30982516"
-  ]
+    "sh42688293", "sh30982516", "maitland08", "gebauer"
+  ],
+  dose: `
+    In 1908 the rule for adults was 5 mL, breathed in from an inhaler.
+    A second dose of 3 mL gave about another minute.
+
+    Children were given 3 mL.
+
+    The bottle is sprayed for 3 to 7 seconds or the can for 4 to 10 seconds, from 3 to 9 inches away, or until the skin turns white.
+  `
 },
 {
   id: "fluroxene", name: "Fluroxene", cls: "vol", year: 1953, yearIs: "first patient",
@@ -3947,7 +3983,8 @@ const DRUGS = [
   sources: [
     "gantaMonkey", "gantaRev", "gantaVol", "gantaCys", "gantaNext", "mivaHist", "mivaFr", "whoEml",
     "pc10102486"
-  ]
+  ],
+  dose: "In 31 volunteers the dose that blocked 95% of the thumb’s response was 0.19 mg/kg."
 },
 {
   id: "carfentanil", name: "Carfentanil", cls: "opi", year: 1986, yearIs: "first veterinary use",
@@ -5054,7 +5091,14 @@ const DRUGS = [
     Amylocaine belongs to the local anesthetics.
     Drugs of this class block sodium channels to interrupt pain signals.
   `,
-  sources: ["stovHist", "drakeCoc", "brownRegional", "asa", "benzoChannel", "pc10767"]
+  sources: [
+    "stovHist", "drakeCoc", "brownRegional", "asa", "benzoChannel", "pc10767", "amHospital", "amChieneNote"
+  ],
+  dose: `
+    The Hospital of 1921 gave 0.05 grams intrathecally as the average dose, in a 5% solution with 5% glucose.
+
+    Chiene gave adults 8 to 10 centigrams intrathecally.
+  `
 },
 {
   id: "aprotinin", name: "Aprotinin", cls: "oth", year: 1930, yearIs: "discovered",
@@ -5112,7 +5156,7 @@ const DRUGS = [
   sources: [
     "apPadin24", "apReg22", "apIvach23", "apKunitz36", "apAsang60", "apWestaby93", "apRoyston87", "bart08",
     "apKristeller08", "apMakam24", "apAhmed14", "apLevy04", "apGrant08", "apHalf25", "apOliver04",
-    "apColwell07", "apCost23", "apMangano06"
+    "apColwell07", "apCost23", "apMangano06", "apEma"
   ]
 },
 {
@@ -5137,7 +5181,9 @@ const DRUGS = [
     Only about one chain in three carries the short sequence of sugars that antithrombin holds on to.
   `,
   dose: `
-    The first dose is 300 units/kg intravenously.
+    The US label gives a first dose of at least 150 units/kg intravenously.
+    It says that 300 units/kg is often used when the operation should last less than 60 minutes and 400 units/kg when it should last longer.
+    The first dose in the control group of an American trial was 300 units/kg.
     A Dutch trial gave the same first dose to bring the clotting time above 400 seconds.
     In an older American trial the control group began with 250 units/kg and got 5,000 units more each time the clotting time was under 480 seconds.
 
@@ -5145,10 +5191,16 @@ const DRUGS = [
 
     The study gave every patient 5,000 units as an intravenous bolus.
 
-    An intravenous bolus of 80 units/kg was followed by an infusion of 18 units/kg an hour.
+    The US label gives adults 5,000 units intravenously and then an infusion of 20,000 to 40,000 units over 24 hours.
+    In a trial, an intravenous bolus of 80 units/kg was followed by an infusion of 18 units/kg an hour.
 
-    After knee replacement the dose was 5,000 units subcutaneously every 8 hours.
-    Around cancer surgery it was 5,000 units twice a day.
+    The US label gives a bolus of 75 to 100 units/kg intravenously over 10 minutes.
+    Infants then get 25 to 30 units/kg an hour, and children over 1 year of age 18 to 20 units/kg an hour.
+
+    The US label gives 5,000 units subcutaneously 2 hours before surgery.
+    It then gives 5,000 units every 8 to 12 hours for 7 days or until the patient can walk about, whichever is longer.
+    In a trial after knee replacement the dose was 5,000 units subcutaneously every 8 hours.
+    In a trial around cancer surgery it was 5,000 units twice a day.
   `,
   spec: {
     short: "UFH",
@@ -5162,7 +5214,7 @@ const DRUGS = [
   sources: [
     "hpRes22", "hpCentury19", "hpBarrow12", "hpStory08", "hpHemker16", "hpLancet77", "hpContam08",
     "apWendel93", "hpHms22", "hpModel15", "hpKaolin17", "hpDespotis95", "hpAction25", "hpPoisik99",
-    "hpRaschke93", "hpColwell95", "hpGallus93", "hpReview24", "hpLmwh08", "hpAlHakim21"
+    "hpRaschke93", "hpColwell95", "hpGallus93", "hpReview24", "hpLmwh08", "hpAlHakim21", "hepLabel"
   ]
 }
 ];

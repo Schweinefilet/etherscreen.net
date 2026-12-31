@@ -14111,7 +14111,7 @@ const NUMBERS = {
         "metabolism": {
           "value": "none found",
           "unit": "-",
-          "studied": "urine and bile of ten patients given a labeled dose",
+          "studied": "urine and bile of five patients given a labeled dose",
           "source": "curPkMeijer",
           "quote": "By ion-pair thin-layer chromatography, no metabolite of either compound was found in urine or bile."
         },
@@ -15176,7 +15176,7 @@ const NUMBERS = {
           "value": "abnormal motor movements reported",
           "unit": "-",
           "direction": "organ",
-          "studied": "patients, from a report of 1956 known by its title",
+          "studied": "a report of 1956 known by its title alone",
           "source": "dvDiGio56",
           "quote": "Abnormal motor movements during divinyl ether anesthesia."
         },
@@ -16479,7 +16479,7 @@ const NUMBERS = {
           "unit": "L/h",
           "studied": "41 patients enrolled on bypass in Beijing, 32 of whom completed the study, fitted by a model",
           "source": "hpModel15",
-          "quote": "CL_UFH, 1-order_ (L·h–1)\t1.18 (7.25)\t1.18\t0.99, 1.35",
+          "quote": "1.18 (7.25) 1.18 0.99, 1.35",
           "also": [
             {
               "source": "hpModel15",
@@ -17924,6 +17924,1087 @@ const NUMBERS = {
       },
       "class": "Before the labels",
       "route": "Per os"
+    },
+    {
+      "id": "rapacuronium",
+      "name": "Rapacuronium",
+      "plain": "Rapacuronium worked within one to two minutes and one dose wore off in about a quarter of an hour. Its breakdown product stays longer and carries on the block after repeated doses.",
+      "fields": {
+        "iv_bolus_onset": {
+          "value": "1.2 to 1.8",
+          "unit": "minutes",
+          "studied": "adults having planned surgery, usual intubating dose, review of trials",
+          "route": "Intravenous",
+          "source": "rpDrugs",
+          "quote": "an intravenous bolus of rapacuronium has a rapid onset (approximately 1.2 to 1.8 minutes) and short duration of action (10.2 to 16.5 minutes)"
+        },
+        "iv_bolus_duration": {
+          "value": "10.2 to 16.5",
+          "unit": "minutes",
+          "studied": "adults having planned surgery, usual intubating dose, review of trials",
+          "route": "Intravenous",
+          "source": "rpDrugs",
+          "quote": "an intravenous bolus of rapacuronium has a rapid onset (approximately 1.2 to 1.8 minutes) and short duration of action (10.2 to 16.5 minutes)"
+        },
+        "half_life": {
+          "value": "88",
+          "unit": "minutes, elimination",
+          "studied": "median of 8 patients with normal liver function, range 77 to 102, after one dose",
+          "source": "rpCirr",
+          "quote": "The elimination half-life was 88 (77-102) min in controls and 90 (76-117) min in patients with cirrhosis."
+        },
+        "terminal_half_life": {
+          "value": "71.7",
+          "unit": "minutes",
+          "studied": "10 anesthetized patients",
+          "context": "after one dose and an infusion of an hour",
+          "source": "rpInf",
+          "quote": "Terminal half-life and mean residence time were 71.7 (34%) and 33.4 (31%) min, respectively.",
+          "also": [
+            {
+              "source": "rpInf",
+              "quote": "followed by an infusion to maintain a block of 75-85% for 60 min"
+            }
+          ]
+        },
+        "clearance": {
+          "value": "7.28",
+          "unit": "mL/kg/min",
+          "studied": "median of 10 patients",
+          "source": "rpMetab",
+          "quote": "The median clearance of rapacuronium was 7.28 mL x kg(-1) x min(-1) x with an excretion fraction in the urine of 6.2%.",
+          "compare": {
+            "n": 7.28,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "volume_of_distribution": {
+          "value": "0.3",
+          "unit": "L/kg at steady state",
+          "studied": "typical value in a review",
+          "source": "rapaPK",
+          "quote": "A typical value for steady-state volume of distribution is 0.3 L/kg.",
+          "compare": {
+            "n": 0.3,
+            "unit": "L/kg",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No figure in the abstracts of three reviews or of the kinetic studies. The US label of 1999 is a scan that the check cannot read."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa in the PubChem record or in the abstracts of three reviews."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Rapacuronium is injected, not inhaled."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Rapacuronium is injected, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "broken down in the liver",
+          "unit": "-",
+          "studied": "review",
+          "source": "rpNewer",
+          "quote": "Rapacuronium undergoes hepatic metabolism"
+        },
+        "elimination": {
+          "value": "22% in the urine within 24 hours, as the drug and its breakdown products",
+          "unit": "-",
+          "studied": "10 anesthetized patients after an infusion",
+          "source": "rpInf",
+          "quote": "Urinary excretion of Org 9487 and its metabolites was 22% in 24 h."
+        },
+        "target": {
+          "value": "acetylcholine receptor of muscle, blocked",
+          "unit": "-",
+          "studied": "receptors made in frog eggs",
+          "source": "rpNach",
+          "quote": "All NDMRs reversibly inhibited acetylcholine-activated currents in a dose-dependent fashion."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "the pulse rises",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "56 adults having heart surgery",
+          "source": "rpValve",
+          "quote": "statistically significant increases in heart rate (17%) and cardiac index (15%)"
+        },
+        "lungs": {
+          "value": "bronchospasm or raised airway pressure in 10.7%",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "adults after a rapid-sequence induction, 4.1% with succinylcholine",
+          "source": "rpSparr",
+          "quote": "Pulmonary side effects (bronchospasm and increased airway pressure) were observed in 10.7% (95% CI 5.8-17%) and 4.1% (95% CI 1.3-8.8%) of patients"
+        },
+        "brain": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No study of the brain or of the pressure in the skull in the abstracts opened."
+          ]
+        },
+        "liver": {
+          "value": "cirrhosis did not slow the clearance",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "8 patients with cirrhosis and 8 without",
+          "source": "rpCirr",
+          "quote": "No decrease in plasma clearance of rapacuronium was observed in patients with cirrhosis."
+        },
+        "kidney": {
+          "value": "clearance 32% lower in kidney failure",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "10 patients and 10 volunteers under propofol",
+          "source": "rpRenal",
+          "quote": "Rapacuronium's clearance was 32% less in patients with renal failure"
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "The study of cesarean section reports the state of mother and child but its abstract gives nothing on the uterus."
+          ]
+        }
+      },
+      "class": "Muscle relaxant",
+      "route": "Injected"
+    },
+    {
+      "id": "gantacurium",
+      "name": "Gantacurium",
+      "plain": "Gantacurium blocked the thumb within about two minutes, and the clinical duration was about ten minutes at most. These figures come from one small study of volunteers, and most others come from animals or the test tube.",
+      "fields": {
+        "onset": {
+          "value": "1.3 to 2.1",
+          "unit": "minutes to 90% block",
+          "studied": "31 volunteers under propofol, midazolam and fentanyl, depending on the dose",
+          "route": "Intravenous",
+          "source": "gantaVol",
+          "quote": "The time to onset of 90% block ranged from 1.3 to 2.1 min, depending on the dose."
+        },
+        "duration": {
+          "value": "4.7 to 10.1",
+          "unit": "minutes of clinical duration",
+          "studied": "31 volunteers under propofol, midazolam and fentanyl, longer with higher doses",
+          "route": "Intravenous",
+          "source": "gantaVol",
+          "quote": "Clinical durations ranged from 4.7 to 10.1 min and increased with increasing dose."
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No half-life in the body in the abstract of the human study or in three reviews. The reaction with cysteine was timed in the test tube only."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No figure in the abstract of the human study or in three reviews."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No figure in the abstract of the human study or in three reviews."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No figure in the abstract of the human study or in three reviews."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa in the PubChem record or in the two studies of the solid and dissolved drug."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Gantacurium is injected, not inhaled."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Gantacurium is injected, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "joins with cysteine, fast, and is split by water, slowly",
+          "unit": "-",
+          "studied": "review",
+          "source": "gantaRev",
+          "quote": "metabolized by chemical degradation which involves cysteine adduction (fast process) and pH-sensitive hydrolysis (slow process)"
+        },
+        "elimination": {
+          "value": "chemical breakdown, without the liver or kidneys",
+          "unit": "-",
+          "studied": "review",
+          "source": "gantaRev",
+          "quote": "there is no renal and hepatic involvement in the elimination of gantacurium"
+        },
+        "target": {
+          "value": "acetylcholine receptor of muscle, blocked",
+          "unit": "-",
+          "studied": "review",
+          "source": "gcReview26",
+          "quote": "Nondepolarizing neuromuscular blocking agents prevent acetylcholine from binding to the nicotinic receptors on the motor endplate of skeletal muscle."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "brief effects from three times the 95% dose",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "31 volunteers",
+          "source": "gantaVol",
+          "quote": "Transient cardiovascular side effects were observed at doses beginning at 3 x ED95 and above"
+        },
+        "lungs": {
+          "value": "no effect on airway pressure",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "guinea pigs, up to 23 times the 95% dose",
+          "source": "gcPigs",
+          "quote": "Gantacurium (0.075–1.5 mg/kg) (n=6) alone did not affect baseline pulmonary inflation pressure or heart rate",
+          "also": [
+            {
+              "source": "gcPigs",
+              "quote": "(1.5 mg/kg = 23 X the ED 95 for twitch suppression in guinea pigs)"
+            }
+          ]
+        },
+        "brain": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No study of the brain in the pages opened."
+          ]
+        },
+        "liver": {
+          "value": "no part in elimination",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "review",
+          "source": "gantaRev",
+          "quote": "there is no renal and hepatic involvement in the elimination of gantacurium"
+        },
+        "kidney": {
+          "value": "no part in elimination",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "review",
+          "source": "gantaRev",
+          "quote": "there is no renal and hepatic involvement in the elimination of gantacurium"
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "No study of the uterus in the pages opened."
+          ]
+        }
+      },
+      "class": "Muscle relaxant"
+    },
+    {
+      "id": "amylocaine",
+      "name": "Amylocaine",
+      "plain": "A spinal injection of amylocaine numbs within about seven minutes and holds for about an hour in the lower abdomen. These figures come from surgeons who timed their own patients.",
+      "fields": {
+        "onset": {
+          "value": "about 7",
+          "unit": "minutes to loss of pain",
+          "studied": "patients of Chiene in Edinburgh",
+          "route": "Intrathecal",
+          "source": "amChiene",
+          "quote": "in about seven minutes sensation to pain is lost, although sensation to touch remains"
+        },
+        "duration": {
+          "value": "about 45",
+          "unit": "minutes of full anesthesia",
+          "studied": "hospital patients in Mandalay, two injections, after morphine and scopolamine",
+          "route": "Intrathecal",
+          "source": "amBrayne",
+          "quote": "We usually reckon on 45 minutes perfect anaesthesia"
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No figure in papers from 1904 to 1950 or in two textbooks."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No figure in papers from 1904 to 1950 or in two textbooks."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No figure in papers from 1904 to 1950 or in two textbooks."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No figure in papers from 1904 to 1950 or in two textbooks."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "A study of 1992 measured it, but the abstract does not print the value."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Amylocaine is injected, not inhaled."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Amylocaine is injected, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "No study of its breakdown in the pages opened."
+          ]
+        },
+        "elimination": {
+          "value": "not found",
+          "note": [
+            "No study of its excretion in the pages opened."
+          ]
+        },
+        "target": {
+          "value": "sodium channel, blocked",
+          "unit": "-",
+          "studied": "local anesthetics as a class",
+          "source": "benzoChannel",
+          "quote": "Neutral local anesthetics are known to be able to block and leave resting sodium channels when applied from either side of the membrane"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "blood pressure falls after the injection",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "over 500 spinal patients",
+          "source": "amTaylor",
+          "quote": "the greatest objection to stovain is the initial fall of blood-pressure, which is produced by the drug itself"
+        },
+        "lungs": {
+          "value": "a high block can paralyze the breathing",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "textbook of 1918",
+          "source": "amAllen",
+          "quote": "hence its danger in high analgesias, where it may paralyze respiration"
+        },
+        "brain": {
+          "value": "spasms and coma",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "animals given a deadly amount",
+          "source": "amChiene",
+          "quote": "gives rise to paresis of the hind legs, tonic spasms, followed by clonic spasms of a violent nature, coma, and death, in the order mentioned"
+        },
+        "liver": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No study of the liver in the pages opened."
+          ]
+        },
+        "kidney": {
+          "value": "slight, passing protein in the urine",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "some spinal patients of Kalyanvala",
+          "source": "amKalThree",
+          "quote": "Examinations of urine occasionally revealed slight traces of albumen, but it disappeared in a few days."
+        },
+        "uterus": {
+          "value": "keeps contracting but does not relax fully between pains",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "one patient in labor",
+          "source": "amBirth",
+          "quote": "It was found that this did not inhibit the contractions, but it interferes with full relaxation between the pains."
+        }
+      },
+      "class": "Local anesthetic",
+      "route": "Spinal"
+    },
+    {
+      "id": "tribromoethanol",
+      "name": "Tribromoethanol",
+      "plain": "Given rectally, tribromoethanol brought sleep in 5 to 15 minutes, and patients woke after one and a half to three hours. These figures come from a textbook of 1941.",
+      "fields": {
+        "onset": {
+          "value": "5 to 15",
+          "unit": "minutes to sleep",
+          "studied": "surgical patients, textbook of 1941",
+          "route": "Rectal",
+          "source": "ggFirst",
+          "quote": "The patient often merely “falls asleep” within five to 15 minutes"
+        },
+        "duration": {
+          "value": "1.5 to 3",
+          "unit": "hours until awake",
+          "studied": "surgical patients, textbook of 1941",
+          "route": "Rectal",
+          "source": "ggFirst",
+          "quote": "is regained in from one and one-half to three hours"
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "The textbook of 1941 says only that the drug is almost entirely gone after two hours. No half-life in the clinical papers of 1929 to 1933."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No figure in the textbook of 1941 or in the clinical papers of 1929 to 1933."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No figure in the textbook of 1941 or in the clinical papers of 1929 to 1933."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No figure in the textbook of 1941 or in the clinical papers of 1929 to 1933."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa in the textbook of 1941 or in the clinical papers of 1929 to 1933."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Tribromoethanol was given rectally, not inhaled."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Tribromoethanol was given rectally, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "joined with glucuronic acid in the liver",
+          "unit": "-",
+          "studied": "textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Avertin is combined with glycu- ronic acid in the liver"
+        },
+        "elimination": {
+          "value": "through the kidneys, almost complete after two hours",
+          "unit": "-",
+          "studied": "textbook of 1941",
+          "source": "ggFirst",
+          "quote": "the drug is almost entirely eliminated by the end of two hours",
+          "also": [
+            {
+              "source": "ggFirst",
+              "quote": "Avertin-glycuronate is excreted quantitatively by the kidneys, and quite rapidly."
+            }
+          ]
+        },
+        "target": {
+          "value": "GABA-A and glycine receptors, made more responsive",
+          "unit": "-",
+          "studied": "human receptors in cells",
+          "source": "krasowski00",
+          "quote": "All 13 anaesthetics enhanced responses to submaximal (EC(20)) concentrations of agonist at GABA(A) and glycine receptors, except alpha-chloralose"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "blood pressure falls, early and for a short time",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "surgical patients, textbook of 1941",
+          "source": "ggFirst",
+          "quote": "which varies from 15 to 40 mm of mercury, averaging about 25 mm"
+        },
+        "lungs": {
+          "value": "full anesthetic doses weaken the breathing strongly",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "textbook of 1941",
+          "source": "ggFirst",
+          "quote": "The respiration is markedly depressed by full anesthetic doses of avertin"
+        },
+        "brain": {
+          "value": "pressure inside the skull tends to fall",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients having brain surgery, and animals",
+          "source": "ggFirst",
+          "quote": "tends to lower intracranial pressure, and has been found particularly suita- ble for neurosurgery"
+        },
+        "liver": {
+          "value": "mild loss of function in a dye test",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "some patients after basal anesthesia",
+          "source": "ggFirst",
+          "quote": "detectable functional deficiency, as determined by the bromsulfalein dye excretion test"
+        },
+        "kidney": {
+          "value": "may pass protein in the urine",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Avertin may cause albuminuria and frank renal injury may occur if the drug is used in patients with renal disease."
+        },
+        "uterus": {
+          "value": "tends to go slack",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Although avertin tends to cause uterine atony"
+        }
+      },
+      "class": "Induction agent",
+      "route": "Rectal"
+    },
+    {
+      "id": "chloroform",
+      "name": "Chloroform",
+      "plain": "Chloroform is a liquid whose vapor was breathed in to put a patient to sleep. It is stronger than ether, and it can harm the heart and the liver.",
+      "fields": {
+        "onset": {
+          "value": "about 4 or 5 in adults, 3 in children and 2 in infants",
+          "unit": "minutes",
+          "studied": "the time Snow liked to take before an operation began, 1858",
+          "route": "Inhaled",
+          "source": "snow58",
+          "quote": "is about two minutes in infants, three minutes in children, and four or five minutes in adults",
+          "note": [
+            "This is the time he chose for a careful start, and not the fastest possible."
+          ]
+        },
+        "duration": {
+          "value": "usually awake within 5, sometimes 10 after a long operation",
+          "unit": "minutes",
+          "studied": "Snow’s patients, after the inhaler was taken away",
+          "route": "Inhaled",
+          "source": "snow58",
+          "quote": "The patient usually becomes conscious within five minutes after the inhalation has been discontinued.",
+          "also": [
+            {
+              "source": "snow58",
+              "quote": "the recovery of consciousness is sometimes retarded till ten minutes have elapsed"
+            }
+          ],
+          "note": [
+            "The effect lasts as long as the vapor is breathed, so the figure is the time after it is stopped."
+          ]
+        },
+        "half_life": {
+          "value": "14 at first, then 90",
+          "unit": "minutes",
+          "studied": "four volunteers after a small amount per os",
+          "source": "hsdbChloroform",
+          "quote": "with initial and second-phase half-lives of 14 and 90 min, respectively, averaged over four subjects",
+          "note": [
+            "It was not measured after anesthesia. A textbook of 1941 says that the blood level falls by half within five minutes of the end."
+          ]
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is taken up and cleared through the lungs, and its kinetics are described by partition coefficients."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is described by its partition coefficients and not by a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction for people was found in the textbook of 1941, the Hazardous Substances Data Bank or the abstracts that were opened."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "not found",
+          "note": [
+            "No measurement in patients was found. A table made for veterinary use gives 0.77%."
+          ]
+        },
+        "blood_gas": {
+          "value": "not found",
+          "note": [
+            "No primary measurement was found. A table made for veterinary use gives 8."
+          ]
+        },
+        "metabolism": {
+          "value": "broken down in the liver, chiefly by CYP2E1 at low levels and also by CYP2A6",
+          "unit": "-",
+          "studied": "human liver tissue",
+          "source": "gemma03",
+          "quote": "The high affinity process was catalyzed by CYP2E1",
+          "also": [
+            {
+              "source": "gemma03",
+              "quote": "phase of oxidative metabolism was essentially catalyzed by CYP2A6"
+            }
+          ],
+          "note": [
+            "The share that is broken down under anesthesia was not found."
+          ]
+        },
+        "elimination": {
+          "value": "up to 68",
+          "unit": "percent breathed out unchanged",
+          "studied": "9 volunteers after a small amount per os",
+          "source": "hsdbChloroform",
+          "quote": "Amongst 9 subjects, up to 68% of dose is excreted unchanged"
+        },
+        "target": {
+          "value": "the TREK-1 potassium channel, which it opens",
+          "unit": "-",
+          "studied": "cloned channels in the laboratory",
+          "source": "patel99",
+          "quote": "Chloroform, diethyl ether, halothane and isoflurane activated TREK-1",
+          "note": [
+            "It also opens Kir3 potassium channels and holds back NMDA receptors in the laboratory."
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "pumps less, and blood pressure falls steadily",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Cardiac output is uniformly decreased by chloroform",
+          "also": [
+            {
+              "source": "ggFirst",
+              "quote": "the blood pressure gradually and continuously declines"
+            }
+          ]
+        },
+        "lungs": {
+          "value": "breathing is weakened",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in an address of 1925",
+          "source": "mills25",
+          "quote": "Chloroform has a depressant effect upon the respiratory centre."
+        },
+        "brain": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No study of blood flow in the brain under chloroform was found."
+          ]
+        },
+        "liver": {
+          "value": "always injured to some degree",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "may be said always to injure the liver"
+        },
+        "kidney": {
+          "value": "urine flow falls",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients, from a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "In man, the flow of urine steadily diminishes during"
+        },
+        "uterus": {
+          "value": "contractions may weaken or strengthen in labor, and stop in deep anesthesia",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "women in childbirth, from Snow in 1858",
+          "source": "snow58",
+          "quote": "diminishes both the strength and the duration of the uterine contractions",
+          "also": [
+            {
+              "source": "snow58",
+              "quote": "the chloroform seems to act as a direct stimulant to the uterine contractions"
+            },
+            {
+              "source": "snow58",
+              "quote": "may be entirely suspended till the legs of the"
+            }
+          ]
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
+    },
+    {
+      "id": "ethylene",
+      "name": "Ethylene",
+      "plain": "Ethylene is a gas that was breathed in with oxygen to put a patient to sleep. It works fast and wears off fast, but it could explode.",
+      "fields": {
+        "onset": {
+          "value": "2 to 5",
+          "unit": "minutes",
+          "studied": "to full surgical anesthesia, general statement in a textbook of 1941",
+          "route": "Inhaled",
+          "source": "ggFirst",
+          "quote": "Full surgical anesthesia occurs in from two to five minutes"
+        },
+        "duration": {
+          "value": "awake and able to talk within 2 or 3",
+          "unit": "minutes",
+          "studied": "after the gas is stopped, general statement in a textbook of 1941",
+          "route": "Inhaled",
+          "source": "ggFirst",
+          "quote": "awake with a clear mind and able to talk within two or three minutes after cessa",
+          "note": [
+            "The effect lasts as long as the gas is breathed, so the figure is the time after it is stopped."
+          ]
+        },
+        "half_life": {
+          "value": "0.65",
+          "unit": "hours",
+          "studied": "people, from traces and not from anesthesia",
+          "source": "hsdbEthylene",
+          "quote": "The biological half-life of ethylene /in humans/ was 0.65 hr",
+          "note": [
+            "Patients woke within minutes, long before this."
+          ]
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is taken up and cleared through the lungs, and its kinetics are described by partition coefficients."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is described by its partition coefficients and not by a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction was found in the textbook of 1941, the Hazardous Substances Data Bank or the abstracts that were opened."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "not found",
+          "note": [
+            "No measurement in patients was found in the textbook of 1941, the Hazardous Substances Data Bank or a PubMed search."
+          ]
+        },
+        "blood_gas": {
+          "value": "0.14",
+          "unit": "-",
+          "studied": "from a US government data bank",
+          "source": "hsdbEthylene",
+          "quote": "ethylene has a low (0.14) blood/gas phase solubility ratio"
+        },
+        "metabolism": {
+          "value": "about 2 percent, to ethylene oxide",
+          "unit": "-",
+          "studied": "share of what volunteers inhaled, as traces",
+          "source": "filser92",
+          "quote": "ethylene inhaled was metabolized to ethylene oxide, whereas 98% of ethylene was",
+          "also": [
+            {
+              "source": "filser92",
+              "quote": "Only 2% of"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "98",
+          "unit": "percent breathed out unchanged",
+          "studied": "volunteers who breathed traces of it",
+          "source": "filser92",
+          "quote": "ethylene inhaled was metabolized to ethylene oxide, whereas 98% of ethylene was",
+          "also": [
+            {
+              "source": "filser92",
+              "quote": "exhaled unchanged"
+            }
+          ]
+        },
+        "target": {
+          "value": "not found",
+          "note": [
+            "No study of ethylene on a receptor or channel in the human brain was found."
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "output may rise, and irregular beats are rare",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "diac output may increase under ethylene anesthesia",
+          "also": [
+            {
+              "source": "ggFirst",
+              "quote": "quently when ethylene is used than with any other general anesthetic"
+            }
+          ]
+        },
+        "lungs": {
+          "value": "breathing stays normal",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "slow and regular. Ethylene is never a respiratory depressant by its own action"
+        },
+        "brain": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No study of blood flow in the brain under ethylene was found."
+          ]
+        },
+        "liver": {
+          "value": "function unimpaired",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Renal and hepatic functions are unimpaired by the gas"
+        },
+        "kidney": {
+          "value": "function unimpaired",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Renal and hepatic functions are unimpaired by the gas"
+        },
+        "uterus": {
+          "value": "contractions not weakened, though one doctor of 1924 disagreed",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "women in labor, from a textbook of 1941",
+          "source": "ggFirst",
+          "quote": "Ethylene does not inhibit uterine"
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
+    },
+    {
+      "id": "ethyl-chloride",
+      "name": "Ethyl chloride",
+      "plain": "Ethyl chloride boils a little below room temperature. Its vapor once put patients to sleep for a minute or so, and the spray still numbs the skin by cooling it.",
+      "fields": {
+        "onset": {
+          "value": "a little under 1",
+          "unit": "minutes",
+          "studied": "average to general anesthesia, from an article of 1903",
+          "route": "Inhaled",
+          "source": "ec1903",
+          "quote": "The average time is a little less than a minute",
+          "note": [
+            "On the skin the spray numbs within 3 to 10 seconds, according to its maker."
+          ]
+        },
+        "duration": {
+          "value": "about 70",
+          "unit": "seconds",
+          "studied": "average after the inhaler was removed, from an article of 1903",
+          "route": "Inhaled",
+          "source": "ec1903",
+          "quote": "after the inhaler has been removed the anaesthesia lasts on the average about 70 seconds",
+          "note": [
+            "On the skin the numbness lasts for up to 60 seconds, according to the maker of the spray."
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "No half-life in people was found in the textbook of 1941, the Hazardous Substances Data Bank or the abstracts that were opened."
+          ]
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is taken up and cleared through the lungs, and its kinetics are described by partition coefficients."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic is described by its partition coefficients and not by a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No bound fraction was found in the textbook of 1941, the Hazardous Substances Data Bank or the abstracts that were opened."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Not an ionizable drug."
+          ]
+        },
+        "mac": {
+          "value": "not found",
+          "note": [
+            "No measurement in patients was found in the textbook of 1941, the Hazardous Substances Data Bank or a PubMed search."
+          ]
+        },
+        "blood_gas": {
+          "value": "not found",
+          "note": [
+            "No primary measurement was found in the textbook of 1941, the Hazardous Substances Data Bank or a PubMed search."
+          ]
+        },
+        "metabolism": {
+          "value": "broken down little, by CYP2E1 and by glutathione",
+          "unit": "-",
+          "studied": "general statements in a US government collection",
+          "source": "hsdbEthylChloride",
+          "quote": "Ethyl chloride is not metabolized to a significant degree",
+          "also": [
+            {
+              "source": "hsdbEthylChloride",
+              "quote": "is responsible for chloroethane metabolism. The latter reaction is catalyzed by glutathione-S-transferase enzymes"
+            }
+          ],
+          "note": [
+            "The share was not found."
+          ]
+        },
+        "elimination": {
+          "value": "mostly breathed out unchanged",
+          "unit": "-",
+          "studied": "general statement in a US government collection",
+          "source": "hsdbEthylChloride",
+          "quote": "The major portion of an inhaled dose is eliminated unchanged in exhaled breath",
+          "note": [
+            "Some leaves in the urine, stool and sweat."
+          ]
+        },
+        "target": {
+          "value": "not found",
+          "note": [
+            "No study of ethyl chloride on a receptor or channel in the human brain was found."
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "beats slightly slower at first, then faster",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in an article of 1903",
+          "source": "ec1903",
+          "quote": "a slight decrease and then an increase of the cardiac pulsations"
+        },
+        "lungs": {
+          "value": "breathing gets faster and deeper",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in an article of 1903",
+          "source": "ec1903",
+          "quote": "causes quickening and deepening of the respirations"
+        },
+        "brain": {
+          "value": "not found",
+          "direction": "organ",
+          "note": [
+            "No study of blood flow in the brain under ethyl chloride was found."
+          ]
+        },
+        "liver": {
+          "value": "jaundice in a small number",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients in some Paris hospitals, from a paper of 1903",
+          "source": "luke03",
+          "quote": "jaundice has been found to occur in a small number of cases"
+        },
+        "kidney": {
+          "value": "practically unaffected",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "general statement in a paper of 1903",
+          "source": "luke03",
+          "quote": "The kidneys are practically unaffected by ethyl chloride"
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "No study of the uterus under ethyl chloride was found."
+          ]
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled, or sprayed on the skin"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -18418,6 +19499,36 @@ const NUMBERS = {
     "carfWapiti",
     "tsAconPc",
     "tsAconite",
-    "tsDatura"
+    "tsDatura",
+    "rpDrugs",
+    "rpCirr",
+    "rpInf",
+    "rpMetab",
+    "rapaPK",
+    "rpNewer",
+    "rpNach",
+    "rpValve",
+    "rpSparr",
+    "rpRenal",
+    "gantaVol",
+    "gantaRev",
+    "gcReview26",
+    "gcPigs",
+    "amChiene",
+    "amBrayne",
+    "benzoChannel",
+    "amTaylor",
+    "amAllen",
+    "amKalThree",
+    "amBirth",
+    "hsdbChloroform",
+    "gemma03",
+    "patel99",
+    "mills25",
+    "hsdbEthylene",
+    "filser92",
+    "ec1903",
+    "hsdbEthylChloride",
+    "luke03"
   ]
 };

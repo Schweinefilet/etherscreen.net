@@ -1,4 +1,17 @@
 {
+ "amylocaine": {
+  "populations.liver": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5936086",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5316579",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5316590",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5163652",
+    "https://archive.org/stream/localregionalane00alleiala/localregionalane00alleiala_djvu.txt"
+   ],
+   "why": "Looked for use in liver disease or harm to the liver. None of the five describes any."
+  }
+ },
  "benzocaine": {
   "populations.kidney": {
    "on": "2026-12-31",
@@ -187,6 +200,39 @@
    "why": "Looked for its use in children and in older people. Three papers on children are listed in PubMed with their titles alone, and none of them can be read."
   }
  },
+ "gantacurium": {
+  "populations.age": {
+   "on": "2026-12-31",
+   "opened": [
+    "gantaVol",
+    "gantaRev",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13185665",
+    "https://pubmed.ncbi.nlm.nih.gov/26087274/"
+   ],
+   "why": "Looked for studies in children or older people. The abstract of the human study and the three reviews describe volunteers and animals only."
+  },
+  "populations.pregnancy": {
+   "on": "2026-12-31",
+   "opened": [
+    "gantaVol",
+    "gantaRev",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13185665",
+    "https://pubmed.ncbi.nlm.nih.gov/26087274/"
+   ],
+   "why": "Looked for use in pregnancy, at birth or in nursing mothers. None of the four pages describes any."
+  },
+  "toxicity": {
+   "on": "2026-12-31",
+   "opened": [
+    "gantaVol",
+    "gantaMonkey",
+    "gantaRev",
+    "https://pubmed.ncbi.nlm.nih.gov/15087619/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13185665"
+   ],
+   "why": "Looked for overdose in people. The human study gave rising planned doses only. Large doses in animals stand in the box on histamine."
+  }
+ },
  "phencyclidine": {
   "dose": {
    "on": "2026-12-31",
@@ -235,6 +281,18 @@
     "https://pubmed.ncbi.nlm.nih.gov/30332672/"
    ],
    "why": "Looked for patients with kidney disease or a change of effect with poor kidney function. The two clinical studies, the review of kinetics and the tissue study report no such patients, and the work on the breakdown product was done in cells and mice."
+  }
+ },
+ "rapacuronium": {
+  "toxicity": {
+   "on": "2026-12-31",
+   "opened": [
+    "rapaPK",
+    "https://pubmed.ncbi.nlm.nih.gov/10595867/",
+    "https://pubmed.ncbi.nlm.nih.gov/11878696/",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/1999/20984lbl.pdf"
+   ],
+   "why": "Looked for reports of overdose. The abstracts of three reviews describe none. The US label of 1999 mentions one accidental overdose at a cesarean section, but the FDA has it as a scan whose words the check cannot read, so no sentence rests on it."
   }
  },
  "tsusensan": {
