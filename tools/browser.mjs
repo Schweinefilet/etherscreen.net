@@ -292,19 +292,26 @@ async function keyboard(browser, base, out) {
     await Promise.all([tab.waitForNavigation({ timeout: 4000 }), tab.keyboard.press('Enter')]);
     return /sugammadex/.test(tab.url());
   });
-  await step('a footnote leads to its source and back', async () => {
-    await tab.goto(base + '/drugs/ether/', { waitUntil: 'load' });
-    await tab.focus('sup.fn a');
-    const from = await tab.evaluate(() => document.activeElement.id);
-    await tab.keyboard.press('Enter');
-    await wait(50);
-    if (!(await tab.evaluate(() => /^#s\d+$/.test(location.hash) && !!document.querySelector(location.hash))))
-      return false;
-    await tab.focus(`a.back[href="#${from}"]`);
-    await tab.keyboard.press('Enter');
-    await wait(50);
-    return tab.evaluate(id => location.hash === '#' + id, from);
-  });
+  // The longer drug pages give each footnote its own place at the source, #s1-r1. The other pages lead to #s1. Both are walked.
+  for (const [page, place] of [
+    ['/drugs/ether/', /^#s\d+-r\d+$/],
+    ['/people/morton/', /^#s\d+$/]
+  ])
+    await step(`a footnote leads to its source and back on ${page}`, async () => {
+      await tab.goto(base + page, { waitUntil: 'load' });
+      await tab.focus('sup.fn a');
+      const from = await tab.evaluate(() => document.activeElement.id);
+      await tab.keyboard.press('Enter');
+      await wait(50);
+      const hash = await tab.evaluate(() => location.hash);
+      if (!from || !place.test(hash)) return false;
+      const back = `${hash} a.back[href="#${from}"]`;
+      if (!(await tab.$(back))) return false;
+      await tab.focus(back);
+      await tab.keyboard.press('Enter');
+      await wait(50);
+      return tab.evaluate(id => location.hash === '#' + id, from);
+    });
   await step('the map answers to its list of countries', async () => {
     await tab.goto(base + '/access/', { waitUntil: 'load' });
     await tab.waitForSelector('#mf option[value=KEN]', { timeout: 4000 });
