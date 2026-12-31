@@ -19,6 +19,7 @@ Ask every question propofol’s page answers. Do not match its length and never 
 - dose: a heading and a qualifying note for each use, population and route. Keep the old dose sentences and add what is missing. Current label or, for a drug that has gone, a paper of its time. No source, no dose.
 - works, effects, indications, adverse, hazard (its own major hazard, with a title that names it), precautions (contraindications, and what any boxed warning warns about), populations (older people, children, pregnancy and milk, liver, kidneys), monitoring, interactions, toxicity, chemistry (what is in the vial, storage, the molecule), disagree (where two good sources differ).
 - figures and organs, for every field in the form.
+- An `[organs]` row says something the `organ` figures do not: another organ, a measurement or a second study. The page prints both in one table, so a row with the same finding is a repeat.
 - A box with nothing gets a real search and a `searched` line. A box is never skipped.
 
 ## What never bends

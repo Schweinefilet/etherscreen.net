@@ -244,7 +244,9 @@ function numbers(x, d) {
   for (const v of x.fields) {
     const { group, key, note, compare, why, ...rest } = v;
     forget(key);
-    it[group][key] = { ...rest, ...(note && { note: [note] }) };
+    // A figure that only gets a better description keeps its place in Compare
+    const kept = it[group][key]?.value === rest.value && it[group][key]?.unit === rest.unit && it[group][key].compare;
+    it[group][key] = { ...rest, ...(note && { note: [note] }), ...(kept && { compare: kept }) };
     delete it[group][key].checked;
     for (const a of it[group][key].also ?? []) delete a.checked;
     if (compare) {

@@ -10361,6 +10361,216 @@
   "checked": "2026-12-31",
   "ok": true
  },
+ "smrAtr": {
+  "url": "https://www.smr.org.uk/archive/newsletters/Downloads/2002-07.pdf",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "wellTrac": {
+  "url": "https://wellcomecollection.org/works/zytvpkw3",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmRoc": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rocRen2": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15816565/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rocHuman": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11094587/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rocWeight": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15385355/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rocBirth": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26974018/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rocAnaph": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25405395/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rocReversal": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17264722/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "rocAllergy": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23335568/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dmVec": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=dceeec01-2910-4489-8d70-9c0c711d17ab&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "vecLong": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1353252/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "vecMeta": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7932174/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "vecRev": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19713265/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "vecAge": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1677546/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "vecLiver": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2859815/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "vecKidney": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2900610/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "vecRena": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2869722/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "schreib05": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16192781/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "meiAtr": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=efe90ee2-fe9e-421f-9e54-2961085d3b12&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "ukAtr": {
+  "url": "https://www.medicines.org.uk/emc/product/6297/smpc",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "doeni94": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7512805/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "adt92": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1347230/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "kitts90": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2301759/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "varin90": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2369806/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "fisher90a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2360737/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "bion93a": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8106686/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "weind02": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12066733/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "nigr85": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2932037/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "hosCis": {
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0&type=display",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "ukCis": {
+  "url": "https://www.medicines.org.uk/emc/product/1380/smpc",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "doeni98": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9706946/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "doeni97": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9052314/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "selcuk05": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16438016/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "soro96": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8624002/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "dewolf96": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8688259/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "eastw95": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7488483/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "leykin04": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15385356/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "prieli95": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7598277/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "smithCis": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9349062/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "imbeau06": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16492821/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
+ "flock08": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18385265/",
+  "checked": "2026-12-31",
+  "ok": true
+ },
  "news5631ddb8": {
   "url": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
   "checked": "2026-12-28",

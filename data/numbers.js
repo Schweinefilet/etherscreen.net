@@ -1120,12 +1120,16 @@ const NUMBERS = {
       "plain": "Succinylcholine paralyzes the muscles within a minute so a breathing tube can go in, and it wears off in about five minutes.",
       "fields": {
         "onset": {
-          "value": "about 1 minute by vein; 2 to 3 minutes by muscle",
-          "unit": "to block",
-          "studied": "adults given 0.3 to 1.1 mg/kg IV",
+          "value": "about 1 minute intravenously and 2 to 3 minutes intramuscularly",
+          "unit": "-",
+          "studied": "US label, intravenous figure for short procedures in adults",
           "source": "labSux",
-          "quote": "Following intravenous administration of doses in this range, neuromuscular blockade develops in about 1 minute;",
+          "quote": "2.2 Dosage Recommendations for Intravenous Use in Adults For Short Surgical Procedures",
           "also": [
+            {
+              "source": "labSux",
+              "quote": "Following intravenous administration of doses in this range, neuromuscular blockade develops in about 1 minute"
+            },
             {
               "source": "labSux",
               "quote": "The onset of effect of succinylcholine given intramuscularly is usually observed in about 2 to 3 minutes."
@@ -1142,15 +1146,21 @@ const NUMBERS = {
         "half_life": {
           "value": "47 seconds",
           "unit": "elimination half-life",
-          "studied": "eleven anesthetized patients, small intravenous doses",
+          "studied": "eleven anesthetized patients after small intravenous doses, estimated from the muscle response rather than blood levels",
           "source": "torda97",
           "quote": "The mean half-life of elimination was 47 s with a 95% confidence interval of 24 to 70 s",
-          "disagree": [
+          "also": [
+            {
+              "source": "torda97",
+              "quote": "The recorded drug effect was used in a non-linear curve fitting technique to derive estimates of the pharmacokinetic and pharmacodynamic parameters."
+            },
             {
               "source": "8122251",
-              "quote": "elimination half-life (16.6 +/- 4.8 and 11.7 +/- 4.5 sec)",
-              "note": "Hoshi 1993 reports 12 to 17 seconds from arterial sampling in 14 anesthetized patients; Torda 1997 reports 47 seconds from effect modelling"
+              "quote": "elimination half-life (16.6 +/- 4.8 and 11.7 +/- 4.5 sec)"
             }
+          ],
+          "note": [
+            "Hoshi and colleagues in 1993 measured drug in arterial blood and found 12 to 17 seconds."
           ],
           "compare": {
             "n": 0.013,
@@ -1179,9 +1189,20 @@ const NUMBERS = {
           ]
         },
         "volume_of_distribution": {
-          "value": "not found",
-          "note": [
-            "the label gives none; Hoshi 1993 reports 5.6 to 16.4 mL/kg with standard deviations larger than the means, which is not usable"
+          "value": "16.4 ± 14.7 and 5.6 ± 6.8",
+          "unit": "mL/kg",
+          "studied": "apparent volume in two groups of eight and six anesthetized patients, means and standard deviations",
+          "source": "8122251",
+          "quote": "The pharmacokinetics of succinylcholine (SCh) 1 or 2 mg/kg was studied in 14 anesthetized patients.",
+          "also": [
+            {
+              "source": "8122251",
+              "quote": "The pharmacokinetic parameters were (SCh 1, n = 8 and 2 mg/kg, n = 6)"
+            },
+            {
+              "source": "8122251",
+              "quote": "apparent volume of distribution (16.4 +/- 14.7 and 5.6 +/- 6.8 ml/kg, mean +/- S.D.)"
+            }
           ]
         },
         "protein_binding": {
@@ -1240,23 +1261,26 @@ const NUMBERS = {
           "direction": "organ"
         },
         "lungs": {
-          "value": "prolonged paralysis or weakness in phase II block",
+          "value": "prolonged paralysis or weakness of the breathing muscles possible",
           "unit": "-",
+          "direction": "organ",
           "studied": "patients with phase II block",
           "source": "labSux",
-          "quote": "Prolonged respiratory muscle paralysis or weakness may be observed in patients manifesting this transition to Phase II block",
-          "direction": "organ"
+          "quote": "Prolonged respiratory muscle paralysis or weakness may be observed in patients manifesting this transition to Phase II block"
         },
         "brain": {
-          "value": "transient rise in intracranial pressure",
+          "value": "possible brief rise in intracranial pressure, minimized by adequate anesthesia first",
           "unit": "-",
-          "studied": "general",
+          "direction": "organ",
+          "studied": "after injection",
           "source": "labSux",
           "quote": "QUELICIN may cause a transient increase in intracranial pressure;",
-          "note": [
-            "the label's statement that it has no effect on consciousness is a separate sentence, not quoted here"
-          ],
-          "direction": "organ"
+          "also": [
+            {
+              "source": "labSux",
+              "quote": "adequate anesthetic induction prior to administration of QUELICIN will minimize this effect."
+            }
+          ]
         },
         "liver": {
           "value": "plasma cholinesterase activity may be diminished in severe liver disease",
@@ -1299,29 +1323,86 @@ const NUMBERS = {
       "route": "Intravenous",
       "plain": "Rocuronium relaxes the muscles for surgery. It works almost as fast as succinylcholine and lasts about half an hour, and sugammadex reverses it.",
       "fields": {
-        "onset": {
-          "value": "1.8 minutes to maximum block, median",
-          "unit": "minutes",
-          "studied": "142 adults, 0.6 mg/kg under opioid, nitrous oxide and oxygen",
-          "source": "labRoc",
-          "quote": "0.6 (n=142) 1.0 (0.4-6.0) 1.8 (0.6-13.0) 31 (15-85)",
-          "note": [
-            "not lined up against the other drugs: time to maximum block, not to loss of consciousness"
+        "iv_bolus_onset": {
+          "value": "1.8",
+          "unit": "minutes to maximum block",
+          "studied": "median in 142 adults aged 18 to 64 under an opioid, nitrous oxide and oxygen, usual intubating dose",
+          "route": "Intravenous",
+          "source": "dmRoc",
+          "quote": "Table 5: Median (Range) Time to Onset and Clinical Duration Following Initial (Intubating) Dose During Opioid/Nitrous Oxide/Oxygen Anesthesia (Adults)",
+          "also": [
+            {
+              "source": "dmRoc",
+              "quote": "n = the number of patients who had time to maximum block recorded"
+            },
+            {
+              "source": "dmRoc",
+              "quote": "Rocuronium Bromide Dose (mg/kg) Administered over 5 sec Time to ≥80% Block (min) Time to Maximum Block (min) Clinical Duration (min)"
+            },
+            {
+              "source": "dmRoc",
+              "quote": "Adults 18 to 64 yrs"
+            },
+            {
+              "source": "dmRoc",
+              "quote": "0.6 (n=142) 1.0 (0.4 to 6.0) 1.8 (0.6 to 13.0) 31 (15 to 85)"
+            },
+            {
+              "source": "dmRoc",
+              "quote": "2.2 Dose for Tracheal Intubation The recommended initial dose of rocuronium bromide injection, regardless of anesthetic technique, is 0.6 mg/kg."
+            },
+            {
+              "source": "dmRoc",
+              "quote": "2 DOSAGE AND ADMINISTRATION 2.1 Important Dosing and Administration Information Rocuronium bromide injection is for intravenous use only."
+            }
           ]
         },
-        "duration": {
-          "value": "31 minutes, median, range 15 to 85",
-          "unit": "of clinical relaxation",
-          "studied": "adults, 0.6 mg/kg under opioid, nitrous oxide and oxygen",
-          "source": "labRoc",
-          "quote": "This dose may be expected to provide 31 (15-85) minutes of clinical relaxation under opioid/nitrous oxide/oxygen anesthesia."
+        "iv_bolus_duration": {
+          "value": "31",
+          "unit": "minutes to 25% twitch recovery",
+          "studied": "median, range 15 to 85, adults aged 18 to 64 under an opioid, nitrous oxide and oxygen, usual intubating dose",
+          "route": "Intravenous",
+          "source": "dmRoc",
+          "quote": "Table 5: Median (Range) Time to Onset and Clinical Duration Following Initial (Intubating) Dose During Opioid/Nitrous Oxide/Oxygen Anesthesia (Adults)",
+          "also": [
+            {
+              "source": "dmRoc",
+              "quote": "Clinical duration = time until return to 25% of control T 1 ."
+            },
+            {
+              "source": "dmRoc",
+              "quote": "Rocuronium Bromide Dose (mg/kg) Administered over 5 sec Time to ≥80% Block (min) Time to Maximum Block (min) Clinical Duration (min)"
+            },
+            {
+              "source": "dmRoc",
+              "quote": "Adults 18 to 64 yrs"
+            },
+            {
+              "source": "dmRoc",
+              "quote": "0.6 (n=142) 1.0 (0.4 to 6.0) 1.8 (0.6 to 13.0) 31 (15 to 85)"
+            },
+            {
+              "source": "dmRoc",
+              "quote": "2.2 Dose for Tracheal Intubation The recommended initial dose of rocuronium bromide injection, regardless of anesthetic technique, is 0.6 mg/kg."
+            },
+            {
+              "source": "dmRoc",
+              "quote": "2 DOSAGE AND ADMINISTRATION 2.1 Important Dosing and Administration Information Rocuronium bromide injection is for intravenous use only."
+            }
+          ]
         },
         "half_life": {
           "value": "1.4",
           "unit": "hours, beta elimination",
-          "studied": "adults",
+          "studied": "mean in 22 adults aged 27 to 58 under an opioid, nitrous oxide and oxygen",
           "source": "labRoc",
           "quote": "t1/2 β Elimination (hr) 1.4 (0.4) 1.5 (0.4)",
+          "also": [
+            {
+              "source": "labRoc",
+              "quote": "Table 7: Mean (SD) Pharmacokinetic Parameters in Adults (n=22; ages 27 to 58 yrs) and Geriatric (n=20; 65 yrs or greater) During Opioid/Nitrous Oxide/Oxygen Anesthesia"
+            }
+          ],
           "compare": {
             "n": 1.4,
             "unit": "hours",
@@ -1332,9 +1413,15 @@ const NUMBERS = {
         "clearance": {
           "value": "0.25",
           "unit": "L/kg/hr",
-          "studied": "adults",
+          "studied": "mean in 22 adults aged 27 to 58 under an opioid, nitrous oxide and oxygen",
           "source": "labRoc",
           "quote": "Clearance (L/kg/hr) 0.25 (0.08) 0.21 (0.06)",
+          "also": [
+            {
+              "source": "labRoc",
+              "quote": "Table 7: Mean (SD) Pharmacokinetic Parameters in Adults (n=22; ages 27 to 58 yrs) and Geriatric (n=20; 65 yrs or greater) During Opioid/Nitrous Oxide/Oxygen Anesthesia"
+            }
+          ],
           "compare": {
             "n": 4.2,
             "unit": "mL/kg/min",
@@ -1345,18 +1432,21 @@ const NUMBERS = {
         "volume_of_distribution": {
           "value": "0.25",
           "unit": "L/kg at steady state",
-          "studied": "adults",
+          "studied": "mean in 22 adults aged 27 to 58 under an opioid, nitrous oxide and oxygen",
           "source": "labRoc",
           "quote": "Volume of Distribution at Steady State 0.25 (0.04) 0.22 (0.03)",
+          "also": [
+            {
+              "source": "labRoc",
+              "quote": "Table 7: Mean (SD) Pharmacokinetic Parameters in Adults (n=22; ages 27 to 58 yrs) and Geriatric (n=20; 65 yrs or greater) During Opioid/Nitrous Oxide/Oxygen Anesthesia"
+            }
+          ],
           "compare": {
             "n": 0.25,
             "unit": "L/kg",
             "converted": false,
             "comparable": "yes"
-          },
-          "note": [
-            "read from Table 7, adults then geriatrics; the label prints the unit (L/kg) on the second line of the row label, so text extraction moves it away from the figures"
-          ]
+          }
         },
         "protein_binding": {
           "value": "about 30",
@@ -1390,18 +1480,30 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "eliminated primarily by the liver, from animal studies",
+          "value": "little 17-desacetyl-rocuronium in most samples",
           "unit": "-",
-          "studied": "cats and dogs",
-          "source": "labRoc",
-          "quote": "Studies of distribution, metabolism, and excretion in cats and dogs indicate that rocuronium is eliminated primarily by the liver."
+          "studied": "study in 38 anesthetized patients",
+          "source": "rocHuman",
+          "quote": "The excretion of rocuronium and its potential metabolites was studied in 38 anaesthetized patients, ASA I-III and 21-69 yr old.",
+          "also": [
+            {
+              "source": "rocHuman",
+              "quote": "In most samples, irrespective of the type of biological material, only small amounts of the metabolite 17-desacetyl-rocuronium was found."
+            }
+          ]
         },
         "elimination": {
-          "value": "limited role of the kidney in excretion",
+          "value": "largely unchanged in stool and urine",
           "unit": "-",
-          "studied": "patients with renal dysfunction",
-          "source": "labRoc",
-          "quote": "Due to the limited role of the kidney in the excretion of rocuronium bromide"
+          "studied": "study in 38 anesthetized patients",
+          "source": "rocHuman",
+          "quote": "The excretion of rocuronium and its potential metabolites was studied in 38 anaesthetized patients, ASA I-III and 21-69 yr old.",
+          "also": [
+            {
+              "source": "rocHuman",
+              "quote": "The faecal and urinary excretion of unchanged rocuronium are the major routes of rocuronium elimination."
+            }
+          ]
         },
         "target": {
           "value": "cholinergic receptors at the motor end plate, by competition",
@@ -1413,20 +1515,26 @@ const NUMBERS = {
       },
       "organs": {
         "heart": {
-          "value": "transient tachycardia in about a third of adults; may raise pulmonary vascular resistance",
+          "value": "brief rise of at least 30% in heart rate in about one third",
           "unit": "-",
-          "studied": "adults under opioid, nitrous oxide and oxygen",
-          "source": "labRoc",
-          "quote": "were accompanied by transient tachycardia (30% or greater increases) in about one-third of adult patients",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "adults during laryngoscopy and intubation after rocuronium under an opioid, nitrous oxide and oxygen",
+          "source": "dmRoc",
+          "quote": "In US studies, laryngoscopy and tracheal intubation following rocuronium bromide administration were accompanied by transient tachycardia (30%",
+          "also": [
+            {
+              "source": "dmRoc",
+              "quote": "were accompanied by transient tachycardia (30% or greater increases) in about one-third of adult patients under opioid/nitrous oxide/oxygen anesthesia."
+            }
+          ]
         },
         "lungs": {
-          "value": "paralysis leading to respiratory arrest if given without ventilation",
+          "value": "paralysis that may lead to respiratory arrest",
           "unit": "-",
-          "studied": "medication error risk",
+          "direction": "organ",
+          "studied": "label warning on giving it by mistake",
           "source": "labRoc",
-          "quote": "Administration of Rocuronium Bromide Injection results in paralysis, which may lead to respiratory arrest and death,",
-          "direction": "organ"
+          "quote": "Administration of Rocuronium Bromide Injection results in paralysis, which may lead to respiratory arrest and death,"
         },
         "brain": {
           "value": "no known effect on consciousness, pain threshold or cerebration",
@@ -1437,20 +1545,34 @@ const NUMBERS = {
           "direction": "organ"
         },
         "liver": {
-          "value": "clinical duration moderately prolonged, median 60 minutes",
+          "value": "median clinical duration 60 minutes, against 42 with normal liver function",
           "unit": "-",
-          "studied": "hepatic impairment, 0.6 mg/kg under isoflurane",
-          "source": "labRoc",
-          "quote": "the median (range) clinical duration of 60 (35-166) minutes was moderately prolonged",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "nine patients with impaired liver function under isoflurane at the usual intubating dose",
+          "source": "dmRoc",
+          "quote": "Rocuronium bromide 0.6 mg/kg has been studied in a limited number of patients (n=9) with clinically significant hepatic impairment under steady-state isoflurane anesthesia.",
+          "also": [
+            {
+              "source": "dmRoc",
+              "quote": "After rocuronium bromide 0.6 mg/kg, the median (range) clinical duration of 60 (35 to 166) minutes was moderately prolonged"
+            },
+            {
+              "source": "dmRoc",
+              "quote": "was moderately prolonged compared to 42 minutes in patients with normal hepatic function."
+            },
+            {
+              "source": "dmRoc",
+              "quote": "2.2 Dose for Tracheal Intubation The recommended initial dose of rocuronium bromide injection, regardless of anesthetic technique, is 0.6 mg/kg."
+            }
+          ]
         },
         "kidney": {
-          "value": "duration not prolonged in renal dysfunction",
+          "value": "duration ranged from 22 to 90 minutes",
           "unit": "-",
-          "studied": "patients with renal dysfunction",
-          "source": "labRoc",
-          "quote": "In patients with renal dysfunction, the duration of neuromuscular blockade was not prolonged;",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with impaired kidney function on the US label",
+          "source": "dmRoc",
+          "quote": "In patients with renal dysfunction, the duration of neuromuscular blockade was not prolonged; however, there was substantial individual variability (range: 22 to 90 minutes)"
         },
         "uterus": {
           "value": "crosses the placenta; umbilical venous levels 18 percent of maternal",
@@ -3190,80 +3312,60 @@ const NUMBERS = {
       "plain": "Vecuronium paralyses the muscles so a surgeon can operate and a breathing tube can be passed. It does nothing for pain or awareness, so it is always given with an anaesthetic.",
       "fields": {
         "onset": {
-          "value": "first twitch depression in about 1 minute, maximum block in 3 to 5 minutes",
-          "unit": "minutes",
-          "studied": "adults, intravenous injection, twitch depression and maximum neuromuscular blockade",
-          "source": "labVec",
-          "quote": "maximum neuromuscular blockade within 3 to 5 minutes of injection in most patients",
+          "value": "about 1",
+          "unit": "minute to the first drop in twitch height",
+          "studied": "initial intravenous dose for intubation, maximum block within 3 to 5 minutes in most patients",
+          "route": "Intravenous",
+          "source": "dmVec",
+          "quote": "An initial vecuronium bromide dose of 0.08 to 0.1 mg/kg generally produces first depression of twitch in approximately 1 minute,",
           "also": [
             {
-              "source": "labVec",
-              "quote": "generally produces first depression of twitch in approximately 1 minute"
+              "source": "dmVec",
+              "quote": "minutes, and maximum neuromuscular blockade within 3 to 5 minutes of injection in most patients."
             }
           ]
         },
         "duration": {
-          "value": "about 25 to 40 minutes",
-          "unit": "minutes",
-          "studied": "adults, intravenous injection, time to recovery of the twitch to 25 percent of control, called clinical duration",
-          "source": "labVec",
-          "quote": "time to recovery to 25% of control (clinical duration) is approximately 25 to 40 minutes"
+          "value": "about 25 to 40",
+          "unit": "minutes to 25% twitch recovery",
+          "studied": "intubating dose under balanced anesthesia",
+          "route": "Intravenous",
+          "source": "dmVec",
+          "quote": "Under balanced anesthesia, the time to recovery to 25% of control (clinical duration) is approximately 25 to 40 minutes after",
+          "also": [
+            {
+              "source": "dmVec",
+              "quote": "65 minutes after injection of intubating dose."
+            }
+          ]
         },
         "half_life": {
-          "value": "about 65 to 75 minutes",
+          "value": "about 65 to 75",
           "unit": "minutes",
-          "studied": "adults, elimination half-life over the sampled dose range",
-          "source": "labVec",
-          "quote": "Elimination half-life over this sample dosage range is approximately 65 to 75 minutes",
-          "compare": {
-            "n": 1.17,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes",
-            "why": "midpoint of 65 to 75 minutes"
-          }
+          "studied": "elimination in healthy surgical patients and people with kidney failure undergoing transplant surgery",
+          "source": "dmVec",
+          "quote": "Elimination half-life over this sample dosage range is approximately 65 to 75 minutes in healthy surgical patients and in renal failure patients undergoing transplant surgery."
         },
         "clearance": {
           "value": "about 3 to 4.5",
-          "unit": "mL/kg/minute",
-          "studied": "adults, systemic clearance",
-          "source": "labVec",
-          "quote": "systemic rate of clearance is approximately 3 to 4.5 mL/kg/minute",
-          "compare": {
-            "n": 3.75,
-            "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "yes",
-            "why": "midpoint of the label's range"
-          }
+          "unit": "mL/kg/min",
+          "studied": "systemic clearance on the US label",
+          "source": "dmVec",
+          "quote": "The volume of distribution at steady state is approximately 300 to 400 mL/kg; systemic rate of clearance is approximately 3 to 4.5 mL/kg/minute."
         },
         "volume_of_distribution": {
           "value": "about 300 to 400",
-          "unit": "mL/kg",
-          "studied": "adults, steady state",
-          "source": "labVec",
-          "quote": "The volume of distribution at steady state is approximately 300 to 400 mL/kg",
-          "compare": {
-            "n": 0.35,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "yes",
-            "why": "midpoint of the label's range at steady state"
-          }
+          "unit": "mL/kg at steady state",
+          "studied": "US label",
+          "source": "dmVec",
+          "quote": "The volume of distribution at steady state is approximately 300 to 400 mL/kg; systemic rate of clearance is approximately 3 to 4.5 mL/kg/minute."
         },
         "protein_binding": {
-          "value": "60 to 80 percent",
+          "value": "60 to 80",
           "unit": "percent bound",
-          "studied": "adults, plasma protein",
-          "source": "labVec",
-          "quote": "60 to 80% of vecuronium bromide is usually bound to plasma protein",
-          "compare": {
-            "n": 70,
-            "unit": "percent bound",
-            "converted": true,
-            "comparable": "yes",
-            "why": "midpoint of the label's range"
-          }
+          "studied": "usual plasma binding at clinical doses",
+          "source": "dmVec",
+          "quote": "Pharmacokinetics At clinical doses of 0.04 to 0.1 mg/kg, 60 to 80% of vecuronium bromide is usually bound to plasma protein."
         },
         "pka": {
           "value": "not found",
@@ -3284,19 +3386,37 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "little; 3-desacetyl vecuronium has rarely been detected in plasma",
+          "value": "3-desacetylvecuronium is active",
           "unit": "-",
-          "studied": "adults, including prolonged use in the intensive care unit",
-          "source": "labVec",
-          "quote": "one metabolite 3-desacetyl vecuronium has been rarely detected in human plasma following prolonged clinical use in the ICU"
+          "studied": "volunteer study, formation accounted for 12% of clearance",
+          "source": "vecMeta",
+          "quote": "The pharmacology of 3-desacetylvecuronium, the principal metabolite of vecuronium, was investigated.",
+          "also": [
+            {
+              "source": "vecMeta",
+              "quote": "We studied 12 healthy volunteers, each on two occasions."
+            },
+            {
+              "source": "vecMeta",
+              "quote": "Conversion to 3-desacetylvecuronium accounted for 12% of vecuronium's clearance."
+            },
+            {
+              "source": "vecMeta",
+              "quote": "3-Desacetylvecuronium is a potent neuromuscular blocking drug and may"
+            }
+          ]
         },
         "elimination": {
-          "value": "25 to 50 percent in bile within 42 hours, 3 to 35 percent in urine within 24 hours",
-          "unit": "percent",
-          "studied": "adults, after a total intravenous dose",
+          "value": "25 to 50% may leave in bile within 42 hours, 3 to 35% in urine within 24 hours",
+          "unit": "-",
+          "studied": "bile figure from patients with a tube in the common bile duct",
           "source": "labVec",
           "quote": "25 to 50% of a total intravenous dose of vecuronium may be excreted in bile within 42 hours",
           "also": [
+            {
+              "source": "labVec",
+              "quote": "Data derived from patients requiring insertion of a T-tube in the common bile duct suggests that"
+            },
             {
               "source": "labVec",
               "quote": "In man, urine recovery of vecuronium varies from 3 to 35% within 24 hours"
@@ -3316,23 +3436,32 @@ const NUMBERS = {
       },
       "organs": {
         "heart": {
-          "value": "no laboratory or clinical signs of histamine release",
+          "value": "heart rate unchanged or a mean decrease of up to 8%",
           "unit": "-",
-          "studied": "adults at clinical doses",
-          "source": "labVec",
-          "quote": "is not characterized by laboratory or clinical signs of chemically mediated histamine release",
-          "note": [
-            "the label also reports heart rate lowered by a mean of up to 8% in some studies; that sentence's subject fell outside the quote taken here"
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "surgical patients at low risk",
+          "source": "dmVec",
+          "quote": "Studies involving routine hemodynamic monitoring in good risk surgical patients reveal that",
+          "also": [
+            {
+              "source": "dmVec",
+              "quote": "The heart rate, under similar monitoring, remained unchanged in some studies and was lowered by a mean of up to 8% in other studies."
+            }
+          ]
         },
         "lungs": {
-          "value": "prolonged paralysis causing respiratory insufficiency or apnoea",
+          "value": "weakness or paralysis can stop breathing",
           "unit": "-",
-          "studied": "adults, overdose or prolonged block",
-          "source": "labVec",
-          "quote": "profound and prolonged skeletal muscle paralysis resulting in respiration insufficiency or apnea",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "prolonged block",
+          "source": "dmVec",
+          "quote": "frequent adverse reaction to nondepolarizing blocking agents as a class consists of an extension of the drug's pharmacological action beyond the time period needed.",
+          "also": [
+            {
+              "source": "dmVec",
+              "quote": "This may vary from skeletal muscle weakness to profound and prolonged skeletal muscle paralysis resulting in respiration insufficiency or apnea."
+            }
+          ]
         },
         "brain": {
           "value": "no known effect on consciousness, the pain threshold or cerebration",
@@ -3357,26 +3486,34 @@ const NUMBERS = {
           "direction": "drug"
         },
         "kidney": {
-          "value": "no clinically significant prolongation of block in renal failure",
+          "value": "no clinically important prolongation of block",
           "unit": "-",
-          "studied": "patients with renal failure, against healthy patients",
-          "source": "labVec",
-          "quote": "Vecuronium is well tolerated without clinically significant prolongation of neuromuscular blocking effect",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with kidney failure well prepared by dialysis for surgery",
+          "source": "dmVec",
+          "quote": "is well tolerated without clinically significant prolongation of neuromuscular blocking effect in patients with renal failure who have been optimally prepared for surgery by dialysis."
         },
         "uterus": {
-          "value": "umbilical venous levels 11 percent of maternal at delivery; Apgar 9 or more at 5 minutes",
-          "unit": "percent",
-          "studied": "caesarean section reported in the literature",
-          "source": "labVec",
-          "quote": "The umbilical venous plasma concentrations were 11% of maternal concentrations at delivery",
+          "value": "umbilical venous level 11% of the maternal level",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "cesarean delivery after intubation with succinylcholine, mean Apgar score at least 9 at 5 minutes",
+          "source": "dmVec",
+          "quote": "of vecuronium in patients undergoing cesarean section has been reported in the literature.",
           "also": [
             {
-              "source": "labVec",
-              "quote": "mean neonate APGAR scores at 5 minutes were ≥ 9 in both reports"
+              "source": "dmVec",
+              "quote": "Following tracheal intubation with succinylcholine, vecuronium dosages of 0.04 mg/kg (n=11) and 0.06 to 0.08 mg/kg (n=20) were administered."
+            },
+            {
+              "source": "dmVec",
+              "quote": "The umbilical venous plasma concentrations were 11% of maternal concentrations at delivery and mean"
+            },
+            {
+              "source": "dmVec",
+              "quote": "mean neonate APGAR scores at 5 minutes were ≥ 9 in both reports."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -3577,30 +3714,56 @@ const NUMBERS = {
       "route": "Intravenous",
       "plain": "Atracurium relaxes the muscles so that a breathing tube can be passed and the surgeon can work. It breaks itself apart in the bloodstream, so it still wears off when the liver and kidneys are failing.",
       "fields": {
-        "onset": {
-          "value": "maximum block within 3 to 5 minutes",
-          "unit": "from injection",
-          "studied": "adults, intravenous, maximum neuromuscular block",
-          "source": "dmAtr",
-          "quote": "An initial atracurium dose of 0.4 to 0.5 mg/kg generally produces maximum neuromuscular block within 3 to 5 minutes"
+        "iv_bolus_onset": {
+          "value": "3 to 5",
+          "unit": "minutes to maximum block",
+          "studied": "most adults after the usual initial dose",
+          "route": "Intravenous",
+          "source": "meiAtr",
+          "quote": "Adults",
+          "also": [
+            {
+              "source": "meiAtr",
+              "quote": "given as an intravenous bolus injection, is the recommended initial dose for most patients."
+            },
+            {
+              "source": "meiAtr",
+              "quote": "with maximum neuromuscular block achieved approximately 3 to 5 minutes after injection."
+            }
+          ]
         },
-        "duration": {
-          "value": "recovery to 25 percent of control about 35 to 45 minutes",
-          "unit": "from injection",
-          "studied": "adults under balanced anaesthesia, intravenous, recovery of twitch height to 25 percent of control",
-          "source": "dmAtr",
-          "quote": "Under balanced anesthesia, recovery to 25% of control is achieved approximately 35 to 45 minutes after injection"
+        "iv_bolus_duration": {
+          "value": "35 to 45",
+          "unit": "minutes to 25% recovery",
+          "studied": "adults under balanced anesthesia after the usual initial dose",
+          "route": "Intravenous",
+          "source": "meiAtr",
+          "quote": "Adults",
+          "also": [
+            {
+              "source": "meiAtr",
+              "quote": "given as an intravenous bolus injection, is the recommended initial dose for most patients."
+            },
+            {
+              "source": "meiAtr",
+              "quote": "Under balanced anesthesia, recovery to 25% of control is achieved approximately 35 to 45 minutes after injection"
+            }
+          ]
         },
         "half_life": {
           "value": "approximately 20 minutes",
           "unit": "elimination half-life",
-          "studied": "adults, population not stated on the label",
+          "studied": "US label, population not stated, and 19.9 minutes in 12 patients after one intravenous injection",
           "source": "dmAtr",
           "quote": "The elimination half-life is approximately 20 minutes.",
           "also": [
             {
               "source": "ward83",
               "quote": "19.9 min (+/- 0.6) for the elimination half-life (T1/2 beta)"
+            },
+            {
+              "source": "ward83",
+              "quote": "The plasma decay of atracurium besylate was examined in two groups of six patients."
             }
           ],
           "compare": {
@@ -3624,33 +3787,39 @@ const NUMBERS = {
           }
         },
         "volume_of_distribution": {
-          "value": "157",
-          "unit": "mL/kg, Varea",
-          "studied": "12 healthy patients, single intravenous bolus, two-compartment model",
-          "source": "ward83",
-          "quote": "5.5 ml min-1 kg-1 (+/- 0.2) for total clearance (Cl) and 157 ml kg-1 (+/- 7) for total distribution volume (Varea)",
+          "value": "0.141",
+          "unit": "L/kg at steady state",
+          "studied": "patients without obesity after one intravenous injection. A separate study reported 157 mL/kg by the area method",
+          "source": "varin90",
+          "quote": "Atracurium besylate (0.2 mg/kg) was administered intravenously as a bolus to patients who had received anesthesia.",
+          "also": [
+            {
+              "source": "varin90",
+              "quote": "between obese and nonobese patients in the volume of distribution at steady state (0.067 versus 0.141 L/kg)"
+            },
+            {
+              "source": "ward83",
+              "quote": "157 ml kg-1 (+/- 7) for total distribution volume (Varea)."
+            }
+          ],
           "compare": {
-            "n": 0.157,
+            "n": 0.141,
             "unit": "L/kg",
-            "converted": true,
+            "converted": false,
             "comparable": "yes"
           }
         },
         "protein_binding": {
-          "value": "77 to 91 percent for the relaxants tested as a group",
-          "unit": "percent bound to plasma proteins",
-          "studied": "human plasma in vitro; atracurium, vecuronium, Duador, tubocurarine and pancuronium together",
-          "source": "foldes83",
-          "quote": "All neuromuscular blocking drugs tested, especially vecuronium and pancuronium, were strongly (77-91%) bound to plasma proteins.",
-          "note": [
-            "the paper gives one range for five relaxants and the quoted sentence prints no figure for atracurium alone; the US label prints no protein binding figure"
-          ],
+          "value": "82",
+          "unit": "percent bound",
+          "studied": "approximate plasma figure in the UK product characteristics",
+          "source": "ukAtr",
+          "quote": "The plasma protein binding of atracurium besilate is about 82%.",
           "compare": {
-            "n": 84,
+            "n": 82,
             "unit": "percent bound",
-            "converted": true,
-            "comparable": "no",
-            "why": "midpoint of a range covering five relaxants, not a figure for atracurium alone"
+            "converted": false,
+            "comparable": "yes"
           }
         },
         "pka": {
@@ -3674,20 +3843,24 @@ const NUMBERS = {
         "metabolism": {
           "value": "ester hydrolysis and Hofmann elimination in plasma",
           "unit": "-",
-          "studied": "adults, label mechanism statement",
+          "studied": "laboratory studies, as reported on the US label",
           "source": "dmAtr",
           "quote": "Hofmann elimination, a nonenzymatic chemical process which occurs at physiological pH",
           "also": [
             {
               "source": "dmAtr",
               "quote": "atracurium is inactivated in plasma via two nonoxidative pathways: ester hydrolysis, catalyzed by nonspecific esterases"
+            },
+            {
+              "source": "dmAtr",
+              "quote": "This is consistent with the results of in vitro studies which have shown that atracurium is inactivated in plasma via two nonoxidative pathways"
             }
           ]
         },
         "elimination": {
-          "value": "biliary and urinary excretion of breakdown products; neither organ is the main route",
+          "value": "breakdown products leave mainly in bile and urine, but neither liver nor kidney plays a major role in eliminating atracurium itself",
           "unit": "-",
-          "studied": "radiolabel study in cats, as reported on the label",
+          "studied": "radiolabel study in cats, as reported on the US label",
           "source": "dmAtr",
           "quote": "Biliary and urinary excretion were the major routes of excretion of radioactivity",
           "also": [
@@ -3710,20 +3883,20 @@ const NUMBERS = {
       },
       "organs": {
         "heart": {
-          "value": "histamine release minimal at the usual initial doses",
+          "value": "histamine release minimal after the usual initial doses",
           "unit": "-",
-          "studied": "adults, initial doses up to 0.5 mg/kg; cardiovascular effects of histamine release",
+          "direction": "organ",
+          "studied": "US label",
           "source": "dmAtr",
-          "quote": "Histamine release is minimal with initial atracurium besylate doses up to 0.5 mg/kg",
-          "direction": "organ"
+          "quote": "Histamine release is minimal with initial atracurium besylate doses up to 0.5 mg/kg"
         },
         "lungs": {
-          "value": "dyspnoea, bronchospasm and laryngospasm reported",
+          "value": "shortness of breath, narrowed airways and spasm of the larynx reported",
           "unit": "-",
-          "studied": "adults, adverse reactions list",
+          "direction": "organ",
+          "studied": "adverse reactions on the US label",
           "source": "dmAtr",
-          "quote": "Respiratory: Dyspnea, bronchospasm, laryngospasm",
-          "direction": "organ"
+          "quote": "Respiratory: Dyspnea, bronchospasm, laryngospasm"
         },
         "brain": {
           "value": "no known effect on consciousness, pain threshold or cerebration",
@@ -3768,9 +3941,10 @@ const NUMBERS = {
           "direction": "drug"
         },
         "uterus": {
-          "value": "some placental transfer; given to 26 women at caesarean section",
+          "value": "some of the drug crosses the placenta",
           "unit": "-",
-          "studied": "obstetrics, label labor and delivery section",
+          "direction": "pregnancy",
+          "studied": "cesarean delivery in 26 women",
           "source": "dmAtr",
           "quote": "Atracurium besylate (0.3 mg/kg) has been administered to 26 pregnant women during delivery by cesarean section.",
           "also": [
@@ -3778,8 +3952,7 @@ const NUMBERS = {
               "source": "dmAtr",
               "quote": "Some placental transfer occurs in humans."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -9485,109 +9658,125 @@ const NUMBERS = {
       "plain": "Mivacurium relaxes the muscles for a short operation. An enzyme already in the blood breaks it down, so the relaxation wears off sooner than with most other muscle relaxants.",
       "fields": {
         "onset": {
-          "value": "time to maximum block 3.3 minutes, range 1.5 to 8.8",
-          "unit": "minutes",
-          "studied": "50 adults, intravenous; Table 1 row, columns in printed order are Initial Dose of MIVACRON (mg/kg), Time to Maximum Block (min), then 5%, 25% and 95% Recovery (min) and T4/T1 Ratio at or above 75% (min)",
-          "source": "labMiv",
-          "quote": "0.15 [n = 50] 3.3 (1.5-8.8) 13 (6-31) 16 (9-38) 26 (16-41) 26 (15-45)"
-        },
-        "duration": {
-          "value": "recovery to 25 percent of control at 16 minutes, range 9 to 38; 25 to 75 percent recovery index about 6 minutes",
-          "unit": "minutes",
-          "studied": "50 adults for the table row, 32 adults for the recovery index; intravenous, after an initial dose of 0.15 mg/kg; in the Table 1 row the third time column is 25 percent recovery",
+          "value": "3.3",
+          "unit": "minutes to maximum block, range 1.5 to 8.8",
+          "studied": "median of study means in 50 adults under an opioid, nitrous oxide and oxygen, one intravenous injection",
           "source": "labMiv",
           "quote": "0.15 [n = 50] 3.3 (1.5-8.8) 13 (6-31) 16 (9-38) 26 (16-41) 26 (15-45)",
           "also": [
             {
               "source": "labMiv",
-              "quote": "The mean time for spontaneous recovery of the twitch response from 25% to 75% of control amplitude is about 6 minutes"
+              "quote": "Table 1. Pharmacodynamic Dose Response During Opioid/Nitrous Oxide/Oxygen Anesthesia"
+            },
+            {
+              "source": "labMiv",
+              "quote": "Values shown are medians of means from individual studies (range of individual patient values)."
+            }
+          ]
+        },
+        "duration": {
+          "value": "16",
+          "unit": "minutes to 25% recovery, range 9 to 38",
+          "studied": "median of study means in 50 adults under an opioid, nitrous oxide and oxygen, one intravenous injection",
+          "source": "labMiv",
+          "quote": "0.15 [n = 50] 3.3 (1.5-8.8) 13 (6-31) 16 (9-38) 26 (16-41) 26 (15-45)",
+          "also": [
+            {
+              "source": "labMiv",
+              "quote": "Table 1. Pharmacodynamic Dose Response During Opioid/Nitrous Oxide/Oxygen Anesthesia"
+            },
+            {
+              "source": "labMiv",
+              "quote": "Values shown are medians of means from individual studies (range of individual patient values)."
             }
           ]
         },
         "half_life": {
-          "value": "approximately 2 minutes for the two potent isomers",
-          "unit": "elimination half-life",
-          "studied": "healthy adults, intravenous; the cis-trans and trans-trans isomers, which carry the clinical effect",
+          "value": "2 for trans-trans, 1.8 for cis-trans and 53 for cis-cis",
+          "unit": "minutes",
+          "studied": "mean elimination half-lives in 18 adults under opioid, nitrous oxide and oxygen anesthesia",
           "source": "labMiv",
-          "quote": "The combination of high CL and low distribution volume results in t½ values of approximately 2 minutes",
+          "quote": "Stereoisomer Pharmacokinetic Parameters* of Mivacurium in ASA Physical Status I-II Adult Patients† [n = 18] During",
           "also": [
             {
               "source": "labMiv",
-              "quote": "The mean ± S.D. CL was 4.6 ± 1.1 mL/min/kg and t½ was 53 ± 20 minutes"
+              "quote": "Opioid/Nitrous Oxide/Oxygen Anesthesia Parameter trans-trans isomer cis-trans isomer Elimination Half-life (t½ min) 2 (1-3.6) 1.8 (0.8-4.8)"
             },
             {
               "source": "labMiv",
-              "quote": "the less potent cis-cis isomer"
+              "quote": "* Values shown are mean (range)."
+            },
+            {
+              "source": "labMiv",
+              "quote": "The CL of the less potent cis-cis isomer is not dependent on plasma cholinesterase."
+            },
+            {
+              "source": "labMiv",
+              "quote": "The mean ± S.D."
+            },
+            {
+              "source": "labMiv",
+              "quote": "CL was 4.6 ± 1.1 mL/min/kg and t½ was 53 ± 20 minutes"
+            },
+            {
+              "source": "labMiv",
+              "quote": "in the 18 healthy surgical patients whose data are displayed in Table 3."
             }
-          ],
-          "note": [
-            "the second quote is the less potent cis-cis isomer, whose half-life is far longer and is not what wears off clinically"
-          ],
-          "compare": {
-            "n": 0.033,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          }
+          ]
         },
         "clearance": {
-          "value": "53 for the trans-trans isomer and 99 for the cis-trans isomer; 4.6 for the less potent cis-cis isomer",
-          "unit": "mL/min/kg, plasma clearance",
-          "studied": "healthy adults, intravenous; Table 3 columns in printed order are Parameter, trans-trans isomer, cis-trans isomer",
+          "value": "53 for trans-trans, 99 for cis-trans and 4.6 for cis-cis",
+          "unit": "mL/min/kg",
+          "studied": "mean plasma clearance in 18 adults under opioid, nitrous oxide and oxygen anesthesia",
           "source": "labMiv",
-          "quote": "Plasma Clearance (mL/min/kg) 53 (26-98) 99 (44-199)",
+          "quote": "Stereoisomer Pharmacokinetic Parameters* of Mivacurium in ASA Physical Status I-II Adult Patients† [n = 18] During Opioid/Nitrous Oxide/Oxygen Anesthesia Parameter trans-trans isomer cis-trans isomer",
           "also": [
             {
               "source": "labMiv",
-              "quote": "The mean ± S.D. CL was 4.6 ± 1.1 mL/min/kg and t½ was 53 ± 20 minutes"
+              "quote": "Plasma Clearance (mL/min/kg) 53 (26-98) 99 (44-199) * Values shown are mean (range)."
             },
             {
               "source": "labMiv",
-              "quote": "the less potent cis-cis isomer"
+              "quote": "The CL of the less potent cis-cis isomer is not dependent on plasma cholinesterase."
+            },
+            {
+              "source": "labMiv",
+              "quote": "The mean ± S.D."
+            },
+            {
+              "source": "labMiv",
+              "quote": "CL was 4.6 ± 1.1 mL/min/kg and t½ was 53 ± 20 minutes"
+            },
+            {
+              "source": "labMiv",
+              "quote": "in the 18 healthy surgical patients whose data are displayed in Table 3."
             }
-          ],
-          "note": [
-            "the second quote is the less potent cis-cis isomer"
-          ],
-          "compare": {
-            "n": 53,
-            "unit": "mL/kg/min",
-            "converted": false,
-            "comparable": "no",
-            "why": "the label reports clearance separately for each of the three stereoisomers and prints no figure for mivacurium as given; 53 is the trans-trans isomer alone"
-          }
+          ]
         },
         "volume_of_distribution": {
-          "value": "terminal phase, 147 for the trans-trans isomer and 276 for the cis-trans isomer; 335 for the less potent cis-cis isomer",
+          "value": "147 for trans-trans, 276 for cis-trans and 335 for cis-cis",
           "unit": "mL/kg",
-          "studied": "healthy adults, intravenous; Table 3 columns in printed order are Parameter, trans-trans isomer, cis-trans isomer",
+          "studied": "means in 18 adults under opioid, nitrous oxide and oxygen anesthesia, terminal phase for the first two",
           "source": "labMiv",
-          "quote": "Volume of Distribution (mL/kg) 147 (67-254) 276 (79-772)",
+          "quote": "Stereoisomer Pharmacokinetic Parameters* of Mivacurium in ASA Physical Status I-II Adult Patients† [n = 18] During Opioid/Nitrous Oxide/Oxygen Anesthesia Parameter trans-trans isomer cis-trans isomer",
           "also": [
             {
               "source": "labMiv",
-              "quote": "The volume of distribution of ciscis isomers is also small and averaged 335 mL/kg (range 192 to 523)"
+              "quote": "Volume of Distribution (mL/kg) 147 (67-254) 276 (79-772)"
             },
             {
               "source": "labMiv",
-              "quote": "the less potent cis-cis isomer"
+              "quote": "* Values shown are mean (range). † Ages 31 to 48 years. ‡ Volume of distribution during the terminal elimination phase."
             },
             {
               "source": "labMiv",
-              "quote": "Parameter trans-trans isomer cis-trans isomer"
+              "quote": "The volume of distribution of cis- cis isomers is also small and averaged 335 mL/kg (range"
             },
             {
               "source": "labMiv",
-              "quote": "Volume of distribution during the terminal elimination phase."
+              "quote": "192 to 523) in the 18 healthy surgical patients whose data are displayed in Table 3."
             }
-          ],
-          "compare": {
-            "n": 0.147,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "no",
-            "why": "the label reports the volume separately for each stereoisomer and prints no figure for mivacurium as given; the ranked figure is the trans-trans isomer alone"
-          }
+          ]
         },
         "protein_binding": {
           "value": "not determined",
@@ -9647,9 +9836,10 @@ const NUMBERS = {
       },
       "organs": {
         "heart": {
-          "value": "minimal change in mean arterial pressure or heart rate at the usual doses; transient falls in pressure above them",
+          "value": "minimal change in blood pressure or heart rate after lower doses, with brief falls in pressure possible after higher ones",
           "unit": "-",
-          "studied": "adults, intravenous over 5 to 15 seconds, doses up to and including 0.15 mg/kg; mean arterial blood pressure and heart rate",
+          "direction": "organ",
+          "studied": "adults under an opioid, nitrous oxide and oxygen, rapid intravenous injection",
           "source": "labMiv",
           "quote": "is associated with minimal changes in mean arterial blood pressure (MAP) or heart rate (HR)",
           "also": [
@@ -9659,18 +9849,17 @@ const NUMBERS = {
             },
             {
               "source": "labMiv",
-              "quote": "Administration of MIVACRON in doses up to and including 0.15 mg/kg (2 x ED95) over 5 to 15 seconds"
+              "quote": "to ASA Physical Status I-II patients during opioid/nitrous oxide/oxygen anesthesia is associated with minimal changes in mean arterial blood pressure (MAP)"
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "lungs": {
-          "value": "bronchospasm, wheezing and hypoxaemia, each at an incidence under 1 percent",
+          "value": "narrowed airways, wheezing and low blood oxygen, each reported in under 1%",
           "unit": "-",
-          "studied": "adults, label adverse reaction list, Incidence Less Than 1%",
+          "direction": "organ",
+          "studied": "adverse reactions on the US label",
           "source": "labMiv",
           "quote": "Bronchospasm, wheezing, hypoxemia",
-          "direction": "organ",
           "also": [
             {
               "source": "labMiv",
@@ -9687,46 +9876,46 @@ const NUMBERS = {
           "direction": "organ"
         },
         "liver": {
-          "value": "clinically effective duration three times longer in cirrhosis; clearance of the potent isomers lower",
+          "value": "effective block about three times as long as with normal liver function",
           "unit": "-",
-          "studied": "eight patients with mild to moderate cirrhosis after 0.15 mg/kg",
-          "source": "labMiv",
-          "quote": "The clinically effective duration of action of 0.15 mg/kg MIVACRON was three times longer in eight patients",
+          "direction": "drug",
+          "studied": "end-stage liver failure",
+          "source": "mivaUk",
+          "quote": "Dose in Patients with Reduced Hepatic Function In patients with end-stage liver failure the clinically effective duration of block produced by 0.15 mg/kg is approximately",
           "also": [
             {
-              "source": "labMiv",
-              "quote": "the CL values of the more potent isomers, trans-trans and cis-trans, are lower in patients with mild to moderate cirrhosis"
+              "source": "mivaUk",
+              "quote": "three times longer than in patients with normal hepatic function."
             }
-          ],
-          "direction": "drug"
+          ]
         },
         "kidney": {
-          "value": "clinically effective duration about 1.5 times longer in end-stage kidney disease",
+          "value": "effective block about one and a half times as long as with normal kidney function",
           "unit": "-",
-          "studied": "patients with end-stage kidney disease and kidney transplant patients",
-          "source": "labMiv",
-          "quote": "the clinically effective duration of block produced by this dose may be about 1.5 times longer in patients with end-stage kidney disease",
+          "direction": "drug",
+          "studied": "end-stage kidney failure",
+          "source": "mivaUk",
+          "quote": "Dose in Patients with Reduced Renal Function In patients with end-stage renal failure the clinically effective duration of block produced by 0.15 mg/kg is approximately",
           "also": [
             {
-              "source": "labMiv",
-              "quote": "the CL of the cis-cis isomer was lower and the t½ values of the cis-cis isomer and metabolites were longer"
+              "source": "mivaUk",
+              "quote": "1.5 times longer than in patients with normal renal function."
             }
-          ],
-          "direction": "drug"
+          ]
         },
         "uterus": {
-          "value": "no human obstetric data; negligible fetal levels in beagles at caesarean section",
+          "value": "lower plasma cholinesterase required changes to the infusion rate",
           "unit": "-",
-          "studied": "obstetrics, label statements; the animal figure is from female beagles",
-          "source": "labMiv",
-          "quote": "The use of MIVACRON during labor, vaginal delivery, or cesarean section has not been studied in humans",
+          "direction": "pregnancy",
+          "studied": "cesarean delivery",
+          "source": "mivaUk",
+          "quote": "Mivacurium has been used to maintain neuromuscular block during Caesarean section, but due to",
           "also": [
             {
-              "source": "labMiv",
-              "quote": "Doses of 0.08 and 0.2 mg/kg MIVACRON given to female beagles undergoing cesarean section resulted in negligible levels"
+              "source": "mivaUk",
+              "quote": "the reduced levels of plasma cholinesterase, dosage adjustments to the infusion rate were necessary."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -9735,57 +9924,61 @@ const NUMBERS = {
       "name": "Cisatracurium",
       "class": "Muscle relaxant",
       "route": "Intravenous",
-      "plain": "Cisatracurium relaxes the muscles so that a breathing tube can be passed and the surgeon can work. It falls apart in the bloodstream on its own, so it still wears off when the liver and kidneys are failing.",
+      "plain": "Cisatracurium relaxes the muscles for a breathing tube and for surgery. Most of it falls apart on its own in the body, so it still wears off when the liver and kidneys are failing.",
       "fields": {
-        "onset": {
-          "value": "time to maximum block 5.0 minutes, range 1.2 to 17.2",
-          "unit": "minutes",
-          "studied": "98 adults on opioid, nitrous oxide and oxygen anaesthesia, intravenous; Table 5 row, columns in printed order are dose, time to 90 percent block, time to maximum block, then 5, 25 and 95 percent recovery, T4:T1 at or above 70 percent, and the 25 to 75 percent recovery index, all in minutes",
-          "source": "labNbx",
-          "quote": "0.1 mg/kg (2 × ED95) (n§= 98) 3.3 (1.0-8.7) 5.0 (1.2-17.2) 33 (15-51) 42 (22-63) 64 (25-93) 64 (32-91) 13 (5-30)"
-        },
-        "duration": {
-          "value": "recovery to 25 percent of control at 42 minutes, range 22 to 63",
-          "unit": "minutes",
-          "studied": "98 adults on opioid, nitrous oxide and oxygen anaesthesia, intravenous; same Table 5 row, fourth time column is 25 percent recovery",
-          "source": "labNbx",
-          "quote": "0.1 mg/kg (2 × ED95) (n§= 98) 3.3 (1.0-8.7) 5.0 (1.2-17.2) 33 (15-51) 42 (22-63) 64 (25-93) 64 (32-91) 13 (5-30)",
+        "iv_bolus_onset": {
+          "value": "5",
+          "unit": "minutes to maximum block",
+          "studied": "median of study means, 98 adults under an opioid, nitrous oxide and oxygen, at twice the ED95. Individual range 1.2 to 17.2",
+          "route": "Intravenous",
+          "source": "hosCis",
+          "quote": "Adults 0.1 mg/kg (2 × ED 95 ) (n § = 98) 3.3 (1.0–8.7) 5 (1.2–17.2) 33 (15–51) 42 (22–63)",
           "also": [
             {
-              "source": "labNbx",
-              "quote": "When the NIMBEX dose is doubled, the clinically effective duration of blockade increases by approximately 25 minutes."
+              "source": "hosCis",
+              "quote": "Values shown are the median values from the means from individual studies."
+            },
+            {
+              "source": "hosCis",
+              "quote": "Time to Maximum Block in minutes"
+            }
+          ]
+        },
+        "iv_bolus_duration": {
+          "value": "42",
+          "unit": "minutes to 25% recovery",
+          "studied": "median of study means, 98 adults under an opioid, nitrous oxide and oxygen, at twice the ED95. Individual range 22 to 63",
+          "route": "Intravenous",
+          "source": "hosCis",
+          "quote": "Adults 0.1 mg/kg (2 × ED 95 ) (n § = 98) 3.3 (1.0–8.7) 5 (1.2–17.2) 33 (15–51) 42 (22–63)",
+          "also": [
+            {
+              "source": "hosCis",
+              "quote": "Values shown are the median values from the means from individual studies."
+            },
+            {
+              "source": "hosCis",
+              "quote": "5% Recovery in minutes 25% Recovery † in minutes"
             }
           ]
         },
         "half_life": {
           "value": "22",
-          "unit": "minutes, elimination half-life (t½β)",
-          "studied": "healthy adult surgical patients, intravenous bolus, two-compartment open model",
-          "source": "labNbx",
-          "quote": "open model (with elimination from both compartments) with an elimination half-life (t½β) of 22 minutes,",
-          "also": [
-            {
-              "source": "labNbx",
-              "quote": "In studies of healthy surgical patients, mean t½β values of cisatracurium ranged from 22 to 29 minutes"
-            }
-          ],
-          "compare": {
-            "n": 0.37,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes"
-          }
+          "unit": "minutes",
+          "studied": "healthy surgical patients after one intravenous injection, two-compartment model",
+          "source": "hosCis",
+          "quote": "with an elimination half-life (t ½ β) of 22 minutes, a plasma clearance (CL) of 4.57 mL/min/kg,"
         },
         "clearance": {
           "value": "4.57",
-          "unit": "mL/min/kg, plasma clearance",
-          "studied": "intravenous bolus, two-compartment model fit; the quoted sentence names no population, and Table 6 attributes these figures to healthy non-obese male patients aged 19 to 64 under opioid anaesthesia",
-          "source": "labNbx",
-          "quote": "a plasma clearance (CL) of 4.57 mL/min/kg, and a volume of distribution at steady state (Vss) of 145 mL/kg.",
+          "unit": "mL/min/kg",
+          "studied": "healthy men without obesity, aged 19 to 64, under opioid anesthesia",
+          "source": "hosCis",
+          "quote": "a plasma clearance (CL) of 4.57 mL/min/kg, and a volume of distribution at steady state (V ss ) of 145 mL/kg.",
           "also": [
             {
-              "source": "labNbx",
-              "quote": "The mean CL values for cisatracurium ranged from 4.5 to 5.7 mL/min/kg in studies of healthy surgical patients."
+              "source": "hosCis",
+              "quote": "Healthy male non-obese patients 19–64 years of age with creatinine clearance values greater than 70 mL/minute"
             }
           ],
           "compare": {
@@ -9796,38 +9989,29 @@ const NUMBERS = {
           }
         },
         "volume_of_distribution": {
-          "value": "145",
-          "unit": "mL/kg, volume of distribution at steady state (Vss)",
-          "studied": "intravenous bolus, two-compartment model fit; the quoted sentence names no population, and Table 6 attributes these figures to healthy non-obese male patients aged 19 to 64 under opioid anaesthesia",
-          "source": "labNbx",
-          "quote": "a plasma clearance (CL) of 4.57 mL/min/kg, and a volume of distribution at steady state (Vss) of 145 mL/kg.",
-          "also": [
-            {
-              "source": "labNbx",
-              "quote": "The Vss was 21% larger in similar patients receiving inhalation anesthesia."
-            }
-          ],
+          "value": "0.145",
+          "unit": "L/kg at steady state",
+          "studied": "healthy surgical patients aged 19 to 64 under opioid anesthesia. The label gives it as 145 mL/kg",
+          "source": "hosCis",
+          "quote": "The V ss was equal to 145 mL/kg (Table 6) in healthy 19- to 64-year-old surgical patients receiving opioid anesthesia.",
           "compare": {
             "n": 0.145,
             "unit": "L/kg",
-            "converted": true,
+            "converted": false,
             "comparable": "yes"
           }
         },
         "protein_binding": {
           "value": "not successfully studied",
           "unit": "-",
-          "studied": "the label states the measurement could not be made because the drug degrades at physiological pH",
-          "source": "labNbx",
-          "quote": "The binding of cisatracurium to plasma proteins has not been successfully studied",
-          "note": [
-            "no figure exists to rank, so no compare is given"
-          ]
+          "studied": "the drug breaks down too fast at the body’s normal acidity",
+          "source": "hosCis",
+          "quote": "The binding of cisatracurium to plasma proteins has not been successfully studied due to its rapid degradation at physiologic pH."
         },
         "pka": {
           "value": "not found",
           "note": [
-            "the label prints no pKa"
+            "No pKa in the US label, the UK product characteristics or the PubChem record for cisatracurium."
           ]
         },
         "mac": {
@@ -9843,9 +10027,9 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "about 80 percent of clearance by Hofmann elimination, the rest renal and hepatic; laudanosine is a metabolite",
+          "value": "about 80% of clearance by Hofmann elimination, the rest by kidneys and liver",
           "unit": "-",
-          "studied": "healthy surgical patients, compartmental pharmacokinetic modelling",
+          "studied": "healthy surgical patients, from a compartment model",
           "source": "labNbx",
           "quote": "The compartmental PK modeling suggests that approximately 80% of the cisatracurium CL is accounted for by Hofmann elimination",
           "also": [
@@ -9856,15 +10040,19 @@ const NUMBERS = {
           ]
         },
         "elimination": {
-          "value": "95 percent of the radiolabelled dose in urine and 4 percent in faeces; under 10 percent as unchanged drug",
+          "value": "95% of a labeled dose in urine and 4% in feces, less than 10% as unchanged drug in urine",
           "unit": "-",
-          "studied": "6 healthy male patients given 14C-cisatracurium",
-          "source": "labNbx",
-          "quote": "Following 14C-cisatracurium administration to 6 healthy male patients, 95% of the dose was recovered in the urine",
+          "studied": "six healthy men",
+          "source": "hosCis",
+          "quote": "95% of the dose was recovered in the urine (mostly as conjugated metabolites) and 4% in the feces;",
           "also": [
             {
-              "source": "labNbx",
-              "quote": "and 4% in the feces; less than 10% of the dose was excreted as unchanged parent drug in the urine."
+              "source": "hosCis",
+              "quote": "less than 10% of the dose was excreted as unchanged parent drug in the urine."
+            },
+            {
+              "source": "hosCis",
+              "quote": "Following 14 C-cisatracurium administration to 6 healthy male patients"
             }
           ]
         },
@@ -9954,21 +10142,18 @@ const NUMBERS = {
           "direction": "drug"
         },
         "uterus": {
-          "value": "no adequate and well-controlled studies in pregnant women; no fetal harm in rats given the drug during organogenesis",
+          "value": "not enough data in pregnant women, no fetal harm in rats",
           "unit": "-",
-          "studied": "obstetrics, label section 8.1; the animal figure is from two embryofetal studies in rats",
-          "source": "labNbx",
-          "quote": "There are no adequate and well-controlled studies of NIMBEX in pregnant women.",
+          "direction": "pregnancy",
+          "studied": "no clinical trial data in pregnant women. The animal finding is from rats",
+          "source": "hosCis",
+          "quote": "There are no available clinical trial data on cisatracurium use in pregnancy",
           "also": [
             {
-              "source": "labNbx",
-              "quote": "Animal studies conducted in rats administered cisatracurium besylate during organogenesis found no evidence of fetal harm"
+              "source": "hosCis",
+              "quote": "Neither of these studies revealed maternal or fetal toxicity or malformations."
             }
-          ],
-          "note": [
-            "section 8.1 prints nothing about placental transfer or caesarean section"
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -12887,7 +13072,6 @@ const NUMBERS = {
     "ward83",
     "ward83hep",
     "ward87",
-    "foldes83",
     "labRem",
     "labRop",
     "labDex2",
@@ -13039,6 +13223,15 @@ const NUMBERS = {
     "ukRap",
     "meist87a",
     "pilari17a",
-    "trivediOp"
+    "trivediOp",
+    "dmRoc",
+    "rocHuman",
+    "dmVec",
+    "vecMeta",
+    "meiAtr",
+    "varin90",
+    "ukAtr",
+    "mivaUk",
+    "hosCis"
   ]
 };

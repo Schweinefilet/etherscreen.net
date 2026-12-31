@@ -670,11 +670,24 @@ const DRUGS = [
     Succinylcholine acts on the same receptors as acetylcholine at the junction of nerve and muscle, and no new signal gets through while enough of it stays there.
     An enzyme in the blood breaks it down.
   `,
-  dose: "For placing a breathing tube in an adult, an average of 0.6 mg/kg intravenously.",
+  dose: `
+    For placing a breathing tube in an adult, an average of 0.6 mg/kg intravenously.
+    The range is 0.3 to 1.1 mg/kg.
+    The label also describes a test dose of 5 to 10 mg intravenously to assess sensitivity and recovery time.
+
+    The first dose is 0.3 to 1.1 mg/kg, with further doses of 0.04 to 0.07 mg/kg.
+
+    With a dilution of 1 mg/mL, the rate ranges from 0.5 to 10 mg per minute.
+    The label gives an average range of 2.5 to 4.3 mg per minute in adults.
+
+    For infants and other small children, 2 mg/kg intravenously, and for older children and adolescents, 1 mg/kg.
+
+    The label gives up to 3 to 4 mg/kg intramuscularly, with a total no greater than 150 mg.
+  `,
   spec: {
     short: "SCh",
     family: "Depolarizing muscle relaxant",
-    route: "Intravenous",
+    route: "Intravenous or intramuscular",
     aka: "Suxamethonium, Quelicin",
     made: "Reid Hunt and René Taveau, 1906",
     firstPatient: "Early trials reported from Austria and Sweden, 1951",
@@ -1263,6 +1276,23 @@ const DRUGS = [
   dose: `
     To start, 0.08 to 0.1 mg/kg intravenously, which allows a breathing tube after 2.5 to 3 minutes.
     Under [[tech-balanced|balanced anesthesia]], that lasts about 25 to 30 minutes.
+    The twitch returns to 25% of its starting height in about 25 to 40 minutes and to 95% in about 45 to 65 minutes.
+
+    More than 5 minutes after the inhaled agent starts, or once it reaches a steady level, the label allows a reduction of about 15%, to 0.06 to 0.085 mg/kg.
+
+    The starting dose may have to fall to 0.04 to 0.06 mg/kg under inhalation anesthesia or 0.05 to 0.06 mg/kg under balanced anesthesia.
+
+    The maintenance dose is 0.01 to 0.015 mg/kg, usually first needed within 25 to 40 minutes of the initial injection.
+    Further doses may follow about every 12 to 15 minutes if needed.
+
+    After an intubating dose of 80 to 100 mcg/kg, the infusion can start about 20 to 40 minutes later at 1 mcg/kg per minute.
+    The rate is adjusted to keep the twitch response to nerve stimulation 90% below its starting value.
+    Average rates range from 0.8 to 1.2 mcg/kg per minute.
+    With enflurane or isoflurane at a steady level, the rate may need to fall by 25 to 60% at 45 to 60 minutes after the intubating dose.
+
+    At 10 to 16 years the dose per kilogram is about the same as in adults.
+    From 1 to 10 years children may need a slightly larger first dose and more frequent supplements.
+    Infants older than 7 weeks and under a year are more sensitive than adults at the same dose per kilogram.
   `,
   spec: {
     short: "VEC, VB",
@@ -1279,7 +1309,7 @@ const DRUGS = [
   },
   sources: [
     "rx8", "miller", "durant79", "savage80", "crul", "labSug", "labVec", "obNorcuron", "whoEml", "pc39765",
-    "sh34820250", "sh33552259"
+    "sh34820250", "sh33552259", "dmVec"
   ]
 },
 {
@@ -1350,6 +1380,24 @@ const DRUGS = [
   dose: `
     To start, 0.4 to 0.5 mg/kg intravenously for most adults, which allows a breathing tube after 2 to 2.5 minutes.
     Under [[tech-balanced|balanced anesthesia]], that generally lasts 20 to 35 minutes.
+
+    For maintenance the label gives 0.08 to 0.10 mg/kg, generally first needed 20 to 45 minutes after the initial injection.
+    Under balanced anesthesia the usual interval thereafter is about 15 to 25 minutes.
+
+    With isoflurane or enflurane already at steady state the label reduces the initial dose to 0.25 to 0.35 mg/kg.
+    After succinylcholine for intubation under balanced anesthesia it gives 0.3 to 0.4 mg/kg.
+
+    From one month to two years under halothane anesthesia the label gives 0.3 to 0.4 mg/kg.
+    From two years it makes no adjustment for age.
+
+    The first intravenous dose is 0.3 to 0.4 mg/kg, slowly or in divided doses over one minute.
+
+    After an initial injection of 0.3 to 0.5 mg/kg the infusion may need to start at 9 to 10 mcg/kg/min.
+    Under balanced anesthesia 5 to 9 mcg/kg/min then maintains 89% to 99% block in most patients.
+    The label reduces the rate by about a third under steady-state isoflurane or enflurane.
+    In bypass surgery with cooling to 25 to 28°C, about half the usual rate was needed.
+
+    The average rates in the studies were 11 to 13 mcg/kg/min, with a range of 4.5 to 29.5 mcg/kg/min.
   `,
   spec: {
     short: "ATR, ATC",
@@ -1357,7 +1405,7 @@ const DRUGS = [
     made: "J. B. Stenlake and colleagues",
     aka: "Tracrium",
     firstPatient: "Earliest found: a report in January 1981",
-    maker: "Gland Pharma, for Hospira (2021 label)",
+    maker: "Wellcome (Tracrium), later Gland Pharma for Hospira (2021 label)",
     who: "Listed in 2025",
     route: "Intravenous",
     formula: "C53H72N2O12+2",
@@ -1369,7 +1417,7 @@ const DRUGS = [
   },
   sources: [
     "rx8", "fisherAtr", "stenlake83", "labAtr", "hughesAtr", "payne", "payneAtr", "neoSug", "miller",
-    "obTracrium", "whoEml", "pc47319", "sh10357341", "sh39512828"
+    "obTracrium", "whoEml", "pc47319", "sh10357341", "sh39512828", "meiAtr", "smrAtr", "wellTrac"
   ]
 },
 {
@@ -1533,7 +1581,24 @@ const DRUGS = [
   dose: `
     To place a breathing tube, 0.6 mg/kg intravenously.
     Under an opioid and nitrous oxide, that gives about 31 minutes of relaxation, with a range from 15 to 85.
+    The label also allows 0.45 mg/kg, with a median of 22 minutes of clinical relaxation under the same anesthesia.
+    In adults aged 65 or more the median at 0.6 mg/kg was 46 minutes.
+
     For a rapid sequence induction, 0.6 to 1.2 mg/kg.
+    Most patients have good or excellent conditions for intubation in less than 2 minutes.
+
+    When the first twitch had returned to 25% of its starting height, maintenance doses of 0.1, 0.15 and 0.2 mg/kg gave median durations of 12, 17 and 24 minutes respectively.
+
+    The starting rate is 10 to 12 mcg/kg per minute.
+    Rates in trials ranged from 4 to 16 mcg/kg per minute.
+    With steady levels of enflurane or isoflurane the rate may need to fall by 30 to 50% at 45 to 60 minutes after the intubating dose.
+
+    The recommended dose is 0.6 mg/kg, with 0.45 mg/kg as an alternative.
+    With sevoflurane for induction both doses generally give good or excellent conditions within 75 seconds.
+
+    When the third twitch returns, the label gives a bolus of 0.15 mg/kg.
+    Alternatively, at the return of the second twitch it gives an infusion of 7 to 10 mcg/kg per minute.
+    Requirements are lowest in newborns and highest in children over 2 through 11 years.
   `,
   spec: {
     short: "ROC, RB",
@@ -1549,7 +1614,7 @@ const DRUGS = [
   },
   sources: [
     "rx8", "dfZem", "labRoc", "bowman88", "kopman99", "coch", "neoSug", "labSug", "wierdaRoc", "whoEml",
-    "pc441290", "tianRoc", "sh41834878", "sh33552259"
+    "pc441290", "tianRoc", "sh41834878", "sh33552259", "dmRoc"
   ]
 },
 {
@@ -3148,7 +3213,32 @@ const DRUGS = [
     The beta blocker [[drug-esmolol|esmolol]] can prolong the block.
   `,
   works: "Mivacurium competes with acetylcholine for the receptors on muscle, so the nerve’s signal does not get through.",
-  dose: "For healthy adults, 0.07 to 0.25 mg/kg intravenously. The block then lasts about 13 to 23 minutes.",
+  dose: `
+    For healthy adults, 0.07 to 0.25 mg/kg intravenously.
+    The block then lasts about 13 to 23 minutes.
+    The label allows 5 to 15 seconds for doses up to 0.15 mg/kg and specifies 30 seconds for larger doses to limit effects on the circulation.
+    With established steady anesthesia under isoflurane or enflurane, it reduces the initial dose by up to 25%.
+
+    With 0.2 mg/kg over 30 seconds the time is 2 to 2.5 minutes or less.
+    With 0.25 mg/kg in two parts, 0.15 mg/kg followed 30 seconds later by 0.1 mg/kg, it is within 1.5 to 2 minutes of finishing the first part.
+
+    Each further dose of 0.1 mg/kg adds about 15 minutes of effective block.
+
+    The initial rate is 8 to 10 micrograms/kg/min.
+    Changes are in steps of about 1 microgram/kg/min, generally at least three minutes apart.
+    Under opioid anesthesia an average of 6 to 7 micrograms/kg/min maintains 89% to 99% block.
+    The label considers a reduction of up to 40% during steady anesthesia with isoflurane or enflurane and cites a study supporting up to 50% with sevoflurane.
+
+    At 2 to 6 months the dose is 0.15 mg/kg under halothane.
+    From 7 months through 12 years it is 0.2 mg/kg under halothane or opioid anesthesia.
+
+    An additional injection of 0.1 mg/kg gives six to nine minutes of effective block.
+    The average infusion rate for 89% to 99% block is 11 to 14 micrograms/kg/min.
+    With sevoflurane the label cites a reduction of up to 70% in the infusion rate for children aged 2 to 12 years.
+
+    At 30% or more above ideal weight for height, the initial dose is based on ideal weight.
+    For patients with burns the label describes a test dose of 0.015 to 0.020 mg/kg, then further doses guided by a nerve stimulator.
+  `,
   spec: {
     short: "MIV",
     family: "Benzylisoquinoline",
@@ -3181,7 +3271,7 @@ const DRUGS = [
     The company tested six of the ten molecules in anesthetized cats.
     At large doses, all but cisatracurium affected the heart and blood vessels.
     It makes up about 15% of atracurium.
-    It is three to four times as potent, and it does not release histamine.
+    It is three to four times as potent as atracurium.
 
     A report on 99 surgical patients came out in May 1995, and the FDA approved the drug that December.
 
@@ -3196,7 +3286,23 @@ const DRUGS = [
     It competes with acetylcholine for the receptors on muscle.
     Most of it falls apart by itself at the body’s acidity and temperature, without the liver or kidneys.
   `,
-  dose: "For a breathing tube in adults, 0.15 to 0.2 mg/kg intravenously.",
+  dose: `
+    For a breathing tube in adults, 0.15 to 0.2 mg/kg intravenously.
+    Under propofol, the lower dose lasted a median of 55 minutes to 25% recovery of the twitch.
+    In adults with diseases such as myasthenia gravis the first dose is at most 0.02 mg/kg.
+
+    For maintenance the US label gives 0.03 mg/kg, with smaller or larger doses for the duration needed.
+    The first one starts 40 to 50 minutes after 0.15 mg/kg or 50 to 60 minutes after 0.2 mg/kg.
+
+    From 1 to 23 months the dose is 0.15 mg/kg intravenously.
+    From 2 to 12 years it is 0.1 to 0.15 mg/kg intravenously.
+
+    The infusion starts at 3 mcg/kg/min and then comes down to 1 to 2 mcg/kg/min.
+    After at least 30 minutes of stable isoflurane at 1.25 [[idea-mac|MAC]] with nitrous oxide, the label suggests a cut of up to 30% to 40%.
+    In coronary bypass surgery with cooling it suggests half the usual rate.
+
+    The recommended rate is 3 mcg/kg/min, with a range of 0.5 to 10.2 mcg/kg/min.
+  `,
   spec: {
     short: "CIS",
     family: "Benzylisoquinoline, one isomer of atracurium",
@@ -3212,7 +3318,7 @@ const DRUGS = [
   },
   sources: [
     "rx8", "cisFirst", "asa", "cisIsomers", "cisLab", "cisPot", "cisFda", "acurasys", "roseTrial",
-    "meretojaCis", "whoEml", "pc62887", "sh26540149"
+    "meretojaCis", "whoEml", "pc62887", "sh26540149", "hosCis", "ukCis"
   ]
 },
 {
