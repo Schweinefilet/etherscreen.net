@@ -1589,16 +1589,24 @@ const NUMBERS = {
       "name": "Sugammadex",
       "class": "Relaxant reversal",
       "route": "Intravenous",
-      "plain": "Sugammadex is a ring-shaped molecule that traps rocuronium in the blood, so paralysis ends in minutes instead of being waited out.",
+      "plain": "Sugammadex is a ring-shaped molecule that traps rocuronium or vecuronium in the blood, so that muscles usually recover within minutes. The kidneys then remove it.",
       "fields": {
-        "onset": {
-          "value": "faster than neostigmine to a train-of-four ratio of 0.9",
-          "unit": "minutes",
-          "studied": "children aged 2 to under 17 years, 2 mg/kg",
-          "source": "labSug",
-          "quote": "Recovery to a TOF ratio of ≥0.9 was statistically significantly faster",
-          "note": [
-            "the label's geometric means of 1.7 minutes against 7.4 are further on in the same sentence and are not quoted here"
+        "iv_bolus_onset": {
+          "value": "2.2",
+          "unit": "minutes to a train-of-four ratio of 0.9",
+          "studied": "median, 48 adults aged 18 to 64, given at the second twitch after rocuronium",
+          "route": "Intravenous",
+          "source": "mskSug",
+          "quote": "The median time to recovery of the TOF (T 4 /T 1 ) ratio to 0.9 in 18-64 year-olds was 2.2 minutes;",
+          "also": [
+            {
+              "source": "mskSug",
+              "quote": "following administration of 2 mg/kg BRIDION given at the reappearance of T 2"
+            },
+            {
+              "source": "mskSug",
+              "quote": "compared with 18-64 year-olds (N=48)."
+            }
           ]
         },
         "duration": {
@@ -1608,20 +1616,14 @@ const NUMBERS = {
           ]
         },
         "half_life": {
-          "value": "about 2 hours; 4, 6 and 19 hours in mild, moderate and severe renal impairment",
+          "value": "about 2",
           "unit": "hours",
-          "studied": "adults with normal renal function",
-          "source": "labSug",
-          "quote": "the elimination half-life (t1/2) of sugammadex is about 2 hours and the estimated plasma clearance is about 88 mL/min",
-          "compare": {
-            "n": 2,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          },
+          "studied": "anesthetized adults with normal kidney function. With mild, moderate and severe impairment it is 4, 6 and 19 hours",
+          "source": "mskSug",
+          "quote": "In adult anesthetized patients with normal renal function, the elimination half-life (t 1/2 ) of sugammadex is about 2 hours",
           "also": [
             {
-              "source": "labSug",
+              "source": "mskSug",
               "quote": "The half-life of sugammadex in patients with mild, moderate and severe renal impairment is 4, 6, and 19 hours, respectively."
             }
           ]
@@ -1666,10 +1668,11 @@ const NUMBERS = {
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "not stated on the Bridion label"
-          ]
+          "value": "2.82",
+          "unit": "-",
+          "studied": "figure in a review, for the molecule",
+          "source": "docho23",
+          "quote": "has a half-life of 2 h and pKa of 2.82"
         },
         "mac": {
           "value": "does not apply",
@@ -1715,18 +1718,20 @@ const NUMBERS = {
           "direction": "organ"
         },
         "lungs": {
-          "value": "not found",
-          "note": [
-            "sections 11, 12 and 14 of the label say nothing; the warnings section covers respiratory monitoring"
-          ],
-          "direction": "organ"
+          "value": "airway spasm reported as possibly related",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients with a history of lung complications",
+          "source": "emaSug",
+          "quote": "in patients with a history of pulmonary complications, bronchospasm was reported as a possibly related adverse event."
         },
         "brain": {
-          "value": "does not apply",
-          "note": [
-            "does not cross into the central nervous system in any statement on the label"
-          ],
-          "direction": "organ"
+          "value": "a mature blood-brain barrier keeps it out",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "statement in a review. A damaged or immature barrier may let it through",
+          "source": "docho23",
+          "quote": "the mature blood-brain barrier (BBB) prevents the passage of sugammadex. Thus, sugammadex may pass through a compromised BBB, such as an immature or damaged one."
         },
         "liver": {
           "value": "not metabolized nor excreted by the liver",
@@ -1745,11 +1750,12 @@ const NUMBERS = {
           "direction": "drug"
         },
         "uterus": {
-          "value": "not found",
-          "note": [
-            "sections 11, 12 and 14 of the label say nothing; pregnancy is in section 8.1"
-          ],
-          "direction": "pregnancy"
+          "value": "not enough data to identify a risk in pregnancy",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "safety reports and published cases, with no clinical trials in pregnant women",
+          "source": "mskSug",
+          "quote": "insufficient to identify a drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes."
         }
       }
     },
@@ -1761,23 +1767,29 @@ const NUMBERS = {
       "plain": "Sevoflurane is the gas children breathe to go to sleep. It does not sting the airway, and patients wake soon after it is turned off.",
       "fields": {
         "onset": {
-          "value": "about 1 minute to reach half the inspired concentration",
+          "value": "under 2 minutes to surgical anesthesia",
           "unit": "-",
-          "studied": "seven healthy male volunteers, against 4 to 8 minutes for isoflurane",
-          "source": "labSev",
-          "quote": "to reach 50% of the inspired concentration was 4-8 minutes for isoflurane and approximately 1 minute for sevoflurane.",
+          "studied": "adults breathing the concentration in the UK product characteristics, usual time",
+          "source": "ukSevo",
+          "quote": "In adults inspired concentrations of up to 5% sevoflurane usually produce surgical anaesthesia in less than two minutes.",
           "note": [
-            "not lined up against the other drugs: time to half the inspired concentration, not a clinical endpoint"
+            "The UK text gives a usual time and not the result of one study."
           ]
         },
         "duration": {
-          "value": "emergence 11.3 minutes against 15.8 for halothane",
-          "unit": "minutes",
-          "studied": "children, sevoflurane against halothane, Table 2",
+          "value": "eyes open a mean of 7.7 minutes after it is turned off",
+          "unit": "-",
+          "studied": "395 adults in two trials against isoflurane",
           "source": "labSev",
-          "quote": "Emergence 11.3 ± 0.7 (n = 293) 15.8 ± 0.8 (n = 252)",
+          "quote": "Emergence 7.7 ± 0.3 (n = 395) 9.1 ± 0.3 (n = 348)",
+          "also": [
+            {
+              "source": "labSev",
+              "quote": "Time required for the patient to open his/her eyes on verbal command (emergence time)"
+            }
+          ],
           "note": [
-            "not lined up against the other drugs: emergence time in children against halothane"
+            "The effect lasts as long as the gas is breathed, so the figure is the time to waking."
           ]
         },
         "half_life": {
@@ -1794,6 +1806,13 @@ const NUMBERS = {
             "why": "half-life of the fluoride ion, not of sevoflurane"
           }
         },
+        "context_sensitive_half_time": {
+          "value": "under 5 minutes, with no significant rise as anesthesia gets longer",
+          "unit": "-",
+          "studied": "computer simulation of the level in the brain",
+          "source": "bailey97",
+          "quote": "The context-sensitive half-times for all four anesthetics are small (<5 min) and do not increase significantly with increasing duration of anesthesia."
+        },
         "clearance": {
           "value": "does not apply",
           "note": [
@@ -1809,7 +1828,7 @@ const NUMBERS = {
         "protein_binding": {
           "value": "not found",
           "note": [
-            "the label states that displacement of drugs from serum and tissue proteins has not been investigated"
+            "The US label says only that the displacement of other drugs from proteins has not been investigated. Searches of Europe PMC for sevoflurane with protein binding and with albumin found no bound fraction in human plasma."
           ]
         },
         "pka": {
@@ -1819,13 +1838,20 @@ const NUMBERS = {
           ]
         },
         "mac": {
-          "value": "2.1 percent in oxygen at age 40",
-          "unit": "percent",
-          "studied": "a 40-year-old adult",
+          "value": "2.1% in oxygen at age 40",
+          "unit": "-",
+          "studied": "the US label’s table of MAC by age",
           "source": "labSev",
           "quote": "Minimum alveolar concentration (MAC) of sevoflurane in oxygen for a 40-year-old adult is 2.1%.",
-          "note": [
-            "the label's full MAC-by-age table (3.3 percent in neonates to 1.4 percent at 80) was read only as a paraphrase, so it is not quoted here"
+          "also": [
+            {
+              "source": "labSev",
+              "quote": "0 - 1 months # 3.3% 1 - < 6 months 3.0%"
+            },
+            {
+              "source": "labSev",
+              "quote": "25 2.6% 1.4% 40 2.1% 1.1% 60 1.7% 0.9% 80 1.4% 0.7%"
+            }
           ],
           "compare": {
             "n": 2.1,
@@ -1867,16 +1893,20 @@ const NUMBERS = {
           ]
         },
         "elimination": {
-          "value": "mostly exhaled unchanged; up to 3.5 percent as inorganic fluoride in urine",
+          "value": "95 to 98 percent leaves through the lungs",
           "unit": "-",
-          "studied": "general",
-          "source": "labSev",
-          "quote": "Up to 3.5% of the sevoflurane dose appears in the urine as inorganic fluoride."
+          "studied": "general statement in a review",
+          "source": "sevoRev",
+          "quote": "Between 95% and 98% of sevoflurane is eliminated through the lung."
         },
         "target": {
-          "value": "not found",
+          "value": "GABA-A receptor, whose response to GABA it strengthens",
+          "unit": "-",
+          "studied": "human receptors in cultured cells",
+          "source": "nishi03",
+          "quote": "Both sevoflurane and desflurane potentiated submaximal GABA currents in the wild-type GABAA alpha 1 beta 2 gamma 2s receptor",
           "note": [
-            "the label gives no molecular target; the site's own entry says this class acts on GABA and NMDA receptors"
+            "Inhaled anesthetics have other targets as well, and no complete theory explains them."
           ]
         }
       },
@@ -1903,21 +1933,37 @@ const NUMBERS = {
         "brain": {
           "value": "rare seizures reported",
           "unit": "-",
-          "studied": "general; the preserved intracranial pressure response at 0.5 and 1 MAC in 22 monitored patients is on the label but not quoted here",
+          "direction": "organ",
+          "studied": "reports during use, US label",
           "source": "labSev",
           "quote": "Rare cases of seizures have been reported in association with sevoflurane use",
-          "direction": "organ"
+          "also": [
+            {
+              "source": "labSev",
+              "quote": "ICP response to hypocarbia was preserved with sevoflurane at both 0.5 and 1.0 MAC concentrations."
+            },
+            {
+              "source": "labSev",
+              "quote": "a total of 22 patients with intracranial pressure (ICP) monitors received either sevoflurane or isoflurane."
+            }
+          ],
+          "note": [
+            "In two studies of 22 patients given sevoflurane or isoflurane, overbreathing still lowered the pressure inside the skull under sevoflurane at 0.5 and 1 MAC."
+          ]
         },
         "liver": {
-          "value": "no serum inorganic fluoride above 45 micromol/L",
+          "value": "hepatitis, liver necrosis and liver failure reported after approval",
           "unit": "-",
-          "studied": "16 patients with mild-to-moderate hepatic impairment",
+          "direction": "organ",
+          "studied": "spontaneous reports",
           "source": "labSev",
-          "quote": "No serum inorganic fluoride level exceeded 45 µM/L",
-          "note": [
-            "the post-marketing reports of hepatitis, necrosis and failure are on the label but are not quoted here"
-          ],
-          "direction": "drug"
+          "quote": "Cases of mild, moderate and severe post-operative hepatic dysfunction or hepatitis with or without jaundice have been reported.",
+          "also": [
+            {
+              "source": "labSev",
+              "quote": "• Hepatic necrosis • Hepatic failure"
+            }
+          ]
         },
         "kidney": {
           "value": "exposure should not exceed 2 MAC-hours at fresh gas flow of 1 to under 2 L/min",
@@ -2520,44 +2566,46 @@ const NUMBERS = {
       "name": "Neostigmine",
       "class": "Relaxant reversal",
       "route": "Intravenous",
-      "plain": "Neostigmine is given at the end of an operation to wake up muscles that were deliberately paralysed, so the patient can move and breathe for themselves again.",
+      "plain": "Neostigmine is given at the end of an operation to help muscles recover from a relaxant, so that the patient can breathe unaided. It can slow the heart, so a second drug is given with it.",
       "fields": {
-        "onset": {
-          "value": "a train-of-four twitch ratio of 90 percent within 10 to 20 minutes",
-          "unit": "minutes",
-          "studied": "adults, intravenous neostigmine, recovery of the train-of-four twitch ratio",
-          "source": "labNeo",
-          "quote": "will generally achieve a TOF twitch ratio of 90% (TOF0 9) within 10 to 20 minutes of administration.",
-          "note": [
-            "the label prints the ratio as TOF greater than or equal to 0.9; the PDF text renders it TOF0 9"
-          ]
-        },
-        "duration": {
-          "value": "prolonged in the elderly",
-          "unit": "-",
-          "studied": "patients aged 65 and over, duration of neuromuscular reversal",
-          "source": "labNeo",
-          "quote": "The duration of action of neostigmine methylsulfate is prolonged in the elderly"
-        },
-        "half_life": {
-          "value": "24 to 113 minutes",
-          "unit": "minutes",
-          "studied": "adults, reported elimination half-life",
-          "source": "labNeo",
-          "quote": "the reported elimination half-life of neostigmine methylsulfate is between 24 and 113 minutes.",
+        "iv_bolus_onset": {
+          "value": "10 to 20",
+          "unit": "minutes to a train-of-four ratio of 0.9",
+          "studied": "general range in the US label, injected over at least one minute after recovery has begun",
+          "route": "Intravenous",
+          "source": "exNeo",
+          "quote": "will generally achieve a TOF twitch ratio of 90% (TOF 0.9 ) within 10 to 20 minutes of administration.",
           "also": [
             {
-              "source": "labNeo",
-              "quote": "Elimination half-life of neostigmine methylsulfate was prolonged in anephric patients compared to normal subjects"
+              "source": "exNeo",
+              "quote": "should be injected slowly by intravenous route over a period of at least 1 minute."
             }
-          ],
-          "compare": {
-            "n": 1.14,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "yes",
-            "why": "midpoint of the label's 24 to 113 minute range"
-          }
+          ]
+        },
+        "iv_bolus_duration": {
+          "value": "76",
+          "unit": "minutes of reversal",
+          "studied": "surgical patients under halothane and nitrous oxide, against a steady infusion of tubocurarine",
+          "route": "Intravenous",
+          "source": "cronnelly82",
+          "quote": "In equiantagonistic doses, the duration of antagonism by edrophonium (66 min) did not differ from neostigmine (76 min)",
+          "also": [
+            {
+              "source": "cronnelly82",
+              "quote": "were determined under conditions of d-tubocurarine (dTc) neuromuscular blockade and halothane, nitrous oxide anesthesia."
+            },
+            {
+              "source": "cronnelly82",
+              "quote": "Results are compared with previous work in our laboratory on neostigmine and pyridostigmine under similar conditions."
+            }
+          ]
+        },
+        "half_life": {
+          "value": "24 to 113",
+          "unit": "minutes",
+          "studied": "range of reported values after intravenous injection",
+          "source": "exNeo",
+          "quote": "Following intravenous injection, the reported elimination half-life of neostigmine methylsulfate is between 24 and 113 minutes."
         },
         "clearance": {
           "value": "1.14 to 16.7",
@@ -2588,23 +2636,22 @@ const NUMBERS = {
           }
         },
         "protein_binding": {
-          "value": "15 to 25 percent, to human serum albumin",
+          "value": "15 to 25",
           "unit": "percent bound",
-          "studied": "human serum albumin",
-          "source": "labNeo",
+          "studied": "binding to human serum albumin",
+          "source": "exNeo",
           "quote": "Protein binding of neostigmine methylsulfate to human serum albumin ranges from 15 to 25%.",
           "compare": {
             "n": 20,
             "unit": "percent bound",
-            "converted": true,
-            "comparable": "yes",
-            "why": "midpoint of the label's range"
+            "converted": false,
+            "comparable": "yes"
           }
         },
         "pka": {
           "value": "not found",
           "note": [
-            "not stated on the Bloxiverz label"
+            "No pKa in the US label, two UK product characteristics or the PubChem record."
           ]
         },
         "mac": {
@@ -2627,13 +2674,20 @@ const NUMBERS = {
           "quote": "Neostigmine methylsulfate is metabolized by microsomal enzymes in the liver."
         },
         "elimination": {
-          "value": "renal",
+          "value": "about 80% in urine within a day, about 50% as unchanged drug",
           "unit": "-",
-          "studied": "adults",
-          "source": "labNeo",
-          "quote": "BLOXIVERZ, which undergoes renal elimination, will not likely be affected",
-          "note": [
-            "the label names the route but gives no percentage of the dose"
+          "studied": "eight patients with myasthenia gravis after an intramuscular injection",
+          "source": "somani80",
+          "quote": "Approximately 80% of the drug was eliminated in urine within 24 hr either as unchanged neostigmine or its metabolites.",
+          "also": [
+            {
+              "source": "somani80",
+              "quote": "Approximately 50% of the dose was eliminated as the unchanged drug"
+            },
+            {
+              "source": "somani80",
+              "quote": "8 patients with myasthenia gravis."
+            }
           ]
         },
         "target": {
@@ -2654,12 +2708,18 @@ const NUMBERS = {
           "direction": "organ"
         },
         "lungs": {
-          "value": "bronchospasm, more secretions, respiratory depression and arrest",
+          "value": "may narrow the airways and increase secretions",
           "unit": "-",
-          "studied": "post-marketing adverse reactions",
-          "source": "labNeo",
-          "quote": "bronchospasm; increased oral, pharyngeal and bronchial secretions; respiratory arrest; respiratory depression",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "patients with asthma for the narrowing, reports during use for the secretions",
+          "source": "ukNeo",
+          "quote": "extreme caution in patients with asthma as the parasympathomimetic action of neostigmine may cause bronchoconstriction.",
+          "also": [
+            {
+              "source": "ukNeo",
+              "quote": "Increased bronchial secretion, bronchospasm"
+            }
+          ]
         },
         "brain": {
           "value": "does not readily cross the blood-brain barrier",
@@ -2686,18 +2746,18 @@ const NUMBERS = {
           "direction": "drug"
         },
         "uterus": {
-          "value": "no drug-associated risk of major birth defects or miscarriage identified",
+          "value": "no drug-related risk of birth defects or miscarriage identified",
           "unit": "-",
-          "studied": "published data on use in pregnancy, including at caesarean section and in labour",
-          "source": "labNeo",
+          "direction": "pregnancy",
+          "studied": "published studies, mostly at cesarean section or during labor",
+          "source": "exNeo",
           "quote": "have not identified any drug-associated risk for major birth defects and miscarriage.",
           "also": [
             {
-              "source": "labNeo",
-              "quote": "exposure that occurred at the time of caesarean section or labor and delivery"
+              "source": "exNeo",
+              "quote": "most of the available data are based on studies with exposure that occurred at the time of caesarean section or labor and delivery."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -3522,32 +3582,48 @@ const NUMBERS = {
       "name": "Isoflurane",
       "class": "Inhaled agent",
       "route": "Inhaled",
-      "plain": "Isoflurane is a liquid that is turned into vapour and breathed in to keep a patient asleep through an operation. Its sharp smell makes it a poor choice for sending someone off to sleep in the first place.",
+      "plain": "Isoflurane is a liquid that is turned into vapor and breathed in to keep a patient asleep through an operation. Its sharp smell limits how fast it can put someone to sleep.",
       "fields": {
         "onset": {
-          "value": "surgical anaesthesia in 7 to 10 minutes",
+          "value": "7 to 10",
           "unit": "minutes",
-          "studied": "adults, inspired concentrations of 1.5 to 3.0 percent, time to surgical anaesthesia",
-          "source": "labIso2",
-          "quote": "Inspired concentrations of 1.5 to 3.0% isoflurane usually produce surgical anesthesia in 7 to 10 minutes.",
+          "studied": "patients breathing the concentrations in the US label, usual time to surgical anesthesia",
+          "source": "labIso",
+          "quote": "Inspired concentrations of 1.5 to 3% isoflurane usually produce surgical anesthesia in 7 to 10 minutes.",
           "note": [
-            "the label adds that its mild pungency limits how fast induction can be pushed"
+            "The label adds that its mild pungency limits how fast anesthesia can be started."
           ]
         },
         "duration": {
-          "value": "recovery is rapid",
+          "value": "eyes open a mean of 9.1 minutes after it is turned off",
           "unit": "-",
-          "studied": "adults, induction and recovery",
-          "source": "labIso2",
-          "quote": "Induction of and recovery from isoflurane anesthesia are rapid.",
+          "studied": "348 adults in two trials against sevoflurane",
+          "source": "labSev",
+          "quote": "Emergence 7.7 ± 0.3 (n = 395) 9.1 ± 0.3 (n = 348)",
+          "also": [
+            {
+              "source": "labSev",
+              "quote": "Time required for the patient to open his/her eyes on verbal command (emergence time)"
+            }
+          ],
           "note": [
-            "no figure is given; the label does say patients should not drive for at least 24 hours"
+            "The effect lasts as long as the gas is breathed, so the figure is the time to waking."
           ]
         },
         "half_life": {
           "value": "not found",
           "note": [
-            "the Forane label gives no half-life for isoflurane or for a metabolite"
+            "The US, UK and Irish documents give no half-life. The time for the level in the brain to halve is given instead, from simulations."
+          ]
+        },
+        "context_sensitive_half_time": {
+          "value": "under 5 minutes, with no significant rise as anesthesia gets longer",
+          "unit": "-",
+          "studied": "computer simulation of the level in the brain",
+          "source": "bailey97",
+          "quote": "The context-sensitive half-times for all four anesthetics are small (<5 min) and do not increase significantly with increasing duration of anesthesia.",
+          "note": [
+            "The time to a fall of 80% does get longer, to about 30 minutes."
           ]
         },
         "clearance": {
@@ -3563,9 +3639,9 @@ const NUMBERS = {
           ]
         },
         "protein_binding": {
-          "value": "does not apply",
+          "value": "not found",
           "note": [
-            "an inhaled agent carried dissolved in blood; its blood carriage is given as the blood/gas partition coefficient"
+            "No bound fraction in human plasma turned up in the US, UK and Irish documents or in searches of Europe PMC. In the laboratory it binds weakly to bovine albumin."
           ]
         },
         "pka": {
@@ -3575,13 +3651,16 @@ const NUMBERS = {
           ]
         },
         "mac": {
-          "value": "1.15 percent",
-          "unit": "percent",
-          "studied": "adults, set against halothane at 0.75 percent and enflurane at 1.7 percent; the abstract does not say which carrier gas the MAC was measured in",
-          "source": "eger84",
-          "quote": "The minimum alveolar concentration (MAC) for isoflurane (1.15%) is one-and-one-half times that for halothane (0.75%)",
-          "note": [
-            "the Forane label carries a full MAC-by-age table, in 100% oxygen and in 70% nitrous oxide, but it came back only as a paraphrase, so it is not quoted here; the label does state that MAC falls with age and that nitrous oxide lowers it"
+          "value": "1.15% in oxygen at ages 31 to 55",
+          "unit": "-",
+          "studied": "the US label’s table of average MAC by age",
+          "source": "labIso",
+          "quote": "19-30 years 1.28% 0.56% 31-55 years 1.15% 0.50% 55-83 years 1.05% 0.37%",
+          "also": [
+            {
+              "source": "labIso",
+              "quote": "0-1 month 1.60% 1-6 months 1.87% 6-12 months 1.80% 1-5 years 1.60%"
+            }
           ],
           "compare": {
             "n": 1.15,
@@ -3626,15 +3705,32 @@ const NUMBERS = {
           ]
         },
         "elimination": {
-          "value": "not found",
-          "note": [
-            "the label does not state the fraction exhaled unchanged, nor any serum inorganic fluoride level; it gives only the 0.17 percent recovered as urinary metabolites"
+          "value": "on average 95 percent leaves unchanged through the airways",
+          "unit": "percent",
+          "studied": "general statement in the Irish product characteristics",
+          "source": "ieSeda",
+          "quote": "On average 95 % of isoflurane is eliminated via this route.",
+          "also": [
+            {
+              "source": "ieSeda",
+              "quote": "The elimination of isoflurane is almost exclusively in unchanged form via the airways."
+            }
           ]
         },
         "target": {
-          "value": "not found",
+          "value": "GABA-A and glycine receptors, whose currents it strengthens",
+          "unit": "-",
+          "studied": "human receptors in cultured cells",
+          "source": "harrison93",
+          "quote": "Isoflurane enhanced gamma-aminobutyric acid (GABA)-activated chloride currents",
+          "also": [
+            {
+              "source": "harrison93",
+              "quote": "Isoflurane also enhanced glycine-activated chloride currents through homomeric alpha glycine receptors"
+            }
+          ],
           "note": [
-            "the label gives no molecular target; its mentions of NMDA receptor blockade and GABA potentiation describe anaesthetic classes in the neurotoxicity warning, not isoflurane's own mechanism"
+            "Other targets take part as well, because blocking both receptors did not undo the effect of isoflurane."
           ]
         }
       },
@@ -3654,26 +3750,20 @@ const NUMBERS = {
           "direction": "organ"
         },
         "lungs": {
-          "value": "a profound respiratory depressant; tidal volume falls as the dose rises",
+          "value": "a profound respiratory depressant, with smaller breaths as the dose rises",
           "unit": "-",
-          "studied": "adults, increasing anaesthetic dose",
-          "source": "labIso2",
-          "quote": "Isoflurane is a profound respiratory depressant.",
-          "also": [
-            {
-              "source": "labIso2",
-              "quote": "As anesthetic dose is increased, tidal volume decreases and respiratory rate is unchanged."
-            }
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "adults, increasing anesthetic dose",
+          "source": "labIso",
+          "quote": "Isoflurane is a profound respiratory depressant. As anesthetic dose is increased, tidal volume decreases and respiratory rate is unchanged."
         },
         "brain": {
-          "value": "cerebral blood flow rises markedly at deeper levels of anaesthesia",
+          "value": "blood flow rises markedly at deeper levels of anesthesia",
           "unit": "-",
-          "studied": "adults, deeper levels of anaesthesia",
-          "source": "labIso2",
-          "quote": "FORANE markedly increases cerebral blood flow at deeper levels of anesthesia to produce a transient increase",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label statement",
+          "source": "labIso",
+          "quote": "FORANE markedly increases cerebral blood flow at deeper levels of anesthesia to produce a transient increase in intracranial pressure."
         },
         "liver": {
           "value": "postoperative hepatic dysfunction or hepatitis reported",
@@ -3692,18 +3782,18 @@ const NUMBERS = {
           "direction": "organ"
         },
         "uterus": {
-          "value": "increased blood loss in abortions; obstetric use not established",
+          "value": "relaxes the womb, and blood loss was higher in patients having an abortion",
           "unit": "-",
-          "studied": "patients undergoing abortions; obstetric anaesthesia",
-          "source": "labIso2",
-          "quote": "Increased blood loss comparable to that seen with halothane has been observed in patients undergoing abortions.",
+          "direction": "pregnancy",
+          "studied": "patients having an abortion and obstetric operations",
+          "source": "ukIso",
+          "quote": "Isoflurane relaxes the uterus muscle, and the lowest possible concentration of isoflurane should be used in obstetrical operations.",
           "also": [
             {
-              "source": "labIso2",
-              "quote": "Adequate data have not been developed to establish its application in obstetrical anesthesia."
+              "source": "ukIso",
+              "quote": "have been recorded with isoflurane in patients undergoing induced abortion."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -8195,10 +8285,11 @@ const NUMBERS = {
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "the label prints the formula but no pKa and no molecular weight; no pKa found in the primary papers read"
-          ]
+          "value": "9.56",
+          "unit": "pKa",
+          "studied": "laboratory measurement at 22 degrees C",
+          "source": "eckert81",
+          "quote": "Prepharmacokinetic studies determined pKa values for  atropine and tropine of 9.56 and 10.35 respectively at 22 degrees C."
         },
         "mac": {
           "value": "does not apply",
@@ -8265,18 +8356,18 @@ const NUMBERS = {
           ]
         },
         "lungs": {
-          "value": "an unreliable respiratory stimulant; large or repeated doses may depress respiration; may thicken bronchial secretions",
+          "value": "an unreliable stimulant of breathing, and large or repeated doses may depress it",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics and warnings sections",
+          "direction": "organ",
+          "studied": "US label, people studied not named",
           "source": "labAtr2",
-          "quote": "Accordingly, atropine is an unreliable respiratory stimulant and large or repeated doses may depress respiration.",
+          "quote": "bronchiolar dilatation. Accordingly, atropine is an unreliable respiratory stimulant and large or",
           "also": [
             {
               "source": "labAtr2",
-              "quote": "Atropine may cause inspissation of bronchial secretions and formation of viscid plugs in patients"
+              "quote": "repeated doses may depress respiration."
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "brain": {
           "value": "does not depress the central nervous system at clinical doses",
@@ -8296,28 +8387,25 @@ const NUMBERS = {
           ]
         },
         "liver": {
-          "value": "much of the drug is destroyed by hydrolysis in the liver; no hepatic impairment data on the label",
+          "value": "breaks down much of the drug by hydrolysis",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section; the label gives no hepatic impairment study or dose change",
+          "direction": "drug",
+          "studied": "US label, people studied not named",
           "source": "labAtr2",
-          "quote": "Much of the drug is destroyed by enzymatic hydrolysis, particularly in the liver;",
-          "direction": "drug"
+          "quote": "destroyed by enzymatic hydrolysis, particularly in the liver; from 13 to 50% is excreted unchanged"
         },
         "kidney": {
-          "value": "not removed by dialysis",
+          "value": "13 to 50 percent leaves unchanged in the urine, and dialysis does not remove the drug",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics and overdosage sections; the label gives no renal impairment dose change",
+          "direction": "drug",
+          "studied": "US label, people studied not named",
           "source": "labAtr2",
-          "quote": "Atropine is not removed by dialysis.",
+          "quote": "destroyed by enzymatic hydrolysis, particularly in the liver; from 13 to 50% is excreted unchanged",
           "also": [
             {
               "source": "labAtr2",
-              "quote": "from 13 to 50% is excreted unchanged in the urine."
+              "quote": "Atropine is not removed by dialysis."
             }
-          ],
-          "direction": "drug",
-          "note": [
-            "the label also says that from 13 to 50 percent is excreted unchanged in the urine, in the sentence quoted under also"
           ]
         },
         "uterus": {
@@ -8344,7 +8432,7 @@ const NUMBERS = {
       "name": "Glycopyrrolate",
       "class": "Anticholinergic",
       "route": "Intravenous, intramuscular",
-      "plain": "Glycopyrrolate dries up saliva and secretions and keeps the heart rate from falling, and is often given alongside the drug that reverses muscle relaxants. Its chemistry keeps it out of the brain, so it does not cause the confusion that similar drugs can.",
+      "plain": "Glycopyrrolate dries up saliva and secretions and keeps the heart rate from falling, and is often given alongside the drug that reverses muscle relaxants. Its electric charge keeps most of it out of the brain, so confusion is less common than with similar drugs that cross easily.",
       "fields": {
         "onset": {
           "value": "within one minute intravenously",
@@ -8397,6 +8485,20 @@ const NUMBERS = {
             "comparable": "yes"
           }
         },
+        "terminal_half_life": {
+          "value": "6.2",
+          "unit": "hours",
+          "studied": "label of an inhaled product, decline in several phases, people studied not named",
+          "context": "after an intravenous dose",
+          "source": "seebriGly",
+          "quote": "much longer after inhalation (33 to 53 hours) than after intravenous (6.2 hours) and oral (2.8 hours) administration.",
+          "also": [
+            {
+              "source": "seebriGly",
+              "quote": "Glycopyrrolate plasma concentrations declined in a multi-phasic manner."
+            }
+          ]
+        },
         "clearance": {
           "value": "0.54 ± 0.14",
           "unit": "L/kg/hr, mean clearance",
@@ -8430,16 +8532,16 @@ const NUMBERS = {
           }
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "the label prints no plasma protein binding figure; searched PubMed for a primary paper giving a percentage bound and none was found"
-          ],
+          "value": "38 to 41",
+          "unit": "percent bound",
+          "studied": "human plasma in vitro, label of an inhaled product",
+          "source": "seebriGly",
+          "quote": "The in vitro human plasma protein binding of glycopyrrolate was 38% to  41% at concentrations of 1 to 10 ng/mL.",
           "compare": {
-            "n": null,
+            "n": 39.5,
             "unit": "percent bound",
             "converted": false,
-            "comparable": "no",
-            "why": "no value found"
+            "comparable": "yes"
           }
         },
         "pka": {
@@ -8468,19 +8570,16 @@ const NUMBERS = {
           "quote": "The in vivo metabolism of glycopyrrolate in humans has not been studied."
         },
         "elimination": {
-          "value": "85 percent of an intravenous dose recovered in urine by 48 hours",
+          "value": "85 percent of the amount recovered was in urine at 48 hours",
           "unit": "-",
-          "studied": "adults, intravenous and intramuscular, label pharmacokinetics section",
-          "source": "labGly",
-          "quote": "85% of dose recovered was recovered in urine 48 hours post dose",
+          "studied": "after an intravenous dose of radiolabeled drug, US label",
+          "source": "labGlyco",
+          "quote": "85% of dose recovered was recovered in urine 48 hours post dose and some of the radioactivity was also recovered in bile.",
           "also": [
             {
-              "source": "labGly",
+              "source": "labGlyco",
               "quote": "Over 80% of IM dose administered was recovered in urine and the bile as unchanged drug"
             }
-          ],
-          "note": [
-            "the label also says over 80 percent of an intramuscular dose was recovered in urine and the bile as unchanged drug, in the sentence quoted under also"
           ]
         },
         "target": {
@@ -8513,18 +8612,18 @@ const NUMBERS = {
           "direction": "organ"
         },
         "lungs": {
-          "value": "controls excessive pharyngeal, tracheal and bronchial secretions; antagonises bronchorrhoea and bronchospasm",
+          "value": "reduces secretions and counters airway narrowing from anticholinesterases",
           "unit": "-",
-          "studied": "adults, label mechanism of action and pharmacodynamics sections",
-          "source": "labGly",
-          "quote": "controls excessive pharyngeal, tracheal, and bronchial secretions",
+          "direction": "organ",
+          "studied": "US label, adults and children",
+          "source": "labGlyco",
+          "quote": "controls excessive pharyngeal, tracheal, and bronchial secretions.",
           "also": [
             {
-              "source": "labGly",
-              "quote": "antagonizes muscarinic symptoms (e.g., bronchorrhea, bronchospasm, bradycardia, and intestinal hypermotility)"
+              "source": "labGlyco",
+              "quote": "Glycopyrrolate antagonizes muscarinic symptoms (e.g., bronchorrhea, bronchospasm, bradycardia, and intestinal hypermotility) induced by cholinergic drugs such as the anticholinesterases."
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "brain": {
           "value": "its charge limits passage across the blood-brain barrier, so central side effects are less common",
@@ -8541,13 +8640,12 @@ const NUMBERS = {
           "direction": "organ"
         },
         "liver": {
-          "value": "not found",
+          "value": "no pharmacokinetic information in liver disease",
           "unit": "-",
-          "studied": "the label prints no hepatic impairment pharmacokinetic data and no dose change for liver disease",
           "direction": "drug",
-          "note": [
-            "the label prints no hepatic impairment pharmacokinetic data and no dose change for liver disease"
-          ]
+          "studied": "US label, which calls for caution",
+          "source": "labGlyco",
+          "quote": "Hepatic Impairment: Pharmacokinetic information in patients with hepatic impairment is unavailable."
         },
         "kidney": {
           "value": "renal elimination significantly reduced in renal failure; half-life 46.8 minutes against 18.6 minutes in healthy patients",
@@ -8564,18 +8662,18 @@ const NUMBERS = {
           "direction": "drug"
         },
         "uterus": {
-          "value": "does not appear to cross the placenta in significant amounts, or to affect fetal heart rate or its variability",
+          "value": "does not appear to cross the placenta in significant amounts",
           "unit": "-",
-          "studied": "obstetrics, label pregnancy section, exposures at caesarean section",
-          "source": "labGly",
-          "quote": "Therefore, glycopyrrolate does not appear to penetrate through the placental barrier in significant amounts.",
+          "direction": "pregnancy",
+          "studied": "intramuscular doses in women giving birth, US label",
+          "source": "labGlyco",
+          "quote": "Concentrations of glycopyrrolate in umbilical venous and arterial blood and in the amniotic fluid are low after intramuscular administration to parturients.",
           "also": [
             {
-              "source": "labGly",
-              "quote": "glycopyrrolate does not appear to affect fetal heart rate or fetal heart rate variability to a significant degree"
+              "source": "labGlyco",
+              "quote": "Therefore, glycopyrrolate does not appear to penetrate through the placental barrier in significant amounts."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -8583,8 +8681,8 @@ const NUMBERS = {
       "id": "scopolamine",
       "name": "Scopolamine",
       "class": "Anticholinergic",
-      "route": "Skin patch",
-      "plain": "Scopolamine is worn as a small patch behind the ear to stop travel sickness and the sickness that can follow an anaesthetic. It reaches the brain, so it can also bring on drowsiness, a dry mouth, blurred vision and, in some people, confusion.",
+      "route": "Transdermal",
+      "plain": "Scopolamine is worn as a small patch behind the ear to prevent motion sickness and the nausea that can follow anesthesia. It reaches the brain, so it can also cause drowsiness, a dry mouth, blurred vision and, in some people, confusion.",
       "fields": {
         "onset": {
           "value": "detectable in plasma within 4 hours",
@@ -8611,10 +8709,10 @@ const NUMBERS = {
         },
         "half_life": {
           "value": "9.5",
-          "unit": "hours, observed half-life after transdermal application",
-          "studied": "adults, transdermal system; the label does not state the population",
+          "unit": "hours, observed half-life after the patch is taken off",
+          "studied": "adults, transdermal system. The label does not state the population",
           "source": "labSco",
-          "quote": "with an observed half-life of 9.5 hours",
+          "quote": "Following transdermal system removal, plasma concentrations of scopolamine decline in a log linear fashion with an observed half-life of 9.5 hours",
           "disagree": [
             {
               "source": "putcha89",
@@ -8697,14 +8795,14 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "metabolised and conjugated; the enzymes responsible are unknown",
+          "value": "metabolized and conjugated, with less than 5 percent of the total dose unchanged in urine",
           "unit": "-",
-          "studied": "adults, label pharmacokinetics section",
-          "source": "labSco",
+          "studied": "transdermal patch, US label, people studied not named",
+          "source": "labScop",
           "quote": "Scopolamine is metabolized and conjugated with less than 5% of the total dose appearing unchanged in the urine.",
           "also": [
             {
-              "source": "labSco",
+              "source": "labScop",
               "quote": "The enzymes responsible for metabolizing scopolamine are unknown."
             }
           ]
@@ -8749,12 +8847,17 @@ const NUMBERS = {
           "direction": "organ"
         },
         "lungs": {
-          "value": "not found",
+          "value": "injection dries secretions in the bronchi, and use in pregnancy may depress the newborn’s breathing",
           "unit": "-",
-          "studied": "the label prints no respiratory or bronchial effect; its only respiratory mention is airway management in overdosage, which is not a pharmacological effect",
           "direction": "organ",
-          "note": [
-            "the label prints no respiratory or bronchial effect; its only respiratory mention is airway management in overdosage, which is not a pharmacological effect"
+          "studied": "hyoscine hydrobromide injection, UK label, people studied not named",
+          "source": "ukScop",
+          "quote": "Small doses effectively inhibit salivary and bronchial secretions and sweating and provide a degree of amnesia.",
+          "also": [
+            {
+              "source": "ukScop",
+              "quote": "Use of hyoscine during pregnancy may cause respiratory depression in the neonate."
+            }
           ]
         },
         "brain": {
@@ -8788,18 +8891,18 @@ const NUMBERS = {
           "direction": "drug"
         },
         "uterus": {
-          "value": "crosses the placenta; parenteral scopolamine did not affect uterine contractions or lengthen labour in animals; avoid in severe pre-eclampsia",
+          "value": "crosses the placenta, and injected doses did not change contractions or the length of labor in rats and rabbits",
           "unit": "-",
-          "studied": "obstetrics, label pharmacokinetics, pregnancy and warnings sections",
-          "source": "labSco",
-          "quote": "did not affect uterine contractions or increase the duration of labor",
+          "direction": "pregnancy",
+          "studied": "placenta, US patch label. Contractions and labor, rats and rabbits",
+          "source": "labScop",
+          "quote": "It crosses the placenta and the blood brain barrier",
           "also": [
             {
-              "source": "labSco",
-              "quote": "Avoid use of TRANSDERM SCŌP in patients with severe preeclampsia."
+              "source": "labScop",
+              "quote": "did not affect uterine contractions or increase the duration of labor."
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -13013,6 +13116,194 @@ const NUMBERS = {
       "name": "Magnesium sulfate",
       "class": "Other",
       "route": "Intravenous infusion"
+    },
+    {
+      "id": "desflurane",
+      "name": "Desflurane",
+      "plain": "Desflurane leaves the body faster than the other usual inhaled anesthetics, so patients wake quickly. It irritates the airway, and turning it up fast can race the heart.",
+      "fields": {
+        "onset": {
+          "value": "2 to 4",
+          "unit": "minutes",
+          "studied": "adults put to sleep by mask in clinical studies, some after an opioid",
+          "source": "labDes",
+          "quote": "End-tidal concentrations of 4-11%, SUPRANE with and without N2O, produced anesthesia within 2 to 4 minutes.",
+          "note": [
+            "The label gives this as time to anesthesia with the concentrations it lists."
+          ]
+        },
+        "duration": {
+          "value": "median 5.25 minutes from turning it off to following commands",
+          "unit": "-",
+          "studied": "patients aged 18 to 65 having elective surgery",
+          "source": "rampil91",
+          "quote": "The median time from discontinuation of desflurane to an appropriate response to commands was 5.25 min.",
+          "note": [
+            "The effect lasts as long as the gas is breathed, so the figure is the time to waking."
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "The US label follows the level in exhaled gas in place of plasma and gives no half-life. The time for the level in the brain to halve is given instead, from simulations."
+          ]
+        },
+        "context_sensitive_half_time": {
+          "value": "under 5 minutes, with no significant rise as anesthesia gets longer",
+          "unit": "-",
+          "studied": "computer simulation of the level in the brain",
+          "source": "bailey97",
+          "quote": "The context-sensitive half-times for all four anesthetics are small (<5 min) and do not increase significantly with increasing duration of anesthesia."
+        },
+        "clearance": {
+          "value": "does not apply",
+          "note": [
+            "An inhaled anesthetic leaves through the lungs, so a plasma clearance is not the usual measure."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "does not apply",
+          "note": [
+            "Partition coefficients between blood, tissue and gas take the place of a volume of distribution."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "The US and UK documents give no bound fraction, and searches of Europe PMC for desflurane with protein binding and with albumin found none in human plasma."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Desflurane is an ether that does not ionize in the body."
+          ]
+        },
+        "mac": {
+          "value": "6.0% in oxygen at age 45",
+          "unit": "-",
+          "studied": "the US label’s table of MAC by age, four pairs of patients",
+          "source": "labDes",
+          "quote": "25 years 4 7.3 ± 0.0 4 4.0 ± 0.3 45 years 4 6.0 ± 0.3 6 2.8 ± 0.6",
+          "also": [
+            {
+              "source": "labDes",
+              "quote": "9 months 4 10.0 ± 0.7 5 7.5 ± 0.8"
+            },
+            {
+              "source": "labDes",
+              "quote": "70 years 6 5.2 ± 0.6 6 1.7 ± 0.4"
+            }
+          ],
+          "compare": {
+            "n": 6,
+            "unit": "percent in oxygen",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "blood_gas": {
+          "value": "0.424",
+          "unit": "blood/gas partition coefficient at 37 C",
+          "studied": "the US label’s table of partition coefficients",
+          "source": "labDes",
+          "quote": "Blood/Gas 0.424",
+          "compare": {
+            "n": 0.424,
+            "unit": "coefficient at 37 C",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "metabolism": {
+          "value": "less than 0.02 percent of the amount absorbed is recovered as metabolites in urine",
+          "unit": "percent",
+          "studied": "people, general statement in the US label",
+          "source": "labDes",
+          "quote": "Less than 0.02% of the desflurane absorbed can be recovered as urinary metabolites (compared to 0.2% for isoflurane)."
+        },
+        "elimination": {
+          "value": "breathed out unchanged, with 105 percent of the amount taken up recovered, give or take 25",
+          "unit": "-",
+          "studied": "eight volunteers followed for 5 to 7 days",
+          "source": "yasudaDes",
+          "quote": "Recovery (volume of anesthetic recovered during elimination per volume taken up) of desflurane (105 +/- 25%)"
+        },
+        "target": {
+          "value": "GABA-A receptor, whose response to GABA it strengthens",
+          "unit": "-",
+          "studied": "human receptors in cultured cells",
+          "source": "nishi03",
+          "quote": "Both sevoflurane and desflurane potentiated submaximal GABA currents in the wild-type GABAA alpha 1 beta 2 gamma 2s receptor",
+          "note": [
+            "Inhaled anesthetics have other targets as well, and no complete theory explains them."
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "blood pressure falls with the dose, and a fast rise in concentration sharply raises pulse and pressure",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "adults",
+          "source": "labDes",
+          "quote": "increasing concentrations of SUPRANE produce dose-dependent decreases in blood pressure.",
+          "also": [
+            {
+              "source": "labDes",
+              "quote": "A rapid increase in desflurane concentration is associated with marked increase in pulse rate, mean arterial pressure and levels of epinephrine and norepinephrine."
+            }
+          ]
+        },
+        "lungs": {
+          "value": "irritates the airway and depresses breathing, which may stop above 1.5 MAC",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "adults put to sleep by mask, and volunteers",
+          "source": "labDes",
+          "quote": "it produces a high incidence of respiratory irritation (coughing, breathholding, apnea, increased secretions, laryngospasm).",
+          "also": [
+            {
+              "source": "labDes",
+              "quote": "The use of desflurane concentrations higher than 1.5 MAC may produce apnea."
+            }
+          ]
+        },
+        "brain": {
+          "value": "blood flow falls by 22 percent at 1 MAC with normal carbon dioxide",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "nine men before coronary surgery",
+          "source": "mielck98",
+          "quote": "Concomitantly, CBF was significantly reduced by 22%"
+        },
+        "liver": {
+          "value": "may cause hepatitis in people sensitized by an earlier halogenated anesthetic",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "US label warning",
+          "source": "labDes",
+          "quote": "SUPRANE may cause sensitivity hepatitis in patients who have been sensitized by previous exposure to halogenated anesthetics"
+        },
+        "kidney": {
+          "value": "no difference from isoflurane in tests of kidney function",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "28 patients given desflurane during kidney transplantation, 30 given isoflurane",
+          "source": "labDes",
+          "quote": "no differences were found in a comparison of patients receiving either desflurane (N=28) or isoflurane (N=30) undergoing renal transplant."
+        },
+        "uterus": {
+          "value": "relaxes the womb, and safety in labor or delivery has not been shown",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "US label statement",
+          "source": "labDes",
+          "quote": "The safety of SUPRANE during labor or delivery has not been demonstrated. SUPRANE is a uterine-relaxant."
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -13232,6 +13523,30 @@ const NUMBERS = {
     "varin90",
     "ukAtr",
     "mivaUk",
-    "hosCis"
+    "hosCis",
+    "seebriGly",
+    "labGlyco",
+    "eckert81",
+    "labScop",
+    "ukScop",
+    "exNeo",
+    "cronnelly82",
+    "somani80",
+    "ukNeo",
+    "mskSug",
+    "docho23",
+    "emaSug",
+    "ukSevo",
+    "bailey97",
+    "sevoRev",
+    "nishi03",
+    "labDes",
+    "rampil91",
+    "yasudaDes",
+    "mielck98",
+    "labIso",
+    "ieSeda",
+    "harrison93",
+    "ukIso"
   ]
 };

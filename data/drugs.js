@@ -548,6 +548,18 @@ const DRUGS = [
   dose: `
     To reverse a muscle relaxant, 0.03 to 0.07 mg/kg intravenously.
     The most in total is 0.07 mg/kg or 5 mg, whichever is less.
+    The label gives 0.03 mg/kg for shorter-acting relaxants such as rocuronium, or once the first twitch is well above 10% of normal or a second has appeared.
+    It gives 0.07 mg/kg for longer-acting ones such as vecuronium and pancuronium, for a weak first twitch, or for a faster recovery.
+    In the United Kingdom the adult dose is 2.5 mg over a minute, repeated if necessary, with at most 5 mg in one dose.
+
+    At all ages the US label uses the adult range of 0.03 to 0.07 mg/kg.
+    UK children up to 17 years get 50 mcg/kg over a minute, at most 2.5 mg from one month of age, and then 25 mcg/kg if required.
+
+    From the age of 12, each dose is 1 to 2.5 mg, and adults usually need 5 to 20 mg a day.
+    From one month to 11 years it is 200 to 500 mcg.
+    Newborns get 150 mcg/kg every 6 to 8 hours, half an hour before feeds, which can rise to 300 mcg/kg every 4 hours.
+
+    Adults get 0.5 to 2.5 mg and children 0.125 to 1 mg, subcutaneously or intramuscularly.
   `,
   spec: {
     short: "NEO",
@@ -564,7 +576,7 @@ const DRUGS = [
   },
   sources: [
     "labNeo", "viets", "proud", "neoRev", "neoSug", "cronnelly82", "litflWalker", "whoEml", "pc4456",
-    "sh38025572"
+    "sh38025572", "exNeo", "ukNeo"
   ]
 },
 {
@@ -1333,8 +1345,25 @@ const DRUGS = [
     [[drug-enflurane|Enflurane]] has the same atoms in a different arrangement.
   `,
   dose: `
-    To put a patient to sleep, 1.5% to 3% of the gas breathed, for 7 to 10 minutes.
+    To put a patient to sleep, 1.5% to 3% of the gas breathed usually brings surgical anesthesia in 7 to 10 minutes.
+    The UK text begins at 0.5% and gives 1.3% to 3% for the same effect in the same time.
+
     To keep the patient asleep, 1% to 2.5% with nitrous oxide.
+    With oxygen alone, another 0.5% to 1% may be needed.
+    The UK text puts the range with pure oxygen at 1.5% to 3.5%.
+
+    It is cut to 0.5% at the end of the operation, or to 0% while the wound is closed.
+
+    Up to 0.75% has been shown to be safe.
+
+    The pump starts at 3 mL an hour and is adjusted in steps of 0.5 to 1 mL an hour.
+    At the end of a breath the long-term limit is 1%, with up to 1.5% for short periods.
+
+    The pump starts at 2 mL an hour and is adjusted in steps of 0.5 to 1 mL an hour.
+
+    In oxygen it is 1.28% at 19 to 30 years, 1.15% at 31 to 55 and 1.05% at 55 to 83.
+    With 70% nitrous oxide the same groups need 0.56%, 0.5% and 0.37%.
+    The need is highest from 1 to 6 months of age, at 1.87%, and in infants born before 32 weeks it is 1.28%.
   `,
   disagree: `
     A thesis from the University of Cape Town dates the release to 1981.
@@ -1351,14 +1380,14 @@ const DRUGS = [
     approvals: "United States, 1979",
     maker: "Made for Baxter",
     who: "Listed in 2025",
-    mac: "1.15%",
+    mac: "1.15% at ages 31 to 55",
     gwp: "539",
     formula: "C3H2ClF5O",
     form: "The molecule has two mirror image forms, and the drawing does not say which one is shown."
   },
   sources: [
     "isoBall", "lEger", "labIso", "labSev", "chau", "spEnfl", "dobkinFor", "whoEml", "macTable", "gwpUba",
-    "pc3763", "mitra", "sh42662488"
+    "pc3763", "mitra", "sh42662488", "ukIso", "seSeda"
   ]
 },
 {
@@ -1498,8 +1527,19 @@ const DRUGS = [
   `,
   works: "Drugs of this kind strengthen GABA, which quiets nerve cells, block NMDA receptors, which excite them, or do both.",
   dose: `
+    An adult who breathes in up to 5% usually reaches surgical anesthesia in less than 2 minutes.
+
+    For a child the figure is up to 7%, again usually with surgical anesthesia in less than 2 minutes.
+
+    The first breaths hold 0.5% to 1%, and steps of the same size follow up to a maximum of 8%.
+
     To keep a patient asleep, 0.5% to 3% of the gas breathed.
+
     Its [[slang|MAC]] at the age of 40 is 2.1% in oxygen.
+    In oxygen it is 3.3% in the first month of life after a full-term birth and 3% from then to 6 months.
+    Children from 6 months to under 3 years have 2.8%, and those aged 3 to 12 have 2.5%.
+    It is 2.6% at age 25, 1.7% at 60 and 1.4% at 80.
+    With 65% nitrous oxide the figures are 1.4% at 25, 1.1% at 40, 0.9% at 60 and 0.7% at 80.
   `,
   spec: {
     short: "SEV, SEVO",
@@ -1518,7 +1558,7 @@ const DRUGS = [
   },
   sources: [
     "labSev", "whoSevo", "labIso", "who23", "lEger", "gabaRev", "chau", "sevoRev", "holaday", "whoEml",
-    "gwpUba", "pc5206", "sh43079635", "sh41061010"
+    "gwpUba", "pc5206", "sh43079635", "sh41061010", "ukSevo"
   ]
 },
 {
@@ -1538,7 +1578,25 @@ const DRUGS = [
 
     See also [[myth-redheads|the myth about redheads]].
   `,
-  dose: "To keep an adult asleep, 2.5% to 8.5% of the gas breathed.",
+  dose: `
+    Adults often began with 3%, raised by 0.5% to 1% every 2 to 3 breaths.
+    With 4% to 11% at the end of a breath, with or without nitrous oxide, they were anesthetized within 2 to 4 minutes.
+
+    Desflurane can then be started at about 0.5 to 1 MAC.
+
+    To keep an adult asleep, 2.5% to 8.5% of the gas breathed.
+    With nitrous oxide the UK text lowers this to 2% to 6%.
+
+    For children, 5.2% to 10%.
+
+    Here the label’s ceiling is 0.8 MAC.
+
+    With nitrous oxide and oxygen, 1% to 4% has been used.
+
+    In oxygen the MAC is 7.3% at age 25, 6% at 45 and 5.2% at 70.
+    With 60% nitrous oxide these fall to 4%, 2.8% and 1.7%.
+    In oxygen it is 9.2% at 2 weeks of age, peaks at 10% at 9 months and is 8.1% at 7 years.
+  `,
   spec: {
     short: "DES",
     approvals: "United States, 1992",
@@ -1549,7 +1607,7 @@ const DRUGS = [
     firstPatient: "Earliest found: volunteers, reported in January 1990",
     maker: "Made for Baxter",
     who: "Not on the 2025 list",
-    mac: "5.72%",
+    mac: "6% at age 45",
     gwp: "2,590",
     left: "Limited in the European Union because it warms the climate",
     formula: "C3H2F6O",
@@ -1557,7 +1615,7 @@ const DRUGS = [
   },
   sources: [
     "desg", "labDes", "lEger", "jonesDes", "labSev", "whoEml", "macTable", "gwpUba", "pc42113", "targHalo",
-    "sh36170891"
+    "sh36170891", "ukDes"
   ]
 },
 {
@@ -1843,9 +1901,13 @@ const DRUGS = [
     It does not work on [[drug-atracurium|atracurium]] and its relatives.
   `,
   dose: `
-    When the muscles have begun to recover, 2 mg/kg intravenously.
-    For a deeper block, 4 mg/kg.
-    To reverse a large dose of rocuronium just after it was given, 16 mg/kg.
+    Once the second of the four twitches has returned, 2 mg/kg intravenously.
+    For a deeper block, with no twitch after four pulses but 1 or 2 after a tetanic burst, 4 mg/kg intravenously.
+
+    To reverse a single large dose of rocuronium soon after it was given, 16 mg/kg intravenously.
+    The label describes this about 3 minutes after a single 1.2 mg/kg of rocuronium.
+
+    The repeat dose is 4 mg/kg intravenously.
   `,
   spec: {
     short: "SUG, SGX",
@@ -1860,7 +1922,10 @@ const DRUGS = [
     formula: "C72H112O48S8",
     form: "Supplied as a sodium salt. The drawing shows sugammadex without sodium."
   },
-  sources: ["neoSug", "labSug", "apsfSug", "welliver09", "whoEml", "pc6918585", "sh35105573", "sh37306271"]
+  sources: [
+    "neoSug", "labSug", "apsfSug", "welliver09", "whoEml", "pc6918585", "sh35105573", "sh37306271", "mskSug",
+    "emaSug"
+  ]
 },
 {
   id: "remimazolam", name: "Remimazolam", cls: "ben", year: 2008, yearIs: "first volunteers",
@@ -2822,7 +2887,21 @@ const DRUGS = [
   works: "Atropine blocks muscarinic receptors, where the messenger acetylcholine slows the heart and starts saliva.",
   dose: `
     To dry saliva or treat a slow heart in adults, 0.5 to 1 mg intravenously, repeated every 1 to 2 hours.
-    For an adult in cardiac arrest with a very slow rhythm, 1 mg every 3 to 5 minutes, up to 3 mg in total.
+    In people with coronary artery disease, the total is limited to 0.03 to 0.04 mg/kg.
+
+    For an adult in cardiac arrest with a very slow rhythm or none, 1 mg intravenously, repeated every 3 to 5 minutes if the heart stays still, up to 3 mg in total.
+
+    The usual first dose is 0.01 to 0.03 mg/kg.
+
+    In adults, 2 to 3 mg, repeated every 20 to 30 minutes.
+    The UK label gives children 0.05 mg/kg intravenously or intramuscularly, repeated every 10 to 30 minutes until the signs subside.
+
+    For two or more mild symptoms, one 2 mg injection.
+    If a severe symptom then develops, two more 2 mg injections in quick succession, 10 minutes after the first.
+    For a person who is unconscious or already has a severe symptom, three 2 mg injections at once in quick succession.
+
+    Before anesthesia, 0.3 to 0.6 mg intravenously just before induction, or intramuscularly or subcutaneously an hour ahead.
+    With neostigmine, 0.6 to 1.2 mg intravenously.
   `,
   disagree: "The Australian Society of Anaesthetists’ timeline also credits Louis Nicolas Vauquelin with isolating atropine in 1809, though without saying it was pure.",
   spec: {
@@ -2836,7 +2915,8 @@ const DRUGS = [
     form: "Given as the sulfate salt, an equal mixture of two mirror image forms. The base is drawn."
   },
   sources: [
-    "labAtro", "asa", "aubert83", "holt62", "atroDelir", "labGlyco", "whoEml", "pc174174", "sh41133045"
+    "labAtro", "asa", "aubert83", "holt62", "atroDelir", "labGlyco", "whoEml", "pc174174", "sh41133045",
+    "labAtr2", "holmberg19", "ukAtro", "autoAtro"
   ]
 },
 {
@@ -2856,8 +2936,19 @@ const DRUGS = [
   works: "Glycopyrrolate blocks the messenger acetylcholine in the glands, the heart and smooth muscle.",
   dose: `
     Before anesthesia in adults, 0.004 mg/kg intramuscularly, 30 to 60 minutes ahead.
+    Children get the same dose per kilogram, and those under 2 years may require up to 0.009 mg/kg.
+
     For a slow heart during surgery in adults, 0.1 mg intravenously, repeated every 2 to 3 minutes as needed.
+    In children, 0.004 mg/kg intravenously, no more than 0.1 mg at a time, repeated every 2 to 3 minutes.
+
     With neostigmine, 0.2 mg for each 1 mg of neostigmine.
+    With pyridostigmine, 0.2 mg for each 5 mg of pyridostigmine.
+
+    The usual dose is 0.1 mg intravenously or intramuscularly every 4 hours, 3 or 4 times a day.
+    Where a stronger effect is required, 0.2 mg may be given.
+
+    Before anesthesia, 0.2 to 0.4 mg intravenously or intramuscularly.
+    During surgery, a single dose of 0.2 to 0.4 mg intravenously, repeated if necessary.
   `,
   spec: {
     short: "GLY, GP",
@@ -2872,7 +2963,7 @@ const DRUGS = [
   },
   sources: [
     "labGlyco", "patGlyco", "fdaRobinul", "ramamurthy71", "ramamurthy72", "neoSug", "howardGly",
-    "hpraRobinul", "pc3494", "sh36294532", "sh32917556"
+    "hpraRobinul", "pc3494", "sh36294532", "sh32917556", "ukGlyco"
   ]
 },
 {
@@ -2897,6 +2988,17 @@ const DRUGS = [
   dose: `
     To prevent nausea and vomiting after surgery other than cesarean section in adults, one patch the evening before, taken off 24 hours after surgery.
     The patch gives about 1 mg over 3 days.
+
+    One patch at least 4 hours before the effect is needed, worn for up to 3 days.
+    For longer than 3 days, the first patch comes off and a new one goes behind the other ear.
+
+    In adults, 0.2 to 0.6 mg, 30 to 60 minutes before induction.
+    In children, 0.015 mg/kg, 30 to 60 minutes before induction.
+
+    In adults, a single dose of 0.2 mg.
+    In children, a single dose of 0.006 mg/kg.
+
+    In adults, one 0.3 mg tablet every 6 hours if required, and no more than 3 in 24 hours.
   `,
   disagree: "Van Hoosen dates Schneiderlin’s use to 1900, and the Australian Society of Anaesthetists’ timeline to 1899.",
   spec: {
@@ -2906,7 +3008,7 @@ const DRUGS = [
     firstPatient: "Earliest found: Schneiderlin’s patients, 1899 or 1900",
     approvals: "United States, patch in 1979",
     maker: "Baxter (Transderm Scop)",
-    route: "Skin patch",
+    route: "Transdermal, also subcutaneous, intramuscular or intravenous in the UK",
     aka: "Hyoscine, Transderm Scop",
     who: "Listed in 2025, as hyoscine hydrobromide",
     formula: "C17H21NO4",
@@ -2914,7 +3016,7 @@ const DRUGS = [
   },
   sources: [
     "labScop", "asa", "vanHoosen", "twilight", "martin97", "labLoraz", "whoEml", "pc3000322", "sh41800070",
-    "sh43027664"
+    "sh43027664", "ukScop", "kwells"
   ]
 },
 {
