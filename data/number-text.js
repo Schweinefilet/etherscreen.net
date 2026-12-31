@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "6648ee626d92",
+  fingerprint: "be58c73e2af1",
   values: {
     "althesin.clearance": "1.52 L/min for alphaxalone, 1.09 for alphadolone",
     "methoxyflurane.onset": "after 6 to 10 breaths",
@@ -39,11 +39,6 @@ const NUMBER_TEXT = {
     "scopolamine.duration": "3 days for each patch",
   },
   notes: {
-    "phencyclidine.onset": "No time to sleep was found. The clinical papers of 1958 to 1964 are listed in PubMed by title alone.",
-    "phencyclidine.duration": "No length of anesthesia was found. The clinical papers of 1958 to 1964 are listed in PubMed by title alone.",
-    "phencyclidine.clearance": "The two human studies found give the share of the kidneys and no total in their abstracts.",
-    "phencyclidine.liver": "No study of phencyclidine in people with liver disease was found.",
-    "phencyclidine.uterus": "A paper of 1962 on its use in obstetrics is listed in PubMed by title alone.",
     "tsusensan.onset": "The histories opened call the start slow and give no time.",
     "tsusensan.duration": "No time was found in a source of grade A or B.",
     "tsusensan.half_life": "The mixture was never measured in blood, as far as the pages opened show.",
@@ -64,6 +59,11 @@ const NUMBER_TEXT = {
     "carfentanil.elimination": "No study of urine or stool in people was found.",
     "carfentanil.kidney": "No study of the drug in kidney disease was found.",
     "carfentanil.uterus": "No study of the drug in pregnancy was found in people.",
+    "phencyclidine.onset": "No time to sleep was found. The clinical papers of 1958 to 1964 are listed in PubMed by title alone.",
+    "phencyclidine.duration": "No length of anesthesia was found. The clinical papers of 1958 to 1964 are listed in PubMed by title alone.",
+    "phencyclidine.clearance": "The two human studies found give the share of the kidneys and no total in their abstracts.",
+    "phencyclidine.liver": "No study of phencyclidine in people with liver disease was found.",
+    "phencyclidine.uterus": "A paper of 1962 on its use in obstetrics is listed in PubMed by title alone.",
     "propanidid.onset": "No measured onset after a single injection in the clinical studies opened. In the Mexican study the first infusion was deliberately slow.",
     "propanidid.clearance": "No figure in the abstracts of a review of its kinetics and a tissue study, or in the full text of the Mexican study.",
     "propanidid.volume_of_distribution": "No figure in the abstract of a review of its kinetics or in the full text of the Mexican study.",

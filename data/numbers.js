@@ -17576,11 +17576,17 @@ const NUMBERS = {
           ]
         },
         "elimination": {
-          "value": "73% in urine, under 5% in stool",
+          "value": "73% in urine, mostly as breakdown products, under 5% in stool",
           "unit": "-",
           "studied": "male volunteers after an intravenous dose",
           "source": "pcpCook82",
-          "quote": "recovered in urine (72.8 +/- 4.0% of dose), feces (4.7 +/- 0.9%), and perspiration"
+          "quote": "recovered in urine (72.8 +/- 4.0% of dose), feces (4.7 +/- 0.9%), and perspiration",
+          "also": [
+            {
+              "source": "pcpCook82",
+              "quote": "PCP comprised 16% of urinary radioactivity"
+            }
+          ]
         },
         "target": {
           "value": "NMDA receptor",
@@ -17747,12 +17753,18 @@ const NUMBERS = {
           "quote": "causes drowsiness, nausea, miosis and sedation"
         },
         "liver": {
-          "value": "cells break it down slowly",
+          "value": "whole liver cells clear it more slowly than liver extracts",
           "unit": "-",
           "direction": "drug",
           "studied": "human liver cells in the laboratory",
           "source": "carfLiver",
-          "quote": "the hepatocyte incubations showed much slower clearance"
+          "quote": "the hepatocyte incubations showed much slower clearance",
+          "also": [
+            {
+              "source": "carfLiver",
+              "quote": "human liver microsomal system demonstrated rapid clearance by CYP enzymes"
+            }
+          ]
         },
         "kidney": {
           "value": "not found",
@@ -17861,20 +17873,32 @@ const NUMBERS = {
           "quote": "Four patients developed ventricular tachycardia."
         },
         "lungs": {
-          "value": "breathing can weaken from the datura",
+          "value": "breathing can weaken from a datura",
           "unit": "-",
           "direction": "organ",
-          "studied": "one of 14 people who ate its leaves",
+          "studied": "one of 14 people who ate leaves of a related datura",
           "source": "tsDatura",
-          "quote": "One patient was intubated because of coma and respiratory depression."
+          "quote": "ingesting wild Datura suaveolans for food",
+          "also": [
+            {
+              "source": "tsDatura",
+              "quote": "One patient was intubated because of coma and respiratory depression."
+            }
+          ]
         },
         "brain": {
-          "value": "drowsiness, delirium and coma from the datura",
+          "value": "drowsiness, delirium and coma from a datura",
           "unit": "-",
           "direction": "organ",
-          "studied": "14 people who ate its leaves",
+          "studied": "14 people who ate leaves of a related datura",
           "source": "tsDatura",
-          "quote": "Four patients presented with delirium/coma"
+          "quote": "ingesting wild Datura suaveolans for food",
+          "also": [
+            {
+              "source": "tsDatura",
+              "quote": "Four patients presented with delirium/coma"
+            }
+          ]
         },
         "liver": {
           "value": "not found",

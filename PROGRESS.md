@@ -26,7 +26,7 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | 15 | tranexamic-acid, oxytocin, magnesium-sulfate, lipid-emulsion, oxygen, xenon | done, 446 rows checked, 24 imprecise and none wrong, corrected in [the batch log](reviews/batch-15.md) |
 | 16 | rapacuronium, gantacurium | being written again |
 | 17 | curare, gallamine, decamethonium, etidocaine, cyclopropane, trichloroethylene, fluroxene, divinyl-ether | done, 400 rows checked, 8 wrong and 49 imprecise, corrected in [the batch log](reviews/batch-17.md) |
-| 18 | chloroform, ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine | tsusensan, phencyclidine and carfentanil are written and with a checker, the others are being written |
+| 18 | chloroform, ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine | tsusensan, phencyclidine and carfentanil are done, 125 rows checked, 1 wrong and 18 imprecise, corrected in [the batch log](reviews/batch-18.md), the others are being written |
 | 19 | pancuronium, physostigmine, edrophonium | done, 195 rows checked, 1 wrong and 12 imprecise, corrected in [the batch log](reviews/batch-19.md) |
 | 20 | thiopental, halothane, enflurane | done, 230 rows checked, 1 wrong and 19 imprecise, same log |
 | 21 | ether, methoxyflurane, althesin, propanidid | done, 278 rows checked, 17 imprecise and none wrong, corrected in [the batch log](reviews/batch-21.md) |
