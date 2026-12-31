@@ -250,6 +250,7 @@ export function setup(c) {
   return {
     byCode,
     known,
+    rated,
     written,
     countryFacts,
     facts: forEntry(countryFacts, []),

@@ -55,6 +55,17 @@ fetch('/js/home.json')
       show = last.length ? last.slice(0, Math.max(2, last.filter(e => !ago(e)).length)) : near.slice(-1);
     $('today').innerHTML = show.map(e => `<p><b>${full(e[0])}</b><br>${e[1]}</p>`).join('');
     for (const k of ['drug', 'person', 'case', 'term', 'kit']) $('d-' + k).innerHTML = h[k][day % h[k].length];
+    // Five other countries at each visit, one drawn from each fifth of the list, so that the box runs from many doctors to few
+    const five = [0, 1, 2, 3, 4].map(i => {
+      const [from, to] = [i, i + 1].map(n => Math.floor((n * h.access.length) / 5));
+      return h.access[from + Math.floor(Math.random() * (to - from))];
+    });
+    [...$('access').children].forEach((row, i) => {
+      const [name, rate] = five[i];
+      row.querySelector('span').textContent = name;
+      row.querySelector('i').style.width = ((rate / five[0][1]) * 100).toFixed(1) + '%';
+      row.querySelector('b').textContent = rate;
+    });
     $('random').onclick = e => {
       e.preventDefault();
       location.href = h.all[Math.floor(Math.random() * h.all.length)];

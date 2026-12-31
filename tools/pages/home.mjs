@@ -74,7 +74,8 @@ export function setup(c, { news, countries }) {
 
   const access = () => {
     const rows = d.FIGURES.compareHome.map(code => [countries.byCode[code].name, countries.byCode[code].value]);
-    return `<p>Doctors who give anesthesia, per 100,000 people</p>${bars(rows, 16)}${more('/access/', 'Access map')}`;
+    // js/home.js puts five other countries here at each visit
+    return `<p>Doctors who give anesthesia, per 100,000 people</p><div id="access">${bars(rows)}</div>${more('/access/', 'Access map')}`;
   };
 
   const wander = () => {
@@ -130,6 +131,8 @@ export function setup(c, { news, countries }) {
     case: d.CASES.map(CARDS.case),
     term: d.TERMS.map(CARDS.term),
     kit: d.KIT.map(CARDS.kit),
+    // Every country with a current figure, the most doctors first
+    access: countries.rated.filter(p => p.rate !== undefined).map(p => [p.name, p.rate]),
     all: written.map(e => href(e.ref))
   });
 
