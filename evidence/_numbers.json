@@ -6831,7 +6831,7 @@
           "unit": "mean elimination half-life",
           "studied": "Table 4, ages 19 to 40, n = 11; row printed as Age-group (years), n, Peak Plasma Concentration (ng/mL), Mean Elimination Half-life (h), Plasma Clearance (L/h/kg)",
           "source": "labZof2",
-          "quote": "19-40 | 11 | 102 | 3.5 | 0.381",
+          "quote": "19-40 11 102 3.5 0.381",
           "compare": {
             "n": 3.5,
             "unit": "hours",
@@ -6851,7 +6851,7 @@
           "unit": "L/h/kg, plasma clearance",
           "studied": "Table 4, ages 19 to 40, n = 11; same row, read left to right",
           "source": "labZof2",
-          "quote": "19-40 | 11 | 102 | 3.5 | 0.381",
+          "quote": "19-40 11 102 3.5 0.381",
           "compare": {
             "n": 6.35,
             "unit": "mL/kg/min",
@@ -7887,47 +7887,42 @@
       "name": "Vasopressin",
       "class": "Vasopressor",
       "route": "Intravenous",
-      "plain": "Vasopressin is a hormone the body makes to hold on to water, used as a drip to tighten the blood vessels when the blood pressure stays low despite other drugs. It works along a different pathway from the adrenaline-like pressors.",
+      "plain": "Vasopressin is a hormone the body makes to hold on to water. As an infusion it tightens the blood vessels when the blood pressure stays low despite other drugs.",
       "fields": {
         "onset": {
           "value": "pressor effect peaks within 15 minutes",
           "unit": "from the start of the infusion",
-          "studied": "adults with vasodilatory shock, intravenous infusion, peak pressor effect; the label states no onset time, only time to peak",
-          "source": "labVas",
+          "studied": "patients in the US label, group not named",
+          "route": "Intravenous infusion",
+          "source": "labVaso",
           "quote": "The pressor effect reaches its peak within 15 minutes."
         },
         "duration": {
           "value": "pressor effect fades within 20 minutes",
           "unit": "after the infusion is stopped",
-          "studied": "adults, intravenous infusion, pressor effect",
-          "source": "labVas",
-          "quote": "After stopping the infusion the pressor effect fades within 20 minutes.",
-          "also": [
-            {
-              "source": "labVas",
-              "quote": "Direct effects will resolve within minutes of withdrawal of treatment."
-            }
-          ]
+          "studied": "patients in the US label, group not named",
+          "route": "Intravenous infusion",
+          "source": "labVaso",
+          "quote": "After stopping the infusion the pressor effect fades within 20 minutes."
         },
         "half_life": {
-          "value": "10 minutes or less",
-          "unit": "apparent t1/2 at therapeutic concentrations",
-          "studied": "adults, at the plasma concentrations reached during vasopressor infusion",
-          "source": "labVas",
-          "quote": "The apparent t1/2 of vasopressin at these levels is ≤10 minutes.",
-          "compare": {
-            "n": 0.17,
-            "unit": "hours",
-            "converted": true,
-            "comparable": "no",
-            "why": "the label gives an upper bound of 10 minutes or less at therapeutic levels, not a point estimate"
-          }
+          "value": "10 minutes or less at the infusion rates used in shock",
+          "unit": "-",
+          "studied": "patients with vasodilatory shock, intravenous infusion, US label",
+          "source": "labVaso",
+          "quote": "The apparent t 1/2 of vasopressin at these levels is ≤10 minutes.",
+          "also": [
+            {
+              "source": "labVaso",
+              "quote": "At infusion rates used in vasodilatory shock (0.01 to 0.1 units/minute), the clearance of vasopressin is 9 to 25 mL/min/kg"
+            }
+          ]
         },
         "clearance": {
           "value": "9 to 25",
           "unit": "mL/min/kg",
           "studied": "patients with vasodilatory shock, intravenous infusion",
-          "source": "labVas",
+          "source": "labVaso",
           "quote": "the clearance of vasopressin is 9 to 25 mL/min/kg in patients with vasodilatory shock.",
           "compare": {
             "n": 17,
@@ -7940,8 +7935,8 @@
         "volume_of_distribution": {
           "value": "140",
           "unit": "mL/kg",
-          "studied": "adults, label distribution subsection",
-          "source": "labVas",
+          "studied": "US label, people studied not named",
+          "source": "labVaso",
           "quote": "The volume of distribution is 140 mL/kg.",
           "compare": {
             "n": 0.14,
@@ -7952,138 +7947,129 @@
         },
         "protein_binding": {
           "value": "does not appear to bind plasma protein",
-          "unit": "percent bound; no percentage printed",
-          "studied": "adults, label distribution subsection",
-          "source": "labVas",
-          "quote": "Vasopressin does not appear to bind plasma protein.",
-          "compare": {
-            "n": 0,
-            "unit": "percent bound",
-            "converted": false,
-            "comparable": "no",
-            "why": "the label states that it does not appear to bind but prints no measured percentage"
-          }
+          "unit": "-",
+          "studied": "US label, people studied not named",
+          "source": "labVaso",
+          "quote": "Vasopressin does not appear to bind plasma protein."
         },
         "pka": {
           "value": "not found",
           "note": [
-            "the label prints the molecular formula, molecular weight and the formulation pH (3.8) but no pKa"
+            "No pKa found in the US label, in two UK labels or on PubChem."
           ]
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "intravenous drug, no minimum alveolar concentration"
+            "Not an inhaled anesthetic."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "intravenous drug, no blood/gas partition coefficient"
+            "Not an inhaled anesthetic."
           ]
         },
         "metabolism": {
-          "value": "cleaved by serine protease, carboxypeptidase and disulfide oxido-reductase",
+          "value": "cut by enzymes, among them serine protease, carboxypeptidase and disulfide oxidoreductase",
           "unit": "-",
-          "studied": "adults, label metabolism subsection",
-          "source": "labVas",
-          "quote": "Serine protease, carboxipeptidase and disulfide oxido-reductase cleave vasopressin",
-          "note": [
-            "the spelling \"carboxipeptidase\" is the label's own"
-          ]
+          "studied": "US label, people studied not named",
+          "source": "labVaso",
+          "quote": "Serine protease, carboxipeptidase and disulfide oxido-reductase cleave vasopressin"
         },
         "elimination": {
-          "value": "predominantly metabolised; about 6 percent excreted unchanged in urine",
+          "value": "mostly metabolized, about 6% unchanged in urine",
           "unit": "-",
-          "studied": "adults, label excretion subsection",
-          "source": "labVas",
+          "studied": "US label, people studied not named",
+          "source": "labVaso",
           "quote": "Vasopressin is predominantly metabolized and only about 6% of the dose is excreted unchanged into urine."
         },
         "target": {
-          "value": "V1 receptors on vascular smooth muscle for vasoconstriction; V2 receptors for antidiuresis",
+          "value": "V1 receptors on vascular smooth muscle for vasoconstriction, V2 receptors for antidiuresis",
           "unit": "-",
-          "studied": "label mechanism of action statement",
-          "source": "labVas",
-          "quote": "Vasopressin causes vasoconstriction by binding to V1 receptors on vascular smooth muscle",
+          "studied": "mechanism in the US label",
+          "source": "labVaso",
+          "quote": "Vasopressin causes vasoconstriction by binding to V 1 receptors on vascular smooth muscle",
           "also": [
             {
-              "source": "labVas",
-              "quote": "In addition, vasopressin stimulates antidiuresis via stimulation of V2 receptors which are coupled to adenyl cyclase."
+              "source": "labVaso",
+              "quote": "vasopressin stimulates antidiuresis via stimulation of V 2 receptors"
             }
           ]
         }
       },
       "organs": {
         "heart": {
-          "value": "heart rate and cardiac output tend to fall; cardiac index may decrease; no cardiac receptor effect stated",
+          "value": "rate and output tend to fall",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics and warnings sections; no numeric change is printed",
-          "source": "labVas",
-          "quote": "Vasopressin tends to decrease heart rate and cardiac output.",
-          "also": [
-            {
-              "source": "labVas",
-              "quote": "A decrease in cardiac index may be observed with the use of vasopressin."
-            }
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label, people studied not named",
+          "source": "labVaso",
+          "quote": "Vasopressin tends to decrease heart rate and cardiac output."
         },
         "lungs": {
-          "value": "not found",
+          "value": "mean pressure in the lung arteries fell by 11%",
           "unit": "-",
-          "studied": "the label prints no respiratory or pulmonary effect, including no statement on pulmonary arterial pressure",
           "direction": "organ",
-          "note": [
-            "the label prints no respiratory or pulmonary effect, including no statement on pulmonary arterial pressure"
+          "studied": "60 patients with septic shock or shock after heart surgery that catecholamines had not controlled",
+          "source": "dunser01",
+          "quote": "accompanied by a significant decrease in heart rate (-24%) and mean pulmonary arterial pressure (-11%)",
+          "also": [
+            {
+              "source": "dunser01",
+              "quote": "with catecholamine-resistant septic (n = 35) or postcardiotomy shock (n = 25)."
+            }
           ]
         },
         "brain": {
-          "value": "not found",
+          "value": "oxygen in brain tissue fell by more than a fifth in 80% of patients, against 13% on saline",
           "unit": "-",
-          "studied": "the label prints no central nervous system or cerebral effect",
           "direction": "organ",
-          "note": [
-            "the label prints no central nervous system or cerebral effect"
+          "studied": "30 patients having shoulder surgery in the beach chair position under propofol and remifentanil",
+          "source": "choSY13",
+          "quote": "and that of cerebral desaturation (>20% SctO2 decrease from presitting value) (80% vs 13%; P = 0.0003) was higher in the AVP group.",
+          "also": [
+            {
+              "source": "choSY13",
+              "quote": "Thirty patients undergoing shoulder surgery in BCP under propofol-remifentanil anesthesia"
+            }
           ]
         },
         "liver": {
-          "value": "increased bilirubin levels reported; no hepatic impairment pharmacokinetic data on the label",
+          "value": "slower clearance and longer half-life in cirrhosis",
           "unit": "-",
-          "studied": "adults, label adverse reactions section",
-          "source": "labVas",
-          "quote": "Hepatobiliary: Increased bilirubin levels",
-          "direction": "organ"
+          "direction": "drug",
+          "studied": "43 patients with cirrhosis and 10 controls, intravenous infusion",
+          "source": "solis92",
+          "quote": "The metabolic clearance rate was significantly reduced, and the half-time of arginine vasopressin after stopping the infusion was significantly increased in patients with cirrhosis",
+          "also": [
+            {
+              "source": "solis92",
+              "quote": "were measured in 43 cirrhotic patients and 10 control subjects."
+            }
+          ]
         },
         "kidney": {
-          "value": "at lower concentrations it inhibits water diuresis through renal V2 receptors; acute renal insufficiency reported",
+          "value": "holds back water through V2 receptors at low levels, and sudden kidney failure has been reported",
           "unit": "-",
-          "studied": "adults, label pharmacodynamics and adverse reactions sections; no renal impairment pharmacokinetic data is printed",
-          "source": "labVas",
-          "quote": "At lower concentrations typical for the antidiuretic hormone vasopressin inhibits water diuresis via renal V2 receptors.",
+          "direction": "organ",
+          "studied": "US label, people studied not named",
+          "source": "labVaso",
+          "quote": "At lower concentrations typical for the antidiuretic hormone vasopressin inhibits water diuresis via renal V 2 receptors.",
           "also": [
             {
-              "source": "labVas",
+              "source": "labVaso",
               "quote": "Renal/urinary disorders: Acute renal insufficiency"
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "uterus": {
-          "value": "may produce tonic uterine contractions that could threaten the continuation of pregnancy",
+          "value": "may cause lasting contractions that could threaten the pregnancy",
           "unit": "-",
-          "studied": "obstetrics, label pregnancy section and specific populations subsection; placental vasopressinase is given as the reason",
-          "source": "labVas",
-          "quote": "Vasostrict® may produce tonic uterine contractions that could threaten the continuation of pregnancy.",
-          "also": [
-            {
-              "source": "labVas",
-              "quote": "by the third trimester the clearance of vasopressin is increased about 4-fold and at term up to 5-fold."
-            }
-          ],
           "direction": "pregnancy",
-          "note": [
-            "the label also says that by the third trimester the clearance of vasopressin is increased about 4-fold and at term up to 5-fold, in the sentence quoted under also, which sits in a different subsection"
-          ]
+          "studied": "warning in the US label",
+          "source": "labVaso",
+          "quote": "may produce tonic uterine contractions that could threaten the continuation of pregnancy."
         }
       }
     },
@@ -10194,63 +10180,61 @@
       "name": "Tetracaine",
       "class": "Local anesthetic",
       "route": "Spinal injection, eye drops",
-      "plain": "Tetracaine numbs part of the body by blocking its nerves. Injected into the fluid around the spinal cord it can numb the lower half of the body for a few hours; as drops it numbs the surface of the eye for a few minutes.",
+      "plain": "Tetracaine numbs part of the body by blocking its nerves. Injected into the spinal fluid it can numb the lower half of the body for a few hours, and as drops it numbs the surface of the eye for a few minutes.",
       "fields": {
         "onset": {
-          "value": "spinal: rapid, no figure printed. Topical to the eye: maximum effect within 10 to 20 seconds",
-          "unit": "-",
-          "studied": "spinal injection for the first statement; instillation into the eye for the second",
-          "source": "dmTtc",
-          "quote": "The onset of action is rapid, and the duration is prolonged (up to two or three hours or longer of surgical anesthesia).",
-          "also": [
-            {
-              "source": "labTtcOph",
-              "quote": "The maximum effect is achieved within 10–20 seconds after instillation, with efficacy lasting 10–20 minutes."
-            }
-          ]
+          "value": "full effect within 10 to 20",
+          "unit": "seconds",
+          "studied": "people given drops of the 0.5% solution in the eye",
+          "route": "Eye drops",
+          "source": "tetEye",
+          "quote": "The maximum effect is achieved within 10–20 seconds after instillation, with efficacy lasting 10–20 minutes."
         },
         "duration": {
-          "value": "spinal: up to two or three hours or longer of surgical anaesthesia. Topical to the eye: 10 to 20 minutes",
+          "value": "up to 2 or 3 hours or longer after a spinal injection, and 10 to 20 minutes in the eye",
           "unit": "-",
-          "studied": "spinal injection for the first figure; instillation into the eye for the second",
+          "studied": "people given the 1% injection intrathecally without a vasoconstrictor, or drops of the 0.5% solution in the eye",
+          "route": "Intrathecal injection or eye drops",
           "source": "dmTtc",
-          "quote": "The onset of action is rapid, and the duration is prolonged (up to two or three hours or longer of surgical anesthesia).",
+          "quote": "the duration is prolonged (up to two or three hours or longer of surgical anesthesia).",
           "also": [
             {
-              "source": "labTtcOph",
-              "quote": "The maximum effect is achieved within 10–20 seconds after instillation, with efficacy lasting 10–20 minutes."
+              "source": "tetEye",
+              "quote": "with efficacy lasting 10–20 minutes."
             }
           ]
         },
         "half_life": {
           "value": "not found",
           "note": [
-            "the spinal injection label prints no pharmacokinetics at all, the ophthalmic label prints none either, and a PubMed search for tetracaine plasma pharmacokinetics in humans returned no paper reporting one"
+            "The labels of Kovanaze nasal spray and Pliaglis cream say that no half-life could be set, because the drug breaks down too fast in the blood."
           ]
         },
         "clearance": {
           "value": "not found",
           "note": [
-            "no figure on either label and none found in the papers searched"
+            "The labels of Kovanaze nasal spray and Pliaglis cream say that no clearance could be set, because the drug breaks down too fast in the blood."
           ]
         },
         "volume_of_distribution": {
           "value": "not found",
           "note": [
-            "no figure on either label and none found in the papers searched"
+            "The label of Pliaglis cream says that it has not been determined, because the drug breaks down too fast in the blood."
           ]
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "no figure on either label and none found in the papers searched"
-          ]
+          "value": "75 to 85",
+          "unit": "percent bound",
+          "studied": "plasma, as the label of Kovanaze nasal spray reports it",
+          "source": "tetKov",
+          "quote": "Plasma protein binding of tetracaine has been reported to be 75% to 85%."
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "neither label prints a pKa"
-          ]
+          "value": "8.5",
+          "unit": "-",
+          "studied": "the molecule itself, on the UK label of the eye drops",
+          "source": "tetUk",
+          "quote": "Tetracaine is a weak base (pK a 8.5)"
         },
         "mac": {
           "value": "does not apply",
@@ -10265,78 +10249,79 @@
           ]
         },
         "metabolism": {
-          "value": "hydrolysis by plasma esterases to aminobenzoic acid and diethylaminoethanol",
+          "value": "split by esterases in plasma and other tissues to p-butylaminobenzoic acid and dimethylaminoethanol",
           "unit": "-",
-          "studied": "parenteral administration, label statement",
-          "source": "dmTtc",
-          "quote": "Tetracaine hydrochloride is detoxified by plasma esterases to aminobenzoic acid and diethylaminoethanol.",
+          "studied": "label statement on the nasal spray with oxymetazoline",
+          "source": "tetKov",
+          "quote": "cleaved by esterases in plasma and other tissues to PBBA and dimethylaminoethanol.",
           "also": [
             {
-              "source": "labTtcOph",
-              "quote": "Tetracaine hydrochloride is metabolized by plasma pseudocholinesterases and nonspecific esterases in ocular tissues."
+              "source": "tetKov",
+              "quote": "The primary metabolite of tetracaine, p- butylaminobenzoic acid (PBBA)"
             }
           ]
         },
         "elimination": {
-          "value": "not found",
-          "note": [
-            "neither label prints an excretion statement for tetracaine"
-          ]
+          "value": "drug that has not been broken down leaves in urine",
+          "unit": "-",
+          "studied": "statement on the UK label of the eye drops",
+          "source": "tetUk",
+          "quote": "Unmetabolised drug is excreted in the urine."
         },
         "target": {
-          "value": "voltage-gated sodium channels of the nerve membrane",
+          "value": "voltage-gated sodium channels of nerves",
           "unit": "-",
-          "studied": "label mechanism statement",
-          "source": "labTtcOph",
+          "studied": "label statement on how the eye drops work",
+          "source": "tetEye",
           "quote": "Tetracaine blocks sodium ion channels required for the initiation and conduction of neuronal impulses"
         }
       },
       "organs": {
         "heart": {
-          "value": "hypotension from vasomotor paralysis and pooling of blood in the venous bed",
+          "value": "the heart muscle weakens at toxic blood levels, and the heart may stop",
           "unit": "-",
-          "studied": "spinal anaesthesia, label adverse reaction list",
+          "direction": "organ",
+          "studied": "label statement on systemic reactions to the spinal injection",
           "source": "dmTtc",
-          "quote": "Cardiovascular: hypotension due to vasomotor paralysis and pooling of the blood in the venous bed.",
-          "direction": "organ"
+          "quote": "Cardiovascular system reactions include depression of the myocardium, blood pressure changes (usually hypotension), and cardiac arrest."
         },
         "lungs": {
-          "value": "respiratory impairment or paralysis when the block rises into the upper thoracic segments",
+          "value": "breathing weakens or stops when a block climbs into the upper chest and neck",
           "unit": "-",
-          "studied": "spinal anaesthesia, label adverse reaction list; the quote is an excerpt of a longer printed sentence",
+          "direction": "organ",
+          "studied": "label statement on spinal anesthesia",
           "source": "dmTtc",
-          "quote": "Respiratory: respiratory impairment or paralysis due to the level of anesthesia extending to the upper thoracic",
-          "direction": "organ"
+          "quote": "respiratory impairment or paralysis due to the level of anesthesia extending to the upper thoracic and cervical segments."
         },
         "brain": {
-          "value": "nervousness, dizziness, blurred vision or tremors first, then drowsiness and convulsions",
+          "value": "nervousness, dizziness, blurred vision or tremor first, then drowsiness and convulsions",
           "unit": "-",
-          "studied": "systemic toxicity, label statement; the quote is an excerpt of a longer printed sentence",
+          "direction": "organ",
+          "studied": "label statement on toxic blood levels",
           "source": "dmTtc",
-          "quote": "The first manifestation may be nervousness, dizziness, blurred vision, or tremors, followed by drowsiness, convulsions",
-          "direction": "organ"
+          "quote": "The first manifestation may be nervousness, dizziness, blurred vision, or tremors, followed by drowsiness, convulsions"
         },
         "liver": {
-          "value": "not found",
-          "note": [
-            "the spinal injection label does not address hepatic impairment"
-          ],
-          "direction": "drug"
+          "value": "severe liver disease may bring toxic blood levels, because the drug is broken down poorly",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "label statement on the nasal spray",
+          "source": "tetKov",
+          "quote": "those patients with severe hepatic disease may be at a greater risk of developing toxic plasma concentrations of tetracaine."
         },
         "kidney": {
           "value": "not found",
+          "direction": "drug",
           "note": [
-            "the spinal injection label does not address renal impairment"
-          ],
-          "direction": "drug"
+            "The labels of the nasal spray and the skin cream say that people with kidney disease were not studied."
+          ]
         },
         "uterus": {
-          "value": "recognised use during labour and delivery",
-          "unit": "-",
-          "studied": "obstetrics, label statement; the quote is an excerpt of a longer printed sentence",
-          "source": "dmTtc",
-          "quote": "Tetracaine hydrochloride has a recognized use during labor and delivery; the effect of the drug on duration of labor",
-          "direction": "pregnancy"
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "The label of the spinal injection says that the effect on the length of labor has not been studied."
+          ]
         }
       }
     },
@@ -11112,60 +11097,54 @@
       "name": "Benzocaine",
       "class": "Local anesthetic",
       "route": "On the surface of the mouth and throat",
-      "plain": "Benzocaine is the numbing gel or spray put on the gums, mouth or throat. It works within seconds on the surface and wears off quickly, but it can rarely change the blood pigment that carries oxygen, so it is kept away from young children.",
+      "plain": "Benzocaine is the numbing gel, spray or lozenge for a sore mouth or throat. It works fast on the surface and wears off soon, but it can change the blood so that it carries too little oxygen, and it is kept away from children under two.",
       "fields": {
         "onset": {
-          "value": "rapid, approximately 30 seconds",
-          "unit": "from application",
-          "studied": "Cetacaine applied to mucous membrane; Cetacaine is benzocaine 14.0 percent with butamben 2.0 percent and tetracaine hydrochloride 2.0 percent, so the figure is the product's, not benzocaine's alone",
+          "value": "about 30",
+          "unit": "seconds",
+          "studied": "label statement on Cetacaine, a mixture of 14% benzocaine with butamben and tetracaine, on the lining of the mouth or throat",
+          "route": "On the lining of the mouth or throat",
           "source": "dmCet",
-          "quote": "The onset of Cetacaine-produced anesthesia is rapid (approximately 30 seconds)",
-          "note": [
-            "no benzocaine-only label carries a clinical pharmacology section; the over-the-counter benzocaine 20 percent labels print Drug Facts alone, with no onset figure"
-          ]
+          "quote": "The onset of Cetacaine-produced anesthesia is rapid (approximately 30 seconds)"
         },
         "duration": {
-          "value": "typically 30 to 60 minutes",
-          "unit": "from application",
-          "studied": "Cetacaine applied to mucous membrane; the figure is the three-drug product's, not benzocaine's alone",
+          "value": "typically 30 to 60",
+          "unit": "minutes",
+          "studied": "label statement on Cetacaine, a mixture of 14% benzocaine with butamben and tetracaine, on the lining of the mouth or throat",
+          "route": "On the lining of the mouth or throat",
           "source": "dmCet",
-          "quote": "the duration of anesthesia is typically 30-60 minutes, when used as directed.",
-          "also": [
-            {
-              "source": "dmCet",
-              "quote": "Anesthesia is produced within one minute with an approximate duration of thirty minutes."
-            }
-          ]
+          "quote": "the duration of anesthesia is typically 30-60 minutes, when used as directed."
         },
         "half_life": {
           "value": "not found",
           "note": [
-            "the over-the-counter benzocaine labels have no clinical pharmacology section and the Cetacaine label prints no pharmacokinetic figures; a PubMed search for benzocaine pharmacokinetics in humans returned nothing to open"
+            "No half-life in people found in seven US and UK labels or in a search for papers on its blood levels."
           ]
         },
         "clearance": {
           "value": "not found",
           "note": [
-            "same as half_life: no benzocaine label prints a clearance, and no primary paper was found"
+            "No clearance in people found in seven US and UK labels or in a search for papers on its blood levels."
           ]
         },
         "volume_of_distribution": {
           "value": "not found",
           "note": [
-            "same as half_life: no benzocaine label prints a volume of distribution, and no primary paper was found"
+            "No volume of distribution in people found in seven US and UK labels or in a search for papers on its blood levels."
           ]
         },
         "protein_binding": {
           "value": "not found",
           "note": [
-            "no benzocaine label prints a protein binding figure; the labels simply omit the field"
+            "No figure found in seven US and UK labels or in a search for papers on its blood levels."
           ]
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "no benzocaine label prints a pKa; the Strichartz 1990 abstract prints only class ranges for ester-linked and amide-linked agents and no figure for benzocaine, so nothing was taken from it"
-          ]
+          "value": "2.6",
+          "unit": "-",
+          "studied": "the molecule itself, in a table of a 1977 paper, though a later review says it has no pKa because it is never charged",
+          "source": "hilleB",
+          "quote": "Benzocaine 2.6 41 41 41 41 oleyl alcohol"
         },
         "mac": {
           "value": "does not apply",
@@ -11180,66 +11159,55 @@
           ]
         },
         "metabolism": {
-          "value": "hydrolysed mainly by plasma cholinesterases to inactive metabolites",
+          "value": "split mostly by esterases in plasma and less in the liver",
           "unit": "-",
-          "studied": "Cetacaine label action section, written for the ester anaesthetics in the product rather than for benzocaine alone",
-          "source": "dmCet",
-          "quote": "ultimately be metabolized (primarily by plasma cholinesterases) to inert metabolites"
+          "studied": "statement on the UK label of a mouth gel, for anesthetics of the ester type",
+          "source": "benUk",
+          "quote": "Anaesthetics of the ester type are hydrolysed by esterases in the plasma and, to a lesser extent, in the liver."
         },
         "elimination": {
-          "value": "urinary excretion of the metabolites",
+          "value": "breakdown products leave in urine",
           "unit": "-",
-          "studied": "Cetacaine label action section, written for the product rather than for benzocaine alone",
+          "studied": "label statement on Cetacaine, for the three drugs in it together",
           "source": "dmCet",
-          "quote": "which are excreted in the urine."
+          "quote": "ultimately be metabolized (primarily by plasma cholinesterases) to inert metabolites which are excreted in the urine."
         },
         "target": {
-          "value": "voltage-gated sodium channel; the uncharged molecule binds the closed channel, with a half-blocking concentration of 0.2 mM at -70 mV",
+          "value": "voltage-gated sodium channels, mainly closed ones",
           "unit": "-",
-          "studied": "batrachotoxin-modified sodium currents in GH3 cells under voltage clamp, at -70 mV and at +50 mV",
+          "studied": "sodium channels of GH3 cells treated with batrachotoxin, in the laboratory",
           "source": "wang94",
-          "quote": "At -70 mV, the concentration of benzocaine that inhibits 50% of BTX-modified Na+ currents in GH3 cells (IC50) is 0.2 mM",
-          "also": [
-            {
-              "source": "wang94",
-              "quote": "neutral benzocaine binds preferentially with BTX-modified Na+ channels in a closed state"
-            }
-          ],
-          "note": [
-            "the labels say only that local anaesthetics block nerve conduction: \"These agents act by reversibly blocking nerve conduction.\""
-          ]
+          "quote": "neutral benzocaine binds preferentially with BTX-modified Na+ channels in a closed state"
         }
       },
       "organs": {
         "heart": {
-          "value": "rapid heart rate listed as a sign of methaemoglobinaemia",
+          "value": "fast heartbeat as a sign of methemoglobinemia",
           "unit": "-",
-          "studied": "over-the-counter benzocaine 20 percent label, methemoglobinemia warning, signs to stop use for",
-          "source": "dmBenz",
-          "quote": "rapid heart rate",
           "direction": "organ",
-          "note": [
-            "the label gives this only as one of the listed signs of methaemoglobinaemia; it prints no cardiac pharmacology"
-          ]
+          "studied": "warning on the label of a 20% solution for the mouth",
+          "source": "dmBenz",
+          "quote": "rapid heart rate"
         },
         "lungs": {
-          "value": "methaemoglobinaemia reduces the oxygen the blood carries; shortness of breath is a listed sign",
+          "value": "shortness of breath as a sign of methemoglobinemia",
           "unit": "-",
-          "studied": "over-the-counter benzocaine 20 percent label, methemoglobinemia warning",
+          "direction": "organ",
+          "studied": "warning on the label of a 20% solution for the mouth",
           "source": "dmBenz",
-          "quote": "that must be treated promptly because it reduces the amount of oxygen carried in blood.",
+          "quote": "shortness of breath",
           "also": [
             {
               "source": "dmBenz",
-              "quote": "shortness of breath"
+              "quote": "it reduces the amount of oxygen carried in blood"
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "brain": {
-          "value": "headache, dizziness or lightheadedness listed as signs of methaemoglobinaemia",
+          "value": "headache and dizziness as signs of methemoglobinemia",
           "unit": "-",
-          "studied": "over-the-counter benzocaine 20 percent label, methemoglobinemia warning, signs to stop use for",
+          "direction": "organ",
+          "studied": "warning on the label of a 20% solution for the mouth",
           "source": "dmBenz",
           "quote": "dizziness or lightheadedness",
           "also": [
@@ -11247,39 +11215,35 @@
               "source": "dmBenz",
               "quote": "headache"
             }
-          ],
-          "direction": "organ",
-          "note": [
-            "the label prints no central nervous system pharmacology; these are listed signs of methaemoglobinaemia"
           ]
         },
         "liver": {
           "value": "not found",
+          "direction": "drug",
           "note": [
-            "no benzocaine label prints a statement on hepatic impairment; the field is simply omitted"
-          ],
-          "direction": "drug"
+            "No statement on liver disease found in seven US and UK labels."
+          ]
         },
         "kidney": {
           "value": "not found",
+          "direction": "drug",
           "note": [
-            "no benzocaine label prints a statement on renal impairment; the field is simply omitted"
-          ],
-          "direction": "drug"
+            "No statement on kidney disease found in seven US and UK labels."
+          ]
         },
         "uterus": {
-          "value": "advised against in early pregnancy, with fetal safety not established",
+          "value": "safety for the unborn child not established, so use in early pregnancy is avoided",
           "unit": "-",
-          "studied": "Cetacaine label use in pregnancy section; the statement is the three-drug product's, not benzocaine's alone",
+          "direction": "pregnancy",
+          "studied": "label statement on Cetacaine, a mixture with butamben and tetracaine",
           "source": "dmCet",
-          "quote": "Cetacaine should not be used during early pregnancy",
+          "quote": "Safe use of Cetacaine has not been established with respect to possible adverse effects upon fetal development.",
           "also": [
             {
               "source": "dmCet",
-              "quote": "Safe use of Cetacaine has not been established with respect to possible adverse effects upon fetal development."
+              "quote": "Cetacaine should not be used during early pregnancy"
             }
-          ],
-          "direction": "pregnancy"
+          ]
         }
       }
     },
@@ -12005,24 +11969,32 @@
     {
       "id": "esmolol",
       "fields": {
-        "onset": {
-          "value": "Rapid",
-          "unit": "-",
-          "studied": "Intravenous",
-          "source": "rx4",
-          "quote": "-selective (cardioselective) adrenergic receptor blocking agent with rapid onset, a very short duration of action, and no significant intrinsic sympathomimetic or membrane stabilizing activity at"
+        "iv_bolus_onset": {
+          "value": "2",
+          "unit": "minutes",
+          "studied": "start of the slowing of the heart in 12 healthy volunteers",
+          "route": "Intravenous",
+          "source": "krumpl17",
+          "quote": "the onset of significant heart rate reduction occurred earlier in response to landiolol (1 min) than in response to esmolol (2 min).",
+          "also": [
+            {
+              "source": "krumpl17",
+              "quote": "with 12 healthy subjects (7 women and 5 men"
+            }
+          ]
         },
         "duration": {
           "value": "Substantial recovery 10 to 20 minutes after infusion stops",
           "unit": "-",
-          "studied": "Beta blockade",
+          "studied": "recovery from beta blockade, US label, people studied not named",
+          "route": "Intravenous infusion",
           "source": "rx4",
           "quote": "After termination of infusion, substantial recovery from beta blockade is observed in 10‑20 minutes."
         },
         "half_life": {
           "value": "About 9 minutes",
           "unit": "-",
-          "studied": "After intravenous infusion",
+          "studied": "elimination half-life after an intravenous infusion, US label, people studied not named",
           "source": "rx4",
           "quote": "Its elimination half-life after intravenous infusion is approximately 9 minutes.",
           "compare": {
@@ -12035,15 +12007,9 @@
         "clearance": {
           "value": "20",
           "unit": "L/kg/h",
-          "studied": "Total body clearance, approximate",
+          "studied": "total body clearance, approximate, US label, people studied not named",
           "source": "rx4",
-          "quote": "Total body clearance in man was found to be about 20 L/kg/hr, which is greater than cardiac output; thus the metabolism of esmolol is not",
-          "disagree": [
-            {
-              "source": "esmUK",
-              "quote": "The total clearance is 285 ml/kg/minute; this is independent of the circulation of the liver or any other organ."
-            }
-          ],
+          "quote": "Total body clearance in man was found to be about 20 L/kg/hr, which is greater than cardiac output",
           "compare": {
             "n": 333.33,
             "unit": "mL/kg/min",
@@ -12054,7 +12020,7 @@
         "volume_of_distribution": {
           "value": "3.4",
           "unit": "L/kg",
-          "studied": "UK injection label",
+          "studied": "UK label, people studied not named",
           "source": "esmUK",
           "quote": "The volume of distribution is 3.4 l/kg.",
           "compare": {
@@ -12067,7 +12033,7 @@
         "protein_binding": {
           "value": "55%",
           "unit": "-",
-          "studied": "Human plasma",
+          "studied": "human plasma protein, US label",
           "source": "rx4",
           "quote": "BREVIBLOC injection has been shown to be 55% bound to human plasma protein, while the acid metabolite is only 10% bound.",
           "compare": {
@@ -12080,7 +12046,7 @@
         "pka": {
           "value": "not found",
           "note": [
-            "No pKa found for this use in the Brevibloc label."
+            "No pKa found in the US label, in two UK labels or on PubChem."
           ]
         },
         "mac": {
@@ -12098,82 +12064,100 @@
         "metabolism": {
           "value": "Enzymes in red blood cells split the ester bond",
           "unit": "-",
-          "studied": "Human blood",
+          "studied": "US label, human blood",
           "source": "rx4",
-          "quote": "of the ester linkage, chiefly by the esterases in the cytosol of red blood cells and not by plasma cholinesterases or red cell membrane acetylcholinesterase."
+          "quote": "chiefly by the esterases in the cytosol of red blood cells and not by plasma cholinesterases or red cell membrane acetylcholinesterase."
         },
         "elimination": {
-          "value": "Less than 2% unchanged in urine",
+          "value": "less than 2% unchanged in urine, 73 to 88% as an acid product within 24 hours",
           "unit": "-",
-          "studied": "Brevibloc label",
+          "studied": "after an intravenous infusion, US label, people studied not named",
           "source": "rx4",
-          "quote": "Consistent with the high rate of blood-based metabolism of esmolol, less than 2% of the drug is excreted unchanged in the urine."
+          "quote": "less than 2% of the drug is excreted unchanged in the urine.",
+          "also": [
+            {
+              "source": "rx4",
+              "quote": "Within 24 hours of the end of infusion, the acid metabolite of esmolol in urine accounts for approximately 73-88% of the dosage."
+            }
+          ]
         },
         "target": {
-          "value": "Mainly beta 1 receptors",
+          "value": "mainly beta 1 adrenergic receptors, blocker",
           "unit": "-",
-          "studied": "Heart muscle",
+          "studied": "mechanism in the US label",
           "source": "rx4",
-          "quote": "BREVIBLOC injection inhibits the beta 1 receptors located chiefly in cardiac muscle, but this preferential effect is not absolute and at higher doses it begins"
+          "quote": "BREVIBLOC injection inhibits the beta 1 receptors located chiefly in cardiac muscle"
         }
       },
       "organs": {
         "heart": {
-          "value": "Slows the heart at rest and during exercise",
+          "value": "slows at rest and during exercise",
           "unit": "-",
-          "studied": "Healthy volunteers",
+          "direction": "organ",
+          "studied": "healthy volunteers",
           "source": "rx4",
-          "quote": "beta blocking activity of BREVIBLOC injection, showing reduction in heart rate at rest and during exercise, and attenuation of isoproterenol-induced increases in heart rate.",
-          "direction": "organ"
-        },
-        "lungs": {
-          "value": "No significant increase in airway resistance versus placebo",
-          "unit": "-",
-          "studied": "Ten patients with mild asthma",
-          "source": "rx4",
-          "quote": "The relative cardioselectivity of BREVIBLOC injection was demonstrated in 10 mildly asthmatic patients.",
+          "quote": "showing reduction in heart rate at rest and during exercise",
           "also": [
             {
               "source": "rx4",
-              "quote": "Infusions of BREVIBLOC injection 100, 200 and 300 mcg/kg/min produced no significant increases in specific airway resistance compared to placebo."
+              "quote": "Clinical pharmacology studies in normal volunteers"
             }
-          ],
-          "direction": "organ"
+          ]
+        },
+        "lungs": {
+          "value": "no significant increase in airway resistance compared with placebo",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "10 patients with mild asthma, intravenous infusion",
+          "source": "rx4",
+          "quote": "demonstrated in 10 mildly asthmatic patients.",
+          "also": [
+            {
+              "source": "rx4",
+              "quote": "produced no significant increases in specific airway resistance compared to placebo."
+            }
+          ]
         },
         "brain": {
-          "value": "Dizziness with low blood pressure",
+          "value": "blood flows less fast through the brain on waking than with placebo",
           "unit": "-",
-          "studied": "Patients with low blood pressure",
-          "source": "rx4",
-          "quote": "The hypotension was symptomatic (mainly hyperhidrosis or dizziness) in about 12% of patients, and therapy was discontinued in about 11% of patients, about half of",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "30 neurosurgical patients, infusion from the end of anesthesia",
+          "source": "grillo03",
+          "quote": "CBFV, COe, and heart rate were significantly lower in the esmolol group.",
+          "also": [
+            {
+              "source": "grillo03",
+              "quote": "Thirty neurosurgical patients were included in a prospective, randomized, double-blinded study comparing esmolol, a short-acting beta-blocker, and a placebo."
+            }
+          ]
         },
         "liver": {
-          "value": "Red blood cells break down esmolol even with liver impairment",
+          "value": "no special precautions, since red blood cells break the drug down",
           "unit": "-",
-          "studied": "Hepatic impairment section",
+          "direction": "drug",
+          "studied": "patients with liver impairment, US label",
           "source": "rx4",
-          "quote": "BREVIBLOC injection is metabolized by red-blood cell esterases [see Clinical Pharmacology (12) ].",
-          "direction": "drug"
+          "quote": "No special precautions are necessary in patients with hepatic impairment because BREVIBLOC injection is metabolized by red-blood cell esterases"
         },
         "kidney": {
-          "value": "Similar plasma levels with and without kidney failure",
+          "value": "similar blood levels with and without kidney failure",
           "unit": "-",
-          "studied": "Dialysis patients and controls after four hours",
+          "direction": "drug",
+          "studied": "patients on dialysis and people with normal kidneys after a 4-hour infusion",
           "source": "rx4",
-          "quote": "of esmolol are similar in subjects with normal renal function and in patients with ESRD on dialysis.",
-          "direction": "drug"
+          "quote": "the plasma concentrations of esmolol are similar in subjects with normal renal function and in patients with ESRD on dialysis."
         },
         "uterus": {
-          "value": "Slow fetal heart rate reported",
+          "value": "slow heart in the fetus reported",
           "unit": "-",
-          "studied": "Late pregnancy or delivery",
+          "direction": "pregnancy",
+          "studied": "use in late pregnancy, labor or delivery, US label",
           "source": "rx4",
-          "quote": "delivery has been reported to cause fetal bradycardia, which continued after termination of drug infusion.",
-          "direction": "pregnancy"
+          "quote": "during labor or delivery has been reported to cause fetal bradycardia, which continued after termination of drug infusion."
         }
       },
-      "plain": "Red blood cells break down esmolol. Very little leaves the body unchanged in urine.",
+      "plain": "Esmolol slows a fast heart for a short time. Enzymes in red blood cells break it down, so the effect fades soon after the infusion stops.",
       "name": "Esmolol",
       "class": "Beta blocker",
       "route": "Intravenous"
@@ -12184,23 +12168,25 @@
         "onset": {
           "value": "Within minutes",
           "unit": "-",
-          "studied": "Blood pressure during constant infusion",
+          "studied": "first fall in blood pressure at a constant rate, US label, people studied not named",
+          "route": "Intravenous infusion",
           "source": "rx5",
           "quote": "With constant infusion, blood pressure begins to fall within minutes."
         },
         "duration": {
           "value": "Half the effect wears off in about 30 minutes",
           "unit": "-",
-          "studied": "After stopping the infusion",
+          "studied": "after the infusion stops, US label, people studied not named",
+          "route": "Intravenous infusion",
           "source": "rx5",
-          "quote": "Drug Discontinuation and Transition to an Oral Antihypertensive Agent Discontinuation of infusion is followed by a 50% offset of action in about 30 minutes."
+          "quote": "Discontinuation of infusion is followed by a 50% offset of action in about 30 minutes."
         },
         "half_life": {
           "value": "14.4 hours, terminal",
           "unit": "-",
-          "studied": "Detectable only after prolonged infusions",
+          "studied": "last phase, seen only after long infusions, US label, people studied not named",
           "source": "rx5",
-          "quote": "and a slow terminal phase (γ-half-life of 14.4 hours) that can only be detected after long-term infusions.",
+          "quote": "a slow terminal phase (γ-half-life of 14.4 hours) that can only be detected after long-term infusions.",
           "compare": {
             "n": 14.4,
             "unit": "hours",
@@ -12211,9 +12197,9 @@
         "clearance": {
           "value": "0.4",
           "unit": "L/h/kg",
-          "studied": "Plasma",
+          "studied": "total plasma clearance after an infusion, US label, people studied not named",
           "source": "rx5",
-          "quote": "Total plasma clearance (Cl) is 0.4 L/hr•kg, and the apparent volume of distribution (V d ) using a non-compartment model is 8.3 L/kg.",
+          "quote": "Total plasma clearance (Cl) is 0.4 L/hr•kg",
           "compare": {
             "n": 6.67,
             "unit": "mL/kg/min",
@@ -12224,9 +12210,9 @@
         "volume_of_distribution": {
           "value": "8.3",
           "unit": "L/kg",
-          "studied": "Apparent volume",
+          "studied": "apparent volume after an infusion, US label, people studied not named",
           "source": "rx5",
-          "quote": "Total plasma clearance (Cl) is 0.4 L/hr•kg, and the apparent volume of distribution (V d ) using a non-compartment model is 8.3 L/kg.",
+          "quote": "the apparent volume of distribution (V d ) using a non-compartment model is 8.3 L/kg.",
           "compare": {
             "n": 8.3,
             "unit": "L/kg",
@@ -12237,7 +12223,7 @@
         "protein_binding": {
           "value": "Over 95%",
           "unit": "-",
-          "studied": "Human plasma",
+          "studied": "human plasma, US label",
           "source": "rx5",
           "quote": "Nicardipine is highly protein bound (>95%) in human plasma over a wide concentration range.",
           "compare": {
@@ -12248,7 +12234,7 @@
         "pka": {
           "value": "not found",
           "note": [
-            "No pKa found for this use in the Cardene IV label."
+            "No pKa found in four US labels or on PubChem."
           ]
         },
         "mac": {
@@ -12266,27 +12252,33 @@
         "metabolism": {
           "value": "Liver enzymes CYP2C8, CYP2D6 and CYP3A4",
           "unit": "-",
-          "studied": "Intravenous",
+          "studied": "US label",
           "source": "rx5",
-          "quote": "Metabolism and Excretion CARDENE I.V. has been shown to be rapidly and extensively metabolized by the hepatic cytochrome P450 enzymes, CYP2C8, 2D6, and 3A4."
+          "quote": "rapidly and extensively metabolized by the hepatic cytochrome P450 enzymes, CYP2C8, 2D6, and 3A4."
         },
         "elimination": {
           "value": "49% of radioactivity in urine and 43% in feces within 96 hours",
           "unit": "-",
-          "studied": "Labeled intravenous drug with oral nicardipine",
+          "studied": "people also taking the drug per os every 8 hours, given a radioactive intravenous dose, US label",
           "source": "rx5",
-          "quote": "30 mg dose given every 8 hours, 49% of the radioactivity was recovered in the urine and 43% in the feces within 96 hours."
+          "quote": "After coadministration of a radioactive intravenous dose of CARDENE I.V. with an oral 30 mg dose given every 8 hours",
+          "also": [
+            {
+              "source": "rx5",
+              "quote": "49% of the radioactivity was recovered in the urine and 43% in the feces within 96 hours."
+            }
+          ]
         },
         "target": {
           "value": "Calcium channels in muscle",
           "unit": "-",
-          "studied": "Heart and blood vessels",
+          "studied": "muscle of the heart and blood vessels, US label",
           "source": "rx5",
-          "quote": "12 CLINICAL PHARMACOLOGY 12.1 Mechanism of Action Nicardipine inhibits the transmembrane influx of calcium ions into cardiac muscle and smooth muscle without changing serum calcium",
+          "quote": "Nicardipine inhibits the transmembrane influx of calcium ions into cardiac muscle and smooth muscle",
           "also": [
             {
               "source": "rx5",
-              "quote": "The contractile processes of cardiac muscle and vascular smooth muscle are dependent upon the movement of extracellular calcium ions into these cells through specific ion"
+              "quote": "through specific ion channels."
             }
           ]
         }
@@ -12295,59 +12287,53 @@
         "heart": {
           "value": "Heart rate rose by 5 beats a minute on average",
           "unit": "-",
-          "studied": "Postoperative hypertension trial",
+          "direction": "organ",
+          "studied": "patients with high pressure after surgery, infusion",
           "source": "nicPost",
-          "quote": "A reflex mean increase in heart rate of 5 bpm was seen in patients treated with IV nicardipine.",
-          "direction": "organ"
+          "quote": "A reflex mean increase in heart rate of 5 bpm was seen in patients treated with IV nicardipine."
         },
         "lungs": {
           "value": "Fluid in the lungs reported",
           "unit": "-",
-          "studied": "Treatment during preterm labor",
+          "direction": "organ",
+          "studied": "women treated intravenously during preterm labor",
           "source": "rx5",
-          "quote": "Adverse events in women treated with intravenous nicardipine during pre-term labor include pulmonary edema, dyspnea, hypoxia, hypotension, tachycardia, headache, and phlebitis at site of injection.",
-          "direction": "organ"
+          "quote": "Adverse events in women treated with intravenous nicardipine during pre-term labor include pulmonary edema, dyspnea, hypoxia"
         },
         "brain": {
           "value": "Headache in 15%",
           "unit": "-",
-          "studied": "Cardene IV label",
+          "direction": "organ",
+          "studied": "144 patients in two placebo-controlled trials of the infusion",
           "source": "rx5",
-          "quote": "( 5.5 ) ADVERSE REACTIONS Most common adverse reactions: are headache (15%), hypotension (6%), tachycardia (4%) and nausea/vomiting (5%).",
-          "direction": "organ"
+          "quote": "Adverse Event Cardene I.V. (N=144) Placebo (N=100) Body as a Whole Headache, n (%) 21 (15) 2 (2)"
         },
         "liver": {
           "value": "Longer half-life in severe liver disease",
           "unit": "-",
-          "studied": "Oral nicardipine",
+          "direction": "drug",
+          "studied": "patients with severe liver disease, treatment per os",
           "source": "rx5",
-          "quote": "In a clinical study with oral nicardipine in patients with severe liver disease, plasma concentrations were elevated and the half-life was prolonged [see Warnings and",
-          "direction": "drug"
+          "quote": "with oral nicardipine in patients with severe liver disease, plasma concentrations were elevated and the half-life was prolonged"
         },
         "kidney": {
           "value": "Lower systemic clearance",
           "unit": "-",
-          "studied": "Moderate kidney impairment",
+          "direction": "drug",
+          "studied": "patients with hypertension and moderate kidney impairment, infusion",
           "source": "rx5",
-          "quote": "Renal Function When CARDENE I.V. was given to mild to moderate hypertensive patients with moderate degrees of renal impairment, significant reduction in glomerular filtration rate",
-          "also": [
-            {
-              "source": "rx5",
-              "quote": "A significantly lower systemic clearance and higher area under the curve (AUC) were observed."
-            }
-          ],
-          "direction": "drug"
+          "quote": "moderate renal impairment, a significantly lower systemic clearance and higher area under the curve (AUC) was observed."
         },
         "uterus": {
           "value": "Crosses the placenta",
           "unit": "-",
-          "studied": "Pregnancy",
+          "direction": "pregnancy",
+          "studied": "pregnant women, US label",
           "source": "rx5",
-          "quote": "Fetal/Neonatal Adverse Reactions Nicardipine crosses the placenta.",
-          "direction": "pregnancy"
+          "quote": "Nicardipine crosses the placenta."
         }
       },
-      "plain": "The slow final phase of elimination was measurable only after long infusions.",
+      "plain": "Nicardipine widens arteries and so lowers high blood pressure. About half of the effect is gone 30 minutes after an infusion stops, and the rest fades more slowly.",
       "name": "Nicardipine",
       "class": "Hypotensive agent",
       "route": "Intravenous infusion"
@@ -13445,6 +13431,541 @@
       },
       "class": "Opioid",
       "route": "Intravenous"
+    },
+    {
+      "id": "procaine",
+      "name": "Procaine",
+      "plain": "Procaine, once sold as Novocain, numbs a small area or a nerve for about an hour. It is broken down in the blood within minutes, and allergy is its best-known drawback.",
+      "fields": {
+        "onset": {
+          "value": "about 2 to 5",
+          "unit": "minutes",
+          "studied": "label statement on Novocain without epinephrine, 0.25 to 2% solutions injected for infiltration or nerve block",
+          "route": "Infiltration and nerve block",
+          "source": "labNov",
+          "quote": "the time of onset for sensory block ranging from about two to five minutes"
+        },
+        "duration": {
+          "value": "about 1",
+          "unit": "hour",
+          "studied": "label statement on Novocain, 0.25 to 2% solutions injected for infiltration or nerve block",
+          "route": "Infiltration and nerve block",
+          "source": "labNov",
+          "quote": "will normally provide anesthesia which is adequate for one hour."
+        },
+        "half_life": {
+          "value": "7.69 ± 0.99",
+          "unit": "minutes",
+          "studied": "12 women under anesthesia for removal of the womb, after an infusion",
+          "route": "Intravenous",
+          "source": "pcInf",
+          "quote": "an elimination half-life (t1/2 beta) of 7.69 +/- 0.99 minutes at both infusion rates.",
+          "also": [
+            {
+              "source": "pcInf",
+              "quote": "We studied 12 women undergoing hysterectomy during N2O-O2 and narcotic anesthesia."
+            }
+          ]
+        },
+        "clearance": {
+          "value": "80 ± 10 at a slower infusion and 40 ± 10 at a faster one",
+          "unit": "mL/kg/min",
+          "studied": "12 women under anesthesia for removal of the womb, six at each rate",
+          "route": "Intravenous",
+          "source": "pcInf",
+          "quote": "total body clearance 0.08 +/- 0.01 L/kg/min.",
+          "also": [
+            {
+              "source": "pcInf",
+              "quote": "the total body clearance 0.04 +/- 0.01 L/kg/min."
+            }
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "0.79 ± 0.14 at a slower infusion and 0.34 ± 0.07 at a faster one",
+          "unit": "L/kg at steady state",
+          "studied": "12 women under anesthesia for removal of the womb, six at each rate",
+          "route": "Intravenous",
+          "source": "pcInf",
+          "quote": "the volume of distribution at steady-state was 0.79 +/- 0.14 L/kg",
+          "also": [
+            {
+              "source": "pcInf",
+              "quote": "the volume of distribution at steady-state 0.34 +/- 0.07 L/kg"
+            }
+          ]
+        },
+        "protein_binding": {
+          "value": "6",
+          "unit": "percent bound",
+          "studied": "label statement, Germany, with binding to red blood cells counted in",
+          "source": "procainDE",
+          "quote": "Die Eiweißbindung wurde einschließlich der Erythrozyten-Bindung zu 6 % bestimmt."
+        },
+        "pka": {
+          "value": "9.1",
+          "unit": "-",
+          "studied": "the hydrochloride at 25°C, on the German label",
+          "source": "procainDE",
+          "quote": "Der pKa-Wert für Procainhydrochlorid liegt bei 25°C bei 9,1."
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Local anesthetic, not an inhaled gas."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Local anesthetic, not an inhaled gas."
+          ]
+        },
+        "metabolism": {
+          "value": "split by plasma cholinesterase into aminobenzoic acid and diethylaminoethanol",
+          "unit": "-",
+          "studied": "label statement on Novocain",
+          "source": "labNov",
+          "quote": "is rapidly hydrolyzed by plasma cholinesterase to para-aminobenzoic acid and diethylaminoethanol."
+        },
+        "elimination": {
+          "value": "breakdown products in urine, less than 2% of the dose unchanged",
+          "unit": "-",
+          "studied": "label statement on Novocain",
+          "source": "labNov",
+          "quote": "less than 2% of the administered dose is recovered unchanged in the urine."
+        },
+        "target": {
+          "value": "voltage-gated sodium channels",
+          "unit": "-",
+          "studied": "statement on the German label",
+          "source": "procainDE",
+          "quote": "wodurch Ionenkanäle, besonders Natriumkanäle blockiert werden."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "conduction, force and excitability fall at toxic levels, little change at usual ones",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "label statement on Novocain",
+          "source": "labNov",
+          "quote": "toxic blood concentrations depress cardiac conduction and excitability",
+          "also": [
+            {
+              "source": "labNov",
+              "quote": "changes in cardiac conduction, excitability, refractoriness, contractility, and peripheral vascular resistance are minimal."
+            }
+          ]
+        },
+        "lungs": {
+          "value": "breathing may stop at toxic levels or after an injection into the spinal fluid by mistake",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "label statement on Novocain",
+          "source": "labNov",
+          "quote": "may result in underventilation or apnea"
+        },
+        "brain": {
+          "value": "moods from euphoria to dysphoria and false perceptions, with fast waves on the brain tracing",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "31 people given intravenous doses, 24 of them with a psychiatric disorder",
+          "source": "pcLimb",
+          "quote": "Dose-related cognitive and sensory distortions and illusions were observed; affective experiences ranged widely from euphoric to dysphoric.",
+          "also": [
+            {
+              "source": "pcLimb",
+              "quote": "31 subjects (7 with affective disorders, 17 with borderline personality disorder, and 7 healthy normal volunteers)."
+            }
+          ]
+        },
+        "liver": {
+          "value": "half-life of the breakdown up to 2.3 minutes, against 0.84",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "people with liver failure, on the German label",
+          "source": "procainDE",
+          "quote": "beträgt 0,84 Minuten",
+          "also": [
+            {
+              "source": "procainDE",
+              "quote": "ist bei Leberinsuffizienz auf bis zu 2,3 Minuten verlängert."
+            }
+          ]
+        },
+        "kidney": {
+          "value": "half-life of the breakdown 1.4 minutes, against 0.84",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "people with damaged kidneys, on the German label",
+          "source": "procainDE",
+          "quote": "beträgt 0,84 Minuten",
+          "also": [
+            {
+              "source": "procainDE",
+              "quote": "bei Patienten mit Nierenschäden 1,4 Minuten"
+            }
+          ]
+        },
+        "uterus": {
+          "value": "pressure in the womb rises with concentration",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "wombs of pigs that were not pregnant, in the laboratory",
+          "source": "pcPig",
+          "quote": "A dose-dependent increase in intrauterine pressure (IUP) in the isthmus and corpus uteri was observed after the administration of the ester-LA procaine",
+          "also": [
+            {
+              "source": "pcPig",
+              "quote": "contractility in non-pregnant swine uteri."
+            }
+          ]
+        }
+      },
+      "class": "Local anesthetic",
+      "route": "Injected"
+    },
+    {
+      "id": "cocaine",
+      "name": "Cocaine",
+      "plain": "Cocaine numbs the lining of the nose and narrows its vessels before a procedure. It works fast, lasts half an hour or longer, and can strain the heart and cause addiction.",
+      "fields": {
+        "onset": {
+          "value": "works rapidly",
+          "unit": "-",
+          "studied": "label statement on Numbrino, 4% cocaine on pads against the lining of the nose, without an added vasoconstrictor",
+          "route": "On the lining of the nose",
+          "source": "cocNumb",
+          "quote": "topical anesthesia develops rapidly"
+        },
+        "duration": {
+          "value": "30 minutes or longer",
+          "unit": "-",
+          "studied": "label statement on Numbrino, 4% cocaine on pads against the lining of the nose, without an added vasoconstrictor",
+          "route": "On the lining of the nose",
+          "source": "cocNumb",
+          "quote": "persists for 30 minutes or longer"
+        },
+        "half_life": {
+          "value": "mean 1.0 to 1.7",
+          "unit": "hours",
+          "studied": "healthy adults, Goprelto, 4% cocaine on pads in the nose",
+          "route": "Intranasal",
+          "source": "cocGop",
+          "quote": "The mean elimination half-life of cocaine was 1.0 to 1.7 hours",
+          "also": [
+            {
+              "source": "cocGop",
+              "quote": "assessed in 74 healthy adult subjects across 4 studies."
+            }
+          ]
+        },
+        "clearance": {
+          "value": "23",
+          "unit": "mL/kg/min",
+          "studied": "people given cocaine intravenously, as reported in a review",
+          "route": "Intravenous",
+          "source": "drakeCoc",
+          "quote": "a total clearance of 23 ml/min/kg."
+        },
+        "volume_of_distribution": {
+          "value": "about 2",
+          "unit": "L/kg",
+          "studied": "statement from published studies on the Numbrino label",
+          "source": "cocNumb",
+          "quote": "Its volume of distribution is approximately 2 L/kg."
+        },
+        "protein_binding": {
+          "value": "about 84 to 92",
+          "unit": "percent bound",
+          "studied": "human plasma, statement from published studies on the Numbrino and Goprelto labels",
+          "source": "cocNumb",
+          "quote": "Cocaine has been described in literature as approximately 84-92% bound to human plasma proteins."
+        },
+        "pka": {
+          "value": "8.6",
+          "unit": "-",
+          "studied": "the molecule itself, in a table of a review",
+          "source": "navOld",
+          "quote": "Cocaine ester 8.6"
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Local anesthetic, not an inhaled gas."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Local anesthetic, not an inhaled gas."
+          ]
+        },
+        "metabolism": {
+          "value": "split by esterases of the liver and by cholinesterase in the blood, with a small part changed by CYP3A4 into active norcocaine",
+          "unit": "-",
+          "studied": "statement from published studies on the Numbrino label",
+          "source": "cocNumb",
+          "quote": "is N-demethylated by the CYP3A4 enzyme system to produce the active metabolite, norcocaine.",
+          "also": [
+            {
+              "source": "cocNumb",
+              "quote": "ecgonine methyl ester (major, but inactive metabolite) by plasma butyrylcholinesterase and hepatic carboxylesterase-2."
+            }
+          ]
+        },
+        "elimination": {
+          "value": "breakdown products in urine, less than 5% unchanged",
+          "unit": "-",
+          "studied": "statement from published studies on the Numbrino label",
+          "source": "cocNumb",
+          "quote": "Cocaine is excreted almost exclusively in the urine, as metabolites. Only a minor fraction of cocaine is eliminated unchanged in the urine (<5%)."
+        },
+        "target": {
+          "value": "voltage-gated sodium channels, and the uptake of norepinephrine and dopamine",
+          "unit": "-",
+          "studied": "statement on the UK label",
+          "source": "cocUk",
+          "quote": "inhibiting the permeability of the cell membrane to sodium ions during depolarisation",
+          "also": [
+            {
+              "source": "cocUk",
+              "quote": "blocking the re-uptake of noradrenaline and dopamine."
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "rate 12 beats a minute higher than with placebo",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "32 healthy people, 4% solution on pads in the nose",
+          "source": "cocNumb",
+          "quote": "The mean placebo corrected change from baseline heart rate (90% two-sided upper confidence interval) are 12 (14) bpm and 20 (22) bpm",
+          "also": [
+            {
+              "source": "cocNumb",
+              "quote": "in 32 healthy subjects."
+            }
+          ]
+        },
+        "lungs": {
+          "value": "faster and shallower breathing at higher doses, no change at low ones",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "statement on the UK label",
+          "source": "cocUk",
+          "quote": "Low doses of cocaine in humans do not change respiratory rate or depth",
+          "also": [
+            {
+              "source": "cocUk",
+              "quote": "a CNS mediated increase in respiratory rate and decrease in tidal volume is described."
+            }
+          ]
+        },
+        "brain": {
+          "value": "restlessness, euphoria and a lower threshold for seizures",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "statement on the UK label",
+          "source": "cocUk",
+          "quote": "Seizures can occur, perhaps due to lowering of the seizure threshold",
+          "also": [
+            {
+              "source": "cocUk",
+              "quote": "restlessness, excitement, euphoria"
+            }
+          ]
+        },
+        "liver": {
+          "value": "clearance less than half of normal",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "nine people with moderate liver disease, Goprelto in the nose",
+          "source": "cocGop",
+          "quote": "In moderately impaired subjects (n=9)",
+          "also": [
+            {
+              "source": "cocGop",
+              "quote": "the clearance was reduced by more than half"
+            }
+          ]
+        },
+        "kidney": {
+          "value": "levels slightly higher",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "people with severe kidney disease, Goprelto in the nose",
+          "source": "cocGop",
+          "quote": "mean AUC and Cmax were slightly higher in subjects with severe renal impairment"
+        },
+        "uterus": {
+          "value": "blood flow falls and the fetus gets less oxygen",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "five pregnant sheep given intravenous doses",
+          "source": "cocEwe",
+          "quote": "decreases in uterine blood flow.",
+          "also": [
+            {
+              "source": "cocEwe",
+              "quote": "Five pregnant ewes and their singleton fetuses"
+            },
+            {
+              "source": "cocEwe",
+              "quote": "These responses were accompanied by marked fetal hypoxemia, hypertension, and tachycardia."
+            }
+          ]
+        }
+      },
+      "class": "Local anesthetic",
+      "route": "Nasal (Goprelto)"
+    },
+    {
+      "id": "cinchocaine",
+      "name": "Cinchocaine",
+      "plain": "Cinchocaine numbs sore skin in hemorrhoid ointments, where one US carton claims up to 8 hours. It is no longer sold in the US for spinal anesthesia, and few measurements of it in people were found.",
+      "fields": {
+        "onset": {
+          "value": "rapid, with no figure given",
+          "unit": "-",
+          "studied": "label statement on a UK ointment with hydrocortisone",
+          "route": "On the skin",
+          "source": "dibUniO",
+          "quote": "Cinchocaine has a rapid onset of action and is also long lasting."
+        },
+        "duration": {
+          "value": "up to 8",
+          "unit": "hours",
+          "studied": "claim on the carton of a US 1% ointment, Nupercainal, 2016",
+          "route": "On the skin",
+          "source": "dibNup",
+          "quote": "LONGEST LASTING INGREDIENT UP TO 8 HOURS"
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "A case report gives about 11 hours without saying who was measured, and a study in rats found 11.2 hours. No figure measured in people was found."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "No clearance found in five US and UK labels, a review or searches for papers on its blood levels."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No volume of distribution found in five US and UK labels, a review or searches for papers on its blood levels."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No figure found in five US and UK labels, a review or a search for papers on its binding to protein."
+          ]
+        },
+        "pka": {
+          "value": "8.8",
+          "unit": "-",
+          "studied": "table in a review of 2022, which lists the drug among the esters",
+          "source": "navOld",
+          "quote": "Dibucaine ester 8.8"
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Local anesthetic, not an inhaled gas."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Local anesthetic, not an inhaled gas."
+          ]
+        },
+        "metabolism": {
+          "value": "changed into several products, with an alcohol among the main ones in people",
+          "unit": "-",
+          "studied": "urine of rats, rabbits and people",
+          "source": "dibMan",
+          "quote": "M-8 and M-4 in man.",
+          "also": [
+            {
+              "source": "dibMan",
+              "quote": "others were identified as the 2'-hydroxyethoxy product (M-8, alcohol)"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "breakdown products leave in urine",
+          "unit": "-",
+          "studied": "urine of rats, rabbits and people",
+          "source": "dibMan",
+          "quote": "A total of ten basic metabolites other than dibucaine were detected in the urine samples of three species"
+        },
+        "target": {
+          "value": "sodium channels",
+          "unit": "-",
+          "studied": "statement in a study of brain slices from people and mice",
+          "source": "dibNeo",
+          "quote": "a local amide anesthetic and sodium channel blocker"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "dangerous rhythm after the drug was swallowed",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "one child who survived",
+          "source": "dibNel",
+          "quote": "a potentially fatal dibucaine-induced wide-complex arrhythmia in a child"
+        },
+        "lungs": {
+          "value": "breathing failed after the drug was swallowed",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "a child of three who died, reported in 1955",
+          "source": "dibuTox",
+          "quote": "The child succumbed after suffering severe respiratory and circulatory failure."
+        },
+        "brain": {
+          "value": "seizures at lower doses than with lidocaine",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "report on three children who died after swallowing it",
+          "source": "dibDay",
+          "quote": "Compared with lidocaine, substantially lower doses of dibucaine may result in seizures, dysrhythmias, and death."
+        },
+        "liver": {
+          "value": "said to split the absorbed drug, together with plasma",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "label statement on a UK ointment that calls the drug an ester there",
+          "source": "dibUniO",
+          "quote": "Following absorption, it is hydrolysed by esterases in the plasma and liver."
+        },
+        "kidney": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No statement on kidney disease found in five US and UK labels, a monograph or a review."
+          ]
+        },
+        "uterus": {
+          "value": "safety in pregnancy not established",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "statement in a monograph on the ointment",
+          "source": "dibuMono",
+          "quote": "Safety and efficacy not established in pregnant women."
+        }
+      },
+      "class": "Local anesthetic",
+      "route": "Once spinal, now on the skin"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -13530,7 +14051,6 @@
     "dejgaard89",
     "labNor",
     "labPhe",
-    "labVas",
     "labAtr2",
     "kanto81",
     "kamimori90",
@@ -13548,7 +14068,6 @@
     "labMiv",
     "labNbx",
     "dmTtc",
-    "labTtcOph",
     "dmMepDent",
     "burm97",
     "dmEmla",
@@ -13722,6 +14241,35 @@
     "polNow",
     "citNow",
     "artiNow",
-    "artiGate"
+    "artiGate",
+    "labVaso",
+    "dunser01",
+    "choSY13",
+    "solis92",
+    "krumpl17",
+    "grillo03",
+    "labNov",
+    "pcInf",
+    "procainDE",
+    "pcLimb",
+    "pcPig",
+    "cocNumb",
+    "cocGop",
+    "drakeCoc",
+    "cocUk",
+    "cocEwe",
+    "tetEye",
+    "tetKov",
+    "tetUk",
+    "hilleB",
+    "benUk",
+    "dibUniO",
+    "dibNup",
+    "dibuTox",
+    "dibMan",
+    "dibNeo",
+    "dibNel",
+    "dibDay",
+    "dibuMono"
   ]
 }

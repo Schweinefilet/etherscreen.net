@@ -279,6 +279,12 @@ const DRUGS = [
   dose: `
     For nasal procedures in adults, a doctor places two soaked pads in each side of the nose.
     The most for one procedure is 160 mg or 3 mg/kg.
+    Each pad holds 40 mg and stays in place for up to 20 minutes.
+
+    The dose runs from 40 to 160 mg, depending on the area and the procedure.
+    Each side of the nose takes one or two pads of 1 mL each for up to 20 minutes, and the total stays within 3 mg/kg.
+
+    The most in all is 1.5 mg/kg, and one spray holds 13 mg.
   `,
   disagree: `
     The Australian Society of Anaesthetists dates Richard Willstätter’s synthesis to 1898.
@@ -301,7 +307,7 @@ const DRUGS = [
   },
   sources: [
     "stovHist", "asa", "greshamLocal", "redmanCoc", "cocNow", "gopApproval", "gopLabel", "drakeCoc", "whoEml",
-    "pc446220", "sh42022774"
+    "pc446220", "sh42022774", "cocGop", "cocNumb", "cocUk"
   ]
 },
 {
@@ -327,6 +333,18 @@ const DRUGS = [
   dose: `
     For numbing a small area, 350 to 600 mg was considered a safe total for a single dose.
     The usual total in one treatment was not to go over 1,000 mg.
+
+    The most is 15 mg/kg.
+
+    Up to 200 mL of the 0.5% solution, 100 mL of the 1% solution or 50 mL of the 2% solution, within the same usual total of 1,000 mg.
+    The 2% solution is usually kept for blocks that need only 10 to 25 mL.
+
+    Each wheal takes up to 10 mg.
+    The most in one day is 500 mg in tissue that takes the drug up fast.
+    On the head, neck and genitals the most in one day is 200 mg.
+
+    Patients got 100 mg intrathecally, in one trial as a 10% solution diluted with spinal fluid.
+    In a trial of 62 patients there the same 100 mg went in with 0.3 mg of epinephrine or with salt water.
   `,
   disagree: `
     A dissertation from Hamburg puts Braun’s first trials in patients in 1904.
@@ -350,7 +368,7 @@ const DRUGS = [
   },
   sources: [
     "brownRegional", "reigstadLocal", "einhornHall", "rscProcaine", "asa", "labNov", "hofmannDiss",
-    "holmdahl", "biscop00", "procainDE", "whoEml", "pc4914", "sh27592116", "sh32316479"
+    "holmdahl", "biscop00", "procainDE", "whoEml", "pc4914", "sh27592116", "sh32316479", "pcSpLid", "pcSpEpi"
   ]
 },
 {
@@ -3031,6 +3049,15 @@ const DRUGS = [
   dose: `
     For shock after heart surgery in adults, 0.03 to 0.1 units per minute intravenously.
     For septic shock, 0.01 to 0.07 units per minute intravenously.
+    The infusion starts at the lower figure for each kind of shock and goes up by 0.005 units per minute every 10 to 15 minutes until the pressure reaches its target.
+    Once the target has held for 8 hours without catecholamines such as norepinephrine, the rate comes down by 0.005 units per minute every hour as tolerated.
+
+    The infusion starts at 0.01 units per minute intravenously and may go up every 15 to 20 minutes to 0.03 units per minute.
+    Higher rates are kept for emergencies, because they can kill tissue in the gut and skin and raise the risk of cardiac arrest.
+
+    A dose of 20 units, diluted, may be infused intravenously over 15 minutes.
+
+    The dose is 5 to 20 units subcutaneously or intramuscularly every four hours.
   `,
   spec: {
     short: "AVP, VP",
@@ -3043,7 +3070,10 @@ const DRUGS = [
     who: "Not on the 2025 list",
     formula: "C46H65N15O12S2"
   },
-  sources: ["labVaso", "vasoRev", "vasoPrice", "landry97", "whoEml", "pc644077", "sh43181548", "sh42524721"]
+  sources: [
+    "labVaso", "vasoRev", "vasoPrice", "landry97", "whoEml", "pc644077", "sh43181548", "sh42524721",
+    "vasoBax", "ukArgi", "seEmp"
+  ]
 },
 {
   id: "atropine", name: "Atropine", cls: "ach", year: 1831, yearIs: "first made as pure crystals",
@@ -3778,8 +3808,21 @@ const DRUGS = [
     Enzymes in the blood break it down.
   `,
   dose: `
+    For the perineum alone, 5 mg.
     For spinal anesthesia of the perineum and legs, 10 mg.
     For anesthesia up to the lower edge of the ribs, 15 to 20 mg, but more than 15 mg is rarely needed.
+    For a saddle block in vaginal delivery, 2 to 5 mg in dextrose.
+    The solution goes in at about 1 mL every 5 seconds.
+
+    One drop in the eye, repeated as needed.
+
+    Two sprays of 0.2 mL go into the nostril 4 to 5 minutes apart, and each spray holds 6 mg of tetracaine.
+    A third spray may follow if the tooth is not numb 10 minutes after the second.
+
+    Two sprays of 0.2 mL, 4 to 5 minutes apart, without a third.
+
+    The amount follows the area, from 1 g of cream for 2 square inches to 53 g for 62 square inches.
+    It stays on for 20 to 30 minutes before a filler injection or pulsed dye laser, and for 60 minutes before a tattoo is removed by laser.
   `,
   spec: {
     short: "TTC, TC",
@@ -3794,7 +3837,8 @@ const DRUGS = [
     form: "Given as the hydrochloride salt. The base is drawn."
   },
   sources: [
-    "asa", "mather", "tetraLab", "tetraPat", "whoEml", "tetraTns", "pc5411", "sh41698916", "sh27362370"
+    "asa", "mather", "tetraLab", "tetraPat", "whoEml", "tetraTns", "pc5411", "sh41698916", "sh27362370",
+    "dmTtc", "tetEye", "tetKov", "tetPli"
   ]
 },
 {
@@ -3836,8 +3880,25 @@ const DRUGS = [
   },
   sources: [
     "dibuTox", "miller", "dibuPat", "asa", "roeCourt", "dibuMono", "labLid", "dibuFda", "bupHist", "whoEml",
-    "pc3025", "sh32567452", "sh41118453"
-  ]
+    "pc3025", "sh32567452", "sh41118453", "dibRug", "dibSch", "dibUniO", "dibUniS", "dibShrib", "dibRob",
+    "dibHira", "dibMich", "dibIwa"
+  ],
+  dose: `
+    The ointment goes on the sore area up to three or four times a day.
+
+    A thin layer goes on twice a day.
+    On the first day it may go on three or four times for faster relief.
+
+    A small amount of the ointment goes on morning and evening and after each bowel movement.
+    Of the suppositories, each with 5 mg of cinchocaine, one goes in morning and evening and after each bowel movement.
+
+    For prostate surgery through the urethra, one group in a trial of 1986 got 1.5 mL of the 0.5% solution in 6% dextrose.
+    In an Australian trial of 1989, one group of patients in good health or with mild illness got 2 mL of the 0.5% solution.
+    Sixty patients in a Japanese study of 1995 each got 7.2 mg intrathecally.
+
+    One group of women in the Glasgow trial got 2 mL of the 0.5% solution in 6% dextrose.
+    In the Japanese trial the injection was 2 mL of a 0.3% solution.
+  `
 },
 {
   id: "chloroprocaine", name: "Chloroprocaine", cls: "loc", year: 1952, yearIs: "first clinical report",
@@ -4106,8 +4167,26 @@ const DRUGS = [
   },
   sources: [
     "rscProcaine", "noorden", "ritsertDb", "ritsertPz", "guayMeth", "priloCdc", "benzoTee", "benzoFda18",
-    "benzoChannel", "whoEml", "pc2337", "sh39074333"
-  ]
+    "benzoChannel", "whoEml", "pc2337", "sh39074333", "benHur", "benSpray", "benCep", "benTooth", "dmCet",
+    "benDerm", "benRect"
+  ],
+  dose: `
+    The gel goes on the sore spot, stays for at least 1 minute and is spat out, up to 4 times a day.
+
+    It is used up to 4 times a day.
+
+    One lozenge of 15 mg dissolves slowly in the mouth, and another may follow every 2 hours.
+
+    A piece of gel the size of a pea goes into the cavity up to 4 times a day.
+
+    A spray lasts about one second or less, and one of a full second gives about 200 mg of the mixture, with 28 mg of benzocaine in it.
+    Spraying for more than two seconds is contraindicated.
+    The liquid is applied as 200 mg, about 0.2 mL, and more than 400 mg is contraindicated.
+
+    It is sprayed on the skin no more than 3 to 4 times a day.
+
+    Products of 5 to 20% go on the sore area up to 6 times a day.
+  `
 },
 {
   id: "etidocaine", name: "Etidocaine", cls: "loc", year: 1974, yearIs: "first clinical report found",
@@ -4346,8 +4425,19 @@ const DRUGS = [
     A trial in 2000 tested esmolol and [[drug-nicardipine|nicardipine]] separately and together at intubation.
   `,
   works: "It blocks mainly beta 1 receptors in heart muscle and slows the heart.",
-  dose: "For immediate control of a fast heart rate or high blood pressure during or after surgery, 1 mg/kg over 30 seconds, followed if needed by 150 micrograms/kg/min.",
-  sources: ["nicEsm", "rx4", "esmInt", "pc59768", "sh30234542"]
+  dose: `
+    For immediate control of a fast heart rate or high blood pressure during or after surgery, 1 mg/kg over 30 seconds, followed if needed by 150 micrograms/kg/min.
+    For gradual control, 500 micrograms/kg over 1 minute, then 50 micrograms/kg/min for 4 minutes, with further steps according to the response.
+    An infusion above 200 micrograms/kg/min is not recommended for a fast heart rate, while high blood pressure may need 250 to 300 micrograms/kg/min.
+
+    The infusion starts at 50 micrograms/kg/min for 4 minutes and may go up in steps to 100, 150 and 200 micrograms/kg/min.
+    Each of the first three steps may begin with 500 micrograms/kg over 1 minute.
+    The infusion may run for up to 48 hours.
+
+    A single intravenous injection of 80 mg goes in over 15 to 30 seconds, followed by 150 micrograms/kg/min, which may rise to 300 micrograms/kg/min.
+    On waking, 500 micrograms/kg/min for 4 minutes is followed by 300 micrograms/kg/min.
+  `,
+  sources: ["nicEsm", "rx4", "esmInt", "pc59768", "sh30234542", "ukBrevi"]
 },
 {
   id: "nicardipine", name: "Nicardipine", cls: "hyp", year: 1988, yearIs: "approved in the US",
@@ -4377,8 +4467,20 @@ const DRUGS = [
     Nicardipine blocks calcium entry into muscle cells.
     It acts more strongly on the walls of blood vessels than on heart muscle.
   `,
-  dose: "For short-term control of high blood pressure in adults when oral treatment is not feasible and the patient is not taking oral nicardipine, the initial intravenous infusion is 5 mg/hour.",
-  sources: ["rx5", "nicPost", "nicTrial", "nicEsm", "pc4474", "sh28820038"]
+  dose: `
+    For short-term control of high blood pressure in adults when treatment per os is not feasible and the patient is not taking nicardipine per os, the initial intravenous infusion is 5 mg/hour.
+    If the pressure is still too high, the rate goes up by 2.5 mg/hour every 15 minutes, or every 5 minutes for a faster fall, to at most 15 mg/hour.
+    Once rapid steps have brought the pressure to its goal, the rate comes down to 3 mg/hour.
+    After a stop for a pressure that was falling too low or a heart that was speeding up, the infusion may restart at 3 to 5 mg/hour once the pressure is stable.
+
+    An infusion of 0.5 mg/hour matches 20 mg per os every 8 hours, 1.2 mg/hour matches 30 mg, and 2.2 mg/hour matches 40 mg.
+
+    Each vial of 25 mg goes into 240 mL of a suitable fluid, which gives 0.1 mg/mL.
+
+    For angina and for high blood pressure the capsules start at 20 mg three times a day, and 20 to 40 mg three times a day has been effective.
+    When the liver works very poorly, a start of 20 mg twice a day is suggested.
+  `,
+  sources: ["rx5", "nicPost", "nicTrial", "nicEsm", "pc4474", "sh28820038", "nicFres", "nicVial", "nicCap"]
 },
 {
   id: "ketorolac", name: "Ketorolac", cls: "oth", year: 1987, yearIs: "postoperative trial",

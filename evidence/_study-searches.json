@@ -1,1 +1,32 @@
-{}
+{
+ "benzocaine": {
+  "populations.kidney": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=113cdb83-0fdd-40f2-8ee6-b771dca99713&type=display",
+    "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=255fba91-6357-4414-ad23-a18694ef886b&type=display",
+    "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=941e36dd-d8d0-4e5c-8585-10e8f06bf8f0&type=display",
+    "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2347f0b8-d463-422d-8583-65624d9a1a91&type=display",
+    "dmCet",
+    "https://www.medicines.org.uk/emc/product/1229/smpc",
+    "https://pubmed.ncbi.nlm.nih.gov/2293213/"
+   ],
+   "why": "Looked for how kidney disease changes benzocaine or its safety in six labels and in a search of titles on its absorption and breakdown. No statement was found."
+  }
+ },
+ "cinchocaine": {
+  "populations.kidney": {
+   "on": "2026-12-31",
+   "opened": [
+    "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f23c8cd1-98f9-41cd-84d4-cf01c2ede29a&type=display",
+    "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=bcf33951-d3a4-46c5-b208-56adc0011047&type=display",
+    "https://www.medicines.org.uk/emc/product/283/smpc",
+    "https://www.medicines.org.uk/emc/product/1718/smpc",
+    "https://www.medicines.org.uk/emc/product/1599/smpc",
+    "dibuMono",
+    "dibuTox"
+   ],
+   "why": "Looked for how kidney disease changes cinchocaine or its safety in five labels, a monograph, a review and a search of titles. No statement was found."
+  }
+ }
+}

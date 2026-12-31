@@ -73,8 +73,8 @@ export function parse(src, name = 'form') {
         if (m[1] === 'field') Object.assign(at, { unit: p[1], studied: p[2] });
         else Object.assign(at, { unit: '-', direction: p[1], studied: p[2] });
         for (const extra of p.slice(3)) {
-          const e = extra.match(/^(route|context|compare|why)=(.+)$/);
-          if (!e) oops('after the third part only route=, context=, compare= and why=');
+          const e = extra.match(/^(route|context|compare|why|print)=(.+)$/);
+          if (!e) oops('after the third part only route=, context=, compare=, why= and print=');
           else at[e[1]] = e[2];
         }
       }
@@ -202,7 +202,10 @@ async function check(p, d) {
         if (!v.studied) bad.push(`${w}: say who was studied`);
       }
       for (const c of v.source ? [v, ...(v.also ?? [])] : []) await quote(w, c, 25);
-      for (const s of [v.value, v.unit, v.studied, v.context, v.note, v.route].flatMap(t => plainRoute(t))) bad.push(`${w}: ${s}`);
+      for (const s of [v.value, v.unit, v.studied, v.context, v.note, v.route, v.print].flatMap(t => plainRoute(t))) bad.push(`${w}: ${s}`);
+      // The printed wording may move the unit but never bring in a number
+      const digits = t => String(t ?? '').match(/\d+(?:[.,]\d+)*/g) ?? [], held = digits([v.value, v.unit].join(' '));
+      if (v.print && (digits(v.print).some(n => !held.includes(n)) || digits(v.value).some(n => !digits(v.print).includes(n)))) bad.push(`${w}: print= has other numbers than the value`);
       if (v.source && ![v, ...(v.also ?? [])].some(c => 'AB'.includes(keys[c.source]?.[2] ?? '-'))) bad.push(`${w}: needs a grade A or B source`);
       for (const s of style([v.value, v.note].filter(Boolean).join(' ').replace(/\b(?:mL|L)\/(?:kg|min|h)\b(?:\/(?:min|h|kg))?/g, 'volume'))) if (/dose/.test(s)) bad.push(`${w}: ${s}`);
     }
@@ -240,10 +243,12 @@ function numbers(x, d) {
   let T = readFileSync(file, 'utf8');
   const forget = k => (T = T.split('\n').filter(l => !l.startsWith(`    "${x.id}.${k}":`)).join('\n'));
   for (const k of x.drops) { delete it.fields[k]; delete it.organs[k]; forget(k); }
-  const added = [];
+  const added = [], printed = [];
   for (const v of x.fields) {
-    const { group, key, note, compare, why, ...rest } = v;
+    const { group, key, note, compare, why, print, ...rest } = v;
     forget(key);
+    // An organ with nothing found still needs its heading in the table
+    if (group === 'organs' && missing(v)) rest.direction ??= { liver: 'drug', kidney: 'drug', uterus: 'pregnancy' }[key] ?? 'organ';
     // A figure that only gets a better description keeps its place in Compare
     const kept = it[group][key]?.value === rest.value && it[group][key]?.unit === rest.unit && it[group][key].compare;
     it[group][key] = { ...rest, ...(note && { note: [note] }), ...(kept && { compare: kept }) };
@@ -253,6 +258,7 @@ function numbers(x, d) {
       const [n, unit, how] = compare.split(',').map(s => s.trim());
       it[group][key].compare = { n: +n, unit, converted: false, comparable: how ?? 'yes', ...(why && { why }) };
     }
+    if (print) printed.push(`    "${x.id}.${key}": ${q(print)},`);
     if (note && v.value !== 'does not apply') added.push(`    "${x.id}.${key}": ${q(note)},`);
   }
   const shape = (o, first) => Object.fromEntries([...first.filter(k => k in o), ...Object.keys(o).filter(k => !first.includes(k))].map(k => [k, o[k]]));
@@ -262,6 +268,7 @@ function numbers(x, d) {
   const S = load().SOURCES, cited = new Set([...N.sources, ...N.drugs.flatMap(y => ['fields', 'organs'].flatMap(g => Object.values(y[g]))).flatMap(v => [v, ...list(v.also), ...list(v.disagree), ...list(v.note)]).map(c => c?.source).filter(Boolean)]);
   const still = new Set(N.drugs.flatMap(y => ['fields', 'organs'].flatMap(g => Object.values(y[g]))).flatMap(v => [v, ...list(v.also), ...list(v.disagree), ...list(v.note)]).map(c => c?.source).filter(Boolean));
   importNumbers({ generated: N.generated, units: { weight_basis: N.weight_basis }, sources: Object.fromEntries([...cited].filter(k => still.has(k)).map(k => [k, S[k]])), drugs: N.drugs });
+  T = T.replace(/( {2}values: \{\n)/, (_, a) => a + printed.map(l => l + '\n').join(''));
   T = T.replace(/( {2}notes: \{\n)/, (_, a) => a + added.map(l => l + '\n').join(''));
   T = T.replace(/fingerprint: "\w+"/, () => `fingerprint: "${fingerprint(load().NUMBERS)}"`);
   writeFileSync(file, T);

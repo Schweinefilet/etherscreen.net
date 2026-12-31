@@ -19,11 +19,11 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | 8 | phenylephrine, ephedrine, norepinephrine, epinephrine | done, 277 rows checked, 20 imprecise and none wrong, corrected in [the batch log](reviews/batch-08.md) |
 | 9 | meperidine, methadone, buprenorphine, oliceridine | done, 306 rows checked, 1 wrong and 15 imprecise, corrected in [the batch log](reviews/batch-09.md) |
 | 10 | chloroprocaine, mepivacaine, prilocaine, articaine | done, 338 rows checked, 17 imprecise and none wrong, corrected in [the batch log](reviews/batch-10.md) |
-| 11 | tetracaine, benzocaine, procaine, cocaine, cinchocaine | being written |
-| 12 | vasopressin, esmolol, nicardipine | being written |
+| 11 | tetracaine, benzocaine, procaine, cocaine, cinchocaine | done, 353 rows checked, 25 imprecise and none wrong, corrected in [the batch log](reviews/batch-11.md) |
+| 12 | vasopressin, esmolol, nicardipine | done, 236 rows checked, 12 imprecise and none wrong, corrected in [the batch log](reviews/batch-12.md) |
 | 13 | ondansetron, dexamethasone, chlorpromazine, ketorolac, suzetrigine | being written |
-| 14 | nitrous, oxygen, xenon | |
-| 15 | dantrolene, lipid-emulsion, tranexamic-acid, oxytocin, magnesium-sulfate | |
+| 14 | nitrous, oxygen, xenon | being written |
+| 15 | dantrolene, lipid-emulsion, tranexamic-acid, oxytocin, magnesium-sulfate | being written |
 | 16 | thiopental, propanidid, physostigmine, edrophonium, pancuronium, gantacurium | |
 | 17 | ether, halothane, methoxyflurane, ethyl-chloride, enflurane | |
 | 18 | chloroform, cyclopropane, trichloroethylene, ethylene, divinyl-ether, fluroxene | |
@@ -44,7 +44,9 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **December 31, batch 10.** Gold 49/98. The spinal dose of prilocaine rests on the UK label for Prilotekal and not on a hospital series. Figures with several parts now have their unit after the first part, on seven pages. “See also” lists a page once. 16 gates passed with the browser on eight drugs, and the study and PK tests passed. No clinical review or release.
 
-**Next.** Review and add batches 11 to 13. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers beside them. Keep the remaining drugs in use ahead of limited, unconfirmed and former drugs.
+**December 31, batches 11 and 12.** Gold 57/98. Vasopressin has the lower ceiling of the Swedish text for Empressin beside the US label. The half-life of cinchocaine is under Not found. A form can now say how a figure is printed (`print=`), because adding a drug again had thrown away wording made by hand. Two quotes of ondansetron were repaired after its label was read again. 16 gates passed with the browser on these eight drugs, and the study and PK tests passed. No clinical review or release.
+
+**Next.** Review and add batches 13 to 15. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers beside them. Keep the remaining drugs in use ahead of limited, unconfirmed and former drugs.
 
 **December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.
 
