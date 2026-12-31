@@ -112,7 +112,7 @@ export function setup(c, { news, countries }) {
     return {
       path: '',
       title: '',
-      desc: 'The ultimate anesthesiology site.',
+      desc: 'Anything anesthesia. An anesthesiology reference.',
       active: '',
       scripts: ['home.js'],
       ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'etherscreen.net', url: SITE + '/' }],

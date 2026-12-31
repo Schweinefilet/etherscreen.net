@@ -251,7 +251,7 @@ These win over GOAL.md.
 
 1. Standard doses are allowed in the `dose` part of a drug, each on a grade A source. How a drug works goes in `works`.
 2. The nurse in `case-murphey` and the girl in `case-sudbury` stay unnamed everywhere: text, titles, sources and addresses.
-3. The line under the site name and the site description are “The ultimate anesthesiology site.” and nothing more.
+3. The line under the site name is “Anything anesthesia.” and nothing more (December 31, 2026). The site description adds only “An anesthesiology reference.”, so that searches for the word still find the site.
 4. No quips, no catchphrases, no paragraphs on how careful the site is.
 5. `live` is the public site. Push there only when the owner asks for a release.
 6. The header is settled. Leave `js/drape.js` and the drape tools alone. It is a simulation and a path tracer, no AI picture.

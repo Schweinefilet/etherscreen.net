@@ -306,7 +306,7 @@ export function card(title, section) {
   const foot = 500; // the last line of the title stands this far down, above the seam
   if (home) {
     put(title, 124, LEFT, 268, ink);
-    put('The ultimate anesthesiology site.', 32, LEFT + 5, 428, ink);
+    put('Anything anesthesia.', 32, LEFT + 5, 428, ink);
   } else {
     const size = wrap(title, 92, W - 2 * LEFT).length <= 3 ? 92 : 62,
       lines = wrap(title, size, W - 2 * LEFT).slice(0, 5),
