@@ -120,6 +120,18 @@
    "why": "Looked for anything on the kidneys. The report of 1937 speaks only of the liver, and no study of kidney function under it was found."
   }
  },
+ "edrophonium": {
+  "populations.liver": {
+   "on": "2026-12-31",
+   "opened": [
+    "labEnlon",
+    "https://pubmed.ncbi.nlm.nih.gov/4197878/",
+    "https://pubmed.ncbi.nlm.nih.gov/4397758/",
+    "morris81"
+   ],
+   "why": "Looked for the effect of liver disease on edrophonium in people. The pages opened give a label without a figure, two studies of bile whose abstracts are not shown and a study in surgical patients."
+  }
+ },
  "etidocaine": {
   "populations.kidney": {
    "on": "2026-12-31",
@@ -142,6 +154,29 @@
     "https://pubmed.ncbi.nlm.nih.gov/13716626/"
    ],
    "why": "Looked for its use in children and in older people. Three papers on children are listed in PubMed with their titles alone, and none of them can be read."
+  }
+ },
+ "physostigmine": {
+  "populations.liver": {
+   "on": "2026-12-31",
+   "opened": [
+    "labPhys",
+    "https://www.drugs.com/ppa/physostigmine.html",
+    "https://pubmed.ncbi.nlm.nih.gov/33534264/",
+    "https://pubmed.ncbi.nlm.nih.gov/10101633/",
+    "https://pubmed.ncbi.nlm.nih.gov/2870892/"
+   ],
+   "why": "Looked for the effect of liver disease on physostigmine in people. The papers opened describe one woman with cirrhosis, a trial during liver surgery and rats, and none measured it."
+  },
+  "populations.kidney": {
+   "on": "2026-12-31",
+   "opened": [
+    "labPhys",
+    "https://www.drugs.com/ppa/physostigmine.html",
+    "https://pubmed.ncbi.nlm.nih.gov/3705906/",
+    "https://pubmed.ncbi.nlm.nih.gov/7554703/"
+   ],
+   "why": "Looked for kinetics or dosing with impaired kidneys. No figure was found in the label, the monograph or the two kinetic studies opened."
   }
  }
 }

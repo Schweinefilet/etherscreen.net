@@ -15364,6 +15364,541 @@
       },
       "class": "Inhaled agent",
       "route": "Inhaled"
+    },
+    {
+      "id": "pancuronium",
+      "name": "Pancuronium",
+      "plain": "Pancuronium relaxes the muscles for a long time and makes the heart beat faster. Its effect can last beyond the end of an operation.",
+      "fields": {
+        "onset": {
+          "value": "about 4",
+          "unit": "minutes until the twitch is gone",
+          "studied": "intubating dose under balanced anesthesia",
+          "route": "Intravenous",
+          "source": "labPan",
+          "quote": "The intubating dose of 0.1 mg/kg (balanced anesthesia) will effectively abolish twitch response within approximately 4 minutes;"
+        },
+        "duration": {
+          "value": "about 100",
+          "unit": "minutes to 25% twitch recovery",
+          "studied": "intubating dose under balanced anesthesia",
+          "route": "Intravenous",
+          "source": "labPan",
+          "quote": "time from injection to 25% recovery from this dose is approximately 100 minutes.",
+          "also": [
+            {
+              "source": "labPan",
+              "quote": "The intubating dose of 0.1 mg/kg (balanced anesthesia)"
+            }
+          ]
+        },
+        "half_life": {
+          "value": "89 to 161",
+          "unit": "minutes",
+          "studied": "range of reported elimination half-lives, US label",
+          "source": "labPan",
+          "quote": "The elimination half-life of pancuronium has been reported to range between 89–161 minutes."
+        },
+        "clearance": {
+          "value": "about 1.1 to 1.9",
+          "unit": "mL/kg/min",
+          "studied": "plasma clearance on the US label",
+          "source": "labPan",
+          "quote": "plasma clearance is approximately 1.1–1.9 mL/minute/kg."
+        },
+        "volume_of_distribution": {
+          "value": "241 to 280",
+          "unit": "mL/kg",
+          "studied": "US label",
+          "source": "labPan",
+          "quote": "The volume of distribution ranges from 241–280 mL/kg;"
+        },
+        "protein_binding": {
+          "value": "about 87",
+          "unit": "percent bound",
+          "studied": "US monograph, while two laboratory studies found far less",
+          "source": "ahfsPan",
+          "quote": "Approximately 87% (mainly γ-globulin; albumin to a lesser extent)."
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa in the US label, the AHFS monograph or the PubChem record."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Pancuronium is injected and does not produce anesthesia."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Pancuronium is injected, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "up to 25% may become a 3-hydroxy form with half the potency",
+          "unit": "-",
+          "studied": "US label",
+          "source": "labPan",
+          "quote": "As much as 25% of an injected dose may be recovered as 3-hydroxy metabolite, which is half as potent a blocking agent as pancuronium."
+        },
+        "elimination": {
+          "value": "about 40% in urine and 11% in bile",
+          "unit": "-",
+          "studied": "US label, pancuronium and its breakdown products together",
+          "source": "labPan",
+          "quote": "Approximately 40% of the total dose of pancuronium has been recovered in urine as unchanged pancuronium and its metabolites",
+          "also": [
+            {
+              "source": "labPan",
+              "quote": "and its metabolites while approximately 11% has been recovered in bile."
+            }
+          ]
+        },
+        "target": {
+          "value": "acetylcholine receptors of the motor end plate, blocked by competition",
+          "unit": "-",
+          "studied": "US label",
+          "source": "labPan",
+          "quote": "It acts by competing for cholinergic receptors at the motor end-plate."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "heart rate, mean pressure and output rise moderately",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients under halothane",
+          "source": "labPan",
+          "quote": "The most characteristic circulatory effects of pancuronium, studied under halothane anesthesia, are a moderate rise in heart rate, mean arterial pressure and cardiac output;"
+        },
+        "lungs": {
+          "value": "weakness or paralysis can stop breathing",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "block that outlasts the need for it",
+          "source": "labPan",
+          "quote": "This may vary from skeletal muscle weakness to profound and prolonged skeletal muscle paralysis resulting in respiratory insufficiency or apnea."
+        },
+        "brain": {
+          "value": "no known effect on consciousness",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "US label",
+          "source": "labPan",
+          "quote": "Pancuronium bromide has no known effect on consciousness, the pain threshold or cerebration."
+        },
+        "liver": {
+          "value": "half-life rose from 114 to 208 minutes",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "14 surgical patients with cirrhosis and 12 without liver disease",
+          "source": "panLiver",
+          "quote": "in the elimination half-life (T 1/2 beta) from 114 min to 208 min was observed in patients with cirrhosis.",
+          "also": [
+            {
+              "source": "panLiver",
+              "quote": "were measured in 14 surgical patients with cirrhosis and 12 patients free from liver disease undergoing abdominal surgery."
+            }
+          ]
+        },
+        "kidney": {
+          "value": "half-life doubles",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients with kidney failure, US label",
+          "source": "labPan",
+          "quote": "The elimination half-life is doubled, and the plasma clearance is reduced by approximately 60% in patients with renal failure."
+        },
+        "uterus": {
+          "value": "umbilical venous level 19% of the maternal level",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "seven women at cesarean section after succinylcholine",
+          "source": "panDailey",
+          "quote": "At delivery, the ratio of the drug concentration in umbilical venous blood to that in maternal venous blood",
+          "also": [
+            {
+              "source": "panDailey",
+              "quote": "was 0.11 +/- 0.02 for vecuronium and 0.19 +/- 0.03 for pancuronium."
+            },
+            {
+              "source": "panDailey",
+              "quote": "an intravenous injection of vecuronium (n = 11) or pancuronium (n = 7), 0.04 mg/kg, was given."
+            }
+          ]
+        }
+      },
+      "class": "Muscle relaxant",
+      "route": "Intravenous"
+    },
+    {
+      "id": "physostigmine",
+      "name": "Physostigmine",
+      "plain": "Physostigmine clears confusion caused by drugs that block acetylcholine. It works within minutes but wears off in about an hour, so the confusion can return.",
+      "fields": {
+        "onset": {
+          "value": "within minutes",
+          "unit": "-",
+          "studied": "reversal of anticholinergic symptoms, US label",
+          "route": "Intravenous",
+          "source": "labPhys",
+          "quote": "Dramatic reversal of the effects of anticholinergic symptoms can be expected in minutes after the intravenous administration of Physostigmine Salicylate Injection,"
+        },
+        "duration": {
+          "value": "about 45 to 60",
+          "unit": "minutes",
+          "studied": "US label, while a US monograph gives 30 minutes to 5 hours",
+          "source": "labPhys",
+          "quote": "The duration of action of Physostigmine Salicylate Injection is relatively short, approximately 45 to 60 minutes."
+        },
+        "half_life": {
+          "value": "22",
+          "unit": "minutes",
+          "studied": "surgical patients soon after the operation, elimination from plasma",
+          "route": "Intravenous",
+          "source": "physHartvig",
+          "quote": "distribution and plasma elimination half-lives were 2.3 and 22 min, respectively.",
+          "also": [
+            {
+              "source": "physHartvig",
+              "quote": "have been studied in surgical patients in the early postoperative period."
+            }
+          ]
+        },
+        "clearance": {
+          "value": "92.5",
+          "unit": "L/h",
+          "studied": "mean in surgical patients, range 47 to 163, while a study in Alzheimer’s disease found much more",
+          "source": "physHartvig",
+          "quote": "plasma clearance ranging from 47 to 163 l/h with a mean +/- s.d. of 92.5 +/- 37.7 l/h."
+        },
+        "volume_of_distribution": {
+          "value": "46.5",
+          "unit": "L",
+          "studied": "mean in surgical patients",
+          "source": "physHartvig",
+          "quote": "The volume of distribution was 46.5 +/- 19.2 l"
+        },
+        "protein_binding": {
+          "value": "29 to 43",
+          "unit": "percent bound",
+          "studied": "human plasma in the laboratory, more at higher drug levels",
+          "source": "physUnni",
+          "quote": "human plasma showed an increase in binding from 29% to 43% over a 50-fold increase in drug concentration."
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa in the US label, the AHFS monograph or the PubChem record."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Physostigmine is injected and is not an anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Physostigmine is injected, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "cholinesterases split it, and eseroline is one product",
+          "unit": "-",
+          "studied": "US monograph and an assay for human plasma",
+          "source": "ahfsPhys",
+          "quote": "Metabolized via hydrolysis by cholinesterases.",
+          "also": [
+            {
+              "source": "physPinder",
+              "quote": "novel HPLC assay for simultaneous determination of physostigmine and its metabolite eseroline"
+            }
+          ]
+        },
+        "elimination": {
+          "value": "very little leaves in urine",
+          "unit": "-",
+          "studied": "US monograph, which calls the route not fully understood",
+          "source": "ahfsPhys",
+          "quote": "Not fully elucidated; very small amounts excreted in urine."
+        },
+        "target": {
+          "value": "acetylcholinesterase, blocked reversibly",
+          "unit": "-",
+          "studied": "US label",
+          "source": "labPhys",
+          "quote": "Physostigmine Salicylate Injection inhibits the destructive action of acetylcholinesterase",
+          "also": [
+            {
+              "source": "labPhys",
+              "quote": "is a reversible anticholinesterase"
+            }
+          ]
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "can slow the heart",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "injection that is too fast, US label",
+          "source": "labPhys",
+          "quote": "Bradycardia and convulsions, if intravenous administration is too rapid."
+        },
+        "lungs": {
+          "value": "may narrow the airways",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "side effect listed in the US monograph",
+          "source": "ahfsPhys",
+          "quote": "Observe patient for evidence of bronchial constriction; perform cardiac monitoring.",
+          "also": [
+            {
+              "source": "ahfsPhys",
+              "quote": "lacrimation, b dyspnea, b bronchospasm."
+            }
+          ]
+        },
+        "brain": {
+          "value": "reverses delirium from blocked acetylcholine",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "87% of patients treated with it in a review of 52 poisonings",
+          "source": "physBurns",
+          "quote": "Physostigmine controlled agitation and reversed delirium in 96% and 87% of patients, respectively.",
+          "also": [
+            {
+              "source": "physBurns",
+              "quote": "We conducted a retrospective study of 52 consecutive patients"
+            }
+          ]
+        },
+        "liver": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No measurement in people with liver disease in the label, the AHFS monograph or the papers opened."
+          ]
+        },
+        "kidney": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No measurement in people with kidney disease in the label, the AHFS monograph or the papers opened."
+          ]
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "The US label says only that safe use in pregnancy has not been established."
+          ]
+        }
+      },
+      "class": "Relaxant reversal",
+      "route": "Intravenous or intramuscular"
+    },
+    {
+      "id": "edrophonium",
+      "name": "Edrophonium",
+      "plain": "Edrophonium restores muscle strength after some relaxants within about a minute. It works poorly against a deep block and can slow the heart.",
+      "fields": {
+        "onset": {
+          "value": "0.5 to 1",
+          "unit": "minute",
+          "studied": "first effect on the US label, while an intramuscular test in children takes two to ten minutes",
+          "route": "Intravenous",
+          "source": "labEnlon",
+          "quote": "Its effect is manifest within 30 to 60 seconds after injection and lasts an average of 10 minutes.",
+          "also": [
+            {
+              "source": "labEnlon",
+              "quote": "there is a delay of two to ten minutes before a reaction is noted."
+            }
+          ]
+        },
+        "duration": {
+          "value": "10",
+          "unit": "minutes",
+          "studied": "average on the US label, while a study under halothane found 66",
+          "route": "Intravenous",
+          "source": "labEnlon",
+          "quote": "Its effect is manifest within 30 to 60 seconds after injection and lasts an average of 10 minutes.",
+          "also": [
+            {
+              "source": "cronnelly82",
+              "quote": "was injected as an iv bolus in combination with atropine (0.5 mg)."
+            },
+            {
+              "source": "cronnelly82",
+              "quote": "the duration of antagonism by edrophonium (66 min) did not differ from neostigmine (76 min)"
+            }
+          ]
+        },
+        "half_life": {
+          "value": "56.6",
+          "unit": "minutes",
+          "studied": "elimination in seven surgical patients aged 27 to 57, while another study found 110",
+          "source": "edroMatteo",
+          "quote": "a prolonged elimination half-life (84.2 +/- 17 versus 56.6 +/- 16 min).",
+          "also": [
+            {
+              "source": "edroMatteo",
+              "quote": "in seven patients aged 76-87 yr and in seven patients aged 27-57 yr."
+            }
+          ]
+        },
+        "clearance": {
+          "value": "12.1",
+          "unit": "mL/kg/min",
+          "studied": "seven surgical patients aged 27 to 57",
+          "source": "edroMatteo",
+          "quote": "decreased plasma clearance (5.9 +/- 2 versus 12.1 +/- 4 mL.kg-1.min-1)",
+          "also": [
+            {
+              "source": "edroMatteo",
+              "quote": "in seven patients aged 76-87 yr and in seven patients aged 27-57 yr."
+            }
+          ],
+          "compare": {
+            "n": 12.1,
+            "unit": "mL/kg/min",
+            "converted": false,
+            "comparable": "yes"
+          }
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "No figure in the US label or in the abstracts of four kinetic studies."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "No figure in the US label, the PubChem record or the abstracts of four kinetic studies."
+          ]
+        },
+        "pka": {
+          "value": "not found",
+          "note": [
+            "No pKa in the US label or the PubChem record."
+          ]
+        },
+        "mac": {
+          "value": "does not apply",
+          "note": [
+            "Edrophonium is injected and is not an anesthetic."
+          ]
+        },
+        "blood_gas": {
+          "value": "does not apply",
+          "note": [
+            "Edrophonium is injected, not inhaled."
+          ]
+        },
+        "metabolism": {
+          "value": "a glucuronide appears in bile",
+          "unit": "-",
+          "studied": "Gunn rats, from the title of a 1973 paper, no human figure found",
+          "source": "edroGunn",
+          "quote": "Biliary excretion of 14 C-edrophonium and its glucuronide metabolite in Gunn rats."
+        },
+        "elimination": {
+          "value": "much of it through the kidneys",
+          "unit": "-",
+          "studied": "clearance 67% lower in patients without working kidneys",
+          "source": "edroKidney",
+          "quote": "had a significant increase in elimination half-life and a significant decrease (67%) in serum clearance",
+          "also": [
+            {
+              "source": "edroKidney",
+              "quote": "We conclude that absence of renal function decrease excretion of edrophonium"
+            }
+          ]
+        },
+        "target": {
+          "value": "acetylcholinesterase, blocked reversibly",
+          "unit": "-",
+          "studied": "study of patients tested for myasthenia gravis",
+          "source": "viennaEdro",
+          "quote": "Edrophonium is a short-acting, reversible acetylcholinesterase inhibitor that can rapidly improve myasthenic symptoms."
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "can slow for a moment",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "US label",
+          "source": "labEnlon",
+          "quote": "The transient bradycardia which sometimes occurs can be relieved by atropine sulfate."
+        },
+        "lungs": {
+          "value": "may bring phlegm and narrow the airways",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "reactions common to this kind of drug, US label",
+          "source": "labEnlon",
+          "quote": "Respiratory: Increased tracheobronchial secretions, laryngospasm, bronchiolar constriction, paralysis of muscles of respiration",
+          "also": [
+            {
+              "source": "labEnlon",
+              "quote": "The following reactions common to anticholinesterase agents may occur, although not all of these reactions have been reported with the administration of ENLON,"
+            }
+          ]
+        },
+        "brain": {
+          "value": "seizures are listed",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "reactions common to this kind of drug, US label",
+          "source": "labEnlon",
+          "quote": "CNS: Convulsions, dysarthria, dysphonia, dysphagia.",
+          "also": [
+            {
+              "source": "labEnlon",
+              "quote": "The following reactions common to anticholinesterase agents may occur, although not all of these reactions have been reported with the administration of ENLON,"
+            }
+          ]
+        },
+        "liver": {
+          "value": "not found",
+          "direction": "drug",
+          "note": [
+            "No measurement in people with liver disease in the US label or the papers opened."
+          ]
+        },
+        "kidney": {
+          "value": "clearance 67% lower and half-life longer",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "six patients having a transplant nephrectomy",
+          "source": "edroKidney",
+          "quote": "undergoing kidney transplant nephrectomy (n=6)",
+          "also": [
+            {
+              "source": "edroKidney",
+              "quote": "had a significant increase in elimination half-life and a significant decrease (67%) in serum clearance"
+            }
+          ]
+        },
+        "uterus": {
+          "value": "not found",
+          "direction": "pregnancy",
+          "note": [
+            "The US label says only that safety in pregnancy has not been established."
+          ]
+        }
+      },
+      "class": "Relaxant reversal",
+      "route": "Intravenous or intramuscular"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -15767,6 +16302,21 @@
     "iberXe08",
     "stevanovic17",
     "lenoxPt",
-    "oxTwice"
+    "oxTwice",
+    "labPan",
+    "ahfsPan",
+    "panLiver",
+    "panDailey",
+    "labPhys",
+    "physHartvig",
+    "physUnni",
+    "ahfsPhys",
+    "physPinder",
+    "physBurns",
+    "labEnlon",
+    "edroMatteo",
+    "edroGunn",
+    "edroKidney",
+    "viennaEdro"
   ]
 }

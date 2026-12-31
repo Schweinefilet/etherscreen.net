@@ -1129,7 +1129,15 @@ const DRUGS = [
   works: "Pancuronium blocks the receptors through which nerves tell muscles to contract.",
   dose: `
     At the start of an operation in adults, 0.04 to 0.1 mg/kg intravenously.
+    Later intravenous doses start at 0.01 mg/kg.
+
     For placing a breathing tube, 0.06 to 0.1 mg/kg.
+    Conditions are usually good enough for the tube within 2 to 3 minutes.
+
+    Beyond the first month of life, children need the same intravenous doses as adults.
+    Newborns first get an intravenous test dose of 0.02 mg/kg.
+
+    The dose is the same as for general surgery, also after succinylcholine for the breathing tube.
   `,
   spec: {
     short: "PB, PAN",
@@ -3543,6 +3551,12 @@ const DRUGS = [
   dose: `
     After anesthesia in adults, 0.5 to 1 mg intramuscularly or intravenously.
     Intravenously it is given no faster than 1 mg per minute.
+    If the response is not the one wanted, the dose may be repeated every 10 to 30 minutes.
+
+    The label gives 2 mg intramuscularly or slowly intravenously, allows a repeat for life-threatening signs, and sets a separate dose for children.
+
+    The dose is 0.02 mg/kg, and intravenously no more than 0.5 mg per minute.
+    It may be repeated every 5 to 10 minutes until it works or the total reaches 2 mg.
   `,
   spec: {
     short: "PHY",
@@ -3576,7 +3590,25 @@ const DRUGS = [
     A 2026 paper from Vienna says that the FDA discontinued the myasthenia test in 2018 over safety and false positive results, and that the drug is hard to get in many countries.
   `,
   works: "Edrophonium blocks the enzyme that breaks down acetylcholine, the messenger from nerve to muscle.",
-  dose: "To reverse a muscle relaxant in adults, 10 mg intravenously over 30 to 45 seconds, repeated as needed up to 40 mg.",
+  dose: `
+    To reverse a muscle relaxant, 10 mg intravenously over 30 to 45 seconds, repeated as needed up to 40 mg.
+
+    A 1981 study used 0.5 or 1 mg/kg intravenously.
+
+    Intravenously, 2 mg goes in over 15 to 30 seconds, and the other 8 mg only if there is no reaction after 45 seconds.
+    The test may be repeated after half an hour.
+    Intramuscularly the dose is 10 mg.
+    Someone who reacts strongly to that is tested again after half an hour with 2 mg intramuscularly.
+
+    Up to 75 pounds the first intravenous dose is 1 mg, and above that 2 mg.
+    Without a response after 45 seconds the intravenous dose can rise by 1 mg every 30 to 45 seconds, to 5 mg in the lighter group, and to 10 mg in heavier children.
+    For infants the label gives 0.5 mg.
+    Intramuscularly it is 2 mg up to 75 pounds and 5 mg above.
+
+    The dose is 1 to 2 mg intravenously.
+
+    An intravenous dose of 1 mg comes first, and another 1 mg may follow after a minute if the patient is no worse.
+  `,
   spec: {
     short: "EDR",
     family: "Cholinesterase inhibitor",
@@ -3590,7 +3622,7 @@ const DRUGS = [
   },
   sources: [
     "labEnlon", "fdaTensilon", "hunter52", "viennaEdro", "cronnelly82", "fdaEnlon", "whoEml", "pc3202",
-    "sh7887118"
+    "sh7887118", "morris81"
   ]
 },
 {

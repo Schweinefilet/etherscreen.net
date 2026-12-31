@@ -4,7 +4,7 @@
 // notes: the caveats, or why a figure is missing. studied: the Studied in column. rows: one row per route. routes: the route where the figure's own words would mislead. other: what another source says.
 // After a new import read every note again, then set the fingerprint that check.mjs prints.
 const NUMBER_TEXT = {
-  fingerprint: "97f9de5fe8c0",
+  fingerprint: "f491ba833d9b",
   values: {
     "curare.onset": "1.5 minutes in infants, 2.7 minutes in children and adolescents",
     "procaine.clearance": "80 ± 10 mL/kg/min at a slower infusion, 40 ± 10 at a faster one",
@@ -32,6 +32,16 @@ const NUMBER_TEXT = {
     "scopolamine.duration": "3 days for each patch",
   },
   notes: {
+    "edrophonium.volume_of_distribution": "No figure in the US label or in the abstracts of four kinetic studies.",
+    "edrophonium.protein_binding": "No figure in the US label, the PubChem record or the abstracts of four kinetic studies.",
+    "edrophonium.pka": "No pKa in the US label or the PubChem record.",
+    "edrophonium.liver": "No measurement in people with liver disease in the US label or the papers opened.",
+    "edrophonium.uterus": "The US label says only that safety in pregnancy has not been established.",
+    "physostigmine.pka": "No pKa in the US label, the AHFS monograph or the PubChem record.",
+    "physostigmine.liver": "No measurement in people with liver disease in the label, the AHFS monograph or the papers opened.",
+    "physostigmine.kidney": "No measurement in people with kidney disease in the label, the AHFS monograph or the papers opened.",
+    "physostigmine.uterus": "The US label says only that safe use in pregnancy has not been established.",
+    "pancuronium.pka": "No pKa in the US label, the AHFS monograph or the PubChem record.",
     "xenon.onset": "The reviews and trials that were opened call it fast and time the waking, and none of the abstracts gives a time to sleep.",
     "xenon.half_life": "The leaflets, a review and the trials that were opened report waking times and no half-life.",
     "xenon.clearance": "The leaflets, a review and the trials that were opened give no figure. The lungs clear the gas.",

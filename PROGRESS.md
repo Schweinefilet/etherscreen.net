@@ -27,7 +27,8 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | 16 | propanidid, althesin, rapacuronium, gantacurium | to write again. A safety check stopped the review of the cloud drafts, and those are not on this machine |
 | 17 | curare, gallamine, decamethonium, etidocaine, cyclopropane, trichloroethylene, fluroxene, divinyl-ether | done, 400 rows checked, 8 wrong and 49 imprecise, corrected in [the batch log](reviews/batch-17.md) |
 | 18 | ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine | to write again, as batch 16 |
-| 19 | pancuronium, physostigmine, edrophonium, thiopental, halothane, enflurane, ether, methoxyflurane, chloroform | being written |
+| 19 | pancuronium, physostigmine, edrophonium | done, 195 rows checked, 1 wrong and 12 imprecise, corrected in [the batch log](reviews/batch-19.md) |
+| 20 | thiopental, halothane, enflurane, ether, methoxyflurane, chloroform | being written |
 
 **December 30, batch 3.** Gold 20/98. Morphine and hydromorphone distinguish the preparations and routes behind their figures. The volume after a bolus of morphine and the apparent volume of alfentanil no longer stand for steady state. Alfentanil has a measured steady-state volume and a duration for a single bolus. Sufentanil has separate epidural and intravenous endpoints. The remifentanil table with midazolam needed its own values. The six pages link directly to the US National Helpline for substance use, with the evidence in their study ledgers. The study and PK tests passed. Inspected the six pages in Chromium. No clinical review or release.
 
@@ -53,7 +54,7 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **December 31, at the owner’s ask.** The README is now a short page for visitors, and the guide to the repo is `docs/MAINTAINING.md`. Gate 16 reads the guide. The box “Who gets an anesthesiologist” on the front page draws five other countries at each visit, one from each fifth of the list of 147 with a figure from the 2024 survey.
 
-**Next.** Review and add batch 19, then write batches 16 and 18. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers, `apply.py`, which puts a checker’s fixes into the forms, and `gate.sh` beside them. Then draw the last review of 80 claims.
+**Next.** Review and add batch 20, then write batches 16 and 18. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers, `apply.py`, which puts a checker’s fixes into the forms, and `gate.sh` beside them. Then draw the last review of 80 claims.
 
 **December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.
 

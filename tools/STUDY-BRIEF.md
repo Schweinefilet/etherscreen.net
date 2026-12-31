@@ -34,7 +34,7 @@ Ask every question propofol’s page answers. Do not match its length and never 
 
 ## Faults that checkers found before
 
-A dose without the condition the label ties to it. A duration of unconsciousness read as an onset. A “median” left out. “May”, “can” or “usually” dropped. An animal finding told as human. A drug given alongside and not named. A population not named. “Up to three such doses” that reads as one plus three. A quote with a period the page does not have. Look for these after the check says Gold, and read every sentence once more against its quotes. Keep the old dose sentences as `node tools/entry.mjs show drug-<id>` prints them, or use `corrected:`.
+A dose without the condition the label ties to it. A duration of unconsciousness read as an onset. A “median” left out. “May”, “can” or “usually” dropped. An animal finding told as human. A drug given alongside and not named. A population not named. “Up to three such doses” that reads as one plus three. A quote with a period the page does not have. “Sick” where the source counted nausea or vomiting. A figure for part of the group told as the whole. A “because” that the source does not give. A route that the source does not name. A pooled study whose drugs are not named. An abstract that the paper’s own table contradicts. An onset or duration without `route=`, which the page then guesses from the text. Look for these after the check says Gold, and read every sentence once more against its quotes. Keep the old dose sentences as `node tools/entry.mjs show drug-<id>` prints them, or use `corrected:`.
 
 ## Voice
 
