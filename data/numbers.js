@@ -505,7 +505,7 @@ const NUMBERS = {
       "plain": "Ketamine keeps the blood pressure and breathing going while it cuts off pain, so it is used in emergencies and in places with little equipment.",
       "fields": {
         "onset": {
-          "value": "3 to 4 minutes by muscle",
+          "value": "3 to 4 minutes",
           "unit": "to surgical anesthesia",
           "studied": "adults, 9 to 13 mg/kg intramuscularly",
           "source": "labKet",
@@ -523,7 +523,7 @@ const NUMBERS = {
           "quote": "The average amount required to produce 5 to 10 minutes of surgical anesthesia within 30 seconds following injection is 2 mg/kg."
         },
         "duration": {
-          "value": "12 to 25 minutes by muscle",
+          "value": "12 to 25 minutes",
           "unit": "of surgical anesthesia",
           "studied": "adults, 9 to 13 mg/kg intramuscularly",
           "source": "labKet",
@@ -643,7 +643,7 @@ const NUMBERS = {
           "quote": "KETALAR, a racemic mixture of ketamine, is a non-selective, non-competitive antagonist of the N-methyl-D-aspartate (NMDA) receptor"
         },
         "bioavailability": {
-          "value": "93 percent by muscle, 17 percent by mouth",
+          "value": "93 percent intramuscularly, 17 percent per os",
           "unit": "percent",
           "studied": "healthy volunteers",
           "source": "clements82",
@@ -2406,75 +2406,69 @@ const NUMBERS = {
       "name": "Nitrous oxide",
       "class": "Inhaled agent",
       "route": "Inhaled",
-      "plain": "Nitrous oxide is the gas dentists call laughing gas. Breathed in, it takes the edge off pain and makes people feel light-headed, and it clears within minutes of stopping.",
+      "plain": "Nitrous oxide, also called laughing gas, eases pain and makes people feel light-headed. It clears within minutes, but it swells pockets of air in the body and disables vitamin B12.",
       "fields": {
         "onset": {
-          "value": "the alveolar level reaches 98.6 percent of the inspired level by 30 minutes",
-          "unit": "alveolar to inspired ratio",
-          "studied": "seven volunteers breathing 65 to 70 percent inspired nitrous oxide, rise of the end-tidal concentration",
-          "source": "yasuda91",
-          "quote": "FA/FI values at 30 min of administration were as follows: nitrous oxide, 0.986 +/- 0.003 (mean +/- SD)",
-          "note": [
-            "the page prints the fraction 0.986; 98.6 percent is the same figure written as a percentage"
-          ]
+          "value": "after 4 to 5 breaths, with the full effect within 2 to 3 minutes",
+          "unit": "-",
+          "studied": "patients breathing the equal mixture with oxygen for pain, New Zealand data sheet",
+          "source": "nzEnt",
+          "quote": "The analgesic effect is seen after 4-5 breaths and reaches its maximum within 2- 3 minutes."
         },
         "duration": {
-          "value": "not found",
+          "value": "wears off within a few minutes of stopping",
+          "unit": "-",
+          "studied": "patients breathing the equal mixture with oxygen for pain, New Zealand data sheet",
+          "source": "nzEnt",
+          "quote": "Following discontinuation of the administration/inhalation, the effects wear off quickly within a few minutes.",
           "note": [
-            "the US medical gas label has no clinical pharmacology section, and no primary paper opened here states a duration of effect"
+            "The effect lasts as long as the gas is breathed."
           ]
         },
         "half_life": {
           "value": "not found",
           "note": [
-            "the US medical gas label has no clinical pharmacology section, and no primary paper opened here gives a half-life"
+            "The two New Zealand data sheets, the UK text and OpenAnesthesia describe a fast exit through the lungs without a half-life in hours or minutes."
           ]
         },
         "clearance": {
           "value": "does not apply",
           "note": [
-            "an inhaled gas taken up and cleared through the lungs; its kinetics are described by partition coefficients and alveolar washout, not by a plasma clearance"
+            "An inhaled gas leaves through the lungs, so a plasma clearance is not the usual measure."
           ]
         },
         "volume_of_distribution": {
           "value": "does not apply",
           "note": [
-            "an inhaled gas; its distribution is described by tissue and blood partition coefficients, not by a volume of distribution"
+            "Partition coefficients between blood, tissue and gas take the place of a volume of distribution."
           ]
         },
         "protein_binding": {
           "value": "does not apply",
           "note": [
-            "an inhaled gas carried dissolved in blood; its blood carriage is given as the blood/gas partition coefficient"
+            "The gas travels dissolved in blood, which the blood/gas partition coefficient describes."
           ]
         },
         "pka": {
           "value": "does not apply",
           "note": [
-            "not an ionizable drug"
+            "Nitrous oxide does not ionize in the body."
           ]
         },
         "mac": {
-          "value": "1.04 atmospheres absolute, that is about 104 percent",
-          "unit": "atmospheres absolute",
-          "studied": "seven volunteers anesthetized in a pressure chamber, tetanic electrical stimulus as the noxious stimulus",
+          "value": "1.04 atmospheres, the same as 104 percent at sea level",
+          "unit": "-",
+          "studied": "seven volunteers in a pressure chamber, with an electrical stimulus as the painful one",
           "source": "hornbein82",
           "quote": "Determination of MAC (using tetanic electrical impulses as the noxious stimulus) produced a mean value of 1.04 +/- 0.10 (SE) atm absolute.",
-          "compare": {
-            "n": 104,
-            "unit": "percent in oxygen",
-            "converted": true,
-            "comparable": "no",
-            "why": "measured above one atmosphere in a pressure chamber, because 104 percent cannot be delivered at sea level"
-          },
           "note": [
-            "the page prints 1.04 atmospheres absolute; 104 percent is the same figure at one atmosphere"
+            "No one can breathe 104 percent of a gas at sea level, which is why the measurement needed raised pressure."
           ]
         },
         "blood_gas": {
           "value": "0.47",
           "unit": "blood/gas partition coefficient",
-          "studied": "review, set against nitrogen at 0.013",
+          "studied": "review of the side effects of nitrous oxide",
           "source": "schuh75",
           "quote": "There is a 35 fold difference in the blood-gas partition coefficient between nitrous oxide (0.47) and nitrogen (0.013).",
           "compare": {
@@ -2485,83 +2479,87 @@ const NUMBERS = {
           }
         },
         "metabolism": {
-          "value": "not found",
-          "note": [
-            "the US medical gas label has no clinical pharmacology section; nitrous oxide's inactivation of methionine synthase is an effect on an enzyme, not metabolism of the gas, and is recorded under liver"
-          ]
+          "value": "not metabolized",
+          "unit": "-",
+          "studied": "people, general statement in the New Zealand data sheet",
+          "source": "labNit",
+          "quote": "Nitrous oxide is inert and is not metabolised; it is excreted through alveolar ventilation and exhaled."
         },
         "elimination": {
-          "value": "not found",
-          "note": [
-            "no label or primary paper opened here states the excreted or exhaled fraction"
+          "value": "breathed out unchanged through the lungs",
+          "unit": "-",
+          "studied": "people, general statement in the New Zealand data sheet",
+          "source": "labNit",
+          "quote": "Elimination is solely dependent on alveolar excretion and ventilation.",
+          "also": [
+            {
+              "source": "labNit",
+              "quote": "Nitrous oxide is inert and is not metabolised; it is excreted through alveolar ventilation and exhaled."
+            }
           ]
         },
         "target": {
-          "value": "the NMDA glutamate receptor, which it inhibits",
+          "value": "NMDA glutamate receptor, which it inhibits",
           "unit": "-",
-          "studied": "rat neurons and cultures, anaesthetically relevant concentrations",
+          "studied": "laboratory study of nerve cells",
           "source": "jevtovic98",
           "quote": "we show that N2O, at anesthetically-relevant concentrations, inhibits both ionic currents and excitotoxic neurodegeneration mediated through NMDA receptors"
         }
       },
       "organs": {
         "heart": {
-          "value": "not found",
+          "value": "normally no significant net effect on the circulation",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "people, general statement in the New Zealand data sheet",
+          "source": "labNit",
+          "quote": "such that there is normally no significant net effect on the circulation.",
           "note": [
-            "no label or primary paper opened here reports its cardiovascular effects with a value"
-          ],
-          "direction": "organ"
+            "The same text rules it out in heart failure."
+          ]
         },
         "lungs": {
-          "value": "arterial oxygen tension falls by about 17 mmHg during washout, the effect called diffusion hypoxia",
-          "unit": "mmHg",
-          "studied": "19 anaesthetised, paralysed and ventilated pigs, 70 percent nitrous oxide for 30 minutes then washout",
+          "value": "arterial oxygen falls by about 17 mm Hg as the gas washes out",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "19 ventilated pigs under anesthesia",
           "source": "calzia99",
           "quote": "The PaO2 decreased from 119+/-10 mm Hg to 102+/-12 mm Hg (mean+/-SD) during N2O washout (P<0.01)",
           "note": [
-            "measured in pigs, not people; the 35-fold solubility difference with nitrogen quoted under blood_gas is the same property that expands a pneumothorax or trapped bowel gas"
-          ],
-          "direction": "organ",
-          "also": [
-            {
-              "source": "calzia99",
-              "quote": "(deltaPaO2, 17+/-6 mm Hg during N2O washout and 6+/-3 mm Hg during xenon washout)"
-            }
+            "Measured in pigs. The effect is called diffusion hypoxia."
           ]
         },
         "brain": {
-          "value": "drowsiness or dizziness",
+          "value": "light anesthesia with loss of consciousness as the concentration rises",
           "unit": "-",
-          "studied": "the US medical gas label's warning",
-          "source": "dmN2O",
-          "quote": "MAY CAUSE DROWSINESS OR DIZZINESS.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "people, general statement in the New Zealand data sheet",
+          "source": "labNit",
+          "quote": "nitrous oxide causes light anaesthesia characterized by unconsciousness, loss of response to verbal command and mild tactile stimulation."
         },
         "liver": {
-          "value": "liver methionine synthetase activity about half that of controls",
-          "unit": "nmol of methionine per hour per gram of liver",
-          "studied": "seven patients given 50 to 70 percent nitrous oxide, liver biopsies, against seven anesthetized without it",
+          "value": "activity of the enzyme methionine synthetase about half that of controls",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "liver samples from seven patients given nitrous oxide and seven anesthetized without it",
           "source": "koblin82",
-          "quote": "averaged 219 +/- 28 nmol of methionine per hour per gran of liver in patients given nitrous oxide, and 414 +/- 29 in control patients",
-          "note": [
-            "\"gran\" is how the abstract prints it"
-          ],
-          "direction": "organ"
+          "quote": "averaged 219 +/- 28 nmol of methionine per hour per gran of liver in patients given nitrous oxide, and 414 +/- 29 in control patients"
         },
         "kidney": {
-          "value": "not found",
-          "note": [
-            "no label or primary paper opened here reports a renal effect or a change in handling in renal failure"
-          ],
-          "direction": "organ"
+          "value": "no dose adjustment in US labeling",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients with impaired kidneys, as reported by OpenAnesthesia",
+          "source": "oaN2O",
+          "quote": "The manufacturer’s labeling provides no renal or hepatic dosage adjustments."
         },
         "uterus": {
-          "value": "placental methionine synthase activity falls the longer the exposure",
+          "value": "activity of the enzyme methionine synthase in the placenta falls with longer exposure",
           "unit": "-",
-          "studied": "obstetric patients given nitrous oxide for labour analgesia or at caesarean section, for minutes up to 11 hours",
+          "direction": "pregnancy",
+          "studied": "women given nitrous oxide in labor or for a cesarean",
           "source": "landon92",
-          "quote": "There was a highly significant relation between placental methionine synthase activity and duration of exposure to nitrous oxide.",
-          "direction": "pregnancy"
+          "quote": "There was a highly significant relation between placental methionine synthase activity and duration of exposure to nitrous oxide."
         }
       }
     },
@@ -3209,192 +3207,181 @@ const NUMBERS = {
       "name": "Dantrolene",
       "class": "Other",
       "route": "Intravenous (Ryanodex)",
-      "plain": "Dantrolene is the antidote for malignant hyperthermia, a rare reaction to anaesthesia in which the muscles stiffen and overheat. It quiets the muscle from the inside.",
+      "plain": "Dantrolene treats malignant hyperthermia, a rare reaction to anesthesia in which the muscles go into overdrive and the body overheats. It acts inside the muscle and wears off over many hours.",
       "fields": {
         "onset": {
-          "value": "peak blood level at the first sample after a one-minute injection",
+          "value": "Within 2 to 3 minutes",
           "unit": "-",
-          "studied": "healthy volunteers, 1 to 2.5 mg/kg given over one minute, time to peak plasma concentration",
-          "source": "labDan2",
-          "quote": "Time to peak dantrolene concentration was observed at the first time point collected",
-          "also": [
-            {
-              "source": "labDan2",
-              "quote": "The RYANODEX dose was infused over the course of 1 minute for each of the doses evaluated."
-            }
-          ]
+          "studied": "muscle twitch settles at its new level, 12 awake healthy volunteers, small repeated doses",
+          "route": "Intravenous",
+          "source": "danAgil",
+          "quote": "In conscious healthy subjects (n = 12), depression of muscle twitch tension was found to stabilise within 2-3 minutes following repeat intravenous bolus doses"
         },
         "duration": {
-          "value": "somnolence and dizziness may persist up to 48 hours",
-          "unit": "hours",
-          "studied": "adults, after a dose, persistence of drowsiness",
-          "source": "labDan2",
+          "value": "Drowsiness and dizziness may last up to 48 hours",
+          "unit": "-",
+          "studied": "after a dose, US label of Ryanodex, people studied not named",
+          "route": "Intravenous",
+          "source": "danRya",
           "quote": "Somnolence and dizziness can occur following administration of RYANODEX and may persist up to 48 hours post-dose."
         },
         "half_life": {
-          "value": "10.8 ± 2.2 hours",
+          "value": "10.8",
           "unit": "hours",
-          "studied": "healthy adult volunteers, Ryanodex 2.5 mg/kg, Table 2",
-          "source": "labDan2",
+          "studied": "15 healthy volunteers, mean after one dose of Ryanodex",
+          "source": "danRya",
           "quote": "2.5 mg/kg 9.0 ± 4.6 77.7 ± 23.2 10.8 ± 2.2 2.5 ± 1.0 36.4 ± 11.7",
-          "note": [
-            "Table 2's columns, left to right, are printed as: RYANODEX dose1, Cmax (µg/mL), AUC0-inf (µg*h/mL), Half-life (hrs), Clearance (L/hr), Volume of distribution (L). The label's text adds that the half-life was independent of dose"
-          ],
+          "also": [
+            {
+              "source": "danRya",
+              "quote": "Half-life (hrs) Clearance (L/hr) Volume of distribution (L)"
+            },
+            {
+              "source": "danRya",
+              "quote": "1 n=15; single-dose"
+            }
+          ]
+        },
+        "clearance": {
+          "value": "2.5",
+          "unit": "L/h",
+          "studied": "15 healthy volunteers, mean after one dose of Ryanodex",
+          "source": "danRya",
+          "quote": "2.5 mg/kg 9.0 ± 4.6 77.7 ± 23.2 10.8 ± 2.2 2.5 ± 1.0 36.4 ± 11.7",
+          "also": [
+            {
+              "source": "danRya",
+              "quote": "Half-life (hrs) Clearance (L/hr) Volume of distribution (L)"
+            }
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "36.4",
+          "unit": "L",
+          "studied": "15 healthy volunteers, mean after one dose of Ryanodex",
+          "source": "danRya",
+          "quote": "2.5 mg/kg 9.0 ± 4.6 77.7 ± 23.2 10.8 ± 2.2 2.5 ± 1.0 36.4 ± 11.7",
+          "also": [
+            {
+              "source": "danRya",
+              "quote": "Half-life (hrs) Clearance (L/hr) Volume of distribution (L)"
+            }
+          ]
+        },
+        "protein_binding": {
+          "value": "94.9%",
+          "unit": "-",
+          "studied": "human plasma in the laboratory, European label of Agilus",
+          "source": "danAgil",
+          "quote": "In human plasma in vitro at the concentration of 6 mcg/mL of Agilus, dantrolene was 94.9% protein bound.",
           "compare": {
-            "n": 10.8,
-            "unit": "hours",
+            "n": 94.9,
+            "unit": "percent bound",
             "converted": false,
             "comparable": "yes"
           }
         },
-        "clearance": {
-          "value": "2.5 ± 1.0 L/hr",
-          "unit": "L/hr",
-          "studied": "healthy adult volunteers, Ryanodex 2.5 mg/kg, Table 2; converted using 70 kg",
-          "source": "labDan2",
-          "quote": "2.5 mg/kg 9.0 ± 4.6 77.7 ± 23.2 10.8 ± 2.2 2.5 ± 1.0 36.4 ± 11.7",
-          "note": [
-            "same Table 2 row; the columns are listed under half_life"
-          ],
-          "compare": {
-            "n": 0.6,
-            "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "yes",
-            "why": "2.5 L/hr over a 70 kg adult"
-          }
-        },
-        "volume_of_distribution": {
-          "value": "36.4 ± 11.7 L",
-          "unit": "L",
-          "studied": "healthy adult volunteers, Ryanodex 2.5 mg/kg, Table 2; converted using 70 kg",
-          "source": "labDan2",
-          "quote": "2.5 mg/kg 9.0 ± 4.6 77.7 ± 23.2 10.8 ± 2.2 2.5 ± 1.0 36.4 ± 11.7",
-          "note": [
-            "same Table 2 row; the columns are listed under half_life"
-          ],
-          "compare": {
-            "n": 0.52,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "yes",
-            "why": "36.4 L over a 70 kg adult"
-          }
-        },
-        "protein_binding": {
-          "value": "not found",
-          "note": [
-            "the label says significant amounts of dantrolene are bound to plasma proteins, mostly albumin, and that the binding is readily reversible, but gives no percentage"
-          ]
-        },
         "pka": {
-          "value": "not found",
-          "note": [
-            "not stated on the Ryanodex label"
-          ]
+          "value": "7.49",
+          "unit": "-",
+          "studied": "dantrolene sodium at 22°C, table in a laboratory study",
+          "source": "okam24",
+          "quote": "Dantrolene Na H 2 O 7.49 (A) (22°C, I = 0.1 M)"
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "intravenous drug"
+            "Not an inhaled anesthetic."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "intravenous drug"
+            "Not an inhaled anesthetic."
           ]
         },
         "metabolism": {
-          "value": "by the liver; 5-hydroxydantrolene is the primary metabolite",
+          "value": "Liver enzymes make 5-hydroxydantrolene and an acetylated product",
           "unit": "-",
-          "studied": "adults",
-          "source": "labDan2",
-          "quote": "Dantrolene is metabolized by the liver, and it is possible that its metabolism may be enhanced by drugs known to induce hepatic microsomal enzymes.",
+          "studied": "European label of Agilus, people studied not named",
+          "source": "danAgil",
+          "quote": "Metabolism in the liver takes place through microsomal enzymes both via 5-hydroxylation at the hydantoin ring",
           "also": [
             {
-              "source": "labDan2",
-              "quote": "mean peak plasma concentration for the primary metabolite, 5-hydroxydantrolene, was 640 ng/mL"
+              "source": "danAgil",
+              "quote": "via reduction of the nitro group to amine with subsequent acetylation."
             }
           ]
         },
         "elimination": {
-          "value": "appears in blood and urine",
+          "value": "Mainly in urine and bile, with only 1 to 4% unchanged among what the kidneys excrete",
           "unit": "-",
-          "studied": "adults",
-          "source": "labDan2",
-          "quote": "Dantrolene is found in measurable amounts in blood and urine",
-          "note": [
-            "the label gives no percentage of the dose and no biliary figure"
+          "studied": "European label of Agilus, people studied not named",
+          "source": "danAgil",
+          "quote": "Excretion is mainly renal and biliary",
+          "also": [
+            {
+              "source": "danAgil",
+              "quote": "ratio of 79% 5-hydroxydantrolene, 17% acetylamino-dantrolene and 1 to 4% unchanged dantrolene."
+            }
           ]
         },
         "target": {
-          "value": "calcium release from the sarcoplasmic reticulum, which it blocks",
+          "value": "Ryanodine receptor 1",
           "unit": "-",
-          "studied": "mechanism of action in skeletal muscle",
-          "source": "labDan2",
-          "quote": "Inhibition of calcium release from the sarcoplasmic reticulum by dantrolene reestablishes the myoplasmic calcium equilibrium",
-          "note": [
-            "the label does not name the ryanodine receptor"
-          ]
+          "studied": "calcium channel in skeletal muscle, European label of Agilus",
+          "source": "danAgil",
+          "quote": "Dantrolene is a skeletal muscle relaxant that binds to the ryanodine receptor-1 (RYR1) suppressing release of calcium from the sarcoplasmic reticulum (SR)."
         }
       },
       "organs": {
         "heart": {
-          "value": "not found",
-          "note": [
-            "the Ryanodex label reports no specific cardiac effect of its own"
-          ],
-          "direction": "organ"
+          "value": "Little or no effect on contraction, except possibly at higher doses",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "European label of Agilus, people studied not named",
+          "source": "danAgil",
+          "quote": "Dantrolene has little or no effect on the contraction of the cardiac muscle, except possibly at higher doses."
         },
         "lungs": {
-          "value": "dyspnoea, respiratory muscle weakness and reduced inspiratory capacity",
+          "value": "Weak breathing muscles and smaller deep breaths reported",
           "unit": "-",
-          "studied": "adults",
-          "source": "labDan2",
-          "quote": "RYANODEX has been associated with dyspnea, respiratory muscle weakness, and decreased inspiratory capacity.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label of Ryanodex, people studied not named",
+          "source": "danRya",
+          "quote": "RYANODEX has been associated with dyspnea, respiratory muscle weakness, and decreased inspiratory capacity."
         },
         "brain": {
-          "value": "drowsiness, dizziness and loss of grip strength",
+          "value": "Drowsiness and dizziness",
           "unit": "-",
-          "studied": "conscious subjects",
-          "source": "labDan2",
-          "quote": "Administration to conscious subjects is associated with loss of grip strength and weakness in the legs, drowsiness and dizziness.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "conscious people given intravenous dantrolene, US label of Ryanodex",
+          "source": "danRya",
+          "quote": "Administration to conscious subjects is associated with loss of grip strength and weakness in the legs, drowsiness and dizziness."
         },
         "liver": {
-          "value": "hepatotoxicity and raised liver enzymes reported",
+          "value": "Damage reported after intravenous use",
           "unit": "-",
-          "studied": "patients given intravenous dantrolene products",
-          "source": "labDan2",
-          "quote": "Cases of hepatotoxicity following the use of intravenous dantrolene products have been reported.",
-          "also": [
-            {
-              "source": "labDan2",
-              "quote": "Elevated liver enzymes have occurred hours to days following use of intravenous dantrolene"
-            }
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "people given intravenous dantrolene products, US label of Ryanodex",
+          "source": "danRya",
+          "quote": "Cases of hepatotoxicity following the use of intravenous dantrolene products have been reported."
         },
         "kidney": {
-          "value": "late kidney injury from myoglobinuria is a risk during a malignant hyperthermia crisis",
+          "value": "Crystals in the urine after an overdose",
           "unit": "-",
-          "studied": "management of a malignant hyperthermia crisis",
-          "source": "labDan2",
-          "quote": "Administer diuretics to prevent late kidney injury due to myoglobinuria",
-          "note": [
-            "the injury comes from the crisis, not from dantrolene; the label raises it among the supportive measures"
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label of Ryanodex, people studied not named",
+          "source": "danRya",
+          "quote": "vomiting, diarrhea, and crystalluria."
         },
         "uterus": {
-          "value": "readily crosses the placenta",
+          "value": "Readily crosses the placenta",
           "unit": "-",
-          "studied": "term pregnant patients awaiting labour and delivery",
-          "source": "labDan2",
-          "quote": "Dantrolene readily crosses the placenta",
-          "direction": "pregnancy"
+          "direction": "pregnancy",
+          "studied": "term pregnant patients given the drug per os before delivery, US label of Ryanodex",
+          "source": "danRya",
+          "quote": "Dantrolene readily crossed the placenta, with maternal and fetal whole blood levels approximately equal at delivery"
         }
       }
     },
@@ -4959,192 +4946,186 @@ const NUMBERS = {
       "name": "Suzetrigine",
       "class": "Other",
       "route": "By mouth",
-      "plain": "Suzetrigine is a painkiller taken by mouth that is not an opioid. It switches off a signal in the pain nerves outside the brain and spinal cord, so it does not cause the high or the dependence that opioids do.",
+      "plain": "Suzetrigine is a newer tablet for short-term pain, such as pain after surgery. It quiets pain nerves outside the brain and is not an opioid.",
       "fields": {
         "onset": {
-          "value": "median 34 minutes to perceptible pain relief",
+          "value": "34",
           "unit": "minutes",
-          "studied": "adults after surgery in trial 1, oral; perceptible pain relief defined as a reduction of at least 1 point on the NPRS",
-          "source": "labSuz2",
-          "quote": "for patients in the JOURNAVX group was 34 minutes.",
-          "note": [
-            "the sentence begins: The median time to onset of perceptible pain relief (defined as a greater than or equal to 1-point reduction in NPRS). Trial 2 gives 60 minutes for the same endpoint."
-          ],
-          "also": [
-            {
-              "source": "labSuz2",
-              "quote": "Median Tmax (range), hours 3.0 hours (1.50, 5.03) 10.0 hours (4.0, 48.1)"
-            }
-          ]
+          "studied": "adults after a tummy tuck, median time to perceptible relief",
+          "route": "Per os",
+          "source": "dmSuz",
+          "quote": "(defined as a ≥ 1-point reduction in NPRS) for patients in the JOURNAVX group was 34 minutes."
         },
         "duration": {
           "value": "not found",
           "note": [
-            "the label prints no duration of analgesic effect from a single dose; the only time figures are the dosing interval and the pharmacokinetic parameters"
+            "No duration of relief from one dose was found in the US label, the FDA review or the trials opened. The label repeats the dose every 12 hours."
           ]
         },
         "half_life": {
           "value": "23.6",
-          "unit": "hours, effective half-life",
-          "studied": "adults at steady state, oral; the second column of the table is the active metabolite M6-SUZ at 33.0 hours",
-          "source": "labSuz2",
-          "quote": "Mean (CV%) Effective Half-Life, hours b 23.6 (36.2%) 33.0 (34.9%)",
-          "compare": {
-            "n": 23.6,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "unit": "hours, mean effective half-life",
+          "studied": "adults, simulated for repeated doses",
+          "route": "Per os",
+          "source": "dmSuz",
+          "quote": "Mean (CV%) Effective Half-Life, hours † 23.6 (36.2%) 33.0 (34.9%)",
+          "also": [
+            {
+              "source": "dmSuz",
+              "quote": "† Based on simulations of a dose of 50 mg every 12 hours (q12h)."
+            }
+          ]
+        },
+        "terminal_half_life": {
+          "value": "55.3",
+          "unit": "hours, mean",
+          "studied": "people studied not named, FDA review",
+          "context": "after a single dose, 29.5 hours near steady state",
+          "route": "Per os",
+          "source": "fdaSuzRev",
+          "quote": "23.6 (36.2%) 55.3 (37.0%) 29.5 (40.8%) 7.01 (39.7%) 13.9 (37.5%)",
+          "also": [
+            {
+              "source": "fdaSuzRev",
+              "quote": "Single dose Mean (CV%) terminal half-life, hours Steady statec"
+            }
+          ]
         },
         "clearance": {
           "value": "13.9",
-          "unit": "L/h, apparent oral clearance at steady state",
-          "studied": "adults at steady state, oral; converted per kilogram at 70 kg",
-          "source": "labSuz2",
-          "quote": "Steady State Mean (CV%) Apparent Oral 13.9 (37.5%) NA",
-          "note": [
-            "the row label continues on the next line as: Clearance, L/hours"
-          ],
-          "compare": {
-            "n": 3.31,
-            "unit": "mL/kg/min",
-            "converted": true,
-            "comparable": "no",
-            "why": "apparent oral clearance CL/F, which includes bioavailability, not a measured systemic clearance"
-          }
+          "unit": "L/h, mean apparent clearance at steady state",
+          "studied": "people studied not named, US label",
+          "route": "Per os",
+          "source": "dmSuz",
+          "quote": "Steady State Mean (CV%) Apparent Oral Clearance, L/hours 13.9 (37.5%) NA"
         },
         "volume_of_distribution": {
           "value": "495",
-          "unit": "litres, apparent volume of distribution",
-          "studied": "adults, oral; converted per kilogram at 70 kg",
-          "source": "labSuz2",
-          "quote": "Mean (CV%) Apparent Volume of Distribution, L 495 (25.0%) NA",
-          "compare": {
-            "n": 7.07,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "no",
-            "why": "apparent volume after an oral dose, which includes bioavailability, not a measured volume of distribution"
-          }
+          "unit": "L, mean apparent volume",
+          "studied": "people studied not named, US label",
+          "route": "Per os",
+          "source": "dmSuz",
+          "quote": "Mean (CV%) Apparent Volume of Distribution, L 495 (25.0%) NA"
         },
         "protein_binding": {
-          "value": "99 percent",
+          "value": "99",
           "unit": "percent bound",
-          "studied": "adults; the second column of the table is the active metabolite M6-SUZ at 96 percent",
-          "source": "labSuz2",
-          "quote": "Protein Binding 99% 96%",
-          "compare": {
-            "n": 99,
-            "unit": "percent bound",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "studied": "plasma, US label",
+          "source": "dmSuz",
+          "quote": "Protein Binding 99% 96%"
         },
         "pka": {
           "value": "not found",
           "note": [
-            "the US label prints no pKa"
+            "No pKa was found in the US label, the FDA review or a review of the drug’s chemistry."
           ]
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "oral drug, no minimum alveolar concentration"
+            "Not an inhaled anesthetic."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "oral drug, no blood/gas partition coefficient"
+            "Not an inhaled anesthetic."
           ]
         },
         "metabolism": {
-          "value": "CYP3A, for both the drug and its active metabolite",
+          "value": "broken down by CYP3A, with M6-SUZ as an active product",
           "unit": "-",
-          "studied": "adults, table of pharmacokinetic properties",
-          "source": "labSuz2",
-          "quote": "Primary Pathway CYP3A CYP3A"
-        },
-        "elimination": {
-          "value": "49.9 percent in faeces, 44.0 percent in urine",
-          "unit": "-",
-          "studied": "adults, mass balance study",
-          "source": "labSuz2",
-          "quote": "Feces: 49.9% (9.1% SUZ and rest as metabolites)",
+          "studied": "people studied not named, US label",
+          "source": "dmSuz",
+          "quote": "Metabolism Primary Pathway CYP3A CYP3A",
           "also": [
             {
-              "source": "labSuz2",
-              "quote": "Urine: 44.0% (primarily as metabolites)"
+              "source": "dmSuz",
+              "quote": "M6-SUZ, a major active metabolite, is a less potent inhibitor of Na V 1.8 than suzetrigine by 3.7-fold."
             }
           ]
         },
-        "target": {
-          "value": "NaV1.8 voltage-gated sodium channel, selective blocker",
+        "elimination": {
+          "value": "49.9% in the feces and 44.0% in the urine, mostly as breakdown products",
           "unit": "-",
-          "studied": "label mechanism statement",
-          "source": "labSuz2",
-          "quote": "Suzetrigine is a selective blocker of the NaV1.8 voltage-gated sodium channel"
+          "studied": "people studied not named, US label",
+          "source": "dmSuz",
+          "quote": "Feces: 49.9% (9.1% SUZ and rest as metabolites) Urine: 44.0% (primarily as metabolites)"
+        },
+        "target": {
+          "value": "NaV1.8 sodium channel, blocked",
+          "unit": "-",
+          "studied": "mechanism in the US label",
+          "source": "dmSuz",
+          "quote": "Suzetrigine is a selective blocker of the Na V 1.8 voltage-gated sodium channel"
         }
       },
       "organs": {
         "heart": {
-          "value": "no clinically significant QTc prolongation at twice the maximum exposure",
+          "value": "no clinically significant QT lengthening at twice the exposure of the highest recommended dose",
           "unit": "-",
-          "studied": "adults, thorough QT assessment",
-          "source": "labSuz2",
-          "quote": "At 2 times the exposure of the maximum recommended JOURNAVX dose, clinically significant QTc prolongation was not observed.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "people studied not named, US label",
+          "source": "dmSuz",
+          "quote": "At 2 times the exposure of the maximum recommended JOURNAVX dose, clinically significant QTc prolongation was not observed."
         },
         "lungs": {
-          "value": "not found",
-          "note": [
-            "the US label prints no respiratory effect for suzetrigine"
-          ],
-          "direction": "organ"
+          "value": "no effect on breathing",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "monkeys, single dose",
+          "source": "osteen25",
+          "quote": "or in respiratory assessments in telemetered monkeys after a single dose of suzetrigine."
         },
         "brain": {
-          "value": "acts on peripheral sensory neurons including dorsal root ganglion neurons",
+          "value": "its target channel is not found in the brain or spinal cord",
           "unit": "-",
-          "studied": "label mechanism statement on where the channel is expressed",
-          "source": "labSuz2",
-          "quote": "NaV1.8 is expressed in peripheral sensory neurons including dorsal root ganglion neurons",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "review of evidence in a trial report",
+          "source": "bertoch25",
+          "quote": "is not expressed in the human brain or spinal cord"
         },
         "liver": {
-          "value": "the label says to avoid use in severe hepatic impairment; exposure 1.5-fold higher in moderate impairment",
+          "value": "exposure about 1.5 times higher in moderate liver disease",
           "unit": "-",
-          "studied": "patients with moderate and severe hepatic impairment",
-          "source": "labSuz2",
-          "quote": "Avoid use of JOURNAVX in patients with severe hepatic impairment (Child-Pugh Class C).",
+          "direction": "drug",
+          "studied": "patients with Child-Pugh class B disease",
+          "source": "dmSuz",
+          "quote": "suzetrigine AUC 0-12h increased by 1.5-fold (90% CI: 1.1-2.1)",
           "also": [
             {
-              "source": "labSuz2",
-              "quote": "suzetrigine AUC0-12h increased by 1.5-fold (90% CI: 1.1-2.1)"
+              "source": "dmSuz",
+              "quote": "In patients with moderate hepatic impairment (Child-Pugh Class B), at steady state"
             }
-          ],
-          "direction": "drug"
+          ]
         },
         "kidney": {
-          "value": "not studied in renal impairment below the label's cut-off",
+          "value": "no significant change in levels at an eGFR of 15 or more, unknown below that",
           "unit": "-",
-          "studied": "patients with renal impairment; the label's cut-off is an eGFR under 15 mL/min",
-          "source": "labSuz2",
-          "quote": "JOURNAVX has not been studied in patients with renal impairment of eGFR < 15 mL/min.",
-          "direction": "drug"
-        },
-        "uterus": {
-          "value": "no data in pregnancy or in human milk",
-          "unit": "-",
-          "studied": "obstetrics and lactation",
-          "source": "labSuz2",
-          "quote": "There are no available data on the use of JOURNAVX during pregnancy",
+          "direction": "drug",
+          "studied": "people with reduced kidney function, eGFR by the CKD-EPI equation",
+          "source": "dmSuz",
+          "quote": "race, and renal impairment (eGFR ≥ 15 mL/min by CKD-EPI equation",
           "also": [
             {
-              "source": "labSuz2",
-              "quote": "There are no data on the presence of suzetrigine or its metabolites in human milk"
+              "source": "dmSuz",
+              "quote": "The effect of renal impairment with eGFR < 15 mL/min on suzetrigine and M6-SUZ pharmacokinetics is unknown."
             }
-          ],
-          "direction": "pregnancy"
+          ]
+        },
+        "uterus": {
+          "value": "more lost embryos and shorter pregnancies at higher exposures",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "rats",
+          "source": "dmSuz",
+          "quote": "effects on implantation and maintenance of pregnancy occurred at oral suzetrigine doses of ≥ 2.2-times the maximum recommended human dose (MRHD)",
+          "also": [
+            {
+              "source": "dmSuz",
+              "quote": "reduced mean gestation length and increased postnatal pup mortality were observed at maternal rat exposures of 1.6-times the MRHD"
+            }
+          ]
         }
       }
     },
@@ -6639,15 +6620,18 @@ const NUMBERS = {
       "plain": "Chlorpromazine was the first antipsychotic drug. In the operating room it has been used to calm patients, stop sickness and open up the circulation.",
       "fields": {
         "onset": {
-          "value": "not found",
-          "note": [
-            "no onset statement on the chlorpromazine hydrochloride injection label; Yeung 1993 reports kinetics, not time to effect"
-          ]
+          "value": "30 to 60 minutes",
+          "unit": "-",
+          "studied": "tablets per os, value collected by PubChem",
+          "route": "Per os",
+          "source": "hsdbCpzAbs",
+          "quote": "the onset of pharmacologic action occurs within 30-60 minutes; the duration of action is 4-6 hours."
         },
         "duration": {
           "value": "up to 12 hours",
           "unit": "of activity after intramuscular injection",
-          "studied": "paediatric patients 6 months to 12 years of age, nausea and vomiting dosage section",
+          "studied": "children 6 months to 12 years, US label for vomiting",
+          "route": "Intramuscular",
           "source": "dmCpz",
           "quote": "The duration of activity following intramuscular administration may last up to 12 hours."
         },
@@ -6655,8 +6639,9 @@ const NUMBERS = {
           "value": "11.05 hours",
           "unit": "half-life after an intravenous bolus",
           "studied": "eleven healthy young men",
+          "route": "Intravenous",
           "source": "yeung93",
-          "quote": "wide between-subject variability in half life (11.05 h), volume of distribution (1215 l), volume of distribution at steady state (642 l)",
+          "quote": "There was wide between-subject variability in half life (11.05 h)",
           "compare": {
             "n": 11.05,
             "unit": "hours",
@@ -6667,9 +6652,10 @@ const NUMBERS = {
         "clearance": {
           "value": "76.6",
           "unit": "L/h, systemic clearance",
-          "studied": "eleven healthy young men; converted using 70 kg",
+          "studied": "eleven healthy young men",
+          "route": "Intravenous",
           "source": "yeung93",
-          "quote": "whereas systemic clearance was somewhat less variable (76.6 l.h-1)",
+          "quote": "whereas systemic clearance was somewhat less variable (76.6 l.h-1).",
           "compare": {
             "n": 18.2,
             "unit": "mL/kg/min",
@@ -6678,132 +6664,143 @@ const NUMBERS = {
           }
         },
         "volume_of_distribution": {
-          "value": "642 L at steady state",
-          "unit": "L, volume of distribution at steady state",
-          "studied": "eleven healthy young men; converted using 70 kg",
+          "value": "642",
+          "unit": "L at steady state",
+          "studied": "eleven healthy young men",
+          "route": "Intravenous",
           "source": "yeung93",
-          "quote": "wide between-subject variability in half life (11.05 h), volume of distribution (1215 l), volume of distribution at steady state (642 l)",
-          "compare": {
-            "n": 9.17,
-            "unit": "L/kg",
-            "converted": true,
-            "comparable": "yes"
-          },
-          "note": [
-            "the same sentence gives a non-steady-state volume of distribution of 1215 L"
-          ]
+          "quote": "volume of distribution at steady state (642 l)"
         },
         "protein_binding": {
-          "value": "not found",
-          "note": [
-            "not on the injection label; Yeung 1993 reports no bound fraction, and the alpha-1-acid glycoprotein papers opened use chlorpromazine only as a displacing agent and give no percentage for it"
-          ]
+          "value": "90 to 99 percent",
+          "unit": "percent bound",
+          "studied": "people studied not named",
+          "source": "nzCpz",
+          "quote": "It is highly protein-bound (90 - 99%)."
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "no pKa on the injection label, which gives only the solution pH of 3.4 to 5.4"
-          ]
+          "value": "9.3",
+          "unit": "-",
+          "studied": "at 25 °C, value collected by PubChem",
+          "source": "hsdbCpzPka",
+          "quote": "9.3 (at 25 °C)"
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "injected drug, no minimum alveolar concentration"
+            "Not an inhaled anesthetic."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "injected drug, no blood/gas partition coefficient"
+            "Not an inhaled anesthetic."
           ]
         },
         "metabolism": {
-          "value": "extensive first-pass metabolism",
+          "value": "mostly in the liver, with heavy breakdown of a dose per os before it reaches the blood",
           "unit": "-",
-          "studied": "eleven healthy young men, intravenous and oral",
-          "source": "yeung93",
-          "quote": "a result of extensive first pass metabolism rather than variation in half life",
-          "note": [
-            "the study measured the N-oxide, the sulfoxide and free and conjugated 7-hydroxy metabolites in plasma; the injection label names no pathway"
+          "studied": "people studied not named",
+          "source": "nzCpz",
+          "quote": "Major metabolic pathways are hepatic and include demethylation, N-oxidation, sulphoxidation, deamination and conjugation.",
+          "also": [
+            {
+              "source": "nzCpz",
+              "quote": "There is extensive first pass metabolism after oral administration"
+            }
           ]
         },
         "elimination": {
-          "value": "not found",
-          "note": [
-            "the injection label gives no elimination route; it states only that \"Limited experience indicates that phenothiazines are not dialyzable.\""
+          "value": "43 to 65% of the daily dose in urine in 24 hours, less than 1% as unchanged drug",
+          "unit": "-",
+          "studied": "people studied not named",
+          "source": "nzCpz",
+          "quote": "Average urinary excretion in 24 hours ranges from 43 - 65% of the daily dose.",
+          "also": [
+            {
+              "source": "nzCpz",
+              "quote": "Chlorpromazine is almost completely metabolised with less than 1% excreted in the urine as unchanged drug."
+            }
           ]
         },
         "target": {
-          "value": "strong antiadrenergic and weaker peripheral anticholinergic activity",
+          "value": "dopamine receptors in the brain, and alpha receptors for adrenaline too",
           "unit": "-",
-          "studied": "label Clinical Pharmacology",
-          "source": "dmCpz",
-          "quote": "Chlorpromazine has strong antiadrenergic and weaker peripheral anticholinergic activity;",
-          "note": [
-            "the label also says \"The precise mechanism whereby the therapeutic effects of chlorpromazine are produced is not known.\""
+          "studied": "mechanism in the New Zealand data sheet",
+          "source": "nzCpz",
+          "quote": "phenothiazines may block post synaptic dopamine receptors in the striatum.",
+          "also": [
+            {
+              "source": "nzCpz",
+              "quote": "Chlorpromazine can produce alpha-adrenergic blockade which may produce hypotension."
+            }
           ]
         }
       },
       "organs": {
         "heart": {
-          "value": "postural hypotension, tachycardia and fainting after the first injection",
+          "value": "blood pressure may fall on standing and the pulse may speed up",
           "unit": "-",
-          "studied": "adults",
-          "source": "dmCpz",
-          "quote": "Postural hypotension, simple tachycardia, momentary fainting and dizziness may occur after the first injection;",
           "direction": "organ",
-          "note": [
-            "the label describes ECG change as \"Particularly nonspecific, usually reversible Q and T wave distortions\" and reports \"Sudden death, apparently due to cardiac arrest, has been reported.\""
-          ]
+          "studied": "patients after a first injection, US label",
+          "source": "dmCpz",
+          "quote": "Postural hypotension, simple tachycardia, momentary fainting and dizziness may occur after the first injection"
         },
         "lungs": {
-          "value": "suppresses the cough reflex, so vomit can be aspirated",
+          "value": "cough reflex can be suppressed",
           "unit": "-",
-          "studied": "adults",
+          "direction": "organ",
+          "studied": "patients given chlorpromazine, US label",
           "source": "dmCpz",
-          "quote": "Because chlorpromazine can suppress the cough reflex, aspiration of vomitus is possible.",
-          "direction": "organ"
+          "quote": "Because chlorpromazine can suppress the cough reflex, aspiration of vomitus is possible."
         },
         "brain": {
-          "value": "dystonia, restlessness, pseudo-parkinsonism and tardive dyskinesia",
+          "value": "drowsiness, movement disorders and a lower threshold for seizures",
           "unit": "-",
-          "studied": "adults",
-          "source": "dmCpz",
-          "quote": "Neuromuscular reactions include dystonia, motor restlessness, pseudo-parkinsonism and tardive dyskinesia",
           "direction": "organ",
-          "note": [
-            "the label also states \"Chlorpromazine may lower the convulsive threshold;\" and that drowsiness is usually mild to moderate"
+          "studied": "patients given chlorpromazine, US label",
+          "source": "dmCpz",
+          "quote": "Chlorpromazine may lower the convulsive threshold",
+          "also": [
+            {
+              "source": "dmCpz",
+              "quote": "Neuromuscular reactions include dystonia, motor restlessness, pseudo-parkinsonism and tardive dyskinesia"
+            },
+            {
+              "source": "dmCpz",
+              "quote": "Drowsiness , usually mild to moderate, may occur"
+            }
           ]
         },
         "liver": {
-          "value": "the label advises caution in liver disease, and reports jaundice",
+          "value": "jaundice in a few, mostly in the second to fourth week",
           "unit": "-",
-          "studied": "patients with liver disease",
+          "direction": "organ",
+          "studied": "patients given chlorpromazine, US label",
           "source": "dmCpz",
-          "quote": "Nevertheless, the medication should be used cautiously in patients with liver disease.",
-          "direction": "drug",
-          "note": [
-            "the label reports jaundice that \"is usually promptly reversible on withdrawal of the medication; however, chronic jaundice has been reported.\""
+          "quote": "Most cases occur between the second and fourth weeks of therapy.",
+          "also": [
+            {
+              "source": "dmCpz",
+              "quote": "Overall incidence has been low, regardless of indication or dosage."
+            }
           ]
         },
         "kidney": {
-          "value": "the label advises caution in renal disease",
+          "value": "may build up in severe kidney failure",
           "unit": "-",
-          "studied": "patients with renal disease",
-          "source": "dmCpz",
-          "quote": "Chlorpromazine should be administered cautiously to persons with cardiovascular, liver or renal disease.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with severe kidney failure, UK product characteristics",
+          "source": "ukCpz",
+          "quote": "patients with severe liver and/or renal failure because of the risk of accumulation."
         },
         "uterus": {
-          "value": "newborn effects reported after use in pregnancy",
+          "value": "crosses the placenta readily",
           "unit": "-",
-          "studied": "pregnancy",
-          "source": "dmCpz",
-          "quote": "There are reported instances of prolonged jaundice, extrapyramidal signs, hyperreflexia or hyporeflexia",
           "direction": "pregnancy",
-          "note": [
-            "the label also states \"Safety for the use of chlorpromazine during pregnancy has not been established.\""
-          ]
+          "studied": "UK product characteristics",
+          "source": "ukCpz",
+          "quote": "It readily diffuses across the placenta."
         }
       }
     },
@@ -6817,19 +6814,20 @@ const NUMBERS = {
         "onset": {
           "value": "not found",
           "note": [
-            "no onset statement on the 2025 or the 2010 Zofran injection label"
+            "No time to the start of the effect was found in the US label, the UK product characteristics or the trials opened."
           ]
         },
         "duration": {
           "value": "not found",
           "note": [
-            "no duration of effect on either Zofran injection label opened; the 2010 label says only that efficacy of a single dose beyond 24 hours has not been established"
+            "No duration of the effect was found in the US label or the UK product characteristics. Trials counted vomiting over the first 24 hours."
           ]
         },
         "half_life": {
           "value": "3.5 hours",
           "unit": "mean elimination half-life",
-          "studied": "Table 4, ages 19 to 40, n = 11; row printed as Age-group (years), n, Peak Plasma Concentration (ng/mL), Mean Elimination Half-life (h), Plasma Clearance (L/h/kg)",
+          "studied": "eleven healthy adults aged 19 to 40",
+          "route": "Intravenous",
           "source": "labZof2",
           "quote": "19-40 11 102 3.5 0.381",
           "compare": {
@@ -6837,19 +6835,13 @@ const NUMBERS = {
             "unit": "hours",
             "converted": false,
             "comparable": "yes"
-          },
-          "disagree": [
-            {
-              "source": "labZof10",
-              "quote": "The mean elimination half-life was 4.1 hours.",
-              "note": "the 2010 Zofran label states 4.1 hours for normal volunteers"
-            }
-          ]
+          }
         },
         "clearance": {
           "value": "0.381",
           "unit": "L/h/kg, plasma clearance",
-          "studied": "Table 4, ages 19 to 40, n = 11; same row, read left to right",
+          "studied": "eleven healthy adults aged 19 to 40",
+          "route": "Intravenous",
           "source": "labZof2",
           "quote": "19-40 11 102 3.5 0.381",
           "compare": {
@@ -6862,7 +6854,8 @@ const NUMBERS = {
         "volume_of_distribution": {
           "value": "1.81",
           "unit": "L/kg at steady state",
-          "studied": "young healthy volunteers, intravenous dose",
+          "studied": "young healthy volunteers",
+          "route": "Intravenous",
           "source": "pritchard92",
           "quote": "Volume of distribution at steady state was unaffected by age (young, 1.81 L/kg; elderly, 1.94 L/kg; aged, 1.71 L/kg)",
           "compare": {
@@ -6875,7 +6868,7 @@ const NUMBERS = {
         "protein_binding": {
           "value": "70 to 76 percent",
           "unit": "percent bound",
-          "studied": "measured in vitro",
+          "studied": "human plasma in the laboratory",
           "source": "labZof2",
           "quote": "Plasma protein binding of ondansetron as measured in vitro was 70% to 76%",
           "compare": {
@@ -6886,105 +6879,120 @@ const NUMBERS = {
           }
         },
         "pka": {
-          "value": "not found",
-          "note": [
-            "no pKa on the 2025 Zofran injection label"
-          ]
+          "value": "about 7.4",
+          "unit": "pKa",
+          "studied": "value cited in a laboratory paper on ondansetron",
+          "source": "ondFilm",
+          "quote": "It has a molecular weight of 293 Da, a logP value of 2.07 and its pKa is about 7.4"
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "injected drug, no minimum alveolar concentration"
+            "Not an inhaled anesthetic."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "injected drug, no blood/gas partition coefficient"
+            "Not an inhaled anesthetic."
           ]
         },
         "metabolism": {
-          "value": "indole-ring hydroxylation then glucuronide or sulfate conjugation",
+          "value": "in the liver by CYP3A4, CYP1A2 and CYP2D6, mainly by adding a hydroxyl group and then glucuronide or sulfate",
           "unit": "-",
-          "studied": "adults",
-          "source": "labZof2",
+          "studied": "people studied not named",
+          "source": "dmOnd",
           "quote": "The primary metabolic pathway is hydroxylation on the indole ring followed by subsequent glucuronide or sulfate conjugation.",
-          "note": [
-            "the label adds that \"ondansetron is a substrate for multiple human hepatic cytochrome P-450 enzymes, including CYP1A2, CYP2D6, and CYP3A4\""
+          "also": [
+            {
+              "source": "dmOnd",
+              "quote": "ondansetron is a substrate for multiple human hepatic cytochrome P-450 enzymes, including CYP1A2, CYP2D6, and CYP3A4."
+            }
           ]
         },
         "elimination": {
-          "value": "about 5 percent of the dose recovered in urine as parent drug",
+          "value": "mostly as breakdown products, with about 5% of a dose unchanged in the urine",
           "unit": "-",
-          "studied": "adults, radiolabeled dose",
-          "source": "labZof2",
-          "quote": "approximately 5% of a radiolabeled dose recovered as the parent compound from the urine."
+          "studied": "people studied not named, radioactive dose",
+          "source": "dmOnd",
+          "quote": "Ondansetron is extensively metabolized in humans, with approximately 5% of a radiolabeled dose recovered as the parent compound from the urine."
         },
         "target": {
-          "value": "5-HT3 receptor, selective antagonist",
+          "value": "5-HT3 receptor for serotonin, blocked",
           "unit": "-",
-          "studied": "mechanism statement on the label",
+          "studied": "mechanism in the US label",
           "source": "labZof2",
           "quote": "Ondansetron is a selective 5-HT3 receptor antagonist."
         }
       },
       "organs": {
         "heart": {
-          "value": "dose-dependent QT prolongation",
+          "value": "QT interval lengthens, more with a larger dose",
           "unit": "-",
-          "studied": "adults",
-          "source": "labZof2",
+          "direction": "organ",
+          "studied": "58 healthy people, single intravenous doses",
+          "source": "dmOnd",
           "quote": "Ondansetron prolongs the QT interval in a dose-dependent manner",
-          "direction": "organ"
+          "also": [
+            {
+              "source": "dmOnd",
+              "quote": "QTc interval prolongation was studied in a double-blind, single intravenous dose, placebo- and positive-controlled, crossover trial in 58 healthy subjects."
+            }
+          ]
         },
         "lungs": {
-          "value": "does not add to opioid respiratory depression",
+          "value": "does not deepen the weak breathing caused by alfentanil",
           "unit": "-",
-          "studied": "adults given alfentanil",
-          "source": "labZof2",
-          "quote": "Ondansetron does not alter the respiratory depressant effects produced by alfentanil",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "people given alfentanil, US label",
+          "source": "dmOnd",
+          "quote": "Ondansetron does not alter the respiratory depressant effects produced by alfentanil"
         },
         "brain": {
-          "value": "serotonin syndrome reported; transient dizziness",
+          "value": "no sedation, though seizures are uncommon and dizziness is rare",
           "unit": "-",
-          "studied": "adults",
-          "source": "labZof2",
-          "quote": "The development of serotonin syndrome has been reported with 5-HT3 receptor antagonists.",
           "direction": "organ",
-          "note": [
-            "the label also reports \"Transient dizziness during or shortly after intravenous infusion.\" and rare reports consistent with extrapyramidal reactions"
+          "studied": "psychomotor tests and reports in the UK product characteristics",
+          "source": "ukOnd",
+          "quote": "In psychomotor testing ondansetron does not impair performance nor cause sedation.",
+          "also": [
+            {
+              "source": "ukOnd",
+              "quote": "Rare: Dizziness during rapid intravenous administration."
+            },
+            {
+              "source": "ukOnd",
+              "quote": "Uncommon: There have been reports suggestive of involuntary movement disorders"
+            },
+            {
+              "source": "ukOnd",
+              "quote": "seizures (e.g. epileptic spasms) have been observed although no known pharmacological mechanism can account for ondansetron causing these effects"
+            }
           ]
         },
         "liver": {
-          "value": "clearance 2-fold to 3-fold lower in severe hepatic impairment",
+          "value": "clearance 2 to 3 times lower",
           "unit": "-",
-          "studied": "Child-Pugh score of 10 or greater",
-          "source": "labZof2",
-          "quote": "In patients with severe hepatic impairment (Child-Pugh score of 10 or greater), clearance is reduced 2-fold to 3-fold",
           "direction": "drug",
-          "note": [
-            "the same section reports \"with a resultant increase in half-life to 20 hours\""
-          ]
+          "studied": "patients with severe liver disease, Child-Pugh score of 10 or more",
+          "source": "dmOnd",
+          "quote": "In patients with severe hepatic impairment (Child-Pugh score of 10 or greater), clearance is reduced 2-fold to 3-fold"
         },
         "kidney": {
-          "value": "clearance about 41 percent lower in severe renal impairment",
+          "value": "mean plasma clearance about 41% lower",
           "unit": "-",
-          "studied": "patients with severe renal impairment",
-          "source": "labZof2",
-          "quote": "ondansetron mean plasma clearance was reduced by about 41% in patients with severe renal impairment",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with severe kidney disease",
+          "source": "dmOnd",
+          "quote": "ondansetron mean plasma clearance was reduced by about 41% in patients with severe renal impairment (creatinine clearance < 30 mL/min)."
         },
         "uterus": {
-          "value": "no drug-associated risk of miscarriage identified in postmarketing data",
+          "value": "no raised risk of miscarriage identified",
           "unit": "-",
-          "studied": "pregnancy",
-          "source": "labZof2",
-          "quote": "Available postmarketing data have not identified a drug-associated risk of miscarriage or adverse maternal outcomes.",
           "direction": "pregnancy",
-          "note": [
-            "the label states nothing about placental transfer"
-          ]
+          "studied": "pregnant women, reports after approval",
+          "source": "dmOnd",
+          "quote": "Available postmarketing data have not identified a drug-associated risk of miscarriage or adverse maternal outcomes."
         }
       }
     },
@@ -6993,154 +7001,153 @@ const NUMBERS = {
       "name": "Lipid emulsion",
       "class": "Other",
       "route": "Intravenous",
-      "plain": "Intralipid is a white fat emulsion made to feed people through a drip. Anesthetists also give it quickly to rescue someone poisoned by a local anesthetic.",
+      "plain": "A white fat emulsion made for intravenous feeding, which anesthesiologists also give quickly to rescue someone poisoned by a local anesthetic.",
       "fields": {
         "onset": {
-          "value": "within 5 minutes",
-          "unit": "to recovery of consciousness after the rescue bolus",
-          "studied": "one adult case report of local anesthetic systemic toxicity after epidural lidocaine",
+          "value": "within 5 minutes to a clear mind",
+          "unit": "-",
+          "studied": "one adult poisoned by epidural lidocaine",
+          "route": "Intravenous",
           "source": "soliman24",
           "quote": "The patient's mental status improved to baseline within 5 minutes of lipid emulsion administration",
           "note": [
-            "the label itself describes only nutritional use and gives no onset; this is a single case report, not a controlled measurement"
+            "This is one case report and not a measurement in a group."
           ]
         },
         "duration": {
           "value": "does not apply",
           "note": [
-            "the rescue use has no defined duration of clinical effect: the emulsion is given until the circulation and consciousness recover, and the label, which covers parenteral nutrition only, states no duration"
+            "In a rescue the infusion goes on until the patient has recovered, and as food the emulsion has no effect with a set end."
           ]
         },
         "half_life": {
-          "value": "not found",
+          "value": "about 15",
+          "unit": "minutes",
+          "studied": "the raised blood fat after a rescue infusion, general statement in a review",
+          "source": "lipid",
+          "quote": "Given the short (∼15 min) half life of the resulting hypertriglyceridemia",
           "note": [
-            "the Intralipid label states no half-life for the infused lipid"
+            "This is the half-life of the triglycerides in the blood and not of a drug."
           ]
         },
         "clearance": {
           "value": "not found",
           "note": [
-            "the label describes the clearance of the fat particles only in words, with no value: \"The infused fat particles are cleared from the blood stream in a manner thought to be\""
+            "The US label describes how the fat is broken down and gives no figure. A paper of 1965 on a single injection in humans is on PubMed without an abstract."
           ]
         },
         "volume_of_distribution": {
           "value": "does not apply",
           "note": [
-            "a triglyceride emulsion is cleared as chylomicron-like particles rather than distributed as a free drug, and the label defines no volume of distribution"
+            "The drops of fat are broken down in the blood and do not spread through the body as one drug."
           ]
         },
         "protein_binding": {
           "value": "does not apply",
           "note": [
-            "the active material is an emulsion of triglyceride droplets, not a molecule that binds plasma protein; the label gives no bound fraction"
+            "The product is an emulsion of fat drops and not a single molecule that binds to plasma protein."
           ]
         },
         "pka": {
           "value": "does not apply",
           "note": [
-            "a mixture of triglycerides, egg phospholipid and glycerin, not a single ionizable molecule, so it has no pKa"
+            "A mixture of fats, phospholipids and glycerin has no single pKa."
           ]
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "intravenous emulsion, no minimum alveolar concentration"
+            "It is given intravenously and is not an inhaled anesthetic."
           ]
         },
         "blood_gas": {
           "value": "does not apply",
           "note": [
-            "intravenous emulsion, no blood/gas partition coefficient"
+            "It is given intravenously and is not an inhaled anesthetic."
           ]
         },
         "metabolism": {
-          "value": "triglycerides hydrolyzed by lipoprotein lipase",
+          "value": "split into fatty acids by the enzyme lipoprotein lipase",
           "unit": "-",
-          "studied": "adults and children on parenteral nutrition",
-          "source": "labIntra",
-          "quote": "Intralipid provides fatty acids in the form of triglycerides which are hydrolyzed by lipoprotein lipase"
+          "studied": "general statement in the US label",
+          "source": "dmLip",
+          "quote": "triglycerides which are hydrolyzed by lipoprotein lipase to release free fatty acids."
         },
         "elimination": {
-          "value": "beta oxidation of the fatty acids",
+          "value": "the fatty acids are burned for energy, mostly by beta oxidation",
           "unit": "-",
-          "studied": "adults and children on parenteral nutrition",
-          "source": "labIntra",
+          "studied": "general statement in the US label",
+          "source": "dmLip",
           "quote": "The most common mechanism of action for energy production derived from fatty acid metabolism is beta oxidation."
         },
         "target": {
-          "value": "no receptor; a postulated lipid sink",
+          "value": "no receptor, the fat takes up the drug and carries it to other organs",
           "unit": "-",
-          "studied": "mechanism of the rescue use, as discussed in a case report",
-          "source": "dix11",
-          "quote": "has been postulated to work by both a \"lipid sink,\" decreasing circulating amounts of drugs to the periphery",
+          "studied": "the rescue use, as described in a review",
+          "source": "fettMech18",
+          "quote": "The intravascular lipid compartment scavenges drug from organs susceptible to toxicity and accelerates redistribution to organs where drug (eg, bupivacaine) is stored",
           "note": [
-            "the same paper adds \"or through a direct ‘energy source’ to the myocardium\" and says the mechanism is not well defined; the FDA label claims no such mechanism"
+            "Direct effects on the heart and blood vessels are thought to add to it."
           ]
         }
       },
       "organs": {
         "heart": {
-          "value": "fat overload syndrome reported",
+          "value": "output 10 percentage points higher after 2 hours beside metoprolol than with metoprolol alone",
           "unit": "-",
-          "studied": "patients on intravenous lipid",
-          "source": "labIntra",
-          "quote": "Fat overload syndrome is a rare condition that has been reported with intravenous lipid injectable",
           "direction": "organ",
+          "studied": "ten healthy volunteers",
+          "source": "petersen19",
+          "quote": "average relative cardiac output was higher (difference, 10 percentage points; 95% CI, 5-15 percentage points; P < 0.001).",
+          "also": [
+            {
+              "source": "petersen19",
+              "quote": "On metoprolol + ILE days (compared with metoprolol + placebo) after 120 minutes"
+            }
+          ],
           "note": [
-            "the label also says \"Monitor fluid status closely in patients with pulmonary edema or heart failure.\""
+            "The effect came on slowly, and the authors doubt that it matters in the first phase of a poisoning."
           ]
         },
         "lungs": {
-          "value": "lipid pneumonitis; acute respiratory distress reported",
+          "value": "acute respiratory distress reported after rapid infusion",
           "unit": "-",
-          "studied": "patients on intravenous lipid",
-          "source": "labIntra",
-          "quote": "pancreatitis, lipid pneumonitis, and neurologic changes, including kernicterus",
           "direction": "organ",
-          "note": [
-            "postmarketing text reports \"serious adverse reactions including acute respiratory distress\""
-          ]
+          "studied": "newborns and infants",
+          "source": "dmLip",
+          "quote": "acute respiratory distress, metabolic acidosis, and death have been reported in neonates and infants after rapid infusion of intravenous lipid emulsions."
         },
         "brain": {
           "value": "coma, as part of fat overload syndrome",
           "unit": "-",
-          "studied": "patients on intravenous lipid",
-          "source": "labIntra",
-          "quote": "central nervous system manifestations such as coma",
           "direction": "organ",
-          "note": [
-            "the label also lists \"neurologic changes, including kernicterus\""
-          ]
+          "studied": "patients on intravenous fat",
+          "source": "dmLip",
+          "quote": "central nervous system manifestations such as coma"
         },
         "liver": {
-          "value": "cholestasis or hepatic steatosis with prolonged use",
+          "value": "blocked bile flow or fatty liver with long feeding",
           "unit": "-",
-          "studied": "patients on parenteral nutrition",
-          "source": "labIntra",
-          "quote": "can present as cholestasis or hepatic steatosis",
           "direction": "organ",
-          "note": [
-            "the label calls this parenteral nutrition associated liver disease, \"also referred to as intestinal failure-associated liver disease (IFALD).\""
-          ]
+          "studied": "patients on intravenous feeding",
+          "source": "dmLip",
+          "quote": "can present as cholestasis or hepatic steatosis"
         },
         "kidney": {
-          "value": "aluminum can reach toxic levels in renal impairment",
+          "value": "aluminum can reach toxic levels when the kidneys are impaired",
           "unit": "-",
-          "studied": "patients with renal impairment on prolonged parenteral nutrition",
-          "source": "labIntra",
-          "quote": "Prolonged PN administration in patients with renal impairment may result in aluminum reaching toxic levels.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients on long intravenous feeding",
+          "source": "dmLip",
+          "quote": "Prolonged PN administration in patients with renal impairment may result in aluminum reaching toxic levels."
         },
         "uterus": {
-          "value": "not expected to cause birth defects or miscarriage",
+          "value": "no birth defects or miscarriage expected at the recommended dose",
           "unit": "-",
-          "studied": "pregnancy",
-          "source": "labIntra",
-          "quote": "is not expected to cause major birth defects, miscarriage, or other adverse maternal or fetal outcomes.",
           "direction": "pregnancy",
-          "note": [
-            "\"No animal reproduction studies have been conducted with Intralipid.\""
-          ]
+          "studied": "general statement in the US label",
+          "source": "dmLip",
+          "quote": "not expected to cause major birth defects, miscarriage, or other adverse maternal or fetal outcomes."
         }
       }
     },
@@ -9541,130 +9548,154 @@ const NUMBERS = {
       "name": "Oxygen",
       "class": "Other",
       "route": "Inhaled",
-      "plain": "Oxygen is the gas the body must have to stay alive. In hospital it is given through a mask or a breathing tube when someone cannot take in enough of it from the air.",
+      "plain": "A gas that makes up a fifth of the air, given during anesthesia and whenever the blood carries too little of it.",
       "fields": {
         "onset": {
-          "value": "does not apply",
-          "note": [
-            "the US medical gas label is a carton and container label with no clinical pharmacology section at all, so no onset is printed; oxygen is given to a measured blood oxygen level rather than to a timed clinical endpoint"
-          ]
+          "value": "3 to 5",
+          "unit": "minutes",
+          "studied": "healthy volunteers, normal breathing until the lungs are full of oxygen",
+          "route": "Inhaled",
+          "source": "nimma01",
+          "quote": "normal breathing of oxygen for 3-5 min achieves optimal oxygenation of the lungs"
         },
         "duration": {
-          "value": "does not apply",
-          "note": [
-            "the effect lasts only while the gas is being breathed, and the medical gas label prints no duration"
+          "value": "about 90 seconds on air, 4 to 5 minutes after pure oxygen",
+          "unit": "-",
+          "studied": "the body’s stores without breathing, general statement in a review",
+          "source": "oaOxygen",
+          "quote": "can result in hypoxemia within about 90 seconds",
+          "also": [
+            {
+              "source": "oaOxygen",
+              "quote": "delaying the onset of hypoxemia during apnea to 4 to 5 minutes."
+            }
           ]
         },
         "half_life": {
           "value": "does not apply",
           "note": [
-            "a respired gas is not eliminated as a drug with an elimination half-life, and the medical gas label prints no pharmacokinetics; no figure is given here rather than borrowing one from respiratory physiology"
+            "The body uses oxygen up all the time, so no level in the blood halves as a drug’s does."
           ]
         },
         "clearance": {
           "value": "does not apply",
           "note": [
-            "plasma clearance has no meaning for a respired gas, and the medical gas label prints no pharmacokinetics"
+            "Oxygen is consumed by the cells and not cleared from the blood. How fast depends on the work they do."
           ]
         },
         "volume_of_distribution": {
           "value": "does not apply",
           "note": [
-            "a volume of distribution has no meaning for a respired gas, and the medical gas label prints no pharmacokinetics"
+            "Oxygen is carried on hemoglobin and used on arrival, and it does not spread out as a drug does."
           ]
         },
         "protein_binding": {
-          "value": "does not apply",
-          "note": [
-            "this field means binding to plasma proteins, which has no meaning for a respired gas; the medical gas label prints no binding figure"
-          ]
+          "value": "almost all on hemoglobin, less than 2% dissolved in plasma",
+          "unit": "-",
+          "studied": "general statement in a review",
+          "source": "oaOxygen",
+          "quote": "Most oxygen is carried by hemoglobin, with less than 2% dissolved in the plasma."
         },
         "pka": {
           "value": "does not apply",
           "note": [
-            "oxygen is a neutral diatomic molecule with no ionisable group, so it has no pKa; the label prints none"
+            "Oxygen is a neutral gas and neither an acid nor a base."
           ]
         },
         "mac": {
           "value": "does not apply",
           "note": [
-            "oxygen is not an inhaled anaesthetic agent and has no minimum alveolar concentration"
+            "MAC measures anesthetics, and oxygen at normal pressure is not one."
           ]
         },
         "blood_gas": {
-          "value": "does not apply",
+          "value": "not found",
           "note": [
-            "the blood/gas partition coefficient is a measure used for volatile anaesthetic agents, and the medical gas label prints none"
+            "The product documents and two OpenAnesthesia summaries give no such figure. Most of the oxygen in blood is bound to hemoglobin and not dissolved, so the figure would say little."
           ]
         },
         "metabolism": {
-          "value": "does not apply",
-          "note": [
-            "oxygen is not metabolised to drug metabolites, and the medical gas label has no clinical pharmacology section"
-          ]
+          "value": "used in the mitochondria to make energy",
+          "unit": "-",
+          "studied": "general statement in the Swedish product document",
+          "source": "spcOxygen",
+          "quote": "The final target for the oxygen is the mitochondria in the individual cells"
         },
         "elimination": {
-          "value": "does not apply",
-          "note": [
-            "oxygen is not excreted as a drug, and the medical gas label has no clinical pharmacology section"
+          "value": "as carbon dioxide through the lungs and water through the kidneys",
+          "unit": "-",
+          "studied": "general statement in the Swedish product document",
+          "source": "spcOxygen",
+          "quote": "Water from energy production will be eliminated by the renal route.",
+          "also": [
+            {
+              "source": "spcOxygen",
+              "quote": "exhaled by the lungs."
+            }
           ]
         },
         "target": {
-          "value": "does not apply",
-          "note": [
-            "oxygen acts through no receptor, channel or enzyme in the sense used in this table, and the medical gas label prints no mechanism of action"
-          ]
+          "value": "the last step of the electron transport chain in the mitochondria",
+          "unit": "-",
+          "studied": "general statement in a review",
+          "source": "oaOxygen",
+          "quote": "Oxygen acts as the terminal electron acceptor in the mitochondrial electron transport chain"
         }
       },
       "organs": {
         "heart": {
-          "value": "does not apply",
-          "note": [
-            "the medical gas label prints nothing on the heart or circulation"
-          ],
-          "direction": "organ"
+          "value": "output about 10% lower with more oxygen than needed",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "healthy volunteers",
+          "source": "smit18",
+          "quote": "healthy volunteers (−10.2%, 95% confidence interval (CI) −12.9% to −7.3%)"
         },
         "lungs": {
-          "value": "carton warns against uninterrupted use of high concentrations over a long duration without monitoring",
+          "value": "5.6% of the lung area collapsed after pure oxygen, 0.6% after a lower concentration",
           "unit": "-",
-          "studied": "the only cautionary text on the US medical gas label, printed on the carton panel",
-          "source": "dmOxy",
-          "quote": "UNINTERRUPTED USE OF HIGH CONCENTRATIONS OF OXYGEN OVER A LONG DURATION WITHOUT MONITORING",
-          "also": [
-            {
-              "source": "dmOxy",
-              "quote": "FOR EMERGENCY USE ONLY WHEN ADMINISTERED BY PROPERLY TRAINED PERSONNEL FOR OXYGEN DEFICIENCY AND RESUSCITATION."
-            }
-          ],
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "healthy women at the start of anesthesia",
+          "source": "edmark03",
+          "quote": "(5.6 +/- 3.4% of the total lung area; mean +/- SD), 1.3 +/- 1.2 cm2 (0.6 +/- 0.7%)"
         },
         "brain": {
-          "value": "does not apply",
-          "note": [
-            "the medical gas label prints nothing on the brain or central nervous system"
-          ],
-          "direction": "organ"
+          "value": "blood flow in the gray matter less than 10% lower",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "volunteers breathing extra oxygen",
+          "source": "bulte07",
+          "quote": "Reductions in regional perfusion of grey matter were found to occur even at moderate levels of hyperoxia",
+          "also": [
+            {
+              "source": "bulte07",
+              "quote": "perfusion changes at all oxygen levels were relatively mild (less than 10%)"
+            }
+          ]
         },
         "liver": {
-          "value": "does not apply",
-          "note": [
-            "a respired gas is not handled by the liver, and the medical gas label prints nothing on hepatic impairment"
-          ],
-          "direction": "drug"
+          "value": "more blood in the portal vein with pure oxygen",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "rats",
+          "source": "hughesOxy04",
+          "quote": "breathing 100% oxygen significantly increased portal flow"
         },
         "kidney": {
-          "value": "does not apply",
-          "note": [
-            "a respired gas is not handled by the kidney, and the medical gas label prints nothing on renal impairment"
-          ],
-          "direction": "drug"
+          "value": "injury in 7.7% with high oxygen and 7.7% with low",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "adults after colorectal surgery",
+          "source": "ruetzler20",
+          "quote": "with an incidence of 7.7% in the 80% oxygen group and 7.7% in the 30% oxygen group"
         },
         "uterus": {
-          "value": "does not apply",
-          "note": [
-            "the medical gas label prints nothing on pregnancy, obstetric use or the fetus"
-          ],
-          "direction": "pregnancy"
+          "value": "median oxygen pressure in the cord vein 32 against 28.5 mmHg with air",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "mothers given oxygen by mask at a planned cesarean delivery",
+          "source": "simonOxy18",
+          "quote": "(32 [26.5-36.0] mm Hg) versus RA group (28.5 [22-34.3] mm Hg), p = 0.04)."
         }
       }
     },
@@ -11429,27 +11460,21 @@ const NUMBERS = {
         "onset": {
           "value": "not found",
           "note": [
-            "No onset found for this use in the UK and US injection labels."
+            "The US label speaks of a rapid onset, but no time to the first effect was found in the US label, the UK product characteristics or the trials opened."
           ]
         },
         "duration": {
           "value": "not found",
           "note": [
-            "No duration found for this use in the UK and US injection labels."
+            "The UK text gives a biological half-life of more than 36 hours. No duration of the effect against vomiting was found. Trials counted it over the first 24 hours."
           ]
         },
         "half_life": {
           "value": "About 190 minutes in plasma",
           "unit": "-",
-          "studied": "UK injection label",
+          "studied": "people studied not named",
           "source": "dexUK",
           "quote": "The biological half-life of dexamethasone in plasma is about 190 minutes.",
-          "disagree": [
-            {
-              "source": "dex2",
-              "quote": "The mean serum elimination half-life of dexamethasone in adults is approximately 250 minutes (+ 80 minutes)."
-            }
-          ],
           "compare": {
             "n": 3.17,
             "unit": "hours",
@@ -11460,17 +11485,14 @@ const NUMBERS = {
         "clearance": {
           "value": "12",
           "unit": "L/h",
-          "studied": "Intravenous, normalized to 70 kg",
+          "studied": "people studied not named, scaled to a body weight of 70 kg",
+          "route": "Intravenous",
           "source": "dexPK3",
-          "quote": "± 2.8 (10.2–10.8) 4.6 ± 1.2 65.7 ± 17.3 (27.0–98) 12 ± 4 (5–21) 0.21 ± 0.03 Dexamethasone Oral 76 ± 10 (61–86) 8.4 ±",
+          "quote": "65.7 ± 17.3 (27.0–98) 12 ± 4 (5–21) 0.21 ± 0.03",
           "also": [
             {
               "source": "dexPK3",
-              "quote": "Drug Route F (%) C max (μg/L/1 mg-dose) t max (h) t 1/2 (h) Vd (L) * CL (L/h) * k e (h −1 )"
-            },
-            {
-              "source": "dexPK3",
-              "quote": "and total clearance (CL) parameters were normalized to 70 kg body weight; IV: intravenous; F: oral availability (% of the administered dose systemically available); C"
+              "quote": "Volume of distribution (Vd) and total clearance (CL) parameters were normalized to 70 kg body weight"
             }
           ],
           "compare": {
@@ -11481,17 +11503,14 @@ const NUMBERS = {
         "volume_of_distribution": {
           "value": "65.7",
           "unit": "L",
-          "studied": "Intravenous, normalized to 70 kg",
+          "studied": "people studied not named, scaled to a body weight of 70 kg",
+          "route": "Intravenous",
           "source": "dexPK3",
-          "quote": "± 2.8 (10.2–10.8) 4.6 ± 1.2 65.7 ± 17.3 (27.0–98) 12 ± 4 (5–21) 0.21 ± 0.03 Dexamethasone Oral 76 ± 10 (61–86) 8.4 ±",
+          "quote": "65.7 ± 17.3 (27.0–98) 12 ± 4 (5–21) 0.21 ± 0.03",
           "also": [
             {
               "source": "dexPK3",
-              "quote": "Drug Route F (%) C max (μg/L/1 mg-dose) t max (h) t 1/2 (h) Vd (L) * CL (L/h) * k e (h −1 )"
-            },
-            {
-              "source": "dexPK3",
-              "quote": "and total clearance (CL) parameters were normalized to 70 kg body weight; IV: intravenous; F: oral availability (% of the administered dose systemically available); C"
+              "quote": "Volume of distribution (Vd) and total clearance (CL) parameters were normalized to 70 kg body weight"
             }
           ],
           "compare": {
@@ -11502,9 +11521,9 @@ const NUMBERS = {
         "protein_binding": {
           "value": "About 77%",
           "unit": "-",
-          "studied": "Plasma",
+          "studied": "people studied not named",
           "source": "dexUK",
-          "quote": "Binding of dexamethasone to plasma proteins is less than for most other corticosteroids and is estimated to be about 77%.",
+          "quote": "77%",
           "compare": {
             "n": 77,
             "unit": "percent bound",
@@ -11515,7 +11534,7 @@ const NUMBERS = {
         "pka": {
           "value": "not found",
           "note": [
-            "No pKa found for this use in the UK and US injection labels."
+            "No pKa was found in the labels or on the PubChem page for dexamethasone."
           ]
         },
         "mac": {
@@ -11533,79 +11552,91 @@ const NUMBERS = {
         "metabolism": {
           "value": "Liver CYP3A4 forms hydroxylated products",
           "unit": "-",
-          "studied": "Human liver",
+          "studied": "human liver, in the laboratory and in people",
           "source": "dexPK3",
-          "quote": "in vitro and in vivo, with CYP3A4 responsible for the formation of 6-hydroxylated products [ 15 ]."
+          "quote": "with CYP3A4 responsible for the formation of 6-hydroxylated products",
+          "also": [
+            {
+              "source": "dexPK3",
+              "quote": "side-chain cleaved metabolites in the human liver both in vitro and in vivo"
+            }
+          ]
         },
         "elimination": {
           "value": "Up to 65% in urine in 24 hours",
           "unit": "-",
-          "studied": "UK injection label",
+          "studied": "people studied not named",
           "source": "dexUK",
-          "quote": "Up to 65% of a dose is excreted in the urine in 24 hours, the rate of excretion being increased following concomitant administration of phenytoin."
+          "quote": "65%"
         },
         "target": {
           "value": "Glucocorticoid receptor",
           "unit": "-",
-          "studied": "Steroid action",
+          "studied": "named in the introduction of a meta-analysis on horses",
           "source": "dexPK",
-          "quote": "It acts by specifically binding to glucocorticoid receptors (GR), subsequently inhibiting the production of proinflammatory cytokines and thereby exerting potent anti-inflammatory and immunosuppressive effects."
+          "quote": "It acts by specifically binding to glucocorticoid receptors (GR), subsequently inhibiting the production of proinflammatory cytokines",
+          "also": [
+            {
+              "source": "dexPK",
+              "quote": "Meta-Analysis and Physiologically-Based Modeling of the Pharmacokinetics and Pharmacodynamics of Dexamethasone in Horses"
+            }
+          ]
         }
       },
       "organs": {
         "heart": {
-          "value": "Heart failure reported in susceptible patients",
+          "value": "heart failure in susceptible patients",
           "unit": "-",
-          "studied": "Corticosteroid treatment",
-          "source": "dexUK",
-          "quote": "Fluid and electrolyte disturbances: Sodium retention, fluid retention, congestive heart failure in susceptible patients, potassium loss, hypokalaemic alkalosis, hypertension, increased calcium excretion (see 'Special warnings",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "side effects listed in the US label",
+          "source": "dmDex",
+          "quote": "Congestive heart failure in susceptible patients"
         },
         "lungs": {
-          "value": "Higher risk of blood clots in the lungs",
+          "value": "more clots in the lungs when combined with lenalidomide or thalidomide",
           "unit": "-",
-          "studied": "Multiple myeloma treated with dexamethasone and lenalidomide or thalidomide",
+          "direction": "organ",
+          "studied": "people with multiple myeloma",
           "source": "dexUK",
-          "quote": "Multiple myeloma patients treated with lenalidomide or thalidomide in combination with dexamethasone have an increased risk of thromboembolic events including deep vein thrombosis and pulmonary",
+          "quote": "have an increased risk of thromboembolic events including deep vein thrombosis and pulmonary embolism.",
           "also": [
             {
               "source": "dexUK",
-              "quote": "events including deep vein thrombosis and pulmonary embolism."
+              "quote": "Multiple myeloma patients treated with lenalidomide or thalidomide in combination with dexamethasone"
             }
-          ],
-          "direction": "organ"
+          ]
         },
         "brain": {
-          "value": "Headache and vertigo reported",
+          "value": "headache, vertigo and seizures are listed",
           "unit": "-",
-          "studied": "Systemic steroid treatment",
+          "direction": "organ",
+          "studied": "side effects listed in the UK product characteristics",
           "source": "dexUK",
-          "quote": "papilloedema (pseudotumour cerebri) usually after treatment, vertigo, headache, cerebral palsy in pre-term infants, epidural lipomatosis Psychiatric: A wide range of psychiatric reactions including affective disorders",
-          "direction": "organ"
+          "quote": "Neurological: Convulsions, increased intracranial pressure with papilloedema (pseudotumour cerebri) usually after treatment, vertigo, headache"
         },
         "liver": {
-          "value": "Longer elimination half-life",
+          "value": "half-life longer in severe liver disease",
           "unit": "-",
-          "studied": "Severe liver disease",
+          "direction": "drug",
+          "studied": "people with severe liver disease",
           "source": "dex2",
-          "quote": "The elimination half-life is prolonged in severe liver disease.",
-          "direction": "drug"
+          "quote": "The elimination half-life is prolonged in severe liver disease."
         },
         "kidney": {
-          "value": "Little change in elimination",
+          "value": "elimination hardly changed when the kidneys work poorly",
           "unit": "-",
-          "studied": "Kidney impairment",
+          "direction": "drug",
+          "studied": "people with poor kidney function",
           "source": "dex2",
-          "quote": "Renal dysfunction does not substantially affect the elimination of dexamethasone.",
-          "direction": "drug"
+          "quote": "Renal dysfunction does not substantially affect the elimination of dexamethasone."
         },
         "uterus": {
-          "value": "Readily crosses the placenta",
+          "value": "crosses the placenta readily",
           "unit": "-",
-          "studied": "Pregnancy",
+          "direction": "pregnancy",
+          "studied": "pregnancy, UK product characteristics",
           "source": "dexUK",
-          "quote": "placenta varies between individual drugs, however, dexamethasone readily crosses the placenta.",
-          "direction": "pregnancy"
+          "quote": "dexamethasone readily crosses the placenta."
         }
       },
       "plain": "The clearance and distribution figures refer to intravenous dexamethasone.",
@@ -11619,57 +11650,73 @@ const NUMBERS = {
         "onset": {
           "value": "not found",
           "note": [
-            "No onset found for this use in the Cyklokapron label."
+            "No onset found in two US labels, a UK label or a study of three routes in volunteers, which report levels in the blood but no start of effect."
           ]
         },
         "duration": {
-          "value": "Clot breakdown inhibited for up to 7 or 8 hours in serum and about 17 hours in tissues",
+          "value": "a level that protects clots lasts up to 7 or 8 hours in serum and about 17 hours in other tissues",
           "unit": "-",
-          "studied": "Concentration that inhibits clot breakdown",
-          "source": "rx2",
-          "quote": "An antifibrinolytic concentration of tranexamic acid remains in different tissues for about 17 hours, and in the serum, up to 7 or 8 hours."
+          "studied": "US label, people studied not named",
+          "source": "labTxa",
+          "quote": "remains in different tissues for about 17 hours, and in the serum, up to 7 or 8 hours."
         },
         "half_life": {
-          "value": "About 2 hours, terminal",
-          "unit": "-",
-          "studied": "Intravenous",
-          "source": "rx2",
-          "quote": "curve shows a triexponential decay with a half-life of about 2 hours for the terminal elimination phase.",
-          "compare": {
-            "n": 2,
-            "unit": "hours",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "value": "about 2",
+          "unit": "hours",
+          "studied": "US tablet label, for the first 10 hours after an intravenous dose",
+          "route": "Intravenous",
+          "source": "txaTab",
+          "quote": "Most elimination post intravenous administration occurred during the first 10 hours, giving an apparent elimination half-life of approximately 2 hours."
+        },
+        "terminal_half_life": {
+          "value": "11.08",
+          "unit": "hours",
+          "studied": "19 healthy women, average",
+          "context": "after a single tablet dose",
+          "route": "Per os",
+          "source": "txaTab",
+          "quote": "t 1/2 (h) 11.08 (16.94)",
+          "also": [
+            {
+              "source": "txaTab",
+              "quote": "t 1/2 = terminal elimination half-life"
+            },
+            {
+              "source": "txaTab",
+              "quote": "in 19 Healthy Women under Fasting Conditions"
+            }
+          ]
         },
         "clearance": {
           "value": "110 to 116",
           "unit": "mL/min",
-          "studied": "Plasma and kidney",
-          "source": "rx2",
-          "quote": "Overall renal clearance is equal to overall plasma clearance (110 to 116 mL/min), and more than 95% of the dose is excreted in the urine",
+          "studied": "plasma clearance, US label, people studied not named",
+          "source": "labTxa",
+          "quote": "Overall renal clearance is equal to overall plasma clearance (110 to 116 mL/min)",
           "compare": {
             "comparable": "no",
             "why": "Reported for the whole body, without a weight basis"
           }
         },
         "volume_of_distribution": {
-          "value": "About 9 to 12 L",
-          "unit": "-",
-          "studied": "Initial distribution",
-          "source": "rx2",
-          "quote": "12.3 Pharmacokinetics Distribution The initial volume of distribution is about 9 to 12 liters.",
+          "value": "0.39",
+          "unit": "L/kg at steady state",
+          "studied": "US tablet label, people studied not named. The first volume, before the drug spreads, is 0.18 L/kg",
+          "source": "txaTab",
+          "quote": "with an initial volume of distribution of 0.18 L/kg and steady-state apparent volume of distribution of 0.39 L/kg.",
           "compare": {
-            "comparable": "no",
-            "why": "Reported for the whole body, without a weight basis"
+            "n": 0.39,
+            "unit": "L/kg",
+            "converted": false,
+            "comparable": "yes"
           }
         },
         "protein_binding": {
-          "value": "About 3%",
-          "unit": "-",
-          "studied": "Therapeutic plasma levels",
-          "source": "rx2",
-          "quote": "The plasma protein binding of tranexamic acid is about 3% at therapeutic plasma levels and seems to be fully accounted for by its binding to",
+          "value": "about 3",
+          "unit": "percent bound",
+          "studied": "plasma at therapeutic levels, apparently all to plasminogen",
+          "source": "labTxa",
+          "quote": "is about 3% at therapeutic plasma levels and seems to be fully accounted for by its binding to plasminogen.",
           "compare": {
             "n": 3,
             "unit": "percent bound",
@@ -11680,7 +11727,7 @@ const NUMBERS = {
         "pka": {
           "value": "not found",
           "note": [
-            "No pKa found for this use in the Cyklokapron label."
+            "No pKa found in two US labels, a UK label or on PubChem, or in a search of titles and abstracts."
           ]
         },
         "mac": {
@@ -11696,76 +11743,108 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "not found",
-          "note": [
-            "No metabolism found for this use in the Cyklokapron label."
+          "value": "a small fraction only, into a dicarboxylic acid and an acetylated product",
+          "unit": "-",
+          "studied": "tablet label, share of a dose given per os",
+          "source": "txaTab",
+          "quote": "A small fraction of the tranexamic acid is metabolized.",
+          "also": [
+            {
+              "source": "txaTab",
+              "quote": "One percent and 0.5 percent of an oral dose are excreted as a dicarboxylic acid and acetylated metabolite, respectively."
+            }
           ]
         },
         "elimination": {
-          "value": "Over 95% unchanged in urine",
+          "value": "more than 95% unchanged in the urine, by filtering in the kidneys",
           "unit": "-",
-          "studied": "Intravenous",
-          "source": "rx2",
-          "quote": "(110 to 116 mL/min), and more than 95% of the dose is excreted in the urine as unchanged drug."
+          "studied": "US label, people studied not named",
+          "source": "labTxa",
+          "quote": "more than 95% of the dose is excreted in the urine as unchanged drug.",
+          "also": [
+            {
+              "source": "labTxa",
+              "quote": "Urinary excretion is the main route of elimination via glomerular filtration."
+            }
+          ]
         },
         "target": {
-          "value": "Plasminogen",
+          "value": "lysine binding sites on plasminogen",
           "unit": "-",
-          "studied": "Clot breakdown",
-          "source": "rx2",
-          "quote": "The antifibrinolytic effects of tranexamic acid are mediated by reversible interactions at multiple binding sites within plasminogen."
+          "studied": "human plasminogen, mechanism in the US label",
+          "source": "labTxa",
+          "quote": "mediated by reversible interactions at multiple binding sites within plasminogen. Native human plasminogen contains 4 to 5 lysine binding sites"
         }
       },
       "organs": {
         "heart": {
-          "value": "Abnormal rhythm reported after injection into spinal fluid by mistake",
+          "value": "disturbed rhythms after injection near the spinal cord by mistake",
           "unit": "-",
-          "studied": "Medication errors",
-          "source": "rx2",
-          "quote": "Serious, including fatal, adverse reactions including seizures and cardiac arrythmias have occurred when CYKLOKAPRON was inadvertently administered intrathecally via the neuraxial route.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "reports in the US label",
+          "source": "labTxa",
+          "quote": "seizures and cardiac arrythmias have occurred when CYKLOKAPRON was inadvertently administered via the neuraxial route"
         },
         "lungs": {
-          "value": "Blood clots in the lungs reported",
+          "value": "clots in the lungs reported, rarely",
           "unit": "-",
-          "studied": "Cyklokapron label",
-          "source": "rx2",
-          "quote": "Thromboembolic events (e.g., deep vein thrombosis, pulmonary embolism, cerebral thrombosis, acute renal cortical necrosis, and central retinal artery, vein obstruction and cases associated with concomitant",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "patients without hemophilia, reports in the US label",
+          "source": "labTxa",
+          "quote": "Thromboembolic events (e.g., deep vein thrombosis, pulmonary embolism, cerebral thrombosis",
+          "also": [
+            {
+              "source": "labTxa",
+              "quote": "have been rarely reported in patients receiving tranexamic acid for indications other than hemorrhage prevention in patients with hemophilia."
+            }
+          ]
         },
         "brain": {
-          "value": "Can cause seizures",
+          "value": "may cause seizures of part or all of the brain",
           "unit": "-",
-          "studied": "Cyklokapron label",
-          "source": "rx2",
-          "quote": "5.3 Seizures CYKLOKAPRON may cause seizures, including focal and generalized seizures.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "warning in the US label",
+          "source": "labTxa",
+          "quote": "CYKLOKAPRON may cause seizures, including focal and generalized seizures."
         },
         "liver": {
-          "value": "not found",
-          "note": [
-            "No liver data found for this use in the Cyklokapron label."
-          ],
-          "direction": "organ"
+          "value": "dose unchanged, as only a small fraction is broken down",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "tablet label, liver disease itself not studied",
+          "source": "txaTab",
+          "quote": "Because only a small fraction of the drug is metabolized, the recommended dosage in patients with hepatic impairment is the same",
+          "also": [
+            {
+              "source": "txaTab",
+              "quote": "The effect of hepatic impairment on the pharmacokinetics of tranexamic acid tablets has not been studied."
+            }
+          ]
         },
         "kidney": {
-          "value": "Blood levels rise with kidney impairment",
+          "value": "levels in the blood rise",
           "unit": "-",
-          "studied": "Patients with kidney impairment",
-          "source": "rx2",
-          "quote": "Specific Populations Patients with Renal Impairment The blood levels of tranexamic acid are increased in patients with renal insufficiency.",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with impaired kidneys, US label",
+          "source": "labTxa",
+          "quote": "The blood levels of tranexamic acid are increased in patients with renal insufficiency."
         },
         "uterus": {
-          "value": "Crosses the placenta",
+          "value": "crosses the placenta, with a level in cord blood as high as in the mother",
           "unit": "-",
-          "studied": "Pregnancy",
-          "source": "rx2",
-          "quote": "Data Human Data Tranexamic acid passes through the placenta.",
-          "direction": "pregnancy"
+          "direction": "pregnancy",
+          "studied": "pregnant women, one intravenous dose",
+          "source": "labTxa",
+          "quote": "Tranexamic acid passes through the placenta.",
+          "also": [
+            {
+              "source": "labTxa",
+              "quote": "to pregnant women is about 30 mg/L, as high as in the maternal blood."
+            }
+          ]
         }
       },
-      "plain": "More than 95% of the drug passes unchanged into urine.",
+      "plain": "Tranexamic acid keeps clots from dissolving. It leaves in the urine almost unchanged, so weak kidneys make it last longer.",
       "name": "Tranexamic acid",
       "class": "Other",
       "route": "Intravenous"
@@ -11774,56 +11853,53 @@ const NUMBERS = {
       "id": "oxytocin",
       "fields": {
         "onset": {
-          "value": "Almost immediate by vein, 3 to 5 minutes into a muscle",
+          "value": "almost immediate intravenously, 3 to 5 minutes intramuscularly",
           "unit": "-",
-          "studied": "Uterine response",
-          "source": "rx3",
+          "studied": "uterine response, US label",
+          "source": "pitUS",
           "quote": "Following intravenous administration of oxytocin, uterine response occurs almost immediately and subsides within 1 hour.",
           "also": [
             {
-              "source": "rx3",
+              "source": "pitUS",
               "quote": "Following intramuscular injection of the drug, uterine response occurs within 3 to 5 minutes and persists for 2 to 3 hours."
             }
           ]
         },
         "duration": {
-          "value": "Within an hour the response subsides after intravenous use. It lasts 2 to 3 hours after intramuscular use",
+          "value": "up to 1 hour intravenously, 2 to 3 hours intramuscularly",
           "unit": "-",
-          "studied": "Uterine response",
-          "source": "rx3",
+          "studied": "uterine response, US label",
+          "source": "pitUS",
           "quote": "Following intravenous administration of oxytocin, uterine response occurs almost immediately and subsides within 1 hour.",
           "also": [
             {
-              "source": "rx3",
+              "source": "pitUS",
               "quote": "Following intramuscular injection of the drug, uterine response occurs within 3 to 5 minutes and persists for 2 to 3 hours."
             }
           ]
         },
         "half_life": {
-          "value": "About 1 to 6 minutes, shorter in late pregnancy and lactation",
-          "unit": "-",
-          "studied": "Plasma",
-          "source": "rx3",
-          "quote": "Oxytocin has a plasma half-life of about 1 to 6 minutes which is decreased in late pregnancy and during lactation.",
-          "disagree": [
+          "value": "about 1 to 6",
+          "unit": "minutes",
+          "studied": "plasma, US label. It is shorter in late pregnancy and while nursing",
+          "source": "pitUS",
+          "quote": "Oxytocin has a plasma half-life of about 1 to 6 minutes which is decreased in late pregnancy and during lactation."
+        },
+        "clearance": {
+          "value": "23.1",
+          "unit": "mL/kg/min",
+          "studied": "10 women at term during an infusion to start labor, average",
+          "route": "Intravenous",
+          "source": "oxLeake",
+          "quote": "23.1 +/- 2.6 ml/kg/min in pregnant women.",
+          "also": [
             {
-              "source": "oxUK",
-              "quote": "Elimination Plasma half-life of oxytocin ranges from 3 to 20 min."
+              "source": "oxLeake",
+              "quote": "6 men, 6 nonpregnant women, and 10 pregnant women. Pregnant subjects were at term and undergoing OT induction of labor."
             }
           ],
           "compare": {
-            "comparable": "no",
-            "why": "No single value reported"
-          }
-        },
-        "clearance": {
-          "value": "20",
-          "unit": "mL/kg/min",
-          "studied": "Metabolic clearance in pregnancy",
-          "source": "oxUK",
-          "quote": "The metabolic clearance rate amounts to 20 mL/kg/ min in the pregnant woman.",
-          "compare": {
-            "n": 20,
+            "n": 23.1,
             "unit": "mL/kg/min",
             "converted": false,
             "comparable": "yes"
@@ -11831,10 +11907,11 @@ const NUMBERS = {
         },
         "volume_of_distribution": {
           "value": "0.17",
-          "unit": "L/kg",
-          "studied": "Steady state in six healthy men after intravenous injection",
+          "unit": "L/kg at steady state",
+          "studied": "6 healthy men after an intravenous injection",
+          "route": "Intravenous",
           "source": "oxUK",
-          "quote": "Distribution The steady-state volume of distribution determined in 6 healthy men after i.v. injection is 12.2 L or 0.17 L/kg.",
+          "quote": "The steady-state volume of distribution determined in 6 healthy men after i.v. injection is 12.2 L or 0.17 L/kg.",
           "compare": {
             "n": 0.17,
             "unit": "L/kg",
@@ -11843,20 +11920,16 @@ const NUMBERS = {
           }
         },
         "protein_binding": {
-          "value": "Negligible",
+          "value": "negligible",
           "unit": "-",
-          "studied": "Plasma",
+          "studied": "plasma, UK label",
           "source": "oxUK",
-          "quote": "Plasma protein binding is negligible for oxytocin.",
-          "compare": {
-            "comparable": "no",
-            "why": "No single value reported"
-          }
+          "quote": "Plasma protein binding is negligible for oxytocin."
         },
         "pka": {
           "value": "not found",
           "note": [
-            "No pKa found for this use in the Pitocin label."
+            "No pKa found in two US labels, a UK label or on PubChem, or in a search of titles and abstracts."
           ]
         },
         "mac": {
@@ -11872,96 +11945,94 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "Oxytocinase in plasma breaks it down",
+          "value": "broken down by the liver, the kidneys and oxytocinase, an enzyme in the plasma of pregnant women",
           "unit": "-",
-          "studied": "Pregnancy",
+          "studied": "UK label",
           "source": "oxUK",
-          "quote": "Biotransformation/Metabolism Oxytocinase is a glycoprotein aminopeptidase that is produced during pregnancy and appears in the plasma.",
+          "quote": "Liver and kidney plays a major role in metabolising and clearing oxytocin from the plasma.",
           "also": [
             {
               "source": "oxUK",
-              "quote": "It is capable of degrading oxytocin."
+              "quote": "Oxytocinase is a glycoprotein aminopeptidase that is produced during pregnancy and appears in the plasma. It is capable of degrading oxytocin."
             }
           ]
         },
         "elimination": {
-          "value": "Mainly by the kidneys and liver",
+          "value": "breakdown products in the urine, less than 1% unchanged",
           "unit": "-",
-          "studied": "Plasma",
-          "source": "rx3",
-          "quote": "Its rapid removal from plasma is accomplished largely by the kidney and the liver."
+          "studied": "UK label",
+          "source": "oxUK",
+          "quote": "The metabolites are excreted in urine whereas less than 1% of the oxytocin is excreted unchanged in urine."
         },
         "target": {
-          "value": "Oxytocin receptors in the uterus",
+          "value": "oxytocin receptors in the muscle of the uterus",
           "unit": "-",
-          "studied": "Uterine muscle",
-          "source": "rx3",
-          "quote": "Oxytocin has specific receptors in the myometrium and the receptor concentration increases greatly during pregnancy, reaching a maximum in early labor at term."
+          "studied": "mechanism in the US label",
+          "source": "pitUS",
+          "quote": "Oxytocin has specific receptors in the myometrium"
         }
       },
       "organs": {
         "heart": {
-          "value": "Abnormal rhythm reported",
+          "value": "beats faster and pumps more after a fast dose, with signs of poor blood flow at larger ones",
           "unit": "-",
-          "studied": "Mothers",
-          "source": "rx3",
-          "quote": "ventricular contractions Postpartum hemorrhage Pelvic hematoma Cardiac arrhythmia Subarachnoid hemorrhage Fatal afibrinogenemia Hypertensive episodes Nausea Rupture of the uterus Vomiting Excessive dosage or hypersensitivity to",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "women at cesarean delivery and healthy volunteers",
+          "source": "oxSvan",
+          "quote": "Oxytocin produced a significant increase in heart rate",
+          "also": [
+            {
+              "source": "oxSvan",
+              "quote": "concomitant signs of myocardial ischaemia"
+            },
+            {
+              "source": "oxTwice",
+              "quote": "The mean maximal change in CO after the first and second doses were 94%"
+            }
+          ]
         },
         "lungs": {
-          "value": "Fluid in the lungs reported",
+          "value": "fluid in the lungs reported, frequency not known",
           "unit": "-",
-          "studied": "UK infusion label",
+          "direction": "organ",
+          "studied": "mothers, UK label",
           "source": "oxUK",
-          "quote": "and mediastinal disorders Not known: acute pulmonary oedema General disorders and administration site conditions Not known: Flushing Blood and lymphatic system disorders Not known: disseminated",
-          "direction": "organ"
+          "quote": "Not known: acute pulmonary oedema"
         },
         "brain": {
-          "value": "Seizures and coma reported with water intoxication",
+          "value": "convulsions and coma reported with water intoxication",
           "unit": "-",
-          "studied": "Prolonged infusion",
-          "source": "rx3",
-          "quote": "Severe water intoxication with convulsions and coma has occurred, associated with a slow oxytocin infusion over a 24-hour period.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "after a slow infusion over 24 hours, US label",
+          "source": "pitUS",
+          "quote": "Severe water intoxication with convulsions and coma has occurred, associated with a slow oxytocin infusion over a 24-hour period."
         },
         "liver": {
-          "value": "Little change in clearance expected, no direct studies",
+          "value": "little change in clearance expected",
           "unit": "-",
-          "studied": "Liver impairment",
+          "direction": "drug",
+          "studied": "impaired liver, no direct studies, UK label",
           "source": "oxUK",
-          "quote": "Hepatic impairment No studies have been performed in hepatically impaired patients.",
-          "also": [
-            {
-              "source": "oxUK",
-              "quote": "Therefore, biotransformation of oxytocin in impaired hepatic function may not result in substantial changes in metabolic clearance of oxytocin."
-            }
-          ],
-          "direction": "drug"
+          "quote": "biotransformation of oxytocin in impaired hepatic function may not result in substantial changes in metabolic clearance of oxytocin."
         },
         "kidney": {
-          "value": "Possible accumulation and longer action, no direct studies",
+          "value": "possible build-up and longer action",
           "unit": "-",
-          "studied": "Kidney impairment",
+          "direction": "drug",
+          "studied": "impaired kidneys, no direct studies, UK label",
           "source": "oxUK",
-          "quote": "Renal impairment No studies have been performed in renally impaired patients.",
-          "also": [
-            {
-              "source": "oxUK",
-              "quote": "because of anti-diuretic properties, the possible accumulation of oxytocin can result in prolonged action."
-            }
-          ],
-          "direction": "drug"
+          "quote": "the possible accumulation of oxytocin can result in prolonged action."
         },
         "uterus": {
-          "value": "Receptor concentration peaks early in labor at term",
+          "value": "contracts, most strongly toward the end of pregnancy, in labor and just after birth",
           "unit": "-",
-          "studied": "Pregnancy",
-          "source": "rx3",
-          "quote": "Oxytocin has specific receptors in the myometrium and the receptor concentration increases greatly during pregnancy, reaching a maximum in early labor at term.",
-          "direction": "pregnancy"
+          "direction": "organ",
+          "studied": "UK label",
+          "source": "oxUK",
+          "quote": "Oxytocin stimulates the smooth muscle of the uterus, more powerfully towards the end of pregnancy, during labour, and immediately postpartum."
         }
       },
-      "plain": "The uterus responds faster to an intravenous injection than to an intramuscular one.",
+      "plain": "Oxytocin acts within minutes and is gone soon after. An intramuscular dose lasts longer than an intravenous one.",
       "name": "Oxytocin",
       "class": "Other",
       "route": "Intravenous infusion or intramuscular injection"
@@ -12344,23 +12415,23 @@ const NUMBERS = {
         "onset": {
           "value": "About 30 minutes",
           "unit": "-",
-          "studied": "Pain relief after injection",
+          "studied": "people given an intravenous or intramuscular dose, US label",
           "source": "rx6",
           "quote": "The analgesic effect begins in ~30 minutes with maximum effect in 1 to 2 hours after dosing intravenous or intramuscular."
         },
         "duration": {
           "value": "Usually 4 to 6 hours",
           "unit": "-",
-          "studied": "Pain relief",
+          "studied": "people given an intravenous or intramuscular dose, US label",
           "source": "rx6",
           "quote": "Duration of analgesic effect is usually 4 to 6 hours."
         },
         "half_life": {
           "value": "5 to 6 hours",
           "unit": "-",
-          "studied": "Mixture of both mirror forms",
+          "studied": "people studied not named, both mirror forms together",
           "source": "rx6",
-          "quote": "In other studies, the half-life for the racemate has been reported to lie within the range of 5 to 6 hours.",
+          "quote": "the half-life for the racemate has been reported to lie within the range of 5 to 6 hours.",
           "compare": {
             "comparable": "no",
             "why": "No single value reported"
@@ -12369,17 +12440,14 @@ const NUMBERS = {
         "clearance": {
           "value": "0.023",
           "unit": "L/h/kg",
-          "studied": "54 healthy subjects, intramuscular mean",
-          "source": "rx6",
-          "quote": "= 32, range = 20 to 60 0.023 (0.010 to 0.046) 0.025 (0.013 to 0.050) 5.3 (3.5 to 9.2) 5.3 (2.4 to 9) Healthy Elderly",
+          "studied": "54 healthy adults, both mirror forms together",
+          "route": "Intramuscular",
+          "source": "dmKet2",
+          "quote": "mean age = 32, range = 20-60 0.023 (0.010- 0.046) 0.025 (0.013- 0.050) 5.3 (3.5-9.2) 5.3 (2.4-9)",
           "also": [
             {
-              "source": "rx6",
-              "quote": "oral doses of ketorolac tromethamine 3 Liters/hour/kilogram Total Clearance [in L/h/kg] 3 Terminal Half-life [in hours] Type of Subjects Intramuscular Mean (range) Oral Mean (range)"
-            },
-            {
-              "source": "rx6",
-              "quote": "(range) Intramuscular Mean (range) Oral Mean (range) Normal Subjects Intramuscular (n = 54) mean age = 32, range = 18 to 60 Oral (n ="
+              "source": "dmKet2",
+              "quote": "Normal Subjects Intramuscular (n = 54) mean age = 32, range = 18-60"
             }
           ],
           "compare": {
@@ -12392,39 +12460,27 @@ const NUMBERS = {
         "volume_of_distribution": {
           "value": "13",
           "unit": "L",
-          "studied": "Approximate mean after a single dose",
+          "studied": "people studied not named, single dose",
           "source": "rx6",
-          "quote": "Distribution The mean apparent volume (V β ) of ketorolac tromethamine following complete distribution was approximately 13 liters.",
-          "also": [
-            {
-              "source": "rx6",
-              "quote": "This parameter was determined from single-dose data."
-            }
-          ],
+          "quote": "following complete distribution was approximately 13 liters.",
           "compare": {
             "comparable": "no",
             "why": "Reported for the whole body, without a weight basis"
           }
         },
         "protein_binding": {
-          "value": "99.2%",
-          "unit": "-",
-          "studied": "Mean in human plasma",
+          "value": "99.2",
+          "unit": "percent bound",
+          "studied": "human plasma",
           "source": "rx6",
-          "quote": "Drug Interactions Ketorolac is highly bound to human plasma protein (mean 99.2%).",
-          "compare": {
-            "n": 99.2,
-            "unit": "percent bound",
-            "converted": false,
-            "comparable": "yes"
-          }
+          "quote": "Ketorolac is highly bound to human plasma protein (mean 99.2%)."
         },
         "pka": {
           "value": "3.5",
           "unit": "-",
-          "studied": "Ketorolac tromethamine",
+          "studied": "ketorolac tromethamine, US label",
           "source": "rx6",
-          "quote": "Ketorolac tromethamine has a pKa of 3.5 and an n-octanol/water partition coefficient of 0.26."
+          "quote": "Ketorolac tromethamine has a pKa of 3.5"
         },
         "mac": {
           "value": "does not apply",
@@ -12439,87 +12495,81 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "Mainly in the liver, by hydroxylation and conjugation",
+          "value": "largely in the liver, by adding a hydroxyl group and by conjugation",
           "unit": "-",
-          "studied": "Injection label",
-          "source": "rx6",
-          "quote": "Metabolism Ketorolac tromethamine is largely metabolized in the liver.",
+          "studied": "people studied not named",
+          "source": "dmKet2",
+          "quote": "Ketorolac tromethamine is largely metabolized in the liver. The metabolic products are hydroxylated and conjugated forms of the parent drug."
+        },
+        "elimination": {
+          "value": "about 92% of a dose in urine, 60% of that as unchanged drug, and about 6% in feces",
+          "unit": "-",
+          "studied": "people studied not named",
+          "source": "dmKet2",
+          "quote": "About 92% of a given dose is found in the urine, approximately 40% as metabolites and 60% as unchanged ketorolac.",
           "also": [
             {
-              "source": "rx6",
-              "quote": "The metabolic products are hydroxylated and conjugated forms of the parent drug."
+              "source": "dmKet2",
+              "quote": "Approximately 6% of a dose is excreted in the feces."
             }
           ]
         },
-        "elimination": {
-          "value": "About 92% in urine",
-          "unit": "-",
-          "studied": "Parent drug and metabolites",
-          "source": "rx6",
-          "quote": "About 92% of a given dose is found in the urine, approximately 40% as metabolites and 60% as unchanged ketorolac."
-        },
         "target": {
-          "value": "Possible inhibition of prostaglandin synthesis",
+          "value": "cyclooxygenase, the enzyme that makes prostaglandins, blocked",
           "unit": "-",
-          "studied": "Pain relief",
-          "source": "rx6",
-          "quote": "The mechanism of action of ketorolac, like that of other NSAIDs, is not completely understood but may be related to prostaglandin synthetase inhibition."
+          "studied": "mechanism in the UK product characteristics",
+          "source": "ukKet",
+          "quote": "Its mode of action is to inhibit the cyclooxygenase enzyme system and hence prostaglandin synthesis"
         }
       },
       "organs": {
         "heart": {
-          "value": "More hospital admissions for heart failure than with placebo",
+          "value": "about twice as many hospital stays for heart failure as with placebo",
           "unit": "-",
-          "studied": "Class finding for nonsteroidal anti-inflammatory drugs",
-          "source": "rx6",
-          "quote": "an approximately two-fold increase in hospitalizations for heart failure in COX-2 selective-treated patients and nonselective NSAID-treated patients compared to placebo-treated patients.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "pooled trials of this class of drugs",
+          "source": "dmKet2",
+          "quote": "an approximately two-fold increase in hospitalizations for heart failure in COX-2 selective‑treated patients and nonselective NSAID-treated patients compared to placebo-treated patients."
         },
         "lungs": {
-          "value": "Airway spasm reported in allergic reactions",
+          "value": "severe spasm of the airways possible",
           "unit": "-",
-          "studied": "Hypersensitivity",
-          "source": "rx6",
-          "quote": "HYPERSENSITIVITY Hypersensitivity reactions, ranging from bronchospasm to anaphylactic shock, have occurred and appropriate counteractive measures must be available when administering the first dose of ketorolac",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "people whose asthma is set off by aspirin",
+          "source": "dmKet2",
+          "quote": "cross reactivity, including bronchospasm, between aspirin and other nonsteroidal anti-inflammatory drugs has been reported in such aspirin-sensitive patients"
         },
         "brain": {
-          "value": "No sedative action",
+          "value": "no sedation and no relief of anxiety",
           "unit": "-",
-          "studied": "Injection label",
-          "source": "rx6",
-          "quote": "Ketorolac tromethamine possesses no sedative or anxiolytic properties.",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "US label",
+          "source": "dmKet2",
+          "quote": "Ketorolac tromethamine possesses no sedative or anxiolytic properties."
         },
         "liver": {
-          "value": "No significant difference in half-life from healthy volunteers",
+          "value": "no significant difference in half-life",
           "unit": "-",
-          "studied": "Seven patients with liver disease",
-          "source": "rx6",
-          "quote": "Hepatic Insufficiency There was no significant difference in estimates of half-life, AUC ∞ and C max , in 7 patients with liver disease compared to",
-          "also": [
-            {
-              "source": "rx6",
-              "quote": "patients with liver disease compared to healthy volunteers (see PRECAUTIONS – Hepatic Effects and Table 2 )."
-            }
-          ],
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "7 patients with liver disease against healthy volunteers",
+          "source": "dmKet2",
+          "quote": "There was no significant difference in estimates of half-life, AUC ∞ and C max , in 7 patients with liver disease compared to healthy volunteers"
         },
         "kidney": {
-          "value": "Half-life of 6 to 19 hours",
+          "value": "half-life 6 to 19 hours",
           "unit": "-",
-          "studied": "Single dose with kidney impairment",
-          "source": "rx6",
-          "quote": "Renal Insufficiency Based on single-dose data only, the mean half-life of ketorolac tromethamine in renally impaired patients is between 6 and 19 hours and is",
-          "direction": "drug"
+          "direction": "drug",
+          "studied": "patients with impaired kidneys, single dose",
+          "source": "dmKet2",
+          "quote": "the mean half-life of ketorolac tromethamine in renally impaired patients is between 6 and 19 hours"
         },
         "uterus": {
-          "value": "May inhibit uterine muscle",
+          "value": "contractions may weaken, with a higher risk of bleeding",
           "unit": "-",
-          "studied": "Labor and delivery",
-          "source": "rx6",
-          "quote": "it may adversely affect fetal circulation and inhibit uterine musculature, thus increasing the risk of uterine hemorrhage.",
-          "direction": "pregnancy"
+          "direction": "pregnancy",
+          "studied": "labor and delivery, US label",
+          "source": "dmKet2",
+          "quote": "it may adversely affect fetal circulation and inhibit uterine contractions, thus increasing the risk of uterine hemorrhage"
         }
       },
       "plain": "The two mirror forms of ketorolac leave the body at different rates.",
@@ -12704,65 +12754,59 @@ const NUMBERS = {
       "id": "magnesium-sulfate",
       "fields": {
         "onset": {
-          "value": "Immediate for seizure control",
+          "value": "immediate intravenously, about 1 hour intramuscularly",
           "unit": "-",
-          "studied": "Intravenous anticonvulsant effect",
-          "source": "rx8",
-          "quote": "12.2 Pharmacodynamics With intravenous administration of magnesium sulfate the onset of anticonvulsant action is immediate and lasts about 30 minutes."
+          "studied": "effect against seizures, US label",
+          "source": "mgFres",
+          "quote": "With IV administration the onset of anticonvulsant action is immediate and lasts about 30 minutes.",
+          "also": [
+            {
+              "source": "mgFres",
+              "quote": "Following IM administration, the onset of action occurs in about one hour and persists for three to four hours."
+            }
+          ]
         },
         "duration": {
-          "value": "About 30 minutes for seizure control",
+          "value": "about 30 minutes intravenously, 3 to 4 hours intramuscularly",
           "unit": "-",
-          "studied": "Intravenous anticonvulsant effect",
-          "source": "rx8",
-          "quote": "12.2 Pharmacodynamics With intravenous administration of magnesium sulfate the onset of anticonvulsant action is immediate and lasts about 30 minutes."
+          "studied": "effect against seizures, US label",
+          "source": "mgFres",
+          "quote": "With IV administration the onset of anticonvulsant action is immediate and lasts about 30 minutes.",
+          "also": [
+            {
+              "source": "mgFres",
+              "quote": "Following IM administration, the onset of action occurs in about one hour and persists for three to four hours."
+            }
+          ]
         },
         "half_life": {
-          "value": "About 4 to 5 hours",
-          "unit": "-",
-          "studied": "Women with preeclampsia",
-          "source": "rx8",
-          "quote": "Elimination The average half-life and systemic clearance of magnesium sulfate in preeclamptic women is approximately 4 to 5 hours and 4 to 5 liters per",
-          "compare": {
-            "comparable": "no",
-            "why": "No single value reported"
-          }
+          "value": "about 4 to 5",
+          "unit": "hours",
+          "studied": "women with preeclampsia, US label",
+          "source": "mgBax",
+          "quote": "half-life and systemic clearance of magnesium sulfate in preeclamptic women is approximately 4 to 5 hours and 4 to 5 liters per hour, respectively."
         },
         "clearance": {
-          "value": "4 to 5",
-          "unit": "L/h",
-          "studied": "Women with preeclampsia, US label",
-          "source": "rx8",
-          "quote": "to 5 hours and 4 to 5 liters per hour, respectively.",
-          "disagree": [
-            {
-              "source": "mgPK",
-              "quote": "The model estimate of the population CL was 1.38 L/h; for V, it was 13.3 L; and the baseline magnesium concentration was 0.77 mmol/L (1.87"
-            },
-            {
-              "source": "mgPK",
-              "quote": "RESULTS: The study population consisted of 109 patients."
-            }
-          ],
-          "compare": {
-            "comparable": "no",
-            "why": "Reported for the whole body, without a weight basis"
-          }
+          "value": "about 4 to 5",
+          "unit": "L/hour",
+          "studied": "women with preeclampsia, US label",
+          "source": "mgBax",
+          "quote": "half-life and systemic clearance of magnesium sulfate in preeclamptic women is approximately 4 to 5 hours and 4 to 5 liters per hour, respectively."
         },
         "volume_of_distribution": {
           "value": "13.3",
           "unit": "L",
-          "studied": "Model of 109 patients with preeclampsia",
+          "studied": "109 women with preeclampsia, estimate from a model with one compartment, which put clearance at only 1.38 L/hour",
           "source": "mgPK",
-          "quote": "The model estimate of the population CL was 1.38 L/h; for V, it was 13.3 L; and the baseline magnesium concentration was 0.77 mmol/L (1.87",
+          "quote": "for V, it was 13.3 L",
           "also": [
             {
               "source": "mgPK",
-              "quote": "population PK parameters of MgSO4 [clearance (CL), volume of distribution (V), half-life] and to develop a PK model with baseline patient demographic, clinical, and laboratory"
+              "quote": "was adequately described by a one-compartment PK model."
             },
             {
               "source": "mgPK",
-              "quote": "RESULTS: The study population consisted of 109 patients."
+              "quote": "The model estimate of the population CL was 1.38 L/h"
             }
           ],
           "compare": {
@@ -12771,10 +12815,10 @@ const NUMBERS = {
           }
         },
         "protein_binding": {
-          "value": "30% to albumin",
-          "unit": "-",
-          "studied": "Magnesium",
-          "source": "rx8",
+          "value": "30",
+          "unit": "percent bound",
+          "studied": "to albumin, US label",
+          "source": "mgBax",
           "quote": "Magnesium is 30% bound to albumin.",
           "compare": {
             "n": 30,
@@ -12786,7 +12830,7 @@ const NUMBERS = {
         "pka": {
           "value": "not found",
           "note": [
-            "No pKa found for this use in the US magnesium sulfate in dextrose label."
+            "No pKa found in two US labels or a UK label. The drug is a salt."
           ]
         },
         "mac": {
@@ -12802,82 +12846,90 @@ const NUMBERS = {
           ]
         },
         "metabolism": {
-          "value": "not found",
-          "note": [
-            "No metabolism found for this use in the US magnesium sulfate in dextrose label."
-          ]
+          "value": "not metabolized",
+          "unit": "-",
+          "studied": "UK label",
+          "source": "mgUK",
+          "quote": "Magnesium sulfate is not metabolized."
         },
         "elimination": {
-          "value": "Kidneys only",
+          "value": "by the kidneys only, in step with the level in the blood and the filtering rate",
           "unit": "-",
-          "studied": "Magnesium",
-          "source": "rx8",
-          "quote": "Excretion: Magnesium is excreted solely by the kidney at a rate proportional to the serum concentration and glomerular filtration."
+          "studied": "US label",
+          "source": "mgBax",
+          "quote": "Magnesium is excreted solely by the kidney at a rate proportional to the serum concentration and glomerular filtration."
         },
         "target": {
-          "value": "Release of acetylcholine at the muscle end plate",
+          "value": "the release of acetylcholine from motor nerves",
           "unit": "-",
-          "studied": "Motor nerves",
-          "source": "rx8",
-          "quote": "neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse."
+          "studied": "mechanism in the US label",
+          "source": "mgBax",
+          "quote": "decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse."
         }
       },
       "organs": {
         "heart": {
-          "value": "Slow heart rate reported",
+          "value": "slow beat and depression of the heart",
           "unit": "-",
-          "studied": "US label",
-          "source": "rx8",
-          "quote": "Cardiovascular: hypotension, circulatory collapse, cardiac depression including bradycardia Central Nervous System: central nervous system depression leading to respiratory paralysis, visual disturbances, flushing, sweating, hypothermia Metabolic:",
-          "direction": "organ"
+          "direction": "organ",
+          "studied": "reactions on the US label",
+          "source": "mgBax",
+          "quote": "hypotension, circulatory collapse, cardiac depression including bradycardia"
         },
         "lungs": {
-          "value": "Breathing can slow with toxicity",
+          "value": "fewer breaths and, rarely, fluid in the lungs",
           "unit": "-",
-          "studied": "Magnesium toxicity",
-          "source": "rx8",
-          "quote": "at risk for magnesium toxicity including respiratory depression, acute renal failure and rarely, pulmonary edema.",
-          "direction": "organ"
-        },
-        "brain": {
-          "value": "Depresses the central nervous system",
-          "unit": "-",
-          "studied": "US label",
-          "source": "rx8",
-          "quote": "Magnesium has a depressant effect on the central nervous system [see Drug Interactions (7)] .",
-          "direction": "organ"
-        },
-        "liver": {
-          "value": "not found",
-          "note": [
-            "No liver data found for this use in the US magnesium sulfate in dextrose label."
-          ],
-          "direction": "organ"
-        },
-        "kidney": {
-          "value": "Greater risk of toxic effects",
-          "unit": "-",
-          "studied": "Severe kidney impairment",
-          "source": "rx8",
-          "quote": "magnesium is excreted by the body solely by the kidneys [see Use in Specific Populations (8.6)] .",
+          "direction": "organ",
+          "studied": "reactions and warnings on the US label",
+          "source": "mgBax",
+          "quote": "decreased respiratory rate, pulmonary edema",
           "also": [
             {
-              "source": "rx8",
-              "quote": "USE IN SPECIFIC POPULATIONS Patients with severe renal impairment and/or a urine output less than 100 mL every 4 hours are at greater risk for"
+              "source": "mgBax",
+              "quote": "are at risk for magnesium toxicity including respiratory depression, acute renal failure and rarely, pulmonary edema."
             }
-          ],
-          "direction": "drug"
+          ]
+        },
+        "brain": {
+          "value": "depressed, with drowsiness and sedation",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "reactions on the US label",
+          "source": "mgBax",
+          "quote": "Magnesium has a depressant effect on the central nervous system",
+          "also": [
+            {
+              "source": "mgBax",
+              "quote": "lethargy, sedation, somnolence, myasthenic crisis"
+            }
+          ]
+        },
+        "liver": {
+          "value": "total and ionized magnesium lower than normal",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients with liver disease from alcohol, UK label",
+          "source": "mgUK",
+          "quote": "In patients with alcoholic hepatopathy the mean concentrations of both serum total and ionized magnesium were lower than normal."
+        },
+        "kidney": {
+          "value": "may build up",
+          "unit": "-",
+          "direction": "drug",
+          "studied": "patients with impaired kidneys, UK label",
+          "source": "mgUK",
+          "quote": "In renal impairment, there may be accumulation of magnesium."
         },
         "uterus": {
-          "value": "Eclampsia in 0.8% versus 1.9% on placebo",
+          "value": "crosses the placenta easily",
           "unit": "-",
-          "studied": "Magpie trial",
-          "source": "magpieTrial",
-          "quote": "CI 40-71) than those allocated placebo (40, 0.8%, vs 96, 1.9%; 11 fewer women with eclampsia per 1000 women).",
-          "direction": "pregnancy"
+          "direction": "pregnancy",
+          "studied": "levels in the fetus close to those in the mother, UK label",
+          "source": "mgUK",
+          "quote": "Magnesium sulfate easily crosses the placenta, and fetal serum levels will closely mirror maternal estimations."
         }
       },
-      "plain": "The half-life and clearance come from women with preeclampsia.",
+      "plain": "Magnesium acts at once when given intravenously. The kidneys alone remove it, so it builds up when they are weak.",
       "name": "Magnesium sulfate",
       "class": "Other",
       "route": "Intravenous infusion"
@@ -15153,6 +15205,165 @@ const NUMBERS = {
       },
       "class": "Inhaled agent",
       "route": "Inhaled"
+    },
+    {
+      "id": "xenon",
+      "name": "Xenon",
+      "plain": "A rare gas from the air that keeps patients asleep, wears off within minutes and costs too much for everyday use.",
+      "fields": {
+        "onset": {
+          "value": "not found",
+          "note": [
+            "The reviews and trials that were opened call it fast and time the waking, and none of the abstracts gives a time to sleep."
+          ]
+        },
+        "duration": {
+          "value": "3.4",
+          "unit": "minutes",
+          "studied": "women after a hysterectomy with an epidural",
+          "context": "from the end of xenon to opening the eyes",
+          "route": "Inhaled",
+          "source": "gotoEmerge97",
+          "quote": "Emergence times from xenon anesthesia were: T1, 3.4 +/- 0.9 min",
+          "also": [
+            {
+              "source": "gotoEmerge97",
+              "quote": "until the patient opened her eyes on command (T1)"
+            }
+          ]
+        },
+        "half_life": {
+          "value": "not found",
+          "note": [
+            "The leaflets, a review and the trials that were opened report waking times and no half-life."
+          ]
+        },
+        "clearance": {
+          "value": "not found",
+          "note": [
+            "The leaflets, a review and the trials that were opened give no figure. The lungs clear the gas."
+          ]
+        },
+        "volume_of_distribution": {
+          "value": "not found",
+          "note": [
+            "The leaflets, a review and the trials that were opened give no figure."
+          ]
+        },
+        "protein_binding": {
+          "value": "not found",
+          "note": [
+            "The sources describe weak attraction to sites on proteins and give no bound share in plasma."
+          ]
+        },
+        "pka": {
+          "value": "does not apply",
+          "note": [
+            "Xenon is a single neutral atom and neither an acid nor a base."
+          ]
+        },
+        "mac": {
+          "value": "63.1",
+          "unit": "%",
+          "studied": "adult surgical patients",
+          "source": "nakataMac01",
+          "quote": "The MAC of xenon calculated as xenon concentration that would reduce MAC of sevoflurane to 0% was 63.1%.",
+          "note": [
+            "An older study gave 71%."
+          ]
+        },
+        "blood_gas": {
+          "value": "0.115",
+          "unit": "-",
+          "studied": "measured in blood in the laboratory",
+          "source": "gotoBg98",
+          "quote": "This technique yielded a blood-gas partition coefficient for xenon of 0.115 (95% confidence interval 0.107-0.123)."
+        },
+        "metabolism": {
+          "value": "not found",
+          "note": [
+            "A review calls the gas unable to form covalent bonds. No measurement of its breakdown in the body turned up."
+          ]
+        },
+        "elimination": {
+          "value": "breathed out through the lungs",
+          "unit": "-",
+          "studied": "general description in a study of a xenon machine",
+          "source": "stoppe13",
+          "quote": "the time needed for the patient to exhale most part of the accumulated xenon"
+        },
+        "target": {
+          "value": "NMDA receptor, blocked at the glycine site",
+          "unit": "-",
+          "studied": "general statement in a review",
+          "source": "xenon",
+          "quote": "Xenon blocks NMDA receptor at the glycine binding site"
+        }
+      },
+      "organs": {
+        "heart": {
+          "value": "no change in how strongly the left side of the heart squeezed",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients having abdominal surgery",
+          "source": "luttropp93",
+          "quote": "There was no significant change after 5, 10 and 15 min of xenon anaesthesia.",
+          "also": [
+            {
+              "source": "luttropp93",
+              "quote": "Seventeen ASA 1 patients undergoing open cholecystectomy (n = 16) or abdominal hysterectomy (n = 1) were studied."
+            }
+          ]
+        },
+        "lungs": {
+          "value": "higher pressure in the airways, from the density of the gas",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "ventilated pigs",
+          "source": "baumertPig02",
+          "quote": "xenon increases inspiratory pressure compared with other gas mixtures."
+        },
+        "brain": {
+          "value": "blood flow in the gray matter 11.2% lower on average",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "nine healthy men under xenon alone",
+          "source": "laitioFlow07",
+          "quote": "xenon anesthesia decreased absolute rCBF by 11.2+/-8.6% in the gray matter"
+        },
+        "liver": {
+          "value": "less blood in the portal vein and less oxygen supply",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "pigs under intravenous anesthesia with xenon added",
+          "source": "iberXe08",
+          "quote": "Portal venous blood flow decreased, while hepatic arterial blood flow was unchanged. The oxygen supply of the liver was reduced"
+        },
+        "kidney": {
+          "value": "the fall in kidney filtering was 45% smaller than after isoflurane, which could be chance",
+          "unit": "-",
+          "direction": "organ",
+          "studied": "patients who had part of a kidney removed",
+          "source": "stevanovic17",
+          "quote": "The maximum postoperative GFR decline was attenuated by 45% in the xenon-group (10.9 ml min",
+          "also": [
+            {
+              "source": "stevanovic17",
+              "quote": "but without significance ( P = 0.084)"
+            }
+          ]
+        },
+        "uterus": {
+          "value": "more bleeding at delivery cannot be ruled out",
+          "unit": "-",
+          "direction": "pregnancy",
+          "studied": "no clinical experience, says the leaflet",
+          "source": "lenoxPt",
+          "quote": "Não pode ser excluído um aumento da tendência para a hemorragia uterina, durante intervenção obstétrica"
+        }
+      },
+      "class": "Inhaled agent",
+      "route": "Inhaled"
     }
   ],
   "weight_basis": "Where a source gives a figure per person, it was divided by a body weight to reach the column's per-kilogram unit, and that value is marked converted. The weight is 70 kg unless the source printed one: prilocaine's volume of distribution uses the 60 kg on its label, and cipepofol's clearance the 62.1 kg mean weight of its trial. The conversions are: Articaine (clearance, volume of distribution); Bupivacaine (clearance, volume of distribution); Chlorpromazine (clearance, volume of distribution); Cipepofol (clearance); Dantrolene (clearance, volume of distribution); Dexmedetomidine (clearance, volume of distribution); Diazepam (clearance); Epinephrine (volume of distribution); Hydromorphone (clearance, volume of distribution); Mepivacaine (clearance, volume of distribution); Methadone (clearance); Norepinephrine (clearance, volume of distribution); Phenylephrine (clearance, volume of distribution); Prilocaine (clearance, volume of distribution); Remimazolam (clearance); Ropivacaine (clearance, volume of distribution); Scopolamine (clearance); Sugammadex (clearance, volume of distribution); Suzetrigine (clearance, volume of distribution).",
@@ -15194,12 +15405,9 @@ const NUMBERS = {
     "labLid",
     "labLidDex",
     "labNal2",
-    "labDan2",
     "labVec",
     "labIso2",
-    "dmN2O",
     "hornbein82",
-    "yasuda91",
     "koblin82",
     "landon92",
     "jevtovic98",
@@ -15215,7 +15423,6 @@ const NUMBERS = {
     "labDex2",
     "ebert00",
     "labRmz",
-    "labSuz2",
     "labSuf2",
     "bovill84",
     "labAlf2",
@@ -15230,10 +15437,7 @@ const NUMBERS = {
     "dmCpz",
     "yeung93",
     "labZof2",
-    "labZof10",
     "pritchard92",
-    "labIntra",
-    "dix11",
     "soliman24",
     "dejgaard89",
     "labNor",
@@ -15251,7 +15455,6 @@ const NUMBERS = {
     "klotz75",
     "labAtv",
     "labRom",
-    "dmOxy",
     "labMiv",
     "labNbx",
     "dmTtc",
@@ -15270,15 +15473,11 @@ const NUMBERS = {
     "eskFlow",
     "dexUK",
     "dexPK",
-    "rx2",
-    "rx3",
     "rx4",
     "rx5",
     "nicPost",
     "rx6",
-    "rx8",
     "mgPK",
-    "magpieTrial",
     "dex2",
     "dexPK3",
     "oxUK",
@@ -15515,6 +15714,59 @@ const NUMBERS = {
     "flEng76",
     "dvColon53",
     "dvGold37",
-    "dvDiGio56"
+    "dvDiGio56",
+    "ondFilm",
+    "dmOnd",
+    "ukOnd",
+    "dmDex",
+    "hsdbCpzAbs",
+    "nzCpz",
+    "hsdbCpzPka",
+    "ukCpz",
+    "danAgil",
+    "danRya",
+    "okam24",
+    "dmKet2",
+    "ukKet",
+    "nzEnt",
+    "labNit",
+    "oaN2O",
+    "dmSuz",
+    "fdaSuzRev",
+    "osteen25",
+    "bertoch25",
+    "labTxa",
+    "txaTab",
+    "pitUS",
+    "oxLeake",
+    "oxSvan",
+    "mgFres",
+    "mgBax",
+    "mgUK",
+    "lipid",
+    "dmLip",
+    "fettMech18",
+    "petersen19",
+    "nimma01",
+    "oaOxygen",
+    "spcOxygen",
+    "smit18",
+    "edmark03",
+    "bulte07",
+    "hughesOxy04",
+    "ruetzler20",
+    "simonOxy18",
+    "gotoEmerge97",
+    "nakataMac01",
+    "gotoBg98",
+    "stoppe13",
+    "xenon",
+    "luttropp93",
+    "baumertPig02",
+    "laitioFlow07",
+    "iberXe08",
+    "stevanovic17",
+    "lenoxPt",
+    "oxTwice"
   ]
 };

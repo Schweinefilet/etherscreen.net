@@ -19,5 +19,5 @@ The second source for etomidate pKa matches the paper except for a subscript los
 <!-- numbers:start -->
 ## Check these spec sheets before release
 
-- nitrous mac. Spec sheet 104%. Imported 1.04 atmospheres absolute, that is about 104 percent atmospheres absolute.
+- nitrous mac. Spec sheet 104%. Imported 1.04 atmospheres, the same as 104 percent at sea level.
 <!-- numbers:end -->

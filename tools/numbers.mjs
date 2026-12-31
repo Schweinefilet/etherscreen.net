@@ -234,8 +234,7 @@ export function importNumbers(input) {
             old +
             '. Imported ' +
             x.fields[key].value +
-            ' ' +
-            x.fields[key].unit +
+            (x.fields[key].unit === '-' ? '' : ' ' + x.fields[key].unit) +
             '.'
         );
       }

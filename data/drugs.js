@@ -196,7 +196,17 @@ const DRUGS = [
     Mice bred without one part of the NMDA receptor, which excites nerve cells, respond to it less.
     Like [[drug-xenon|xenon]], it also strengthens a potassium channel that quiets nerve cells.
   `,
-  dose: "For anesthesia, 35% to 75% of the gas breathed, mixed with oxygen. For pain relief, 30% to 60%.",
+  dose: `
+    For anesthesia, 35% to 75% of the gas breathed, mixed with oxygen.
+    The New Zealand ceiling is 70% to 75%, which leaves room for enough oxygen.
+    A common mixture is about 66% nitrous oxide with 33% oxygen, which counts for about 63% of one MAC.
+
+    For pain relief, 30% to 60%.
+
+    Entonox is 50% nitrous oxide and 50% oxygen.
+    In New Zealand it can be given for up to 6 hours without blood tests to patients with no risk factors.
+    In the UK the limit without close supervision and blood tests is a total of 24 hours, and no more often than every 4 days.
+  `,
   disagree: `
     Huang and Johnson date the isolation of nitrous oxide to 1772.
     The Australian Society of Anaesthetists dates Joseph Priestley’s first preparation to 1773.
@@ -215,7 +225,7 @@ const DRUGS = [
     gwp: "273",
     formula: "N2O"
   },
-  sources: ["asa", "n2o", "who25", "labNit", "chau", "epaGwp", "pc948", "sh40440675"]
+  sources: ["asa", "n2o", "who25", "labNit", "chau", "epaGwp", "pc948", "sh40440675", "nzEnt", "ukEnt"]
 },
 {
   id: "chloroform", name: "Chloroform", cls: "vol", year: 1847, yearIs: "first use, by Simpson on himself",
@@ -723,7 +733,15 @@ const DRUGS = [
     In a trial at six centers, patients recovered faster after xenon than after [[drug-isoflurane|isoflurane]] with [[drug-nitrous|nitrous oxide]].
   `,
   works: "Xenon blocks the NMDA receptor, which carries excitatory signals between nerve cells.",
-  dose: "In a trial at six centers, the patients given xenon breathed about 60% of it in oxygen.",
+  dose: `
+    In a trial at six centers, the patients given xenon breathed about 60% of it in oxygen.
+    In the other trial the level was also 60%, together with remifentanil as needed.
+
+    In adult surgical patients [[slang|MAC]] came to 63.1%.
+    From the age of 65 it was 69.3% in men and 51.1% in women.
+
+    The women woke at a mean of 32.6%, a little under half of MAC.
+  `,
   spec: {
     short: "Xe",
     family: "Noble gas",
@@ -738,7 +756,10 @@ const DRUGS = [
     form: "Xenon is a single atom, so there are no bonds to draw.",
     left: "Scarce and expensive"
   },
-  sources: ["xenon", "cullen51", "iowaHist", "rossaint", "chau", "whoEml", "pc23991", "sh40120378"]
+  sources: [
+    "xenon", "cullen51", "iowaHist", "rossaint", "chau", "whoEml", "pc23991", "sh40120378", "coburn05",
+    "nakataMac01", "gotoOld02", "gotoAwake00"
+  ]
 },
 {
   id: "sux", name: "Succinylcholine", cls: "rel", year: 1951, yearIs: "first clinical trials",
@@ -1358,7 +1379,27 @@ const DRUGS = [
     The condition was first described in [[case-melbourne|a student in Melbourne]].
   `,
   works: "Dantrolene cuts the release of calcium inside muscle cells, so the muscle stops contracting and making heat.",
-  dose: "At least 1 mg/kg intravenously at once, repeated as needed up to 10 mg/kg in all.",
+  dose: `
+    At least 1 mg/kg intravenously at once, repeated as needed up to 10 mg/kg in all.
+    If the signs come back, dosing starts again at 1 mg/kg.
+
+    The injection starts at a minimum of 1 mg/kg and goes on without a break until the signs fade or 10 mg/kg has been given.
+    After the crisis, capsules of 4 to 8 mg/kg a day in four parts follow for 1 to 3 days.
+    When capsules are not practical, the intravenous drug may be used after surgery, starting with 1 mg/kg or more as the situation requires.
+
+    Agilus starts at 2.5 mg/kg intravenously, at most 300 mg for one dose, and the dose is repeated every 10 minutes while the main signs last.
+    If a total of 10 mg/kg or more is considered, the diagnosis is examined again.
+
+    Ryanodex is given at 2.5 mg/kg intravenously over at least 1 minute, about 75 minutes before surgery.
+    The older vials of Dantrium give the same 2.5 mg/kg over about an hour, starting about an hour and a quarter before anesthesia.
+    Capsules of 4 to 8 mg/kg a day in three or four parts can be taken for one or two days before surgery, the last one 3 to 4 hours before it.
+
+    Adults start with 25 mg once a day, then take 25 mg, 50 mg and 100 mg three times a day in turn, and never more than 100 mg four times a day.
+    Children start with 0.5 mg/kg once a day, then take 0.5, 1 and 2 mg/kg three times a day in turn, with the same upper limit.
+
+    Adults start with 25 mg once a day and reach 50 mg three times a day in the fourth week.
+    Long treatment stays at or below 200 mg a day, and up to 400 mg a day is for a limited time of at most 2 months.
+  `,
   spec: {
     short: "DAN, DNT",
     maker: "Norwich Eaton",
@@ -1373,7 +1414,8 @@ const DRUGS = [
   },
   sources: [
     "dan", "labDan", "snyder67", "pollockEllis", "uctHarrison", "fdaBull79", "mhausDen", "lDen", "mhReview",
-    "mhausReport", "whoEml", "pc6914273", "sh8361166", "sh42826010"
+    "mhausReport", "whoEml", "pc6914273", "sh8361166", "sh42826010", "danRya", "danIvUs", "danAgil",
+    "danCapUs", "danCapUk"
   ],
   disagree: "A 2015 review puts deaths from malignant hyperthermia lower, at under 5% in 2006."
 },
@@ -2128,6 +2170,13 @@ const DRUGS = [
   dose: `
     For adults, 100 mg per os at first, then 50 mg every 12 hours.
     For this kind of pain it has not been studied for longer than 14 days.
+
+    The first dose stays at 100 mg per os, and the next three are 50 mg each, 12 hours apart.
+    The fifth dose is 50 mg per os 12 hours after the fourth, and from then on it is 50 mg every 24 hours.
+    A missed dose is taken as soon as possible, and if the next one is due within 6 hours, that one is skipped.
+
+    After one missed dose, that dose is taken as soon as possible and the next one at its usual time.
+    After two or more, 100 mg per os is taken, and then the next dose at its usual time.
   `,
   spec: {
     short: "VX-548",
@@ -2141,7 +2190,7 @@ const DRUGS = [
     formula: "C21H20F5N3O4",
     form: "A single isomer with four fixed centers, shown by the wedges."
   },
-  sources: ["labSuz", "fdaJour", "suzSynth", "whoEml", "pc156445116", "sh42591799"]
+  sources: ["labSuz", "fdaJour", "suzSynth", "whoEml", "pc156445116", "sh42591799", "dmSuz"]
 },
 {
   id: "cipepofol", name: "Cipepofol", cls: "ind", year: 2020, yearIs: "approved in China", who: "Haisco",
@@ -2632,7 +2681,26 @@ const DRUGS = [
     Its label still lists fear before surgery, and also vomiting, which [[drug-droperidol|droperidol]] and [[drug-ondansetron|ondansetron]] treat too.
   `,
   works: "Chlorpromazine blocks dopamine receptors, though its label says exactly how it helps is unknown.",
-  dose: "For fear before surgery in adults, 12.5 to 25 mg intramuscularly, one to two hours ahead.",
+  dose: `
+    For fear before surgery in adults, 12.5 to 25 mg intramuscularly, one to two hours ahead.
+
+    An adult gets 12.5 mg intramuscularly, which may be repeated after half an hour.
+    Intravenously the drug is diluted and given in portions of 2 mg, two minutes apart, up to 25 mg.
+
+    The first dose is 25 mg intramuscularly.
+    Then 25 to 50 mg every three to four hours as needed, until vomiting stops.
+
+    An intramuscular dose is 25 to 50 mg.
+    If they still persist, 25 to 50 mg in 500 to 1,000 mL of salt solution runs in slowly intravenously, with the patient flat in bed.
+
+    The first dose is 25 mg intramuscularly, and 25 to 50 mg more can follow in an hour.
+
+    Treatment starts with 25 mg per os three times a day, or 75 mg at bedtime, and rises by 25 mg a day.
+    Upkeep usually takes 75 to 300 mg a day, though some patients may need up to 1 g.
+
+    For fear before surgery, 1/4 mg/lb intramuscularly, one to two hours ahead.
+    For vomiting during surgery, 1/8 mg/lb intramuscularly, which may be repeated after half an hour if the blood pressure has not fallen.
+  `,
   disagree: `
     The same author dates the synthesis to December 11, 1950 in one paper and December 11, 1951 in another.
     A third review gives 1950, which fits better with Laborit having the drug in 1951.
@@ -2649,7 +2717,10 @@ const DRUGS = [
     formula: "C17H19ClN2S",
     form: "It is given as the hydrochloride salt. The drug itself is drawn."
   },
-  sources: ["banSer", "banFifty", "labCpz", "labDrop", "labOnd", "cpzRev", "whoEml", "pc2726", "sh41158882"]
+  sources: [
+    "banSer", "banFifty", "labCpz", "labDrop", "labOnd", "cpzRev", "whoEml", "pc2726", "sh41158882", "dmCpz",
+    "ukCpz"
+  ]
 },
 {
   id: "ondansetron", name: "Ondansetron", cls: "eme", year: 1991, yearIs: "approved in the US", who: "Glaxo",
@@ -2674,7 +2745,25 @@ const DRUGS = [
   works: "Ondansetron blocks one type of serotonin receptor, 5-HT3, on the nerves that signal nausea.",
   dose: `
     To prevent vomiting after surgery in adults, 4 mg intravenously over at least 30 seconds, just before anesthesia.
-    An adult who had nothing to prevent it and is sick within two hours of surgery can have that dose then.
+    An adult who had nothing to prevent it and has nausea or vomiting within two hours of surgery can have that dose then.
+    Adults and children older than 12 may receive the same 4 mg intramuscularly.
+
+    Above 40 kg, 4 mg intravenously over at least 30 seconds.
+    At 40 kg or less, 0.1 mg/kg intravenously over at least 30 seconds.
+
+    For adults, 4 mg intramuscularly or by slow intravenous injection.
+    After general anesthesia in children from 1 month, 0.1 mg/kg intravenously over at least 30 seconds, up to 4 mg.
+
+    To prevent vomiting after surgery, 16 mg per os an hour before anesthesia starts.
+
+    Each dose is 0.15 mg/kg intravenously over 15 minutes, never above 16 mg.
+    There are three doses, the first of them 30 minutes before chemotherapy and the others 4 and 8 hours later.
+    In severe liver disease a single dose of at most 8 mg is infused over 15 minutes, 30 minutes before chemotherapy.
+
+    For most patients, 8 mg intramuscularly or by slow intravenous injection right before treatment, followed by 8 mg per os every 12 hours.
+    Before drugs such as high-dose cisplatin the first intravenous dose can reach 16 mg, infused over at least 15 minutes.
+    Two more doses of 8 mg may follow it intravenously or intramuscularly, four hours apart.
+    At 75 or older the first intravenous dose stays at or below 8 mg.
   `,
   spec: {
     short: "OND",
@@ -2693,7 +2782,7 @@ const DRUGS = [
   },
   sources: [
     "apfel04", "sangerEm", "labOnd", "asa", "leeser91", "alon92", "apsfDrop", "labMtd", "labCpz", "labZof",
-    "whoEml", "pc4595", "sh40844263"
+    "whoEml", "pc4595", "sh40844263", "dmOnd", "ukOnd", "dmOndTab"
   ]
 },
 {
@@ -2845,7 +2934,20 @@ const DRUGS = [
     The fat in the blood is thought to soak up the local anesthetic and pull it out of the tissue it is poisoning.
     It also seems to make the heart beat more strongly.
   `,
-  dose: "For local anesthetic poisoning, 1.5 mL/kg of a 20% emulsion intravenously, then 0.25 mL/kg per minute.",
+  dose: `
+    For local anesthetic poisoning, 1.5 mL/kg of a 20% emulsion intravenously, then 0.25 mL/kg per minute.
+
+    The woman was given 1.5 mL/kg of a 20% emulsion intravenously and then 0.25 mL/kg per minute, which went on for an hour after her symptoms had gone.
+
+    Stable adults start at 1 g/kg of fat a day and the critically ill at 1 g/kg or less, with a ceiling of 2.5 g/kg a day.
+    The first day’s total is no more than 500 mL.
+    In adults the infusion begins at 0.2 mL/kg an hour for 10 to 15 minutes and is not to pass 0.5 mL/kg an hour.
+
+    From birth to 2 years the start is 0.5 g/kg of fat a day and the ceiling 3 g/kg a day.
+    Children from 2 to under 12 start at 1 to 2 g/kg a day, with a ceiling of 2.5 g/kg.
+    From 12 to 17 years it is 1 g/kg a day at first and no more than 2 g/kg.
+    At every one of these ages the infusion is not to pass 0.75 mL/kg an hour.
+  `,
   spec: {
     short: "ILE, LE",
     made: "Arvid Wretlind and O. Schuberth, 1961",
@@ -2859,8 +2961,8 @@ const DRUGS = [
     `
   },
   sources: [
-    "labLip", "lipid", "ivle17", "weinb98", "rosenb06", "litz06", "asra17", "lastCase", "roths10",
-    "sh42866603", "sh40535839"
+    "labLip", "lipid", "ivle17", "weinb98", "rosenb06", "litz06", "asra17", "lastCase", "sh42866603",
+    "sh40535839", "linLast17", "dmLip"
   ]
 },
 {
@@ -3509,6 +3611,24 @@ const DRUGS = [
   dose: `
     During general anesthesia about 30% oxygen is usually enough, and it can be raised to 100%.
     In a gas mixture it is kept at 21% or more.
+
+    Normal breathing of oxygen for 3 to 5 minutes fills the lungs with oxygen as well as can be done.
+    Eight deep breaths within 60 seconds, at 10 L/min, can replace the traditional 3 minutes.
+
+    Treatment aims for an arterial oxygen pressure of at least 60 mmHg or a saturation of at least 90%.
+    In emergencies, nasal prongs commonly carry 2 to 6 L/min and a face mask 5 to 10 L/min.
+    A patient whose saturation starts below 85% and who is not at risk of respiratory failure can be treated with 10 to 15 L/min through a mask with a reservoir.
+
+    A saturation between 88 and 92% is commonly judged adequate.
+
+    A flow of 7 to 10 L/min is usually enough and up to 15 L/min may be needed.
+    Treatment lasts about 15 minutes or until the pain has gone.
+
+    Concentrations up to 100% should not be given for more than 6 hours, and those above 60 to 70% for no more than 24 hours.
+    Anything above 40% can cause damage after 2 days.
+
+    The pressure should not pass 3 atmospheres.
+    At 2 to 3 atmospheres one treatment normally lasts from 60 minutes to between 4 and 6 hours.
   `,
   spec: {
     short: "O2",
@@ -3520,7 +3640,7 @@ const DRUGS = [
   },
   sources: [
     "spcOxygen", "stratling02", "asa", "sternbachVaron", "reedy04", "cbcSudbury", "whoEml", "pc977",
-    "sh42232421"
+    "sh42232421", "nimma01", "baraka99"
   ]
 },
 {
@@ -4388,8 +4508,30 @@ const DRUGS = [
     Dexamethasone binds to the glucocorticoid receptor.
     This reduces the production of proteins that promote inflammation.
   `,
-  dose: "To prevent nausea and vomiting after surgery, 4 mg in the Apfel trial.",
-  sources: ["decName", "apfel04", "dexUK", "dexPK", "rx1", "whoEml", "pc5743", "sh43040059"]
+  dose: `
+    To prevent nausea and vomiting after surgery, 4 mg in the Apfel trial.
+    It was given intravenously within 20 minutes after anesthesia started.
+
+    A single dose of 3.3 to 6.6 mg of the base intravenously, before surgery starts.
+    For children older than 2 years, 0.12 mg/kg of the base, up to 4.13 mg.
+
+    Before chemotherapy starts, 6.6 to 16.5 mg intravenously.
+    Then 3.3 to 6.6 mg once or twice a day, for two to three days as necessary, or up to three to four days when the chemotherapy is very likely to cause vomiting.
+
+    At first 10 mg intravenously, then 4 mg intramuscularly every six hours until the signs of swelling subside.
+    The amount may be cut after two to four days and stopped little by little over five to seven days.
+    For brain tumors that come back or cannot be removed, 2 mg two or three times a day may be effective.
+
+    Treatment starts at 0.5 to 9 mg a day, intravenously or intramuscularly.
+    Severe diseases may need more than 9 mg.
+    For an acute allergic disorder that ends by itself, 4 or 8 mg intramuscularly on the first day, followed by tablets.
+
+    A dose of 6 mg intravenously once a day, for up to 10 days.
+  `,
+  sources: [
+    "decName", "apfel04", "dexUK", "dexPK", "rx1", "whoEml", "pc5743", "sh43040059", "apfel04full", "dex2",
+    "dmDex"
+  ]
 },
 {
   id: "tranexamic-acid", name: "Tranexamic acid", cls: "oth", year: 1986, yearIs: "approved in the US",
@@ -4421,10 +4563,34 @@ const DRUGS = [
     Tranexamic acid binds to plasminogen and displaces it from fibrin.
     This slows the dissolution of the clot.
   `,
-  dose: "For adults with or at risk of serious bleeding after injury, the CRASH-2 trial used 1 g over 10 minutes, then 1 g over 8 hours.",
+  dose: `
+    A single dose of 10 mg/kg of actual body weight is given intravenously immediately before the extraction.
+    Afterward the same dose may be given intravenously 3 to 4 times a day for 2 to 8 days.
+
+    With a serum creatinine of 1.36 to 2.83 mg/dL the label gives 10 mg/kg intravenously twice daily, and from 2.83 to 5.66 mg/dL the same dose once daily.
+    Above 5.66 mg/dL it is 10 mg/kg intravenously every 48 hours or 5 mg/kg every 24 hours.
+
+    For adults with or at risk of serious bleeding after injury, the CRASH-2 trial used 1 g over 10 minutes, then an infusion of 1 g over 8 hours.
+
+    The WOMAN trial gave 1 g intravenously, and a second dose of 1 g could follow if bleeding went on after 30 minutes or came back within 24 hours of the first.
+
+    The trial gave 1 g intravenously over 10 minutes.
+
+    POISE-3 used 1 g intravenously at the start of surgery and 1 g at the end.
+
+    The lower schedule was a bolus of 10 mg/kg, then 2 mg/kg per hour, with 1 mg/kg in the prime.
+    The higher schedule was a bolus of 30 mg/kg, then 16 mg/kg per hour, with 2 mg/kg in the prime.
+
+    For local fibrinolysis, the breakdown of clots in one place, the dose is 0.5 to 1 g intravenously two to three times a day.
+    For general fibrinolysis it is 1 g intravenously every 6 to 8 hours.
+
+    In children from 1 year of age the dose is in the region of 20 mg/kg per day intravenously.
+
+    The dose is 1300 mg per os three times a day for at most 5 days during menstruation.
+  `,
   sources: [
     "txaName", "txHist", "rx2", "bart08", "crashTwo", "txJoint", "txWoman", "whoEml", "pc5526", "txJapan",
-    "sh42836382"
+    "sh42836382", "labTxa", "crashEarly", "pacheco23", "poise3", "optimal22", "ukTxa", "txaTab"
   ]
 },
 {
@@ -4453,8 +4619,31 @@ const DRUGS = [
     The number of oxytocin receptors in the muscle of the uterus rises during pregnancy and peaks early in labor at term.
   `,
   works: "Oxytocin raises the calcium level inside the muscle cells of the uterus, making them contract.",
-  dose: "To control uterine bleeding after childbirth, 10 units intramuscularly after delivery of the placenta.",
-  sources: ["oxyNobel", "oxUK", "rx3", "oxVas", "oxSeq", "whoEml", "pc439302", "sh42269311", "sh41666492"]
+  dose: `
+    To control uterine bleeding after childbirth, 10 units intramuscularly after delivery of the placenta.
+    Or 10 to 40 units are added to the bottle of an infusion already running intravenously, at most 40 units in 1000 mL.
+
+    The infusion starts at 0.5 to 1 milliunit per minute and goes up by 1 to 2 milliunits per minute every 30 to 60 minutes until the contractions follow the desired pattern.
+    At term more than 9 to 10 milliunits per minute is rarely required.
+
+    The infusion starts at 1 to 4 milliunits per minute and rises by no more than 1 to 2 milliunits per minute, at intervals of at least 20 minutes.
+    In pregnancy near term the recommended maximum is 20 milliunits per minute intravenously.
+    If regular contractions have not started in a woman at or near term after 5 units in all, the label advises ending the attempt for that day.
+
+    The dose is 5 units as an intravenous infusion over 5 minutes.
+
+    The trial gave 3 units intravenously and added more only if the uterus was still soft when checked at 3, 6, 9 and 12 minutes.
+
+    For prevention and for treatment the dose is 5 units as an intravenous infusion over 5 minutes.
+    In severe cases 5 to 20 units in 500 mL follow as an intravenous infusion.
+
+    After the uterus has been emptied by curettage, the US label gives 10 units in 500 mL as an intravenous infusion.
+    The UK label gives 5 units intravenously over 5 minutes, then 20 to 40 milliunits per minute if necessary.
+  `,
+  sources: [
+    "oxyNobel", "oxUK", "rx3", "oxVas", "oxSeq", "whoEml", "pc439302", "sh42269311", "sh41666492", "pitUS",
+    "oxThrees"
+  ]
 },
 {
   id: "esmolol", name: "Esmolol", cls: "bet", year: 1986, yearIs: "approved in the US", who: "J. P. Ebert",
@@ -4576,8 +4765,21 @@ const DRUGS = [
   dose: `
     For one intravenous injection in adults under 65 weighing at least 50 kg with normal kidney function, 30 mg.
     The single dose is 15 mg at 65 or older, below 50 kg or with kidney impairment short of advanced disease.
+
+    Under 65, at 50 kg or more and with normal kidneys, 60 mg.
+    At 65 or older, below 50 kg or with impaired kidneys, 30 mg.
+
+    Under 65, at 50 kg or more and with normal kidneys, 30 mg every six hours, up to 120 mg a day.
+    At 65 or older, below 50 kg or with impaired kidneys, 15 mg every six hours, up to 60 mg a day.
+
+    From 17 to 64 years, at 50 kg or more and with normal kidneys, 20 mg once, then 10 mg every four to six hours as needed, up to 40 mg a day.
+    At 65 or older, below 50 kg or with impaired kidneys, the first dose is 10 mg and the rest stays the same.
+
+    The first dose is 10 mg, followed by 10 to 30 mg every four to six hours as required.
+    Early after the operation it may be given as often as every two hours if needed.
+    A day’s total stays at or below 90 mg, or 60 mg in older people, in milder kidney impairment and below 50 kg.
   `,
-  sources: ["torName", "ketPost", "rx6", "pc3826", "sh33747319", "sh9882077"]
+  sources: ["torName", "ketPost", "rx6", "pc3826", "sh33747319", "sh9882077", "dmKet2", "dmKetTab", "ukKet"]
 },
 {
   id: "buprenorphine", name: "Buprenorphine", cls: "opi", year: 1980, yearIs: "study in surgical patients",
@@ -4666,8 +4868,35 @@ const DRUGS = [
     The relaxants whose action magnesium can prolong include [[drug-sux|succinylcholine]], [[drug-atracurium|atracurium]], [[drug-cisatracurium|cisatracurium]], [[drug-pancuronium|pancuronium]], [[drug-rocuronium|rocuronium]] and [[drug-vecuronium|vecuronium]].
   `,
   works: "Magnesium reduces the amount of acetylcholine a motor nerve releases where it meets a muscle.",
-  dose: "For preeclampsia or eclampsia without severe kidney impairment or low urine output, the label gives 4 to 6 g intravenously over 15 minutes, then 1 to 2 g per hour.",
-  sources: ["rx8", "torsadesMg", "magpieTrial", "whoEml", "pc24083", "mgPK", "sh42960331"]
+  dose: `
+    For preeclampsia or eclampsia without severe kidney impairment or low urine output, the label gives 4 to 6 g intravenously over 15 minutes, then 1 to 2 g per hour.
+    If eclampsia comes back, an extra 2 g intravenously may be considered.
+    The most in 24 hours is 30 to 40 g.
+
+    The loading dose is 4 g intravenously, followed by 1 g per hour, with no more than 20 g over 48 hours.
+
+    The label gives 4 to 5 g intravenously and at the same time up to 10 g intramuscularly, half in each buttock.
+    Then 4 to 5 g go in intramuscularly every 4 hours as needed.
+
+    For a mild deficiency the dose is 1 g intramuscularly every 6 hours, four times.
+    For a severe one, 5 g in a liter of fluid may run in intravenously over 3 hours.
+    Adults fed intravenously receive 1 to 3 g a day for maintenance.
+
+    Adults may receive 8 to 12 g, usually intravenously, in the first 24 hours, then 4 to 6 g per day for 3 or 4 days, at no more than 2 g per hour.
+
+    The study gave a single intravenous dose of 2 g, and three patients needed a second one 5 to 15 minutes later.
+
+    The trial gave 2.5 g intravenously over 20 minutes and another 2.5 g over 2 hours.
+
+    The trial in adults gave 1.2 g as an intravenous infusion.
+    The trial in children gave 25 mg/kg intravenously over 20 minutes, at most 2 g.
+
+    The trial gave 6 g intravenously, then 2 g per hour.
+  `,
+  sources: [
+    "rx8", "torsadesMg", "magpieTrial", "whoEml", "pc24083", "mgPK", "sh42960331", "mgBax", "mgFres", "mgUK",
+    "mgAf", "mgAsth", "mgAsthKid", "mgPalsy"
+  ]
 },
 {
   id: "decamethonium", name: "Decamethonium", cls: "rel", year: 1948, yearIs: "described",

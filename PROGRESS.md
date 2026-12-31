@@ -21,13 +21,13 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 | 10 | chloroprocaine, mepivacaine, prilocaine, articaine | done, 338 rows checked, 17 imprecise and none wrong, corrected in [the batch log](reviews/batch-10.md) |
 | 11 | tetracaine, benzocaine, procaine, cocaine, cinchocaine | done, 353 rows checked, 25 imprecise and none wrong, corrected in [the batch log](reviews/batch-11.md) |
 | 12 | vasopressin, esmolol, nicardipine | done, 236 rows checked, 12 imprecise and none wrong, corrected in [the batch log](reviews/batch-12.md) |
-| 13 | ondansetron, dexamethasone, chlorpromazine, ketorolac, suzetrigine | being written |
-| 14 | nitrous, oxygen, xenon | being written |
-| 15 | dantrolene, lipid-emulsion, tranexamic-acid, oxytocin, magnesium-sulfate | being written |
-| 16 | propanidid, althesin, rapacuronium, gantacurium | written, not added: a safety check stopped their review |
+| 13 | ondansetron, dexamethasone, chlorpromazine, dantrolene | done, 312 rows checked, 2 wrong and 22 imprecise, corrected in [the batch log](reviews/batch-13.md) |
+| 14 | ketorolac, nitrous, suzetrigine | done, 245 rows checked, 9 imprecise and none wrong, same log |
+| 15 | tranexamic-acid, oxytocin, magnesium-sulfate, lipid-emulsion, oxygen, xenon | done, 446 rows checked, 24 imprecise and none wrong, corrected in [the batch log](reviews/batch-15.md) |
+| 16 | propanidid, althesin, rapacuronium, gantacurium | to write again. A safety check stopped the review of the cloud drafts, and those are not on this machine |
 | 17 | curare, gallamine, decamethonium, etidocaine, cyclopropane, trichloroethylene, fluroxene, divinyl-ether | done, 400 rows checked, 8 wrong and 49 imprecise, corrected in [the batch log](reviews/batch-17.md) |
-| 18 | ethylene, tribromoethanol, ethyl-chloride, xenon, tsusensan, phencyclidine, carfentanil, amylocaine | drafted, not reviewed and not added |
-| 19, needs open websites | thiopental, physostigmine, edrophonium, pancuronium, ether, halothane, methoxyflurane, enflurane, chloroform | |
+| 18 | ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine | to write again, as batch 16 |
+| 19 | pancuronium, physostigmine, edrophonium, thiopental, halothane, enflurane, ether, methoxyflurane, chloroform | being written |
 
 **December 30, batch 3.** Gold 20/98. Morphine and hydromorphone distinguish the preparations and routes behind their figures. The volume after a bolus of morphine and the apparent volume of alfentanil no longer stand for steady state. Alfentanil has a measured steady-state volume and a duration for a single bolus. Sufentanil has separate epidural and intravenous endpoints. The remifentanil table with midazolam needed its own values. The six pages link directly to the US National Helpline for substance use, with the evidence in their study ledgers. The study and PK tests passed. Inspected the six pages in Chromium. No clinical review or release.
 
@@ -49,7 +49,11 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **December 31, the cloud session stopped.** Gold 65/98. Safety checks stopped the reading of batches 16 and 18 and part of the writing of amylocaine, so none of those forms is on the site. They need a fresh reader first. On all pages 15 of 16 gates passed there. Gate 2 failed on eight older quotes of ether, phencyclidine and amylocaine. They come from author lines, a citation line, a reference list and a copyright line, which the connector’s copies leave out. The study test passed on all 65 drugs. The last review of 80 claims has not been drawn.
 
-**Next.** Review and add batches 13 to 15. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers beside them. Keep the remaining drugs in use ahead of limited, unconfirmed and former drugs.
+**December 31, batches 13 to 15.** Gold 78/98. This session runs on the owner’s Mac and can open websites. Six papers of batch 17 refuse programs, so their quotes are matched only by the cloud session. The report on divinyl ether of 1937 is now cited at its PubMed record, which can be read here. Duration of xenon and onset of lipid emulsion said Epidural, which was how the patients were numbed and not the route of the drug. A form should give every onset and duration a `route=`, because the page otherwise guesses it from the text. No clinical review or release.
+
+**December 31, at the owner’s ask.** The README is now a short page for visitors, and the guide to the repo is `docs/MAINTAINING.md`. Gate 16 reads the guide. The box “Who gets an anesthesiologist” on the front page draws five other countries at each visit, one from each fifth of the list of 147 with a figure from the 2024 survey.
+
+**Next.** Review and add batch 19, then write batches 16 and 18. The forms are drafts outside the repo, in `/Users/keith/Documents/etherscreen-resume.XTJmdX/forms`, with the brief for checkers, `apply.py`, which puts a checker’s fixes into the forms, and `gate.sh` beside them. Then draw the last review of 80 claims.
 
 **December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.
 
