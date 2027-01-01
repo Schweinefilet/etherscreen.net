@@ -72,7 +72,7 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 1. Done: the 1,700 claims of the 23 drugs that the cloud session left out were read, and 150 changed.
 2. Read the claims of the other 77 drugs that rest on labels beside the label itself. Done so far: all 77 drugs, the relaxants and the first seven opioids twice.
-3. Draw 80 claims with a new seed for the last review, with a fresh reader who opens every source.
+3. Draw 80 claims with a new seed for the last review, with a fresh reader who opens every source. Draw 1, seed 938009: 2 missed, one is allowed. One old hospital series was told as what doctors did, and one clause was not on its page. Both are fixed, and 1,652 claims of the same two shapes are being read again. Then draw 2. After three failed draws the work stops with a report.
 4. Run all 16 gates on all pages, the study test and the PK test together.
 
 **December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.

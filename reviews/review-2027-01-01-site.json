@@ -1,0 +1,1494 @@
+{
+ "when": "2027-01-01T01:42:49.098Z",
+ "scope": "site",
+ "seed": 938009,
+ "rows": [
+  {
+   "ref": "study-neostigmine",
+   "part": "breakdown-uk",
+   "text": "A UK document for the combination with glycopyrrolate says much of it is split in the blood.",
+   "sources": [
+    {
+     "key": "ukNeoGly",
+     "address": "https://www.medicines.org.uk/emc/product/3390/smpc",
+     "quote": "Neostigmine Metilsulfate is extensively hydrolyzed in the blood."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-oxygen",
+   "part": "eyes",
+   "text": "The lower target spared the eyes but went with more deaths.",
+   "sources": [
+    {
+     "key": "askie18",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29872859/",
+     "quote": "administered to 220 of 2020 infants (10.9%) in the lower Spo2 target group and 308 of 2065 infants (14.9%) in the higher"
+    },
+    {
+     "key": "askie18",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29872859/",
+     "quote": "The lower Spo2 target range was associated with a higher risk of death and necrotizing enterocolitis, but a lower risk of retinopathy of prematurity treatment."
+    },
+    {
+     "key": "askie18",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29872859/",
+     "quote": "enrolling infants born before 28 weeks' gestation."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-oliceridine",
+   "part": "watch",
+   "text": "The reversal is expected to wear off before oliceridine does, so patients are watched until they breathe reliably on their own.",
+   "sources": [
+    {
+     "key": "dmOli",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ce167984-8b9d-40b7-84ce-d0f33fff1eaa&type=display",
+     "quote": "Because the duration of opioid reversal is expected to be less than the duration of oliceridine"
+    },
+    {
+     "key": "dmOli",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ce167984-8b9d-40b7-84ce-d0f33fff1eaa&type=display",
+     "quote": "carefully monitor the patient until spontaneous respiration is reliably reestablished."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-cyclopropane",
+   "part": "age-size",
+   "text": "For cyclopropane it falls with age, and in 12 surgical patients with a mean age of 81 it was 23% lower than in 16 with a mean age of 32.",
+   "sources": [
+    {
+     "key": "cyMunson84",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6496985/",
+     "quote": "was determined in young (mean age, 32 yr; n = 16) and older (mean age, 81 yr; n = 12) surgical patients"
+    },
+    {
+     "key": "cyMunson84",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6496985/",
+     "quote": "Cyclopropane requirement was 23% lower in the elderly (P less than 0.01)."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-etidocaine",
+   "part": "pregnancy",
+   "text": "About three tenths of the concentration in the mother’s blood is reached in the baby’s, the same share as for bupivacaine.",
+   "sources": [
+    {
+     "key": "etiPlacenta",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/3891263/",
+     "quote": "The fetal/maternal total concentration ratios were approximately 0.3 for bupivacaine and etidocaine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-prilocaine",
+   "part": "dressing",
+   "text": "Under the cream, skin is numb enough after an hour, most numb after 2 to 3 hours, and stays numb for 1 to 2 hours once the cream is off.",
+   "sources": [
+    {
+     "key": "dmEmla",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=833cd52c-6470-49c4-937f-1393971f4db9",
+     "quote": "Satisfactory dermal analgesia is achieved 1 hour after application, reaches maximum at 2 to 3 hours, and persists for 1 to 2 hours after removal."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-propanidid",
+   "part": "cesarean",
+   "text": "Babies born by cesarean after propanidid had more acid blood than babies in an earlier series with thiopental, though their condition two minutes after birth was judged satisfactory.",
+   "sources": [
+    {
+     "key": "ppCes76",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7151/",
+     "quote": "Propanidid, therefore, appeared to be associated with a greater degree of foetal acidaemia than did thiopentone."
+    },
+    {
+     "key": "ppCes76",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7151/",
+     "quote": "as judged by the modified Apgar score at 2 minutes after birth, was satisfactory"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-scopolamine",
+   "part": "timing-trials",
+   "text": "A meta-analysis of 25 trials found that it reduced nausea about as well when it was applied on the day of surgery.",
+   "sources": [
+    {
+     "key": "apfelScop10",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/21118734/",
+     "quote": "Data from 25 randomized controlled trials were analyzed"
+    },
+    {
+     "key": "apfelScop10",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/21118734/",
+     "quote": "treatment was initiated the night before (early  application) (RR = 0.56; 95% CI, 0.41-0.75; P < 0.001)"
+    },
+    {
+     "key": "apfelScop10",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/21118734/",
+     "quote": "or on the day of surgery  (late application) (RR = 0.61; 95% CI, 0.47-0.79; P < 0.001)."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-bupivacaine",
+   "part": "ecg",
+   "text": "In heart disease blood pressure, heart rate and the electrocardiogram are followed closely.",
+   "sources": [
+    {
+     "key": "bupHos",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=67578b56-7540-487e-1fba-481255620e78&type=display",
+     "quote": "Monitor patients closely for blood pressure, heart rate, and ECG changes."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-remifentanil",
+   "part": "supply",
+   "text": "Added oxygen is strongly recommended for these patients whenever the drug is given.",
+   "sources": [
+    {
+     "key": "dmUltiva",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4dbcb8f9-1987-4b66-bd2f-d251fda0be10&type=display",
+     "quote": "It is strongly recommended that supplemental oxygen be supplied to the patient whenever ULTIVA is administered."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-lidocaine",
+   "part": "placenta",
+   "text": "Lidocaine crosses the placenta, and blocks during labor can cause varying degrees of toxicity in mother, fetus and newborn.",
+   "sources": [
+    {
+     "key": "lidHos",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3b2dd84e-cee8-4e58-d494-395a65a353a0&type=display",
+     "quote": "Lidocaine hydrochloride crosses the blood-brain and placental barriers"
+    },
+    {
+     "key": "lidHos",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3b2dd84e-cee8-4e58-d494-395a65a353a0&type=display",
+     "quote": "when used for epidural, paracervical, pudendal or caudal block anesthesia, can cause varying degrees of maternal, fetal and neonatal toxicity"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-curare",
+   "part": "anaphylactoid",
+   "text": "A woman of 42 had a severe anaphylactoid reaction to it with no history of allergy and no earlier exposure to the drug.",
+   "sources": [
+    {
+     "key": "curAnaphylactoid",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/453507/",
+     "quote": "A case of severe anaphylactoid reaction to tubocurarine in a 42-year-old female is described."
+    },
+    {
+     "key": "curAnaphylactoid",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/453507/",
+     "quote": "there was no history of past allergies or of previous exposure to the drug"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-tetracaine",
+   "part": "pregnancy",
+   "text": "Published data on tetracaine in pregnant women are too few to judge the risk.",
+   "sources": [
+    {
+     "key": "tetKov",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d2af5404-3cfe-445d-8328-19e667ecdc43&type=display",
+     "quote": "Limited published data on tetracaine use in pregnant women are not sufficient to inform any risks."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-halothane",
+   "part": "history-start",
+   "text": "Halothane came into use in the United Kingdom in 1956 and in the United States in 1958, as a strong anesthetic that does not burn.",
+   "sources": [
+    {
+     "key": "natHalo",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/41085307/",
+     "quote": "Halothane, a potent nonflammable inhalational anesthetic, was introduced into clinical practice in the United Kingdom in 1956 and the United States in 1958."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-fluroxene",
+   "part": "mutagen-yes",
+   "text": "Whether it damages genes was argued over as well, and a test of 1977 in bacteria called it highly mutagenic and a possible hazard to patients and to operating room staff.",
+   "sources": [
+    {
+     "key": "flBaden77",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15474/",
+     "quote": "Fluroxene, however, was highly mutagenic, and therefore poses a possible hazard for operating room personnel and patients."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-midazolam",
+   "part": "wears",
+   "text": "Its own half-life is only about an hour, so patients have to be watched after its effect has gone.",
+   "sources": [
+    {
+     "key": "labMid",
+     "address": "https://www.medsafe.govt.nz/PROFS/Datasheet/m/MidazolaminjPfizer.pdf",
+     "quote": "It has a short half-life (about an hour), therefore patients administered flumazenil will require monitoring after its effects have worn off."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-remimazolam",
+   "part": "us",
+   "text": "The US label covers sedation of adults for procedures of 30 minutes or less.",
+   "sources": [
+    {
+     "key": "dmBya",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f&type=display",
+     "quote": "induction and maintenance of procedural sedation in adults undergoing procedures lasting 30 minutes or less."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ondansetron",
+   "part": "chemo-uk",
+   "text": "For adults the UK text uses fixed amounts, and for the chemotherapy most likely to cause vomiting it calls one small intravenous or intramuscular dose just as effective as its longer schedules.",
+   "sources": [
+    {
+     "key": "ukOnd",
+     "address": "https://www.medicines.org.uk/emc/product/101465/smpc",
+     "quote": "equally effective in the following dose schedules over the first 24 hours of chemotherapy: • A single dose of 8 mg"
+    },
+    {
+     "key": "ukOnd",
+     "address": "https://www.medicines.org.uk/emc/product/101465/smpc",
+     "quote": "For patients receiving highly emetogenic chemotherapy, e.g. high-dose cisplatin"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-rapacuronium",
+   "part": "low-pressure",
+   "text": "Authors who studied patients with coronary disease wanted the fall in blood pressure weighed in anyone who could not tolerate it.",
+   "sources": [
+    {
+     "key": "delboyRapa",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11973169/",
+     "quote": "this decrease should be considered when using rapacuronium in patients who cannot tolerate this decrease"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-oxygen",
+   "part": "bleo-against",
+   "text": "A case report from 1991 said that oxygen during surgery contributed to lung failure in a patient who had been treated with the cancer drug bleomycin.",
+   "sources": [
+    {
+     "key": "ingrassia91",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1704473/",
+     "quote": "the intraoperative administration of oxygen in the setting of previous bleomycin therapy contributed to postoperative ventilatory failure."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-vasopressin",
+   "part": "skin",
+   "text": "In Innsbruck, new skin damage from a poor blood supply appeared in 19 of 63 patients on a continuous infusion for shock that catecholamines had not controlled.",
+   "sources": [
+    {
+     "key": "dunser03",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12771608/",
+     "quote": "ISL developed in 19 of 63 patients (30.2%)."
+    },
+    {
+     "key": "dunser03",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12771608/",
+     "quote": "A total of 63 critically ill patients with catecholamine-resistant vasodilatory shock."
+    },
+    {
+     "key": "dunser03",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12771608/",
+     "quote": "Leopold Franzens University of Innsbruck, Austria."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-suzetrigine",
+   "part": "peak",
+   "text": "The level in plasma peaks about 3 hours after a dose on an empty stomach.",
+   "sources": [
+    {
+     "key": "dmSuz",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12&type=display",
+     "quote": "The median T max of suzetrigine and M6-SUZ in the fasted state was 3 hours and 8 to 10 hours, respectively."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-midazolam",
+   "part": "older-deaths",
+   "text": "Deaths that fit failing breathing and circulation have been reported rarely in older and high-risk surgical patients, most of whom had also received other sedating drugs.",
+   "sources": [
+    {
+     "key": "dmMidH",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1abda8b8-48a8-4995-af86-39220d1aa240&type=display",
+     "quote": "has been associated with rare reports of death under circumstances compatible with cardiorespiratory depression."
+    },
+    {
+     "key": "dmMidH",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1abda8b8-48a8-4995-af86-39220d1aa240&type=display",
+     "quote": "In most of these cases, the patients also received other central nervous system depressants capable of depressing respiration, especially narcotics"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-fluroxene",
+   "part": "end",
+   "text": "The maker stopped making it in 1975, once enflurane was on the market.",
+   "sources": [
+    {
+     "key": "fiserova",
+     "address": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1475355/",
+     "quote": "In 1975, after enflurane had appeared on the market, the manufacture of fluroxene was discontinued."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-prilocaine",
+   "part": "dialysis",
+   "text": "Dialysis does almost nothing for an overdose.",
+   "sources": [
+    {
+     "key": "citNow",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41&type=display",
+     "quote": "Dialysis is of negligible value in the treatment of acute overdosage with prilocaine."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-mivacurium",
+   "part": "uk",
+   "text": "The UK label gives intubation data even for infants aged two to six months under halothane.",
+   "sources": [
+    {
+     "key": "mivaUk",
+     "address": "https://www.medicines.org.uk/emc/medicine/757",
+     "quote": "Pharmacodynamic data for recommended initial doses in infants and children are summarised in the following table: Age Dose for Tracheal Intubation Time to Maximum Neuromuscular"
+    },
+    {
+     "key": "mivaUk",
+     "address": "https://www.medicines.org.uk/emc/medicine/757",
+     "quote": "Block (min) Duration of Clinically Effective Block (min) 2 - 6 months A 0.15 mg/kg 1.4"
+    },
+    {
+     "key": "mivaUk",
+     "address": "https://www.medicines.org.uk/emc/medicine/757",
+     "quote": "9 7 months - 12 years B 0.2 mg/kg 1.7 9 A Data obtained during halothane anaesthesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-tribromoethanol",
+   "part": "uptake",
+   "text": "Uptake varied widely, since one patient absorbed 38% in 10 minutes and another only 11% in an hour.",
+   "sources": [
+    {
+     "key": "ggFirst",
+     "address": "https://archive.org/stream/cftri.462pharmacologicalb0000loui_r1x5/cftri.462pharmacologicalb0000loui_r1x5_djvu.txt",
+     "quote": "one patient absorbed 38 per cent within 10 minutes; another only 11 per cent within 60 minutes"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-meperidine",
+   "part": "mouth",
+   "text": "In four healthy men about 61% of a dose given per os reached the circulation.",
+   "sources": [
+    {
+     "key": "mepPheny",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7297025/",
+     "quote": "The presystemic metabolism of meperidine to normeperidine was examined in four healthy men before, during, and 3 wk after phenytoin."
+    },
+    {
+     "key": "mepPheny",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7297025/",
+     "quote": "Bioavailability fell from 0.61 +/- 0.08 to 0.43 +/- 0.14 (P less than 0.07)."
+    },
+    {
+     "key": "mepPheny",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7297025/",
+     "quote": "after oral meperidine it rose from"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-methohexital",
+   "part": "half-short",
+   "text": "In healthy volunteers the final half-life was 70 to 125 minutes.",
+   "sources": [
+    {
+     "key": "breimer76",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/797396/",
+     "quote": "The terminal elimination half-life of the drug is relatively short (70-125 min)"
+    },
+    {
+     "key": "breimer76",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/797396/",
+     "quote": "was administered by zero-order infusion to healthy volunteers"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-pancuronium",
+   "part": "active-long",
+   "text": "In anesthetized patients, equally strong doses of this breakdown product and of pancuronium blocked for about as long.",
+   "sources": [
+    {
+     "key": "panMetab",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/712636/",
+     "quote": "In 21 other patients, one equipotent dose of either pancuronium or one of its metabolites was given as an i.v. bolus."
+    },
+    {
+     "key": "panMetab",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/712636/",
+     "quote": "Onset time and duration of neuromuscular blockade from 3-OH- and 3,17-OH-pancuronium did not differ significantly from that of pancuronium;"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-tribromoethanol",
+   "part": "fall-aden",
+   "text": "It generally began to rise again once chloroform or ether was given.",
+   "sources": [
+    {
+     "key": "tbVariava",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5231508",
+     "quote": "the average being 20 to 30 mm. of Hg"
+    },
+    {
+     "key": "tbVariava",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5231508",
+     "quote": "it generally begins to rise again with the administration of chloroform or ether"
+    },
+    {
+     "key": "tbVariava",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5231508",
+     "quote": "The maximum fall recorded in this series was 70 mm. of Hg."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-dantrolene",
+   "part": "capsules-not",
+   "text": "The US capsules are contraindicated in active liver disease, and in people who need their stiffness to stand upright or to walk.",
+   "sources": [
+    {
+     "key": "danCapUs",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=57b4eec1-49e1-432c-95ae-0fe36e32d64b&type=display",
+     "quote": "Active hepatic disease, such as hepatitis and cirrhosis, is a contraindication for use of Dantrium"
+    },
+    {
+     "key": "danCapUs",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=57b4eec1-49e1-432c-95ae-0fe36e32d64b&type=display",
+     "quote": "contraindicated where spasticity is utilized to sustain upright posture and balance in locomotion"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-remifentanil",
+   "part": "when",
+   "text": "The risk is greatest at the start and after a dose increase.",
+   "sources": [
+    {
+     "key": "dmUltiva",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4dbcb8f9-1987-4b66-bd2f-d251fda0be10&type=display",
+     "quote": "the risk is greatest during the initiation of therapy or following a dosage increase."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-oxygen",
+   "part": "older",
+   "text": "Older lungs take up oxygen less well, since they hold less air and close earlier.",
+   "sources": [
+    {
+     "key": "oaPreox",
+     "address": "https://www.openanesthesia.org/keywords/preoxygenation/",
+     "quote": "decreased lung volumes and increased closing volumes"
+    },
+    {
+     "key": "oaPreox",
+     "address": "https://www.openanesthesia.org/keywords/preoxygenation/",
+     "quote": "resulting in a ventilation-perfusion mismatch, reduced pulmonary reserve, and impaired O 2 uptake"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-sufentanil",
+   "part": "allodynia",
+   "text": "Even a stimulus that normally does not hurt can be painful, a change called allodynia.",
+   "sources": [
+    {
+     "key": "dmSuf",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=20293943-46ff-4345-1aa4-929b4e017a25&type=display",
+     "quote": "pain from ‎ordinarily non-painful stimuli (allodynia)."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-alfentanil",
+   "part": "pupil-pressure",
+   "text": "The UK product characteristics report a fall of about 45% in pressure inside the eye.",
+   "sources": [
+    {
+     "key": "ukRap",
+     "address": "https://www.medicines.org.uk/emc/product/9776/smpc",
+     "quote": "Alfentanil reduces intraocular pressure by about 45%."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-sux",
+   "part": "milk",
+   "text": "The label reports no data on the drug or its breakdown product in breast milk.",
+   "sources": [
+    {
+     "key": "labSux",
+     "address": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4621",
+     "quote": "There are no data on the presence of succinylcholine or its metabolite in either human or animal milk,"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-bupivacaine",
+   "part": "fetal",
+   "text": "The blood of the fetus holds only 0.2 to 0.4 of the level in the mother, apparently because so much of the drug is bound to protein.",
+   "sources": [
+    {
+     "key": "bupHos",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=67578b56-7540-487e-1fba-481255620e78&type=display",
+     "quote": "Bupivacaine with a high protein binding capacity (95%) has a low fetal/maternal ratio (0.2 to 0.4)."
+    },
+    {
+     "key": "bupHos",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=67578b56-7540-487e-1fba-481255620e78&type=display",
+     "quote": "Fetal/ maternal ratios of bupivacaine appear to be inversely related to the degree of plasma protein binding"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-edrophonium",
+   "part": "atropine-ready",
+   "text": "Atropine has to be ready in a syringe whenever a drug of this kind is used for testing.",
+   "sources": [
+    {
+     "key": "labEnlon",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=312042cf-df60-4dc5-90dd-4e77ebd4a781",
+     "quote": "Whenever anticholinesterase drugs are used for testing, a syringe containing 1 mg of atropine sulfate should be immediately available"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-epinephrine",
+   "part": "keep",
+   "text": "It is kept at room temperature, out of the light and never frozen.",
+   "sources": [
+    {
+     "key": "adr26",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3b7a4364-668d-4eb2-a20c-04adc35aabe4&type=display",
+     "quote": "Store between 20° to 25°C (68° to 77°F) [See USP Controlled Room Temperature] . Epinephrine is light sensitive. Protect from light and freezing."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-althesin",
+   "part": "pain",
+   "text": "In rats the two steroids given apart did different things, since alphaxalone brought sleep without pain relief and alphadolone brought pain relief without sleep.",
+   "sources": [
+    {
+     "key": "alPain",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11098097/",
+     "quote": "Alphaxalone produced sedative and anaesthetic effects with no antinociception."
+    },
+    {
+     "key": "alPain",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/11098097/",
+     "quote": "Alphadolone caused no sedation but it did cause antinociceptive effects"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-scopolamine",
+   "part": "volunteers",
+   "text": "In 10 healthy men, subcutaneous doses worsened attention and memory, more so at higher doses.",
+   "sources": [
+    {
+     "key": "ebert98",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9725548/",
+     "quote": "Scopolamine produced dose- and time-dependent impairments of attention and  memory"
+    },
+    {
+     "key": "ebert98",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9725548/",
+     "quote": "study of 10 healthy male volunteers."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-rapacuronium",
+   "part": "gases",
+   "text": "Desflurane and sevoflurane lengthened the time to a train-of-four ratio of 0.7 compared with propofol, to about 44 minutes against 32.",
+   "sources": [
+    {
+     "key": "rpGas",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10960383/",
+     "quote": "recovery times for the train-of-four ratio to achieve 0.7 and 0.8 were significantly longer with desflurane (44.4 +/- 18.9 and 53.5 +/- 22.4 min)"
+    },
+    {
+     "key": "rpGas",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10960383/",
+     "quote": "sevoflurane (44.8 +/- 15.1 and 53.2 +/- 15.8 min) compared with propofol (31.8 +/- 5.3 and 36.5 +/- 6.5 min)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Borderline, passed. One study of 51 women having laparoscopic tubal ligation, and the times are spontaneous recovery. The sentence does not say so, and the sentence before it is about recovery after neostigmine."
+  },
+  {
+   "ref": "study-tribromoethanol",
+   "part": "morphine",
+   "text": "Morphine beforehand deepened the sleep, but it also weakened the breathing, so doctors cut it down or left it out.",
+   "sources": [
+    {
+     "key": "tbVariava",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5231508",
+     "quote": "owing to the alarming degree of cyanosis observed the use of morphine as a preliminary was soon discontinued"
+    },
+    {
+     "key": "tbVariava",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5231508",
+     "quote": "Narcosis was decidedly of greater intensity"
+    }
+   ],
+   "says": true,
+   "more": true,
+   "exact": true,
+   "note": "The page is one hospital series (Variava 1932): in a group of seven cases morphine before avertin gave narcosis \"decidedly of greater intensity\", \"but owing to the alarming degree of cyanosis observed the use of morphine as a preliminary was soon discontinued\". Nothing on the page says the dose was cut down, and nothing speaks of other doctors. One series of seven is told as general practice.",
+   "fixed": "Told as one hospital's series, and the cut in the dose is gone"
+  },
+  {
+   "ref": "study-ondansetron",
+   "part": "alert",
+   "text": "It does not sedate or slow performance in tests of alertness and coordination.",
+   "sources": [
+    {
+     "key": "ukOnd",
+     "address": "https://www.medicines.org.uk/emc/product/101465/smpc",
+     "quote": "In psychomotor testing ondansetron does not impair performance nor cause sedation."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ondansetron",
+   "part": "barred",
+   "text": "Ondansetron is contraindicated in people allergic to it and together with apomorphine.",
+   "sources": [
+    {
+     "key": "dmOnd",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6a11f61b-2318-4382-2b91-4366e4bb53fa&type=display",
+     "quote": "contraindicated for patients known to have hypersensitivity (e.g., anaphylaxis) to this product or any of its components."
+    },
+    {
+     "key": "dmOnd",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6a11f61b-2318-4382-2b91-4366e4bb53fa&type=display",
+     "quote": "The concomitant use of apomorphine with ondansetron is contraindicated"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-etidocaine",
+   "part": "soak",
+   "text": "In epidural block, adding epinephrine cut its absorption by more than it did for bupivacaine.",
+   "sources": [
+    {
+     "key": "etiExtradural",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1106739/",
+     "quote": "Etidocaine is associated with lower plasma concentrations than bupivacaine and its absorption is decreased by the addition of adrenaline 1:200,000 to a greater extent"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-methadone",
+   "part": "tolerance",
+   "text": "Being used to other opioids does not rule out an overdose, and people have died while changing to methadone from long treatment with high doses of other opioids.",
+   "sources": [
+    {
+     "key": "dmMtd",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=092d78eb-6423-495c-bf0d-e6532bea7138&type=display",
+     "quote": "A high degree of opioid tolerance does not eliminate the possibility of methadone overdose, iatrogenic or otherwise."
+    },
+    {
+     "key": "dmMtd",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=092d78eb-6423-495c-bf0d-e6532bea7138&type=display",
+     "quote": "Deaths have been reported during conversion to methadone from chronic, high-dose treatment with other opioid agonists"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-meperidine",
+   "part": "box-units",
+   "text": "For the oral solution it also warns of fatal dosing errors, as when milligrams are taken for milliliters.",
+   "sources": [
+    {
+     "key": "dmMepTab",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=15bc51a8-1e24-4d33-9a2f-05a41c29acf0&type=display",
+     "quote": "Dosing errors due to confusion between mg and mL,"
+    },
+    {
+     "key": "dmMepTab",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=15bc51a8-1e24-4d33-9a2f-05a41c29acf0&type=display",
+     "quote": "can result in accidental overdose and death."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-edrophonium",
+   "part": "survey",
+   "text": "In a survey, 199 doctors from a neuro-ophthalmology society estimated that they had done at least 23,111 tests, 37 of them, or 0.16%, with a serious complication.",
+   "sources": [
+    {
+     "key": "edroIng",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10812483/",
+     "quote": "The group estimated that they had performed at least 23,111 edrophonium tests, of which 37 (0.16%) were associated with a serious complication,"
+    },
+    {
+     "key": "edroIng",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10812483/",
+     "quote": "Of the 199 respondents, 105 (53%) had practised neuro-ophthalmology for at least 10 years."
+    },
+    {
+     "key": "edroIng",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/10812483/",
+     "quote": "357 physicians listed in the 1998 roster of the North American Neuro-ophthalmology Society were mailed a questionnaire"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-procaine",
+   "part": "ergot",
+   "text": "Drugs that narrow vessels, given with ergot drugs that contract the womb, may cause such a rise or a stroke.",
+   "sources": [
+    {
+     "key": "labNov",
+     "address": "https://www.e-lactancia.org/media/papers/ProcaineNovocain-Ds-Hospira2007.pdf",
+     "quote": "Concurrent administration of vasopressor drugs and of ergot-type oxytocic drugs may cause severe, persistent hypertension or cerebrovascular accidents."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-neostigmine",
+   "part": "heart-drugs",
+   "text": "Lithium, procainamide, propranolol and quinidine are listed as doing the same.",
+   "sources": [
+    {
+     "key": "ukNeoGly",
+     "address": "https://www.medicines.org.uk/emc/product/3390/smpc",
+     "quote": "Lithium - Effects of Neostigmine antagonised by lithium"
+    },
+    {
+     "key": "ukNeoGly",
+     "address": "https://www.medicines.org.uk/emc/product/3390/smpc",
+     "quote": "Procainamide - Effects of Neostigmine antagonised by Procainamide"
+    },
+    {
+     "key": "ukNeoGly",
+     "address": "https://www.medicines.org.uk/emc/product/3390/smpc",
+     "quote": "Propranolol -Effects of Neostigmine antagonised by Propranolol Quinidine -Effects of Neostigmine antagonised by Quinidine"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-diazepam",
+   "part": "driving",
+   "text": "Patients should be warned against driving and other work that needs full alertness.",
+   "sources": [
+    {
+     "key": "labDiaz",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae52866a-0b9a-4baf-af1b-f9d5e00c0e56",
+     "quote": "should be cautioned against engaging in hazardous occupations requiring complete mental alertness, such as operating machinery or driving a motor vehicle."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-morphine",
+   "part": "variable",
+   "text": "The level needed to relieve pain varies widely, especially among people who have had opioids before.",
+   "sources": [
+    {
+     "key": "dmMorph",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809&type=display",
+     "quote": "Concentration–Efficacy Relationships The minimum effective analgesic concentration will vary widely among patients, especially among patients who have been previously treated with opioid agonists."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-lipid-emulsion",
+   "part": "delay",
+   "text": "A computer model of bupivacaine overdose shows why speed matters.",
+   "sources": [
+    {
+     "key": "cho26",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/42957411/",
+     "quote": "delay had a greater effect than either, eliminating most of the benefit without changing the lipid load."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-curare",
+   "part": "risks",
+   "text": "A risk is the release of histamine, which appears to be an important factor in the low blood pressure that comes with it.",
+   "sources": [
+    {
+     "key": "mossTubocurarine",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6166217/",
+     "quote": "The data suggest that histamine release is an important factor in the hypotension accompanying dTc administration in humans."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-esmolol",
+   "part": "picture",
+   "text": "An overdose can slow, block, weaken or stop the heart, and it can also depress breathing and cause seizures and coma.",
+   "sources": [
+    {
+     "key": "rx4",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=220a07b8-5c68-41a3-8705-fd91f14c50b4",
+     "quote": "Cardiac effects include bradycardia, atrioventricular block"
+    },
+    {
+     "key": "rx4",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=220a07b8-5c68-41a3-8705-fd91f14c50b4",
+     "quote": "decreased cardiac contractility, hypotension, cardiac failure (including cardiogenic shock), cardiac arrest/asystole, and pulseless electrical activity."
+    },
+    {
+     "key": "rx4",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=220a07b8-5c68-41a3-8705-fd91f14c50b4",
+     "quote": "Central nervous system effects include respiratory depression, seizures, sleep and mood disturbances, fatigue, lethargy, and coma."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-remifentanil",
+   "part": "allergy",
+   "text": "An allergic reaction to remifentanil rules it out as well.",
+   "sources": [
+    {
+     "key": "dmUltiva",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4dbcb8f9-1987-4b66-bd2f-d251fda0be10&type=display",
+     "quote": "In patients with hypersensitivity to remifentanil (e.g., anaphylaxis)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-norepinephrine",
+   "part": "clots",
+   "text": "Clots in the arteries of the gut or limbs are a reason to avoid it, because the damaged area may grow.",
+   "sources": [
+    {
+     "key": "levo25",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2c7dd2b0-cc10-4db6-bf56-6eb154ebeb10&type=display",
+     "quote": "Avoid LEVOPHED in patients with mesenteric or peripheral vascular thrombosis, as this may increase ischemia and extend the area of infarction."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Borderline, passed. The label says \"mesenteric or peripheral vascular thrombosis\", which is not limited to arteries. \"Clots in the arteries\" is narrower than the page."
+  },
+  {
+   "ref": "study-althesin",
+   "part": "drowsy",
+   "text": "None of them was drowsy later, against 26% after thiopental.",
+   "sources": [
+    {
+     "key": "alEct",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3172025",
+     "quote": "26% patients with thiopentone showed post ECT drowsiness while no patient with Althesin had drowsiness"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-lipid-emulsion",
+   "part": "leaving",
+   "text": "The body breaks it down like fat, and after a rescue the raised blood fat has a half-life of about 15 minutes.",
+   "sources": [
+    {
+     "key": "lipid",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4609208",
+     "quote": "Given the short (∼15 min) half life of the resulting hypertriglyceridemia"
+    }
+   ],
+   "says": false,
+   "more": true,
+   "exact": true,
+   "note": "The page supports only the second half: \"Given the short (~15 min) half life of the resulting hypertriglyceridemia\". Searches of the page for fat, metabolism, clearance and chylomicrons found nothing saying that the body breaks the emulsion down like fat. That clause has no support in the cited source.",
+   "fixed": "The clause on breakdown is gone, and the sentence says what the page expects"
+  },
+  {
+   "ref": "study-methadone",
+   "part": "hip-home",
+   "text": "They also went home about a day later than those given a placebo.",
+   "sources": [
+    {
+     "key": "mtdHip",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13093133",
+     "quote": "time to hospital discharge was longer in the methadone group (LSM 5.6 vs 4.5 days;"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-althesin",
+   "part": "again",
+   "text": "A repeat dose carried the greater risk.",
+   "sources": [
+    {
+     "key": "kharasch",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4438265",
+     "quote": "Repeat administration was associated with much more common and severe hypersensitivity reactions"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-remifentanil",
+   "part": "pain-ketamine",
+   "text": "After major abdominal surgery, the skin around the wound was more sensitive with a high rate of remifentanil than with a low one, and a small dose of ketamine prevented this.",
+   "sources": [
+    {
+     "key": "joly05",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15983467/",
+     "quote": "Hyperalgesia to von Frey hair stimulation adjacent to the surgical wound"
+    },
+    {
+     "key": "joly05",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15983467/",
+     "quote": "Remifentanil-induced hyperalgesia was prevented by small-dose ketamine"
+    },
+    {
+     "key": "joly05",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15983467/",
+     "quote": "A relatively large dose of intraoperative remifentanil triggers postoperative secondary hyperalgesia."
+    },
+    {
+     "key": "joly05",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15983467/",
+     "quote": "Seventy-five patients undergoing major abdominal surgery"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-edrophonium",
+   "part": "last-study",
+   "text": "Against a steady infusion of tubocurarine under halothane, a dose as strong as the neostigmine it was compared with lasted 66 minutes.",
+   "sources": [
+    {
+     "key": "cronnelly82",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7125261/",
+     "quote": "In equiantagonistic doses, the duration of antagonism by edrophonium (66 min) did not differ from neostigmine (76 min)"
+    },
+    {
+     "key": "cronnelly82",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7125261/",
+     "quote": "dTc was administered by continuous infusion to maintain a 90% depression of muscle twitch tension."
+    },
+    {
+     "key": "cronnelly82",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7125261/",
+     "quote": "neuromuscular blockade and halothane, nitrous oxide anesthesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-mivacurium",
+   "part": "use",
+   "text": "Mivacurium briefly relaxes skeletal muscles under general anesthesia.",
+   "sources": [
+    {
+     "key": "mivaUk",
+     "address": "https://www.medicines.org.uk/emc/medicine/757",
+     "quote": "Clinical particulars 4.1 Therapeutic indications Mivacurium is a highly selective, short-acting, non-depolarising neuromuscular blocking agent with a fast recovery profile."
+    },
+    {
+     "key": "mivaUk",
+     "address": "https://www.medicines.org.uk/emc/medicine/757",
+     "quote": "Mivacurium is used as an adjunct to general anaesthesia to relax skeletal muscles and to"
+    },
+    {
+     "key": "mivaUk",
+     "address": "https://www.medicines.org.uk/emc/medicine/757",
+     "quote": "facilitate tracheal intubation and mechanical ventilation in adults, children and infants 2 months and over ."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-prilocaine",
+   "part": "elsewhere",
+   "text": "The UK licenses a 2% solution for spinal anesthesia in short operations on adults, and its text does not recommend it for epidurals.",
+   "sources": [
+    {
+     "key": "ukPrilo",
+     "address": "https://www.medicines.org.uk/emc/product/15160/smpc",
+     "quote": "Prilotekal is indicated in adults for spinal anaesthesia in short term surgical procedures"
+    },
+    {
+     "key": "ukPrilo",
+     "address": "https://www.medicines.org.uk/emc/product/15160/smpc",
+     "quote": "It is not recommended for the use in epidural anaesthesia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-methohexital",
+   "part": "powder",
+   "text": "The vial holds a freeze-dried white plug of methohexital sodium with sodium carbonate as a buffer.",
+   "sources": [
+    {
+     "key": "dmBrev",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=eccd8340-ead3-4363-8902-0c19d33aa2ac&type=display",
+     "quote": "a freeze-dried, sterile, nonpyrogenic mixture of methohexital sodium with 6% anhydrous sodium carbonate added as a buffer."
+    },
+    {
+     "key": "dmBrev",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=eccd8340-ead3-4363-8902-0c19d33aa2ac&type=display",
+     "quote": "It occurs as a white, freeze-dried plug that is freely soluble in water."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-atracurium",
+   "part": "older-age",
+   "text": "The US label reports no significant difference between older and younger patients in the clinical duration of the block or recovery.",
+   "sources": [
+    {
+     "key": "meiAtr",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=efe90ee2-fe9e-421f-9e54-2961085d3b12&type=display",
+     "quote": "no significant difference in clinical duration and recovery from neuromuscular block observed between elderly and younger patients receiving atracurium besylate."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-divinyl-ether",
+   "part": "mutagen-group",
+   "text": "Those authors suggested that anesthetics with a vinyl part may carry the risk.",
+   "sources": [
+    {
+     "key": "tceWhite79",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/453561/",
+     "quote": "The results also suggest that anesthetics containing a vinyl moiety may be mutagen-carcinogens."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-tetracaine",
+   "part": "ulcers",
+   "text": "Sores in the nose were seen the same day in 3% of patients who got the spray and in none who got placebo.",
+   "sources": [
+    {
+     "key": "tetKov",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d2af5404-3cfe-445d-8328-19e667ecdc43&type=display",
+     "quote": "6 (3%) patients who received KOVANAZE, but no patients who received placebo, developed nasal ulcers"
+    },
+    {
+     "key": "tetKov",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d2af5404-3cfe-445d-8328-19e667ecdc43&type=display",
+     "quote": "that were present on exam the same day as KOVANAZE dosing"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-heparin",
+   "part": "vary",
+   "text": "The same dose works very differently from one person to the next, so its effect is followed with blood tests.",
+   "sources": [
+    {
+     "key": "hpReview24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11486528/",
+     "quote": "explain the large inter- and intraindividual variability in response to UFH."
+    },
+    {
+     "key": "hpReview24",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11486528/",
+     "quote": "Hence, laboratory monitoring of therapeutic UFH is advocated with repeated laboratory testing"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "Borderline, passed. The page advocates laboratory monitoring of \"therapeutic UFH\", defined there as treatment doses, not of every dose."
+  },
+  {
+   "ref": "study-oxygen",
+   "part": "newborn-air",
+   "text": "Guidelines cited in the product document start the revival of a newborn with air.",
+   "sources": [
+    {
+     "key": "spcOxygen",
+     "address": "https://docetp.mpa.se/LMF/Conoxia%20medicinal%20gas,%20cryogenic%20ENG%20SmPC_09001bee807a3a3c.pdf",
+     "quote": "guidelines recommend that air is used initially"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-lipid-emulsion",
+   "part": "bag",
+   "text": "The bag holds a milky white liquid, one fifth of it soybean oil.",
+   "sources": [
+    {
+     "key": "dmLip",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=61e025f1-a38e-4af2-9e18-13ea12977cf5&type=display",
+     "quote": "Intralipid 20% is a sterile, homogenous, milky, white lipid injectable emulsion in Flexible Containers"
+    },
+    {
+     "key": "dmLip",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=61e025f1-a38e-4af2-9e18-13ea12977cf5&type=display",
+     "quote": "The lipid content of Intralipid is 0.2 g/mL and comprises soybean oil."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-prilocaine",
+   "part": "anydose",
+   "text": "The risk generally grows with the dose, but susceptible people may get it at any dose.",
+   "sources": [
+    {
+     "key": "citNow",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41&type=display",
+     "quote": "The development of methemoglobinemia is generally dose related but may occur at any dose in susceptible individuals."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ketorolac",
+   "part": "pregnancy-late",
+   "text": "From about 30 weeks of pregnancy it is avoided, because it raises the risk that the ductus arteriosus, a blood vessel of the fetus, closes too early.",
+   "sources": [
+    {
+     "key": "dmKet2",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8accbb78-fc64-45d5-69b0-35c23a1d2a2e&type=display",
+     "quote": "increase the risk of premature closure of the fetal ductus arteriosus at approximately this gestational age."
+    },
+    {
+     "key": "dmKet2",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8accbb78-fc64-45d5-69b0-35c23a1d2a2e&type=display",
+     "quote": "Avoid use of NSAIDs, including ketorolac tromethamine, in pregnant women at about 30 weeks gestation and later."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-etomidate",
+   "part": "kidney-free",
+   "text": "Less of the drug is bound to protein when the kidneys have failed.",
+   "sources": [
+    {
+     "key": "carlos79",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/455872/",
+     "quote": "percentage of free etomidate in plasma containing 1 microgram/ml was markedly increased in patients with renal failure"
+    },
+    {
+     "key": "carlos79",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/455872/",
+     "quote": "when compared with a group of healthy volunteers"
+    },
+    {
+     "key": "carlos79",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/455872/",
+     "quote": "(43.4 +/- 2.9% and 44.2 +/- 2.1 versus 24.9 +/- 1.4%)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-etomidate",
+   "part": "single",
+   "text": "A single induction dose can lower cortisol and aldosterone for about 6 to 8 hours, probably because it blocks an enzyme in the adrenal cortex.",
+   "sources": [
+    {
+     "key": "dmEto",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b7ed5bf8-ba75-44dc-8f81-96b4ad5766be&type=display",
+     "quote": "These results persist for approximately 6 to 8 hours"
+    },
+    {
+     "key": "dmEto",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b7ed5bf8-ba75-44dc-8f81-96b4ad5766be&type=display",
+     "quote": "Reduced plasma cortisol and aldosterone levels have been reported following induction doses of etomidate."
+    },
+    {
+     "key": "dmEto",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b7ed5bf8-ba75-44dc-8f81-96b4ad5766be&type=display",
+     "quote": "This probably represents blockage of 11 beta-hydroxylation within the adrenal cortex."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-remifentanil",
+   "part": "liver-uk",
+   "text": "In severe liver disease the UK text asks for close watching, because breathing may be slightly more sensitive.",
+   "sources": [
+    {
+     "key": "ukRemi",
+     "address": "https://www.medicines.org.uk/emc/product/14261/smpc",
+     "quote": "Special care should be taken in patients with impaired lung function and with severe hepatic impairment."
+    },
+    {
+     "key": "ukRemi",
+     "address": "https://www.medicines.org.uk/emc/product/14261/smpc",
+     "quote": "These patients may be slightly more sensitive to the respiratory depressant effects of remifentanil."
+    },
+    {
+     "key": "ukRemi",
+     "address": "https://www.medicines.org.uk/emc/product/14261/smpc",
+     "quote": "These patients should be closely monitored"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-morphine",
+   "part": "rash",
+   "text": "Histamine release may account for flushing, sweating and itching.",
+   "sources": [
+    {
+     "key": "dmMorph",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809&type=display",
+     "quote": "Other – Opioid-induced histamine release may be responsible for the flushing of the face, diaphoresis, and pruritus often seen with these drugs."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  }
+ ]
+}
