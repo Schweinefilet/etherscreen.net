@@ -1,0 +1,1440 @@
+{
+ "when": "2027-01-01T01:59:11.068Z",
+ "scope": "site",
+ "seed": 419129,
+ "rows": [
+  {
+   "ref": "study-ondansetron",
+   "part": "use",
+   "text": "Ondansetron prevents nausea and vomiting after surgery and during chemotherapy.",
+   "sources": [
+    {
+     "key": "dmOnd",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6a11f61b-2318-4382-2b91-4366e4bb53fa&type=display",
+     "quote": "indicated for the prevention of nausea and vomiting associated with initial and repeat courses of emetogenic cancer chemotherapy"
+    },
+    {
+     "key": "dmOnd",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6a11f61b-2318-4382-2b91-4366e4bb53fa&type=display",
+     "quote": "Ondansetron Injection is indicated for the prevention of postoperative nausea and/or vomiting."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ketamine",
+   "part": "repeated",
+   "text": "For treatment that repeats ketamine, the label asks for liver tests before the start and at intervals.",
+   "sources": [
+    {
+     "key": "dmKet",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063&type=display",
+     "quote": "Obtain baseline LFTs, including alkaline phosphatase and gamma glutamyl transferase, in patients receiving ketamine as part of a treatment plan that utilizes recurrent dosing."
+    },
+    {
+     "key": "dmKet",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063&type=display",
+     "quote": "Monitor those receiving recurrent ketamine at periodic intervals during treatment."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-pancuronium",
+   "part": "class",
+   "text": "Pancuronium relaxes muscles for surgery, for placing a breathing tube and for mechanical ventilation.",
+   "sources": [
+    {
+     "key": "labPan",
+     "address": "https://www.drugs.com/pro/pancuronium.html",
+     "quote": "to facilitate tracheal intubation and to provide skeletal muscle relaxation during surgery or mechanical ventilation."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-midazolam",
+   "part": "equipment",
+   "text": "Oxygen, resuscitation drugs and equipment to ventilate and intubate must be at hand, with people trained to use them.",
+   "sources": [
+    {
+     "key": "dmMidH",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1abda8b8-48a8-4995-af86-39220d1aa240&type=display",
+     "quote": "the immediate availability of oxygen, resuscitative drugs, age- and size-appropriate equipment for bag/valve/mask ventilation and intubation, and skilled personnel"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-buprenorphine",
+   "part": "schedule",
+   "text": "In the United States buprenorphine is a Schedule III controlled substance.",
+   "sources": [
+    {
+     "key": "dmBup",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=23aa1bb3-cecf-4e62-29bb-48488bb66fc3&type=display",
+     "quote": "contains buprenorphine, a Schedule III controlled substance."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ether",
+   "part": "pulse-check",
+   "text": "The Ugandan study makes regular checks of the pulse a condition of a high start, and a blood pressure after three minutes shows whether to turn the ether down.",
+   "sources": [
+    {
+     "key": "consiglio",
+     "address": "https://www.um.edu.mt/library/oar/bitstream/123456789/13349/1/E.C.G.%20Patterns%20in%20Patients%20Inflated%20with%20a%20High%20Ether%20Concentration..pdf",
+     "quote": "taking the Blood Pressure after 3 minutes inflation gives you a good base line for determining whether or not to lower the concentration"
+    },
+    {
+     "key": "consiglio",
+     "address": "https://www.um.edu.mt/library/oar/bitstream/123456789/13349/1/E.C.G.%20Patterns%20in%20Patients%20Inflated%20with%20a%20High%20Ether%20Concentration..pdf",
+     "quote": "Regular taking of the pulse, noting its rate and volume is a prerequisite of this method"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-lidocaine",
+   "part": "what",
+   "text": "Systemic toxicity means that enough drug reaches the brain and heart to poison them, through too large an amount, an injection into a vessel or slow breakdown.",
+   "sources": [
+    {
+     "key": "lidHos",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3b2dd84e-cee8-4e58-d494-395a65a353a0&type=display",
+     "quote": "excessive plasma levels, which may be due to overdosage, unintentional intravascular injection, or slow metabolic degradation."
+    },
+    {
+     "key": "lidHos",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3b2dd84e-cee8-4e58-d494-395a65a353a0&type=display",
+     "quote": "The most commonly encountered acute adverse reactions that demand immediate counter measures were related to the CNS and the cardiovascular system."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-flumazenil",
+   "part": "child",
+   "text": "In 29 children aged 1 to 17 the half-life averaged 40 minutes and varied more than in adults.",
+   "sources": [
+    {
+     "key": "dmFlum",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8175c1eb-80af-48f1-813c-c8f0e736d894&type=display",
+     "quote": "the elimination half-life in pediatric patients was more variable, averaging 40 minutes (range: 20 to 75 minutes)."
+    },
+    {
+     "key": "dmFlum",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8175c1eb-80af-48f1-813c-c8f0e736d894&type=display",
+     "quote": "29 pediatric patients ranging in age from 1 to 17 years"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-gantacurium",
+   "part": "centers",
+   "text": "The molecule has six centers at which the atoms can be arranged in two ways.",
+   "sources": [
+    {
+     "key": "gcReview26",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13185665",
+     "quote": "This compound has 6 asymmetric centers"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-propanidid",
+   "part": "blame-drug",
+   "text": "In the patient with the red face the evidence pointed to propanidid and not to Cremophor EL.",
+   "sources": [
+    {
+     "key": "ppImmune",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6731777/",
+     "quote": "circumstantial evidence suggests that it was specific to propanidid rather than to the entire formulation or to Cremophor EL"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-oxygen",
+   "part": "grease",
+   "text": "The American label adds that oil and grease must be kept away from it.",
+   "sources": [
+    {
+     "key": "dmOxy",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6f291a-2180-4cb2-ba19-98a91920d4bb",
+     "quote": "KEEP OIL AND GREASE AWAY."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ketorolac",
+   "part": "time",
+   "text": "An injection starts to work in about 30 minutes and usually lasts 4 to 6 hours.",
+   "sources": [
+    {
+     "key": "dmKet2",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8accbb78-fc64-45d5-69b0-35c23a1d2a2e&type=display",
+     "quote": "The analgesic effect begins in ~30 minutes with maximum effect in 1 to 2 hours after dosing intravenous or intramuscular."
+    },
+    {
+     "key": "dmKet2",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8accbb78-fc64-45d5-69b0-35c23a1d2a2e&type=display",
+     "quote": "Duration of analgesic effect is usually 4 to 6 hours."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-desflurane",
+   "part": "hyperthermia",
+   "text": "Malignant hyperthermia is an overdrive of the muscles that can kill, and the label calls for stopping desflurane, dantrolene intravenously and supportive care.",
+   "sources": [
+    {
+     "key": "labDes",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020118s027lbl.pdf",
+     "quote": "may trigger malignant hyperthermia, a skeletal muscle hypermetabolic state leading to high oxygen demand."
+    },
+    {
+     "key": "labDes",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020118s027lbl.pdf",
+     "quote": "Fatal outcomes of malignant hyperthermia have been reported."
+    },
+    {
+     "key": "labDes",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020118s027lbl.pdf",
+     "quote": "Discontinue triggering agents, administer intravenous dantrolene sodium, and apply supportive therapies."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ethyl-chloride",
+   "part": "small-luke",
+   "text": "In 1903 Luke listed the opening of abscesses and painful dressings too.",
+   "sources": [
+    {
+     "key": "luke03",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5273185/",
+     "quote": "For use in tenotomies, opening of abscesses, scraping of lupus, painful dressings"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-tribromoethanol",
+   "part": "ephedrine",
+   "text": "Ephedrine could bring the blood pressure back up.",
+   "sources": [
+    {
+     "key": "tbKennedy",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5324004",
+     "quote": "The depressant action of avertin may be nullified by the injection of ephedrine."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ketorolac",
+   "part": "us",
+   "text": "The US label allows it for adults with pain that needs relief as strong as an opioid gives.",
+   "sources": [
+    {
+     "key": "dmKet2",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8accbb78-fc64-45d5-69b0-35c23a1d2a2e&type=display",
+     "quote": "management of moderately severe acute pain that requires analgesia at the opioid level"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-phenylephrine",
+   "part": "heart",
+   "text": "Extra beats from the ventricles, blocked conduction and a poor blood supply to the heart muscle have been reported too.",
+   "sources": [
+    {
+     "key": "labPhenyl",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71b8fb8a-e13a-246f-f7b4-aa912b9ccd54",
+     "quote": "Cardiac disorders: Bradycardia, AV block, ventricular extrasystoles, myocardial ischemia"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-xenon",
+   "part": "older",
+   "text": "In 256 people of 75 and older with a broken hip, delirium followed in 9.7% after xenon and in 13.6% after sevoflurane, a difference that could be chance.",
+   "sources": [
+    {
+     "key": "hipeld18",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29397119/",
+     "quote": "The incidence of delirium with xenon (9.7% [95% CI: 4.5 -14.9]) or with sevoflurane (13.6% [95% CI: 7.8 -19.5]) were not significantly different"
+    },
+    {
+     "key": "hipeld18",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29397119/",
+     "quote": "Of 256 enrolled patients, 124 were treated with xenon and 132 with sevoflurane."
+    },
+    {
+     "key": "hipeld18",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/29397119/",
+     "quote": "Elderly (≥75yr-old) and mentally functional hip fracture patients"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-cocaine",
+   "part": "milk",
+   "text": "It passes into breast milk and has made babies ill, so the milk of the first 48 hours is pumped and thrown away.",
+   "sources": [
+    {
+     "key": "cocNumb",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d724b5b4-6654-4bf5-9eed-e2c7943084ed&type=display",
+     "quote": "Adverse reactions have occurred in infants ingesting cocaine through breastmilk, including vomiting, diarrhea, convulsions"
+    },
+    {
+     "key": "cocNumb",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d724b5b4-6654-4bf5-9eed-e2c7943084ed&type=display",
+     "quote": "pump and discard breastmilk for 48 hours after use of NUMBRINO."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-physostigmine",
+   "part": "shiver",
+   "text": "After ear or nose surgery under isoflurane, one of 15 patients given physostigmine shivered and six of 15 given saline did.",
+   "sources": [
+    {
+     "key": "physHorn",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9447863/",
+     "quote": "Sixty patients having surgery of the ear or nose were tested."
+    },
+    {
+     "key": "physHorn",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9447863/",
+     "quote": "Postanesthetic shivering occurred in 6 of 15 (40%) patients given saline."
+    },
+    {
+     "key": "physHorn",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9447863/",
+     "quote": "significantly reduced in physostigmine-treated patients (1 of 15, or 7%)"
+    },
+    {
+     "key": "physHorn",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9447863/",
+     "quote": "maintained with isoflurane (1.5 +/- 0.4%) in 70% nitrous oxide."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-sugammadex",
+   "part": "kids-us",
+   "text": "For children the US label covers both rocuronium and vecuronium.",
+   "sources": [
+    {
+     "key": "mskSug",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5171d883-fe8f-482c-97ab-40b00975b64a&type=display",
+     "quote": "reversal of neuromuscular blockade induced by rocuronium bromide or vecuronium bromide have been established in pediatric patients from birth and older."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-alfentanil",
+   "part": "saturation",
+   "text": "Oxygen saturation is followed continuously, with a watch for obstruction of the airway, pauses in breathing and low blood pressure.",
+   "sources": [
+    {
+     "key": "alf25",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019353s031lbl.pdf",
+     "quote": "oxygen saturation should be continuously monitored"
+    },
+    {
+     "key": "alf25",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019353s031lbl.pdf",
+     "quote": "the patient should be observed for early signs of hypotension, apnea, upper airway obstruction and/or oxygen desaturation."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-buprenorphine",
+   "part": "cochrane",
+   "text": "In opioid dependence, a Cochrane review found that buprenorphine kept more people in treatment than placebo did, at every dose studied.",
+   "sources": [
+    {
+     "key": "bupCochrane",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/24500948/",
+     "quote": "There is high quality of evidence that buprenorphine was superior to placebo medication in retention of participants in treatment at all doses examined."
+    },
+    {
+     "key": "bupCochrane",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/24500948/",
+     "quote": "an alternative to methadone for management of opioid dependence"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-methoxyflurane",
+   "part": "child-trial",
+   "text": "A trial in children and teenagers also favored it over placebo, with pain down 21.9 points at 15 minutes on a scale of 100, against 14.9.",
+   "sources": [
+    {
+     "key": "labMet",
+     "address": "https://www.medicines.org.uk/emc/product/1939/smpc",
+     "quote": "in the methoxyflurane group (21.9 mm) when compared to the placebo group (14.9 mm)"
+    },
+    {
+     "key": "labMet",
+     "address": "https://www.medicines.org.uk/emc/product/1939/smpc",
+     "quote": "The change in VAS score at 15 min was also greater for the overall 6 to < 18 years age population"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-tribromoethanol",
+   "part": "blue",
+   "text": "In Variava’s 114 patients, turning blue tended to be more marked with larger doses and with morphine beforehand.",
+   "sources": [
+    {
+     "key": "tbVariava",
+     "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5231508",
+     "quote": "Cyanosis tends to be marked with increasing dosage of avertin and also when morphine is used as a preliminary to avertin."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-tranexamic-acid",
+   "part": "over-us",
+   "text": "The US one says that cases have been.",
+   "sources": [
+    {
+     "key": "labTxa",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5&type=display",
+     "quote": "Cases of overdosage of CYKLOKAPRON have been reported."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-rocuronium",
+   "part": "care",
+   "text": "The priorities are an open airway, controlled ventilation and adequate sedation until muscle function returns to normal.",
+   "sources": [
+    {
+     "key": "dmRoc",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c&type=display",
+     "quote": "The primary treatment is maintenance of a patent airway, controlled ventilation, and adequate sedation until recovery of normal neuromuscular function is assured."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-magnesium-sulfate",
+   "part": "newborn-magpie",
+   "text": "In the Magpie trial babies died about as often with the drug as with placebo.",
+   "sources": [
+    {
+     "key": "magpieTrial",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12057549/",
+     "quote": "there was no clear difference in the risk of the baby dying (576, 12.7%, vs 558, 12.4%"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-glycopyrrolate",
+   "part": "mind",
+   "text": "Some confusion or excitement can occur, especially in older people.",
+   "sources": [
+    {
+     "key": "labGlyco",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
+     "quote": "some degree of mental confusion and/or excitement, especially in elderly persons."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-magnesium-sulfate",
+   "part": "kidneys-us",
+   "text": "In severe kidney impairment the US label for the premixed bag lowers the dose.",
+   "sources": [
+    {
+     "key": "mgBax",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1bbaebd0-3f4c-467d-96fd-69cfad5a3fd3&type=display",
+     "quote": "In patients with severe renal impairment, dosage reduction is recommended"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-cinchocaine",
+   "part": "lab",
+   "text": "Laboratories use it to sort out the forms of blood cholinesterase, the enzyme that ends succinylcholine.",
+   "sources": [
+    {
+     "key": "miller",
+     "address": "https://faculty.washington.edu/ramaiahr/3BChapter_13.pdf",
+     "quote": "Under standardized test conditions, dibucaine inhibits the normal enzyme about 80% and the abnormal enzyme about 20%"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-divinyl-ether",
+   "part": "mutagen-cells",
+   "text": "In hamster cells it raised the exchange of material between sister chromosomes, while eight other anesthetics did not.",
+   "sources": [
+    {
+     "key": "tceWhite79",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/453561/",
+     "quote": "Divinyl ether, fluroxene and ethyl vinyl ether increased SCE values in the same circumstances."
+    },
+    {
+     "key": "tceWhite79",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/453561/",
+     "quote": "a one-hour exposure to 1 MAC nitrous oxide, diethyl ether, trichloroethylene, halothane, enflurane, isoflurane, methoxyflurane, or chloroform did not increase SCE values"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-methadone",
+   "part": "doses",
+   "text": "Most cases have come with large, multiple daily doses for pain, though some patients were on doses common in maintenance treatment.",
+   "sources": [
+    {
+     "key": "dmMtd",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=092d78eb-6423-495c-bf0d-e6532bea7138&type=display",
+     "quote": "Most cases involve patients being treated for pain with large, multiple daily doses of methadone,"
+    },
+    {
+     "key": "dmMtd",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=092d78eb-6423-495c-bf0d-e6532bea7138&type=display",
+     "quote": "although cases have been reported in patients receiving doses commonly used for maintenance treatment of opioid addiction."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-lorazepam",
+   "part": "calm",
+   "text": "After the recommended dose before surgery, most adults are sleepy but still able to follow simple instructions.",
+   "sources": [
+    {
+     "key": "labLoraz",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+     "quote": "the majority of patients are able to respond to simple instructions whether they give the appearance of being awake or asleep."
+    },
+    {
+     "key": "labLoraz",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+     "quote": "recommended dose of 2 mg to 4 mg of ATIVAN Injection to adult patients is followed by dose-related effects of sedation"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-meperidine",
+   "part": "mixed",
+   "text": "Butorphanol, nalbuphine, pentazocine and buprenorphine may weaken the pain relief or bring on withdrawal.",
+   "sources": [
+    {
+     "key": "dmDemerol",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975&type=display",
+     "quote": "Butorphanol, nalbuphine, pentazocine, buprenorphine."
+    },
+    {
+     "key": "dmDemerol",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975&type=display",
+     "quote": "May reduce the analgesic effect of DEMEROL Injection and/or precipitate withdrawal symptoms."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-tranexamic-acid",
+   "part": "seizures",
+   "text": "Seizures come up most often in heart surgery, where amounts of up to ten times those on the label are used.",
+   "sources": [
+    {
+     "key": "labTxa",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5&type=display",
+     "quote": "The most common setting for tranexamic acid-induced seizures has been during cardiovascular surgery"
+    },
+    {
+     "key": "labTxa",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5&type=display",
+     "quote": "uses doses of up to 10‑fold higher than the recommended human dose"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "borderline, passes: page says 'cardiovascular surgery (a setting ... which uses doses of up to 10-fold higher than the recommended human dose and in patients inadvertently given tranexamic acid via the neuraxial route)'. Our sentence narrows cardiovascular to heart surgery and leaves out the neuraxial errors; it says less, not more."
+  },
+  {
+   "ref": "study-cinchocaine",
+   "part": "avoid",
+   "text": "Japanese authors wrote in 2002 that cinchocaine should not be used for spinal anesthesia, because it harms nerves more than other local anesthetics do.",
+   "sources": [
+    {
+     "key": "dibYor",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12428328/",
+     "quote": "at least dibucaine should be avoided for spinal anesthesia because of its high neurotoxicity compared with other local anesthetics."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-aprotinin",
+   "part": "six-months",
+   "text": "The Munich doctors saw all of their severe reactions within 6 months of the last exposure and advised against the drug in that time.",
+   "sources": [
+    {
+     "key": "apDietrich07",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/17888960/",
+     "quote": "All severe reactions were in patients reexposed to aprotinin within 6 months after previous exposure."
+    },
+    {
+     "key": "apDietrich07",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/17888960/",
+     "quote": "cannot be recommended for the first 6 months"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-glycopyrrolate",
+   "part": "kidneys",
+   "text": "In kidney failure the drug may leave the body much more slowly, and the dose may have to change.",
+   "sources": [
+    {
+     "key": "labGlyco",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
+     "quote": "Renal elimination of glycopyrrolate may be significantly reduced in patients with renal failure."
+    },
+    {
+     "key": "labGlyco",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05",
+     "quote": "Dosage adjustments may be necessary in this population"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-naloxone",
+   "part": "mixed",
+   "text": "After buprenorphine or pentazocine the reversal may be incomplete, and then breathing is assisted by machine as needed.",
+   "sources": [
+    {
+     "key": "dmNalH",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8535cc84-ad4a-4d67-8480-fb5a2e3406f8&type=display",
+     "quote": "Reversal of respiratory depression by partial agonists or mixed agonist/antagonists, such as buprenorphine and pentazocine, may be incomplete or require higher doses of naloxone."
+    },
+    {
+     "key": "dmNalH",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8535cc84-ad4a-4d67-8480-fb5a2e3406f8&type=display",
+     "quote": "If an incomplete response occurs, respirations should be mechanically assisted as clinically indicated."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-heparin",
+   "part": "more-same",
+   "text": "On bypass, a trial in 269 patients found no difference in bleeding between a smaller and a larger amount of the drug.",
+   "sources": [
+    {
+     "key": "hpHms22",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/34937821/",
+     "quote": "There was no difference in operative bleeding between the groups."
+    },
+    {
+     "key": "hpHms22",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/34937821/",
+     "quote": "There were 269 patients block randomized"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-lorazepam",
+   "part": "pressure",
+   "text": "In patients, high and low blood pressure have each been seen in 0.1%.",
+   "sources": [
+    {
+     "key": "labLoraz",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+     "quote": "do not greatly affect the circulatory system in the supine position or employing a 70-degree tilt test."
+    },
+    {
+     "key": "labLoraz",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+     "quote": "Hypertension (0.1%) and hypotension (0.1%) have occasionally been observed"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ethyl-chloride",
+   "part": "molecule",
+   "text": "The molecule is ethane with one hydrogen replaced by chlorine.",
+   "sources": [
+    {
+     "key": "icscEthylChloride",
+     "address": "https://www.inchem.org/documents/icsc/icsc/eics0132.htm",
+     "quote": "Formula: C 2 H 5 Cl / CH 3 CH 2 Cl"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-meperidine",
+   "part": "watch",
+   "text": "The reversal is expected to wear off before meperidine does, so patients are watched until they breathe reliably on their own.",
+   "sources": [
+    {
+     "key": "dmDemerol",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975&type=display",
+     "quote": "Because the duration of opioid reversal is expected to be less than the duration of action of meperidine"
+    },
+    {
+     "key": "dmDemerol",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975&type=display",
+     "quote": "carefully monitor the patient until spontaneous respiration is reliably re-established."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-procaine",
+   "part": "early",
+   "text": "Restlessness, tingling lips, a metallic taste, ringing ears, blurred vision, twitching or drowsiness may be the first warnings.",
+   "sources": [
+    {
+     "key": "labNov",
+     "address": "https://www.e-lactancia.org/media/papers/ProcaineNovocain-Ds-Hospira2007.pdf",
+     "quote": "numbness, and tingling of the mouth and lips, metallic taste, tinnitus, dizziness, blurred vision, tremors, twitching, depression, or drowsiness may be early warning signs"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-lorazepam",
+   "part": "box-abuse",
+   "text": "It also covers abuse and addiction, which can lead to overdose or death.",
+   "sources": [
+    {
+     "key": "labLoraz",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+     "quote": "exposes users to risks of abuse, misuse, and addiction, which can lead to overdose or death."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-alfentanil",
+   "part": "contraindication",
+   "text": "The US label rules out alfentanil in people allergic to it.",
+   "sources": [
+    {
+     "key": "alf25",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019353s031lbl.pdf",
+     "quote": "Alfentanil HCl Injection is contraindicated in patients with: • Hypersensitivity to alfentanil (e.g., anaphylaxis) [see Adverse Reactions (6)]"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-heparin",
+   "part": "aldosterone",
+   "text": "It also holds back aldosterone, a hormone of the adrenal glands that governs salt, within a few days, and may do so at low doses.",
+   "sources": [
+    {
+     "key": "hpOster95",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7778574/",
+     "quote": "Heparin and its congeners are predictable, potent inhibitors of aldosterone production."
+    },
+    {
+     "key": "hpOster95",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7778574/",
+     "quote": "Aldosterone suppression occurs within a few days of initiation of therapy, is reversible"
+    },
+    {
+     "key": "hpOster95",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/7778574/",
+     "quote": "Decreases in aldosterone levels may occur with heparin dosages as low as 5,000 U BID."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-phenylephrine",
+   "part": "beds",
+   "text": "Most vessels narrow, including those of the kidneys, the gut and the liver.",
+   "sources": [
+    {
+     "key": "labPhenyl",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71b8fb8a-e13a-246f-f7b4-aa912b9ccd54",
+     "quote": "Most vascular beds are constricted, including renal, splanchnic, and hepatic."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-rapacuronium",
+   "part": "older-long",
+   "text": "The block stayed under 20 minutes on average up to a lower dose in the older group than in the younger one.",
+   "sources": [
+    {
+     "key": "rpOld",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/9141923/",
+     "quote": "Mean clinical durations < 20 min were observed in adult patients at doses up to 2.0 mg/kg and in geriatric patients up to 1.5 mg/kg."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-aprotinin",
+   "part": "box",
+   "text": "The maker added a boxed warning that rules out a second exposure within a year of the first.",
+   "sources": [
+    {
+     "key": "apSiehr10",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/19767215/",
+     "quote": "The manufacturer issued a black box warning which lists aprotinin re-exposure within 1 year of prior exposure as a contraindication."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-midazolam",
+   "part": "others",
+   "text": "Besides sedation it eases anxiety, stops seizures and relaxes muscle.",
+   "sources": [
+    {
+     "key": "labMid",
+     "address": "https://www.medsafe.govt.nz/PROFS/Datasheet/m/MidazolaminjPfizer.pdf",
+     "quote": "It also exerts an anxiolytic, an anticonvulsant and a muscle-relaxant effect."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-enflurane",
+   "part": "qt",
+   "text": "The QT interval is the time the heart takes to recharge between beats.",
+   "sources": [
+    {
+     "key": "schmel91",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1898684/",
+     "quote": "significantly prolonged the QTc (0.40 +/- 0.01 to 0.46 +/- 0.14 s)"
+    },
+    {
+     "key": "schmel91",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1898684/",
+     "quote": "enflurane (n = 6)"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-rocuronium",
+   "part": "clinical",
+   "text": "Clinical duration runs to the return of the first twitch to 25% of its initial height.",
+   "sources": [
+    {
+     "key": "dmRoc",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c&type=display",
+     "quote": "Clinical duration = time until return to 25% of control T 1 ."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-cipepofol",
+   "part": "abuse",
+   "text": "Cipepofol can be abused.",
+   "sources": [
+    {
+     "key": "labCyp",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220482Orig1s000lbl.pdf",
+     "quote": "is a central nervous system (CNS) depressant and has a potential for abuse."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-sugammadex",
+   "part": "pregnancy",
+   "text": "Data in pregnancy are too few to identify a risk.",
+   "sources": [
+    {
+     "key": "mskSug",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5171d883-fe8f-482c-97ab-40b00975b64a&type=display",
+     "quote": "There are no clinical trial data on BRIDION use in pregnant women to inform any drug-associated risks."
+    },
+    {
+     "key": "mskSug",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5171d883-fe8f-482c-97ab-40b00975b64a&type=display",
+     "quote": "insufficient to identify a drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-divinyl-ether",
+   "part": "signs",
+   "text": "That report sets out the signs of anesthesia under it.",
+   "sources": [
+    {
+     "key": "dvGold37",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/19991136/",
+     "quote": "signs of anaesthesia described."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-isoflurane",
+   "part": "many",
+   "text": "The Irish text adds that a block of NMDA receptors, which excite nerve cells, is thought to take part, and says the exact mechanism is not fully understood.",
+   "sources": [
+    {
+     "key": "ieSeda",
+     "address": "https://assets.hpra.ie/products/Human/37765/Licence_PA23141-001-001_04072024163648.pdf",
+     "quote": "antagonistic effects on the N-methyl-D-aspartate (NMDA) receptors in the central nervous system to produce amnesia and sedation."
+    },
+    {
+     "key": "ieSeda",
+     "address": "https://assets.hpra.ie/products/Human/37765/Licence_PA23141-001-001_04072024163648.pdf",
+     "quote": "Although the exact mechanism for the anaesthetic action is not fully understood"
+    },
+    {
+     "key": "ieSeda",
+     "address": "https://assets.hpra.ie/products/Human/37765/Licence_PA23141-001-001_04072024163648.pdf",
+     "quote": "The anaesthetic action of isoflurane is thought to be mediated by multiple mechanisms"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-curare",
+   "part": "late",
+   "text": "In anephric patients its action sometimes carried on after neostigmine had been given to reverse it.",
+   "sources": [
+    {
+     "key": "curAnephric",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/6147153/",
+     "quote": "in which its action sometimes persisted after neostigmine had been given"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-nicardipine",
+   "part": "children",
+   "text": "Safety and effectiveness have not been established in children.",
+   "sources": [
+    {
+     "key": "rx5",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5499cfac-9147-4d5d-a8cb-f8d64f1481af",
+     "quote": "The safety and effectiveness of CARDENE I.V. have not been established in pediatric patients."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-oxytocin",
+   "part": "lungs-water",
+   "text": "Water held back together with infused fluid may also flood the lungs.",
+   "sources": [
+    {
+     "key": "oxUK",
+     "address": "https://www.medicines.org.uk/emc/product/13359/smpc",
+     "quote": "may cause fluid overload leading to a haemodynamic form of acute pulmonary oedema without hyponatraemia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-cisatracurium",
+   "part": "hofmann-share",
+   "text": "Modeling attributes about 80% of clearance to Hofmann elimination and the rest to the kidneys and liver.",
+   "sources": [
+    {
+     "key": "hosCis",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0&type=display",
+     "quote": "approximately 80% of the cisatracurium CL is accounted for by Hofmann elimination and the remaining 20% by renal and hepatic elimination."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-hydromorphone",
+   "part": "sites",
+   "text": "Receptors in the brain and spinal cord are thought to play a part in pain relief.",
+   "sources": [
+    {
+     "key": "dmDilaudid",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d&type=display",
+     "quote": "CNS opioid receptors for endogenous compounds with opioid-like activity have been identified throughout the brain and"
+    },
+    {
+     "key": "dmDilaudid",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d&type=display",
+     "quote": "spinal cord and are thought to play a role in the analgesic effects of this drug."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-dantrolene",
+   "part": "return-na",
+   "text": "In the North American registry it returned in 63 of 308 people, or 20%, a mean of 13 hours after the first reaction.",
+   "sources": [
+    {
+     "key": "burkman07",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/17457120/",
+     "quote": "Of 308 patients, 63 (20%) had recrudescence."
+    },
+    {
+     "key": "burkman07",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/17457120/",
+     "quote": "The mean time from initial reaction to recrudescence was 13 h (SD = 13 h)."
+    },
+    {
+     "key": "burkman07",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/17457120/",
+     "quote": "reports in the North American Malignant Hyperthermia Registry."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-rapacuronium",
+   "part": "off",
+   "text": "Its action was short after one dose and longer after several doses or an infusion, because a breakdown product with the same effect stays behind.",
+   "sources": [
+    {
+     "key": "rapaPK",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12403643/",
+     "quote": "Rapacuronium has an active metabolite that is at least as potent as the parent compound and is eliminated much less efficiently."
+    },
+    {
+     "key": "rapaPK",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12403643/",
+     "quote": "Consequently, the time course of action of rapacuronium is prolonged after multiple doses or an infusion."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-ethylene",
+   "part": "calm",
+   "text": "Excitement and struggling are slight or absent.",
+   "sources": [
+    {
+     "key": "ggFirst",
+     "address": "https://archive.org/stream/cftri.462pharmacologicalb0000loui_r1x5/cftri.462pharmacologicalb0000loui_r1x5_djvu.txt",
+     "quote": "Excitement and struggle are minimal or"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-fentanyl",
+   "part": "isoflurane",
+   "text": "In 77 patients fentanyl also cut the isoflurane needed to keep them still, but the effect leveled off, so that more fentanyl added little.",
+   "sources": [
+    {
+     "key": "mcewan93",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8489058/",
+     "quote": "There was an initial steep reduction in the MAC of isoflurane by fentanyl"
+    },
+    {
+     "key": "mcewan93",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8489058/",
+     "quote": "A ceiling effect was observed with 10 ng/ml providing only a further 19% reduction in MAC."
+    },
+    {
+     "key": "mcewan93",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/8489058/",
+     "quote": "Seventy-seven patients were randomly allocated to receive either no fentanyl or fentanyl at several predetermined plasma concentrations."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-decamethonium",
+   "part": "chain",
+   "text": "It is one of a family built by stringing a chain of carbons between two charged heads, numbered from five carbons up to eighteen.",
+   "sources": [
+    {
+     "key": "sh12067008",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/12067008/",
+     "quote": "Of the polymethylene bismethonium congeners (C5-C12 and C18), decamethonium (C10) is the most potent neuromuscular blocking agent."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "borderline, passes: page lists 'C5-C12 and C18'. 'from five carbons up to eighteen' gives the right ends but could be read as including 13 to 17."
+  },
+  {
+   "ref": "study-ropivacaine",
+   "part": "drugs",
+   "text": "Drugs against convulsions and support for the circulation follow if they are needed.",
+   "sources": [
+    {
+     "key": "ropNow",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792&type=display",
+     "quote": "If necessary, use drugs to control convulsions."
+    },
+    {
+     "key": "ropNow",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792&type=display",
+     "quote": "Supportive treatment of circulatory depression may require administration of intravenous fluids, and, when appropriate, a vasopressor"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-buprenorphine",
+   "part": "continue",
+   "text": "In a study of 22 surgical patients on buprenorphine treatment, those who missed their dose the day after surgery needed more opioid from their pump than those who received it.",
+   "sources": [
+    {
+     "key": "bupSubst",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/23530789/",
+     "quote": "BOST patients who were not given their usual buprenorphine the day after surgery used significantly more patient-controlled analgesia opioid (P=0.02)"
+    },
+    {
+     "key": "bupSubst",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/23530789/",
+     "quote": "in the first 24 hours after surgery in 22 BOST and 29 MOST patients prescribed patient-controlled analgesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true,
+   "note": "borderline, passes: retrospective cohort, 'used significantly more patient-controlled analgesia opioid (P=0.02)'. Our sentence says 'needed' and does not say retrospective, but it is framed as one study of 22 patients."
+  },
+  {
+   "ref": "study-lipid-emulsion",
+   "part": "storage",
+   "text": "It is kept below 25°C and thrown away if it has frozen.",
+   "sources": [
+    {
+     "key": "dmLip",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=61e025f1-a38e-4af2-9e18-13ea12977cf5&type=display",
+     "quote": "Store below 25°C (77°F). Avoid excessive heat. Do not freeze. If accidentally frozen, discard container."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-norepinephrine",
+   "part": "mother-first",
+   "text": "The US label adds that treatment that saves the mother’s life should not be held back out of worry for the fetus.",
+   "sources": [
+    {
+     "key": "levo25",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=2c7dd2b0-cc10-4db6-bf56-6eb154ebeb10&type=display",
+     "quote": "Life-sustaining therapy for the pregnant woman should not be withheld due to potential concerns regarding the effects of norepinephrine on the fetus."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-phencyclidine",
+   "part": "trials",
+   "text": "A trial in Nigeria, published in 1964, tested it for areas with too few doctors.",
+   "sources": [
+    {
+     "key": "pcpNigeria",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/14150681/",
+     "quote": "ANAESTHESIA FOR UNDER-DOCTORED AREAS. A TRIAL OF PHENCYCLIDINE IN NIGERIA."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-cinchocaine",
+   "part": "repeat",
+   "text": "Two of the three had been given a second injection because the first was too weak.",
+   "sources": [
+    {
+     "key": "dibIfu",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/15160665/",
+     "quote": "In two cases, the lumbar puncture was repeated and additional doses of dibucaine were administered to obtain adequate sensory blockade."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-sevoflurane",
+   "part": "theory",
+   "text": "Inhaled anesthetics act at many places in the brain and spinal cord, and no complete theory explains them.",
+   "sources": [
+    {
+     "key": "oaMoa",
+     "address": "https://www.openanesthesia.org/keywords/inhaled-anesthetic-agents-mechanism-of-action-uptake-and-distribution/",
+     "quote": "Inhaled anesthetics act through multiple complex mechanisms and pathways within the central nervous system (CNS)."
+    },
+    {
+     "key": "oaMoa",
+     "address": "https://www.openanesthesia.org/keywords/inhaled-anesthetic-agents-mechanism-of-action-uptake-and-distribution/",
+     "quote": "There is currently no comprehensive theory of volatile anesthetics"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-midazolam",
+   "part": "box-newborn",
+   "text": "Another part covers newborns, in whom severe low blood pressure and seizures have followed rapid injection, particularly beside fentanyl.",
+   "sources": [
+    {
+     "key": "dmMidH",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1abda8b8-48a8-4995-af86-39220d1aa240&type=display",
+     "quote": "Severe hypotension and seizures have been reported following rapid intravenous administration, particularly with concomitant use of fentanyl"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-alfentanil",
+   "part": "liver",
+   "text": "The US label advises caution in liver disease because so much of the drug is broken down there.",
+   "sources": [
+    {
+     "key": "alf25",
+     "address": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019353s031lbl.pdf",
+     "quote": "Alfentanil HCl Injection should be administered with caution patients with liver dysfunction because of the extensive hepatic metabolism."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-halothane",
+   "part": "repeat-trial",
+   "text": "In a trial of 39 women with cancer of the cervix who needed repeated anesthetics, a liver enzyme rose above the study’s limit in four of 18 given halothane and in none of 21 others.",
+   "sources": [
+    {
+     "key": "trowell75",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/48054/",
+     "quote": "None of the 21 patients in the control group had S.G.P.T. levels rising above 100 I.U. per litre."
+    },
+    {
+     "key": "trowell75",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/48054/",
+     "quote": "4 out of 18 patients in the halothane group developed S.G.P.T. levels above 100 i.u. per litre"
+    },
+    {
+     "key": "trowell75",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/48054/",
+     "quote": "39 patients with carcinoma of the uterine cervix"
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-isoflurane",
+   "part": "label",
+   "text": "The US label covers starting and maintaining general anesthesia.",
+   "sources": [
+    {
+     "key": "labIso",
+     "address": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d30eb8d-a62e-475f-926b-78ba63bee9c8",
+     "quote": "FORANE (isoflurane, USP) may be used for induction and maintenance of general anesthesia."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  },
+  {
+   "ref": "study-divinyl-ether",
+   "part": "finland",
+   "text": "A survey of 126 Finnish hospitals that did day surgery, published in 1975, found it in use for that at 35% of those that replied.",
+   "sources": [
+    {
+     "key": "dvKortt75",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1239976/",
+     "quote": "Divinylether and diethylether were employed in 35% and 15% respectively."
+    },
+    {
+     "key": "dvKortt75",
+     "address": "https://pubmed.ncbi.nlm.nih.gov/1239976/",
+     "quote": "126 hospitals performing outpatient surgery were asked about the drugs used and about postoperative care. 64% of the hospitals replied."
+    }
+   ],
+   "says": true,
+   "more": false,
+   "exact": true
+  }
+ ]
+}
