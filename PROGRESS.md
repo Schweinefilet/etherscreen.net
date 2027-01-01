@@ -70,7 +70,7 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **Next.** On the owner’s Mac, in this order.
 
-1. Read the claims of the 23 drugs that the cloud session left out: curare, gallamine, decamethonium, etidocaine, cyclopropane, trichloroethylene, fluroxene, divinyl-ether, propanidid, althesin, rapacuronium, gantacurium, ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine, xenon, ether, chloroform and methoxyflurane. Under way.
+1. Done: the 1,700 claims of the 23 drugs that the cloud session left out were read, and 150 changed.
 2. Read the claims of the other 77 drugs that rest on labels beside the label itself. Done so far: none.
 3. Draw 80 claims with a new seed for the last review, with a fresh reader who opens every source.
 4. Run all 16 gates on all pages, the study test and the PK test together.
