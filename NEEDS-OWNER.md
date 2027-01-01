@@ -6,6 +6,136 @@ Filled in as the work goes. Nothing here blocks anything.
 - A key for the daily news check. In the Mac’s terminal run `claude setup-token` and copy what it prints. On GitHub open this repository, Settings, Secrets and variables, Actions, New repository secret. The name is `CLAUDE_CODE_OAUTH_TOKEN` and the value is what was copied. It lasts a year and uses the owner’s Claude plan. Without it the check looks for news every day and writes nothing.
 - Leave one switch off for the same check: Settings, Actions, General, “Allow GitHub Actions to create and approve pull requests”. With it off, each item comes as an issue with a link, and the owner opens and merges the pull request. With it on, GitHub names its own bot as the one who opened it.
 
+<!-- zenodo:start -->
+## Deposit the open data on Zenodo
+
+There is no DOI yet, and none is shown anywhere. The DOI is taken before the files go up, so that the files can name it.
+
+Before you start: CC BY 4.0 cannot be taken back from a copy that somebody has, and a published Zenodo record stays. The license goes by table, so the entry texts inside the 18 tables are open too, and the pages of the site are not. If you want less than that, set `open: false` with an owner and a reason in `data/open-data.js` before anything goes out. The public site should have this version of /data/ before the record is published, because the citation points there. That is a release to `live`.
+
+1. Sign in at https://zenodo.org, press the plus sign at the top and choose New upload.
+2. Under Digital Object Identifier, answer No to “Do you already have a DOI for this upload?” and press “Get a DOI now!”. Save the draft. If the draft is deleted, the DOI is lost.
+3. In the Mac’s terminal: `cd ~/etherscreen.net && git switch main && git pull`. In `data/open-data.js` put the DOI between the quotes of `doi: ''`, without https://doi.org/ in front.
+4. Run `node tools/open-data.mjs`, then `node tools/open-data-test.mjs`. The DOI is now in the cite box, the BibTeX, the RIS, `CITATION.cff` and the package.
+5. Drag `release/etherscreen-open-data-1.0.0-2027-01-01.zip` into Files on the draft.
+6. Fill in the form with the fields below. Leave every field that is not named here empty.
+7. Press Preview, read it, then Publish.
+8. Commit and push to `main`, and release to `live` when you want the DOI on the site.
+
+For a later version, change `version` and `date` in `data/open-data.js`, press New version on the Zenodo record and start again at step 2. Each version has its own DOI.
+
+The button in step 2 is in Zenodo’s own help pages. The form itself could not be opened from the machine that wrote this, so a label may read a little differently.
+
+Resource type
+
+```
+Dataset
+```
+
+Title
+
+```
+etherscreen.net open data: tables on the history and practice of anesthesiology
+```
+
+Publication date
+
+```
+2027-01-01
+```
+
+Creators, Add creator, Person. Family name
+
+```
+Duong
+```
+
+Given names. Leave identifiers and affiliations empty
+
+```
+Keith
+```
+
+Description
+
+```
+Tables from etherscreen.net, a reference site on the history and practice of anesthesiology: drugs, people, equipment, case files, techniques, documents, places, a timeline and terms. Every entry names its sources by key, and the table of sources gives the address and the grade of each. No clinician has reviewed the tables. They are for history and reference and are not medical advice.
+
+The package holds 18 tables, each as JSON and CSV, with a data dictionary, the license and a README. Two tables of the site are left out because their contents belong to others: drug numbers, and who gives anesthesia, by country. Titles and short quotations inside the texts belong to their authors.
+```
+
+Licenses. Zenodo fills this one in by itself, so check that it says
+
+```
+Creative Commons Attribution 4.0 International
+```
+
+Copyright, if the form asks
+
+```
+© 2026 Keith Duong
+```
+
+Keywords and subjects, one at a time
+
+```
+anesthesiology
+anesthesia
+history of medicine
+anesthetics
+pharmacology
+medical history
+```
+
+Languages
+
+```
+English
+```
+
+Version
+
+```
+1.0.0
+```
+
+Publisher
+
+```
+Zenodo
+```
+
+Related works, Add related work. Relation
+
+```
+Is derived from
+```
+
+Identifier
+
+```
+https://etherscreen.net/data/
+```
+
+Scheme
+
+```
+URL
+```
+
+Resource type of the related work
+
+```
+Dataset
+```
+
+Visibility of the files and the record
+
+```
+Public
+```
+<!-- zenodo:end -->
+
 ## Drug numbers, December 26, 2026
 
 The figures for the 54 drugs are on `main` and `live`. No anesthesiologist has read them yet. The corrected file resolves all 14 findings from the first import.

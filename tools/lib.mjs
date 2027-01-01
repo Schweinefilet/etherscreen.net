@@ -120,6 +120,7 @@ const EXTRA = {
   'number-text': ['NUMBER_TEXT'],
   sources: ['SOURCES'],
   same: ['SAME'],
+  'open-data': ['OPEN_DATA'],
   drugs: ['CLASSES', 'STATUS'],
   figures: ['FIGURES'],
   world: ['WORLD'],

@@ -42,6 +42,7 @@ import {
 import { rows as numberRows, citations, dose, unitDose, list, problems as numberProblems } from './tools/numbers.mjs';
 import { cached, holds } from './tools/read.mjs';
 import { checkHeader } from './tools/header-test.mjs';
+import { checkOpenData } from './tools/open-data-test.mjs';
 
 const DAY = 864e5,
   args = process.argv.slice(2),
@@ -633,6 +634,8 @@ const GATES = {
         if (!md.includes(f)) bad.push(`docs/MAINTAINING.md does not mention ${f}`);
       // The count line in the header has to say what data/ says, on every page
       bad.push(...checkHeader(root).bad);
+      // The license, the citation and the dictionary have to agree with the open data
+      if (!shelved) bad.push(...checkOpenData(root));
       if (/no build step/i.test(md)) bad.push('docs/MAINTAINING.md still says there is no build step');
       return { bad, note: '' };
     }

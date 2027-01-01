@@ -131,6 +131,11 @@ export function setup({ d, SITE }, { hasTrees }) {
     `<span class="t-people"> | ${n.people} people</span><span class="t-cases"> | ${n.cases} cases</span></span>`
   );
 
+  // The open data has its own license. The page /data/ and the README say the same.
+  const rights = archived.has('data')
+    ? '© 2026 Keith Duong. All rights reserved.'
+    : `© 2026 Keith Duong. All rights reserved, except for the <a href="/data/#license">open data</a> marked ${d.OPEN_DATA.license.short}.`;
+
   // Light or dark by hand. The first line runs before the page is drawn, so a stored choice does not flash. js/site.js does the rest and shows the buttons.
   const stored =
     "<script>try{let t=localStorage.theme;if(t=='light'||t=='dark')document.documentElement.dataset.theme=t}catch{}</script>";
@@ -178,7 +183,7 @@ ${menus.map(m => menu(p, m)).join('\n')}
 <main id="main">
 ${p.body}
 </main>
-<footer>${menus.map(footerRow).join('')}${theme}<p>History and reference only. It is not medical advice. Check any dose against the current label. <a href="/disclaimer/">Read more</a></p><p>© 2026 Keith Duong. All rights reserved. For education only, not medical advice.</p></footer>
+<footer>${menus.map(footerRow).join('')}${theme}<p>History and reference only. It is not medical advice. Check any dose against the current label. <a href="/disclaimer/">Read more</a></p><p>${rights} For education only, not medical advice.</p></footer>
 </div>
 <script src="/js/site.js" defer></script><script src="/js/drape.js" defer></script>${(p.scripts ?? []).map(s => `<script src="/js/${s}" defer></script>`).join('')}
 </body>

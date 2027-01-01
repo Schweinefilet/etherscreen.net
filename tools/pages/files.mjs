@@ -1,7 +1,10 @@
 // The files beside the pages: what the scripts load when they need it, the feed, and the open data.
-import { KINDS, ROWS, bare, partsOf } from '../lib.mjs';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { KINDS, ROWS, ROOT, bare, partsOf } from '../lib.mjs';
 import { rows, list, dose } from '../numbers.mjs';
 import { comparison } from './numbers.mjs';
+import { bibtex, ris, dictionaryCsv } from '../open-data.mjs';
 import { html, when, esc } from './html.mjs';
 
 export function setup(c, { countries, news, homeData }) {
@@ -194,7 +197,6 @@ export function setup(c, { countries, news, homeData }) {
       }))
     );
 
-  const NAMES = { term: 'Terms', event: 'Timeline', news: 'News', country: 'Written histories of countries' };
   const tables = Object.entries({ ...KINDS, ...ROWS }).filter(([k, K]) => k !== 'page' && d[K.list].length);
   const openData = () => {
     const f = {},
@@ -208,25 +210,21 @@ export function setup(c, { countries, news, homeData }) {
     put('workforce', countries.workforce());
     put(
       'sources',
-      Object.entries(d.SOURCES).map(([key, [label, address, grade]]) => ({ key, label, address, grade }))
+      Object.entries(d.SOURCES).map(([key, [label, address, grade]]) => ({
+        key,
+        label,
+        address,
+        grade,
+        ...(d.SAME[key] ? { same_as: d.SAME[key] } : {})
+      }))
     );
+    // How to cite them, what the columns mean, and the license
+    f['data/etherscreen-open-data.bib'] = bibtex(d.OPEN_DATA);
+    f['data/etherscreen-open-data.ris'] = ris(d.OPEN_DATA);
+    f['data/dictionary.csv'] = dictionaryCsv(d, Object.keys(d.OPEN_DATA.tables));
+    f['data/license.txt'] = readFileSync(join(ROOT, 'LICENSE-DATA'), 'utf8');
     return f;
   };
-  // The list of those files on the page Open data
-  const downloads = () => {
-    const files = [
-      ...tables.map(([k, K]) => [K.file, NAMES[k] ?? K.title]),
-      ['numbers', 'Drug numbers'],
-      ['workforce', 'Who gives anesthesia, by country'],
-      ['sources', 'Sources']
-    ];
-    return html(
-      '<ul class="links">',
-      files.map(([f, t]) => `<li>${t}: <a href="/data/${f}.json">JSON</a>, <a href="/data/${f}.csv">CSV</a></li>`),
-      '</ul>'
-    );
-  };
-
   const files = made => ({
     'js/search.json': { short: d.ABBREVIATIONS, pages: search(made) },
     'js/previews.json': previews(),
@@ -236,5 +234,5 @@ export function setup(c, { countries, news, homeData }) {
     'feed.xml': feed(),
     ...(d.SITE_PAGES.some(p => p.id === 'data' && !p.archived) ? openData() : {})
   });
-  return { files, downloads };
+  return { files };
 }

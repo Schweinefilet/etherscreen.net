@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "To cite the open data of etherscreen.net, use this. It covers the tables marked CC BY 4.0 and not the code or the pages of the site."
+type: dataset
+title: "etherscreen.net open data: tables on the history and practice of anesthesiology"
+abstract: "Tables from etherscreen.net, a reference site on the history and practice of anesthesiology: drugs, people, equipment, case files, techniques, documents, places, a timeline and terms. Every entry names its sources by key, and the table of sources gives the address and the grade of each. No clinician has reviewed the tables. They are for history and reference and are not medical advice."
+authors:
+  - family-names: "Duong"
+    given-names: "Keith"
+version: "1.0.0"
+date-released: 2027-01-01
+url: "https://etherscreen.net/data/"
+license: CC-BY-4.0
+keywords:
+  - "anesthesiology"
+  - "anesthesia"
+  - "history of medicine"
+  - "anesthetics"
+  - "pharmacology"
+  - "medical history"

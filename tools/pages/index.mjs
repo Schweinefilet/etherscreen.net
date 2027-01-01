@@ -48,8 +48,8 @@ export function setup(d, options) {
     front = home.setup(c, { news, countries }),
     list = lists.setup(c),
     entryPage = entry.setup(c, countries),
-    { files, downloads } = extras.setup(c, { countries, news, homeData: front.homeData }),
-    other = site.setup(c, { downloads });
+    { files } = extras.setup(c, { countries, news, homeData: front.homeData }),
+    other = site.setup(c);
 
   // Countries are added on their own, because most of them have a page without an entry
   const kinds = Object.keys(KINDS).filter(k => !['page', 'country'].includes(k) && d[KINDS[k].list].length);

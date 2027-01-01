@@ -16,6 +16,7 @@ import {
 import { join, dirname } from 'node:path';
 import { ROOT, load, ledger } from './tools/lib.mjs';
 import { card } from './tools/card.mjs';
+import { repoFiles } from './tools/open-data.mjs';
 import * as view from './tools/pages/index.mjs';
 
 const t0 = Date.now(),
@@ -106,6 +107,11 @@ try {
       keep = false;
     }
     throw err;
+  }
+  // CITATION.cff and the data dictionary stand in the repo itself
+  for (const [f, t] of Object.entries(repoFiles(d))) {
+    const at = join(ROOT, f);
+    if (!existsSync(at) || readFileSync(at, 'utf8') !== t) writeFileSync(at, t);
   }
   console.log(`dist/ has ${pages.size} pages. ${((Date.now() - t0) / 1000).toFixed(1)} s.`);
 } finally {

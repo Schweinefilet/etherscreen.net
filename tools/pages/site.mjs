@@ -1,8 +1,9 @@
 // The rest of the pages: death rates, compare, waveforms, and the texts about the site from data/site.js.
 import { counts, grouped } from '../lib.mjs';
+import { isOpen, notOpen, doiLink, citation } from '../open-data.mjs';
 import { box, page, html, bars, when, esc } from './html.mjs';
 
-export function setup(c, { downloads }) {
+export function setup(c) {
   const { d, all, link, refs, sourceList, ledger } = c;
 
   const mortality = () => {
@@ -71,6 +72,35 @@ export function setup(c, { downloads }) {
         }
       : undefined;
 
+  /* The page Open data, from data/open-data.js */
+  const o = d.OPEN_DATA;
+  const license = `<a href="${o.license.address}">${o.license.name}</a>`;
+  const tables = names => {
+    const row = t => {
+      const { title, open, owner, why } = o.tables[t],
+        terms = open ? o.license.short : `<b>Not under ${o.license.short}.</b> Owner: ${esc(owner)}. ${esc(why)}`;
+      return `<li>${title}: <a href="/data/${t}.json">JSON</a>, <a href="/data/${t}.csv">CSV</a>. ${terms}</li>`;
+    };
+    return html('<ul class="links">', names.map(row), '</ul>');
+  };
+  const citeBox = () => {
+    const facts = [
+      ['Author', `${o.author.given} ${o.author.family}`],
+      ['Title', esc(o.title)],
+      ['Version', `${o.version}, ${when(o.date)}`],
+      ['Year', o.date.slice(0, 4)],
+      ['Address', `<a href="${o.address}">${o.address}</a>`],
+      o.doi && ['DOI', `<a href="${doiLink(o)}">${o.doi}</a>`]
+    ].filter(Boolean);
+    const inner = html(
+      `<p>${esc(citation(o))}</p>`,
+      `<ul class="links">${html(facts.map(([k, v]) => `<li><b>${k}:</b> ${v}</li>`))}</ul>`,
+      '<p>Download as <a href="/data/etherscreen-open-data.bib" download>BibTeX</a> or ',
+      '<a href="/data/etherscreen-open-data.ris" download>RIS</a>.</p>'
+    );
+    return box('How to cite', inner, '', 'cite');
+  };
+
   /* The texts in data/site.js. A word in braces, such as {drugs}, is filled in here. */
   const written = all.filter(e => e.kind !== 'page');
   const FILL = {
@@ -82,7 +112,10 @@ export function setup(c, { downloads }) {
     },
     drugs: () => d.DRUGS.length,
     dosed: () => d.DRUGS.filter(x => x.dose).length,
-    downloads
+    license: () => license,
+    open: () => isOpen(o).length,
+    openTables: () => tables(isOpen(o)),
+    otherTables: () => tables(notOpen(o))
   };
   const TWO_COLUMNS = ['about', 'method', 'corrections', 'disclaimer'];
   const text = s => {
@@ -95,7 +128,10 @@ export function setup(c, { downloads }) {
       section: 'This site',
       desc: s.desc,
       active: s.id,
-      body: page(s.title, `<div class="body${TWO_COLUMNS.includes(s.id) ? ' halves' : ''}">${body}</div>`)
+      body: html(
+        page(s.title, `<div class="body${TWO_COLUMNS.includes(s.id) ? ' halves' : ''}">${body}</div>`),
+        s.id === 'data' && citeBox()
+      )
     };
   };
 

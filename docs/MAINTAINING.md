@@ -77,6 +77,7 @@ Used on a patient for the first time in 1964.
 | `data/causes.js` | The categories of the case files |
 | `data/abbreviations.js` | Abbreviations and the words the search box looks for in their place |
 | `data/sources.js` | Every source under a short key: label, address, grade from A to D |
+| `data/open-data.js` | The open data: title, version and DOI, and for each table its license or owner and the meaning of each column |
 | `data/same.js` | The sources that are one document at two addresses. They count once in the header and on the Sources page |
 | `data/pictures.js` | The files in `img/` with alt text, caption, credit and license |
 | `data/figures.js`, `data/workforce.js` | The numbers in the charts and behind the map |
@@ -167,6 +168,7 @@ PAGES=drugs/propofol/index.html,drugs/tsusensan/index.html OLD=1 node goal.mjs
 | `tools/study-draw.mjs` | Run with a seed and drug ids. Writes the batch review to standard output, including every dose, figure, numerical study claim and up to 20 other study claims per drug. |
 | `tools/review.mjs` | Draws random claims for a review and logs the answers. `--study` adds claims from the longer drug pages, `--only` draws from some drugs |
 | `tools/header-test.mjs` | Holds the count line in the header against `data/` on every page, and measures it at four widths |
+| `tools/open-data.mjs`, `tools/open-data-test.mjs` | Packs the open data for Zenodo with its license, dictionary and citation, and opens the package to check every file |
 | `tools/browser.mjs` | The checks that need Chrome |
 | `tools/preview.mjs`, `tools/preview-check.mjs` | Packs the site into a phone preview, and tries it at three widths |
 | `tools/make-waves.mjs` | Holds the drawings, sentences and quotes of the Waveforms page, and writes its data file and a ledger for each drawing |
@@ -192,6 +194,14 @@ Numbers keeps the old half-life address in name order. The Timing column and the
 The claims `early-fall` and `long-fall` say in words what the propofol drawing shows. Its lines have no calibration. Run `node tools/pk-test.mjs` after building to check the drawing and the three views.
 
 `node tools/numbers.mjs import file` replaces `data/numbers.js` and `evidence/_numbers.json` and adds new addresses to `data/sources.js`. It reports the keys it ignores and lists differences from the facts of a drug in `NEEDS-OWNER.md`. Run `node tools/links.mjs` for the new addresses. `check.mjs` then asks for `data/number-text.js` to be read again. The open data files keep the original figures, units and quotations. In numbers, only the studied text may describe what subjects received.
+
+## The open data
+
+The page /data/ gives out 20 tables. 18 are under CC BY 4.0, and `numbers` and `workforce` are not, because their contents belong to others. `data/open-data.js` says which is which and why. A new table, or a new column in an old one, needs its line there, or gate 16 fails.
+
+`build.mjs` writes `CITATION.cff`, `docs/DATA-DICTIONARY.md` and the Zenodo steps in `NEEDS-OWNER.md` from that file. Do not edit those three by hand. `LICENSE-DATA` names the open tables and is written by hand.
+
+`node tools/open-data.mjs` builds the site and packs the open tables in `release/`, which is not in git. `node tools/open-data-test.mjs` does the same and checks the result. Neither uploads anything. Once the owner has a DOI, it goes in `doi` in `data/open-data.js` and nowhere else. Change `version` and `date` there when a new package goes out.
 
 ## The daily news check
 

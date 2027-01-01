@@ -21,6 +21,7 @@ import {
   counts,
   documentAt
 } from './tools/lib.mjs';
+import { faults as openDataFaults } from './tools/open-data.mjs';
 
 const d = load(),
   problems = [],
@@ -265,6 +266,7 @@ for (const [k, s] of Object.entries(d.SOURCES)) {
   if (byUrl[s[1]]) bad('source ' + k, `same address as ${byUrl[s[1]]}`);
   byUrl[s[1]] = k;
 }
+for (const t of openDataFaults(d)) bad('open-data', t);
 // The source count on every page counts a document once, so a second address has to be in data/same.js
 for (const [k, first] of Object.entries(d.SAME)) {
   if (!d.SOURCES[k] || !d.SOURCES[first] || k === first) bad('same ' + k, 'needs two sources');

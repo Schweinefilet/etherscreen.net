@@ -2,6 +2,19 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `docs/MAINTAINING.md`. The notes of every earlier session are in `docs/log.md`.
 
+## The open data can be cited, January 1, 2027
+
+/data/ states the license of each table, says how to cite them and gives a BibTeX and a RIS file. `node tools/open-data.mjs` packs them for Zenodo, and `NEEDS-OWNER.md` has the steps with every field filled in. Everything comes from `data/open-data.js`.
+
+Defaults taken without asking:
+
+- All 20 tables were read for the work of others. 18 are under CC BY 4.0. `workforce` is left out because its figures are those of the survey of the World Federation of Societies of Anaesthesiologists, and `numbers` because each figure stands beside the words of its label or paper. Both stay on the page, marked with their owners, and are not in the package.
+- The other tables hold our own sentences. What they repeat word for word from a source are titles, names and short quotations in quotation marks. The license says that those belong to their authors.
+- The license goes by table. So the entry texts as they stand in the 18 tables are open, and the pages of the site, the drug page studies, the code and the pictures keep their terms. The README had said that all text in `data/` is reserved, and now names this exception. The owner should be sure of it before a release, because CC BY cannot be taken back.
+- Title “etherscreen.net open data: tables on the history and practice of anesthesiology”, version 1.0.0, January 1, 2027, no affiliation and no ORCID.
+- No DOI is shown until `doi` in `data/open-data.js` has one. The test tries it in memory with 10.5555, the prefix for examples.
+- The table of sources has a new column, `same_as`, for the 24 second addresses.
+
 ## The count line in the header, January 1, 2027
 
 The line reads drugs, sources, people and cases, and the sources link to /sources/. Every number is counted from `data/` at build time.
@@ -266,6 +279,7 @@ The first source review found one error in 40. The ketorolac kidney exclusion is
 
 ## Next and open
 
+- The Zenodo deposit waits for the owner (`NEEDS-OWNER.md`).
 - No anesthesiologist has read the drug numbers or the doses. The pages say so.
 - After an import of drug numbers, read `values` and `routes` in `data/number-text.js` again.
 - 744 of the 980 quotes behind the drug numbers had no saved page on the Mac when they were checked on December 26.

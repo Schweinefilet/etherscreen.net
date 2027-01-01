@@ -12,4 +12,5 @@ tools/glyphs.json
 
 # Local
 dist/
+release/
 tools/make-waves.mjs

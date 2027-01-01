@@ -24,6 +24,8 @@ node check.mjs            looks for mistakes in the data
 
 **Code:** MIT. See [LICENSE](LICENSE). You may use, modify and redistribute it, including commercially, if you keep the copyright notice.
 
-**Content:** Copyright (c) 2026 Keith Duong. All rights reserved. The MIT License does not cover the site's written text, original images and diagrams, or the Etherscreen name and logo, even where they sit inside code or data files. This includes the text in `data/`. Do not republish it without written permission.
+**Open data:** The tables on [etherscreen.net/data](https://etherscreen.net/data/) that are marked CC BY 4.0 are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). [LICENSE-DATA](LICENSE-DATA) names them. The tables `numbers` and `workforce` are not among them, because their contents belong to others. [CITATION.cff](CITATION.cff) says how to cite the data and [docs/DATA-DICTIONARY.md](docs/DATA-DICTIONARY.md) what each column means.
+
+**Content:** Copyright (c) 2026 Keith Duong. All rights reserved, except for the open data above. The MIT License does not cover the site's written text, original images and diagrams, or the Etherscreen name and logo, even where they sit inside code or data files. What the open tables hold may be reused from those tables under CC BY 4.0. The rest of `data/`, the drug page studies included, and the pages of the site may not be republished without written permission.
 
 **Third-party material:** Quotes in `evidence/` belong to their sources. Fonts, pictures and other third-party material keep their own licenses. Picture credits are in `data/pictures.js`.
