@@ -66,14 +66,14 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 
 **December 31, the claims read again in the cloud.** The last review ran on this day and did not pass: 6 of 80 random claims said more than their source, and one is allowed. The six are fixed. The claims were then read for the same fault, at first on the owner’s Mac and then in the cloud, where about 6,770 claims of 69 drugs were read by a stricter brief and the 1,987 that rest on PubMed alone a second time. 364 entries changed, the 23 of part 6 among them, and 8 were plainly wrong. [The log](reviews/sweep-2026-12-31.md) has the details. Two trial draws of 80 from the PubMed claims found 4 and then 2 that failed, with 3 and 7 borderline. They are not logged as reviews, because labels do not open there. On all pages 14 of 16 gates passed there, and the study test on all 100 drugs and the PK test passed. Gate 15 fails until a new draw passes. Gate 2 failed on author lines, dates, tables and papers of which the connector holds only the abstract. No quote that this session added is among them. No clinical review or release.
 
+**December 31, the checking continued on the owner’s Mac.** The old part 6 edits are in a git stash and were not committed. Gate 2 passes here on all pages: every quote whose page is saved matches, and 77 quotes have no saved page. The 60 quotes that failed in the cloud were only missing there. The 67 label questions are settled. 23 sentences changed, and most of the others got the excerpt they lacked. The doses of heparin and aprotinin had already been set beside the labels with batch 18. [The log](reviews/sweep-2026-12-31.md) has the corrections.
+
 **Next.** On the owner’s Mac, in this order.
 
-1. Drop the uncommitted edits to `data/` and `evidence/` that part 6 left there, since main has them, and pull main.
-2. Read the claims of the 23 drugs that the cloud session left out, by the stricter brief: curare, gallamine, decamethonium, etidocaine, cyclopropane, trichloroethylene, fluroxene, divinyl-ether, propanidid, althesin, rapacuronium, gantacurium, ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine, xenon, ether, chloroform and methoxyflurane.
-3. Open the label or page behind the 67 questions in [the log](reviews/sweep-2026-12-31.md) and settle each.
-4. Read the claims that rest on labels beside the label itself. The cloud session saw only their excerpts. Look for a group, a co-drug or a setting that is left out, and for one study told as a general truth.
-5. Draw 80 claims with a new seed for the last review, with a fresh reader who opens every source.
-6. Run all 16 gates on all pages, the study test and the PK test together.
+1. Read the claims of the 23 drugs that the cloud session left out: curare, gallamine, decamethonium, etidocaine, cyclopropane, trichloroethylene, fluroxene, divinyl-ether, propanidid, althesin, rapacuronium, gantacurium, ethylene, tribromoethanol, ethyl-chloride, tsusensan, phencyclidine, carfentanil, amylocaine, xenon, ether, chloroform and methoxyflurane. Under way.
+2. Read the claims of the other 77 drugs that rest on labels beside the label itself. Done so far: none.
+3. Draw 80 claims with a new seed for the last review, with a fresh reader who opens every source.
+4. Run all 16 gates on all pages, the study test and the PK test together.
 
 **December 30, resumed.** The previous review stopped before returning any answers. A new reader checked the same 491 rows. The new tool `tools/study-draw.mjs` reproduced the draw byte for byte. The trial count for dexmedetomidine and the denominator for droperidol were wrong. The log lists every correction. Opening the morphine label also exposed a PDF transcription mismatch and an epidural figure credited to the intravenous label. The latter comes from the Duramorph label. The study and PK tests passed and the six pages were inspected in Chromium. The full baseline passed 16 gates. The batch browser run covered those six drugs. All 16 passed across the batch run and the rerun of gates 2 and 16. Gate 2 matched 13,332 quotes and lacked 604 locally. No clinical review or release.
 
