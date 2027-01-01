@@ -4,7 +4,7 @@
 //   tables   open: true is CC BY 4.0, the entry texts in the table included (owner’s decision, January 1, 2027). open: false has an owner and a reason, and stays out of the license and the package
 //   columns  [type, meaning]. A dot is a value inside an object, [] an item of a list and * any name. "json only" and "csv only" mark the two forms of a table that differ
 const OPEN_DATA = {
-  doi: '',
+  doi: '10.5281/zenodo.25871913',
   title: 'etherscreen.net open data: tables on the history and practice of anesthesiology',
   author: { given: 'Keith', family: 'Duong' },
   version: '1.0.0',

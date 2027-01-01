@@ -9,7 +9,7 @@ Filled in as the work goes. Nothing here blocks anything.
 <!-- zenodo:start -->
 ## Deposit the open data on Zenodo
 
-There is no DOI yet, and none is shown anywhere. The DOI is taken before the files go up, so that the files can name it.
+The DOI in `data/open-data.js` is https://doi.org/10.5281/zenodo.25871913. The DOI is taken before the files go up, so that the files can name it.
 
 The owner decided on January 1, 2027 that the 18 tables and the entry texts inside them are CC BY 4.0.
 

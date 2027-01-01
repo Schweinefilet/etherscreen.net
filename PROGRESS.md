@@ -279,7 +279,7 @@ The first source review found one error in 40. The ketorolac kidney exclusion is
 
 ## Next and open
 
-- The Zenodo deposit waits for the owner (`NEEDS-OWNER.md`).
+- The open data is on Zenodo since January 1, 2027: https://doi.org/10.5281/zenodo.25871913 is version 1.0.0, and https://doi.org/10.5281/zenodo.25871912 is all versions. The steps for a later version are in `NEEDS-OWNER.md`.
 - No anesthesiologist has read the drug numbers or the doses. The pages say so.
 - After an import of drug numbers, read `values` and `routes` in `data/number-text.js` again.
 - 744 of the 980 quotes behind the drug numbers had no saved page on the Mac when they were checked on December 26.
