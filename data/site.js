@@ -27,7 +27,7 @@ const SITE_PAGES = [
 <p>The doses on the drug pages are standard published ones, for reference. Labels change and patients differ. Anyone who gives these drugs should use the current label and local guidelines.</p>
 <p>If you are about to have an operation and have a question about your anesthetic, ask the anesthesia team at your hospital. They will want to hear it before the day.</p>
 <p>If you or someone you know is thinking about suicide or struggling with drugs, help exists. In the United States, call or text 988. In other countries, <a href="https://findahelpline.com/">Find A Helpline</a> lists numbers by country.</p>` },
-{ id: 'data', archived: true, title: 'Open data', desc: 'The databases behind the site as JSON and CSV files.',
+{ id: 'data', title: 'Open data', desc: 'The databases behind the site as JSON and CSV files.',
   html: `<p>The tables behind the site are here to download. They are rebuilt with the site.</p>
 {downloads}
 <p>In the files, <code>sources</code> holds the keys of the source list. In the country file, <code>rate</code> is doctors who give anesthesia per 100,000 people in the 2024 survey, <code>others</code> is nurses and others, and <code>rate2016</code> is the earlier survey.</p>

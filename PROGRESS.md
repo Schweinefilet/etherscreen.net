@@ -84,6 +84,10 @@ The claims of the 23 drugs that the cloud session left out were read, 1,700 of t
 
 **Corrections.** Lorazepam: the longer half-life in kidney disease was that of its inactive breakdown product. Flumazenil: withdrawal and seizures stood as a finding in adults, but the quote was about animals. Naloxone: the half-life was that of an intramuscular autoinjector, and the date of the patent is now under the disagreements. Droperidol and fentanyl: a volume was compared as if at steady state. Remifentanil: the onset row held the half-time between blood and brain. Remimazolam: the Onset row said that people lose consciousness at 1.6 minutes. The label gives that as how long they were unconscious, and the row now gives the time to the deepest sedation. Cipepofol: the page said the label’s doses stop at a body mass index of 40 and that no US label existed. The label of May 2026 has a dose above 40. Esketamine: the only half-life was that of the nasal spray, and the injection now has its own. Etomidate: the doses cite the current label. Methohexital: the duration row had no time in it. Midazolam: the pressure in the spinal fluid was measured in people without a mass or injury in the skull, and the row says so. Ketamine: the Organs row said it is not recommended in pregnancy, from the 2022 label. The label of March 2026 no longer says so, and the row now gives what it does say.
 
+## Open data is back, December 31, 2026
+
+At the owner’s ask the Open data page is on the site again, with its menu link and 20 tables as JSON and CSV under `/data/`. `archived: true` is gone from `data/site.js`. All 16 gates passed on all pages, and the study and PK tests passed. The owner asked for everything on `main` to go live with it. No clinical review.
+
 ## The feed in a browser, December 31, 2026
 
 At the owner’s ask `/feed.xml` opens as a page in the look of the site and no longer as raw XML. `css/feed.css` styles it, and the links are XHTML inside the texts of the feed, which Atom allows. There is no XSLT, because browsers are dropping it, and no script, so the page follows the device for light and dark and not the switch in the footer.
@@ -110,7 +114,7 @@ No new sources and no clinical review. Reworded sentences were read against the 
 
 ## Open data archived, December 28, 2026
 
-At the owner’s ask the Open data page is off the site for now, with its menu link and the JSON and CSV files under `/data/`. Its text stays in `data/site.js` with `archived: true`. Remove that to bring all of it back. Gate 16 failed on this until December 30, 2026 (see above). The “data file” step of `tools/preview-check.mjs` needs the page too. No release.
+At the owner’s ask the Open data page is off the site for now, with its menu link and the JSON and CSV files under `/data/`. Its text stays in `data/site.js` with `archived: true`. Remove that to bring all of it back. It came back on December 31, 2026 (see above). Gate 16 failed on this until December 30, 2026 (see above). The “data file” step of `tools/preview-check.mjs` needs the page too. No release.
 
 ## License, December 28, 2026
 
