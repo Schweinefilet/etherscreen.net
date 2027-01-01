@@ -71,7 +71,7 @@ The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages.
 **Next.** On the owner’s Mac, in this order.
 
 1. Done: the 1,700 claims of the 23 drugs that the cloud session left out were read, and 150 changed.
-2. Read the claims of the other 77 drugs that rest on labels beside the label itself. Done so far: all local anesthetics, lipid emulsion, fentanyl, morphine, sufentanil, alfentanil, remifentanil, meperidine and oliceridine.
+2. Read the claims of the other 77 drugs that rest on labels beside the label itself. Done so far: all local anesthetics, lipid emulsion, all opioids, naloxone, suzetrigine and ketorolac.
 3. Draw 80 claims with a new seed for the last review, with a fresh reader who opens every source.
 4. Run all 16 gates on all pages, the study test and the PK test together.
 
