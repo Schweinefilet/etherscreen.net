@@ -1,4 +1,5 @@
 // The front page. The build fills in the cards of the day, and js/home.js corrects them for the reader's own date.
+import { counts, grouped } from '../lib.mjs';
 import { box, html, bars, when, esc } from './html.mjs';
 
 const DAY = Math.floor(Date.now() / 864e5);
@@ -82,7 +83,7 @@ export function setup(c, { news, countries }) {
     const somewhere = href(daily(written).ref);
     return html(
       `<p><a id="random" href="${somewhere}">Open an entry at random</a></p>`,
-      `<p class="mute">${written.length} entries, ${d.EVENTS.length} dates, ${Object.keys(d.SOURCES).length} sources.</p>`
+      `<p class="mute">${written.length} entries, ${d.EVENTS.length} dates, ${grouped(counts(d).sources)} sources.</p>`
     );
   };
 

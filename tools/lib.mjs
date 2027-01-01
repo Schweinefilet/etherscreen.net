@@ -119,6 +119,7 @@ const EXTRA = {
   numbers: ['NUMBERS'],
   'number-text': ['NUMBER_TEXT'],
   sources: ['SOURCES'],
+  same: ['SAME'],
   drugs: ['CLASSES', 'STATUS'],
   figures: ['FIGURES'],
   world: ['WORLD'],
@@ -181,6 +182,7 @@ export function load(root = ROOT) {
   d.SITE_PAGES ??= [];
   d.CHANGES ??= [];
   d.STRUCTURES ??= {};
+  d.SAME ??= {};
   for (const { item, key, source } of autoNews(root)) {
     d.NEWS.push(item);
     d.SOURCES[key] ??= source;
@@ -189,6 +191,34 @@ export function load(root = ROOT) {
   d.SEARCHED = existsSync(searched) ? JSON.parse(readFileSync(searched, 'utf8')) : {};
   return d;
 }
+
+// What the site says it has. A document at two addresses is one source (data/same.js).
+export const sourceKeys = d => Object.keys(d.SOURCES).filter(k => !Object.hasOwn(d.SAME, k));
+export const grouped = n => n.toLocaleString('en-US');
+export const counts = d => ({
+  drugs: d.DRUGS.length,
+  sources: sourceKeys(d).length,
+  people: d.PEOPLE.length,
+  cases: d.CASES.length
+});
+// What an address points to, whatever its form: a PMC or PubMed number, a label on DailyMed, a record on Zenodo, or the page.
+export const documentAt = address => {
+  const u = decodeURIComponent(address);
+  for (const [kind, form] of [
+    ['pmc', /PMC(\d+)/i],
+    ['pubmed', /pubmed\.ncbi[^/]*\/(\d+)/i],
+    ['label', /setid=([0-9a-f-]{36})/i],
+    ['zenodo', /zenodo\.org\/records\/(\d+)/i]
+  ]) {
+    const m = u.match(form);
+    if (m) return `${kind} ${m[1].toLowerCase()}`;
+  }
+  return u
+    .replace(/^https?:\/\/(www\.)?/, '')
+    .replace(/#.*$/, '')
+    .replace(/\/$/, '')
+    .toLowerCase();
+};
 
 export const slug = s =>
   s
@@ -309,7 +339,8 @@ export function style(t, { entry = true, part = '' } = {}) {
 // The drug pages name a route by its standard term: intravenously, intramuscularly, subcutaneously, per os, rectally, as an infusion.
 const PLAIN_ROUTE =
   /\bby (?:vein|mouth|muscle|rectum)\b|\b(?:in)?to (?:a|the) (?:vein|muscle|artery)\b|\b(?:inject\w*|given|dose) under the skin\b|\b(?:a|slow|continuous) drip\b/i;
-export const plainRoute = t => (PLAIN_ROUTE.test(bare(t ?? '')) ? [`plain words for a route: ${bare(t).match(PLAIN_ROUTE)[0]}`] : []);
+export const plainRoute = t =>
+  PLAIN_ROUTE.test(bare(t ?? '')) ? [`plain words for a route: ${bare(t).match(PLAIN_ROUTE)[0]}`] : [];
 export const opening = t =>
   bare(t)
     .toLowerCase()

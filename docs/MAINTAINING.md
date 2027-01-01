@@ -77,6 +77,7 @@ Used on a patient for the first time in 1964.
 | `data/causes.js` | The categories of the case files |
 | `data/abbreviations.js` | Abbreviations and the words the search box looks for in their place |
 | `data/sources.js` | Every source under a short key: label, address, grade from A to D |
+| `data/same.js` | The sources that are one document at two addresses. They count once in the header and on the Sources page |
 | `data/pictures.js` | The files in `img/` with alt text, caption, credit and license |
 | `data/figures.js`, `data/workforce.js` | The numbers in the charts and behind the map |
 | `data/number-text.js` | What the drug pages say in place of the working notes of the import: routes, the wording of a disagreement, and under `values` the figures worded by hand |
@@ -165,6 +166,7 @@ PAGES=drugs/propofol/index.html,drugs/tsusensan/index.html OLD=1 node goal.mjs
 | `tools/gold.mjs` | Which drug pages have the depth of propofol |
 | `tools/study-draw.mjs` | Run with a seed and drug ids. Writes the batch review to standard output, including every dose, figure, numerical study claim and up to 20 other study claims per drug. |
 | `tools/review.mjs` | Draws random claims for a review and logs the answers. `--study` adds claims from the longer drug pages, `--only` draws from some drugs |
+| `tools/header-test.mjs` | Holds the count line in the header against `data/` on every page, and measures it at four widths |
 | `tools/browser.mjs` | The checks that need Chrome |
 | `tools/preview.mjs`, `tools/preview-check.mjs` | Packs the site into a phone preview, and tries it at three widths |
 | `tools/make-waves.mjs` | Holds the drawings, sentences and quotes of the Waveforms page, and writes its data file and a ledger for each drawing |

@@ -41,6 +41,7 @@ import {
 } from './tools/lib.mjs';
 import { rows as numberRows, citations, dose, unitDose, list, problems as numberProblems } from './tools/numbers.mjs';
 import { cached, holds } from './tools/read.mjs';
+import { checkHeader } from './tools/header-test.mjs';
 
 const DAY = 864e5,
   args = process.argv.slice(2),
@@ -613,10 +614,12 @@ const GATES = {
         if (words(unhtml(text(root, `dist/${p}/index.html`).split('<main')[1] ?? '')) < 60)
           bad.push(`no ${p} page, or it is empty`);
       if (shelved) {
-        if (words(unhtml(shelved.html ?? '')) < 60) bad.push('data/site.js no longer has the text of the archived data page');
+        if (words(unhtml(shelved.html ?? '')) < 60)
+          bad.push('data/site.js no longer has the text of the archived data page');
         if (existsSync(join(root, 'dist/data'))) bad.push('the data page is archived, but dist/data/ is there');
         for (const f of readdirSync(join(root, 'dist'), { recursive: true }))
-          if (f.endsWith('.html') && /href="\/data\//.test(text(root, 'dist/' + f))) bad.push(`${f} links to the archived data page`);
+          if (f.endsWith('.html') && /href="\/data\//.test(text(root, 'dist/' + f)))
+            bad.push(`${f} links to the archived data page`);
       }
       for (const m of md.matchAll(/`((?:data|tools|js|css|img|evidence|reviews)\/[^`<* ]*|[\w-]+\.(?:mjs|md|html))`/g))
         if (!existsSync(join(root, m[1]))) bad.push(`docs/MAINTAINING.md mentions ${m[1]}, which does not exist`);
@@ -628,6 +631,8 @@ const GATES = {
         'check.mjs'
       ])
         if (!md.includes(f)) bad.push(`docs/MAINTAINING.md does not mention ${f}`);
+      // The count line in the header has to say what data/ says, on every page
+      bad.push(...checkHeader(root).bad);
       if (/no build step/i.test(md)) bad.push('docs/MAINTAINING.md still says there is no build step');
       return { bad, note: '' };
     }

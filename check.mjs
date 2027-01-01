@@ -6,7 +6,21 @@ import { join } from 'node:path';
 import { sections } from './tools/pages/drug.mjs';
 import { safetyProblems } from './tools/study-safety.mjs';
 import { count } from './tools/structure.mjs';
-import { KINDS, ROWS, ROOT, load, ledger, entries, slug, style, plainRoute, linksIn, partsOf } from './tools/lib.mjs';
+import {
+  KINDS,
+  ROWS,
+  ROOT,
+  load,
+  ledger,
+  entries,
+  slug,
+  style,
+  plainRoute,
+  linksIn,
+  partsOf,
+  counts,
+  documentAt
+} from './tools/lib.mjs';
 
 const d = load(),
   problems = [],
@@ -193,10 +207,12 @@ for (const x of d.NUMBERS.drugs) for (const { v } of rows(x)) for (const a of ci
 for (const x of d.DRUGS) {
   const rows = ['drug', 'study'].flatMap(kind => ledger(ROOT, kind, x.id) ?? []);
   const texts = rows.flatMap(r => [r.text, r.heading, r.note, r.context, r.observation]);
-  for (const issue of [...texts, ...Object.values(d.STUDY_NOTES?.[x.id] ?? {})].flatMap(t => plainRoute(t))) bad('drug-' + x.id, issue);
+  for (const issue of [...texts, ...Object.values(d.STUDY_NOTES?.[x.id] ?? {})].flatMap(t => plainRoute(t)))
+    bad('drug-' + x.id, issue);
 }
 for (const t of Object.values(d.NUMBER_TEXT).flatMap(g => (typeof g === 'object' ? Object.entries(g) : [])))
-  for (const issue of plainRoute(typeof t[1] === 'string' ? t[1] : JSON.stringify(t[1]))) bad('number-text ' + t[0], issue);
+  for (const issue of plainRoute(typeof t[1] === 'string' ? t[1] : JSON.stringify(t[1])))
+    bad('number-text ' + t[0], issue);
 
 for (const [id, claims] of Object.entries(d.STUDY ?? {})) {
   const ref = 'study-' + id;
@@ -249,6 +265,18 @@ for (const [k, s] of Object.entries(d.SOURCES)) {
   if (byUrl[s[1]]) bad('source ' + k, `same address as ${byUrl[s[1]]}`);
   byUrl[s[1]] = k;
 }
+// The source count on every page counts a document once, so a second address has to be in data/same.js
+for (const [k, first] of Object.entries(d.SAME)) {
+  if (!d.SOURCES[k] || !d.SOURCES[first] || k === first) bad('same ' + k, 'needs two sources');
+  if (d.SAME[first]) bad('same ' + k, `points to ${first}, which is itself a second address`);
+}
+const byDocument = {};
+for (const [k, s] of Object.entries(d.SOURCES)) {
+  const first = d.SAME[k] ?? k,
+    doc = documentAt(s[1]);
+  if ((byDocument[doc] ??= first) !== first)
+    bad('source ' + k, `the same document as ${byDocument[doc]}. Add one of them to data/same.js`);
+}
 for (const p of d.SITE_PAGES) {
   if (/[\u2013\u2014]/.test(p.html)) bad('page ' + p.id, 'dash used as punctuation');
 }
@@ -281,5 +309,7 @@ console.log(
   `All good. ${Object.values(KINDS)
     .filter(K => d[K.list].length)
     .map(K => `${d[K.list].length} ${K.title.toLowerCase()}`)
-    .join(', ')}, ${d.EVENTS.length} events, ${d.TERMS.length} terms, ${Object.keys(d.SOURCES).length} sources.`
+    .join(
+      ', '
+    )}, ${d.EVENTS.length} events, ${d.TERMS.length} terms, ${counts(d).sources} sources at ${Object.keys(d.SOURCES).length} addresses.`
 );

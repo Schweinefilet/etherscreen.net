@@ -2,6 +2,18 @@
 
 Where the work stands and what comes next. The brief is `GOAL.md`, the leads are in `BACKLOG.md`, what only the owner can do is in `NEEDS-OWNER.md`, and how the repo is laid out is in `docs/MAINTAINING.md`. The notes of every earlier session are in `docs/log.md`.
 
+## The count line in the header, January 1, 2027
+
+The line reads drugs, sources, people and cases, and the sources link to /sources/. Every number is counted from `data/` at build time.
+
+Defaults taken without asking:
+
+- The brief said 3,711 sources. That is the number of addresses. 24 of them are a second address of a document that is already listed, such as the PubMed record and the full text of one paper, so the site has 3,687 sources. `data/same.js` names the pairs, `check.mjs` refuses a new pair that is not in it, and the Sources page gives both links on one line. Two editions of a label are still two sources.
+- Three pairs look alike but could not be proven the same and count as two: `taheri` and `taheri99`, `labSuz` and `dmSuz`, `tetraLab` and `dmTtc`.
+- The whole line needs 440 px beside the longest date. So the cases go at 460 px and the people at 380. A phone of 390 px shows drugs, sources and people, and one of 360 shows drugs and sources.
+- The link has no underline until the pointer or the keyboard is on it, so the cloth looks as it did.
+- `node tools/header-test.mjs` holds the line against the data, plants six faults and measures the line in Chrome. Gate 16 runs the first part.
+
 ## All drug pages up to propofol, started December 30, 2026
 
 The goal is the layout and depth of /drugs/propofol/ on the other 97 drug pages. The site has 100 drugs since December 31, 2026, when heparin and aprotinin joined. `node tools/gold.mjs` prints the count. `docs/MAINTAINING.md` has the rules, `tools/STUDY-FORM.md` the form and `tools/STUDY-BRIEF.md` the brief for helpers.

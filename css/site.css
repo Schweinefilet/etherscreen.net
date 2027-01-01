@@ -166,8 +166,18 @@ a:hover {
   white-space: nowrap;
   padding-right: 14px;
 }
-.top span {
+.top > span {
   display: block;
+}
+/* The live cloth draws the letters itself, so the link takes its color from the line. The space above and below is for a finger. */
+.top a {
+  padding: 15px 0;
+  color: inherit;
+  text-decoration: none;
+}
+.top a:hover,
+.top a:focus-visible {
+  text-decoration: underline;
 }
 @media (max-width: 820px) {
   .screen .w {
@@ -188,6 +198,17 @@ a:hover {
     justify-content: space-between;
     gap: 12px;
     padding: 0 6px;
+  }
+}
+/* Beside the longest date the whole line needs 440 px, and 375 without the cases */
+@media (max-width: 460px) {
+  .t-cases {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  .t-people {
+    display: none;
   }
 }
 nav {

@@ -1,5 +1,5 @@
 // The pages that list things: one table for each kind of entry, the graveyard, the label colors, the timeline, the terms and the sources.
-import { KINDS, bare } from '../lib.mjs';
+import { KINDS, bare, grouped, sourceKeys } from '../lib.mjs';
 import { box, page, table, html, jump, options, when } from './html.mjs';
 
 export function setup(c) {
@@ -243,10 +243,18 @@ export function setup(c) {
     D: 'Encyclopedias, blogs and forums'
   };
   const sources = () => {
-    const used = Object.entries(d.SOURCES).sort((x, y) => x[1][0].localeCompare(y[1][0])),
+    const used = sourceKeys(d)
+        .map(k => [k, d.SOURCES[k]])
+        .sort((x, y) => x[1][0].localeCompare(y[1][0])),
+      total = grouped(used.length),
+      // A document at a second address keeps one line, with both links
+      again = k =>
+        Object.keys(d.SAME)
+          .filter(s => d.SAME[s] === k)
+          .map(s => `. Also ${sourceLink(s)}`),
       jumps = Object.entries(GRADES).map(([g, words]) => `<a href="#${g.toLowerCase()}">${words}</a>`),
       graded = Object.entries(GRADES).map(([g, words]) => {
-        const items = used.filter(s => s[1][2] === g).map(([k]) => `<li>${sourceLink(k)}</li>`);
+        const items = used.filter(s => s[1][2] === g).map(([k]) => `<li>${sourceLink(k)}${html(again(k))}</li>`);
         return box(`${g}. ${words}`, `<ul class="links cols2">${html(items)}</ul>`, '', g.toLowerCase());
       }),
       split = all.filter(e => e.x.disagree).map(e => `<li>${a(e.ref)}. ${bare(e.x.disagree)}</li>`);
@@ -254,12 +262,12 @@ export function setup(c) {
       path: 'sources',
       title: 'Sources',
       section: 'Reference',
-      desc: `All ${used.length} sources, by kind.`,
+      desc: `All ${total} sources, by kind.`,
       active: 'sources',
       body: html(
         page(
           'Sources',
-          `<p>${used.length} sources, by kind. <a href="/method/">How they are used</a>.</p><p>${jumps.join(' | ')}</p>`
+          `<p>${total} sources, by kind. <a href="/method/">How they are used</a>.</p><p>${jumps.join(' | ')}</p>`
         ),
         graded,
         box('Where the sources disagree', `<ul class="links">${html(split)}</ul>`)

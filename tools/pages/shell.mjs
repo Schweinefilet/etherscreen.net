@@ -1,4 +1,5 @@
 // What stands around every page: the head, the header with its menus, and the footer.
+import { counts, grouped } from '../lib.mjs';
 import { html, esc } from './html.mjs';
 
 // [name of the menu, [name of the page, address, list in data/ that it needs]]. A page whose list is empty is left out.
@@ -123,6 +124,13 @@ export function setup({ d, SITE }, { hasTrees }) {
   const footerRow = ([name, items]) =>
     `<p><b>${name}</b> ${items.map(([t, url]) => `<a href="/${url}/">${t}</a>`).join(' | ')}</p>`;
 
+  // The count line in the header, from data/. css/site.css leaves out the cases, then the people, where a phone has no room.
+  const n = Object.fromEntries(Object.entries(counts(d)).map(([k, v]) => [k, grouped(v)]));
+  const tally = html(
+    `<span id="tally">${n.drugs} drugs | <a href="/sources/">${n.sources} sources</a>`,
+    `<span class="t-people"> | ${n.people} people</span><span class="t-cases"> | ${n.cases} cases</span></span>`
+  );
+
   // Light or dark by hand. The first line runs before the page is drawn, so a stored choice does not flash. js/site.js does the rest and shows the buttons.
   const stored =
     "<script>try{let t=localStorage.theme;if(t=='light'||t=='dark')document.documentElement.dataset.theme=t}catch{}</script>";
@@ -158,7 +166,7 @@ ${jsonLd(p, url)}
 <header class="screen">
 <div class="w">
 <a class="name" href="/"><b>etherscreen.net</b><i>Anything anesthesia.</i></a>
-<div class="top"><span id="date"></span><span id="tally">${d.DRUGS.length} drugs | ${d.PEOPLE.length} people | ${d.CASES.length} cases</span></div>
+<div class="top"><span id="date"></span>${tally}</div>
 </div>
 </header>
 <div class="w">

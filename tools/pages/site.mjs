@@ -1,4 +1,5 @@
 // The rest of the pages: death rates, compare, waveforms, and the texts about the site from data/site.js.
+import { counts, grouped } from '../lib.mjs';
 import { box, page, html, bars, when, esc } from './html.mjs';
 
 export function setup(c, { downloads }) {
@@ -74,7 +75,7 @@ export function setup(c, { downloads }) {
   const written = all.filter(e => e.kind !== 'page');
   const FILL = {
     entries: () => written.length,
-    sources: () => Object.keys(d.SOURCES).length,
+    sources: () => grouped(counts(d).sources),
     noted: () => {
       const n = written.filter(e => ledger(e.kind, e.x.id)).length;
       return n === written.length ? `All ${n} entries` : `${n} of the ${written.length} entries`;
