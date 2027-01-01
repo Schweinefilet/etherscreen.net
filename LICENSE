@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+----------------------------------------------------------------------
+
+What the MIT License above covers, and what it does not
+
+The MIT License covers the code. It does not cover the data and the texts.
+
+The 18 open data tables and the entry texts inside them are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): drugs, people, kit, cases, techniques, ideas, fields, job, places, documents, myths, culture, hard, countries, terms, events, news, sources. The license is at https://creativecommons.org/licenses/by/4.0/ and in the file LICENSE-DATA.
+
+The tables numbers and workforce are not licensed, because their contents belong to others: numbers to the publishers of the drug labels and papers it quotes, and workforce to the World Federation of Societies of Anaesthesiologists and the authors of its survey.
+
+README.md has the terms of everything else.

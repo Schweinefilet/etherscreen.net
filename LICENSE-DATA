@@ -1,13 +1,11 @@
 The open data of etherscreen.net
 Copyright (c) 2026 Keith Duong
 
-These tables, as JSON and CSV files, are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+The 18 open data tables and the entry texts inside them are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): drugs, people, kit, cases, techniques, ideas, fields, job, places, documents, myths, culture, hard, countries, terms, events, news, sources. The entry texts are under this license wherever they appear, on the pages of the site too.
 
-  drugs, people, kit, cases, techniques, ideas, fields, job, places, documents, myths, culture, hard, countries, terms, events, news, sources
+The tables numbers and workforce are not licensed, because their contents belong to others: numbers to the publishers of the drug labels and papers it quotes, and workforce to the World Federation of Societies of Anaesthesiologists and the authors of its survey.
 
-Two tables are not under this license, because their contents belong to others: numbers (the publishers of the drug labels and papers it quotes) and workforce (the World Federation of Societies of Anaesthesiologists and the authors of its survey).
-
-Titles and short quotations inside the tables belong to their authors. The pages, the code and the pictures of etherscreen.net are not under this license.
+Titles and short quotations inside the tables belong to their authors. The code, the pictures and the rest of the text of etherscreen.net are not under this license.
 
 The text of the license follows.
 

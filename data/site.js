@@ -30,12 +30,13 @@ const SITE_PAGES = [
 { id: 'data', title: 'Open data', desc: 'The databases behind the site as JSON and CSV files.',
   html: `<p>The tables behind the site are here to download. They are rebuilt with the site. The <a href="/data/dictionary.csv" download>data dictionary</a> says what every column means. <a href="#cite">How to cite them</a> is at the foot of this page.</p>
 <h2 id="license">License</h2>
-<p>The {open} tables in this list are © 2026 Keith Duong and licensed under {license} (CC BY 4.0). You may copy, change and republish them, also commercially, if you credit Keith Duong, link the license and say what you changed. Here is <a href="/data/license.txt">the full text</a>. Titles and short quotations inside the tables belong to their authors.</p>
+<p>The {open} tables in this list and the entry texts inside them are © 2026 Keith Duong and licensed under {license} (CC BY 4.0). The entry texts are under this license wherever they appear on the site. You may copy, change and republish them, also commercially, if you credit Keith Duong, link the license and say what you changed. Here is <a href="/data/license.txt">the full text</a>. Titles and short quotations inside the tables belong to their authors.</p>
+<p>Under each table is a citation to paste. A click selects all of it.</p>
 {openTables}
 <h2>Not under that license</h2>
 <p>The contents of these two tables belong to others. They are here to check the site against, and anyone who wants to republish them has to ask the owner.</p>
 {otherTables}
-<p>The rest of the site keeps its own terms. The text of the pages is © 2026 Keith Duong, all rights reserved. The code is under the MIT License. Each picture has its own license, given with it.</p>` }
+<p>Everything else keeps its own terms. Text on the site that is not in the {open} tables is © 2026 Keith Duong, all rights reserved. The code is under the MIT License. Each picture has its own license, given with it.</p>` }
 ];
 const CHANGES = [
   { on: '2026-12-31', text: 'Heparin and aprotinin joined the drugs, which are now 100. Their doses come from published trials and a European registry and not from a US label.' },

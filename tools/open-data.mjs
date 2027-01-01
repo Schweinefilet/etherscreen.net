@@ -29,8 +29,23 @@ export const faults = d => {
 };
 
 /* How to cite it */
-export const citation = o =>
-  `${o.author.family}, ${o.author.given}. ${o.title} (version ${o.version}). ${year(o)}. ${o.doi ? doiLink(o) : o.address}`;
+// One line to paste, for all the tables or for one. It ends in an address, so that no full stop sticks to it. The DOI joins it once data/open-data.js has one.
+export const citation = (o, table) =>
+  [
+    `${o.author.family}, ${o.author.given}.`,
+    table && `${o.tables[table].title}. In:`,
+    `${o.title}. Version ${o.version}. ${year(o)}.`,
+    `${o.license.short} (${o.license.address}).`,
+    o.address,
+    o.doi && doiLink(o)
+  ]
+    .filter(Boolean)
+    .join(' ');
+// What every place has to say about the license. The README, LICENSE, LICENSE-DATA and the page are written by hand, and gate 16 reads the names back out of each.
+export const licensed = o =>
+  `The ${isOpen(o).length} open data tables and the entry texts inside them are licensed under ${o.license.name} (${o.license.short}): ${isOpen(o).join(', ')}.`;
+export const unlicensed = o =>
+  `The tables ${notOpen(o).join(' and ')} are not licensed, because their contents belong to others`;
 export const bibtex = o => {
   const fields = {
     author: `{${o.author.family}, ${o.author.given}}`,
@@ -39,7 +54,7 @@ export const bibtex = o => {
     version: `{${o.version}}`,
     ...(o.doi ? { doi: `{${o.doi}}` } : {}),
     url: `{${o.address}}`,
-    note: `{Data set, ${o.license.short}}`
+    note: `{Data set, ${o.license.short}, ${o.license.address}}`
   };
   const lines = Object.entries(fields).map(([k, v]) => `  ${k} = ${v}`);
   return `@misc{duong${year(o)}etherscreen,\n${lines.join(',\n')}\n}\n`;
@@ -54,7 +69,7 @@ export const ris = o =>
     ['ET', o.version],
     ...(o.doi ? [['DO', o.doi]] : []),
     ['UR', o.address],
-    ['N1', `License: ${o.license.name} (${o.license.short})`],
+    ['N1', `License: ${o.license.name} (${o.license.short}), ${o.license.address}`],
     ['ER', '']
   ]
     .map(([k, v]) => `${k}  - ${v}`)
@@ -63,7 +78,7 @@ const quoted = t => `"${t.replace(/["\\]/g, '\\$&')}"`;
 export const cff = o =>
   [
     'cff-version: 1.2.0',
-    'message: "To cite the open data of etherscreen.net, use this. It covers the tables marked CC BY 4.0 and not the code or the pages of the site."',
+    `message: ${quoted(`To cite the open data of etherscreen.net, use this. ${licensed(o)} ${o.license.address} ${unlicensed(o)}. The code and the rest of the site keep their own terms.`)}`,
     'type: dataset',
     `title: ${quoted(o.title)}`,
     `abstract: ${quoted(o.about)}`,
@@ -122,20 +137,21 @@ export const steps = d => {
 
 ${o.doi ? `The DOI in \`data/open-data.js\` is ${doiLink(o)}.` : 'There is no DOI yet, and none is shown anywhere.'} The DOI is taken before the files go up, so that the files can name it.
 
-Before you start: CC BY 4.0 cannot be taken back from a copy that somebody has, and a published Zenodo record stays. The license goes by table, so the entry texts inside the ${isOpen(o).length} tables are open too, and the pages of the site are not. If you want less than that, set \`open: false\` with an owner and a reason in \`data/open-data.js\` before anything goes out. The public site should have this version of /data/ before the record is published, because the citation points there. That is a release to \`live\`.
+The owner decided on January 1, 2027 that the ${isOpen(o).length} tables and the entry texts inside them are ${o.license.short}.
 
-1. Sign in at https://zenodo.org, press the plus sign at the top and choose New upload.
-2. Under Digital Object Identifier, answer No to “Do you already have a DOI for this upload?” and press “Get a DOI now!”. Save the draft. If the draft is deleted, the DOI is lost.
-3. In the Mac’s terminal: \`cd ~/etherscreen.net && git switch main && git pull\`. In \`data/open-data.js\` put the DOI between the quotes of \`doi: ''\`, without https://doi.org/ in front.
-4. Run \`node tools/open-data.mjs\`, then \`node tools/open-data-test.mjs\`. The DOI is now in the cite box, the BibTeX, the RIS, \`CITATION.cff\` and the package.
-5. Drag \`release/${zipName(o)}\` into Files on the draft.
-6. Fill in the form with the fields below. Leave every field that is not named here empty.
-7. Press Preview, read it, then Publish.
-8. Commit and push to \`main\`, and release to \`live\` when you want the DOI on the site.
+1. Release \`main\` to \`live\`, so that the public site names the license before Zenodo does: \`cd ~/etherscreen.net && git switch main && git pull && git push origin main:live\`. If git refuses, run \`git fetch origin && git merge origin/live\` and then \`git push origin main main:live\`. Open https://etherscreen.net/data/ and look at it.
+2. Sign in at https://zenodo.org, press the plus sign at the top and choose New upload.
+3. Under Digital Object Identifier, answer No to “Do you already have a DOI for this upload?” and press “Get a DOI now!”. Save the draft. If the draft is deleted, the DOI is lost.
+4. In \`data/open-data.js\` put the DOI between the quotes of \`doi: ''\`, without https://doi.org/ in front.
+5. Run \`node tools/open-data.mjs\`, then \`node tools/open-data-test.mjs\`. The last line has to be OPEN DATA PASS. The DOI is now in every citation, the BibTeX, the RIS, \`CITATION.cff\` and the package.
+6. Drag \`release/${zipName(o)}\` into Files on the draft.
+7. Fill in the form with the fields below. Leave every field that is not named here empty.
+8. Press Preview, read it, then Publish.
+9. Put the DOI on the site: \`git commit -am "Add the DOI of the open data" && git push origin main main:live\`.
 
-For a later version, change \`version\` and \`date\` in \`data/open-data.js\`, press New version on the Zenodo record and start again at step 2. Each version has its own DOI.
+For a later version, change \`version\` and \`date\` in \`data/open-data.js\`, press New version on the Zenodo record and start again at step 3. Each version has its own DOI.
 
-The button in step 2 is in Zenodo’s own help pages. The form itself could not be opened from the machine that wrote this, so a label may read a little differently.
+The button in step 3 is in Zenodo’s own help pages. The form itself could not be opened from the machine that wrote this, so a label may read a little differently.
 
 ${[
   field('Resource type', 'Dataset'),
@@ -145,7 +161,7 @@ ${[
   field('Given names. Leave identifiers and affiliations empty', o.author.given),
   field(
     'Description',
-    `${o.about}\n\nThe package holds ${isOpen(o).length} tables, each as JSON and CSV, with a data dictionary, the license and a README. Two tables of the site are left out because their contents belong to others: ${notOpen(
+    `${o.about}\n\nThe package holds ${isOpen(o).length} tables, each as JSON and CSV, with a data dictionary, the license and a README. ${licensed(o)} Two tables of the site are left out because their contents belong to others: ${notOpen(
       o
     )
       .map(t => o.tables[t].title.toLowerCase())
@@ -201,19 +217,31 @@ Entries point to each other and to their sources by id and key. A key in the col
 
 ## License
 
-These tables are licensed under ${o.license.name} (${o.license.short}), ${o.license.address}. You may copy, change and republish them, also commercially, if you credit ${fullName(o)}, link the license and say what you changed. Titles and short quotations inside the texts belong to their authors.
+${licensed(o)} The license is at ${o.license.address} and in \`LICENSE.txt\`. You may copy, change and republish them, also commercially, if you credit ${fullName(o)}, link the license and say what you changed. Titles and short quotations inside the texts belong to their authors.
 
 ## Left out
+
+${unlicensed(o)}.
 
 ${notOpen(o)
   .map(t => `- ${o.tables[t].title} (\`${t}\`). ${o.tables[t].why} Owner: ${o.tables[t].owner}.`)
   .join('\n')}
 
-The pictures, the pages and the code of the site are not part of this data set and keep their own terms.
+The pictures, the code and the rest of the text of the site are not part of this data set and keep their own terms.
 
 ## How to cite
 
+Paste this:
+
+\`\`\`
 ${citation(o)}
+\`\`\`
+
+For one table, put its title before the title of the whole:
+
+\`\`\`
+${citation(o, isOpen(o)[0])}
+\`\`\`
 `;
 };
 export const packageFiles = (root = ROOT, d = load(root)) => {

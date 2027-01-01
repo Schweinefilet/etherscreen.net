@@ -10,7 +10,7 @@ Defaults taken without asking:
 
 - All 20 tables were read for the work of others. 18 are under CC BY 4.0. `workforce` is left out because its figures are those of the survey of the World Federation of Societies of Anaesthesiologists, and `numbers` because each figure stands beside the words of its label or paper. Both stay on the page, marked with their owners, and are not in the package.
 - The other tables hold our own sentences. What they repeat word for word from a source are titles, names and short quotations in quotation marks. The license says that those belong to their authors.
-- The license goes by table. So the entry texts as they stand in the 18 tables are open, and the pages of the site, the drug page studies, the code and the pictures keep their terms. The README had said that all text in `data/` is reserved, and now names this exception. The owner should be sure of it before a release, because CC BY cannot be taken back.
+- The license covers the 18 tables and the entry texts inside them, wherever those texts appear (owner’s decision, January 1, 2027, in full knowledge that it cannot be taken back). The drug page studies, the rest of the site’s text, the code and the pictures keep their terms. Under each table on /data/ is a citation to paste. Gate 16 reads the names of the tables out of the page, the README, `LICENSE`, `LICENSE-DATA`, `CITATION.cff` and the package, and fails when one disagrees.
 - Title “etherscreen.net open data: tables on the history and practice of anesthesiology”, version 1.0.0, January 1, 2027, no affiliation and no ORCID.
 - No DOI is shown until `doi` in `data/open-data.js` has one. The test tries it in memory with 10.5555, the prefix for examples.
 - The table of sources has a new column, `same_as`, for the 24 second addresses.
@@ -151,7 +151,7 @@ The owner decided that all rights are reserved in the words and the data. The Op
 
 ## Footer notice, December 28, 2026
 
-At the owner’s ask the footer of every page ends with “© 2026 Keith Duong. All rights reserved. For education only, not medical advice.” The line is in `tools/pages/shell.mjs`. All 555 built pages have it. 15 of 16 gates passed. Gate 2 fails on quotes in `evidence/study-propofol.json` that are not found on the page of apfel04, which this change did not touch. No release.
+At the owner’s ask the footer of every page ends with “© 2026 Keith Duong. All rights reserved. For education only, not medical advice.” The line is in `tools/pages/shell.mjs`. Since January 1, 2027 it excepts the open data and its entry texts. All 555 built pages have it. 15 of 16 gates passed. Gate 2 fails on quotes in `evidence/study-propofol.json` that are not found on the page of apfel04, which this change did not touch. No release.
 
 ## Site menu, December 28, 2026
 
@@ -299,6 +299,7 @@ These win over GOAL.md.
 6. The header is settled. Leave `js/drape.js` and the drape tools alone. It is a simulation and a path tracer, no AI picture.
 7. Every drug has its formula and its skeletal structure.
 8. Every commit is the owner’s. `AGENTS.md` says how.
+9. The 18 open data tables and the entry texts inside them are CC BY 4.0. `numbers` and `workforce` are not, because they belong to others (January 1, 2027).
 9. The drug pages have no bar of section links, and the strip at the top is called Summary.
 
 ## Decisions on how it works

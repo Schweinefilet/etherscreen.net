@@ -78,7 +78,9 @@ export function setup(c) {
   const tables = names => {
     const row = t => {
       const { title, open, owner, why } = o.tables[t],
-        terms = open ? o.license.short : `<b>Not under ${o.license.short}.</b> Owner: ${esc(owner)}. ${esc(why)}`;
+        terms = open
+          ? `${o.license.short}<span class="cite">${esc(citation(o, t))}</span>`
+          : `<b>Not under ${o.license.short}.</b> Owner: ${esc(owner)}. ${esc(why)}`;
       return `<li>${title}: <a href="/data/${t}.json">JSON</a>, <a href="/data/${t}.csv">CSV</a>. ${terms}</li>`;
     };
     return html('<ul class="links">', names.map(row), '</ul>');
@@ -90,10 +92,11 @@ export function setup(c) {
       ['Version', `${o.version}, ${when(o.date)}`],
       ['Year', o.date.slice(0, 4)],
       ['Address', `<a href="${o.address}">${o.address}</a>`],
+      ['License', license],
       o.doi && ['DOI', `<a href="${doiLink(o)}">${o.doi}</a>`]
     ].filter(Boolean);
     const inner = html(
-      `<p>${esc(citation(o))}</p>`,
+      `<p class="cite">${esc(citation(o))}</p>`,
       `<ul class="links">${html(facts.map(([k, v]) => `<li><b>${k}:</b> ${v}</li>`))}</ul>`,
       '<p>Download as <a href="/data/etherscreen-open-data.bib" download>BibTeX</a> or ',
       '<a href="/data/etherscreen-open-data.ris" download>RIS</a>.</p>'

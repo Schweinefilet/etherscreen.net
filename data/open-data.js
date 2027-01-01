@@ -1,7 +1,7 @@
 // The open data: who owns each table, what every column means, and how to cite it. The page /data/, the citation files, CITATION.cff, the dictionary and the Zenodo package are all made from this file.
 //   doi      Empty until Zenodo gives one. Then the bare DOI, such as 10.5281/zenodo.123, and nothing else has to change. Never fill in one that Zenodo did not give.
 //   version and date  Change both when a new package goes out
-//   tables   open: true is CC BY 4.0. open: false has an owner and a reason, and stays out of the license and the package
+//   tables   open: true is CC BY 4.0, the entry texts in the table included (owner’s decision, January 1, 2027). open: false has an owner and a reason, and stays out of the license and the package
 //   columns  [type, meaning]. A dot is a value inside an object, [] an item of a list and * any name. "json only" and "csv only" mark the two forms of a table that differ
 const OPEN_DATA = {
   doi: '',
@@ -9,7 +9,7 @@ const OPEN_DATA = {
   author: { given: 'Keith', family: 'Duong' },
   version: '1.0.0',
   date: '2027-01-01',
-  address: 'https://etherscreen.net/data/',
+  address: 'https://etherscreen.net',
   license: {
     id: 'CC-BY-4.0',
     short: 'CC BY 4.0',

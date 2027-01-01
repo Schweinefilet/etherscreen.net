@@ -134,7 +134,7 @@ export function setup({ d, SITE }, { hasTrees }) {
   // The open data has its own license. The page /data/ and the README say the same.
   const rights = archived.has('data')
     ? '© 2026 Keith Duong. All rights reserved.'
-    : `© 2026 Keith Duong. All rights reserved, except for the <a href="/data/#license">open data</a> marked ${d.OPEN_DATA.license.short}.`;
+    : `© 2026 Keith Duong. All rights reserved, except for the <a href="/data/#license">open data</a> and its entry texts, which are ${d.OPEN_DATA.license.short}.`;
 
   // Light or dark by hand. The first line runs before the page is drawn, so a stored choice does not flash. js/site.js does the rest and shows the buttons.
   const stored =

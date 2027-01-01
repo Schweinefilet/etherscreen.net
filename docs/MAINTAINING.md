@@ -197,9 +197,9 @@ The claims `early-fall` and `long-fall` say in words what the propofol drawing s
 
 ## The open data
 
-The page /data/ gives out 20 tables. 18 are under CC BY 4.0, and `numbers` and `workforce` are not, because their contents belong to others. `data/open-data.js` says which is which and why. A new table, or a new column in an old one, needs its line there, or gate 16 fails.
+The page /data/ gives out 20 tables. 18 are under CC BY 4.0, the entry texts inside them included, and `numbers` and `workforce` are not, because their contents belong to others. `data/open-data.js` says which is which and why. A new table, or a new column in an old one, needs its line there, or gate 16 fails.
 
-`build.mjs` writes `CITATION.cff`, `docs/DATA-DICTIONARY.md` and the Zenodo steps in `NEEDS-OWNER.md` from that file. Do not edit those three by hand. `LICENSE-DATA` names the open tables and is written by hand.
+`build.mjs` writes `CITATION.cff`, `docs/DATA-DICTIONARY.md` and the Zenodo steps in `NEEDS-OWNER.md` from that file. Do not edit those three by hand. `README.md`, `LICENSE`, `LICENSE-DATA` and the page in `data/site.js` are written by hand. Gate 16 reads the names of the tables out of each of them and out of the package, and fails when one disagrees.
 
 `node tools/open-data.mjs` builds the site and packs the open tables in `release/`, which is not in git. `node tools/open-data-test.mjs` does the same and checks the result. Neither uploads anything. Once the owner has a DOI, it goes in `doi` in `data/open-data.js` and nowhere else. Change `version` and `date` there when a new package goes out.
 

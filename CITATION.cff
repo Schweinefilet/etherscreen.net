@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "To cite the open data of etherscreen.net, use this. It covers the tables marked CC BY 4.0 and not the code or the pages of the site."
+message: "To cite the open data of etherscreen.net, use this. The 18 open data tables and the entry texts inside them are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): drugs, people, kit, cases, techniques, ideas, fields, job, places, documents, myths, culture, hard, countries, terms, events, news, sources. https://creativecommons.org/licenses/by/4.0/ The tables numbers and workforce are not licensed, because their contents belong to others. The code and the rest of the site keep their own terms."
 type: dataset
 title: "etherscreen.net open data: tables on the history and practice of anesthesiology"
 abstract: "Tables from etherscreen.net, a reference site on the history and practice of anesthesiology: drugs, people, equipment, case files, techniques, documents, places, a timeline and terms. Every entry names its sources by key, and the table of sources gives the address and the grade of each. No clinician has reviewed the tables. They are for history and reference and are not medical advice."
@@ -8,7 +8,7 @@ authors:
     given-names: "Keith"
 version: "1.0.0"
 date-released: 2027-01-01
-url: "https://etherscreen.net/data/"
+url: "https://etherscreen.net"
 license: CC-BY-4.0
 keywords:
   - "anesthesiology"

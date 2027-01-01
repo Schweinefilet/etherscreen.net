@@ -632,6 +632,14 @@ footer a {
   color: var(--mute);
   font-size: 13px;
 }
+/* A citation to paste: one click selects all of it */
+.cite {
+  display: block;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  -webkit-user-select: all;
+  user-select: all;
+}
 .links {
   margin: 0;
   padding-left: 18px;

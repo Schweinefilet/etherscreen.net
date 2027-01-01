@@ -8,7 +8,19 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ROOT, load, ledger } from './lib.mjs';
-import { bibtex, ris, cff, citation, dictionary, packageFiles, zipName, isOpen, notOpen, zip } from './open-data.mjs';
+import {
+  bibtex,
+  ris,
+  cff,
+  citation,
+  doiLink,
+  dictionary,
+  packageFiles,
+  zipName,
+  isOpen,
+  notOpen,
+  zip
+} from './open-data.mjs';
 import * as view from './pages/index.mjs';
 
 const plain = h => h.replace(/<[^>]*>/g, '');
@@ -77,10 +89,133 @@ export const checkCitations = (o, { page, bib, risText, cffText }) => {
     'the RIS': risText,
     'CITATION.cff': cffText
   })) {
-    for (const want of [o.author.family, o.author.given, o.title, o.version, o.date.slice(0, 4), o.address])
+    for (const want of [
+      o.author.family,
+      o.author.given,
+      o.title,
+      o.version,
+      o.date.slice(0, 4),
+      o.address,
+      o.license.address
+    ])
       if (!t.includes(want)) bad.push(`${where} does not have "${want}"`);
     if (o.doi && !t.includes(o.doi)) bad.push(`${where} does not have the DOI`);
     if (!o.doi && /\bdoi\b|doi\.org|\b10\.\d{4,9}\//i.test(t)) bad.push(`${where} shows a DOI, and there is none`);
+  }
+  return bad;
+};
+
+/* Which tables each place calls licensed, and which it leaves out. Each is read from the words a reader sees, and not from data/open-data.js. */
+const names = t => t?.split(/, | and /) ?? [];
+const fromWords = text => {
+  const words = text.replace(/`/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1'),
+    open = words.match(
+      /The (\d+) open data tables and the entry texts inside them are licensed under Creative Commons Attribution 4\.0 International \(CC BY 4\.0\): ([a-z, ]+)\./
+    );
+  return {
+    count: +open?.[1],
+    open: names(open?.[2]),
+    out: names(words.match(/The tables ([a-z ,]+) are not licensed, because their contents belong to others/)?.[1]),
+    words
+  };
+};
+const fromPage = page => {
+  const [first = '', second = ''] = (page.split('id="license"')[1] ?? '').split('<h2>Not under that license</h2>'),
+    linked = part => [...part.matchAll(/<li>[^\n]*?href="\/data\/([\w-]+)\.json"/g)].map(m => m[1]);
+  return {
+    count: +plain(first).match(
+      /The (\d+) tables in this list and the entry texts inside them are © \d+ Keith Duong and licensed under Creative Commons Attribution 4\.0 International \(CC BY 4\.0\)/
+    )?.[1],
+    open: linked(first.replace(/<li>/g, '\n<li>')),
+    out: linked(second.split('</ul>')[0].replace(/<li>/g, '\n<li>')),
+    words: plain(page)
+  };
+};
+const fromDictionary = text => {
+  const parts = text.split(/^## /m).slice(1),
+    of = mark => parts.filter(p => p.includes(mark)).map(p => p.split('\n')[0]),
+    open = of(' License: CC BY 4.0.');
+  return { count: open.length, open, out: of('**Not under CC BY 4.0.**'), words: text };
+};
+// The package says it three times: in its README, in its license and by what it holds
+const fromPackage = files => {
+  const text = f => files[f]?.toString('utf8') ?? '',
+    held = [
+      ...new Set(
+        Object.keys(files)
+          .filter(f => f.startsWith('data/'))
+          .map(f => f.slice(5).replace(/\.\w+$/, ''))
+      )
+    ],
+    readme = fromWords(text('README.md'));
+  return {
+    'the README of the package': readme,
+    'the license of the package': fromWords(text('LICENSE.txt')),
+    'the CITATION.cff of the package': fromWords(text('CITATION.cff')),
+    'what the package holds': { count: held.length, open: held, out: readme.out, words: '' }
+  };
+};
+export const licensePlaces = (root, d) => {
+  const at = f => (existsSync(join(root, f)) ? readFileSync(join(root, f), 'utf8') : '');
+  return {
+    '/data/': fromPage(at('dist/data/index.html')),
+    'README.md': fromWords(at('README.md')),
+    LICENSE: fromWords(at('LICENSE')),
+    'LICENSE-DATA': fromWords(at('LICENSE-DATA').split('=====')[0]),
+    'CITATION.cff': fromWords(at('CITATION.cff')),
+    'docs/DATA-DICTIONARY.md': fromDictionary(at('docs/DATA-DICTIONARY.md')),
+    ...fromPackage(packageFiles(root, d))
+  };
+};
+export const checkLicense = (o, places) => {
+  const bad = [],
+    same = (a, b) => [...a].sort().join() === [...b].sort().join();
+  for (const [where, x] of Object.entries(places)) {
+    if (!same(x.open, isOpen(o)) || x.count !== isOpen(o).length) {
+      const extra = x.open.filter(t => !isOpen(o).includes(t)),
+        gone = isOpen(o).filter(t => !x.open.includes(t));
+      bad.push(
+        `${where} disagrees about the licensed tables: it says ${x.count || 'no'} tables and names ${x.open.length}, ${isOpen(o).length} are licensed` +
+          `${extra.length ? `. It adds ${extra.join(', ')}` : ''}${gone.length ? `. It lacks ${gone.join(', ')}` : ''}`
+      );
+    }
+    if (!same(x.out, notOpen(o))) bad.push(`${where} does not leave out just ${notOpen(o).join(' and ')}`);
+    // Nobody may call a text reserved without the exception beside it
+    for (const s of x.words.split(/\n|(?<=\.) (?=[A-Z])/))
+      if (
+        /rights reserved|written permission/i.test(s) &&
+        !/except for the open data|not in the \d+ tables|What is not open data/.test(s)
+      )
+        bad.push(`${where} still reserves the entry texts: "${s.trim().slice(0, 120)}"`);
+  }
+  return bad;
+};
+// Each table on the page has its citation or its owner
+export const checkRows = (o, page) => {
+  const bad = [],
+    rows = page.split('<li>');
+  for (const [t, x] of Object.entries(o.tables)) {
+    const row = (rows.find(r => r.includes(`href="/data/${t}.json"`)) ?? '').split('</li>')[0],
+      cite = plain(row.match(/<span class="cite">(.*?)<\/span>/)?.[1] ?? '');
+    if (!row.includes(`href="/data/${t}.csv"`)) bad.push(`/data/ has no CSV of ${t}`);
+    if (!x.open) {
+      if (cite || !row.includes(`Not under ${o.license.short}`) || !row.includes(`Owner: ${x.owner}`))
+        bad.push(`/data/ does not say whose ${t} is`);
+      continue;
+    }
+    for (const want of [
+      `${o.author.family}, ${o.author.given}`,
+      x.title,
+      o.title,
+      `Version ${o.version}`,
+      o.date.slice(0, 4),
+      o.address,
+      o.license.address,
+      ...(o.doi ? [doiLink(o)] : [])
+    ])
+      if (!cite.includes(want)) bad.push(`/data/: the citation of ${t} does not have "${want}"`);
+    if (!o.doi && /\bdoi\b|doi\.org|\b10\.\d{4,9}\//i.test(cite))
+      bad.push(`/data/: the citation of ${t} shows a DOI, and there is none`);
   }
   return bad;
 };
@@ -100,43 +235,16 @@ export const checkOpenData = (root = ROOT) => {
       continue;
     }
     bad.push(...checkColumns(t, x.columns, JSON.parse(at(`dist/data/${t}.json`)), at(`dist/data/${t}.csv`)));
-    // Each table has its license or its owner on the page
-    const row =
-      page
-        .match(new RegExp(`<li>[^\n]*?/data/${t}\\.json"[^\n]*?</li>`))?.[0]
-        .split('<li>')
-        .at(-1) ?? '';
-    if (
-      x.open
-        ? !row.endsWith(`. ${o.license.short}</li>`)
-        : !row.includes(`Not under ${o.license.short}`) || !row.includes(`Owner: ${x.owner}`)
-    )
-      bad.push(`/data/ does not say whose ${t} is`);
   }
-  // The places that speak of the license
-  const scope = at('LICENSE-DATA').split('=====')[0],
-    named = scope.match(/^ {2}(.+)$/m)?.[1].split(', ') ?? [];
-  if (named.join() !== isOpen(o).join()) bad.push('LICENSE-DATA does not name the same tables as data/open-data.js');
-  for (const t of notOpen(o)) {
-    if (!scope.includes(`${t} (`)) bad.push(`LICENSE-DATA does not say that ${t} is left out`);
-    if (!at('README.md').includes('`' + t + '`')) bad.push(`README.md does not say that ${t} is left out`);
-  }
+  bad.push(...checkLicense(o, licensePlaces(root, d)), ...checkRows(o, page));
   if (!at('LICENSE-DATA').includes('Creative Commons Attribution 4.0 International Public License'))
     bad.push('LICENSE-DATA has no license text');
   if (at('dist/data/license.txt') !== at('LICENSE-DATA')) bad.push('/data/license.txt is not LICENSE-DATA');
-  for (const want of [
-    o.license.address,
-    'all rights reserved. The code is under the MIT License. Each picture has its own license'
-  ])
-    if (!page.includes(want)) bad.push(`/data/ does not say "${want}"`);
-  for (const f of ['dist/index.html', 'dist/data/index.html', 'dist/drugs/ether/index.html'])
-    if (
-      !plain(at(f).split('<footer>')[1] ?? '').includes(
-        `All rights reserved, except for the open data marked ${o.license.short}.`
-      )
-    )
+  // The line at the foot of every page
+  const foot = `All rights reserved, except for the open data and its entry texts, which are ${o.license.short}.`;
+  for (const f of readdirSync(join(root, 'dist'), { recursive: true }))
+    if (f.endsWith('.html') && !plain(at('dist/' + f).split('<footer>')[1] ?? '').includes(foot))
       bad.push(`${f}: the footer does not agree with /data/`);
-  if (!at('README.md').includes(o.license.short)) bad.push('README.md does not name the license of the open data');
   bad.push(
     ...checkCitations(o, {
       page,
@@ -214,6 +322,7 @@ export const checkPackage = (bytes, root = ROOT) => {
   }
   if (!got['LICENSE.txt']?.equals(readFileSync(join(root, 'LICENSE-DATA'))))
     bad.push('LICENSE.txt is not LICENSE-DATA');
+  bad.push(...checkLicense(o, fromPackage(got)));
   if (!text('README.md').includes(citation(o))) bad.push('README.md does not say how to cite the data');
   for (const [f, t] of [
     ['CITATION.cff', cff(o)],
@@ -274,11 +383,61 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     'a DOI in data/open-data.js reaches the cite box, the BibTeX, the RIS and CITATION.cff',
     checkCitations(sample, withDoi)
   );
+  say('a DOI reaches the citation under each of the 18 tables too', checkRows(sample, withDoi.page));
   say(
     `without one none of them shows a DOI (doi is ${JSON.stringify(o.doi)} now)`,
     checkCitations({ ...o, doi: '' }, render({ ...o, doi: '' }))
   );
   caught('a DOI left in the texts when the value is empty', checkCitations({ ...o, doi: '' }, withDoi));
+
+  // The places that speak of the license, each made to disagree
+  const texts = {
+      '/data/': [readFileSync(join(ROOT, 'dist/data/index.html'), 'utf8'), fromPage],
+      'README.md': [readFileSync(join(ROOT, 'README.md'), 'utf8'), fromWords],
+      LICENSE: [readFileSync(join(ROOT, 'LICENSE'), 'utf8'), fromWords],
+      'the README of the package': [packageFiles()['README.md'].toString(), fromWords]
+    },
+    changed = (where, change) => {
+      const [t, read] = texts[where],
+        other = change(t);
+      if (other === t) throw new Error('the planted fault changed nothing in ' + where);
+      return checkLicense(o, { [where]: read(other) });
+    };
+  caught(
+    'the page without the terms table',
+    changed('/data/', t => t.replace('href="/data/terms.json"', 'href="/x"'))
+  );
+  caught(
+    'the page with workforce among the open tables',
+    changed('/data/', t =>
+      t.replace('<ul class="links"><li>', '<ul class="links"><li>Who: <a href="/data/workforce.json">JSON</a></li><li>')
+    )
+  );
+  caught(
+    'the README without kit',
+    changed('README.md', t => t.replace('`kit`, ', ''))
+  );
+  caught(
+    'the README with workforce',
+    changed('README.md', t => t.replace('`kit`, ', '`kit`, `workforce`, '))
+  );
+  caught(
+    'LICENSE that says 17',
+    changed('LICENSE', t => t.replace('The 18 open', 'The 17 open'))
+  );
+  caught(
+    'the README of the package without news',
+    changed('the README of the package', t => t.replace('events, news, ', 'events, '))
+  );
+  caught(
+    'a README that reserves everything again',
+    changed('README.md', t =>
+      t.replace(
+        'All rights reserved, except for the open data tables and the entry texts inside them.',
+        'All rights reserved.'
+      )
+    )
+  );
 
   const name = join('release', zipName(o)),
     bytes = readFileSync(join(ROOT, name)),
