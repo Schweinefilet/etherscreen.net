@@ -377,14 +377,15 @@ main {
   .home > div {
     display: contents;
   }
-  .home > div > * {
+  .home > div > *,
+  .home > div > .box:first-child {
     order: 2;
   }
-  .home > div:first-child > :first-child {
-    order: 0;
+  .home > div > .box.news {
+    order: 1;
   }
   .home #h-drug {
-    order: 1;
+    order: 0;
   }
 }
 @media (max-width: 520px) {

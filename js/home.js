@@ -30,6 +30,14 @@ if (location.pathname === '/' && location.hash.length > 1) {
   else if (to) location.replace(to);
 }
 
+// On a phone css/site.css shows the drug of the day first. This puts it there for the keyboard and a screen reader too, and back in its column on a wide screen.
+const drug = document.getElementById('h-drug'),
+  column = drug.parentNode,
+  phone = matchMedia('(max-width: 700px)'),
+  place = () => (phone.matches ? document.querySelector('.home .news').before(drug) : column.prepend(drug));
+place();
+phone.addEventListener('change', place);
+
 // The home page changes with the reader's date. The build fills it in for the day it ran, and this puts that right.
 fetch('/js/home.json')
   .then(r => r.json())
